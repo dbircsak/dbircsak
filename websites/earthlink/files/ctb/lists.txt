@@ -1,0 +1,84 @@
+side1_mag = ["m16", "m16", "m16", "m16", "handgrenade", "handgrenade", "lawlauncher"]
+side1_weap = ["m16", "lawlauncher", "binocular"]
+side2_mag = ["ak74", "ak74", "ak74", "ak74", "handgrenade", "handgrenade", "rpglauncher"]
+side2_weap = ["ak74", "rpglauncher", "binocular"]
+?daytime > 18 or daytime < 6 : side1_weap = side1_weap + ["nvgoggles"]; side2_weap = side2_weap + ["nvgoggles"]
+
+side1sold = "soldierwb"
+side2sold = "soldiereb"
+side1soldair = "soldierwpilot"
+side2soldair = "soldierepilot"
+side1soldcrew = "soldierwcrew"
+side2soldcrew = "soldierecrew"
+
+westbradley_list = [["housegaraz", "Garage", 0, 1], ["housedum01", "Barracks", 0, 1], ["houseammostore2", "Ammo Depot", 0, 1], ["housebouda1", "Bank", 0, 1], ["housegaraz_bez_tanku", "Heavy Factory", 0, 1], ["houserepair_center", "Repair Depot", 0, 1], ["hangar_hall", "Air Hangar", 0, 1], ["housebudova5", "Comm. Center", 0, 1], ["housemajak", "Shipyard", 0, 1], ["flagcarrier", "Flag", 100, 1]]
+bradley_time = 0
+
+eastbmp2_list = westbradley_list
+bmp2_time = 0
+
+westhousegaraz_list = [["jawa", "Motorcycle", 100, 10, "\o\vehl\ijawa"], ["skoda", "Car", 50, 10, "iskoda"], ["trabant", "Trabant", 100, 10, "\trab\itrabant"], ["rapid", "Sport Car", 100, 15, "irapid"], ["bus", "Bus", 150, 15, "\o\vehl\iskodasm11"]]
+easthousegaraz_list = [["jawa", "Motorcycle", 100, 10, "\o\vehl\ijawa"], ["skodagreen", "Car", 50, 10, "iskoda"], ["trabant", "Trabant", 100, 10, "\trab\itrabant"], ["rapidy", "Sport Car", 100, 15, "irapid"], ["bus", "Bus", 150, 15, "\o\vehl\iskodasm11"]]
+housegaraz_time = 0
+
+westhousedum01_list = [["soldierwb", "Soldier", 100, 15, "ivojak"], ["soldierwsniper", "Sniper", 150, 15, "isniper"], ["soldierwg", "Grenadier", 150, 15, "igrenadier"], ["soldierwmg", "Machine Gunner", 100, 15, "ismg"], ["soldierwminer", "Engineer", 100, 15, "iminer"], ["soldierwmedic", "Medic", 100, 15, "imedic"]]
+easthousedum01_list = [["soldiereb", "Soldier", 100, 15, "ivojak"], ["soldieresniper", "Sniper", 150, 15, "isniper"], ["soldiereg", "Grenadier", 150, 15, "igrenadier"], ["soldieremg", "Machine Gunner", 100, 15, "ismg"], ["soldiereminer", "Engineer", 100, 15, "iminer"], ["soldieremedic", "Medic", 100, 15, "imedic"]]
+westhousedum01_upgrade = [["soldierwb", "Soldier", 100, 15, "ivojak"], ["soldierwaa", "AA Soldier", 150, 15, "isaa"], ["soldierwat", "AT Soldier", 150, 15, "isat"], ["soldierwlaw", "LAW Soldier", 150, 15, "islaw"], ["soldierwsaboteurpipe", "Black Op", 100, 15, "isaboteur"], ["soldierwsniper", "Sniper", 150, 15, "isniper"], ["soldierwg", "Grenadier", 150, 15, "igrenadier"], ["heavygw", "Heavy Grenadier", 150, 20, "igrenadier"], ["soldierwmg", "Machine Gunner", 100, 15, "ismg"], ["soldierwminer", "Engineer", 100, 15, "iminer"], ["soldierwmedic", "Medic", 100, 20, "imedic"]]
+easthousedum01_upgrade = [["soldiereb", "Soldier", 100, 15, "ivojak"], ["soldiereaa", "AA Soldier", 150, 15, "isaa"], ["soldiereat", "AT Soldier", 150, 15, "isat"], ["soldierelaw", "RPG Soldier", 150, 15, "islaw"], ["soldieresaboteurbizon", "Spetz Natz", 100, 15, "isaboteur"], ["soldieresniper", "Sniper", 150, 15, "isniper"], ["soldiereg", "Grenadier", 150, 15, "igrenadier"], ["heavygrenadier", "Heavy Grenadier", 150, 20, "igrenadier"], ["soldieremg", "Machine Gunner", 100, 15, "ismg"], ["soldiereminer", "Engineer", 100, 15, "iminer"], ["soldieremedic", "Medic", 100, 20, "imedic"]]
+housedum01_time = 0
+
+westhouseammostore2_list = [[[["m60", "m60", "m60", "m60", "handgrenade", "handgrenade"], ["m60", "binocular"]], "M60", 50, 0, "ismg"], [[["mm1magazine", "handgrenade", "handgrenade"], ["mm1", "binocular"]], "MM-1", 100, 0, "igrenadier"], [[["m16", "m16", "m16", "m16", "mine", "mine", "mine"], ["m16", "binocular"]], "M16 and Mine", 50, 0, "iminer"]]
+westhouseammostore2_list = westhouseammostore2_list + [[[["hk", "hk", "hk", "hk", "handgrenade", "lawlauncher", "lawlauncher"], ["hk", "lawlauncher", "binocular"]], "HK and LAW", 100, 0, "islaw"], [[["hk", "hk", "hk", "hk", "pipebomb", "pipebomb", "pipebomb"], ["hk", "binocular"]], "HK and Satchel", 50, 0, "isaboteur"]]
+westhouseammostore2_list = westhouseammostore2_list + [[[["m21", "m21", "m21", "m21", "handgrenade", "lawlauncher", "lawlauncher"], ["m21", "lawlauncher", "binocular"]], "M21 and LAW", 100, 0, "islaw"]]
+westhouseammostore2_list = westhouseammostore2_list + [[[["m4", "m4", "m4", "m4", "handgrenade", "handgrenade"], ["xms", "binocular"]], "XM-177S", 50, 0, "ivojak"], [[["m4", "m4", "m4", "m4", "handgrenade", "lawlauncher", "lawlauncher"], ["xms", "lawlauncher", "binocular"]], "XM-177S and LAW", 100, 0, "islaw"], [[["m4", "m4", "m4", "m4", "aalauncher"], ["xms", "aalauncher", "binocular"]], "XM-177S and AA", 100, 0, "isaa"]]
+easthouseammostore2_list = [[[["pk", "pk", "pk", "pk", "handgrenade", "handgrenade"], ["pk", "binocular"]], "PK", 50, 0, "ismg"], [[["6g30magazine", "6g30magazine", "handgrenade", "handgrenade"], ["6g30", "binocular"]], "6G-30", 100, 0, "igrenadier"], [[["ak74", "ak74", "ak74", "ak74", "minee", "minee", "minee"], ["ak74", "binocular"]], "AK74 and Mine", 50, 0, "iminer"]]
+easthouseammostore2_list = easthouseammostore2_list + [[[["bizonmag", "bizonmag", "bizonmag", "bizonmag", "handgrenade", "rpglauncher", "rpglauncher"], ["bizon", "rpglauncher", "binocular"]], "Bizon and RPG Nh-75", 100, 0, "islaw"], [[["bizonmag", "bizonmag", "bizonmag", "bizonmag", "pipebomb", "pipebomb", "pipebomb"], ["bizon", "binocular"]], "Bizon and Satchel", 50, 0, "isaboteur"]]
+easthouseammostore2_list = easthouseammostore2_list + [[[["svddragunov", "svddragunov", "svddragunov", "svddragunov", "handgrenade", "rpglauncher", "rpglauncher"], ["svddragunov", "rpglauncher", "binocular"]], "SVD Dragunov and RPG Nh-75", 100, 0, "islaw"]]
+easthouseammostore2_list = easthouseammostore2_list + [[[["steyrmag", "steyrmag", "steyrmag", "steyrmag", "handgrenade", "handgrenade"], ["steyr", "binocular"]], "Steyr Aug", 50, 0, "ivojak"], [[["steyrmag", "steyrmag", "steyrmag", "steyrmag", "handgrenade", "rpglauncher", "rpglauncher"], ["steyr", "rpglauncher", "binocular"]], "Steyr Aug and RPG Nh-75", 100, 0, "islaw"], [[["steyrmag", "steyrmag", "steyrmag", "steyrmag", "9k32launcher"], ["steyr", "9k32launcher", "binocular"]], "Steyr Aug and 9K32 Strela", 100, 0, "isaa"]]
+houseammostore2_time = 0
+
+westhousebouda1_list = [["jeep", "Jeep", 100, 15, "ijeepmutt"]]
+easthousebouda1_list = westhousebouda1_list
+housebouda1_time = 0
+
+westhousegaraz_bez_tanku_list = [["jeep", "Jeep", 100, 15, "ijeepmutt"], ["hmmwv", "HMMWV", 100, 20, "\humr\ihmmwv"], ["truck5t", "5t Truck", 100, 20, "itruck5t"], ["m113", "M113", 500, 30, "im113"], ["vulcan", "Vulcan", 1000, 40, "\vulcan\ivulcan"], ["bradley", "M2A2", 2500, 50, "\m2a2\im2a2"], ["m60", "M60", 3000, 50, "im60"]]
+easthousegaraz_bez_tanku_list = [["uaz", "UAZ", 50, 15, "iuaz"], ["brdm", "BRDM", 150, 15, "\brmd\ibrmd"], ["ural", "Ural", 100, 20, "iural"], ["bmp", "BMP", 2000, 40, "ibmp"], ["bmp2", "BMP 2", 2500, 50, "ibmp"], ["t72", "T72", 3000, 50, "it72"]]
+westhousegaraz_bez_tanku_upgrade = [["jeep", "Jeep", 100, 15, "ijeepmutt"], ["hmmwv", "HMMWV", 100, 20, "\humr\ihmmwv"], ["truck5t", "5t Truck", 100, 20, "itruck5t"], ["m113", "M113", 500, 30, "im113"], ["vulcan", "Vulcan", 1000, 40, "\vulcan\ivulcan"], ["bradley", "M2A2", 2500, 50, "\m2a2\im2a2"], ["m60", "M60", 3000, 50, "im60"], ["m1abrams", "M1A1", 4500, 60, "iabrams"]]
+easthousegaraz_bez_tanku_upgrade = [["uaz", "UAZ", 50, 15, "iuaz"], ["brdm", "BRDM", 150, 15, "\brmd\ibrmd"], ["ural", "Ural", 100, 20, "iural"], ["zsu", "Shilka", 1000, 40, "izsu"], ["bmp", "BMP", 2000, 40, "ibmp"], ["bmp2", "BMP 2", 2500, 50, "ibmp"], ["t72", "T72", 3000, 50, "it72"], ["t80", "T80", 4000, 60, "it80"], ["t80", "T80 (AT5)", 4500, 60, "it80"]]
+housegaraz_bez_tanku_time = 0
+
+westhouserepair_center_list = [["truck5treammo", "Ammo Truck", 300, 25, "itruck5t"], ["truck5trefuel", "Fuel Truck", 50, 15, "itruck5tfuel"], ["truck5trepair", "Repair Truck", 500, 20, "itruck5trepair"]]
+easthouserepair_center_list = [["uralreammo", "Ural Ammo", 300, 25, "iural"], ["uralrefuel", "Ural Fuel", 50, 15, "iuralfuel"], ["uralrepair", "Ural Repair", 500, 20, "iuralrepair"]]
+houserepair_center_time = 0
+
+westhangar_hall_list = [["oh58", "OH-58", 5000, 60, "\oh58\ikiowa"], ["uh60mg", "UH60-MG", 4000, 60, "iuh60"], ["uh60", "UH60", 5000, 60, "iuh60"], ["ch47d", "CH-47D", 4000, 50, "\ch47\ich47"]]
+easthangar_hall_list = [["mi17", "Mi17", 5000, 60, "imi17"]]
+westhangar_hall_upgrade = [["oh58", "OH-58", 5000, 60, "\oh58\ikiowa"], ["oh58", "OH-58 (TOW)", 5500, 60, "\oh58\ikiowa"], ["uh60mg", "UH60-MG", 4000, 60, "iuh60"], ["uh60", "UH60", 5000, 60, "iuh60"], ["ch47d", "CH-47D", 4000, 50, "\ch47\ich47"], ["cobra", "AH1", 7500, 70, "icobra"], ["ah64", "AH-64", 8000, 70, "\apac\iah64"], ["a10", "A10", 9000, 90, "ia10"], ["a10lgb", "A10 (LGB)", 11000, 120, "ia10"]]
+easthangar_hall_upgrade = [["mi17", "Mi17", 5000, 60, "imi17"], ["mi17", "Mi17 (AT6)", 5500, 60, "imi17"], ["mi24", "Mi24", 7500, 70, "imi24"], ["kamov", "V-80", 8000, 70, "imi24"], ["su25", "Su 25", 9000, 90, "\su25\isu25"], ["su25", "Su 25 (LGB)", 11000, 120, "\su25\isu25"]]
+hangar_hall_time = 0
+
+westhousebudova5_list = [["reammoboxwest", "Drop Ammo Crates at Comm. Marker", 200, 10], ["jawa", "Upgrade Barracks", 1000, 60], ["jawa", "Upgrade Heavy Factory", 2000, 60], ["jawa", "Upgrade Air Hangar", 5000, 120], ["jawa", "Upgrade Comm. Center", 2000, 40]]
+easthousebudova5_list = [["reammoboxeast", "Drop Ammo Crates at Comm. Marker", 200, 10], ["jawa", "Upgrade Barracks", 1000, 60], ["jawa", "Upgrade Heavy Factory", 2000, 60], ["jawa", "Upgrade Air Hangar", 5000, 120], ["jawa", "Upgrade Comm. Center", 2000, 40]]
+westhousebudova5_upgrade = [["reammoboxwest", "Drop Ammo Crates at Comm. Marker", 200, 10], ["soldierwsaboteurpipe", "Drop Black Op at Comm. Marker", 600, 10], ["hmmwv", "Drop HMMWV at Comm. Marker", 200, 10], ["m60", "Drop M60 at Comm. Marker", 4000, 30], ["jawa", "Upgrade Barracks", 1000, 60], ["jawa", "Upgrade Heavy Factory", 2000, 60], ["jawa", "Upgrade Air Hangar", 5000, 120], ["jawa", "Upgrade Comm. Center", 2000, 40]]
+easthousebudova5_upgrade = [["reammoboxeast", "Drop Ammo Crates at Comm. Marker", 200, 10], ["soldieresaboteurbizon", "Drop Spetz Natz at Comm. Marker", 600, 10], ["brdm", "Drop BRDM at Comm. Marker", 200, 10], ["bmp", "Drop BMP at Comm. Marker", 3500, 30], ["jawa", "Upgrade Barracks", 1000, 60], ["jawa", "Upgrade Heavy Factory", 2000, 60], ["jawa", "Upgrade Air Hangar", 5000, 120], ["jawa", "Upgrade Comm. Center", 2000, 40]]
+housebudova5_time = 0
+
+westhousemajak_list = [["boatw", "Mark II PBR", 300, 20, "ipbr"]]
+easthousemajak_list = [["boate", "Boat", 300, 20, "ihrl"]]
+housemajak_time = 0
+
+westtruck5trepair_list = [["camp", "Camp", 300, 1], ["mash", "Field Hospital", 100, 1], ["shed", "Shed", 50, 1], ["shedsmall", "Small Shed", 50, 1], ["wire", "Wire", 100, 1], ["fortress1", "Fortress 1", 300, 1], ["fortress2", "Fortress 2", 100, 1], ["viewtower", "View Tower", 200, 1]]
+truck5trepair_time = 0
+
+westtruck5treammo_list = [["reammoboxwest", "Ammo Crates", 100, 1], ["heavyreammoboxwest", "Heavy Ammo Crates", 200, 1], ["m2staticmg", "M2 Machine Gun", 100, 1], ["m2staticmg", "M2 Machine Gun (HE)", 800, 1]]
+truck5treammo_time = 0
+
+easturalrepair_list = westtruck5trepair_list
+uralrepair_time = 0
+
+easturalreammo_list = [["reammoboxeast", "Ammo Crates", 100, 1], ["heavyreammoboxeast", "Heavy Ammo Crates", 200, 1], ["m2staticmge", "M2 Machine Gun", 100, 1], ["m2staticmge", "M2 Machine Gun (HE)", 800, 1]]
+uralreammo_time = 0
+
+westcamp_list = [["soldiergb", "Soldier", 200, 15, "ivojak"], ["soldiergaa", "AA Soldier", 250, 15, "isaa"], ["soldiergat", "AT Soldier", 250, 20, "isat"], ["soldierglaw", "LAW Soldier", 250, 15, "islaw"], ["soldiergg", "Grenadier", 250, 15, "igrenadier"], ["soldiergmg", "Machine Gunner", 200, 20, "ismg"], ["soldiergmedic", "Medic", 200, 20, "imedic"]]
+eastcamp_list = westcamp_list
+camp_time = 0
