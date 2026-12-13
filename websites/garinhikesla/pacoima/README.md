@@ -1,0 +1,12 @@
+# Pacoima
+
+[All hikes](../#hikes)
+
+I used to maintain this trail. Very nice day hike.
+
+[View the hike on Google Maps](https://www.google.com/maps/d/viewer?mid=1i83FiVRqNTYRoSi8ke2H6KNfAfDJRYqK)
+
+<a href="../images/PacoimaApril2018_001.jpg"><img src="../images/PacoimaApril2018_001.jpg" width="220" alt="Pacoima April 2018 1"></a> <a href="../images/PacoimaApril2018_002.jpg"><img src="../images/PacoimaApril2018_002.jpg" width="220" alt="Pacoima April 2018 2"></a> <a href="../images/PacoimaApril2018_003.jpg"><img src="../images/PacoimaApril2018_003.jpg" width="220" alt="Pacoima April 2018 3"></a> <a href="../images/PacoimaApril2018_004.jpg"><img src="../images/PacoimaApril2018_004.jpg" width="220" alt="Pacoima April 2018 4"></a> <a href="../images/PacoimaApril2018_005.jpg"><img src="../images/PacoimaApril2018_005.jpg" width="220" alt="Pacoima April 2018 5"></a> <a href="../images/PacoimaApril2018_006.jpg"><img src="../images/PacoimaApril2018_006.jpg" width="220" alt="Pacoima April 2018 6"></a> <a href="../images/PacoimaApril2018_007.jpg"><img src="../images/PacoimaApril2018_007.jpg" width="220" alt="Pacoima April 2018 7"></a> <a href="../images/PacoimaApril2018_008.jpg"><img src="../images/PacoimaApril2018_008.jpg" width="220" alt="Pacoima April 2018 8"></a> <a href="../images/PacoimaApril2018_009.jpg"><img src="../images/PacoimaApril2018_009.jpg" width="220" alt="Pacoima April 2018 9"></a> <a href="../images/PacoimaApril2018_010.jpg"><img src="../images/PacoimaApril2018_010.jpg" width="220" alt="Pacoima April 2018 10"></a> 
+Before the fire.
+
+<a href="../images/trail1.jpg"><img src="../images/trail1.jpg" width="220" alt="Pacoima Dec 2015 1"></a> <a href="../images/trail2.jpg"><img src="../images/trail2.jpg" width="220" alt="Pacoima Dec 2015 2"></a> <a href="../images/PacoimaNov2015_001.jpg"><img src="../images/PacoimaNov2015_001.jpg" width="220" alt="Pacoima Dec 2015 3"></a> <a href="../images/PacoimaDec2015_001.jpg"><img src="../images/PacoimaDec2015_001.jpg" width="220" alt="Pacoima Dec 2015 4"></a> <a href="../images/PacoimaDec2015_002.jpg"><img src="../images/PacoimaDec2015_002.jpg" width="220" alt="Pacoima Dec 2015 5"></a> <a href="../images/PacoimaDec2015_003.jpg"><img src="../images/PacoimaDec2015_003.jpg" width="220" alt="Pacoima Dec 2015 6"></a> <a href="../images/PacoimaDec2015_004.jpg"><img src="../images/PacoimaDec2015_004.jpg" width="220" alt="Pacoima Dec 2015 7"></a>
