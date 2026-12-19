@@ -55,11 +55,19 @@ def render(root, output, review_only=False):
             lines.extend([" | ".join(details), ""])
         lines.extend(["### Ingredients", ""])
         corrections = d.get("ingredient_corrections", {})
-        for original in corrections:
+        omitted = d.get("omitted_ingredients", [])
+        for original in list(corrections) + omitted:
             if r["ingredients"].count(original) != 1:
                 raise ValueError("Ingredient correction no longer matches recipe " + d["recipe_id"] + ": " + original)
         for original in r["ingredients"]:
+            if original in omitted:
+                continue
             ingredient = corrections.get(original, original)
+            if ingredient.startswith("## "):
+                lines.extend(["", "**" + ingredient[3:] + "**", ""])
+            else:
+                lines.append("- " + ingredient)
+        for ingredient in d.get("additional_ingredients", []):
             if ingredient.startswith("## "):
                 lines.extend(["", "**" + ingredient[3:] + "**", ""])
             else:
