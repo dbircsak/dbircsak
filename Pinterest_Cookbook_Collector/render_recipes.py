@@ -1,9 +1,12 @@
 """Generate a readable Markdown cookbook from locally saved recipe drafts."""
 import argparse
+import hashlib
 import json
+import os
 import re
 import unicodedata
 from pathlib import Path
+from urllib.parse import quote, urlsplit
 
 
 def read(path):
@@ -31,7 +34,27 @@ def review_notes(draft):
     return notes
 
 
-def render(root, output, review_only=False):
+def qr_image(root, output, url):
+    try:
+        parsed = urlsplit(url)
+        if parsed.scheme not in ("http", "https") or not parsed.hostname or parsed.username or parsed.password:
+            return None
+    except ValueError:
+        return None
+    try:
+        import segno
+    except ImportError as exc:
+        raise RuntimeError("QR code generation requires Segno. Run: python -m pip install segno") from exc
+    folder = root / "recipe_qr_codes"
+    folder.mkdir(parents=True, exist_ok=True)
+    filename = hashlib.sha256(url.encode("utf-8")).hexdigest() + ".svg"
+    target = folder / filename
+    if not target.exists():
+        segno.make_qr(url, error="m").save(target, scale=4, border=4)
+    return quote(Path(os.path.relpath(target, output.parent)).as_posix(), safe="/.-_")
+
+
+def render(root, output, review_only=False, include_qr=True):
     recipes = read(root / "standardized_recipes.json")
     drafts = read(root / "recipe_drafts.json")
     index = {r["recipe_id"]: r for r in recipes}
@@ -80,13 +103,29 @@ def render(root, output, review_only=False):
             lines.extend(["", "Adapted from [" + credit + "](" + url + ")."])
         elif credit:
             lines.extend(["", "Adapted from " + credit + "."])
+        if include_qr and url:
+            qr = qr_image(root, output, url)
+            if qr:
+                lines.extend(["", "![QR code: original recipe page](" + qr + ")"])
         if notes:
             flagged += 1
             lines.extend(["", "**Needs review**", ""] + ["- " + n for n in notes])
         sections.append("\n".join(lines))
     output.parent.mkdir(parents=True, exist_ok=True)
     tmp = output.with_name(output.name + ".tmp")
-    tmp.write_text(ascii_text("\n\n---\n\n".join(sections) + "\n"), encoding="ascii")
+    body = ascii_text("\n\n---\n\n".join(sections) + "\n")
+    family_path = root / "family_recipes.txt"
+    if not review_only and family_path.exists():
+        family = family_path.read_text(encoding="utf-8-sig")
+        # Use a fence longer than any in the source, preserving every character
+        # of family text rather than processing it through ASCII normalization.
+        runs = [len(match.group()) for match in re.finditer(r"`+", family)]
+        fence = "`" * max(3, max(runs, default=0) + 1)
+        body = "# Cookbook recipes\n\n" + fence + "text\n" + family
+        if not family.endswith("\n"):
+            body += "\n"
+        body += fence + "\n\n---\n\n" + ascii_text("\n\n---\n\n".join(sections[1:]) + "\n")
+    tmp.write_text(body, encoding="utf-8")
     tmp.replace(output)
     print(f"Generated {len(sections) - 1} recipes in {output}. {flagged} need review.")
 
@@ -96,9 +135,10 @@ def main():
     parser.add_argument("--out", type=Path, default=Path("cookbook_data"))
     parser.add_argument("--file", type=Path, default=None)
     parser.add_argument("--needs-review", action="store_true", help="Only recipes with review flags or detected damaged text.")
+    parser.add_argument("--no-qr", action="store_true", help="Omit QR codes and do not require Segno.")
     args = parser.parse_args()
     name = "cookbook_needs_review.md" if args.needs_review else "cookbook_recipes.md"
-    render(args.out, args.file or args.out / name, args.needs_review)
+    render(args.out, args.file or args.out / name, args.needs_review, not args.no_qr)
 
 
 if __name__ == "__main__":

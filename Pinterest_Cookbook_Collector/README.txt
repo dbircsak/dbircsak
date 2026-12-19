@@ -7,6 +7,7 @@ whether an entry was extracted, needs review or failed to download.
 COOKBOOK DATA IN GIT
 Add cookbook_data/recipe_drafts.json, ignored_recipes.json, pages/ and, if
 present, summaries/ to Git to preserve drafts and cached source records.
+Also include cookbook_data/family_recipes.txt to preserve the family section.
 These source records may include publisher text, URLs and board metadata;
 review them before sharing the repository. Downloaded images, image selection
 history, personal review notes and generated reports remain local, so back
@@ -54,12 +55,22 @@ referenced by saved HTML in manual_imports. Some websites block downloads.
 Image source and reuse rights must be checked before publishing a cookbook.
 
 GENERATE READABLE MARKDOWN RECIPES
+Install the QR code generator once:
+    python -m pip install segno
     python render_recipes.py
 For only flagged recipes, run
     python render_recipes.py --needs-review
 This creates cookbook_data/cookbook_recipes.md from standardized ingredients and saved drafts. Flagged recipes have a review
 note at the bottom. Refresh standardized data with the standardize command
 before rendering after collection changes. The generated file is replaced.
+Each recipe with a valid web address includes a QR code linking to its source.
+SVG images are saved in cookbook_data/recipe_qr_codes; keep that directory
+alongside the Markdown file when moving or sharing the generated cookbook.
+Use python render_recipes.py --no-qr to omit QR codes and skip Segno.
+When cookbook_data/family_recipes.txt exists, its text is included verbatim
+at the front of the full cookbook. It is not processed by AI, normalized to
+ASCII, or included in the review-only output. Edit that file directly only
+when you intend to change the family text.
 
 STANDARDIZE THE COOKBOOK OFFLINE
     python collect_recipes.py standardize
