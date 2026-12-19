@@ -12,6 +12,33 @@ import collect_recipes as app
 
 
 class CollectorTests(unittest.TestCase):
+    def test_atomic_retries_transient_windows_replace_error(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "manifest.json"
+            path.write_text("old", encoding="utf-8")
+            replace = Path.replace
+            error = PermissionError("file is in use")
+            error.winerror = 5
+            calls = []
+
+            def flaky_replace(source, target):
+                calls.append(source)
+                if len(calls) == 1:
+                    raise error
+                return replace(source, target)
+
+            with patch.object(Path, "replace", flaky_replace), patch.object(app.time, "sleep"):
+                app.save_json(path, {"saved": True})
+            self.assertEqual(app.read_json(path), {"saved": True})
+            self.assertEqual(len(calls), 2)
+
+    def test_atomic_does_not_retry_other_errors(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            with patch.object(Path, "replace", side_effect=PermissionError("denied")) as replace:
+                with self.assertRaises(PermissionError):
+                    app.atomic(Path(tmp) / "manifest.json", "data")
+            self.assertEqual(replace.call_count, 1)
+
     def test_local_recipe_and_review_report(self):
         with tempfile.TemporaryDirectory() as t:
             root = Path(t)
@@ -107,6 +134,21 @@ class CollectorTests(unittest.TestCase):
             self.assertEqual(app.read_json(root/"recipes.json"), [])
             self.assertEqual(app.read_json(root/"needs_review.json"), [])
             self.assertNotIn(app.exclusion_key(url + "?id=2"), app.excluded_urls(root))
+
+    def test_standard_units(self):
+        self.assertEqual(app.format_measurements("1 1/2 tablespoons plus 1/4 tsp salt"),
+                         "1\u00bd tbsp plus \u00bc tsp salt")
+        self.assertEqual(app.format_measurements("1 C flour, 1/16 teaspoon"), "1 C flour, 1/16 tsp")
+        self.assertEqual(app.format_measurements("350 degrees F (175 C)"), "350\u00b0F (175\u00b0C)")
+        self.assertEqual(app.format_measurements("Rotate 180 degrees."), "Rotate 180 degrees.")
+        self.assertEqual(app.format_measurements("3/4 cup, 1/3-1/2 cup"), "\u00be cup, \u2153-\u00bd cup")
+
+    def test_readable_times(self):
+        self.assertEqual(app.readable_time("P0Y0M0DT1H5M0.000S"), "1 hr 5 min")
+        self.assertEqual(app.readable_time("140m"), "2 hr 20 min")
+        self.assertEqual(app.readable_time("45 minutes plus chilling"), "45 min plus chilling")
+        self.assertEqual(app.readable_time("PT"), "")
+        self.assertEqual(app.readable_time(""), "")
 
     def test_offline_recipe_cleanup(self):
         with tempfile.TemporaryDirectory() as tmp:

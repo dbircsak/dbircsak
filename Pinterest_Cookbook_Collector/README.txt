@@ -1,3 +1,58 @@
+RECIPE SOURCE INDEX
+    python recipe_index_html.py
+Open cookbook_data/recipe_sources.html in a browser. It lists all saved
+entries alphabetically and links to their original pages. The status shows
+whether an entry was extracted, needs review or failed to download.
+
+COMPARE RECIPE DRAFTS WITH SAVED SOURCES
+    python compare_recipes.py
+This creates cookbook_data/recipe_comparisons.html for drafts needing review.
+To include every drafted recipe instead, run
+    python compare_recipes.py --all
+Both commands replace the same comparison report.
+
+PREPARE PICTURES FOR THE COOKBOOK
+Install Pillow with python -m pip install --user Pillow, then run
+    python prepare_images.py
+This creates 1200 x 900 JPEG copies in cookbook_data/prepared_images,
+center-cropped to 4:3. Originals are kept in candidate_images. Check
+image_report.json for upscaled or failed images and review the crops.
+Run it after choosing images. Previously generated images are not removed
+when you delete a candidate, so remove unwanted prepared files manually.
+
+COLLECT PICTURE CANDIDATES
+    python collect_images.py --limit 5 --workers 5
+    python collect_images.py --workers 5
+The collector prioritizes recipe images, filters common site graphics and
+selects up to 12 candidate groups per recipe. Use --max-images 20 to change
+the limit, or --max-images 3 to download fewer candidates. The reference
+count includes page URLs that are filtered or grouped; it is not the number
+of downloads. Manually saved local image files are also considered. Previously
+downloaded files remain available; none are deleted by the new filtering.
+Look in cookbook_data/candidate_images. Delete unwanted files in each recipe
+folder. The image_candidates.json manifest prevents deleted candidates from
+being recreated on rerun. Ctrl+C stops queued work and waits for active
+requests to finish. Run the same command to resume. Failed image URLs are
+recorded and not retried automatically. The collector uses cached image URLs and images
+referenced by saved HTML in manual_imports. Some websites block downloads.
+Image source and reuse rights must be checked before publishing a cookbook.
+
+GENERATE READABLE MARKDOWN RECIPES
+    python render_recipes.py
+For only flagged recipes, run
+    python render_recipes.py --needs-review
+This creates cookbook_data/cookbook_recipes.md from standardized ingredients and saved drafts. Flagged recipes have a review
+note at the bottom. Refresh standardized data with the standardize command
+before rendering after collection changes. The generated file is replaced.
+
+STANDARDIZE THE COOKBOOK OFFLINE
+    python collect_recipes.py standardize
+Run after changes to recipes.json. This rebuilds cookbook_data/standardized_recipes.json
+from extracted recipes, keeping ingredient and direction order, attribution,
+photo references and recipe IDs. Timing and measurements are formatted
+without converting between systems. Unknown times stay blank. Numeric yields
+are treated as servings. The original data and ai_input.json are unchanged.
+
 PREPARE COMPACT RECIPES OFFLINE
     python collect_recipes.py prepare-ai
 Run after updating recipes.json. This rebuilds cookbook_data/ai_input.json
