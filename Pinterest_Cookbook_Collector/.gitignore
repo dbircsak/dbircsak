@@ -10,6 +10,7 @@
 
 # Local Pinterest exports and personal review notes
 /manual_imports/
+/backups/
 /*.csv
 /*.json
 !/*.example.json

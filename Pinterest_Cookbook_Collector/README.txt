@@ -4,6 +4,19 @@ Open cookbook_data/recipe_sources.html in a browser. It lists all saved
 entries alphabetically and links to their original pages. The status shows
 whether an entry was extracted, needs review or failed to download.
 
+BACK UP THE COOKBOOK
+From Git Bash, run:
+    bash backup_cookbook.sh
+This creates and verifies a ZIP in backups/. It includes cookbook data,
+selected original images, source pages, personal review files, scripts, saved
+manual imports, and existing PDFs. Copy the ZIP outside the project folder.
+Use --output /path/to/backup.zip for a specific destination; existing ZIPs are
+never overwritten. Git metadata, Python environments and caches, browser
+profiles, credentials, temporary files, and symbolic links are excluded.
+To restore, extract the ZIP into a new empty folder. Reinstall Python and the
+required packages if needed. COOKBOOK_BACKUP_INFO.json in the ZIP lists files,
+sizes and hashes. This backup does not include files outside the project.
+
 GENERATE THE COOKBOOK PDF
 Install the PDF dependencies once:
     python -m pip install -r requirements-pdf.txt
@@ -19,6 +32,10 @@ The output is cookbook_data/cookbook.pdf. It is rebuilt from the current
 drafts, not from an older JSON snapshot. To choose an output path, use
 --file path/to/cookbook.pdf. Use --no-qr to omit QR codes. Family recipes are
 excluded by default; add --include-family to place their unedited text first.
+The cover artwork is assets/cookbook_cover.png. To generate just a one-page
+cover preview without rebuilding the cookbook, run:
+    python create_cover_preview.py
+The cover uses an available Arial or DejaVu Sans font for exact verse text.
 The PDF places a centered 3 x 2.25-inch crop to the right of the ingredients
 for recipes with candidate photos. If multiple candidates exist, the first sorted file is used. Originals
 are not modified; use --no-photos to omit photos from recipe pages.

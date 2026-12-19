@@ -10,6 +10,26 @@ import create_cookbook_pdf
 
 class PdfTests(unittest.TestCase):
     @unittest.skipUnless(importlib.util.find_spec('pypdf'), 'pypdf needed to inspect the PDF')
+    def test_cover_preserves_dedication_and_exact_verse_text(self):
+        from pypdf import PdfReader
+        from reportlab.lib.pagesizes import letter
+        from reportlab.pdfgen import canvas
+        with tempfile.TemporaryDirectory() as temp:
+            output = Path(temp) / 'cover.pdf'
+            create_cookbook_pdf.setup_fonts()
+            page = canvas.Canvas(str(output), pagesize=letter)
+            create_cookbook_pdf.draw_cover(page, None)
+            page.showPage()
+            page.save()
+            text = ' '.join(PdfReader(output).pages[0].extract_text().split())
+            for name in ('To Jacqueline', 'From Darrell', 'December 2026'):
+                self.assertIn(name, text)
+            for reference, verse in create_cookbook_pdf.COVER_VERSES:
+                self.assertIn(reference, text)
+                self.assertIn(' '.join(verse.split()), text)
+            self.assertNotIn('Proverbs 15:17', text)
+
+    @unittest.skipUnless(importlib.util.find_spec('pypdf'), 'pypdf needed to inspect the PDF')
     def test_lookup_qr_codes_alternate_left_and_right(self):
         from pypdf import PdfReader
         with tempfile.TemporaryDirectory() as temp:

@@ -3,7 +3,9 @@ import argparse
 import hashlib
 import io
 import json
+import os
 import tempfile
+from functools import partial
 from pathlib import Path
 from xml.sax.saxutils import escape
 
@@ -24,6 +26,12 @@ from reportlab.platypus.tableofcontents import TableOfContents
 
 import render_recipes
 import inventory_images
+
+DEFAULT_COVER = Path(__file__).resolve().parent / 'assets' / 'cookbook_cover.png'
+COVER_VERSES = (
+    ('Ecclesiastes 3:13', 'Moreover, that every person who eats and drinks sees good in all his labor\u2014this is the gift of God.'),
+    ('1 Corinthians 10:31', 'Therefore, whether you eat or drink, or whatever you do, do all things for the glory of God.'),
+)
 
 
 def setup_fonts():
@@ -383,9 +391,65 @@ def draw_footer(canvas, document):
     canvas.restoreState()
 
 
-def create_pdf(root, output, include_family=False, with_qr=True, image_root=None, lookup_output=None, with_photos=True):
+def draw_cover(canvas, document, cover_path=DEFAULT_COVER):
+    windows_fonts = Path(os.environ.get('WINDIR', 'C:/Windows')) / 'Fonts'
+    candidates = [
+        (windows_fonts / 'arial.ttf', windows_fonts / 'arialbd.ttf'),
+        (Path('/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf'), Path('/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf')),
+        (Path('/System/Library/Fonts/Supplemental/Arial.ttf'), Path('/System/Library/Fonts/Supplemental/Arial Bold.ttf')),
+    ]
+    for regular_path, bold_path in candidates:
+        if regular_path.is_file():
+            regular = TTFont('CoverUnicode', str(regular_path))
+            if 0x2014 in regular.face.charWidths:
+                pdfmetrics.registerFont(regular)
+                pdfmetrics.registerFont(TTFont('CoverUnicode-Bold', str(bold_path if bold_path.is_file() else regular_path)))
+                break
+    else:
+        raise RuntimeError('A Unicode font with an em dash is needed for the exact cover verses (Arial or DejaVu Sans).')
+    canvas.saveState()
+    canvas.drawImage(str(cover_path), 0, 0, width=letter[0], height=letter[1])
+    title_style = ParagraphStyle('CoverTitleArt', fontName='Cookbook-Bold', fontSize=32, leading=39,
+                                 alignment=TA_CENTER, textColor=colors.HexColor('#3c4437'))
+    dedication_style = ParagraphStyle('CoverDedicationArt', fontName='Cookbook', fontSize=13, leading=19,
+                                      alignment=TA_CENTER, textColor=colors.HexColor('#455341'))
+    reference_style = ParagraphStyle('CoverVerseReference', fontName='CoverUnicode-Bold', fontSize=10, leading=13,
+                                     alignment=TA_CENTER, textColor=colors.HexColor('#855038'))
+    verse_style = ParagraphStyle('CoverVerseText', fontName='CoverUnicode', fontSize=10, leading=13,
+                                 alignment=TA_CENTER, textColor=colors.HexColor('#374035'))
+    width = 3.8 * inch
+    left = (letter[0] - width) / 2
+
+    def draw_centered(text, style, top):
+        paragraph = Paragraph(escape(text), style)
+        _, height = paragraph.wrap(width, letter[1])
+        paragraph.drawOn(canvas, left, top - height)
+
+    draw_centered('Cookbook', title_style, 8.9 * inch)
+    for text, top in [('To Jacqueline', 7.9), ('From Darrell', 7.5), ('December 2026', 7.1)]:
+        draw_centered(text, dedication_style, top * inch)
+    paragraphs = []
+    for reference, verse in COVER_VERSES:
+        ref = Paragraph(escape(reference), reference_style)
+        text = Paragraph(escape(verse), verse_style)
+        ref_height = ref.wrap(width, letter[1])[1]
+        text_height = text.wrap(width, letter[1])[1]
+        paragraphs.append((ref, ref_height, text, text_height))
+    top = 1.3 * inch + sum(ref_height + 3 + text_height + 11 for _, ref_height, _, text_height in paragraphs)
+    for ref, ref_height, text, text_height in paragraphs:
+        top -= ref_height
+        ref.drawOn(canvas, left, top)
+        top -= 3 + text_height
+        text.drawOn(canvas, left, top)
+        top -= 11
+    canvas.restoreState()
+
+
+def create_pdf(root, output, include_family=False, with_qr=True, image_root=None, lookup_output=None, with_photos=True, cover_path=DEFAULT_COVER):
     if include_family and not (root / 'family_recipes.txt').is_file():
         raise FileNotFoundError('Family recipes were requested but family_recipes.txt is missing')
+    if not cover_path.is_file():
+        raise FileNotFoundError('Cookbook cover image is missing: ' + str(cover_path))
     progress('Preparing current cookbook data...')
     setup_fonts()
     styles = make_styles()
@@ -405,7 +469,7 @@ def create_pdf(root, output, include_family=False, with_qr=True, image_root=None
     document = CookbookDocument(str(temp_pdf), pagesize=letter, leftMargin=.55 * inch, rightMargin=.55 * inch, topMargin=.5 * inch, bottomMargin=.5 * inch, title='Cookbook', progress_label='Cookbook PDF')
     toc = TableOfContents()
     toc.levelStyles = [styles['toc0'], styles['toc1']]
-    story = [Spacer(1, 2 * inch), Paragraph('Cookbook', styles['cover']), Paragraph('To Jacqueline<br/><br/>From Darrell<br/><br/>December 2026', styles['subtitle']), PageBreak(), Paragraph('Contents', styles['section']), toc]
+    story = [Spacer(1, 1), PageBreak(), Paragraph('Contents', styles['section']), toc]
     recipe_total = sum(len(section['recipes']) for section in data['sections'] if section['name'] != 'Family Recipes')
     prepared = 0
     progress(f'Preparing {recipe_total} recipes and their pictures...')
@@ -436,7 +500,7 @@ def create_pdf(root, output, include_family=False, with_qr=True, image_root=None
             if prepared % 25 == 0 or prepared == recipe_total:
                 progress(f'Prepared {prepared}/{recipe_total} cookbook recipes.')
     progress('Laying out the cookbook PDF; page numbers may require multiple passes...')
-    document.multiBuild(story, onFirstPage=draw_footer, onLaterPages=draw_footer)
+    document.multiBuild(story, onFirstPage=partial(draw_cover, cover_path=cover_path), onLaterPages=draw_footer)
     progress(f'Cookbook layout complete: {document.page} pages.')
     missing_pages = [r['recipe_id'] for r in pictures if r['recipe_id'] not in document.recipe_pages]
     if missing_pages:
@@ -472,8 +536,9 @@ def main():
     parser.add_argument('--no-photos', action='store_true', help='Omit photos from recipe pages')
     parser.add_argument('--images', type=Path, help='Candidate image directory (default: <data directory>/candidate_images)')
     parser.add_argument('--lookup-file', type=Path, help='Output path for the separate picture lookup PDF')
+    parser.add_argument('--cover', type=Path, default=DEFAULT_COVER, help='Cover background image')
     args = parser.parse_args()
-    create_pdf(args.out, args.file or args.out / 'cookbook.pdf', args.include_family, not args.no_qr, args.images, args.lookup_file, not args.no_photos)
+    create_pdf(args.out, args.file or args.out / 'cookbook.pdf', args.include_family, not args.no_qr, args.images, args.lookup_file, not args.no_photos, args.cover)
 
 
 if __name__ == '__main__':
