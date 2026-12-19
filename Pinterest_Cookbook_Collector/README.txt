@@ -1,0 +1,184 @@
+JSON WORKFLOW IN GIT BASH
+From the project directory, continue collecting the recovered candidate pins
+    python collect_recipes.py collect --links likely_board_pins.json
+The list estimates membership. It excludes suspected recommendations.
+Regenerate JSON from cached pages without downloading anything
+    python collect_recipes.py export
+To also create a spreadsheet copy, run
+    python collect_recipes.py export --csv
+
+Open cookbook_data/recipes.json to inspect the generated recipe array.
+Edit cookbook_data/my_review.json for personal notes, ratings and decisions.
+Keep recipe_id values unchanged. Existing CSV files are snapshots. Once
+the JSON review file exists, later edits to the CSV are ignored.
+The exporter uses structured recipe data without an API key.
+Successful AI summaries take precedence when available.
+download_status reports whether the page downloaded. extraction_status
+is complete when both ingredient and instruction lists contain text.
+This does not verify quantities, accuracy or that every step is present.
+Check needs_review.json for missing fields, errors and ambiguous pages.
+Check input_issues.json separately for rejected links from the last collection.
+Keep your own notes in my_review.json. The generated index and reports
+are replaced on export and include all pages cached in that output folder.
+
+QUICK START FOR THE THREE JACBONFERT BOARDS
+Open Git Bash in this directory and run
+    python collect_boards.py
+The collector uses its own Firefox profile in
+%LOCALAPPDATA%\PinterestCookbookCollector\Firefox. Keep this folder private.
+Sign in in Firefox if prompted. No terminal input is needed.
+Collection starts automatically when Pinterest shows your account controls.
+If already signed in but still waiting, open the Food board in that tab
+    https://www.pinterest.com/jacbonfert/food/
+Keep Firefox open until pin checks finish. Run one collector at a time.
+The --headless test still uses a separate signed-out session. To install
+Playwright on a fresh copy, run
+    python -m pip install --target .browser-packages playwright
+    PYTHONPATH=.browser-packages python -m playwright install firefox
+
+The script saves confirmed_board_links.json and downloads publisher pages into
+cookbook_data/pages. Check cookbook_data/recipes.json and input_issues.json.
+Some pins lack publisher links. Pinterest may limit results or change its
+layout. Compare counts with the boards and check for unrelated links.
+Each scan rebuilds the list from board feeds. Missing feed data can cause undercounts. For a preview without publisher downloads use
+    python collect_boards.py --links-only
+To collect from that file later use
+    python collect_recipes.py collect --links confirmed_board_links.json
+The following original instructions cover the alternative API and CSV modes.
+FAMILY COOKBOOK COLLECTOR
+=========================
+
+A two-stage Python workflow for the 634 pins across Food, Health Food
+and Desserts. Use Windows PowerShell or Command Prompt. Python 3.10 or
+newer required; no third-party Python packages needed.
+
+STEP 1: GET THE ORIGINAL RECIPE LINKS
+
+The collector needs original recipe website URLs, not Pinterest pin URLs.
+
+Option A: Have Jacqueline request a copy of her own Pinterest data:
+Pinterest > Settings > Privacy and data > Request your data > Start request.
+See https://help.pinterest.com/en/article/download-your-pinterest-data
+Pinterest's export format and whether it exposes every destination URL
+are not guaranteed. Open the export and convert the links to links.csv.
+If necessary, ask ChatGPT to inspect the saved-pins/boards portion of the
+export and create the CSV. Do not share unrelated private account data.
+
+Option B: With approved Pinterest developer API access, Jacqueline can
+authorize an OAuth token with boards:read and pins:read. Set the token
+locally (in PowerShell, $env:PINTEREST_ACCESS_TOKEN = "YOUR_TOKEN"), then:
+    python collect_recipes.py pinterest --boards "Food,Health Food,Desserts,Deserts"
+This calls the official board/pin endpoints and writes links.json.
+It does NOT use a Pinterest password or scrape Pinterest pages.
+Developer API access and permission are prerequisites; it is not a
+workaround for private boards or blocked access. Change board names to
+match the actual account. API and export are alternative routes.
+
+Option C: Create links.csv yourself using these four column headers:
+    board,source_url,pin_url,pin_title
+Example (illustrative only; replace example.com with an actual recipe):
+    Food,https://example.com/chicken,https://www.pinterest.com/pin/123/,Chicken
+    Desserts,https://example.com/cake,,Cake
+Only board and source_url are necessary; pin_url and pin_title are optional.
+Rows with missing or Pinterest-only links are written to input_issues.json.
+
+STEP 2: COLLECT WEBSITE DATA (NO AI/API CHARGE)
+
+For CSV input, use --links links.csv instead of --links links.json in each command.
+
+Extract this ZIP, open Git Bash in that folder, and run:
+    python collect_recipes.py collect --links links.json --limit 5
+Review cookbook_data/recipes.json and cookbook_data/input_issues.json.
+If the results look good, run:
+    python collect_recipes.py collect --links links.json
+
+The collector requests only the linked public recipe page, checks robots.txt,
+paces requests, follows public redirects, and extracts Recipe JSON-LD and
+readable page text, not an entire site. It does not bypass login walls,
+CAPTCHAs or blocks. It saves public source page data for local review.
+Duplicate URLs (excluding common tracking parameters) retain all board names.
+Some equivalent URLs with different paths may still be duplicates.
+Review error rows manually. To retry failed downloads:
+    python collect_recipes.py collect --links links.json --retry-failed
+
+STEP 3: SUMMARIZE WITH AI (OPTIONAL, BILLED BY OPENAI API)
+
+You do not need the API for Step 2. For this stage, obtain an OpenAI API key
+from your own API account and configure billing separately from ChatGPT Plus.
+In PowerShell:
+    $env:OPENAI_API_KEY = "YOUR_API_KEY"
+In Command Prompt:
+    set OPENAI_API_KEY=YOUR_API_KEY
+Never put your real key into a script, CSV, or shared cookbook file.
+
+Start with a small batch:
+    python collect_recipes.py summarize --limit 5
+Then inspect the results; if happy with the quality and cost:
+    python collect_recipes.py summarize
+
+The AI pass sends structured recipe fields, or a capped article text
+extract if there is no Recipe markup, plus the original publisher URL and
+page title to the OpenAI API. It does not send your Pinterest login/token,
+pin list, personal notes or review sheet. It asks for factual, complete
+ingredients, rewritten directions, an original summary, and review notes.
+No health or medical recommendations are generated. A non-recipe page
+may instead be classified as non_recipe or needs_review.
+
+The default model is gpt-6.1-terra; use --model YOUR_AVAILABLE_MODEL to
+change it. Charges depend on the model, page length, and number of requests.
+Check https://openai.com/api/pricing/ and your own usage before all 634.
+Restarting skips successful summaries. To retry failed AI calls:
+    python collect_recipes.py summarize --retry-failed
+If an API key/quota/permission error occurs, the AI run stops rather
+than continuing to send requests across the whole collection.
+
+STEP 4: REVIEW AND PREPARE PICTURES
+
+The cookbook_data folder contains:
+    pages/                 Cached publisher data, one JSON file per URL.
+    summaries/             AI cookbook data, one JSON file per URL.
+    recipes.json           Consolidated structured recipe database.
+    needs_review.json      Flagged recipes and errors.
+    input_issues.json       Bad, blank or non-publisher source links.
+    my_review.json          Your separate editable choices and ratings.
+    cookbook_draft.txt     Text draft of successfully summarized recipes.
+
+Open my_review.json in a text editor to select favorites, rate dishes and add notes.
+Save edits before running commands. Existing review fields are preserved on later runs.
+
+Photos: the tool records the publisher's recipe photo URLs. They are NOT
+automatically licensed for a cookbook. If you own the photo or have
+permission to download and include it, enter photo_permission = yes,
+a photo credit and photo_rights_note documenting the permission. Confirm
+photo_url points to the approved photo. Then run:
+    python collect_recipes.py images
+This downloads only those approved images, respects the publisher's robots
+rules, stores them in cookbook_data/photos, and updates my_review.json.
+You can also add your own photos and note their filenames in the
+own_photo_filename column. For sharing or publishing a cookbook, confirm
+image rights and use original wording, with source credits.
+
+To regenerate the output index and text draft:
+    python collect_recipes.py export
+
+IMPORTANT LIMITATIONS
+- No actual Pinterest export/token was provided, so no live account was
+  accessed. You must obtain the source links first.
+- Some sites block automated access or require JavaScript. Those pages
+  are marked for review; the script does not bypass access restrictions.
+- JSON-LD coverage varies. The excerpt fallback may miss recipe details.
+- AI may make transcription or interpretation errors. Verify quantities,
+  temperatures, cooking times, and all flagged review notes before using.
+- A working private research archive is not clearance to reproduce
+  copyrighted photographs or expressive recipe prose in a published book.
+- The cookbook draft is a research draft, not a finished print layout.
+  The user's selection and rating fields are in my_review.json; we can use
+  these during the later book-layout stage.
+
+References:
+Pinterest board API: https://developers.pinterest.com/docs/api/v5/boards-list/
+Pinterest board pins: https://developers.pinterest.com/docs/api/v5/boards-list_pins/
+Recipe structured data: https://schema.org/Recipe
+OpenAI Responses API: https://developers.openai.com/api/docs/guides/text
+
+

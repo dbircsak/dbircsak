@@ -1,0 +1,46 @@
+# Local Pinterest exports, recipe data, and personal review notes
+/cookbook_data/
+/*.csv
+/*.json
+!/*.example.json
+
+# Local settings and credentials
+.env
+.env.*
+!.env.example
+*.local.ini
+*.local.toml
+*.local.yaml
+*.local.yml
+credentials.json
+secrets.json
+*.pem
+*.key
+
+# Browser dependencies and local session data
+/.browser-packages/
+/firefox-profile/
+/playwright/.auth/
+storageState.json
+cookies.sqlite*
+logins.json
+key4.db
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Temporary files, logs, local editors, and OS metadata
+*.tmp
+*.log
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
