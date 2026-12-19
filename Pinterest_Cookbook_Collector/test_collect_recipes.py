@@ -39,6 +39,75 @@ class CollectorTests(unittest.TestCase):
             app.export(root)
             self.assertEqual(app.read_json(root/"my_review.json")[0]["title"], "My custom title")
 
+    def test_retry_skips_missing_and_dns_without_consuming_limit(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            args = argparse.Namespace(out=root, links=root/"links.json", workers=1,
+                                      delay=1, limit=1, retry_failed=True)
+            app.save_links(args.links, [{"source_url":f"https://example.org/{code}"}
+                                        for code in (404, 410, "dns", "wrapped", 500, 200)])
+            entries, _ = app.read_links(args.links)
+            for entry, code in zip(entries, (404, 410, "dns", "wrapped", 500, 200)):
+                data = dict(entry, status="collected" if code == 200 else "fetch_error",
+                            error="" if code == 200 else f"Publisher returned HTTP {code}")
+                if code == "dns":
+                    data["error"] = "[Errno 11001] getaddrinfo failed"
+                elif code == "wrapped":
+                    data["error"] = "<urlopen error [Errno 11001] getaddrinfo failed>"
+                app.save_json(root/"pages"/(entry["recipe_id"]+".json"), data)
+            with patch.object(app, "download_page", return_value=("fetch_error", "test")) as download:
+                app.collect(args)
+                self.assertEqual(download.call_count, 1)
+                self.assertEqual(download.call_args.args[1], entries[4])
+                self.assertEqual(len(app.read_json(root/"recipes.json")), 6)
+                download.reset_mock()
+                args.retry_failed, args.retry_all_failed, args.limit = False, True, 0
+                app.collect(args)
+                self.assertEqual([call.args[1] for call in download.call_args_list], entries[:5])
+
+    def test_import_saved_page(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            args = argparse.Namespace(out=root, folder=root)
+            url = "http://www.foodnetwork.com/recipes/chef/cake-recipe.html"
+            target = root/"pages"/"a.json"
+            app.save_json(target, dict(recipe_id="a", source_url=url, boards=["Food"],
+                                       pins=[], status="fetch_error", error="403"))
+            file = root/"saved.htm"
+            text = """<link rel="canonical" href="https://www.foodnetwork.com/recipes/chef/cake-recipe-1234567">
+            <script type="application/ld+json">// <![CDATA[
+            {"@type":"Recipe","name":"Cake","recipeIngredient":["Flour"],"recipeInstructions":["Bake"]}// ]]>
+            </script><p>Private page content</p>"""
+            file.write_text(text.replace("/chef/", "/unrelated/"))
+            app.import_saved(args)
+            self.assertEqual(app.read_json(target)["status"], "fetch_error")
+            file.write_text(text)
+            app.import_saved(args)
+            saved = app.read_json(target)
+            self.assertEqual(saved["page_text"], "")
+            self.assertEqual(saved["source_url"], url)
+            self.assertEqual(app.read_json(root/"recipes.json")[0]["status"], "extracted")
+            app.import_saved(args)
+            self.assertEqual(saved, app.read_json(target))
+
+    def test_ignored_recipe_skips_retry_all_and_reports(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            args = argparse.Namespace(out=root, links=root/"links.json", workers=1,
+                                      delay=1, limit=0, retry_failed=False, retry_all_failed=True)
+            url = "https://example.org/pie"
+            app.save_json(root/"ignored_recipes.json", [{"source_url":url}])
+            app.save_links(args.links, [{"source_url":"http://example.org/pie"},
+                                        {"source_url":url + "?smid=pin-share"}])
+            for entry in app.read_links(args.links)[0]:
+                app.save_json(root/"pages"/(entry["recipe_id"]+".json"), dict(entry, status="fetch_error"))
+            with patch.object(app, "download_page") as fetch:
+                app.collect(args)
+                fetch.assert_not_called()
+            self.assertEqual(app.read_json(root/"recipes.json"), [])
+            self.assertEqual(app.read_json(root/"needs_review.json"), [])
+            self.assertNotIn(app.exclusion_key(url + "?id=2"), app.excluded_urls(root))
+
     def test_parallel_limit_resume_and_dedup(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
@@ -66,6 +135,62 @@ class CollectorTests(unittest.TestCase):
                 args.retry_failed = True
                 app.collect(args)
                 self.assertEqual(mock.call_count, 2)
+
+    def test_windows_issuer_retry(self):
+        error = app.ssl.SSLCertVerificationError("missing issuer")
+        error.verify_code = 20
+        failure = app.urllib.error.URLError(error)
+        url = "https://example.com/robots.txt"
+        with patch.object(app, "windows_opener", return_value="native"), patch.object(
+                app, "request", side_effect=[failure, (200, {}, b"ok")]) as req:
+            self.assertEqual(app.publisher_request(url, headers={}, maximum=42)[2], b"ok")
+            req.assert_called_with(url, headers={}, maximum=42, opener="native")
+        with patch.object(app, "windows_opener", return_value=None), patch.object(app, "request", side_effect=failure):
+            with self.assertRaises(app.urllib.error.URLError):
+                app.publisher_request(url, headers={}, maximum=42)
+
+    def test_certificate_errors_stay_blocked(self):
+        for code in (62, 10, 18):
+            error = app.ssl.SSLCertVerificationError("invalid certificate")
+            error.verify_code = code
+            with patch.object(app, "windows_opener") as native, patch.object(app, "request", side_effect=error):
+                with self.assertRaises(app.ssl.SSLCertVerificationError):
+                    app.publisher_request("https://example.com/", headers={}, maximum=42)
+                native.assert_not_called()
+
+    def test_redirected_policy_applies_to_original_host(self):
+        fetcher = app.SiteFetcher(1)
+        replies = [(301, {"Location":"https://other.example/robots.txt"}, b""),
+                   (307, {"Location":"/policy"}, b""),
+                   (200, {}, b"User-agent: *\nDisallow: /secret\nCrawl-delay: 4")]
+        with patch.object(app, "public_url"), patch.object(fetcher, "paced"), patch.object(app, "request", side_effect=replies) as req:
+            with self.assertRaisesRegex(ValueError, "disallows"):
+                fetcher.fetch("http://a.example/secret")
+            self.assertEqual(fetcher.allowed("http://a.example/open"), 4)
+            self.assertEqual(req.call_count, 3)
+            self.assertEqual(req.call_args.args[0], "https://other.example/policy")
+            self.assertNotIn("https://other.example", fetcher.robots)
+
+    def test_policy_redirect_failures(self):
+        for response, message in [
+            ((302, {}, b""), "missing Location"),
+            ((308, {"Location":"/robots.txt"}, b""), "loop"),
+            ((303, {"Location":"https://127.0.0.1/robots.txt"}, b""), "Private"),
+            ((403, {}, b""), "403"),
+            ((200, {}, b"<html>Login</html>"), "markup"),
+        ]:
+            fetcher = app.SiteFetcher(1)
+            with self.subTest(message), patch.object(app, "request", return_value=response) as req:
+                with self.assertRaisesRegex(ValueError, message):
+                    fetcher.fetch("https://8.8.8.8/recipe")
+                req.assert_called_once()
+
+    def test_policy_redirect_limit(self):
+        replies = [(302, {"Location":f"/hop{i}"}, b"") for i in range(6)]
+        fetcher = app.SiteFetcher(1)
+        with patch.object(app, "public_url"), patch.object(fetcher, "paced"), patch.object(app, "request", side_effect=replies):
+            with self.assertRaisesRegex(ValueError, "Too many"):
+                fetcher.fetch("https://a.example/recipe")
 
     def test_redirects_share_host_lock_and_robots(self):
         fetcher = app.SiteFetcher(1)
@@ -131,6 +256,23 @@ class CollectorTests(unittest.TestCase):
         self.assertIn("Ingredients: rice, water.", p["page_text"])
         self.assertNotIn("Skip this", p["page_text"])
         self.assertFalse(p["recipe_data"])
+
+    def test_social_tracking_preserves_recipe_identifiers(self):
+        base = "https://example.org/recipe"
+        tracking = ("client_service_id=31198&Service_User_ID=1.78e+16"
+                    "&client_service_name=mag&supported_service_name=instagram_publishing")
+        self.assertEqual(app.clean_url(base + "?" + tracking), base)
+        query = "?id=123&flavor=lemon&flavor=lime&print="
+        self.assertEqual(app.clean_url(base + query + "&" + tracking), base + query)
+        with tempfile.TemporaryDirectory() as tmp:
+            links = Path(tmp)/"links.json"
+            app.save_links(links, [{"board":"Food", "source_url":base + "?" + tracking},
+                                   {"board":"Desserts", "source_url":base},
+                                   {"board":"Food", "source_url":base + "?id=3"}])
+            entries, rejected = app.read_links(links)
+            self.assertFalse(rejected)
+            self.assertEqual(len(entries), 2)
+            self.assertEqual(entries[0]["boards"], ["Food", "Desserts"])
 
     def test_dedup_and_rejected_links(self):
         with tempfile.TemporaryDirectory() as t:

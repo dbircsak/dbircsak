@@ -1,15 +1,47 @@
+IGNORING RECIPES
+cookbook_data/ignored_recipes.json is a list of objects with source_url and
+an optional reason. Collection (including both retry modes), manual imports,
+summaries and generated recipe reports skip matching source URLs. Matching
+ignores HTTP versus HTTPS, trailing slashes and sharing parameter smid.
+Original pins, cached pages and personal review entries remain available.
+Remove an exclusion and rerun export to restore a cached entry.
+
+IMPORT SAVED RECIPES
+Save a failed recipe in Firefox as UTF-8 HTML (.htm or .html) directly
+inside manual_imports. Run this from the project directory in Git Bash
+    python collect_recipes.py import-html
+This offline command matches the canonical URL to a single failed entry
+and requires one structured recipe with ingredients and instructions.
+Existing successful downloads and the original browser saves are preserved.
+
+WINDOWS CERTIFICATE SUPPORT
+For missing issuer errors, install the optional Windows certificate helper
+    python -m pip install --user truststore
+Publisher and robots.txt requests retry once with Windows validation when
+Python cannot find the issuer. Both checks require a valid certificate and
+matching hostname. No API requests or global Python settings are changed.
+
 JSON WORKFLOW IN GIT BASH
 From the project directory, continue collecting the recovered candidate pins
     python collect_recipes.py collect --links likely_board_pins.json --workers 5
 Five downloads can run at once by default. Use --workers 1 for sequential
 downloads. The same setting applies to the publisher phase of collect_boards.py.
 Requests to each hostname are serialized, including redirects and robots.txt.
+Robots.txt redirects are followed for up to five hops. Redirected rules
+apply to the original site. Loops and inaccessible policies stop the download.
 Temporary connection errors and HTTP 502/503/504 can be retried twice.
 Responses with Retry-After are left for a later manual retry.
 Each finished page is saved immediately. Ctrl+C cancels queued jobs and waits
 for active downloads. Rerun to resume or use export to refresh partial reports.
-Use --retry-failed to include cached download errors. Run one collector per
-output folder at a time.
+Run one collector per output folder at a time. To retry failed downloads
+while skipping publisher HTTP 404/410 and getaddrinfo failed errors, run
+    python collect_recipes.py collect --links likely_board_pins.json --retry-failed
+Skipped pages remain in needs_review.json. To check them again with all
+other failed downloads, replace --retry-failed with --retry-all-failed.
+Both options also collect new URLs and skip successful downloads.
+Before deduplication and download the collector removes known tracking
+parameters including client_service_id, service_user_id, client_service_name
+and supported_service_name. Other query fields such as recipe IDs are retained.
 The list estimates membership. It excludes suspected recommendations.
 Regenerate JSON from cached pages without downloading anything
     python collect_recipes.py export

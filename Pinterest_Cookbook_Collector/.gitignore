@@ -1,5 +1,6 @@
 # Local Pinterest exports, recipe data, and personal review notes
 /cookbook_data/
+/manual_imports/
 /*.csv
 /*.json
 !/*.example.json

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Collect public recipe source pages, then organize them with the OpenAI API.
-Python 3.10+; standard library only. See README.txt.
+Python 3.10+; optional Windows truststore support. See README.txt.
 """
 import argparse
 import csv
@@ -11,6 +11,7 @@ import json
 import os
 import re
 import socket
+import ssl
 import time
 import urllib.error
 import urllib.parse
@@ -25,7 +26,8 @@ from pathlib import Path
 
 AGENT = "FamilyCookbookCollector/1.0"
 LINK_FIELDS = ["board", "source_url", "pin_url", "pin_title"]
-TRACKERS = {"fbclid", "gclid", "igshid", "mc_cid", "mc_eid", "epik"}
+TRACKERS = {"fbclid", "gclid", "igshid", "mc_cid", "mc_eid", "epik",
+            "client_service_id", "service_user_id", "client_service_name", "supported_service_name"}
 MAX_PAGE = 6_000_000
 MAX_IMAGE = 12_000_000
 
@@ -98,10 +100,10 @@ class NoRedirect(urllib.request.HTTPRedirectHandler):
 
 OPENER = urllib.request.build_opener(NoRedirect())
 
-def request(url, *, headers=None, body=None, maximum=MAX_PAGE):
+def request(url, *, headers=None, body=None, maximum=MAX_PAGE, opener=OPENER):
     req = urllib.request.Request(url, data=body, headers=headers or {}, method="POST" if body else "GET")
     try:
-        response = OPENER.open(req, timeout=25)
+        response = opener.open(req, timeout=25)
     except urllib.error.HTTPError as e:
         response = e
     with response as r:
@@ -111,12 +113,40 @@ def request(url, *, headers=None, body=None, maximum=MAX_PAGE):
             raise ValueError("Response exceeded size limit")
         return r.code, r.headers, data
 
+def windows_opener():
+    if os.name != "nt":
+        return None
+    try:
+        import truststore
+    except ImportError:
+        return None
+    context = truststore.SSLContext(ssl.PROTOCOL_TLS_CLIENT)
+    return urllib.request.build_opener(NoRedirect(), urllib.request.HTTPSHandler(context=context))
+
+
+def publisher_request(url, *, headers, maximum):
+    """Retry only missing-issuer failures using Windows chain and hostname validation."""
+    try:
+        return request(url, headers=headers, maximum=maximum)
+    except (urllib.error.URLError, ssl.SSLCertVerificationError) as exc:
+        reason = getattr(exc, "reason", exc) if isinstance(exc, urllib.error.URLError) else exc
+        if (not isinstance(reason, ssl.SSLCertVerificationError)
+                or getattr(reason, "verify_code", None) not in (2, 20)
+                or urllib.parse.urlsplit(url).scheme != "https"):
+            raise
+        opener = windows_opener()
+        if opener is None:
+            raise
+        return request(url, headers=headers, maximum=maximum, opener=opener)
+
+
 class SiteFetcher:
     def __init__(self, delay):
         self.delay = max(1.0, delay)
         self.last = {}
         self.robots = {}
         self.host_locks = {}
+        self.policy_locks = {}
         self.lock_guard = Lock()
 
     def paced(self, url, delay=None):
@@ -126,22 +156,49 @@ class SiteFetcher:
             time.sleep(wait)
         self.last[host] = time.monotonic()
 
+    def lock_for(self, locks, key):
+        with self.lock_guard:
+            return locks.setdefault(key, Lock())
+
+    def read_policy(self, origin):
+        target = origin + "/robots.txt"
+        seen = set()
+        for hop in range(6):
+            public_url(target)
+            if target in seen:
+                raise ValueError("robots.txt redirect loop; not fetching")
+            seen.add(target)
+            host = urllib.parse.urlsplit(target).hostname
+            with self.lock_for(self.host_locks, host):
+                self.paced(target)
+                status, headers, data = publisher_request(target, headers={"User-Agent": AGENT}, maximum=500_000)
+            if status in (301, 302, 303, 307, 308):
+                location = (headers.get("Location") or "").strip()
+                if not location:
+                    raise ValueError("robots.txt redirect missing Location; not fetching")
+                target = urllib.parse.urldefrag(urllib.parse.urljoin(target, location)).url
+                continue
+            if status in (404, 410):
+                return None
+            if status != 200:
+                raise ValueError(f"robots.txt inaccessible (HTTP {status}); not fetching")
+            text = data.decode("utf-8-sig", "replace")
+            if "text/html" in headers.get("Content-Type", "").lower() or text.lstrip().startswith("<"):
+                raise ValueError("robots.txt returned markup instead of rules; not fetching")
+            parser = urllib.robotparser.RobotFileParser(origin + "/robots.txt")
+            parser.parse(text.splitlines())
+            return parser
+        raise ValueError("Too many robots.txt redirects; not fetching")
+
     def allowed(self, url):
         u = urllib.parse.urlsplit(url)
         origin = f"{u.scheme}://{u.netloc}"
-        if origin not in self.robots:
-            robot_url = origin + "/robots.txt"
-            self.paced(robot_url)
-            status, hdr, data = request(robot_url, headers={"User-Agent": AGENT}, maximum=500_000)
-            if status in (404, 410):
-                self.robots[origin] = None
-            elif status == 200:
-                parser = urllib.robotparser.RobotFileParser(robot_url)
-                parser.parse(data.decode("utf-8", "replace").splitlines())
-                self.robots[origin] = parser
-            else:
-                raise ValueError(f"robots.txt inaccessible (HTTP {status}); not fetching")
-        rp = self.robots[origin]
+        # A policy belongs to its original site, even when served elsewhere.
+        # Never hold a host lock while looking up a policy on another host.
+        with self.lock_for(self.policy_locks, origin):
+            if origin not in self.robots:
+                self.robots[origin] = self.read_policy(origin)
+            rp = self.robots[origin]
         if rp is not None and not rp.can_fetch(AGENT, url):
             raise ValueError("Publisher robots.txt disallows access")
         return rp.crawl_delay(AGENT) or rp.crawl_delay("*") if rp else 0
@@ -151,14 +208,12 @@ class SiteFetcher:
             public_url(url)
             # Lock one hop only. Redirects may lead to another worker's host.
             host = urllib.parse.urlsplit(url).hostname
-            with self.lock_guard:
-                lock = self.host_locks.setdefault(host, Lock())
-            with lock:
-                delay = self.allowed(url)
+            delay = self.allowed(url)
+            with self.lock_for(self.host_locks, host):
                 for attempt in range(3):
                     self.paced(url, max(delay or 0, 2 ** attempt if attempt else 0))
                     try:
-                        status, hdr, data = request(url, headers={"User-Agent": AGENT, "Accept": "*/*"}, maximum=maximum)
+                        status, hdr, data = publisher_request(url, headers={"User-Agent": AGENT, "Accept": "*/*"}, maximum=maximum)
                     except (TimeoutError, ConnectionError, urllib.error.URLError) as exc:
                         if attempt == 2 or not isinstance(getattr(exc, "reason", exc), (TimeoutError, ConnectionError)):
                             raise
@@ -277,7 +332,10 @@ def parse_page(page, url):
             "nutrition","image","url"]
     for raw in p.ld:
         try:
-            tree = json.loads(raw.strip().lstrip("\ufeff"))
+            raw = raw.strip().lstrip("\ufeff").strip()
+            if raw.startswith("// <![CDATA[") and raw.endswith("// ]]>"):
+                raw = raw.removeprefix("// <![CDATA[").removesuffix("// ]]>").strip()
+            tree = json.loads(raw)
         except (ValueError, TypeError):
             continue
         for obj in objects(tree):
@@ -431,26 +489,53 @@ def interleave_sites(jobs):
             active.append(group)
 
 
+def exclusion_key(url):
+    u = urllib.parse.urlsplit(clean_url(url))
+    query = [(k, v) for k, v in urllib.parse.parse_qsl(u.query, keep_blank_values=True)
+             if k.lower() != "smid"]
+    return u.hostname, u.path.rstrip("/"), tuple(query)
+
+
+def excluded_urls(root):
+    path = root / "ignored_recipes.json"
+    if not path.exists():
+        return set()
+    return {exclusion_key(row["source_url"]) for row in read_rows(path)}
+
+
 def collect(args):
     root = Path(args.out)
     root.mkdir(parents=True, exist_ok=True)
     entries, rejects = read_links(args.links)
+    ignored = excluded_urls(root)
+    if ignored:
+        entries = [e for e in entries if exclusion_key(e["source_url"]) not in ignored]
     save_json(root / "input_issues.json", rejects)
     fetcher = SiteFetcher(args.delay)
     jobs = []
+    skipped_failures = 0
+    retry_all = getattr(args, "retry_all_failed", False)
     for entry in entries:
         path = root / "pages" / (entry["recipe_id"] + ".json")
         if path.exists():
             saved = read_json(path)
-            saved.update(entry)
-            save_json(path, saved)
-            if saved.get("status") == "collected" or not args.retry_failed:
+            if any(saved.get(k) != v for k, v in entry.items()):
+                saved.update(entry)
+                save_json(path, saved)
+            if saved.get("status") == "collected" or not (args.retry_failed or retry_all):
+                continue
+            error = saved.get("error") or ""
+            if not retry_all and (error in ("Publisher returned HTTP 404", "Publisher returned HTTP 410")
+                                  or "getaddrinfo failed" in error.casefold()):
+                skipped_failures += 1
                 continue
         if not args.limit or len(jobs) < args.limit:
             jobs.append((entry, path))
 
     count = 0
     workers = min(args.workers, len(jobs)) or 1
+    if skipped_failures:
+        print(f"Skipped {skipped_failures} failures (HTTP 404/410 or getaddrinfo failed). Use --retry-all-failed to include them.")
     print(f"{len(jobs)} pending, {len(entries)-len(jobs)} cached or outside limit, {workers} worker(s)", flush=True)
     pool = ThreadPoolExecutor(max_workers=workers)
     try:
@@ -526,8 +611,11 @@ def summarize(args):
         raise SystemExit("Set OPENAI_API_KEY first. API usage is billed separately.")
     root = Path(args.out)
     count = 0
+    ignored = excluded_urls(root)
     for file in sorted((root / "pages").glob("*.json")):
         page = read_json(file)
+        if ignored and exclusion_key(page["source_url"]) in ignored:
+            continue
         if page.get("status") != "collected":
             continue
         out = root / "summaries" / file.name
@@ -691,8 +779,11 @@ def spreadsheet_row(r):
 def export(root, csv_copy=False):
     root.mkdir(parents=True, exist_ok=True)
     records = []
+    ignored = excluded_urls(root)
     for file in sorted((root/"pages").glob("*.json")):
         p = read_json(file)
+        if ignored and exclusion_key(p["source_url"]) in ignored:
+            continue
         sfile = root/"summaries"/file.name
         s = read_json(sfile) if sfile.exists() else {}
         r = {"recipe_id": p["recipe_id"], "boards": p["boards"], "source_url": p["source_url"],
@@ -747,6 +838,64 @@ def export(root, csv_copy=False):
     atomic(root/"cookbook_draft.txt", "\n".join(lines) + "\n")
     print(f"Index: {len(records)} unique URL records; status counts: {dict(Counter(r['status'] for r in records))}")
 
+def manual_key(url):
+    u = urllib.parse.urlsplit(clean_url(url))
+    path = u.path.rstrip("/")
+    if u.hostname in ("www.foodnetwork.com", "foodnetwork.com") and path.startswith("/recipes/"):
+        # Old Food Network links end in .html; newer ones append a recipe ID.
+        path = re.sub(r"-[0-9]{6,}$", "", path.removesuffix(".html"))
+    return u.hostname, path, u.query
+
+
+def import_saved(args):
+    root = Path(args.out)
+    folder = Path(args.folder)
+    if not folder.is_dir():
+        raise SystemExit(f"Missing manual import folder: {folder}")
+    index = {}
+    ignored = excluded_urls(root)
+    for file in (root/"pages").glob("*.json"):
+        record = read_json(file)
+        if ignored and exclusion_key(record["source_url"]) in ignored:
+            continue
+        index.setdefault(manual_key(record["source_url"]), []).append(file)
+    count = 0
+    for file in sorted(folder.iterdir()):
+        if not file.is_file() or file.suffix.lower() not in (".htm", ".html"):
+            continue
+        try:
+            html_text = file.read_text(encoding="utf-8-sig")
+            parsed = parse_page(html_text, "")
+            canonical = clean_url(parsed["canonical_hint"])
+            matches = index.get(manual_key(canonical), [])
+            if len(matches) != 1:
+                raise ValueError("No unique cached URL matches the canonical URL")
+            target = matches[0]
+            old = read_json(target)
+            if old.get("status") != "fetch_error":
+                print("Already collected:", canonical)
+                continue
+            if len(parsed["recipe_data"]) != 1:
+                raise ValueError("Expected one structured recipe")
+            fields = publisher_fields(parsed["recipe_data"][0])
+            if not fields["ingredients"] or not fields["directions"]:
+                raise ValueError("Missing ingredients or directions")
+            # Keep only recipe metadata from a signed-in browser save.
+            parsed.update(page_text="", text_truncated=False, page_title=fields["title"] or parsed["page_title"],
+                          publisher=parsed["publisher"] or urllib.parse.urlsplit(canonical).hostname)
+            parsed["photo_urls"] = [u for u in parsed["photo_urls"] if u.startswith(("http://", "https://"))]
+            entry = {k: old[k] for k in ("recipe_id", "source_url", "boards", "pins")}
+            save_json(target, dict(entry, **parsed, final_url=canonical, collected_at=now(),
+                                   status="collected", manual_import=True))
+            count += 1
+            print("Imported:", canonical)
+        except (ValueError, OSError) as exc:
+            print("Skipped", ascii(file.name), str(exc))
+    if count:
+        export(root)
+    print(f"Imported {count} saved recipe(s).")
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     sub = parser.add_subparsers(dest="command", required=True)
@@ -754,12 +903,18 @@ def main():
     p.add_argument("--boards", default="Food,Health Food,Desserts,Deserts")
     p.add_argument("--links", default="links.json")
     p.set_defaults(func=pinterest_import)
+    p = sub.add_parser("import-html", help="Recover failed recipes from local browser saves.")
+    p.add_argument("--folder", default="manual_imports")
+    p.add_argument("--out", default="cookbook_data")
+    p.set_defaults(func=import_saved)
     p = sub.add_parser("collect", help="Collect approved public publisher links from JSON or CSV.")
     p.add_argument("--links", default="links.json" if Path("links.json").exists() else "links.csv")
     p.add_argument("--out", default="cookbook_data")
     p.add_argument("--delay", type=float, default=2.0)
     p.add_argument("--limit", type=int, default=0, help="Number of new URLs to fetch; 0 = all.")
-    p.add_argument("--retry-failed", action="store_true")
+    retry = p.add_mutually_exclusive_group()
+    retry.add_argument("--retry-failed", action="store_true", help="Retry failed downloads except publisher HTTP 404/410 and getaddrinfo failed.")
+    retry.add_argument("--retry-all-failed", action="store_true", help="Retry all failed downloads including HTTP 404/410 and getaddrinfo failed.")
     add_workers(p)
     p.set_defaults(func=collect)
     p = sub.add_parser("summarize", help="Send cached recipe source data to the OpenAI API (paid).")
