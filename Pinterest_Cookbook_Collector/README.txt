@@ -18,6 +18,14 @@ After a fresh clone, rebuild the generated data offline:
     python collect_recipes.py standardize
     python collect_recipes.py prepare-ai
     python render_recipes.py
+For a plain text version instead, run
+    python render_recipes.py --format text
+This writes cookbook_data/cookbook_recipes.txt. Text includes source URLs but
+cannot embed QR images; the family text remains unchanged.
+For structured JSON grouped by section, run
+    python render_recipes.py --format json
+This writes cookbook_data/cookbook_recipes.json. Family recipe text is kept
+unchanged; source URLs are included for the other recipes.
     python render_recipes.py --needs-review
     python compare_recipes.py --all
 
@@ -67,10 +75,15 @@ Each recipe with a valid web address includes a QR code linking to its source.
 SVG images are saved in cookbook_data/recipe_qr_codes; keep that directory
 alongside the Markdown file when moving or sharing the generated cookbook.
 Use python render_recipes.py --no-qr to omit QR codes and skip Segno.
-When cookbook_data/family_recipes.txt exists, its text is included verbatim
-at the front of the full cookbook. It is not processed by AI, normalized to
-ASCII, or included in the review-only output. Edit that file directly only
-when you intend to change the family text.
+When cookbook_data/family_recipes.txt exists, its wording is included at the
+front of the full cookbook. Markdown adds recipe and ingredient headings; the
+text version includes the source text verbatim. It is not processed by AI,
+normalized to ASCII, or included in the review-only output. Edit that file
+directly only when you intend to change the family text.
+Other recipes are grouped by meal type and sorted alphabetically within each
+section. cookbook_data/recipe_sections.json maps recipe IDs to section names;
+edit it to move a recipe. New unassigned recipes appear under Other until
+assigned. The full cookbook contains a section table of contents.
 
 STANDARDIZE THE COOKBOOK OFFLINE
     python collect_recipes.py standardize

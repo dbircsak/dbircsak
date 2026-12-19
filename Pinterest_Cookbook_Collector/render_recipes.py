@@ -8,6 +8,12 @@ import unicodedata
 from pathlib import Path
 from urllib.parse import quote, urlsplit
 
+SECTION_ORDER = (
+    "Breakfast and Brunch", "Appetizers and Snacks", "Soups and Stews",
+    "Salads", "Main Dishes", "Sides", "Breads", "Desserts and Sweets",
+    "Sauces and Drinks", "Other",
+)
+
 
 def read(path):
     return json.loads(path.read_text(encoding="utf-8-sig"))
@@ -54,7 +60,40 @@ def qr_image(root, output, url):
     return quote(Path(os.path.relpath(target, output.parent)).as_posix(), safe="/.-_")
 
 
-def render(root, output, review_only=False, include_qr=True):
+def markdown_as_text(text):
+    text = re.sub(r"(?m)^#{1,6} +", "", text)
+    text = re.sub(r"\*\*(.*?)\*\*", r"\1", text)
+    text = re.sub(r"(?m)^- \[([^\]]+)\]\(#[^)]+\)$", r"- \1", text)
+    text = re.sub(r"(?m)^Adapted from \[(.*?)\]\((.*)\)\.$", r"Adapted from \1: \2", text)
+    return text
+
+
+def format_family_markdown(family):
+    """Add Markdown structure without changing the supplied recipe wording."""
+    headings = {'Ingredients:', 'Directions:', 'Dressing:', 'Raisin filling:',
+                'Crumb mixture:', 'Glaze:'}
+    formatted = []
+    for line in family.splitlines(keepends=True):
+        content = line.rstrip('\r\n')
+        if content == 'FAMILY RECIPE COLLECTION':
+            line = '# ' + line
+        elif re.fullmatch(r'=+', content):
+            continue
+        elif content == 'CONTENTS':
+            line = '## ' + line
+        elif re.fullmatch(r'\d+\. [A-Z][A-Z -]*', content):
+            line = '## ' + line
+        elif content in headings:
+            line = '### ' + line
+        formatted.append(line)
+    return ''.join(formatted)
+
+
+def render(root, output, review_only=False, include_qr=True, output_format="markdown"):
+    if output_format not in ("markdown", "text", "json"):
+        raise ValueError("Unknown output format: " + output_format)
+    # Plain text can show source URLs but cannot embed QR images.
+    include_qr = include_qr and output_format == "markdown"
     recipes = read(root / "standardized_recipes.json")
     drafts = read(root / "recipe_drafts.json")
     index = {r["recipe_id"]: r for r in recipes}
@@ -64,6 +103,15 @@ def render(root, output, review_only=False, include_qr=True):
     if missing:
         raise ValueError("Missing standardized recipes: " + ", ".join(missing))
     sections = ["# Recipes needing review" if review_only else "# Cookbook recipes"]
+    grouped = {name: [] for name in SECTION_ORDER}
+    grouped_json = {name: [] for name in SECTION_ORDER}
+    assignments_path = root / "recipe_sections.json"
+    assignments = read(assignments_path) if assignments_path.exists() else {}
+    if not isinstance(assignments, dict):
+        raise ValueError("Recipe section assignments must be a JSON object")
+    invalid = sorted({v for v in assignments.values() if v not in SECTION_ORDER})
+    if invalid:
+        raise ValueError("Unknown recipe sections: " + ", ".join(invalid))
     flagged = 0
     for d in drafts:
         notes = review_notes(d)
@@ -82,15 +130,18 @@ def render(root, output, review_only=False, include_qr=True):
         for original in list(corrections) + omitted:
             if r["ingredients"].count(original) != 1:
                 raise ValueError("Ingredient correction no longer matches recipe " + d["recipe_id"] + ": " + original)
+        json_ingredients = []
         for original in r["ingredients"]:
             if original in omitted:
                 continue
             ingredient = corrections.get(original, original)
+            json_ingredients.append(ascii_text(ingredient))
             if ingredient.startswith("## "):
                 lines.extend(["", "**" + ingredient[3:] + "**", ""])
             else:
                 lines.append("- " + ingredient)
         for ingredient in d.get("additional_ingredients", []):
+            json_ingredients.append(ascii_text(ingredient))
             if ingredient.startswith("## "):
                 lines.extend(["", "**" + ingredient[3:] + "**", ""])
             else:
@@ -110,24 +161,79 @@ def render(root, output, review_only=False, include_qr=True):
         if notes:
             flagged += 1
             lines.extend(["", "**Needs review**", ""] + ["- " + n for n in notes])
-        sections.append("\n".join(lines))
+        if output_format == "json":
+            grouped_json[assignments.get(d["recipe_id"], "Other")].append({
+                "recipe_id": d["recipe_id"],
+                "title": ascii_text(d.get("title", r["title"])),
+                "introduction": ascii_text(d.get("introduction", "")),
+                "prep_time": r.get("prep_time"), "cook_time": r.get("cook_time"),
+                "total_time": r.get("total_time"), "servings": r.get("servings"),
+                "ingredients": json_ingredients,
+                "directions": [ascii_text(step) for step in d["directions"]],
+                "author": r.get("author"), "publisher": r.get("publisher"),
+                "source_url": url, "needs_review": bool(notes),
+                "review_notes": [ascii_text(note) for note in notes],
+            })
+        if review_only:
+            sections.append("\n".join(lines))
+        else:
+            title = d.get("title", r["title"])
+            grouped[assignments.get(d["recipe_id"], "Other")].append((title, "\n".join(lines)))
     output.parent.mkdir(parents=True, exist_ok=True)
     tmp = output.with_name(output.name + ".tmp")
+    if output_format == "json":
+        json_sections = []
+        family_path = root / "family_recipes.txt"
+        if not review_only and family_path.exists():
+            family = family_path.read_text(encoding="utf-8-sig")
+            matches = list(re.finditer(r"(?m)^\d+\. [A-Z][A-Z -]*$", family))
+            if not matches:
+                raise ValueError("No family recipe headings found; family text was not exported")
+            family_recipes = []
+            for i, match in enumerate(matches):
+                end = matches[i + 1].start() if i + 1 < len(matches) else len(family)
+                family_recipes.append({"title": match.group().partition(". ")[2],
+                                       "text": family[match.start():end]})
+            json_sections.append({"name": "Family Recipes", "source_text": family,
+                                  "recipes": family_recipes})
+        for name in SECTION_ORDER:
+            if grouped_json[name]:
+                entries = sorted(grouped_json[name], key=lambda item: item["title"].casefold())
+                json_sections.append({"name": name, "recipes": entries})
+        tmp.write_text(json.dumps({"sections": json_sections}, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        tmp.replace(output)
+        count = sum(len(section["recipes"]) for section in json_sections)
+        print(f"Generated {count} recipes in {output}. {flagged} need review.")
+        return
     body = ascii_text("\n\n---\n\n".join(sections) + "\n")
+    if review_only and output_format == "text":
+        body = markdown_as_text(body)
     family_path = root / "family_recipes.txt"
-    if not review_only and family_path.exists():
-        family = family_path.read_text(encoding="utf-8-sig")
-        # Use a fence longer than any in the source, preserving every character
-        # of family text rather than processing it through ASCII normalization.
-        runs = [len(match.group()) for match in re.finditer(r"`+", family)]
-        fence = "`" * max(3, max(runs, default=0) + 1)
-        body = "# Cookbook recipes\n\n" + fence + "text\n" + family
-        if not family.endswith("\n"):
-            body += "\n"
-        body += fence + "\n\n---\n\n" + ascii_text("\n\n---\n\n".join(sections[1:]) + "\n")
+    if not review_only:
+        body = "# Cookbook recipes\n\n" if output_format == "markdown" else "Cookbook recipes\n\n"
+        if family_path.exists():
+            family = family_path.read_text(encoding="utf-8-sig")
+            if output_format == "markdown":
+                body += format_family_markdown(family)
+            else:
+                body += family
+            if not family.endswith("\n"):
+                body += "\n"
+            body += "\n---\n\n"
+        present = [name for name in SECTION_ORDER if grouped[name]]
+        contents = "## Contents\n\n" + "\n".join(
+            "- [" + name + "](#" + name.lower().replace(" ", "-") + ")" for name in present
+        ) + "\n\n"
+        body += contents if output_format == "markdown" else markdown_as_text(contents)
+        for name in present:
+            entries = sorted(grouped[name], key=lambda item: ascii_text(item[0]).casefold())
+            section = ascii_text("\n\n---\n\n# " + name + "\n\n" + "\n\n---\n\n".join(text for _, text in entries))
+            body += section if output_format == "markdown" else markdown_as_text(section)
+        body += "\n"
     tmp.write_text(body, encoding="utf-8")
     tmp.replace(output)
-    print(f"Generated {len(sections) - 1} recipes in {output}. {flagged} need review.")
+    count = len(sections) - 1 if review_only else sum(map(len, grouped.values()))
+    print(f"Generated {count} recipes in {output}. {flagged} need review.")
 
 
 def main():
@@ -136,9 +242,11 @@ def main():
     parser.add_argument("--file", type=Path, default=None)
     parser.add_argument("--needs-review", action="store_true", help="Only recipes with review flags or detected damaged text.")
     parser.add_argument("--no-qr", action="store_true", help="Omit QR codes and do not require Segno.")
+    parser.add_argument("--format", choices=("markdown", "text", "json"), default="markdown", help="Output format (default: markdown).")
     args = parser.parse_args()
-    name = "cookbook_needs_review.md" if args.needs_review else "cookbook_recipes.md"
-    render(args.out, args.file or args.out / name, args.needs_review, not args.no_qr)
+    name = "cookbook_needs_review" if args.needs_review else "cookbook_recipes"
+    name += {"text": ".txt", "markdown": ".md", "json": ".json"}[args.format]
+    render(args.out, args.file or args.out / name, args.needs_review, not args.no_qr, args.format)
 
 
 if __name__ == "__main__":
