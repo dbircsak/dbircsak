@@ -1,3 +1,11 @@
+PREPARE COMPACT RECIPES OFFLINE
+    python collect_recipes.py prepare-ai
+Run after updating recipes.json. This rebuilds cookbook_data/ai_input.json
+for the extracted recipes only. Each record has a recipe ID, title,
+ingredients and directions. Use the ID to look up attribution and timing
+in recipes.json. Original files stay intact. The separate paid summarize
+command still reads the original pages and does not use this compact file.
+
 IGNORING RECIPES
 cookbook_data/ignored_recipes.json is a list of objects with source_url and
 an optional reason. Collection (including both retry modes), manual imports,

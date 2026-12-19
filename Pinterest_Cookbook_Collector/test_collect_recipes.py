@@ -108,6 +108,22 @@ class CollectorTests(unittest.TestCase):
             self.assertEqual(app.read_json(root/"needs_review.json"), [])
             self.assertNotIn(app.exclusion_key(url + "?id=2"), app.excluded_urls(root))
 
+    def test_offline_recipe_cleanup(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            source = dict(recipe_id="abc", status="extracted", title="<b>Salt &amp; Pepper</b>",
+                          ingredients=["1/2 tsp salt (affiliate link)", "2 peppers"],
+                          directions=["Advertisement", "<script>tracking()</script>Bake at 350 F for 20 minutes."],
+                          photo_urls=["unneeded"])
+            app.save_json(root/"recipes.json", [source, {"status":"fetch_error"}, {"status":"needs_review"}])
+            with patch.object(app, "api_json") as api:
+                app.prepare_ai(root)
+                api.assert_not_called()
+            self.assertEqual(app.read_json(root/"ai_input.json"), [
+                dict(recipe_id="abc", title="Salt & Pepper", ingredients=["1/2 tsp salt", "2 peppers"],
+                     directions=["Bake at 350 F for 20 minutes."])])
+            self.assertEqual(app.read_json(root/"recipes.json")[0], source)
+
     def test_parallel_limit_resume_and_dedup(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)

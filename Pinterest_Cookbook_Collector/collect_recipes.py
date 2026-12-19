@@ -896,6 +896,54 @@ def import_saved(args):
     print(f"Imported {count} saved recipe(s).")
 
 
+# Match promotional calls to action, not cooking instructions or ingredient brands.
+PROMOTIONS = re.compile(
+    r"\([^()\d]*(?:affiliate link|my favorite brand!|or buy one here)\)"
+    r"|I would love to know if you try this recipe, please tag or message me @[\w.]+ on Instagram!"
+    r"|(?:^|(?<=[.!?]))\s*(?:Follow me on|Tag me on|Subscribe to our|Sign up for our) [^.!?\d]*[.!?]?$"
+    r"|(?:^|(?<=[.!?]))\s*(?:Find video guidance in the post above as well as here|Video guidance here|"
+    r"See video for guidance|Watch the video\(s\) above to see exactly how we do this|"
+    r"If you have any questions, watch the video below to see how I easily do this step|"
+    r"You can see me do this in the video tutorial above or in my detailed how to crimp and flute pie crust tutorial)[.!]"
+    r"|\((?:See video for guidance\.|video guidance here|Watch the video if you.re looking for visual guidance\.|"
+    r"If you.re new to bread-baking, my How to Knead Dough video tutorial can help here\.|"
+    r"If it.s helpful, see this parchment paper rounds for cakes video & post\.|"
+    r"Note: See my how to assemble and decorate a layer cake video & tutorial if you want extra help with this step\.)\)"
+    r"|\s*\u2014 see video for guidance(?=\.)", re.I)
+
+
+def clean_for_ai(text):
+    text = html.unescape(text).replace("\ufeff", "").replace("\u200b", "")
+    text = re.sub(r"(?is)<!--.*?-->|<(script|style|iframe)\b[^>]*>.*?</\1\s*>", " ", text)
+    text = re.sub(r"</?[a-zA-Z][^>]*>", " ", text)
+    text = re.sub(r"(?i)^\s*(?:advertisement|sponsored content|ad)\s*[:\-]?\s*$", "", text)
+    text = PROMOTIONS.sub("", text)
+    text = text.replace("Watch the video for more guidance. I employ", "I employ")
+    text = text.replace("Note that in the video below, I add", "Alternatively, add")
+    return re.sub(r"\s+([.,;!])", r"\1", " ".join(text.split()))
+
+
+def prepare_ai(root):
+    records = read_rows(root/"recipes.json")
+    ignored = excluded_urls(root)
+    result = []
+    for r in records:
+        if r["status"] != "extracted" or (ignored and exclusion_key(r["source_url"]) in ignored):
+            continue
+        title = re.sub(r"\s*\(?\+\s*video\)?$", "", clean_for_ai(r["title"]), flags=re.I)
+        item = {"recipe_id": r["recipe_id"], "title": title}
+        for key in ("ingredients", "directions"):
+            lines = [clean_for_ai(x) for x in r[key]]
+            item[key] = [x for x in lines if x]
+        if not all(item.values()):
+            raise ValueError(f"Missing content after cleaning {r['recipe_id']}")
+        result.append(item)
+    path = root/"ai_input.json"
+    atomic(path, "[\n" + ",\n".join(json.dumps(x, ensure_ascii=False, separators=(",", ":"))
+                                    for x in result) + "\n]\n")
+    print(f"Prepared {len(result)} recipes in {path} (offline).")
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     sub = parser.add_subparsers(dest="command", required=True)
@@ -917,6 +965,9 @@ def main():
     retry.add_argument("--retry-all-failed", action="store_true", help="Retry all failed downloads including HTTP 404/410 and getaddrinfo failed.")
     add_workers(p)
     p.set_defaults(func=collect)
+    p = sub.add_parser("prepare-ai", help="Write compact local recipe inputs without API calls.")
+    p.add_argument("--out", default="cookbook_data")
+    p.set_defaults(func=lambda a: prepare_ai(Path(a.out)))
     p = sub.add_parser("summarize", help="Send cached recipe source data to the OpenAI API (paid).")
     p.add_argument("--out", default="cookbook_data")
     p.add_argument("--model", default=os.environ.get("OPENAI_MODEL","gpt-6.1-terra"))
