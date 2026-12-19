@@ -8,9 +8,13 @@ import collect_recipes as app
 from render_recipes import review_notes
 
 
-def temperatures(text):
+def temperatures(text, include_explicit=True):
     pattern = r"(?i)(?:preheat|heat)\s+(?:the\s+)?oven\s+(?:to\s+)?(\d{3})\s*(?:\u00b0|\u00ba|degrees?)?\s*(?:f(?:ahrenheit)?)?"
-    return set(re.findall(pattern, text))
+    explicit_fahrenheit = r"(?i)\b(\d{3})\s*(?:\u00b0|\u00ba|degrees?\s*)?\s*f(?:ahrenheit)?\b"
+    found = set(re.findall(pattern, text))
+    if include_explicit:
+        found.update(re.findall(explicit_fahrenheit, text))
+    return found
 
 
 def main():
@@ -35,7 +39,7 @@ def main():
         checks=[]
         if not steps: checks.append("No structured source directions were found in the cached page.");unavailable+=1
         if len(sources)>1:checks.append("Multiple source recipes found. Check that the selected one matches.")
-        missing=temperatures(body)-temperatures(" ".join(steps))-temperatures(" ".join(draft["directions"]))
+        missing=temperatures(body, include_explicit=False)-temperatures(" ".join(steps))-temperatures(" ".join(draft["directions"]))
         if missing: checks.append("Webpage text contains oven preheat temperature(s) absent from structured directions and draft: "+", ".join(sorted(missing))+". Check context.")
         checks.extend(draft_notes)
         if checks:warnings+=1

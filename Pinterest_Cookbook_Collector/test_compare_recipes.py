@@ -8,6 +8,10 @@ import compare_recipes
 
 
 class ComparisonTests(unittest.TestCase):
+    def test_fahrenheit_temperature_after_oven_reduction_is_detected(self):
+        self.assertIn("350", compare_recipes.temperatures("Lower oven to 350 F."))
+        self.assertIn("425", compare_recipes.temperatures("Preheat oven to 425 degrees."))
+
     def test_report_matches_cookbook_review_criteria(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
