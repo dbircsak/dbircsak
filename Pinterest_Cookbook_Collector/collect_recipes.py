@@ -16,7 +16,9 @@ import urllib.error
 import urllib.parse
 import urllib.request
 import urllib.robotparser
-from collections import Counter
+from collections import Counter, deque
+from concurrent.futures import ThreadPoolExecutor, as_completed
+from threading import Lock
 from datetime import datetime, timezone
 from html.parser import HTMLParser
 from pathlib import Path
@@ -114,9 +116,11 @@ class SiteFetcher:
         self.delay = max(1.0, delay)
         self.last = {}
         self.robots = {}
+        self.host_locks = {}
+        self.lock_guard = Lock()
 
     def paced(self, url, delay=None):
-        host = urllib.parse.urlsplit(url).netloc
+        host = urllib.parse.urlsplit(url).hostname
         wait = max(self.delay, delay or 0) - (time.monotonic() - self.last.get(host, -1e9))
         if wait > 0:
             time.sleep(wait)
@@ -145,9 +149,22 @@ class SiteFetcher:
     def fetch(self, url, maximum=MAX_PAGE):
         for _ in range(6):
             public_url(url)
-            delay = self.allowed(url)
-            self.paced(url, delay)
-            status, hdr, data = request(url, headers={"User-Agent": AGENT, "Accept": "*/*"}, maximum=maximum)
+            # Lock one hop only. Redirects may lead to another worker's host.
+            host = urllib.parse.urlsplit(url).hostname
+            with self.lock_guard:
+                lock = self.host_locks.setdefault(host, Lock())
+            with lock:
+                delay = self.allowed(url)
+                for attempt in range(3):
+                    self.paced(url, max(delay or 0, 2 ** attempt if attempt else 0))
+                    try:
+                        status, hdr, data = request(url, headers={"User-Agent": AGENT, "Accept": "*/*"}, maximum=maximum)
+                    except (TimeoutError, ConnectionError, urllib.error.URLError) as exc:
+                        if attempt == 2 or not isinstance(getattr(exc, "reason", exc), (TimeoutError, ConnectionError)):
+                            raise
+                        continue
+                    if status not in (502, 503, 504) or hdr.get("Retry-After"):
+                        break
             if status in (301, 302, 303, 307, 308):
                 location = hdr.get("Location")
                 if not location:
@@ -374,13 +391,53 @@ def pinterest_import(args):
     save_links(args.links, rows)
     print(f"Saved {len(rows)} pins to {args.links}; inspect before collecting. Blank source links require review.")
 
+def add_workers(parser):
+    def positive(value):
+        n = int(value)
+        if n < 1:
+            raise argparse.ArgumentTypeError("workers must be positive")
+        return n
+    parser.add_argument("--workers", type=positive, default=5,
+                        help="Concurrent publisher downloads (default 5, use 1 for sequential).")
+
+
+def download_page(fetcher, entry, path):
+    result = {**entry, "collected_at": now()}
+    try:
+        final, headers, raw = fetcher.fetch(entry["source_url"])
+        media = headers.get_content_type()
+        if media not in ("text/html","application/xhtml+xml"):
+            raise ValueError(f"Not an HTML recipe page ({media})")
+        page = raw.decode(headers.get_content_charset() or "utf-8", errors="replace")
+        result.update(parse_page(page, final))
+        result.update(status="collected", final_url=final)
+    except Exception as e:
+        result.update(status="fetch_error", error=str(e))
+    # read_links gives each task a distinct recipe ID and atomic output file.
+    save_json(path, result)
+    return result["status"], result.get("error", "")
+
+
+def interleave_sites(jobs):
+    groups = {}
+    for entry, path in jobs:
+        host = urllib.parse.urlsplit(entry["source_url"]).hostname
+        groups.setdefault(host, deque()).append((entry, path))
+    active = deque(groups.values())
+    while active:
+        group = active.popleft()
+        yield group.popleft()
+        if group:
+            active.append(group)
+
+
 def collect(args):
     root = Path(args.out)
     root.mkdir(parents=True, exist_ok=True)
     entries, rejects = read_links(args.links)
     save_json(root / "input_issues.json", rejects)
     fetcher = SiteFetcher(args.delay)
-    count = 0
+    jobs = []
     for entry in entries:
         path = root / "pages" / (entry["recipe_id"] + ".json")
         if path.exists():
@@ -389,23 +446,26 @@ def collect(args):
             save_json(path, saved)
             if saved.get("status") == "collected" or not args.retry_failed:
                 continue
-        if args.limit and count >= args.limit:
-            continue
-        count += 1
-        print(f"[{count}] {entry['source_url']}", flush=True)
-        result = {**entry, "collected_at": now()}
-        try:
-            final, headers, raw = fetcher.fetch(entry["source_url"])
-            media = headers.get_content_type()
-            if media not in ("text/html","application/xhtml+xml"):
-                raise ValueError(f"Not an HTML recipe page ({media})")
-            page = raw.decode(headers.get_content_charset() or "utf-8", errors="replace")
-            result.update(parse_page(page, final))
-            result.update(status="collected", final_url=final)
-        except Exception as e:
-            result.update(status="fetch_error", error=str(e))
-            print("  REVIEW:", e, flush=True)
-        save_json(path, result)
+        if not args.limit or len(jobs) < args.limit:
+            jobs.append((entry, path))
+
+    count = 0
+    workers = min(args.workers, len(jobs)) or 1
+    print(f"{len(jobs)} pending, {len(entries)-len(jobs)} cached or outside limit, {workers} worker(s)", flush=True)
+    pool = ThreadPoolExecutor(max_workers=workers)
+    try:
+        ordered = interleave_sites(jobs) if workers > 1 else jobs
+        tasks = {pool.submit(download_page, fetcher, entry, path): entry["source_url"]
+                 for entry, path in ordered}
+        for task in as_completed(tasks):
+            status, error = task.result()
+            count += 1
+            print(f"[{count}/{len(jobs)}] {status} {tasks[task]} {error}".rstrip(), flush=True)
+    except KeyboardInterrupt:
+        print("Stopping after active downloads. Rerun to resume.", flush=True)
+        raise SystemExit(130)
+    finally:
+        pool.shutdown(wait=True, cancel_futures=True)
     export(root)
     print(f"Processed {count} new/retried URL(s). {len(rejects)} input row(s) need review.")
 
@@ -700,6 +760,7 @@ def main():
     p.add_argument("--delay", type=float, default=2.0)
     p.add_argument("--limit", type=int, default=0, help="Number of new URLs to fetch; 0 = all.")
     p.add_argument("--retry-failed", action="store_true")
+    add_workers(p)
     p.set_defaults(func=collect)
     p = sub.add_parser("summarize", help="Send cached recipe source data to the OpenAI API (paid).")
     p.add_argument("--out", default="cookbook_data")

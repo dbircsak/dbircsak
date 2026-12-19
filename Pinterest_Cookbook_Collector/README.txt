@@ -1,6 +1,15 @@
 JSON WORKFLOW IN GIT BASH
 From the project directory, continue collecting the recovered candidate pins
-    python collect_recipes.py collect --links likely_board_pins.json
+    python collect_recipes.py collect --links likely_board_pins.json --workers 5
+Five downloads can run at once by default. Use --workers 1 for sequential
+downloads. The same setting applies to the publisher phase of collect_boards.py.
+Requests to each hostname are serialized, including redirects and robots.txt.
+Temporary connection errors and HTTP 502/503/504 can be retried twice.
+Responses with Retry-After are left for a later manual retry.
+Each finished page is saved immediately. Ctrl+C cancels queued jobs and waits
+for active downloads. Rerun to resume or use export to refresh partial reports.
+Use --retry-failed to include cached download errors. Run one collector per
+output folder at a time.
 The list estimates membership. It excludes suspected recommendations.
 Regenerate JSON from cached pages without downloading anything
     python collect_recipes.py export

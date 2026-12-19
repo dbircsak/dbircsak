@@ -190,6 +190,7 @@ if __name__ == "__main__":
     parser.add_argument("--headless", action="store_true", help="Test signed-out access")
     parser.add_argument("--limit", type=int, default=0, help="Limit new publisher downloads")
     parser.set_defaults(links="confirmed_board_links.json", out="cookbook_data", delay=2, retry_failed=False)
+    recipes.add_workers(parser)
     args = parser.parse_args()
     if args.limit < 0:
         parser.error("Limit must be nonnegative")

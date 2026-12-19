@@ -1,4 +1,7 @@
 import argparse
+import threading
+import time
+from email.message import Message
 import csv
 import tempfile
 import unittest
@@ -35,6 +38,68 @@ class CollectorTests(unittest.TestCase):
             app.save_json(root/"my_review.json", review)
             app.export(root)
             self.assertEqual(app.read_json(root/"my_review.json")[0]["title"], "My custom title")
+
+    def test_parallel_limit_resume_and_dedup(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            args = argparse.Namespace(out=root, links=root/"links.json", workers=2,
+                                      delay=1, limit=2, retry_failed=False)
+            app.save_links(args.links, [{"board":"Food","source_url":"https://" + host + "/cake"}
+                                        for host in ("a.example","a.example","b.example","c.example")])
+            together = threading.Barrier(2, timeout=4)
+            def fetch(url):
+                together.wait()
+                headers = Message()
+                headers["Content-Type"] = "text/html"
+                return url, headers, b"<title>Cake</title>"
+            with patch.object(app.SiteFetcher, "fetch", side_effect=fetch) as mock:
+                app.collect(args)
+                self.assertEqual(mock.call_count, 2)
+            pages = list((root/"pages").glob("*.json"))
+            self.assertEqual(len(pages), 2)
+            self.assertTrue(all(app.read_json(p)["status"] == "collected" for p in pages))
+            with patch.object(app.SiteFetcher, "fetch", side_effect=ValueError("blocked")) as mock:
+                app.collect(args)
+                mock.assert_called_once_with("https://c.example/cake")
+                app.collect(args)
+                self.assertEqual(mock.call_count, 1)
+                args.retry_failed = True
+                app.collect(args)
+                self.assertEqual(mock.call_count, 2)
+
+    def test_redirects_share_host_lock_and_robots(self):
+        fetcher = app.SiteFetcher(1)
+        together = threading.Barrier(2, timeout=4)
+        busy = threading.Lock()
+        robots = []
+        def request(url, **kwargs):
+            if url.endswith("robots.txt"):
+                robots.append(url)
+                return 404, {}, b""
+            if not url.startswith("https://shared.example/"):
+                together.wait()
+                return 302, {"Location":"https://shared.example/cake"}, b""
+            self.assertTrue(busy.acquire(False))
+            try:
+                time.sleep(0.05)
+                return 200, {}, b"ok"
+            finally:
+                busy.release()
+        with patch.object(app, "public_url"), patch.object(fetcher, "paced"), patch.object(app, "request", request):
+            with app.ThreadPoolExecutor(2) as pool:
+                results = list(pool.map(fetcher.fetch, ["https://a.example/", "https://b.example/"]))
+        self.assertEqual(len(results), 2)
+        self.assertEqual(robots.count("https://shared.example/robots.txt"), 1)
+
+    def test_retry_temporary_error_only(self):
+        fetcher = app.SiteFetcher(1)
+        replies = [(503, {}, b""), (200, {}, b"ok"), (403, {}, b"")]
+        with patch.object(app, "public_url"), patch.object(fetcher, "allowed", return_value=0), \
+                patch.object(fetcher, "paced") as pace, patch.object(app, "request", side_effect=replies):
+            self.assertEqual(fetcher.fetch("https://a.example/")[2], b"ok")
+            self.assertEqual(pace.call_count, 2)
+            with self.assertRaisesRegex(ValueError, "403"):
+                fetcher.fetch("https://a.example/")
 
     def test_json_migration(self):
         with tempfile.TemporaryDirectory() as t:
