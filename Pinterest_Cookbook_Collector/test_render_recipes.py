@@ -8,6 +8,34 @@ import render_recipes
 
 
 class RenderTests(unittest.TestCase):
+    def test_subcategories_group_all_formats_and_validate_categories(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            recipes = [{'recipe_id': rid, 'title': title, 'ingredients': []} for rid, title in
+                       [('a', 'Ziti'), ('b', 'Apple Pie'), ('c', 'Alfredo')]]
+            drafts = [{'recipe_id': r['recipe_id'], 'directions': ['Mix.']} for r in recipes]
+            assignments = {'a': 'Main Dishes', 'b': 'Main Dishes', 'c': 'Main Dishes'}
+            subcategories = [{'recipe_id': rid, 'category': 'Main Dishes', 'subcategory': category}
+                             for rid, category in [('a', 'Pasta'), ('b', 'Baking'), ('c', 'Pasta')]]
+            for filename, value in [('standardized_recipes.json', recipes), ('recipe_drafts.json', drafts),
+                                    ('recipe_sections.json', assignments), ('recipe_subcategory_assignments.json', subcategories)]:
+                (root / filename).write_text(json.dumps(value), encoding='utf-8')
+            render_recipes.render(root, root / 'book.md')
+            book = (root / 'book.md').read_text(encoding='utf-8')
+            self.assertLess(book.index('## Baking'), book.index('### Apple Pie'))
+            self.assertLess(book.index('## Pasta'), book.index('### Alfredo'))
+            self.assertLess(book.index('### Alfredo'), book.index('### Ziti'))
+            render_recipes.render(root, root / 'book.txt', output_format='text')
+            self.assertIn('Pasta\n', (root / 'book.txt').read_text(encoding='utf-8'))
+            render_recipes.render(root, root / 'book.json', output_format='json')
+            entries = json.loads((root / 'book.json').read_text(encoding='utf-8'))['sections'][0]['recipes']
+            self.assertEqual([(r['title'], r['subcategory']) for r in entries],
+                             [('Apple Pie', 'Baking'), ('Alfredo', 'Pasta'), ('Ziti', 'Pasta')])
+            subcategories[0]['category'] = 'Sides'
+            (root / 'recipe_subcategory_assignments.json').write_text(json.dumps(subcategories), encoding='utf-8')
+            with self.assertRaisesRegex(ValueError, 'does not match section'):
+                render_recipes.render(root, root / 'book.md')
+
     def test_json_includes_original_family_text_and_corrected_recipes(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
@@ -21,7 +49,7 @@ class RenderTests(unittest.TestCase):
                                     ('recipe_drafts.json', [draft]),
                                     ('recipe_sections.json', {'one': 'Soups and Stews'})]:
                 (root / filename).write_text(json.dumps(value), encoding='utf-8')
-            render_recipes.render(root, root / 'book.json', output_format='json')
+            render_recipes.render(root, root / 'book.json', output_format='json', include_family=True)
             sections = json.loads((root / 'book.json').read_text(encoding='utf-8'))['sections']
             self.assertEqual(sections[0]['source_text'], family)
             self.assertEqual(sections[0]['recipes'][0]['text'], '1. FAMILY CAKE\nBake at 350\u00b0F.\n')
@@ -55,7 +83,7 @@ class RenderTests(unittest.TestCase):
             draft = {'recipe_id': 'one', 'directions': ['Mix.']}
             (root / 'standardized_recipes.json').write_text(json.dumps([recipe]), encoding='utf-8')
             (root / 'recipe_drafts.json').write_text(json.dumps([draft]), encoding='utf-8')
-            render_recipes.render(root, root / 'book.txt', output_format='text')
+            render_recipes.render(root, root / 'book.txt', output_format='text', include_family=True)
             output = (root / 'book.txt').read_text(encoding='utf-8')
             self.assertIn(family, output)
             self.assertIn('Adapted from Cook: https://example.com/soup', output)
@@ -94,10 +122,12 @@ class RenderTests(unittest.TestCase):
             (root / 'recipe_drafts.json').write_text(json.dumps([
                 {'recipe_id': 'one', 'directions': ['Mix.'], 'needs_review': True}
             ]), encoding='utf-8')
-            render_recipes.render(root, root / 'all.md')
+            render_recipes.render(root, root / 'all.md', include_family=True)
             output = (root / 'all.md').read_text(encoding='utf-8')
             self.assertIn(family, output)
             self.assertLess(output.index(family), output.index('## Other Recipe'))
+            render_recipes.render(root, root / 'default.md')
+            self.assertNotIn(family, (root / 'default.md').read_text(encoding='utf-8'))
             render_recipes.render(root, root / 'review.md', review_only=True)
             self.assertNotIn(family, (root / 'review.md').read_text(encoding='utf-8'))
 

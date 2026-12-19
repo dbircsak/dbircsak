@@ -4,6 +4,39 @@ Open cookbook_data/recipe_sources.html in a browser. It lists all saved
 entries alphabetically and links to their original pages. The status shows
 whether an entry was extracted, needs review or failed to download.
 
+GENERATE THE COOKBOOK PDF
+Install the PDF dependencies once:
+    python -m pip install -r requirements-pdf.txt
+Build the current cookbook, including a contents page, subcategories, source
+credits, QR codes and recipe review notes:
+    python create_cookbook_pdf.py
+The command displays progress while preparing images and recipes, laying out
+PDF pages, and building the separate picture lookup. Multiple cookbook layout
+passes are normal because the table of contents needs final page numbers.
+The main cookbook uses 0.55-inch side margins, 0.5-inch top/bottom margins,
+and 10-point recipe text with tighter spacing to keep the book compact.
+The output is cookbook_data/cookbook.pdf. It is rebuilt from the current
+drafts, not from an older JSON snapshot. To choose an output path, use
+--file path/to/cookbook.pdf. Use --no-qr to omit QR codes. Family recipes are
+excluded by default; add --include-family to place their unedited text first.
+The PDF places a centered 3 x 2.25-inch crop to the right of the ingredients
+for recipes with candidate photos. If multiple candidates exist, the first sorted file is used. Originals
+are not modified; use --no-photos to omit photos from recipe pages.
+To compare cropped and uncropped photo layouts in a small separate PDF, run
+    python create_photo_sample.py
+This creates cookbook_data/cookbook_photo_sample.pdf without changing the
+main cookbook or the original image files.
+To compare the current colors with accent-colored directions and review notes:
+    python create_color_sample.py
+This creates cookbook_data/cookbook_color_sample.pdf without rebuilding the
+full cookbook.
+A separate cookbook_picture_lookup.pdf groups recipes with readable pictures
+by category and subcategory, then alphabetically within each subcategory. It
+contains thumbnails, alternating left/right source QR codes and matching cookbook page numbers. Both
+PDFs are regenerated together. Use --images path/to/images to scan a different
+image directory, or --lookup-file to choose the lookup PDF's output path.
+Lookup thumbnails fit inside the same 1.05-inch square as the QR codes.
+
 COOKBOOK DATA IN GIT
 Add cookbook_data/recipe_drafts.json, ignored_recipes.json, pages/ and, if
 present, summaries/ to Git to preserve drafts and cached source records.
@@ -37,6 +70,11 @@ To include every drafted recipe instead, run
 Both commands replace the same comparison report.
 
 PREPARE PICTURES FOR THE COOKBOOK
+To inventory candidate image dimensions and estimate print resolution, run
+    python inventory_images.py
+The reports in cookbook_data/image_inventory include CSV and JSON details,
+summary statistics, and a list of cookbook recipes without a matched image.
+PPI estimates assume a cropped 4:3 print box. Images are not modified.
 Install Pillow with python -m pip install --user Pillow, then run
     python prepare_images.py
 This creates 1200 x 900 JPEG copies in cookbook_data/prepared_images,
@@ -75,15 +113,17 @@ Each recipe with a valid web address includes a QR code linking to its source.
 SVG images are saved in cookbook_data/recipe_qr_codes; keep that directory
 alongside the Markdown file when moving or sharing the generated cookbook.
 Use python render_recipes.py --no-qr to omit QR codes and skip Segno.
-When cookbook_data/family_recipes.txt exists, its wording is included at the
-front of the full cookbook. Markdown adds recipe and ingredient headings; the
-text version includes the source text verbatim. It is not processed by AI,
-normalized to ASCII, or included in the review-only output. Edit that file
-directly only when you intend to change the family text.
+Family recipes are excluded by default. To include them at the front, add
+--include-family to the render command. The saved family_recipes.txt is not
+processed by AI or normalized to ASCII. Markdown adds headings; text includes
+the source verbatim. The family section is excluded from review-only output.
+Edit the source file directly only when you intend to change the family text.
 Other recipes are grouped by meal type and sorted alphabetically within each
 section. cookbook_data/recipe_sections.json maps recipe IDs to section names;
 edit it to move a recipe. New unassigned recipes appear under Other until
 assigned. The full cookbook contains a section table of contents.
+recipe_subcategory_assignments.json assigns subcategories by recipe ID. Keep
+its category consistent with recipe_sections.json when moving a recipe.
 
 STANDARDIZE THE COOKBOOK OFFLINE
     python collect_recipes.py standardize
