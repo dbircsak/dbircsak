@@ -25,6 +25,7 @@ def export_titles(root, output):
     if missing:
         raise ValueError("Drafts missing standardized recipes: " + ", ".join(missing))
     draft_id_set = set(draft_ids)
+    draft_by_id = {draft["recipe_id"]: draft for draft in drafts}
     ordered_ids = draft_ids + [r["recipe_id"] for r in recipes if r["recipe_id"] not in draft_id_set]
 
     output.parent.mkdir(parents=True, exist_ok=True)
@@ -32,7 +33,8 @@ def export_titles(root, output):
         writer = csv.writer(file)
         writer.writerow(["number", "recipe_id", "current_title", "corrected_title"])
         for number, recipe_id in enumerate(ordered_ids, 1):
-            writer.writerow([number, recipe_id, ascii_text(recipes_by_id[recipe_id]["title"]), ""])
+            title = draft_by_id.get(recipe_id, {}).get("title", recipes_by_id[recipe_id]["title"])
+            writer.writerow([number, recipe_id, ascii_text(title), ""])
     return len(ordered_ids)
 
 

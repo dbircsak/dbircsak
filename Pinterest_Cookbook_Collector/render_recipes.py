@@ -47,7 +47,7 @@ def render(root, output, review_only=False):
         if review_only and not notes:
             continue
         r = index[d["recipe_id"]]
-        lines = ["## " + r["title"], "", d.get("introduction", ""), ""]
+        lines = ["## " + d.get("title", r["title"]), "", d.get("introduction", ""), ""]
         details = [f"{label} {r[field]}" for label, field in (("Prep", "prep_time"), ("Cook", "cook_time"), ("Total", "total_time")) if r.get(field)]
         if r.get("servings"):
             details.append(r["servings"])

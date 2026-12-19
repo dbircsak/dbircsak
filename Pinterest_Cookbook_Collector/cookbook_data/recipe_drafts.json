@@ -32,7 +32,8 @@
       "Add the remaining ingredients in the order listed and gently combine."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Lemony Avocado, Tomato, and Tuna Salad"
   },
   {
     "recipe_id": "8386db98229c63ac",
@@ -44,7 +45,8 @@
       "Grill, turning occasionally, until cooked through to 165 F, about 10 minutes. Serve immediately, garnished with rosemary if desired."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Maple-Rosemary Grilled Chicken"
   },
   {
     "recipe_id": "8aa73967fd40ab21",
@@ -55,7 +57,8 @@
       "Serve over ice or refrigerate for several hours before serving."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Homemade Lemonade"
   },
   {
     "recipe_id": "d2ee9c307e672e36",
@@ -99,7 +102,8 @@
       "Bake 20 minutes, then lower oven to 375 F (190 C) and bake 35 to 40 minutes more, until golden and bubbling. Shield the edges or cover the top with foil if browning too quickly. Cool completely on a rack before slicing."
     ],
     "review_notes": [],
-    "needs_review": false
+    "needs_review": false,
+    "title": "Apple Pie"
   },
   {
     "recipe_id": "368a370608766fd7",
@@ -141,7 +145,8 @@
       "Cool briefly on the sheets, then transfer to a rack to cool completely. Store in an airtight container."
     ],
     "review_notes": [],
-    "needs_review": false
+    "needs_review": false,
+    "title": "Chocolate Chip Cookies"
   },
   {
     "recipe_id": "f5736c1839c616c2",
@@ -157,7 +162,8 @@
       "While baking, beat cream cheese, butter, powdered sugar, vanilla and salt. Keep frosting at room temperature. Spread on warm rolls immediately, cool slightly and serve."
     ],
     "review_notes": [],
-    "needs_review": false
+    "needs_review": false,
+    "title": "Cinnabon-Style Cinnamon Rolls"
   },
   {
     "recipe_id": "45fcb03ee0dcb494",
@@ -169,7 +175,8 @@
       "Bake 12 to 14 minutes. Do not overbake."
     ],
     "review_notes": [],
-    "needs_review": false
+    "needs_review": false,
+    "title": "Chilled-Dough Snickerdoodles"
   },
   {
     "recipe_id": "7478081b23a6ed80",
@@ -183,7 +190,8 @@
       "Cool in the pan. Run a knife along the short sides and lift out with the parchment. Store at room temperature up to 5 days, leaving the top uncovered in the loaf pan to keep it crisp and pressing foil against the cut side."
     ],
     "review_notes": [],
-    "needs_review": false
+    "needs_review": false,
+    "title": "One-Bowl Pound Cake"
   },
   {
     "recipe_id": "9a3d9c621b8de578",
@@ -210,7 +218,8 @@
       "Bake 55 to 60 minutes until a toothpick comes out clean. Cool completely on a rack, then refrigerate 1 hour. Lift out, cut and add lemon zest if desired. Store covered in the refrigerator up to 5 days or freeze up to 3 months; thaw overnight in the refrigerator."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Blueberry-Lemon Pie Bars"
   },
   {
     "recipe_id": "d82bf7fba5828143",
@@ -383,7 +392,8 @@
       "Bake 10 minutes, rotating halfway, until lightly browned underneath but not on top; if flat, bake another 1 to 2 minutes. Cool on sheets 5 minutes, then on a rack. Store airtight at room temperature up to 1 week or freeze up to 3 months."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Chai-Spiced Brown Butter Snickerdoodles"
   },
   {
     "recipe_id": "ae17716004dd3b5d",
@@ -396,7 +406,8 @@
       "Cool in pan 30 minutes, invert onto a rack and cool completely. Whisk glaze ingredients, adjusting liquid or sugar to desired consistency, and drizzle over cake. Refrigerate covered leftovers up to 5 days."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Carrot Bundt Cake with Cheesecake Swirl"
   },
   {
     "recipe_id": "1fcba1dab906dd80",
@@ -435,7 +446,8 @@
       "Cool on sheets 5 minutes, then on racks. Store airtight at room temperature up to 1 week or freeze."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Pumpkin Peanut Butter Chocolate Chip Cookies"
   },
   {
     "recipe_id": "fc25370e8aa6a66c",
@@ -448,7 +460,8 @@
       "Cool on the sheets 1 to 2 minutes, then transfer to racks."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Chocolate Chip, Coconut, and Macadamia Nut Cookies"
   },
   {
     "recipe_id": "df0be8a101667ea1",
@@ -460,7 +473,8 @@
       "Place each in a paper petit fours wrapper and remove the toothpick. Touch up holes with a little chocolate if needed. Sprinkle with flaky salt and freeze 5 minutes to firm."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Chocolate-Dipped Peanut Butter Balls"
   },
   {
     "recipe_id": "e6149a96d181651c",
@@ -487,7 +501,8 @@
       "Melt chocolate chips with cream over a double boiler, stirring and keeping the mixture from overheating. Cool to lukewarm and quickly spread over the top and sides. Garnish with orange slices."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Chocolate-Orange Cheesecake Layer Cake"
   },
   {
     "recipe_id": "c3488166b38909d9",
@@ -529,7 +544,8 @@
       "Combine topping sugar, cinnamon and pinch of salt; sprinkle on top. Set at room temperature about 30 minutes, then lift out and cut."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Churro Rice Krispies Treats"
   },
   {
     "recipe_id": "7a84db52901e0a5d",
@@ -543,7 +559,8 @@
       "Melt white chocolate wafers in 30-second microwave intervals, stirring between each. Dip each piece, tap off excess and sprinkle with cinnamon sugar. Place on parchment until set; refrigerate or freeze to speed setting."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Disneyland-Style Churro Toffee"
   },
   {
     "recipe_id": "af1b1ba4fde7970f",
@@ -557,7 +574,8 @@
       "While rolls bake, whip icing butter, cream cheese, powdered sugar, salt and vanilla until fluffy. Frost rolls while warm."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Copycat Cinnabon Cinnamon Rolls"
   },
   {
     "recipe_id": "3ee56692d39e3d5e",
@@ -574,7 +592,8 @@
       "Whisk confectioners sugar, milk and vanilla. Drizzle over focaccia and cut with a serrated knife."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "No-Knead Cinnamon-Sugar Focaccia"
   },
   {
     "recipe_id": "3793bdd77e8c087a",
@@ -622,7 +641,8 @@
       "Bake one sheet at a time about 12 minutes for softer cookies or 13 minutes until bottom edges turn golden for crisper cookies. Sprinkle again with sugar if desired. Cool on sheet 3 minutes, then on a rack; add orange zest if desired."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Cranberry-Orange Cookies"
   },
   {
     "recipe_id": "4219e8c0968ad2a1",
@@ -698,7 +718,8 @@
       "Melt chopped chocolate in a double boiler or in 15-second microwave intervals, stirring each time. Dip half of each cooled cookie, place on a parchment- or silicone-lined sheet and sprinkle with sea salt and optional orange zest. Refrigerate until set."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Dark Chocolate-Orange Slice-and-Bake Cookies"
   },
   {
     "recipe_id": "f2ff8edc4b92d1db",
@@ -724,7 +745,8 @@
       "Cool on a rack about 4 hours to room temperature before slicing. Store covered at room temperature up to 2 days, then refrigerate."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Dutch Apple Crumble Pie"
   },
   {
     "recipe_id": "8650e4c42c8c6fa7",
@@ -768,7 +790,8 @@
       "Cool in pan on a rack 1 hour, then remove and cool completely. Whisk icing ingredients and drizzle over loaf. Store covered at room temperature 2 days or refrigerated up to 1 week."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Strawberry Bread"
   },
   {
     "recipe_id": "5202ded4ea43771b",
@@ -780,7 +803,8 @@
       "Mix powdered sugar, milk and vanilla for glaze. It should be thick enough to stay on the cookies but thin enough to form an unbroken ribbon from the spatula. If needed, thin with 1/8 to 1/4 tsp water or milk. Frost or pipe onto cooled cookies."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Soft Gingerbread Cutout Cookies"
   },
   {
     "recipe_id": "efbca96062a60559",
@@ -800,7 +824,8 @@
       "Freeze individually wrapped croissants not eaten within 24 hours; do not refrigerate the finished croissants, as they will dry out. To reheat, thaw about 10 minutes and bake at 350 F for 5 to 8 minutes until warm and crisp. Do not microwave, as this spoils the flaky texture."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "French Croissants and Chocolate Croissants"
   },
   {
     "recipe_id": "832c75550b7c027c",
@@ -850,7 +875,8 @@
       "For optional icing, whisk powdered sugar, milk and vanilla until smooth; adjust with sugar or milk as needed. Pipe onto cooled cookies and add decorations if desired. Store sealed up to 4 days."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Butter Gingerbread Cutout Cookies"
   },
   {
     "recipe_id": "45fd39a18769d57a",
@@ -863,7 +889,8 @@
       "Mix glaze ingredients until smooth, transfer to a piping bag and decorate. Leave at room temperature until glaze hardens."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Gingerbread Men"
   },
   {
     "recipe_id": "cfc816fa72fdcf98",
@@ -889,7 +916,8 @@
     "needs_review": true,
     "review_notes": [
       "Microwave power is not specified in the saved source; verify timing for your appliance."
-    ]
+    ],
+    "title": "Gourmet Caramel Apples"
   },
   {
     "recipe_id": "6b813fa92191a92a",
@@ -901,7 +929,8 @@
       "Divide among 9 cups nearly to the top and sprinkle with pepitas. Bake 20 to 22 minutes until tops spring back and a toothpick comes out clean. Cool in pan 5 minutes, then on a rack."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Pumpkin, Carrot, and Pecan Muffins"
   },
   {
     "recipe_id": "63fd4443c20983f5",
@@ -914,7 +943,8 @@
       "Churn according to the ice cream maker, about 25 to 30 minutes, adding mashed peaches during the final 30 seconds. Freeze airtight 4 to 6 hours or overnight until firm."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Creamy Peach Ice Cream"
   },
   {
     "recipe_id": "6e714a2f9b9788f3",
@@ -938,7 +968,8 @@
       "Dip balls one at a time, drain excess and transfer to a parchment-lined tray. Add optional sprinkles or Oreo crumbs while wet, and drizzle with additional melted chocolate if desired. Refrigerate at least 1 hour until set; store airtight in the refrigerator with parchment between layers up to 2 weeks."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Oreo Truffles"
   },
   {
     "recipe_id": "610cd763050e2766",
@@ -963,7 +994,8 @@
       "To freeze, cut cooled bars without sugar topping, freeze on a sheet 1 hour, wrap individually and freeze up to 3 to 4 months. Thaw refrigerated and dust before serving."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Lemon Bars with Vanilla Shortbread"
   },
   {
     "recipe_id": "d93602f6665b99b7",
@@ -994,7 +1026,8 @@
     "review_notes": [],
     "ingredient_corrections": {
       "¾ cup (180 mL) buttermilk, at room temperature": "¾ cup (180 mL) buttermilk or whole milk, at room temperature"
-    }
+    },
+    "title": "Lemon-Blueberry Layer Cake"
   },
   {
     "recipe_id": "417367c19a6d58b5",
@@ -1007,7 +1040,8 @@
       "Bake 30 to 35 minutes until lightly browned; center will jiggle. Cool completely, then refrigerate 4 hours or overnight. Slice and serve cold."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Lemon Cheesecake Bars"
   },
   {
     "recipe_id": "849d21f5db1acdfe",
@@ -1018,7 +1052,8 @@
       "Bake 11 to 13 minutes until edges are faintly golden. Cool on sheet 5 minutes, then completely on a rack."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Lemon Cookies"
   },
   {
     "recipe_id": "33571ddd5d01e0ea",
@@ -1104,7 +1139,8 @@
       "Bake 15 minutes, watching to prevent burning. Cool on the pan 5 minutes, then on a rack."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Macadamia Nut and Chocolate Chip Cookies with Coconut"
   },
   {
     "recipe_id": "69288be61d416b7f",
@@ -1143,7 +1179,8 @@
       "To freeze, freeze shaped dough balls on a sheet, then transfer to a freezer bag for about a month. Bake from frozen, adding a few minutes."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Master Chocolate Chip Cookies"
   },
   {
     "recipe_id": "5dfc54322043f5b2",
@@ -1154,7 +1191,8 @@
       "Roll tablespoon portions into balls and place on sheets. Bake 10 to 12 minutes, cool, then roll generously in confectioners sugar."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Mexican Wedding Cookies (Snowballs)"
   },
   {
     "recipe_id": "759f8e7dd2259e35",
@@ -1190,7 +1228,8 @@
       "Beat cream cheese and butter on medium with optional 1 tsp vanilla or 1/2 tsp almond extract. Add powdered sugar slowly on low, then beat on medium 1 to 2 minutes until smooth. Spread over cooled cake."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Carrot Cake with Cream Cheese Frosting"
   },
   {
     "recipe_id": "de04ecee62fa0cfe",
@@ -1204,7 +1243,8 @@
       "Mix icing sugar with milk and 1 tbsp lemon juice, adding remaining juice as needed for a thick icing. Pour over cake and let dry."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Moist Lemon Cake"
   },
   {
     "recipe_id": "0964fa75815ebcb2",
@@ -1229,7 +1269,8 @@
       "Bake 9 to 11 minutes until edges begin to brown. Cool on sheets at least 2 minutes, sprinkle with sea salt, then transfer to a rack to cool completely."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Nutella-Stuffed Brown Butter Chocolate Chip Cookies with Sea Salt"
   },
   {
     "recipe_id": "e66f850a75b18072",
@@ -1253,7 +1294,8 @@
       "Bake 13 to 15 minutes until edges are slightly golden. Cool on sheets 20 minutes before serving."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Oatmeal, Cranberry, and Chocolate Chunk Cookies"
   },
   {
     "recipe_id": "03e53b8fc967d7c3",
@@ -1276,7 +1318,8 @@
       "Mix powdered sugar, milk and orange extract, adjusting consistency as desired. Drizzle over baked scones and add extra zest if desired."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Orange Buttermilk Scones"
   },
   {
     "recipe_id": "5614d85c5b8669eb",
@@ -1288,7 +1331,8 @@
       "Bake at 350 F for 10 to 12 minutes. Cool on a rack and store covered up to 1 week."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Orange, Lemon, and Lime Cookies"
   },
   {
     "recipe_id": "21832633eda56eac",
@@ -1300,7 +1344,8 @@
       "Combine topping sugars and cinnamon; cut in cold butter. Sprinkle over French toast and bake 40 minutes. Serve with confectioners sugar or maple syrup if desired."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Overnight Lemon-Blueberry French Toast"
   },
   {
     "recipe_id": "c07af7f3c966af08",
@@ -1323,7 +1368,8 @@
       "Roll into 26 to 28 bites, adding water 1 tsp at a time only if needed to help the mixture stick. Store airtight in the refrigerator up to 1 week or freezer up to 3 months."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Peanut Butter Oatmeal Energy Balls with Chocolate Chips"
   },
   {
     "recipe_id": "f5a71117189e369a",
@@ -1335,7 +1381,8 @@
       "Beat cream cheese, marshmallow cream and Nutella together. Spread on the bottom of a cookie and sandwich with another."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Peanut Butter Sandwich Cookies with Nutella-Marshmallow Cream"
   },
   {
     "recipe_id": "0d72fbee10d99333",
@@ -1372,7 +1419,8 @@
       "Bake 45 to 50 minutes until golden and juices bubble. Cool a few minutes before serving warm, or serve at room temperature or cold. Refrigerate covered leftovers up to 5 days."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Peach Crisp"
   },
   {
     "recipe_id": "da48934e0f8a08bb",
@@ -1383,7 +1431,8 @@
       "Roll 2-tbsp dough portions into balls, coat in cinnamon sugar and place 2 inches apart. Bake 12 to 15 minutes, turning sheet halfway. Cool on sheet 3 to 4 minutes, then on a rack."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "No-Chill Snickerdoodles"
   },
   {
     "recipe_id": "e47fd704cd74f81a",
@@ -1394,7 +1443,8 @@
       "Place tablespoon-size or slightly larger balls 1 to 2 inches apart on parchment- or silicone-lined sheets. Bake 9 to 11 minutes."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "No-Chill White Chocolate Macadamia Nut Cookies"
   },
   {
     "recipe_id": "68b65791e52650fc",
@@ -1431,7 +1481,8 @@
       "Bake about 20 minutes until edges are golden and jam bubbles. Cool completely on a rack; chill 1 to 2 hours for easier removal. Loosen edges with a thin knife and dust with powdered sugar if desired."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Raspberry Shortbread Crumble Cookies"
   },
   {
     "recipe_id": "31aeba08e0ec43a6",
@@ -1454,7 +1505,8 @@
       "Immediately pour over almonds and stand 5 minutes until firm but still hot. Sprinkle with chocolate chips; stand 1 to 2 minutes, then spread chocolate and add remaining nuts. Chill until fully hard."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Crunchy English Toffee"
   },
   {
     "recipe_id": "6beed76875a299e9",
@@ -1507,7 +1559,8 @@
       "Divide batter between pans. Mix topping sugar and cinnamon and sprinkle over loaves. Tent with foil and bake 40 to 45 minutes until a toothpick comes out clean. Cool before removing and slicing."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Snickerdoodle Bread"
   },
   {
     "recipe_id": "a0d7e4fae2d8941d",
@@ -1541,7 +1594,8 @@
       "Bake 8 to 9 minutes, or a few minutes longer for crispier cookies. Keep remaining dough cold between batches. Rest on sheet a couple of minutes, then cool on a rack. Store airtight up to 5 days."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Soft-Baked Gingersnap Cookies"
   },
   {
     "recipe_id": "5baf35baec077a9f",
@@ -1552,7 +1606,8 @@
       "Bake 10 to 12 minutes. Rest on sheet 1 minute, then transfer to a rack."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Soft and Chewy Molasses Cookies"
   },
   {
     "recipe_id": "01d68ca7c23c807c",
@@ -1577,7 +1632,8 @@
       "Whisk powdered sugar, glaze vanilla and 1 tbsp milk, adding up to 1/2 tbsp more milk for a thick pourable glaze. Drizzle over cooled cookies and let harden."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Soft Glazed Gingerbread Drop Cookies"
   },
   {
     "recipe_id": "a7376026d7d50dab",
@@ -1590,7 +1646,8 @@
       "Cool on sheet about 5 minutes, then transfer to a rack."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Soft Cookie Butter Cookies"
   },
   {
     "recipe_id": "b5dddd4aa7ac3c03",
@@ -1602,7 +1659,8 @@
       "Bake 45 to 60 minutes until golden and a skewer comes out clean; optional internal temperature is 200 F. Cool in pan 20 minutes, then turn out."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Sour Cream Coffee Cake with Orange and Chocolate"
   },
   {
     "recipe_id": "fb56895892e2cabf",
@@ -1631,7 +1689,8 @@
       "Cool on a rack at least 5 to 6 hours before slicing. Cover leftovers and store at room temperature up to 2 days or refrigerated up to 5 days."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Strawberry-Rhubarb Pie"
   },
   {
     "recipe_id": "0acac9711e500ae7",
@@ -1645,7 +1704,8 @@
       "Beat cream cheese, powdered sugar, butter and vanilla on low 30 seconds, then medium-high 1-2 minutes until fluffy. Spread over warm rolls. Refrigerate covered up to 5 days and reheat as desired."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Cinnamon Rolls"
   },
   {
     "recipe_id": "1af74b5a39fb2f43",
@@ -1656,7 +1716,8 @@
       "Heat oven to 350 F. Roll on a lightly floured surface to 1/4 inch and cut shapes. Bake on ungreased sheets about 8 minutes until just starting to crack. Rest 2 minutes before removing from sheets."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Molasses and Oil Gingerbread Cutout Cookies"
   },
   {
     "recipe_id": "d3bdf09bcc820f74",
@@ -1668,7 +1729,8 @@
       "Bake uncovered another 20 minutes. Refrigerate at least 2 hours, dust with confectioners sugar, cut and serve."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Classic Lemon Bars"
   },
   {
     "recipe_id": "01d44f9500537450",
@@ -1681,7 +1743,8 @@
       "Cool in pan on a rack at least 30 minutes, then turn out and cool completely. Whisk glaze sugar with lemon juice to desired consistency and drizzle over loaf."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Starbucks-Style Lemon Loaf"
   },
   {
     "recipe_id": "8ef2455168f6940c",
@@ -1703,7 +1766,8 @@
       "1 cup (227 g) lukewarm water",
       "¼ cup (62 g) milk",
       "3 tbsp melted butter"
-    ]
+    ],
+    "title": "Overnight Brioche Cinnamon Buns"
   },
   {
     "recipe_id": "7a3c7177442a1c82",
@@ -1714,7 +1778,8 @@
       "Form heaping tablespoon-size balls using a 2-tbsp cookie scoop and place 2 inches apart. Bake 8-10 minutes until edges are golden. Cool on sheet 3-5 minutes, then on a rack."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "White Chocolate Chip Cookies"
   },
   {
     "recipe_id": "726dad988dfc9709",
@@ -1726,7 +1791,8 @@
       "Bake 50-60 minutes until a toothpick comes out clean. Cool in pans 5 minutes, then remove to a rack."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Zucchini Bread"
   },
   {
     "recipe_id": "4450a16e9d46ea51",
@@ -1739,7 +1805,8 @@
       "Whip heavy cream to soft peaks, add 1/4 cup confectioners sugar to start and more to taste and a large pinch of salt, then beat until firmer. Serve tart warm or at room temperature with cream."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "French Apple Tart"
   },
   {
     "recipe_id": "3b8274a6b78d66b9",
@@ -1751,7 +1818,8 @@
       "Pour into pan and place on a sheet on the middle oven rack. Bake 30 minutes, then lower oven to 300 F and bake 40 to 45 minutes until a knife comes out clean."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Pear Bread"
   },
   {
     "recipe_id": "83e5214adf6449e3",
@@ -1787,7 +1855,8 @@
       "Bake 20 minutes, remove foil and bake another 20 to 30 minutes until golden and bubbling. Cool completely for a firmer filling."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Triple Berry Lattice Pie"
   },
   {
     "recipe_id": "14398c52fec49cc7",
@@ -1799,7 +1868,8 @@
       "Bake 8 to 10 minutes until edges are lightly browned and centers are soft and puffy; they settle as they cool. Rest on the sheet a few minutes, then transfer to a rack."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Chilled-Dough White Chocolate Macadamia Nut Cookies"
   },
   {
     "recipe_id": "80f073f11e368a7f",
@@ -1823,7 +1893,8 @@
       "For mini scones, make two 5-inch disks and cut eight wedges from each. Bake at 400 F about 15 minutes, or 18 minutes if frozen. Unbaked full-size scones can be frozen before brushing; brush with cream and bake from frozen 22 to 24 minutes at 400 F."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Bacon, Cheddar, and Chive Scones"
   },
   {
     "recipe_id": "0ef8e78c94a09ce1",
@@ -1870,7 +1941,8 @@
       "Switch oven to high broil. Stir in cheeses just enough to melt and distribute. Sprinkle with panko and Parmesan; broil a few minutes until browned. Rest 5 minutes; add optional parsley."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "One-Pot Baked Mac and Cheese"
   },
   {
     "recipe_id": "22e9653b056d8f80",
@@ -1882,7 +1954,8 @@
       "Bake 20 to 25 minutes until the pork reaches 145 F and the center of the stuffing reaches 165 F. Remove toothpicks before serving."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Baked Pork Chops Stuffed with Spinach and Cheese"
   },
   {
     "recipe_id": "23780ea5082674af",
@@ -1931,7 +2004,8 @@
       "Transfer to a foil-lined sheet, brush with sauce and broil 5 to 10 minutes until slightly caramelized. Warm remaining sauce. Brush brisket again and slice across the grain or chop; serve with sauce."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Brisket"
   },
   {
     "recipe_id": "74a27b7903cb4375",
@@ -1944,7 +2018,8 @@
     "review_notes": [],
     "ingredient_corrections": {
       "2 large boneless": "2 large boneless, skinless chicken breasts, cooked and diced"
-    }
+    },
+    "title": "Chicken Salad"
   },
   {
     "recipe_id": "c6d3165b65a79007",
@@ -1955,7 +2030,8 @@
       "Heat grill or skillet to medium, about 350 to 400 F. Cook thick patties 3 to 4 minutes per side or thin patties 2 minutes per side, checking that ground beef reaches 160 F. Serve warm with buns and toppings."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Hamburger Patties (Grilled or Stovetop)"
   },
   {
     "recipe_id": "f09258240df26dbc",
@@ -1968,7 +2044,8 @@
       "Bake on lower rack 30 to 35 minutes until golden and bubbling, removing shield for the last 5 minutes if needed. Cool on a rack at least 10 minutes."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "From-Scratch Chicken Pot Pie"
   },
   {
     "recipe_id": "4f46421ceab585ce",
@@ -1982,7 +2059,8 @@
       "Cool completely, then pipe icing crosses and serve."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Sourdough Hot Cross Buns"
   },
   {
     "recipe_id": "66ca76d4a37302ba",
@@ -2028,7 +2106,8 @@
       "Move rack about 5 inches from broiler. Broil 2 to 3 minutes until lightly browned, watching closely, then toss and broil another 1 to 2 minutes until crisp, watching closely. Serve warm."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Crispy Oven-Baked Breakfast Potatoes"
   },
   {
     "recipe_id": "5d9e84c12db2ea7d",
@@ -2039,7 +2118,8 @@
       "Bake 10 minutes, flip and bake another 10 minutes or until bacon is crisp. If baking from frozen, add about 5 minutes."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Brown Sugar Bacon-Wrapped Smokies"
   },
   {
     "recipe_id": "470871117d5bcb8d",
@@ -2050,7 +2130,8 @@
       "Rub each toast with a peeled garlic clove. Top with tomato mixture and serve immediately, or serve the topping alongside."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Bruschetta"
   },
   {
     "recipe_id": "ae23ff1f3a794f7d",
@@ -2099,7 +2180,8 @@
       "Discard bay leaf and season with salt and pepper. If desired, add a pinch of crushed red pepper flakes and extra Italian seasoning to taste. Serve warm, refrigerate sealed up to 3 days or freeze up to 3 months."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Cabbage, Sausage, and Potato Soup"
   },
   {
     "recipe_id": "f82ab5b53548b241",
@@ -2123,7 +2205,8 @@
       "Whisk Dijon and maple syrup; drizzle over sprouts and serve warm."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Candied Bacon-Wrapped Brussels Sprouts with Maple-Dijon Glaze"
   },
   {
     "recipe_id": "11bdc1a670b73b74",
@@ -2136,7 +2219,8 @@
       "Bake 30 minutes and garnish with basil."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Caprese Lasagna Roll-Ups"
   },
   {
     "recipe_id": "e2b91941f8a205d0",
@@ -2175,7 +2259,8 @@
       "Bake uncovered about 25 minutes until hot and bubbly and cheese melts. Rest 5 minutes and garnish with parsley if desired."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Chicken, Bacon, and Ranch Penne Bake"
   },
   {
     "recipe_id": "7ba2234ba5c64d7d",
@@ -2186,7 +2271,8 @@
       "Spread one-quarter of the filling on each tortilla, roll tightly and wrap. Refrigerate at least 1 hour, then slice into 1-inch pieces."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Chicken-Cranberry Pinwheels"
   },
   {
     "recipe_id": "6c429d76f876884b",
@@ -2209,7 +2295,8 @@
       "Grill over medium-high, cook on an oiled grill pan, or broil on a sheet for about 10 to 12 minutes, turning occasionally, until chicken reaches 165 F. Discard the used marinade. Sprinkle with parsley."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Chicken Kebabs with Vegetables"
   },
   {
     "recipe_id": "7ed28b80aae35f38",
@@ -2232,7 +2319,8 @@
       "Bake 25 minutes, ensuring the chicken reaches 165 F. Top with sauce and remaining mozzarella; bake about 3 minutes more until melted and bubbling. Serve with additional sauce and grated cheese if desired."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Chicken Rollatini alla Parmigiana with Spinach"
   },
   {
     "recipe_id": "23b935ab8cb7f4c0",
@@ -2247,7 +2335,8 @@
     "review_notes": [],
     "ingredient_corrections": {
       "¼ cup whole milk (optional)": "1/4 cup whole milk or cream (optional)"
-    }
+    },
+    "title": "Chicken and Spinach Tortellini Soup"
   },
   {
     "recipe_id": "3976946a936b8c35",
@@ -2258,7 +2347,8 @@
       "Mix in 1 cup mozzarella and Parmesan. Transfer to dish, top with remaining 1/2 cup mozzarella and bake about 10 minutes until melted and bubbly."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Chicken, Spinach, and Tomato Pasta Bake"
   },
   {
     "recipe_id": "a1260be46a5bf8e2",
@@ -2293,7 +2383,8 @@
       "Gather pastry edges and seal. Brush all over with beaten egg and bake 15 to 20 minutes until golden. Serve by the slice or with crackers."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Cranberry and Pecan Brie en Croute"
   },
   {
     "recipe_id": "5ee8dd241bc7489e",
@@ -2316,7 +2407,8 @@
       "Remove from heat, top with remaining bacon and serve."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Creamy Chicken and Tortellini with Asparagus and Bacon"
   },
   {
     "recipe_id": "624ce3a72e5d67ac",
@@ -2328,7 +2420,8 @@
       "Serve warm with additional Parmesan."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Creamy Chicken Gnocchi Soup"
   },
   {
     "recipe_id": "89eee9468e7af64c",
@@ -2346,7 +2439,8 @@
     "ingredient_corrections": {
       "50 g Parmigiano cheese ((3.5 oz) grated Strict vegetarians should use vegetarian parmesan)": "50 g (1.76 oz) Parmigiano cheese, grated; vegetarian Parmesan if needed",
       "50 g butter ((3.5 oz))": "50 g (1.76 oz) butter"
-    }
+    },
+    "title": "Creamy Linguine al Limone"
   },
   {
     "recipe_id": "54592a0a9601edaf",
@@ -2357,7 +2451,8 @@
       "Place rolls on a baking sheet and bake at 400 F for 20 minutes or until golden."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Creamy Spinach Roll-Ups"
   },
   {
     "recipe_id": "f5c16e4ed9d162f2",
@@ -2379,7 +2474,8 @@
       "Whisk cornstarch into 1/4 cup cooking liquid or water and stir back into pot. Add broccoli and cook on high about 20 minutes until tender. Season and serve over rice with sesame seeds if desired."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Slow Cooker Beef and Broccoli"
   },
   {
     "recipe_id": "60f70e1573154d68",
@@ -2390,7 +2486,8 @@
       "About 30 minutes before serving, shake coconut cream and stir in half the can. Cover and finish cooking 30 minutes. Stir and serve over rice."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Slow Cooker Chicken Curry"
   },
   {
     "recipe_id": "3b6299e147e6d5de",
@@ -2402,7 +2499,8 @@
       "Gradually stir sauce into soup. Adjust salt and pepper, keep warm and garnish with parsley if desired."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Slow Cooker Chicken and Wild Rice Soup"
   },
   {
     "recipe_id": "6f3298b19e49fecf",
@@ -2413,7 +2511,8 @@
       "Add salt and mash until smooth. Adjust seasoning, keep warm and garnish as desired."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Slow Cooker Mashed Potatoes"
   },
   {
     "recipe_id": "3bd3152ebe712c9d",
@@ -2425,7 +2524,8 @@
       "For gravy, melt butter over medium heat and whisk in flour about 1 minute. Whisk in half the drippings or broth until smooth, then the remainder. Cook 3 to 4 minutes until nearly thick enough; rest briefly and season to taste."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Slow Cooker Turkey Breast"
   },
   {
     "recipe_id": "3a3d8553a0a6207a",
@@ -2460,7 +2560,8 @@
       "Bake 25 minutes covered, then 8 to 10 minutes uncovered until golden; the center should reach about 195 F (90 C). Cool on a rack at least 20 minutes before slicing. Store covered at room temperature up to 1 week."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Crusty No-Knead Cranberry-Nut Bread"
   },
   {
     "recipe_id": "b734f22697629931",
@@ -2487,7 +2588,8 @@
       "Transfer to the sheet, top with marinara and mozzarella and bake 18 to 20 minutes."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Chicken Parmesan"
   },
   {
     "recipe_id": "0a70f8484296b6f4",
@@ -2499,7 +2601,8 @@
       "Remove lid and bake another 10 to 15 minutes until deeply browned. Transfer to a rack and cool at least 30 minutes before slicing."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Crusty French Bread"
   },
   {
     "recipe_id": "376d69ead5488dc4",
@@ -2511,7 +2614,8 @@
       "Carefully transfer dough and parchment to hot Dutch oven. Cover and bake 45 minutes, then uncover and bake 10 to 15 minutes until cooked through and golden. Cool slightly before slicing."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Jalapeno Cheddar Bread"
   },
   {
     "recipe_id": "9b7637caf55faeae",
@@ -2522,7 +2626,8 @@
       "Bake 15 minutes, stir sprouts and sausage and flip pierogies. Bake another 15 minutes."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Sheet Pan Kielbasa, Pierogi, and Brussels Sprouts"
   },
   {
     "recipe_id": "644ef7f608298d52",
@@ -2535,7 +2640,8 @@
       "Before serving, melt 4 tbsp butter, add 2 to 4 grated garlic cloves and cook over medium heat 30 to 45 seconds until lightly toasted, or add garlic off heat for a raw flavor. Brush over focaccia and slice."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "No-Knead Focaccia"
   },
   {
     "recipe_id": "da5f49a43a8d955d",
@@ -2545,7 +2651,8 @@
       "Drain sun-dried tomatoes. Thread two tortellini and two tomato strips alternately onto each small skewer. Refrigerate until serving."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Pesto Tortellini Skewers"
   },
   {
     "recipe_id": "c6c890d704a35374",
@@ -2557,7 +2664,8 @@
       "Alternatively, add everything at the start and cook 4 hours on high or 8 hours on low."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Pot Roast with Onion Soup Mix (Oven or Slow Cooker)"
   },
   {
     "recipe_id": "dc7bf8e544097b13",
@@ -2569,7 +2677,8 @@
       "Return to an oven-safe skillet or casserole dish. Bake about 30 minutes until the thickest part reaches 165 F."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Spinach and Artichoke Stuffed Chicken"
   },
   {
     "recipe_id": "dc577b8842f2638e",
@@ -2581,7 +2690,8 @@
       "Brush tops with beaten egg and carefully place on hot sheet. Bake 10 to 15 minutes until golden. Serve with jam and clotted cream."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "English Scones"
   },
   {
     "recipe_id": "259608fe45ef0ab5",
@@ -2601,7 +2711,8 @@
       "Adjust seasoning and cover until ready to use."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Vinaigrette"
   },
   {
     "recipe_id": "9fde33587b6f4e22",
@@ -2612,7 +2723,8 @@
       "Heat oven to 350 F. Uncover casserole and sprinkle topping evenly over it. Bake uncovered 45 to 60 minutes, depending on desired softness."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "French Toast Casserole"
   },
   {
     "recipe_id": "5f29df71c7a5234a",
@@ -2638,7 +2750,8 @@
       "Arrange on sheet and bake 12 to 15 minutes until golden. Cool slightly and garnish with parsley."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Garlic Parmesan Cheeseburger Bombs"
   },
   {
     "recipe_id": "f8a41f4e11ed6376",
@@ -2650,7 +2763,8 @@
       "Whisk glaze ingredients using 1 tbsp milk for a thicker glaze or 2 tbsp for a regular glaze. Dip donuts once cool enough to handle and let glaze set on rack. Store covered up to 2 days."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Glazed Lemon Poppy Seed Doughnuts"
   },
   {
     "recipe_id": "837f3646c2cc1166",
@@ -2662,7 +2776,8 @@
       "Bake at 350 F for 30 minutes or until bubbly. Cool 5 minutes before serving."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Gluten-Free Cheesy Vegetable \"Pasta\" Bake"
   },
   {
     "recipe_id": "a2835dbfe9c504c2",
@@ -2707,7 +2822,8 @@
       "Spread goat cheese on toasts, top with thick nectarine slices, drizzle with syrup and sprinkle with basil. Serve immediately."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Grilled Nectarine and Cheese Crostini"
   },
   {
     "recipe_id": "821cfad0fc976dcf",
@@ -2773,7 +2889,8 @@
       "1 tbsp Italian seasoning",
       "3/4 cup extra-virgin olive oil",
       "Salt and pepper to taste"
-    ]
+    ],
+    "title": "Chicken Pasta Salad with Avocado, Tomato, and Basil"
   },
   {
     "recipe_id": "e47b2615ddfa3ed9",
@@ -2798,7 +2915,8 @@
       "Cover with foil and bake 30 minutes. Uncover, stir gently and roast another 30 minutes until tender and browned."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Herb-Roasted Potatoes"
   },
   {
     "recipe_id": "d7fc44fddbb1b256",
@@ -2877,7 +2995,8 @@
       "Cool 1 to 2 minutes until sugar hardens; serve with crostini, crackers or vegetables."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Brie with Caramelized Honey"
   },
   {
     "recipe_id": "59efcc7fa8f404b1",
@@ -2901,7 +3020,8 @@
       "For the oven, bake frozen meatballs in one layer in a 9 x 13-inch pan at 375 F (191 C) for 14 to 16 minutes or according to package directions. Simmer the sauce ingredients in a saucepan over medium heat about 5 minutes until slightly thickened, then toss with meatballs. Serve as an appetizer or over rice or noodles."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Honey Garlic Meatballs (Air Fryer, Slow Cooker, or Instant Pot)"
   },
   {
     "recipe_id": "83f2f612de373a82",
@@ -2939,7 +3059,8 @@
       "After 2 hours of proofing, heat oven to 425 F. For loaves, flip and gently stretch each ball into a rectangular shape; transfer to a lined sheet. Bake loaves or rolls 20 to 25 minutes until golden. Cool on a rack 20 to 30 minutes before slicing."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Homemade Ciabatta"
   },
   {
     "recipe_id": "444730762a2c96d0",
@@ -2951,7 +3072,8 @@
       "Use a slotted spoon to fill buns with chicken and top with slaw."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Slow Cooker Pulled Chicken Sandwiches"
   },
   {
     "recipe_id": "ba35a6cc7ac28dfb",
@@ -2976,7 +3098,8 @@
       "Add ravioli and 1 tbsp oil over medium-low and toss. Add salt or capers if needed and serve topped with Parmesan."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Ravioli with Spinach, Artichokes, Capers, and Sun-Dried Tomatoes"
   },
   {
     "recipe_id": "bff5bcefb0c7ee21",
@@ -2988,7 +3111,8 @@
       "Stir in the spinach after the pasta is cooked and let it wilt. Serve with grated Parmesan."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Italian Sausage Soup"
   },
   {
     "recipe_id": "2dfc2ad0b4a837c1",
@@ -3000,7 +3124,8 @@
       "Add meatballs and chicken broth and bring to a simmer. Reduce to medium-low, add pasta and cook 8 to 10 minutes until pasta is tender and meatballs reach 165 F. Remove from heat, fold in spinach until wilted and season. Serve with Parmesan and bread."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Italian Wedding Soup with Sausage Meatballs"
   },
   {
     "recipe_id": "364404997f9cc8fd",
@@ -3012,7 +3137,8 @@
       "Add meatballs and pasta. Cover and simmer 10 minutes, stirring every couple of minutes so pasta does not stick. Adjust seasoning and garnish with Parmesan."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Italian Wedding Soup with Beef and Pork Meatballs"
   },
   {
     "recipe_id": "b1ab06c8f50c02a4",
@@ -3024,7 +3150,8 @@
       "Roast 15 minutes, tent with foil and roast another 15 minutes or until pork reaches 145 F (62 C). Rest loosely covered 10 minutes before slicing. Serve with reserved sauce and optional rosemary and orange."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Roasted Pork Tenderloin"
   },
   {
     "recipe_id": "346355e7e2516df1",
@@ -3088,7 +3215,8 @@
       "Toss with sauce and 1/2 cup reserved water, adding more water as needed. Season with salt and serve with Parmesan and pepper."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Low-Calorie Fettuccine Alfredo"
   },
   {
     "recipe_id": "95edd2f99f138d19",
@@ -3148,7 +3276,8 @@
       "Refrigerate until serving, in an airtight container for up to two days. If desired, drizzle with honey and serve with crackers, warm crostini, toothpicks or pretzel sticks."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Mini Cranberry-Pecan Goat Cheese Balls"
   },
   {
     "recipe_id": "18334f0316399179",
@@ -3188,7 +3317,8 @@
       "Roll into 1-inch balls. Serve immediately, refrigerate in a sealed container for up to 1 week, or freeze for up to 3 months."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "No-Bake Energy Bites"
   },
   {
     "recipe_id": "defac14d73d1a922",
@@ -3234,7 +3364,8 @@
     "review_notes": [],
     "ingredient_corrections": {
       "½ tsp salt (or to taste)": "½ tsp salt (optional, or to taste)"
-    }
+    },
+    "title": "Pumpkin Chocolate Chip Oatmeal Muffins"
   },
   {
     "recipe_id": "71fe076d9d7c22d1",
@@ -3247,7 +3378,8 @@
       "Remove from heat and slowly stir in the Parmesan. Stir in chopped parsley and add more Cajun seasoning to taste."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "One-Pot Cajun Chicken Alfredo"
   },
   {
     "recipe_id": "a09b29314f22e2f8",
@@ -3260,7 +3392,8 @@
       "If using, stir in the spinach and sun-dried tomatoes until the spinach wilts. Remove from heat, top with black pepper and a pinch of crushed red pepper, and serve."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "One-Pot Creamy Pesto Chicken Pasta"
   },
   {
     "recipe_id": "183b621518644a1d",
@@ -3285,7 +3418,8 @@
       "Arrange in the dish and top each breast with a piece of butter. Bake for about 18 to 20 minutes, until the internal temperature reaches 165 F. Broil for 1 to 3 minutes to brown, then serve."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Oven-Baked Chicken Breast"
   },
   {
     "recipe_id": "46cb8283f4dc8bf5",
@@ -3297,7 +3431,8 @@
       "Tent loosely with foil and rest for 10 to 15 minutes. Transfer to a cutting board and slice thinly against the grain."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Oven-Roasted Tri-Tip"
   },
   {
     "recipe_id": "7657fa963fcef0d7",
@@ -3338,7 +3473,8 @@
       "Bring to a gentle simmer and cook for 20 minutes, adding more wine if needed as it reduces. Add the spinach and let wilt. Season with salt and pepper, make sure the chicken is done, and serve with a grain of your choice."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Paprika Chicken and Spinach with White Wine, Butter, and Thyme Sauce"
   },
   {
     "recipe_id": "bffc646319269c8a",
@@ -3376,7 +3512,8 @@
     "review_notes": [],
     "ingredient_corrections": {
       "1 recipe Citrus Lime Vinaigrette": "1 recipe prepared citrus lime vinaigrette"
-    }
+    },
+    "title": "Pulled Pork, Cabbage, and Arugula Salad"
   },
   {
     "recipe_id": "507ace9ed28c8f6d",
@@ -3412,7 +3549,8 @@
       "Roast about 30 minutes, until potatoes are tender and pork reaches 145 F. Garnish with parsley."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Sheet Pan Ranch Pork Chops and Potatoes"
   },
   {
     "recipe_id": "ab292ef4338f5e7a",
@@ -3424,7 +3562,8 @@
     "needs_review": true,
     "review_notes": [
       "A verified refrigerator storage duration was not established for this specific recipe. For shelf-stable canning, use a tested recipe and processing method."
-    ]
+    ],
+    "title": "Raspberry-Peach Jam"
   },
   {
     "recipe_id": "b06beab61d81d33e",
@@ -3437,7 +3576,8 @@
       "Roast about 2 hours 20 minutes to 3 hours 30 minutes, until the thickest thigh reaches 175 F without touching bone and the breast reaches 165 F. Tent with foil as needed. Rest 30 to 60 minutes before carving."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Roast Turkey"
   },
   {
     "recipe_id": "1e61872fcc32b829",
@@ -3448,7 +3588,8 @@
       "Serve immediately or cover and refrigerate."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Salami Rose Appetizer"
   },
   {
     "recipe_id": "94df4aa0413a1db4",
@@ -3496,7 +3637,8 @@
       "Add tomatoes, chicken broth, kidney beans and corn. Bring to a boil, reduce heat and simmer 30 to 45 minutes until thickened. Adjust seasoning and add desired garnishes."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Turkey Chili"
   },
   {
     "recipe_id": "e91cf8eb7af15735",
@@ -3509,7 +3651,8 @@
       "With oiled fingers, dimple and gently stretch dough nearly to the edges. Sprinkle generously with sea salt and bake about 25 minutes until golden. Transfer to a rack and cool at least 20 minutes."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Sourdough Focaccia"
   },
   {
     "recipe_id": "06a481428661d8d5",
@@ -3524,7 +3667,8 @@
       "For tomato pizza, add 2 tablespoons tomato sauce, mozzarella, Parmesan, olive oil and salt; add basil after baking. For kale pizza, use creme fraiche, garlic, Parmesan and oiled, salted kale. For scallion pizza, use creme fraiche and Parmesan, then spoon over hot olive oil cooked with scallions and red pepper flakes after baking."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Sourdough Pizza Crust"
   },
   {
     "recipe_id": "94c32d2f5baa3cc2",
@@ -3546,7 +3690,8 @@
       "Cover and cook on low 7 to 8 hours or high 3 to 4 hours. Stir in spinach until wilted and serve with Parmesan."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Slow Cooker Sausage, Spinach, and White Bean Soup"
   },
   {
     "recipe_id": "643e1fd5fceab106",
@@ -3558,7 +3703,8 @@
       "Remove beef and cool slightly. Discard bay leaves and skim fat from juices. Shred beef and return to sauce. Serve over rice with desired garnishes."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Slow Cooker Barbacoa"
   },
   {
     "recipe_id": "b6b8659d8e5eb859",
@@ -3575,7 +3721,8 @@
     "review_notes": [],
     "ingredient_corrections": {
       "5 cups all purpose flour-(680 g)": "680 g all-purpose flour (weigh for accuracy; source also lists 5 cups)"
-    }
+    },
+    "title": "Sourdough Bagels"
   },
   {
     "recipe_id": "c5afc68f6602389d",
@@ -3597,7 +3744,8 @@
     "needs_review": true,
     "review_notes": [
       "The publisher’s structured recipe data omits most instructions; the restored draft was checked against the full original page. The comparison report may still show an incomplete structured source."
-    ]
+    ],
+    "title": "Sourdough Bread"
   },
   {
     "recipe_id": "74da4d4ff00c8590",
@@ -3654,7 +3802,8 @@
       "Fill peppers and stand in a small baking dish, preferably 8 by 8 inches. Pour remaining sauce over them, cover with foil and bake 45 minutes. Uncover, add cheese and bake until melted."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Stuffed Bell Peppers"
   },
   {
     "recipe_id": "1342a595138f46da",
@@ -3678,7 +3827,8 @@
       "Spread in a greased 9-by-13-inch dish. Cover with foil and bake 30 minutes; uncover and bake 15 to 25 minutes until cooked through. Broil briefly for additional browning if desired."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Stuffing"
   },
   {
     "recipe_id": "19975faee4cb108f",
@@ -3690,7 +3840,8 @@
       "Rest for a few minutes, remove toothpicks and serve with fresh spinach, sun-dried tomatoes and optional grilled vegetables."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Sun-Dried Tomato Stuffed Chicken"
   },
   {
     "recipe_id": "8ae1e024f280f52f",
@@ -3725,7 +3876,8 @@
       "Fluff rice and toss with chopped vegetables and cashews. Add peanut sauce to taste and serve with lime wedges."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Thai Cashew Coconut Rice with Ginger-Peanut Sauce"
   },
   {
     "recipe_id": "4947069a2ca15685",
@@ -3737,7 +3889,8 @@
       "Adjust salt and add chili flakes or lime as desired. Garnish with roasted peanuts, cilantro and lime wedges."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Thai Noodle Salad with Peanut Sauce"
   },
   {
     "recipe_id": "1197bae99f3136e9",
@@ -3748,7 +3901,8 @@
       "Flip when bubbles appear and cook the other side until golden. Serve with butter and syrup."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Fluffy Buttermilk Pancakes"
   },
   {
     "recipe_id": "430d15f411fa9323",
@@ -3758,7 +3912,8 @@
       "Transfer to a jar and refrigerate until serving. Keep refrigerated up to one week."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Homemade Ranch Salad Dressing"
   },
   {
     "recipe_id": "5d10a79951176444",
@@ -3772,7 +3927,8 @@
       "Bake on the center rack 20 to 25 minutes, then flip for 1 to 2 minutes or less to cook the bottoms. Cool on a rack. Store in a plastic bag at room temperature up to 2 days or freeze wrapped up to 3 months."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Overnight Soft and Chewy Sourdough Bagels"
   },
   {
     "recipe_id": "a0f5aab1948ca287",
@@ -3783,7 +3939,8 @@
       "Mix topping flour, brown sugar, butter and salt until moist and clumpy; stir in pecans. Sprinkle over filling and bake 25 to 30 minutes until mostly set and golden. Serve hot."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Sweet Potato Casserole"
   },
   {
     "recipe_id": "83bd55a1099dad25",
@@ -3795,7 +3952,8 @@
       "Reduce to a simmer. Carefully puree about half the soup, approximately 5 cups, in a blender, then return it to the pot; alternatively use an immersion blender. Stir in sour cream and reserved bacon and simmer 15 minutes. Serve with desired toppings."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Potato Soup"
   },
   {
     "recipe_id": "f7cf567914b11279",
@@ -3806,7 +3964,8 @@
       "Season toast with a little salt, spoon tomato mixture on top and finish with black pepper. Serve immediately."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Tomato-Basil Bruschetta (Julie & Julia Style)"
   },
   {
     "recipe_id": "270d5a4c1c385462",
@@ -3854,7 +4013,8 @@
       "Add remaining ingredients, return to a simmer and adjust seasoning. Cover and cook over low heat about 20 minutes. Garnish with sour cream, cilantro, chives or green onion."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Verde Chicken Soup"
   },
   {
     "recipe_id": "4e30e01538add480",
@@ -3866,7 +4026,8 @@
       "Mix the ranch ingredients in a jar until creamy. Serve tacos with ranch, avocado, red onion and desired toppings."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Cheesy Baked Chipotle Chicken Tacos with Cilantro-Lime Ranch"
   },
   {
     "recipe_id": "267827bb53449d95",
@@ -3878,7 +4039,8 @@
       "Cover with foil, keeping it from touching the cheese. Bake 25 minutes, uncover and bake another 25 minutes. Rest about 15 minutes before cutting."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Lasagna"
   },
   {
     "recipe_id": "e5b78f4596cc5694",
@@ -3889,7 +4051,8 @@
       "Whisk soy sauce, sesame oil, rice vinegar, green onions, cilantro, sesame seeds, ginger, red pepper flakes, salt and pepper. Toss with the salad. Serve at room temperature or chilled; use gluten-free tamari if needed."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Asian Quinoa Salad"
   },
   {
     "recipe_id": "4ac902c87adabbef",
@@ -3926,7 +4089,8 @@
       "Add wet ingredients to dry, stir in melted coconut oil and fold in mini dark chocolate chips. Pour into pan and bake 45 to 55 minutes. Cool on a rack."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Grain-Free Chocolate Chip Pumpkin Bread"
   },
   {
     "recipe_id": "56739d4f85651f00",
@@ -3937,7 +4101,8 @@
       "Bake 30 to 40 minutes until set. Cool slightly, cut into squares and serve warm with desired fruit, nuts, milk, cream or sweetener."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Amish Baked Oatmeal"
   },
   {
     "recipe_id": "6cbd744e20db7f3b",
@@ -3948,7 +4113,8 @@
       "With slightly damp hands, press into the pan. Bake 20 minutes until a shade darker. Cool in the pan on a rack, lift out and cut into 16 squares."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Apple, Oat, and Date Bars"
   },
   {
     "recipe_id": "5c2fec5b1dcb69e4",
@@ -3969,7 +4135,8 @@
       "Whisk or shake dressing ingredients until smooth and adjust seasoning. Toss quinoa, edamame and vegetables with dressing. Top with roasted cashews and red pepper flakes."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Asian Edamame and Peanut Crunch Salad"
   },
   {
     "recipe_id": "58a597b94dd6bd49",
@@ -3981,7 +4148,8 @@
       "Toss meatballs with sauce. Serve over brown rice with extra sauce, green onions and sesame seeds."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Asian-Glazed Turkey Meatballs"
   },
   {
     "recipe_id": "d517084e651be2a8",
@@ -4019,7 +4187,8 @@
     "review_notes": [],
     "additional_ingredients": [
       "Avocado oil spray"
-    ]
+    ],
+    "title": "Beef and Sweet Potato Sliders"
   },
   {
     "recipe_id": "4387f3f36c43e3e8",
@@ -4043,7 +4212,8 @@
       "Return the beef to the pan with the prepared sauce. Stir and cook 1 to 2 minutes until coated and the sauce thickens slightly. Garnish with 2 chopped green onions and optional sesame seeds; serve alone or with optional steamed rice."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Beef Stir-Fry with Vegetables"
   },
   {
     "recipe_id": "acbd4f0eb7615d8d",
@@ -4056,7 +4226,8 @@
       "Cool about 1 hour, lift out using the parchment and cool completely on a rack. Cut into 16 squares."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Zucchini Brownies"
   },
   {
     "recipe_id": "f7f483b0f5a0a3b6",
@@ -4068,7 +4239,8 @@
       "Remove from heat and serve with the lemon wedges, squeezing fresh juice over the fish."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Blackened Mahi-Mahi"
   },
   {
     "recipe_id": "c8db6427204a389e",
@@ -4081,7 +4253,8 @@
       "Drizzle with dressing to taste or serve it on the side. Serve immediately."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Burrata Salad"
   },
   {
     "recipe_id": "0d5d1840d06b99bb",
@@ -4103,7 +4276,8 @@
       "Sprinkle with 1/2 cup toasted sliced almonds and serve."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Crunchy Kale Salad"
   },
   {
     "recipe_id": "feb50c61f5c5cfae",
@@ -4131,7 +4305,8 @@
     "review_notes": [],
     "ingredient_corrections": {
       "1½ lb boneless skinless chicken breasts,": "1 1/2 lb boneless, skinless chicken breasts, cut into uniform 1 1/4-inch pieces"
-    }
+    },
+    "title": "Sheet Pan Chicken, Broccoli, and Sweet Potatoes"
   },
   {
     "recipe_id": "88af8536b025aefc",
@@ -4145,7 +4320,8 @@
       "Return the cooked chicken to the skillet, adding a few extra sage leaves if desired. Spoon sauce over the chicken and heat through for about 1 minute. Serve hot with brown rice or, if desired, quinoa, green beans or broccolini."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Chicken Saltimbocca"
   },
   {
     "recipe_id": "8697c8bdc7638b55",
@@ -4207,7 +4383,8 @@
       "Bake at 350 F for about 11 to 12 minutes, until the edges begin to brown. Cool on a rack."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Cranberry Almond Oat Cookies"
   },
   {
     "recipe_id": "d94e27ba88004a48",
@@ -4220,7 +4397,8 @@
       "Serve warm, garnished with 2 tablespoons chopped fresh parsley and rosemary if desired."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Creamy Turkey and Wild Rice Soup"
   },
   {
     "recipe_id": "d4ad1cc2d9782682",
@@ -4232,7 +4410,8 @@
       "Spoon about 1/4 cup filling into each butter lettuce leaf and serve."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Copycat P.F. Chang's Chicken Lettuce Wraps"
   },
   {
     "recipe_id": "d3c099dd1769c158",
@@ -4242,7 +4421,8 @@
       "Combine 1 lb grilled chicken, 9 oz baby spinach, 2 pitted and diced medium avocados, 1 cup crumbled feta, 3/4 cup toasted sliced almonds and 3/4 cup dried cranberries in a large bowl. Pour dressing over the salad, toss evenly and serve immediately."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Spinach Salad with Chicken, Cranberries, Avocado, and Orange Poppy Seed Dressing"
   },
   {
     "recipe_id": "b75809e8311fb43a",
@@ -4254,7 +4434,8 @@
       "Bake 18 to 20 minutes until the tops are golden brown. Cool on a wire rack."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Cranberry-Orange Scones"
   },
   {
     "recipe_id": "4bd9286a8c109d83",
@@ -4266,7 +4447,8 @@
       "Heat olive oil in the same skillet and brown chops about 5 minutes per side. Transfer the skillet to the oven and bake 20 to 30 minutes, until the center of the stuffing reaches 165 F and the pork reaches at least 145 F. Rest for at least 3 minutes before serving."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Cranberry-Stuffed Pork Chops"
   },
   {
     "recipe_id": "c9c44196673f1e45",
@@ -4277,7 +4459,8 @@
       "Combine rice, cucumber and herbs in a serving bowl; season with sea salt and pepper. Stir in chicken and peanuts. Top with diced avocado and sliced jalapeno, drizzle with dressing and toss gently. Garnish with lime wedges and extra herbs if desired."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Crispy Chicken and Herbed Rice Salad"
   },
   {
     "recipe_id": "0c090d2b72c6fcac",
@@ -4288,7 +4471,8 @@
       "Roast 35 to 45 minutes until golden and crisp, flipping halfway. Garnish with chopped parsley, chives and optional sea salt flakes; serve warm."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Crispy Garlic-Herb Roasted Potatoes"
   },
   {
     "recipe_id": "3ce10827caafaeae",
@@ -4299,7 +4483,8 @@
       "Remove chicken, shred with forks and return it to the pot. Whisk coconut milk and flour until smooth and stir in with the peas. Cook on high another 20 to 30 minutes. Ladle into bowls and add desired toppings."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Slow Cooker Creamy Green Chile Chicken Soup"
   },
   {
     "recipe_id": "f5aebcc0218356ed",
@@ -4310,7 +4495,8 @@
       "Remove, slice and serve with apples on top."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Slow Cooker Honey Pork and Apples"
   },
   {
     "recipe_id": "e18152db982a4558",
@@ -4324,7 +4510,8 @@
     "needs_review": true,
     "review_notes": [
       "The pressure-cooker method was adapted to thicken the sauce after cooking and has not been tested. Check the appliance manual for the minimum amount of thin liquid and its pressure-release instructions."
-    ]
+    ],
+    "title": "Tuscan Chicken (Slow Cooker or Instant Pot)"
   },
   {
     "recipe_id": "18b9c230a778c10c",
@@ -4334,7 +4521,8 @@
       "Remove pork and shred with two forks. Return to the slow cooker, stir in beans and cook on high another 20 minutes until heated through. Serve with desired toppings."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Slow Cooker Pork Chili Verde"
   },
   {
     "recipe_id": "30450d4b6cfb304d",
@@ -4345,7 +4533,8 @@
       "Remove cooked chicken, shred with two forks and return to the sauce. Garnish with green onions and sesame seeds. Serve with prepared cauliflower rice or cooked brown rice and steamed broccoli."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Slow Cooker Teriyaki Chicken"
   },
   {
     "recipe_id": "b94a729ef96e8550",
@@ -4390,7 +4579,8 @@
       "Add garlic and ginger and cook about 30 seconds. Return chicken, add sauce and bring to a boil. Cook, stirring frequently, 1 to 2 minutes until thickened. Remove from heat, stir in cashews and serve over rice or noodles."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Ground Chicken and Vegetable Stir-Fry"
   },
   {
     "recipe_id": "ec4313914d7292a1",
@@ -4401,7 +4591,8 @@
       "While steak cooks, whisk sauce ingredients, pour over salad and toss. Slice rested steak against the grain and serve over salad."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Thai Beef Salad"
   },
   {
     "recipe_id": "84c71644bae4a278",
@@ -4413,7 +4604,8 @@
       "Return steak and add sauce, whisking it again first if the starch has settled. Stir-fry about 3 minutes until sauce thickens and vegetables are bite-tender. Stir in sesame seeds and serve over rice, cauliflower rice or noodles. Refrigerate sealed leftovers up to 4 days."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Steak Stir-Fry with Extra Vegetables"
   },
   {
     "recipe_id": "c6e6cbb56f3cb431",
@@ -4436,7 +4628,8 @@
       "Bake 25 to 35 minutes, until a toothpick comes out clean; avoid overbaking."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Flourless Double Chocolate Peanut Butter Muffins"
   },
   {
     "recipe_id": "38d0adbbcae82bd9",
@@ -4507,7 +4700,8 @@
       "Remove and shred chicken with two forks or a stand mixer paddle. Return to the pot, stir in coconut milk and kale and cook 2 to 3 minutes until kale wilts. Add lemon juice, adjust salt and pepper, and serve."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Ginger Chicken Soup with Turmeric"
   },
   {
     "recipe_id": "5c3ad8e9282c7c47",
@@ -4518,7 +4712,8 @@
       "For chops thicker than 1 inch, transfer the skillet to the oven for another 5 to 10 minutes. For chops of any thickness, check with a meat thermometer and cook longer if needed until they reach 145 F. Rest for at least 3 minutes, then dredge the chops through the thick pan sauce before serving."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Glazed Pork Chops"
   },
   {
     "recipe_id": "ed54eba0d94468af",
@@ -4530,7 +4725,8 @@
       "Divide among the 10 prepared cavities, filling about three-quarters full. Bake on the middle rack 16 to 18 minutes until tops and edges are golden. Cool a few minutes and serve with butter or almond butter."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Gluten-Free Zucchini Muffins"
   },
   {
     "recipe_id": "dd5d7ea604d885fe",
@@ -4541,7 +4737,8 @@
       "Cook 3 to 5 minutes per side. Serve with maple syrup and desired toppings."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Gluten-Free Cottage Cheese Pancakes"
   },
   {
     "recipe_id": "763dd740355141dc",
@@ -4553,7 +4750,8 @@
       "Bake 30 minutes and immediately sprinkle with flaky salt. Cool completely before cutting into 9 squares. Serve or refrigerate for later."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Chocolate Chip Oatmeal Bars"
   },
   {
     "recipe_id": "41759d80f252aef9",
@@ -4564,7 +4762,8 @@
       "Combine tomatoes, onions and drained cucumber. Pour vinaigrette over and let stand at room temperature about 30 minutes. Add optional white beans and toss gently before serving."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Heirloom Tomato Salad with Cucumbers and Onion"
   },
   {
     "recipe_id": "c9116d6bcfc20250",
@@ -4619,7 +4818,8 @@
       "Place prepared kale in a large salad bowl, drizzle with dressing and massage leaves with clean hands for a few minutes. Add celery, cucumber, apple, pecans and cranberries."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Kale and Apple Salad"
   },
   {
     "recipe_id": "52d440bc78ea8adf",
@@ -4630,7 +4830,8 @@
       "Top with the reserved ingredients. Serve immediately or cover with plastic wrap and chill for 1 hour."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Kale Salad"
   },
   {
     "recipe_id": "d59cc08240423e0e",
@@ -4642,7 +4843,8 @@
       "Spoon marinara evenly over chicken. Cover with a lid or foil and bake about 25 to 30 minutes until the centers of the chicken and stuffing reach 165 F. Top each breast with mozzarella slices and bake uncovered another 2 minutes until melted. Sprinkle with fresh chopped basil."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Lasagna-Stuffed Chicken Breasts"
   },
   {
     "recipe_id": "2ed65b3d68947415",
@@ -4667,7 +4869,8 @@
       "Spread a large spoonful of meat sauce in the dish. Alternate layers of zucchini, cheese mixture and meat sauce until used. Top with remaining mozzarella and bake 20 to 25 minutes until bubbly and melted. Garnish with additional fresh basil if desired."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Low-Carb Zucchini Lasagna"
   },
   {
     "recipe_id": "fad096462c3062df",
@@ -4677,7 +4880,8 @@
       "Store in a Mason jar in the refrigerator."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Low-Calorie Balsamic Dressing with Greek Yogurt"
   },
   {
     "recipe_id": "7789b45fadd69b1f",
@@ -4688,7 +4892,8 @@
       "Add soy sauce or coconut aminos and orange juice; simmer 1 minute. Adjust seasoning, sprinkle with sesame seeds and remove from heat. Serve with brown rice or quinoa."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Sesame Chicken Stir-Fry"
   },
   {
     "recipe_id": "6656ec4bfae68226",
@@ -4725,7 +4930,8 @@
       "Store airtight in the refrigerator for 1 week or freezer for 1 month."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "No-Bake Mini Chocolate Chip Peanut Butter Oatmeal Energy Bites"
   },
   {
     "recipe_id": "530022c01d82fc65",
@@ -4737,7 +4943,8 @@
       "Pulse shredded coconut in a grinder or high-speed blender until it resembles powdered sugar. Transfer to a shallow plate and whisk in cinnamon. Cool muffins on a rack for a few minutes, roll in the coating and serve immediately."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Mini Pumpkin Oatmeal Doughnut Holes"
   },
   {
     "recipe_id": "3503eb71e2406879",
@@ -4749,7 +4956,8 @@
       "Roast 15 minutes, toss and turn, then roast another 10 to 20 minutes until vegetables are crisp-tender. Top with optional grated Parmesan and chopped parsley. Serve as is or over rice, quinoa or cooked cauliflower rice."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "One-Pan Italian Sausage and Vegetables"
   },
   {
     "recipe_id": "ca9b8d749bd49867",
@@ -4760,7 +4968,8 @@
       "Brush both sides with half the barbecue sauce and bake another 10 minutes. Brush the tops with remaining sauce and bake 10 to 15 minutes more, until the internal temperature reaches 165 F. Rest 5 to 10 minutes."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Oven-Roasted BBQ Chicken"
   },
   {
     "recipe_id": "8dfe2ac86742f311",
@@ -4818,7 +5027,8 @@
       "Return sliced steak and toss until heated through. Top with cheese, cover and cook about 2 minutes until melted. Garnish with chopped fresh parsley."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Philly Cheesesteak Skillet"
   },
   {
     "recipe_id": "c7761c07ca1c2353",
@@ -4830,7 +5040,8 @@
       "Roast 15 to 20 minutes, turning halfway, until crisp-golden and tender inside. Place pulled chicken between pairs of sweet potato rounds and add optional toppings. Serve hot."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Pulled Chicken and Sweet Potato Sliders"
   },
   {
     "recipe_id": "9db078ad1a1896a7",
@@ -4852,7 +5063,8 @@
       "Add hot cooked quinoa to spinach and garlic; toss and let stand a couple of minutes to lightly wilt the spinach. Stir in tomatoes, green onions, red wine vinegar and salt. Gently toss in avocado and adjust vinegar and salt. Serve warm, at room temperature or chilled."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Quinoa, Avocado, and Spinach Salad"
   },
   {
     "recipe_id": "d1d32e3e875b0348",
@@ -4867,7 +5079,8 @@
     "needs_review": true,
     "review_notes": [
       "The pressure-cooker method was adapted to thicken after pressure cooking and has not been tested. Check the appliance manual for minimum liquid and fill requirements."
-    ]
+    ],
+    "title": "Comforting Beef Stew"
   },
   {
     "recipe_id": "676f53d44af79424",
@@ -4878,7 +5091,8 @@
       "Shake dressing ingredients in a small jar or bowl until emulsified. Put chopped cucumber and avocado on a platter, slice corn from the cob and add it, then toss with dressing. Slice steak and toss with vegetables; serve immediately."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Summer Steak Salad"
   },
   {
     "recipe_id": "03eea903084d8885",
@@ -4902,7 +5116,8 @@
     "needs_review": true,
     "review_notes": [
       "The source lists balsamic vinaigrette in the dressing, but it is unclear whether balsamic vinegar was intended. Verify with the author or source before changing the ingredient."
-    ]
+    ],
+    "title": "Roasted Vegetable Salad with Maple-Balsamic Vinaigrette"
   },
   {
     "recipe_id": "e86ea766b131822d",
@@ -4913,7 +5128,8 @@
       "For the vinaigrette, whisk mustard, oil and vinegar, then whisk in rosemary and a pinch of salt and pepper. Toss greens with watercress and tomatoes; top with chicken, bacon and avocado and drizzle with dressing."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Rosemary Chicken, Bacon, and Avocado Salad"
   },
   {
     "recipe_id": "10aab0510ea7893b",
@@ -4924,7 +5140,8 @@
       "Top salad with salmon and dressing, toss and serve immediately. For meal prep, refrigerate in a sealed container for up to 2 days."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Chopped Salmon Salad"
   },
   {
     "recipe_id": "b74e6f68c8b582da",
@@ -4968,7 +5185,8 @@
       "Spread arugula on a platter or in a large bowl. Layer oranges and avocado on top, add pistachios and pomegranate seeds, then dress and toss lightly. Top with mint and serve."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Citrus Salad"
   },
   {
     "recipe_id": "b979917c88321db0",
@@ -4980,7 +5198,8 @@
       "Stir in cooked meat and corn. Add oregano, red pepper flakes, sea salt and black pepper to taste and cook 2 minutes until liquid reduces slightly. Adjust seasoning, garnish with parsley and serve with cooked brown rice or quinoa."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Ground Beef and Sweet Potato Skillet"
   },
   {
     "recipe_id": "4bedd2eff9d99732",
@@ -4992,7 +5211,8 @@
       "Bring to a gentle boil, add squash strands and cooked meat and submerge in the sauce. Simmer 2 minutes until heated through. Garnish with fresh chopped basil and a little Parmesan; serve warm."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Spaghetti Squash Skillet"
   },
   {
     "recipe_id": "ccf38e1c2a890a01",
@@ -5012,7 +5232,8 @@
       "Melt chocolate chips in a microwave-safe bowl or over a double boiler. Chop peanuts. Drizzle dates with chocolate and sprinkle with peanuts and sea salt flakes. Serve immediately; refrigerate leftovers in a sealed container for 3 to 4 days."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Snickers-Style Stuffed Dates"
   },
   {
     "recipe_id": "031c9d9097067673",
@@ -5023,7 +5244,8 @@
       "Grease a griddle or cast-iron skillet with melted butter or oil and heat over medium-low. Ladle 1/3 cup batter per pancake. Cook until bubbles form on top, flip gently and cook another 1 to 2 minutes until golden and cooked through. Serve warm with butter and maple syrup."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Sourdough Discard Pancakes"
   },
   {
     "recipe_id": "143cbdd00dff48ad",
@@ -5054,7 +5276,8 @@
       "Divide prepared vegetables among serving bowls, add steak and dressing, toss and serve immediately."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Steak and Avocado Salad Bowls"
   },
   {
     "recipe_id": "961ff28197383c18",
@@ -5065,7 +5288,8 @@
       "Remove the dish and crumble topping evenly over the fruit. Bake at 350 F for another 15 to 20 minutes until golden and crisp. Serve hot with frozen yogurt or ice cream of your choice."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Strawberry-Rhubarb Crisp"
   },
   {
     "recipe_id": "d3068ebd7c806254",
@@ -5078,7 +5302,8 @@
       "Divide 4 cups cooked rice, chicken and corn salad among 4 bowls. Add optional cilantro, jalapeno slices and other toppings."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Street Corn Chicken Rice Bowls"
   },
   {
     "recipe_id": "e79c33c542b91daa",
@@ -5099,7 +5324,8 @@
       "Pour sauce over and stir to coat. Serve immediately over brown rice, cauliflower rice or quinoa, or store airtight in the refrigerator for 3 to 4 days or freezer for up to 2 months."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Beef Stir-Fry for Meal Prep"
   },
   {
     "recipe_id": "0f533b9d9c1e21fb",
@@ -5109,7 +5335,8 @@
       "Heat a griddle over medium heat until hot and just beginning to smoke. Add batter, reducing heat if needed, and cook until golden brown on both sides. Serve with butter and honey or maple syrup."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Easy Sourdough Discard Pancakes"
   },
   {
     "recipe_id": "4351c8425bdff190",
@@ -5132,7 +5359,8 @@
       "Arrange avocado halves on a platter and spoon in the filling. Top with cheese, cilantro and the reserved salsa."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Taco-Stuffed Avocados"
   },
   {
     "recipe_id": "af6c3926f690eb51",
@@ -5143,7 +5371,8 @@
       "Add vegetables and cook 3 to 4 minutes. Pour in sauce and gently stir over medium-high heat another 1 to 2 minutes. Sprinkle with green onions and sesame seeds. Refrigerate in sealed containers up to 4 days."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Teriyaki Beef Stir-Fry"
   },
   {
     "recipe_id": "5ea76a54f0c1e1c6",
@@ -5154,7 +5383,8 @@
       "Add sauce to cooked chicken and continue cooking and stirring until thickened. Serve immediately with white or brown rice and vegetables of choice; garnish with sesame seeds and green onion."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Teriyaki Chicken Rice Bowls"
   },
   {
     "recipe_id": "b31f78d1e6fe2093",
@@ -5176,7 +5406,8 @@
       "Toss romaine, red cabbage, carrots, edamame, red and yellow bell pepper, green onions and cashews in a large bowl. Drizzle with dressing and serve."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Thai Cashew Chopped Salad with Ginger-Peanut Sauce"
   },
   {
     "recipe_id": "cd366908d253dc9d",
@@ -5189,7 +5420,8 @@
       "Serve with desired toppings. Refrigerate leftovers for 3 to 4 days."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Black Bean Burgers"
   },
   {
     "recipe_id": "d26078cb9a096416",
@@ -5199,7 +5431,8 @@
       "Place chopped romaine in a large bowl and top with buffalo chicken, cherry tomatoes, peppers, black beans, cheese and cilantro. Drizzle with olive oil and fresh lime juice, season with sea salt and pepper, and toss."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Buffalo Chicken Salad"
   },
   {
     "recipe_id": "aa83edf32360e776",
@@ -5210,7 +5443,8 @@
       "Divide evenly among 12 mini muffin cups in a silicone tray and sprinkle the tops lightly with extra chocolate chips. Bake 15 to 16 minutes until golden on top. Cool on a rack for 10 minutes."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Gluten-Free Mini Chocolate Chip Muffins"
   },
   {
     "recipe_id": "f20e940bacd90870",
@@ -5221,7 +5455,8 @@
       "Return cooked turkey and stir in tomatoes, seasonings and half the shredded cheese. Reduce to medium and simmer about 10 minutes until liquid is mostly reduced. Top with remaining cheese and let melt for a few minutes. Garnish with fresh cilantro and serve with lime wedges."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Turkey and Vegetable Skillet"
   },
   {
     "recipe_id": "a2a0c753eb61a7dc",
@@ -5257,7 +5492,8 @@
       "Store airtight at room temperature or refrigerated up to 1 week, or freeze up to 3 months."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Gluten-Free Fudge Brownies"
   },
   {
     "recipe_id": "778c024c9513e026",
@@ -5269,7 +5505,8 @@
       "For meal prep, divide among 4 sealed containers and refrigerate for 3 to 4 days."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Unstuffed Beef Egg Roll Stir-Fry"
   },
   {
     "recipe_id": "8d6e278ac1490213",
@@ -5280,7 +5517,8 @@
       "Add about half the dressing to the vegetables and toss gently. Add more gradually to the desired consistency and serve."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Vinegar Coleslaw (No Mayo)"
   },
   {
     "recipe_id": "0cb9dd4fb4ac0958",
@@ -5305,7 +5543,8 @@
     "review_notes": [],
     "additional_ingredients": [
       "1/2 cup frozen wild blueberries"
-    ]
+    ],
+    "title": "Wild Blueberry and Almond Baked Oatmeal"
   },
   {
     "recipe_id": "17d67c71f7509f53",
@@ -5327,7 +5566,8 @@
       "Bake at 400 F for 30 to 40 minutes until the chicken reaches an internal temperature of 165 F. Serve over rice or pasta."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "title": "Italian Chicken Bake"
   },
   {
     "recipe_id": "ea905701497b5c35",
@@ -5342,6 +5582,7 @@
     "review_notes": [],
     "ingredient_corrections": {
       "½ cup vegan chocolate chips (or regular chocolate chips)": "1/2 cup vegan chocolate chips"
-    }
+    },
+    "title": "Vegan Almond Cranberry Oatmeal Cookies"
   }
 ]
