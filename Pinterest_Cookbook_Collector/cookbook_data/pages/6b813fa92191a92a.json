@@ -1,0 +1,119 @@
+{
+  "recipe_id": "6b813fa92191a92a",
+  "source_url": "https://www.abeautifulplate.com/healthy-pumpkin-carrot-pecan-muffins/",
+  "boards": [
+    "Desserts"
+  ],
+  "pins": [
+    {
+      "board": "Desserts",
+      "pin_url": "https://www.pinterest.com/pin/183169909838117066/",
+      "pin_title": "Healthy Pumpkin Carrot Pecan Muffins"
+    }
+  ],
+  "collected_at": "2026-12-19T05:57:11.816325+00:00",
+  "page_title": "Healthy Pumpkin Carrot Pecan Muffins - A Beautiful Plate",
+  "publisher": "A Beautiful Plate",
+  "canonical_hint": "https://www.abeautifulplate.com/healthy-pumpkin-carrot-pecan-muffins/",
+  "recipe_data": [
+    {
+      "name": "Healthy Pumpkin Carrot Pecan Muffins",
+      "description": "Pumpkin carrot pecan muffins with chia seeds, grated carrot, and topped with pepita seeds. These texture filled muffins are so moist!",
+      "author": {
+        "@type": "Person",
+        "name": "Laura / A Beautiful Plate"
+      },
+      "recipeIngredient": [
+        "½ cup (60g) unbleached all-purpose flour",
+        "½ cup (60g) whole wheat pastry flour",
+        "1½ tablespoons chia seeds (optional)",
+        "1 teaspoon baking soda",
+        "1 teaspoon ground cinnamon",
+        "¼ teaspoon ground cardamom",
+        "⅛ teaspoon ground ginger",
+        "pinch ground allspice",
+        "pinch ground cloves",
+        "½ teaspoon kosher salt",
+        "¾ cup canned pumpkin puree",
+        "⅔ cup granulated sugar",
+        "3 tablespoons (45 mL) melted coconut oil or vegetable oil (at liquid state, canola, or safflower oil)",
+        "½ teaspoon pure vanilla extract",
+        "2 large eggs (room temperature)",
+        "1½ cups coarsely grated carrot (roughly 2-3 carrots)",
+        "⅓ cup coarsely chopped toasted pecans (or walnuts)",
+        "¼ cup zante currants or raisins (optional)",
+        "pumpkin (pepita) seeds (for topping (roughly 1 tablespoon))"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Preheat the oven to 375°F (190°C) with a rack in the center position. Line a standard 12-cup muffin tin with 9 paper liners. Set aside.",
+          "name": "Preheat the oven to 375°F (190°C) with a rack in the center position. Line a standard 12-cup muffin tin with 9 paper liners. Set aside.",
+          "url": "https://www.abeautifulplate.com/healthy-pumpkin-carrot-pecan-muffins/#wprm-recipe-44739-step-0-0"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "In a medium bowl, whisk together the all-purpose flour, whole wheat pastry flour, chia seeds, baking soda, cinnamon, cardamom, ginger, allspice, cloves, and salt. Set aside.",
+          "name": "In a medium bowl, whisk together the all-purpose flour, whole wheat pastry flour, chia seeds, baking soda, cinnamon, cardamom, ginger, allspice, cloves, and salt. Set aside.",
+          "url": "https://www.abeautifulplate.com/healthy-pumpkin-carrot-pecan-muffins/#wprm-recipe-44739-step-0-1"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "In a separate large mixing bowl, whisk together the pumpkin puree, sugar, melted coconut (or vegetable) oil, and vanilla unti smooth. Add the eggs, one at a time, and whisk until smooth. Add the flour mixture to the wet ingredients, stirring until all of the dry ingredients are just absorbed. Fold in the grated carrot, pecans, and currants (or raisins, if using).",
+          "name": "In a separate large mixing bowl, whisk together the pumpkin puree, sugar, melted coconut (or vegetable) oil, and vanilla unti smooth. Add the eggs, one at a time, and whisk until smooth. Add the flour mixture to the wet ingredients, stirring until all of the dry ingredients are just absorbed. Fold in the grated carrot, pecans, and currants (or raisins, if using).",
+          "url": "https://www.abeautifulplate.com/healthy-pumpkin-carrot-pecan-muffins/#wprm-recipe-44739-step-0-2"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Using a spring-loaded cookie scoop, distribute the batter among the 9 muffin cups. The batter should reach close to the top of each cup. Sprinkle the tops of the muffins evenly with pumpkin seeds.",
+          "name": "Using a spring-loaded cookie scoop, distribute the batter among the 9 muffin cups. The batter should reach close to the top of each cup. Sprinkle the tops of the muffins evenly with pumpkin seeds.",
+          "url": "https://www.abeautifulplate.com/healthy-pumpkin-carrot-pecan-muffins/#wprm-recipe-44739-step-0-3"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Bake for 20 to 22 minutes, or until the muffins top spring back when lightly pressed and a toothpick inserted in the center comes out clean. Allow the muffins to cool in the pan on a wire rack for 5 minutes, then remove from the pan and set on. a rack to cool completely. Muffins are best served slightly warm or at room temperature.",
+          "name": "Bake for 20 to 22 minutes, or until the muffins top spring back when lightly pressed and a toothpick inserted in the center comes out clean. Allow the muffins to cool in the pan on a wire rack for 5 minutes, then remove from the pan and set on. a rack to cool completely. Muffins are best served slightly warm or at room temperature.",
+          "url": "https://www.abeautifulplate.com/healthy-pumpkin-carrot-pecan-muffins/#wprm-recipe-44739-step-0-4"
+        }
+      ],
+      "prepTime": "PT20M",
+      "cookTime": "PT20M",
+      "totalTime": "PT45M",
+      "recipeYield": [
+        "9",
+        "9 Muffins"
+      ],
+      "recipeCategory": [
+        "Quick Breads and Muffins"
+      ],
+      "recipeCuisine": [
+        "American"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "servingSize": "1 serving",
+        "calories": "349 kcal",
+        "carbohydrateContent": "53 g",
+        "proteinContent": "7 g",
+        "fatContent": "13 g",
+        "saturatedFatContent": "6 g",
+        "cholesterolContent": "46 mg",
+        "sodiumContent": "313 mg",
+        "fiberContent": "5 g",
+        "sugarContent": "24 g",
+        "unsaturatedFatContent": "6 g"
+      },
+      "image": [
+        "https://www.abeautifulplate.com/wp-content/uploads/2014/09/healthy-pumpkin-carrot-pecan-muffins-1-8.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://www.abeautifulplate.com/wp-content/uploads/2014/09/healthy-pumpkin-carrot-pecan-muffins-1-8.jpg",
+    "https://www.abeautifulplate.com/wp-content/uploads/2014/09/healthy-pumpkin-carrot-pecan-muffins-1-13.jpg"
+  ],
+  "page_text": "Home » Recipes » Desserts » Quick Breads and Muffins » Healthy Pumpkin Carrot Pecan Muffins\nHealthy Pumpkin Carrot Pecan Muffins\nJump to Recipe\nby Laura on September 12, 2014 61\nThis post may contain affiliate links. Full privacy policy here.\nPumpkin carrot pecan muffins with chia seeds, grated carrot, and topped with pepita seeds. These texture filled muffins are so moist!\nThese Pumpkin Carrot Pecan Muffins are one of my favorite muffin recipes to date. Though they definitely fall into the category of pumpkin baked goods, they’re good enough to make year-round!\nThey are a light adaption of these pumpkin spelt muffins that I shared a long time ago. However, I’ve added a few more add-in’s, such as chia seeds, coconut oil, and have topped them off with pumpkin seeds.\nThese muffins are packed with lots of freshly grated carrot (one and a half cups to be exact!). I love the added texture that the grated carrots add, and although these muffins taste like pumpkin muffins, they have a lot more dimension.\nThey are ridiculously moist and flavorful.\nHealthy Pumpkin Carrot Pecan Muffins\n4.9 stars ( 23 ratings)\nPrint Pin Review Save Saved!\nYield: 9 Muffins\nPrep: 20 minutes minutes\nCook: 20 minutes minutes\nAdditional Time: 5 minutes minutes\nTotal: 45 minutes minutes\nPumpkin carrot pecan muffins with chia seeds, grated carrot, and topped with pepita seeds. These texture filled muffins are so moist!\nEquipment\nUSA 12-Cup Muffin Pan\nIngredients\n½ cup (60g) unbleached all-purpose flour\n½ cup (60g) whole wheat pastry flour\n1½ tablespoons chia seeds optional\n1 teaspoon baking soda\n1 teaspoon ground cinnamon\n¼ teaspoon ground cardamom\n⅛ teaspoon ground ginger\npinch ground allspice\npinch ground cloves\n½ teaspoon kosher salt\n¾ cup canned pumpkin puree\n⅔ cup granulated sugar\n3 tablespoons (45 mL) melted coconut oil or vegetable oil at liquid state, canola, or safflower oil\n½ teaspoon pure vanilla extract\n2 large eggs room temperature\n1½ cups coarsely grated carrot roughly 2-3 carrots\n⅓ cup coarsely chopped toasted pecans or walnuts\n¼ cup zante currants or raisins optional\npumpkin (pepita) seeds for topping (roughly 1 tablespoon)\nInstructions\nPreheat the oven to 375°F (190°C) with a rack in the center position. Line a standard 12-cup muffin tin with 9 paper liners. Set aside.\nIn a medium bowl, whisk together the all-purpose flour, whole wheat pastry flour, chia seeds, baking soda, cinnamon, cardamom, ginger, allspice, cloves, and salt. Set aside.\nIn a separate large mixing bowl, whisk together the pumpkin puree, sugar, melted coconut (or vegetable) oil, and vanilla unti smooth. Add the eggs, one at a time, and whisk until smooth. Add the flour mixture to the wet ingredients, stirring until all of the dry ingredients are just absorbed. Fold in the grated carrot, pecans, and currants (or raisins, if using).\nUsing a spring-loaded cookie scoop, distribute the batter among the 9 muffin cups. The batter should reach close to the top of each cup. Sprinkle the tops of the muffins evenly with pumpkin seeds.\nBake for 20 to 22 minutes, or until the muffins top spring back when lightly pressed and a toothpick inserted in the center comes out clean. Allow the muffins to cool in the pan on a wire rack for 5 minutes, then remove from the pan and set on. a rack to cool completely. Muffins are best served slightly warm or at room temperature.\nServing: 1 serving , Calories: 349 kcal , Carbohydrates: 53 g , Protein: 7 g , Fat: 13 g , Saturated Fat: 6 g , Polyunsaturated Fat: 6 g , Cholesterol: 46 mg , Sodium: 313 mg , Fiber: 5 g , Sugar: 24 g\nAuthor: Laura / A Beautiful Plate\nCourse: Quick Breads and Muffins\nCuisine: American\nThis post contains affiliate links, which means that I make a small commission off items you purchase at no additional cost to you. Please read my privacy policy for more information.",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://www.abeautifulplate.com/healthy-pumpkin-carrot-pecan-muffins/"
+}

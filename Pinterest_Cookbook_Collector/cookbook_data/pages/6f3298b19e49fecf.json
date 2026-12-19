@@ -1,0 +1,118 @@
+{
+  "recipe_id": "6f3298b19e49fecf",
+  "source_url": "https://www.dinnerin321.com/crock-pot-mashed-potatoes/",
+  "boards": [
+    "Food"
+  ],
+  "pins": [
+    {
+      "board": "Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909839770785/",
+      "pin_title": "This may contain: a person is spooning mashed potatoes in a crock pot with green onions"
+    }
+  ],
+  "collected_at": "2026-12-19T05:54:30.995934+00:00",
+  "page_title": "Crock Pot Mashed Potatoes - Dinner in 321FacebookInstagramPinterestSearchExpandExpandExpandExpandToggle MenuSearchFacebookInstagramPinterestPreviousContinueFacebookInstagramPinterestExpandExpandExpandExpandExpandFacebookInstagramPinterestToggle Menu CloseSearch",
+  "publisher": "Dinner in 321",
+  "canonical_hint": "https://www.dinnerin321.com/crock-pot-mashed-potatoes/",
+  "recipe_data": [
+    {
+      "name": "Crockpot Mashed Potatoes",
+      "description": "Rich and creamy crockpot mashed potatoes are the ultimate hands-off side dish! They&#039;re perfect for busy days or holiday feasts!",
+      "author": {
+        "@id": "https://www.dinnerin321.com/#/schema/person/6cc0f156355ca66f53d3615baa2b6e80"
+      },
+      "recipeIngredient": [
+        "5 pounds cubed Russet or Yukon Gold potatoes (peeled, washed and cut into chunks)",
+        "1 cup salted butter (divided)",
+        "32 ounces chicken broth",
+        "8 ounces cream cheese (softened, regular or 1/3-less fat)",
+        "1 cup heavy whipping cream",
+        "1 teaspoon salt (or to taste)",
+        "Garnish options: chopped fresh parsley, sliced chives, or pats of butter."
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Place the peeled and cut russet potatoes into a crockpot.",
+          "name": "Place the peeled and cut russet potatoes into a crockpot.",
+          "url": "https://www.dinnerin321.com/crock-pot-mashed-potatoes/#wprm-recipe-22165-step-0-0"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Pour broth over the potatoes and half of the butter, cubed.",
+          "name": "Pour broth over the potatoes and half of the butter, cubed.",
+          "url": "https://www.dinnerin321.com/crock-pot-mashed-potatoes/#wprm-recipe-22165-step-0-1"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Cover the crockpot and cook on high heat for 3-4 hours, or on low heat for 6-7 hours, until the potatoes are tender and easily mashed with a fork.",
+          "name": "Cover the crockpot and cook on high heat for 3-4 hours, or on low heat for 6-7 hours, until the potatoes are tender and easily mashed with a fork.",
+          "url": "https://www.dinnerin321.com/crock-pot-mashed-potatoes/#wprm-recipe-22165-step-0-2"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Once the potatoes are fully cooked, carefully drain any excess broth from the crockpot, and add the remaining butter, cream cheese, and heavy whipping cream. Cover and cook on high for 10 minutes. ",
+          "name": "Once the potatoes are fully cooked, carefully drain any excess broth from the crockpot, and add the remaining butter, cream cheese, and heavy whipping cream. Cover and cook on high for 10 minutes. ",
+          "url": "https://www.dinnerin321.com/crock-pot-mashed-potatoes/#wprm-recipe-22165-step-0-3"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Add salt. Using a potato masher or an electric mixer, mash the potatoes directly in the crockpot until smooth and creamy. Taste and adjust the salt as needed. Cover and keep potatoes on the warm setting until ready to serve.",
+          "name": "Add salt. Using a potato masher or an electric mixer, mash the potatoes directly in the crockpot until smooth and creamy. Taste and adjust the salt as needed. Cover and keep potatoes on the warm setting until ready to serve.",
+          "url": "https://www.dinnerin321.com/crock-pot-mashed-potatoes/#wprm-recipe-22165-step-0-4"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Garnish the top of potatoes with fresh chives, parsley, or extra butter, if desired.",
+          "name": "Garnish the top of potatoes with fresh chives, parsley, or extra butter, if desired.",
+          "url": "https://www.dinnerin321.com/crock-pot-mashed-potatoes/#wprm-recipe-22165-step-0-5"
+        }
+      ],
+      "prepTime": "PT10M",
+      "cookTime": "PT240M",
+      "totalTime": "PT250M",
+      "recipeYield": [
+        "12",
+        "12 servings"
+      ],
+      "recipeCategory": [
+        "Side Dish"
+      ],
+      "recipeCuisine": [
+        "American"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "calories": "393 kcal",
+        "carbohydrateContent": "36 g",
+        "proteinContent": "7 g",
+        "fatContent": "26 g",
+        "saturatedFatContent": "16 g",
+        "transFatContent": "1 g",
+        "cholesterolContent": "73 mg",
+        "sodiumContent": "707 mg",
+        "fiberContent": "2 g",
+        "sugarContent": "3 g",
+        "unsaturatedFatContent": "8 g",
+        "servingSize": "1 serving"
+      },
+      "image": [
+        "https://www.dinnerin321.com/wp-content/uploads/2024/09/IMG_8891-2.jpeg",
+        "https://www.dinnerin321.com/wp-content/uploads/2024/09/IMG_8891-2-500x500.jpeg",
+        "https://www.dinnerin321.com/wp-content/uploads/2024/09/IMG_8891-2-500x375.jpeg",
+        "https://www.dinnerin321.com/wp-content/uploads/2024/09/IMG_8891-2-480x270.jpeg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://www.dinnerin321.com/wp-content/uploads/2024/09/IMG_8891-2.jpeg",
+    "https://www.dinnerin321.com/wp-content/uploads/2024/09/IMG_8891-2-500x500.jpeg",
+    "https://www.dinnerin321.com/wp-content/uploads/2024/09/IMG_8891-2-500x375.jpeg",
+    "https://www.dinnerin321.com/wp-content/uploads/2024/09/IMG_8891-2-480x270.jpeg"
+  ],
+  "page_text": "Pinterest\nFacebook\nEmail\nJUMP TO RECIPE\nCrock Pot Mashed Potatoes are the ultimate hands-off 5 ingredient side dish, delivering rich, creamy comfort with minimal effort. They’re perfect for busy days or holiday feasts!\nThere’s nothing quite like a warm, creamy bowl of mashed potatoes to complete a meal, and when you can make them in a crockpot, they become even more irresistible. Crock Pot Mashed Potatoes are the epitome of comfort food — they’re easy to prepare, full of rich flavor, and the perfect side dish for any occasion, from a weeknight dinner to a holiday feast.\nTable of Contents\nToggle\nSave The Recipe!\nAdd your email below and we’ll send it straight to your inbox + you’ll receive all our newest recipes !\nWith 5 simple ingredients and minimal prep , coming home to the smell of buttery, fluffy potatoes ready to be served straight from your slow cooker is a no brainer! It’s literally a game-changer for holiday entertaining! It frees up stove space and allows you to focus on other recipes or entertaining guests. Our Thanksgiving Day and Christmas dinner wouldn’t be complete without them.\nWant to stick to the stove top mashed potato recipe method, no problem! Both my fail-proof Whipped Mashed Potatoes and Sour Cream Mashed Potatoes will be the perfect combination with any meal!\nWhy You’ll Like This Recipe\nHands-Off Cooking: Set it and forget it! The crockpot does all the work, freeing up oven space and allowing you to focus on other dishes or simply relax.\nCreamy and Delicious: The combination of butter, cream cheese, and heavy whipping cream makes these creamy potatoes incredibly rich and velvety.\nPerfect for Entertaining: These slow cooker mashed potatoes can stay warm in the crockpot, making them ideal for serving during large gatherings or a holiday meal.\nVersatile Garnishes: Whether you prefer a sprinkle of chives or a pat of butter, you can customize this easy slow cooker dish to your liking.\nMake-Ahead Friendly: You can easily prepare this make-ahead crockpot mashed potatoes recipe in advance, which is a lifesaver during busy cooking days.\nIngredients\nScroll Down for Ingredient Amounts Listed in the Recipe Card Below\nRusset or Yukon Gold Potatoes: The foundation of your mashed potatoes, russets create a fluffier texture, while Yukon Golds add a buttery richness.\nSalted Butter: Adds richness and a smooth, creamy texture to the potatoes.\nChicken Broth or Chicken Stock: Infuses the potatoes with a savory depth of flavor as they cook, making them more flavorful than using water alone.\nCream Cheese: Adds creaminess and a slight tang, helping to thicken the mashed potatoes.\nHeavy Whipping Cream: Provides an extra level of creaminess, making the mashed potatoes luxuriously smooth.\nSalt: Enhances the flavors and brings out the best in the other ingredients.\nGarnishes (Chopped Fresh Parsley, Sliced Chives or Green Onions, or a Bit of Butter): Adds a fresh and flavorful finish, elevating the presentation and taste of the dish.\nTools You’ll Need\nMeasuring Cups and Spoons\nLiquid Measuring Cups\nHand Mixer\nCrockpot\nHow to Make Crock Pot Mashed Potatoes\nPlace the peeled and cut russet potatoes into a crockpot.\nPour broth over the potatoes and half of the butter, cubed.\nCover the crockpot and cook on high heat for 3-4 hours, or on low heat for 6-7 hours, until the potatoes are tender and easily mashed with a fork.\nOnce the potatoes are fully cooked, carefully drain any excess broth from the crockpot, and add the remaining butter, cream cheese, and heavy whipping cream. Cover and cook on high for 10 minutes.\nAdd salt. Using a potato masher or an electric mixer, mash the potatoes directly in the crockpot until smooth and creamy. Taste and adjust the salt as needed. Cover and keep potatoes on the warm setting until ready to serve.\nGarnish the top of potatoes with fresh chives, parsley, or extra butter, if desired.\nExpert Tips, Substitutions and Variations\nLighter Version: Substitute half-and-half or whole milk for the heavy cream for a lighter version. You can also use low-fat cream cheese or greek yogurt.\nCut Potatoes Evenly : Cut the potatoes into even-sized chunks to ensure they cook at the same rate.\nMake It Vegan: Replace butter with vegan butter, cream cheese with a dairy-free alternative, and chicken broth with vegetable broth.\nSeasoning Boost: Incorporate fresh or dried herbs like rosemary, thyme, or dill for an earthy, aromatic flavor. You can also add onion powder, white pepper, or black pepper.\nChunky or Smooth: For chunkier mashed potatoes, mash lightly with a potato masher; for ultra-smooth potatoes, use a hand mixer, potato ricer, or immersion blender.\nGarlic Mashed Potatoes: Add minced cloves of garlic or garlic powder to the potatoes before cooking for a delicious garlic flavor.\nCheesy Mashed Potatoes: Stir in shredded cheddar cheese or Parmesan cheese before serving for a cheesy twist.\nBacon-Infused: Mix in crispy bacon bits for a smoky, savory addition.\nWhat to Serve with Crockpot Mashed Potatoes\nSlow cooker mashed potatoes are one of those side dishes that pairs well with a wide variety of main courses and other sides. Here are some delicious hearty meal options to serve with them:\nEasy Salisbury Steak Recipe\nGlazed Pork Tenderloin\nBraised Beef Short Ribs\nEasy Swiss Steak Recipe\nSlow Cooker Barbecue Chicken Legs\nPork Bites and Gravy\nStorage and Freezing\nStore any leftovers in an airtight container in the refrigerator for up to 3 days . Reheat in the crockpot, microwave, or on the stovetop with a splash of cream or milk to restore creaminess.\nYou can freeze mashed potatoes in an airtight container for up to 2 months. Thaw overnight in the fridge before reheating.\nFrequently Asked Questions\nHow can I prevent the mashed potatoes from becoming gluey?\nAvoid over-mashing the potatoes. Use a potato masher for a more rustic texture, or an immersion blender for a smoother finish, but don’t overwork them.\nCan I make mashed potatoes ahead of time?\nYes, you can prepare them a day in advance. Store in the fridge and reheat in the crockpot on low with a little extra cream or butter to restore moisture.\nWhat should I do if my mashed potatoes are too thick?\nIf the potatoes are too thick, add a little more cream, broth, or even milk until you reach your desired consistency.\nMore Delicious Potato Recipes\nButtered Potatoes\nCrispy Parmesan Potatoes\nItalian Roasted Potatoes\nCrockpot Ham and Potato Soup\nGarlicky Ranch Roasted Potatoes\nPrint Recipe Rate this Recipe Pin Recipe\n4.85 from 13 votes\nCrockpot Mashed Potatoes\nRich and creamy crockpot mashed potatoes are the ultimate hands-off side dish! They're perfect for busy days or holiday feasts!\nPrep Time 10 minutes mins\nCook Time 4 hours hrs\nTotal Time 4 hours hrs 10 minutes mins\nCourse: Side Dish\nCuisine: American\nKeyword: vegetables\nServings: 12 servings\nCalories: 393 kcal\nIngredients\n1x 2x 3x 4x 5x\n5 pounds cubed Russet or Yukon Gold potatoes peeled, washed and cut into chunks\n1 cup salted butter divided\n32 ounces chicken broth\n8 ounces cream cheese softened, regular or 1/3-less fat\n1 cup heavy whipping cream\n1 teaspoon salt or to taste\nGarnish options: chopped fresh parsley, sliced chives, or pats of butter.\nInstructions\nPlace the peeled and cut russet potatoes into a crockpot.\nPour broth over the potatoes and half of the butter, cubed.\nCover the crockpot and cook on high heat for 3-4 hours, or on low heat for 6-7 hours, until the potatoes are tender and easily mashed with a fork.\nOnce the potatoes are fully cooked, carefully drain any excess broth from the crockpot, and add the remaining butter, cream cheese, and heavy whipping cream. Cover and cook on high for 10 minutes.\nAdd salt. Using a potato masher or an electric mixer, mash the potatoes directly in the crockpot until smooth and creamy. Taste and adjust the salt as needed. Cover and keep potatoes on the warm setting until ready to serve.\nGarnish the top of potatoes with fresh chives, parsley, or extra butter, if desired.\nVideo\nNotes\nExpert Tips, Substitutions and Variations\nLighter Version: Substitute half-and-half or whole milk for the heavy cream for a lighter version. You can also use low-fat cream cheese or greek yogurt.\nCut Potatoes Evenly : Cut the potatoes into even-sized chunks to ensure they cook at the same rate.\nMake It Vegan: Replace butter with vegan butter, cream cheese with a dairy-free alternative, and chicken broth with vegetable broth.\nSeasoning Boost: Incorporate fresh or dried herbs like rosemary, thyme, or dill for an earthy, aromatic flavor. You can also add onion powder, white pepper, or black pepper.\nChunky or Smooth: For chunkier mashed potatoes, mash lightly with a potato masher; for ultra-smooth potatoes, use a hand mixer, potato ricer, or immersion blender.\nGarlic Mashed Potatoes: Add minced cloves of garlic or garlic powder to the potatoes before cooking for a delicious garlic flavor.\nCheesy Mashed Potatoes: Stir in shredded cheddar cheese or Parmesan cheese before serving for a cheesy twist.\nBacon-Infused: Mix in crispy bacon bits for a smoky, savory addition.\nNutrition\nCalories: 393 kcal | Carbohydrates: 36 g | Protein: 7 g | Fat: 26 g | Saturated Fat: 16 g | Polyunsaturated Fat: 1 g | Monounsaturated Fat: 7 g | Trans Fat: 1 g | Cholesterol: 73 mg | Sodium: 707 mg | Potassium: 881 mg | Fiber: 2 g | Sugar: 3 g | Vitamin A: 870 IU | Vitamin C: 11 mg | Calcium: 73 mg | Iron: 2 mg\nTried this recipe? Mention @dinnerin321 or tag #dinnerin321 !\nPinterest\nFacebook\nEmail\nAbout Laura\nTaught by some of the best, cooking and entertaining has always been my favorite hobby. Food is my love language! The conception of Dinner in 321 came from my family talks that sharing our dinners would help others learn new skills, tasty recipes, and make cooking fun! Read more…\nSimilar Posts\n56 Comments\nI have been using this recipe for quite some time for holidays. You’re recipes are my favorite and I know they’ll always be great tasting. I’m 73 but not too old to learn new things♥️\nReply\nThat absolutely blesses my heart! Thank you SO much!!!🥰 Thank you for liking my recipes and being so sweet!\nI have been making this recipe since I first saw it in 2024 and it’s become a favorite! Friends and family request it now. I could never make good mashed potatoes before making this recipe, sooo easy too!\nReply\nAwwww!! That makes my heart so happy to hear!! Thank you SO much!!!🥰 I’m so happy they’ve been a repeat and that you like them so much!!\ncould I freeze leftovers? I know with some recipes you can, but don’t know what makes that work or not. thanks!\nReply\nYou can freeze mashed potatoes in an airtight container for up to 2 months. Thaw overnight in the fridge before reheating.\nGreat post! Turkey and mashed potatoes are a timeless comfort food classic\nReply\nThank you SO much!!!🥰 That’s a guaranteed feel good meal!\nSo easy and soo good !\nReply\nAww!🥹You’re so sweet! Thank you SO much!!!🥰\nWhat if I want to leave the cream cheese out; do I need to replace with more cream/milk?\nReply\nYes you’ll need to. Or sour cream 🙂\n4.85 from 13 votes\nLeave a Reply Cancel reply",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://www.dinnerin321.com/crock-pot-mashed-potatoes/"
+}

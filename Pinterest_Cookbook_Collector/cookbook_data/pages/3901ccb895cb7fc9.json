@@ -1,0 +1,17 @@
+{
+  "recipe_id": "3901ccb895cb7fc9",
+  "source_url": "http://eepurl.com/bJ1GCf",
+  "boards": [
+    "Food"
+  ],
+  "pins": [
+    {
+      "board": "Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909830712580/",
+      "pin_title": "NEW from Iowa Girl Eats: Roasted Pork Tenderloin with Cranberry-Pear Sauce"
+    }
+  ],
+  "collected_at": "2026-12-19T06:43:42.034158+00:00",
+  "status": "fetch_error",
+  "error": "robots.txt inaccessible (HTTP 400); not fetching"
+}

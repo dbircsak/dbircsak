@@ -1,0 +1,28 @@
+{
+  "recipe_id": "8a55884712d6d005",
+  "source_url": "http://www.thelondoner.me/2014/01/blt-bowl.html",
+  "boards": [
+    "Food",
+    "Healthy Food"
+  ],
+  "pins": [
+    {
+      "board": "Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909821434725/",
+      "pin_title": "BLT Bowl"
+    },
+    {
+      "board": "Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909819095920/",
+      "pin_title": "BLT Bowl"
+    },
+    {
+      "board": "Healthy Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909822439063/",
+      "pin_title": "BLT Bowl"
+    }
+  ],
+  "collected_at": "2026-12-19T06:43:42.089646+00:00",
+  "status": "fetch_error",
+  "error": "Publisher returned HTTP 403"
+}

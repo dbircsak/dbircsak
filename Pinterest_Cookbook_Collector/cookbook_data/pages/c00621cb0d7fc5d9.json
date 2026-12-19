@@ -1,0 +1,17 @@
+{
+  "recipe_id": "c00621cb0d7fc5d9",
+  "source_url": "http://www.number-2-pencil.com/2014/10/01/slow-cooker-chicken-burrito-bowl/",
+  "boards": [
+    "Food"
+  ],
+  "pins": [
+    {
+      "board": "Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909830712560/",
+      "pin_title": "This may contain: slow cooker chicken burrito bowl is an easy and delicious meal"
+    }
+  ],
+  "collected_at": "2026-12-19T06:43:42.067019+00:00",
+  "status": "fetch_error",
+  "error": "Not an HTML recipe page (image/jpeg)"
+}

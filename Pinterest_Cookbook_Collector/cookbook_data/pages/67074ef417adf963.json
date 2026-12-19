@@ -1,0 +1,17 @@
+{
+  "recipe_id": "67074ef417adf963",
+  "source_url": "http://indulgy.com/post/2MOhNliFD2/baked-penne-with-chicken-and-kale",
+  "boards": [
+    "Food"
+  ],
+  "pins": [
+    {
+      "board": "Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909818903033/",
+      "pin_title": "This may contain: a white plate topped with pasta covered in sauce"
+    }
+  ],
+  "collected_at": "2026-12-19T06:21:12.214111+00:00",
+  "status": "fetch_error",
+  "error": "Publisher returned HTTP 404"
+}

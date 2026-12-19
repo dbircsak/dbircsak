@@ -1,0 +1,111 @@
+{
+  "recipe_id": "4a1fec75ebf6083e",
+  "source_url": "https://www.jocooks.com/recipes/ranch-pork-chops-potatoes-sheet-pan-dinner/",
+  "boards": [
+    "Food"
+  ],
+  "pins": [
+    {
+      "board": "Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909839517033/",
+      "pin_title": "This may contain: potatoes and pork chops on a sheet pan with text overlay"
+    }
+  ],
+  "collected_at": "2026-12-19T05:54:41.131548+00:00",
+  "page_title": "Ranch Pork Chops and Potatoes Sheet Pan Dinner - Jo Cooks",
+  "publisher": "Jo Cooks",
+  "canonical_hint": "https://www.jocooks.com/recipes/ranch-pork-chops-potatoes-sheet-pan-dinner/",
+  "recipe_data": [
+    {
+      "name": "Ranch Pork Chops and Potatoes Sheet Pan Dinner",
+      "description": "Ranch Pork Chops and Potatoes Sheet Pan Dinner, an easy dinner that is packed full of flavor. All you need is one sheet pan to get gorgeous ranch pork chops and perfectly roasted potatoes!",
+      "author": {
+        "@id": "https://www.jocooks.com/#/schema/person/b773e7bca51cae7852c73f000e3724d0"
+      },
+      "recipeIngredient": [
+        "3 tablespoons olive oil",
+        "2 pounds baby potatoes",
+        "6 pork chops (either boneless or bone-in will work)",
+        "1 ounce ranch dressing mix ((1 oz package))",
+        "1 teaspoon smoked paprika",
+        "1 tablespoon oregano (dry)",
+        "1 teaspoon ground black pepper",
+        "1 tablespoon fresh parsley (chopped)"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Preheat your oven to 400°F . Spray a baking sheet with cooking spray.",
+          "name": "Preheat your oven to 400°F . Spray a baking sheet with cooking spray.",
+          "url": "https://www.jocooks.com/recipes/ranch-pork-chops-potatoes-sheet-pan-dinner/#wprm-recipe-13836-step-0-0"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Place potatoes and pork chops on the baking sheet and drizzle the olive oil over the pork chops and potatoes and toss well.",
+          "name": "Place potatoes and pork chops on the baking sheet and drizzle the olive oil over the pork chops and potatoes and toss well.",
+          "url": "https://www.jocooks.com/recipes/ranch-pork-chops-potatoes-sheet-pan-dinner/#wprm-recipe-13836-step-0-1"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "In a small bowl mix together the ranch seasoning, smoked paprika, oregano and black pepper. Rub the seasoning over the pork chops and the potatoes. I didn't find the need for additional salt, but feel free to season with salt to taste.",
+          "name": "In a small bowl mix together the ranch seasoning, smoked paprika, oregano and black pepper. Rub the seasoning over the pork chops and the potatoes. I didn't find the need for additional salt, but feel free to season with salt to taste.",
+          "url": "https://www.jocooks.com/recipes/ranch-pork-chops-potatoes-sheet-pan-dinner/#wprm-recipe-13836-step-0-2"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Place the baking sheet in the oven and roast for about 30 minutes or until the pork chops are cooked through and the potatoes are fork tender. The internal temperature of the chops should reach 145°F (63°C) when cooked. Also please note that all ovens are different, and some may take longer and some may require less time.",
+          "name": "Place the baking sheet in the oven and roast for about 30 minutes or until the pork chops are cooked through and the potatoes are fork tender. The internal temperature of the chops should reach 145°F (63°C) when cooked. Also please note that all ovens are different, and some may take longer and some may require less time.",
+          "url": "https://www.jocooks.com/recipes/ranch-pork-chops-potatoes-sheet-pan-dinner/#wprm-recipe-13836-step-0-3"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Garnish with chopped parsley then serve immediately.",
+          "name": "Garnish with chopped parsley then serve immediately.",
+          "url": "https://www.jocooks.com/recipes/ranch-pork-chops-potatoes-sheet-pan-dinner/#wprm-recipe-13836-step-0-4"
+        }
+      ],
+      "prepTime": "PT5M",
+      "cookTime": "PT30M",
+      "totalTime": "PT35M",
+      "recipeYield": [
+        "6"
+      ],
+      "recipeCategory": [
+        "Dinner",
+        "Main Course"
+      ],
+      "recipeCuisine": [
+        "American"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "calories": "403 kcal",
+        "carbohydrateContent": "30 g",
+        "proteinContent": "32 g",
+        "fatContent": "16 g",
+        "saturatedFatContent": "4 g",
+        "cholesterolContent": "89 mg",
+        "sodiumContent": "428 mg",
+        "fiberContent": "3 g",
+        "sugarContent": "1 g",
+        "servingSize": "1 serving"
+      },
+      "image": [
+        "https://www.jocooks.com/wp-content/uploads/2019/06/ranch-pork-chops-and-potatoes-1-15.jpg",
+        "https://www.jocooks.com/wp-content/uploads/2019/06/ranch-pork-chops-and-potatoes-1-15-500x500.jpg",
+        "https://www.jocooks.com/wp-content/uploads/2019/06/ranch-pork-chops-and-potatoes-1-15-500x375.jpg",
+        "https://www.jocooks.com/wp-content/uploads/2019/06/ranch-pork-chops-and-potatoes-1-15-480x270.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://www.jocooks.com/wp-content/uploads/2019/06/ranch-pork-chops-and-potatoes-1-15.jpg",
+    "https://www.jocooks.com/wp-content/uploads/2019/06/ranch-pork-chops-and-potatoes-1-15-500x500.jpg",
+    "https://www.jocooks.com/wp-content/uploads/2019/06/ranch-pork-chops-and-potatoes-1-15-500x375.jpg",
+    "https://www.jocooks.com/wp-content/uploads/2019/06/ranch-pork-chops-and-potatoes-1-15-480x270.jpg"
+  ],
+  "page_text": "Sheet Pan Dinners Dinner One Pot Pork Potatoes\n4.5 from 647 votes\nJump to Recipe Video Print Rate\nBy: Joanna Cismaru • Last Updated: 8/28/26 301 Comments\nThis post may contain affiliate links. Please read my disclosure policy .\nRanch Pork Chops and Potatoes Sheet Pan Dinner, an easy dinner that is packed full of flavor. All you need is one sheet pan to get gorgeous ranch pork chops and perfectly roasted potatoes!\nTable of Contents\nToggle\nView more View less\nPin this recipe for later!\nEasy Ranch Pork Chops And Potatoes Recipe\nThese Ranch Pork Chops are a favorite recipe in my house and on the blog. It’s an easy dinner, full of delicious flavor and made all on one sheet pan. The great thing about this recipe is that you don’t require a lot of ingredients, or a trip to the grocery store to pick up some special ingredients. Chances are you already have everything you need.\nWhat Is A Sheet Pan Dinner?\nSheet pan dinners are super simple, all you have to do is season your meat and potatoes, set it and forget it. You all know my love for one pot dinners and that extends to sheet pan dinners . You’re going to be able to develop so much flavor cooking both of these at the same time on the same pan, which is what we’re trying to achieve with this dish. Seriously guys, dinner never got easier than with these chops.\nWhy You’ll Love These Ranch Pork Chops And Potatoes\nOne-Pan Wonder! This is a delicious pork chop and potato dinner that takes just one pan and 35 minutes to make with barely any prep or cleanup involved!\nRanch Dinner Delicious! When you add some herby ranch seasoning to meat and potatoes it’s OMG good! But then add a dash of smoked paprika to the ranch mixture and it becomes incredible.\nEasy Weeknight Meal! This quick and easy recipe is not only a great weeknight meal but one that you can prep up to 2 nights ahead of time before cooking.\nThe whole point of a sheet pan dinner is not dirtying anything else, so if you want something on the side, make it something that needs no pan. Homemade applesauce sits in the fridge waiting and it’s the classic partner for pork.\nIngredients You’ll Need\nOlive oil – We want a neutral tasting oil to drizzle over our meat and potatoes.\nRanch – You’ll need ranch dressing mix in this recipe, believe me it will deliver a flavor bomb . You can use store-bought or make your own, using my simple recipe here .\nSpices – Smoked paprika, dry oregano, and black pepper are my spices of choice, but feel free to use your favorite.\nPork – We’re using pork chops today. Either boneless or bone in will work.\nPotatoes – We’re roasting up baby potatoes today, regular sized potatoes won’t roast up as quickly or as well, just make sure to cut them in equal pieces.\nParsley – It wouldn’t be a Jo Cooks recipe without this herb sprinkled generously on top!\nHow To Make Ranch Pork Chops And Potatoes\nSheet pan dinners are the best invention ever! It’s like a one-pot meal made in the oven. With this ranch pork chops recipe, once the chops and potatoes are seasoned it takes just 30 minutes to roast and have dinner on the table!\nPreheat The Oven And Prep The Pan\nTo begin, you need to preheat your oven to 400°F (204°C) so that it is hot and ready to go for your chops and potatoes. Then spray a sheet pan with nonstick cooking spray.\nPrep The Chops And Potatoes\nBefore seasoning, you need to prep the pork and potatoes. So lay them on the prepared baking sheet evenly spaced apart. Now, drizzle the chops and potatoes with olive oil and toss them well to fully coat. You can also do this in a bowl, but if you don’t want to dirty a bowl you can do it all on the sheet pan.\nMake The Rub And Season\nTo make the rub, combine the ranch seasoning mix, smoked paprika, oregano, and black pepper in a small bowl. Now, rub the mixture evenly over the chops and potatoes. Also, the rub is already pretty salty so I don’t add extra salt, but you can if you like. As you can see I did mine in a bowl, but not necessary.\nRoast The Pork And Potatoes\nNow that everything is perfectly seasoned, it’s time to roast! So pop the sheet pan into the preheated oven and bake the chops and potatoes for about 30 minutes or until the pork is fully cooked and the potatoes are fork tender. Note, this is the average time this dish takes to cook. All ovens vary, so some may roast the pork faster and others slower. In terms of food safety, pork is considered done when the internal temperature of the meat shows that it has reached 145°F (63°C) when you check it using a meat thermometer.\nServe\nWhen the sheet pan dinner is finished cooking, transfer the chops and potatoes to your favorite dish. Then garnish with freshly chopped parsley and serve immediately to enjoy!\nExpert Tips\nIf you don’t have baby potatoes on hand, Yukon gold potatoes will work just fine. Just cube them up and cook them as instructed above. Fingerling potatoes are another great option if you’re able to find them at the grocery store.\nThe pork chops I used were 1 inch in thickness, try to aim for something similar to be sure the cooking time is accurate and the meat doesn’t dry out.\nFor the best chops, look for center cut pork loin rib. It has the right amount of fat for marbling and is bone in to ensure a juicy cut.\nIf you have an extra 30 – 60 minutes and really want to set this dish off, try brining your chops. A brine solution is made with water, salt and other things you may prefer like soy sauce or beer. Basic brine ratio is 1 tbsp salt to 1 cup of water.\nWhat To Serve With Ranch Pork Chops\nIf you’re not a meat and potatoes type, there’s plenty of other delicious side dishes you can try with these chops! I personally love a nice fresh salad on the side, but if you’re looking for something a little special, try these:\nRoasted Veggies\nCreamy Polenta\nMexican Street Corn Salad\nMediterranean Couscous Salad\nBrandy Glazed Carrots\nAnd of course, I can’t write a post about a savory meat dish and not recommend my world famous creamy Mashed Potatoes !\nOther Ways To Cook\nGrill\nYou can easily make this recipe on the grill! Just cook your chops till they naturally release from the grill, around 4 minutes each side. The potatoes can be wrapped in a little packet made of aluminum foil and cooked for around 20 – 25 minutes .\nStoring Leftovers\nYou can store this dish in a shallow airtight container or wrapped in aluminum foil to ensure it lasts in your fridge for 3 – 4 days . These pork chops can be stored in the same way in the freezer for 2 – 3 months . When ready to eat just allow the chops to thaw in the fridge before warming in the oven.\nOther Delicious Pork Chop Recipes To Try\nPan Seared Pork Chops with Gravy\nPork Chops with Pistachio Salmuera\nMustard Balsamic Pork Chops with Rosemary\nApple Bacon and Blue Cheese Stuffed Pork Chops\nKorean Style Pork Chops\nEasy Oven Baked Pork Chops\nCreamy Ranch Pork Chops\nBefore You Begin! If you make this, please leave a review and rating letting us know how you liked this recipe! This helps our business thrive & continue providing free recipes.\nAdd to Preferred Sources\nRanch Pork Chops and Potatoes Sheet Pan Dinner, an easy dinner that is packed full of flavor. All you need is one sheet pan to get gorgeous ranch pork chops and perfectly roasted potatoes!\nVideo\nUS Customary Metric\nIngredients\n▢ 3 tablespoons olive oil\n▢ 2 pounds baby potatoes\n▢ 6 pork chops (either boneless or bone-in will work)\n▢ 1 ounce ranch dressing mix ((1 oz package))\n▢ 1 teaspoon smoked paprika\n▢ 1 tablespoon oregano (dry)\n▢ 1 teaspoon ground black pepper\n▢ 1 tablespoon fresh parsley (chopped)\nBefore You Begin! If you make this, please leave a review and rating letting us know how you liked this recipe! This helps our business thrive & continue providing free recipes.\nInstructions\nPreheat your oven to 400°F . Spray a baking sheet with cooking spray.\nPlace potatoes and pork chops on the baking sheet and drizzle the olive oil over the pork chops and potatoes and toss well.\nIn a small bowl mix together the ranch seasoning, smoked paprika, oregano and black pepper. Rub the seasoning over the pork chops and the potatoes. I didn’t find the need for additional salt, but feel free to season with salt to taste.\nPlace the baking sheet in the oven and roast for about 30 minutes or until the pork chops are cooked through and the potatoes are fork tender. The internal temperature of the chops should reach 145°F (63°C) when cooked. Also please note that all ovens are different, and some may take longer and some may require less time.\nGarnish with chopped parsley then serve immediately.\nEquipment\nAluminum Baking Sheet (2 pack)\nInstant Read Meat Thermometer\nNotes\nAlthough I used baby potatoes you can use regular potatoes cut into cubes. I prefer Yukon gold potatoes, but red skin potatoes work as well. Another option would be to use fingerling potatoes, but usually I don’t find these often at the grocery store.\nThe pork chops used here were 1 inch in thickness.\nThe sheet pan used is 17.25 x 12.25 x1 inches .\nNutrition Information\nServing: 1 serving Calories: 403 kcal (20%) Carbohydrates: 30 g (10%) Protein: 32 g (64%) Fat: 16 g (25%) Saturated Fat: 4 g (25%) Cholesterol: 89 mg (30%) Sodium: 428 mg (19%) Potassium: 1154 mg (33%) Fiber: 3 g (13%) Sugar: 1 g (1%) Vitamin A: 230 IU (5%) Vitamin C: 30.6 mg (37%) Calcium: 41 mg (4%) Iron: 2.3 mg (13%)\n© Author Joanna Cismaru\nNotice: Nutrition is auto-calculated for your convenience. Where relevant, we recommend using your own nutrition calculations.\n6004\n3\n262664\nHome Recipes Ranch Pork Chops and Potatoes Sheet Pan Dinner\nJoanna Cismaru\nI'm Joanna Cismaru, home cook, recipe developer, and the person behind JoCooks since 2011. I test every recipe in my own kitchen, multiple times, until it's actually worth making. My goal is simple: recipes that work, written the way a real person cooks.\nRead More\nSubscribe\nGet our FREE recipe eBook + weekly newsletter!\nThis site uses Akismet to reduce spam. Learn how your comment data is processed.\n301 Comments\nNewest\nOldest Most Voted\nLoad More Comments",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://www.jocooks.com/recipes/ranch-pork-chops-potatoes-sheet-pan-dinner/"
+}

@@ -1,0 +1,17 @@
+{
+  "recipe_id": "b57a262844fe90e9",
+  "source_url": "http://www.the-baker-chick.com/2014/03/lemon-white-chocolate-chunk-cookies-with-toasted-coconut/",
+  "boards": [
+    "Desserts"
+  ],
+  "pins": [
+    {
+      "board": "Desserts",
+      "pin_url": "https://www.pinterest.com/pin/183169909832401778/",
+      "pin_title": "This may contain: some cookies are sitting on a napkin next to lemons"
+    }
+  ],
+  "collected_at": "2026-12-19T06:43:52.123323+00:00",
+  "status": "fetch_error",
+  "error": "Publisher returned HTTP 403"
+}

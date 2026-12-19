@@ -1,0 +1,241 @@
+{
+  "recipe_id": "b81e986f9baeecc3",
+  "source_url": "https://www.ihearteating.com/easy-sticky-buns/",
+  "boards": [
+    "Desserts"
+  ],
+  "pins": [
+    {
+      "board": "Desserts",
+      "pin_url": "https://www.pinterest.com/pin/183169909838630813/",
+      "pin_title": "Easy Sticky Buns"
+    }
+  ],
+  "collected_at": "2026-12-19T05:56:04.142537+00:00",
+  "page_title": "Easy Sticky Buns - I Heart Eatingsearchsearchsearchsearchsearch",
+  "publisher": "I Heart Eating",
+  "canonical_hint": "https://www.ihearteating.com/easy-sticky-buns/",
+  "recipe_data": [
+    {
+      "name": "Easy Sticky Buns",
+      "description": "Easy homemade sticky bun recipe makes 12 gooey sticky buns in about an hour!",
+      "author": {
+        "@id": "https://www.ihearteating.com/#/schema/person/61f79738774db99f126f3c015a1aa41f"
+      },
+      "recipeIngredient": [
+        "⅓ cup milk",
+        "3 tablespoons granulated sugar",
+        "⅓ cup butter",
+        "3 ½ teaspoons instant yeast",
+        "¾ cup warm water (105F – 115F)",
+        "3 cups all-purpose flour",
+        "½ teaspoon salt",
+        "¾ cup brown sugar (packed)",
+        "¼ cup granulated sugar",
+        "1 tablespoon cinnamon",
+        "¼ cup butter (softened)",
+        "6 tablespoons butter (melted)",
+        "½ cup brown sugar (packed )",
+        "¼ cup granulated sugar",
+        "¼ cup dark corn syrup",
+        "¼ teaspoon salt",
+        "2 tablespoons water",
+        "1 cup coarsely chopped pecans (optional)"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Grease a 9x13-inch metal baking pan; set aside.",
+          "name": "Grease a 9x13-inch metal baking pan; set aside.",
+          "url": "https://www.ihearteating.com/easy-sticky-buns/#wprm-recipe-28802-step-0-0"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "In a small saucepan, stir milk, sugar, and butter together. Heat over low heat just until butter melts and sugar dissolves. Cool to about 100-105 F.",
+          "name": "In a small saucepan, stir milk, sugar, and butter together. Heat over low heat just until butter melts and sugar dissolves. Cool to about 100-105 F.",
+          "url": "https://www.ihearteating.com/easy-sticky-buns/#wprm-recipe-28802-step-0-1"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Pour the milk mixture into the bowl of a stand mixer.",
+          "name": "Pour the milk mixture into the bowl of a stand mixer.",
+          "url": "https://www.ihearteating.com/easy-sticky-buns/#wprm-recipe-28802-step-0-2"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Add the yeast and warm water.",
+          "name": "Add the yeast and warm water.",
+          "url": "https://www.ihearteating.com/easy-sticky-buns/#wprm-recipe-28802-step-0-3"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Add 2 cups flour and salt to yeast mixture. Using a dough hook, mix on low speed for about 1 minute.",
+          "name": "Add 2 cups flour and salt to yeast mixture. Using a dough hook, mix on low speed for about 1 minute.",
+          "url": "https://www.ihearteating.com/easy-sticky-buns/#wprm-recipe-28802-step-0-4"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "With the mixer still going, add remaining flour, 1/2 cup at a time. Mix about 1 ½ minutes, or until dough starts to clean the sides of the bowl.",
+          "name": "With the mixer still going, add remaining flour, 1/2 cup at a time. Mix about 1 ½ minutes, or until dough starts to clean the sides of the bowl.",
+          "url": "https://www.ihearteating.com/easy-sticky-buns/#wprm-recipe-28802-step-0-5"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Knead on low speed for about 2 more minutes, or until dough is smooth and elastic – the dough will still be slightly sticky to the touch.",
+          "name": "Knead on low speed for about 2 more minutes, or until dough is smooth and elastic – the dough will still be slightly sticky to the touch.",
+          "url": "https://www.ihearteating.com/easy-sticky-buns/#wprm-recipe-28802-step-0-6"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Place dough in a greased bowl, turning it to grease the top. Cover the dough with a clean, dry dish towel.",
+          "name": "Place dough in a greased bowl, turning it to grease the top. Cover the dough with a clean, dry dish towel.",
+          "url": "https://www.ihearteating.com/easy-sticky-buns/#wprm-recipe-28802-step-0-7"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Let it rise in a warm place, free from draft, for about 10 minutes.",
+          "name": "Let it rise in a warm place, free from draft, for about 10 minutes.",
+          "url": "https://www.ihearteating.com/easy-sticky-buns/#wprm-recipe-28802-step-0-8"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "While dough is rising, prepare the topping.",
+          "name": "While dough is rising, prepare the topping.",
+          "url": "https://www.ihearteating.com/easy-sticky-buns/#wprm-recipe-28802-step-0-9"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Whisk melted butter, brown sugar, granulated sugar, corn syrup, and salt together in medium bowl until smooth.",
+          "name": "Whisk melted butter, brown sugar, granulated sugar, corn syrup, and salt together in medium bowl until smooth.",
+          "url": "https://www.ihearteating.com/easy-sticky-buns/#wprm-recipe-28802-step-0-10"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Add water and whisk until combined.",
+          "name": "Add water and whisk until combined.",
+          "url": "https://www.ihearteating.com/easy-sticky-buns/#wprm-recipe-28802-step-0-11"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Pour mixture into prepared pan. If necessary, tilt pan to get mixture to cover pan. Sprinkle evenly with pecans, if using. Set aside.",
+          "name": "Pour mixture into prepared pan. If necessary, tilt pan to get mixture to cover pan. Sprinkle evenly with pecans, if using. Set aside.",
+          "url": "https://www.ihearteating.com/easy-sticky-buns/#wprm-recipe-28802-step-0-12"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Turn the dough onto a floured surface, and roll into a 12x16-inch rectangle.",
+          "name": "Turn the dough onto a floured surface, and roll into a 12x16-inch rectangle.",
+          "url": "https://www.ihearteating.com/easy-sticky-buns/#wprm-recipe-28802-step-0-13"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Stir filling ingredients together, and spread over dough. Since the filling is a little crumbly, I gently press it into the dough to help it stick.",
+          "name": "Stir filling ingredients together, and spread over dough. Since the filling is a little crumbly, I gently press it into the dough to help it stick.",
+          "url": "https://www.ihearteating.com/easy-sticky-buns/#wprm-recipe-28802-step-0-14"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Roll dough up lengthwise, pinching seam to seal.",
+          "name": "Roll dough up lengthwise, pinching seam to seal.",
+          "url": "https://www.ihearteating.com/easy-sticky-buns/#wprm-recipe-28802-step-0-15"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Cut into 12 pieces, and place over topping in prepared baking dish. I use a serrated knife to cut the dough.",
+          "name": "Cut into 12 pieces, and place over topping in prepared baking dish. I use a serrated knife to cut the dough.",
+          "url": "https://www.ihearteating.com/easy-sticky-buns/#wprm-recipe-28802-step-0-16"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Cover the baking dish with the dish towel, and let the dough rise for about 15 minutes.",
+          "name": "Cover the baking dish with the dish towel, and let the dough rise for about 15 minutes.",
+          "url": "https://www.ihearteating.com/easy-sticky-buns/#wprm-recipe-28802-step-0-17"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Meanwhile, preheat oven to 350 F.",
+          "name": "Meanwhile, preheat oven to 350 F.",
+          "url": "https://www.ihearteating.com/easy-sticky-buns/#wprm-recipe-28802-step-0-18"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Bake at 20-25 minutes, or until the rolls are golden brown.",
+          "name": "Bake at 20-25 minutes, or until the rolls are golden brown.",
+          "url": "https://www.ihearteating.com/easy-sticky-buns/#wprm-recipe-28802-step-0-19"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Tent with aluminum foil, and continue to bake for an additional 10-15 minutes, or until baked through.",
+          "name": "Tent with aluminum foil, and continue to bake for an additional 10-15 minutes, or until baked through.",
+          "url": "https://www.ihearteating.com/easy-sticky-buns/#wprm-recipe-28802-step-0-20"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Let the sticky buns cool in pan for 5 minutes.",
+          "name": "Let the sticky buns cool in pan for 5 minutes.",
+          "url": "https://www.ihearteating.com/easy-sticky-buns/#wprm-recipe-28802-step-0-21"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Place a serving dish over the pan, and carefully invert pan. Be careful as topping will be hot.",
+          "name": "Place a serving dish over the pan, and carefully invert pan. Be careful as topping will be hot.",
+          "url": "https://www.ihearteating.com/easy-sticky-buns/#wprm-recipe-28802-step-0-22"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Remove pan, and replace any topping that has fallen off.",
+          "name": "Remove pan, and replace any topping that has fallen off.",
+          "url": "https://www.ihearteating.com/easy-sticky-buns/#wprm-recipe-28802-step-0-23"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Let buns sit 10-15 minutes before serving.",
+          "name": "Let buns sit 10-15 minutes before serving.",
+          "url": "https://www.ihearteating.com/easy-sticky-buns/#wprm-recipe-28802-step-0-24"
+        }
+      ],
+      "prepTime": "PT20M",
+      "cookTime": "PT30M",
+      "totalTime": "PT75M",
+      "recipeYield": [
+        "12",
+        "12 sticky buns"
+      ],
+      "recipeCategory": [
+        "Breakfast"
+      ],
+      "recipeCuisine": [
+        "American"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "servingSize": "1 sticky bun",
+        "calories": "466 kcal",
+        "carbohydrateContent": "66 g",
+        "proteinContent": "5 g",
+        "fatContent": "21 g",
+        "saturatedFatContent": "9 g",
+        "cholesterolContent": "38 mg",
+        "sodiumContent": "297 mg",
+        "fiberContent": "2 g",
+        "sugarContent": "39 g"
+      },
+      "image": [
+        "https://www.ihearteating.com/wp-content/uploads/2018/07/Sticky-Buns-18-1200-1.jpg",
+        "https://www.ihearteating.com/wp-content/uploads/2018/07/Sticky-Buns-18-1200-1-500x500.jpg",
+        "https://www.ihearteating.com/wp-content/uploads/2018/07/Sticky-Buns-18-1200-1-500x375.jpg",
+        "https://www.ihearteating.com/wp-content/uploads/2018/07/Sticky-Buns-18-1200-1-480x270.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://www.ihearteating.com/wp-content/uploads/2018/07/Sticky-Buns-18-1200-1.jpg",
+    "https://www.ihearteating.com/wp-content/uploads/2018/07/Sticky-Buns-18-1200-1-500x500.jpg",
+    "https://www.ihearteating.com/wp-content/uploads/2018/07/Sticky-Buns-18-1200-1-500x375.jpg",
+    "https://www.ihearteating.com/wp-content/uploads/2018/07/Sticky-Buns-18-1200-1-480x270.jpg"
+  ],
+  "page_text": "Updated on August 21, 2025 | By Kate Dean | 233 Comments\nThis post may contain affiliate links.\nEasy sticky buns are made with a quick, made-from-scratch dough so you can have gooey homemade sticky buns whenever you want them!\nSweet rolls are a total weakness for me. I love cinnamon rolls , caramel rolls , and sticky buns!\nThis easy sticky bun recipe starts with an easy homemade dough that’s made in about half the rise time that it takes to make a traditional roll dough.\nAnd the buns are so decadent! This gooey sticky bun recipe makes soft buns topped with a rich caramel glaze and crunchy pecans.\nSince these sweet rolls are so quick, they can be ready whenever the craving strikes! So the recipe is equally perfect as a holiday breakfast or a weekend treat.\n“I wanted to make sticky buns for fellowship but have never made them before but I saw your recipe and it was so very well illustrated that I thought why not. Oh and I am so glad that I did. These melt in mouth and they are out of this world. Thank you so much for this recipe.” – Pam\nLoved this too? Add your review\nIngredient notes and substitutions\nMilk: I usually use 2% milk in this recipe. Using whole milk will give you slightly softer, richer sticky buns.\nButter: I use salted butter. If you would like to use unsalted butter, increase the salt by 1/4 teaspoon in the dough and add couple of pinches of extra salt to the filling and topping.\nYeast: If you would like to use active dry yeast, let the yeast sit for 5-10 minutes in step 4 before continuing. If the yeast doesn’t foam, throw out the mixture and start again.\nWater: It’s important that the water be at the correct temperature. If it’s too hot, it will kill the yeast. If it’s too cool, it will slow the rising time.\nFlour: It’s key to properly measure the flour. Weighing the flour is the most accurate way to measure it. If you would like to measure by volume, sift or stir the flour, lightly spoon into the measuring cup, and level without packing it.\nCorn syrup: I used maple syrup in place of the corn syrup in my maple sticky buns . I’ve heard from people who have used molasses.\nHow to make sticky buns\nHere you’ll find instructions and step-by-step photos showing how to make old fashioned sticky buns. The full recipe with ingredients is given below.\nSticky bun dough\nStep 1: Grease a 9×13-inch metal baking pan; set aside.\nStep 2: In a small saucepan, stir milk, sugar, and butter together. Heat over low heat just until butter melts and sugar dissolves. Cool to about 100-105 F.\nStep 3: Pour the milk mixture into the bowl of a stand mixer.\nStep 4: Add the yeast and warm water.\nStep 5: Add 2 cups flour and salt to yeast mixture. Using a dough hook, mix on low speed for about 1 minute.\nWith the mixer still going, add remaining flour, 1/2 cup at a time.\nMix about 1 ½ minutes, or until dough starts to clean the sides of the bowl. Knead on low speed for about 2 more minutes, or until dough is smooth and elastic – the dough will still be slightly sticky to the touch.\nStep 6: Place dough in a greased bowl, turning it to grease the top. Cover the dough with a clean, dry dish towel.\nStep 7: Let the dough rise in a warm place, free from draft, for about 10 minutes. While dough is rising, prepare the topping.\nTopping\nStep 8: Whisk melted butter, brown sugar, granulated sugar, corn syrup, and salt together in medium bowl until smooth.\nStep 9: Add water and whisk until combined.\nStep 10: Pour mixture into prepared pan. If necessary, tilt pan to get mixture to cover pan. Sprinkle evenly with pecans, if using. Set aside.\nFilling and shaping\nStep 11: Turn the dough onto a lightly floured surface, and roll into a 12×16-inch rectangle.\nStep 12: Stir filling ingredients together, and spread over dough. Since the filling is a little crumbly, I gently press it into the dough to help it stick.\nStep 13: Roll dough up lengthwise, pinching seam to seal.\nStep 14: Cut into 12 pieces, and place over topping in prepared baking dish. I use a serrated knife to cut the dough.\nStep 15: Cover the baking dish with the dish towel, and let the dough rise for about 15 minutes. Meanwhile, preheat oven to 350 F.\nBaking and finishing\nStep 16: Bake at 20-25 minutes, or until the rolls are golden brown.\nStep 17: Tent with aluminum foil, and continue to bake for an additional 10-15 minutes, or until baked through.\nStep 18: Let the sticky buns cool in pan for 5 minutes.\nStep 19: Place a serving dish over the pan, and carefully invert pan. Be careful as topping will be hot.\nStep 20: Remove pan, and replace any topping that has fallen off. Let buns sit 10-15 minutes before serving.\nRecipe Tips!\nRising: Since the rising time is so short, it’s important that the rising spot be warm and draft-free. If your kitchen is cool, you can create a just such a spot by turning your oven on to 350F for exactly 60 seconds. Then, turn the oven off. This will give you a nice place for the dough to rise.\nCutting the sticky bun dough: I use a sharp serrated knife to cut through the dough without smashing it. You can also use plain (unflavored) dental floss to cut the dough.\nHow are sticky buns different than cinnamon rolls?\nSticky bun filling uses less cinnamon than cinnamon rolls filling. Also, these buns are baked in a pan with the sticky topping underneath.\nCinnamon rolls are filled with more cinnamon-sugar mixture and are topped with icing or cream cheese frosting.\nStorage\nSticky buns are best eaten when they’re fresh and warm. If you have leftovers, simply cover, and store in an airtight container at room temperature.\nMore sweet roll recipes\nEasy Cinnamon Rolls\nMaple Sticky Buns\nHomemade Cinnamon Rolls\nHoney Buns\nI love to hear from people who’ve made my recipes! If you’ve made this easy sticky bun recipe, don’t forget to leave me a comment below!\nYou can subscribe to receive my latest recipe newsletters or follow me on Facebook or Instagram for even more delicious food.\n5 from 110 votes\nEasy Sticky Buns\nAuthor Kate @ I Heart Eating\nCourse Breakfast\nCuisine American\nPrep Time 20 minutes minutes\nCook Time 30 minutes minutes\nRising time 25 minutes minutes\nTotal Time 1 hour hour 15 minutes minutes\nServings 12 sticky buns\nPrint\nPin\nRate\nAdd As A Trusted Google Source\nEasy homemade sticky bun recipe makes 12 gooey sticky buns in about an hour!\nIngredients\nUS Customary Metric\n1x 2x 3x\nDOUGH\n▢ ⅓ cup milk\n▢ 3 tablespoons granulated sugar\n▢ ⅓ cup butter\n▢ 3 ½ teaspoons instant yeast\n▢ ¾ cup warm water 105F – 115F\n▢ 3 cups all-purpose flour\n▢ ½ teaspoon salt\nFILLING\n▢ ¾ cup brown sugar packed\n▢ ¼ cup granulated sugar\n▢ 1 tablespoon cinnamon\n▢ ¼ cup butter softened\nTOPPING\n▢ 6 tablespoons butter melted\n▢ ½ cup brown sugar packed\n▢ ¼ cup granulated sugar\n▢ ¼ cup dark corn syrup\n▢ ¼ teaspoon salt\n▢ 2 tablespoons water\n▢ 1 cup coarsely chopped pecans optional\nInstructions\nGrease a 9×13-inch metal baking pan; set aside.\nIn a small saucepan, stir milk, sugar, and butter together. Heat over low heat just until butter melts and sugar dissolves. Cool to about 100-105 F.\n⅓ cup milk, 3 tablespoons granulated sugar, ⅓ cup butter\nPour the milk mixture into the bowl of a stand mixer.\nAdd the yeast and warm water.\n3 ½ teaspoons instant yeast, ¾ cup warm water\nAdd 2 cups flour and salt to yeast mixture. Using a dough hook, mix on low speed for about 1 minute.\n½ teaspoon salt\nWith the mixer still going, add remaining flour, 1/2 cup at a time. Mix about 1 ½ minutes, or until dough starts to clean the sides of the bowl.\nKnead on low speed for about 2 more minutes, or until dough is smooth and elastic – the dough will still be slightly sticky to the touch.\nPlace dough in a greased bowl, turning it to grease the top. Cover the dough with a clean, dry dish towel.\nLet it rise in a warm place, free from draft, for about 10 minutes.\nWhile dough is rising, prepare the topping.\nWhisk melted butter, brown sugar, granulated sugar, corn syrup, and salt together in medium bowl until smooth.\n½ cup brown sugar, ¼ cup granulated sugar, ¼ cup dark corn syrup, ¼ teaspoon salt, 6 tablespoons butter\nAdd water and whisk until combined.\n2 tablespoons water\nPour mixture into prepared pan. If necessary, tilt pan to get mixture to cover pan. Sprinkle evenly with pecans, if using. Set aside.\n1 cup coarsely chopped pecans\nTurn the dough onto a floured surface, and roll into a 12×16-inch rectangle.\nStir filling ingredients together, and spread over dough. Since the filling is a little crumbly, I gently press it into the dough to help it stick.\n¾ cup brown sugar , ¼ cup granulated sugar, 1 tablespoon cinnamon, ¼ cup butter\nRoll dough up lengthwise, pinching seam to seal.\nCut into 12 pieces, and place over topping in prepared baking dish. I use a serrated knife to cut the dough.\nCover the baking dish with the dish towel, and let the dough rise for about 15 minutes.\nMeanwhile, preheat oven to 350 F.\nBake at 20-25 minutes, or until the rolls are golden brown.\nTent with aluminum foil, and continue to bake for an additional 10-15 minutes, or until baked through.\nLet the sticky buns cool in pan for 5 minutes.\nPlace a serving dish over the pan, and carefully invert pan. Be careful as topping will be hot.\nRemove pan, and replace any topping that has fallen off.\nLet buns sit 10-15 minutes before serving.\nVideo\nNotes\nMilk: I usually use 2% milk in this recipe. Using whole milk will give you slightly softer, richer sticky buns.\nButter: I use salted butter. If you would like to use unsalted butter, increase the salt by 1/4 teaspoon in the dough and add couple of pinches of extra salt to the filling and topping.\nYeast: If you would like to use active dry yeast, let the yeast sit for 5-10 minutes in step 4 before continuing. If the yeast doesn’t foam, throw out the mixture and start again.\nWater: It’s important that the water be at the correct temperature. If it’s too hot, it will kill the yeast. If it’s too cool, it will slow the rising time.\nFlour: It’s key to properly measure the flour. Weighing the flour is the most accurate way to measure it. If you would like to measure by volume, sift or stir the flour, lightly spoon into the measuring cup, and level without packing.\nCorn syrup: I used maple syrup in place of the corn syrup in my maple sticky buns . I’ve heard from people who have used molasses.\nNutritional values are estimates.\nNutrition\nServing: 1 sticky bun | Calories: 466 kcal | Carbohydrates: 66 g | Protein: 5 g | Fat: 21 g | Saturated Fat: 9 g | Cholesterol: 38 mg | Sodium: 297 mg | Potassium: 144 mg | Fiber: 2 g | Sugar: 39 g | Vitamin A: 470 IU | Vitamin C: 0.1 mg | Calcium: 51 mg | Iron: 2 mg\nDid You Make This Recipe?\nShare it with me on Instagram @i_heart_eating and follow on Youtube @katedean and Pinterest @katedean for more!\nRate this Recipe Pin Recipe Share Recipe\n35.6K shares\nPinterest\nFacebook\nEmail\nPrint\nNew Recipes In Your Inbox!\nSubscribe to the newsletter for more delicious recipes!\nSubscribe\nCreated by Kate Dean\nKate got her first cookbook when she was five years old, and she hasn't stopped cooking since then! Her delicious recipes have been featured on Food Network, MSN, Better Homes & Gardens, Buzzfeed, The Huffington Post, and more. When she's not cooking or baking, she can be found on her mini farm with her husband and her five kids.\nReader Interactions\nLove this recipe?\nShare your thoughts below and let’s chat! Make sure to connect with me on your favorite social platform below and show me what you made!\n5 from 110 votes ( 49 ratings without comment )\nLeave A Reply! Cancel reply\nThis site uses Akismet to reduce spam. Learn how your comment data is processed.\nComments & Reviews\nWould they still rise if I were to freeze them after step # 17 (Cut into 12 pieces, and place over topping in prepared baking dish. I use a serrated knife to cut the dough.) then take them out of the freezer the night before and when thawed and warmed up the next morning bake them?\nReply\nIf I’m going to freeze the buns (or any yeast dough), I increase the yeast by 15% to account for die-off in the freezer.\nReply\nHi. Love this recipe so fluffy and quick. I would like to use this for brioche bun but would like to add maybe egg yolks or whole eggs. How many can I add without compromising the recipe? Thank you so much! Debbie.\nReply\nThank you! I think you could add an egg yolk without issue as long as the dough is still just slightly sticky. You may need to add a touch more flour, but I think it would be ok without it.\nReply\nHello! My buns are currently in the oven. As I was waiting, I watched the video and noticed it has a half stick of butter added to the saucepan….it looks like a stick anyways. The recipe called for 1/3 cup. Is the 1/3 cup correct? I could be misjudging the half stick in the saucepan….just making sure!\nReply\nHi! Yes, it’s 1/3 cup. =)\nReply\n« Older Comments",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://www.ihearteating.com/easy-sticky-buns/"
+}

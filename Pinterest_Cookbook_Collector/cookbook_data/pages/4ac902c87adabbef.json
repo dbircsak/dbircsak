@@ -1,0 +1,123 @@
+{
+  "recipe_id": "4ac902c87adabbef",
+  "source_url": "http://www.eatyourselfskinny.com/honey-sriracha-glazed-meatballs/",
+  "boards": [
+    "Food",
+    "Healthy Food"
+  ],
+  "pins": [
+    {
+      "board": "Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909828571845/",
+      "pin_title": "Honey Sriracha Glazed Meatballs - Eat Yourself Skinny"
+    },
+    {
+      "board": "Healthy Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909828873790/",
+      "pin_title": "Honey Sriracha Glazed Meatballs - Eat Yourself Skinny"
+    }
+  ],
+  "collected_at": "2026-12-19T06:02:20.018944+00:00",
+  "page_title": "Honey Sriracha Glazed Meatballs - Eat Yourself Skinny",
+  "publisher": "Eat Yourself Skinny",
+  "canonical_hint": "https://www.eatyourselfskinny.com/honey-sriracha-glazed-meatballs/",
+  "recipe_data": [
+    {
+      "name": "Honey Sriracha Glazed Meatballs",
+      "description": "These Honey Sriracha Glazed Meatballs are sweet, spicy and full of so much flavor!  They also take less than 30 minutes to make and are perfect for weekly meal prep!",
+      "author": {
+        "@id": "https://www.eatyourselfskinny.com/#/schema/person/e21234282751115aff5cf54ab3231b36"
+      },
+      "recipeIngredient": [
+        "2 lbs lean ground turkey",
+        "1 cup whole wheat panko breadcrumbs",
+        "2 eggs",
+        "1/4 cup green onions (chopped)",
+        "1/2 teaspoon garlic powder",
+        "1/2 teaspoon salt",
+        "1/2 teaspoon black pepper",
+        "1/4 cup Sriracha",
+        "3 tablespoons reduced-sodium soy sauce",
+        "3 tablespoons rice vinegar",
+        "3 tablespoons honey",
+        "1 Tbsp grated fresh ginger",
+        "3 cloves garlic (minced)",
+        "1/2 teaspoon sesame oil"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Preheat oven to 375 degrees F.",
+          "name": "Preheat oven to 375 degrees F.",
+          "url": "https://www.eatyourselfskinny.com/honey-sriracha-glazed-meatballs/#wprm-recipe-15274-step-0-0"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "In a large bowl, mix together turkey, breadcrumbs, eggs, green onions, garlic powder and salt/pepper until well combined. Shape mixture into 1 1/2-inch balls (you'll make roughly 40 balls) and place spaced apart on prepared baking sheets lightly sprayed with cooking spray.",
+          "name": "In a large bowl, mix together turkey, breadcrumbs, eggs, green onions, garlic powder and salt/pepper until well combined. Shape mixture into 1 1/2-inch balls (you'll make roughly 40 balls) and place spaced apart on prepared baking sheets lightly sprayed with cooking spray.",
+          "url": "https://www.eatyourselfskinny.com/honey-sriracha-glazed-meatballs/#wprm-recipe-15274-step-0-1"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Bake meatballs for 20 to 25 minutes, or until browned and cooked through.",
+          "name": "Bake meatballs for 20 to 25 minutes, or until browned and cooked through.",
+          "url": "https://www.eatyourselfskinny.com/honey-sriracha-glazed-meatballs/#wprm-recipe-15274-step-0-2"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "While the meatballs are baking, combine all the ingredients for the sauce in a small saucepan and bring to a boil over medium heat, whisking continuously. Reduce heat and simmer for 8 to 10 minutes (the sauce will start to thicken) then toss with the meatballs.",
+          "name": "While the meatballs are baking, combine all the ingredients for the sauce in a small saucepan and bring to a boil over medium heat, whisking continuously. Reduce heat and simmer for 8 to 10 minutes (the sauce will start to thicken) then toss with the meatballs.",
+          "url": "https://www.eatyourselfskinny.com/honey-sriracha-glazed-meatballs/#wprm-recipe-15274-step-0-3"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Serve immediately over brown rice and top with green onions and a few sesame seeds. Enjoy!",
+          "name": "Serve immediately over brown rice and top with green onions and a few sesame seeds. Enjoy!",
+          "url": "https://www.eatyourselfskinny.com/honey-sriracha-glazed-meatballs/#wprm-recipe-15274-step-0-4"
+        }
+      ],
+      "prepTime": "PT10M",
+      "cookTime": "PT25M",
+      "totalTime": "PT35M",
+      "recipeYield": [
+        "8"
+      ],
+      "recipeCategory": [
+        "dinner",
+        "Main Course"
+      ],
+      "recipeCuisine": [
+        "American"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "servingSize": "5 meatballs",
+        "calories": "296 kcal",
+        "sugarContent": "9 g",
+        "sodiumContent": "648.9 mg",
+        "fatContent": "10.8 g",
+        "saturatedFatContent": "3.2 g",
+        "carbohydrateContent": "18.7 g",
+        "fiberContent": "1.4 g",
+        "proteinContent": "26.9 g"
+      },
+      "image": [
+        "https://www.eatyourselfskinny.com/wp-content/uploads/2017/05/sriracha-meatballs-1.jpg",
+        "https://www.eatyourselfskinny.com/wp-content/uploads/2017/05/sriracha-meatballs-1-500x500.jpg",
+        "https://www.eatyourselfskinny.com/wp-content/uploads/2017/05/sriracha-meatballs-1-500x375.jpg",
+        "https://www.eatyourselfskinny.com/wp-content/uploads/2017/05/sriracha-meatballs-1-480x270.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://www.eatyourselfskinny.com/wp-content/uploads/2017/05/sriracha-meatballs-1.jpg",
+    "https://www.eatyourselfskinny.com/wp-content/uploads/2017/05/sriracha-meatballs-1-500x500.jpg",
+    "https://www.eatyourselfskinny.com/wp-content/uploads/2017/05/sriracha-meatballs-1-500x375.jpg",
+    "https://www.eatyourselfskinny.com/wp-content/uploads/2017/05/sriracha-meatballs-1-480x270.jpg",
+    "https://www.eatyourselfskinny.com/wp-content/uploads/2017/05/sriracha-meatballs-6.jpg"
+  ],
+  "page_text": "These Honey Sriracha Glazed Meatballs are sweet, spicy and full of so much flavor! They also take less than 30 minutes to make and are perfect for weekly meal prep!\nTable of Contents\nWhy You’ll Love These Meatballs\nIngredients You’ll Need\nHow to Make Honey Sriracha Meatballs\nWhat If the Sauce is Too Spicy?\nGreat for Meal Prep\nHow to Serve Honey Sriracha Meatballs\nPrepping and Storage\nMore Meatball Recipes\nMore Sriracha Recipes\nHoney Sriracha Glazed Meatballs Recipe\nThese honey sriracha turkey meatballs have been a favorite for many years, and for GOOD reason! Flavorful turkey meatballs coated in the most delicious sweet and spicy sauce. The perfect balance of sriracha, soy sauce, ginger, honey and garlic. So. dang. good. Sriracha is such a staple in our home (I pour that stuff on everything!) and I love making sauces with it because sriracha adds such a great kick of heat without being TOO hot. These spicy honey sriracha meatballs are always a huge hit.\nWhy You’ll Love These Meatballs\nThis basic turkey meatball recipe is my go-to and is a great one to bookmark or pin it for later on Pinterest.\nThe spicy honey sriracha sauce is AMAZING! The perfect amount of sweet and spicy without any refined sugar.\nThese homemade meatballs are baked, not fried.\nBest part is you can easily make this entire meal in under 30 minutes!\nSuch an easy recipe with the best meatballs that makes the perfect quick dinner.\nIngredients You’ll Need\nground turkey – I used lean ground turkey because that’s just what we prefer, but you could also use ground chicken, ground pork, or lean ground beef to make beef meatballs.\nbread crumbs – I used whole wheat panko breadcrumbs to help the meatballs keep their round shape, but feel free use regular breadcrumbs, gluten-free breadcrumbs or almond flour, if needed.\neggs – acts as a binder, along with the breadcrumbs, to hold all the ingredients together.\ngreen onions – I like to mix these in with the meatballs for a boost of flavor and color, but I also sprinkle additional green onion on top when serving.\nseasonings – a combination of garlic powder, salt and black pepper.\nFor the Sauce:\nsriracha – the star of this recipe that adds a nice kick to this sauce! If this has too much heat for you, feel free to cut the amount of sriracha in half.\nsoy sauce – I always use low-sodium soy sauce as I find that regular soy sauce can make dishes too salty. You could also swap the soy sauce with tamari or coconut aminos to make this gluten-free.\nrice vinegar – you can also use white wine vinegar or apple cider vinegar.\nsesame oil – adds that delicious Asian flavor to this sauce! You could also use olive oil.\nhoney – not only does this add some sweetness to the sauce without using refined sugars, but it also makes a nice sticky sweet glaze! You could also swap the honey with maple syrup or brown sugar if you don’t have honey on hand.\ngarlic – I recommend using fresh chopped garlic or minced garlic cloves from the jar for the best flavor, but garlic powder will work too.\nginger – fresh ginger is definitely best in this dish, but feel free to use 1 teaspoon ground ginger or ginger paste if that’s all you have.\nI personally think this spicy sriracha sauce is perfect as-is, but if you wanted to thicken the sauce, you can just add a teaspoon or two of corn starch or arrowroot powder for a healthier option.\nHow to Make Honey Sriracha Meatballs\nMake the meatballs. This you can easily do ahead of time! In a large bowl, mix together ground turkey, breadcrumbs, eggs, green onions, garlic powder, salt and black pepper until well combined. Shape mixture into 1 1/2 inch balls using a small cookie scoop or your hands and place them spaced apart on a prepared baking sheet coated in non-stick cooking spray or lined with parchment paper. You should get about 40 meatballs.\nBake! Bake the meatballs in the oven at 375 degrees F for 20 to 25 minutes, until browned and cooked through. The internal temperature should read 165 degrees F.\nMake the sauce. While the meatballs are baking, combine all the ingredients for the sauce in a small pot over medium heat and bring to a boil, whisking continuously. Once the sauce is boiling, reduce the heat and simmer for 8 to 10 minutes to let the sauce thicken. Make sure to continually stir the sauce.\nServe and enjoy! Remove any excess grease off the cooked meatballs and toss with the honey sriracha sauce. Serve over brown rice and garnish with extra green onions and sesame seeds, if desired. Enjoy!\nWhat If the Sauce is Too Spicy?\nThe honey and soy sauce in this recipe really balance out the heat perfectly, but if this sauce is too hot for you, there are a couple things you can do.\nCut sriracha in half – the easiest thing to do is cut back on half the sriracha sauce as a little bit does go along way.\nAdd more soy sauce – not only does this give you more sauce to coat the meatballs, but it will cut the spice. You could also add a little lime juice for more of a tangy flavor.\nMake it sweeter – add in some sweet chili sauce to keep the spice, but sweeten the sauce up a bit. Your taste buds will thank you!\nGreat for Meal Prep\nThis honey sriracha meatballs recipe has easy ingredients, is quick to make and great for meal prep ! Such a delicious recipe that makes me look forward to my lunch each day when I have these waiting for me. This meatball recipe makes about 40 (1 1/2-inch) meatballs so they’re perfect for my hubby and I to each have about 3 lunches leftover, once we devoured some for dinner of course. I’ve also been asked several times about where I purchased these Pyrex dishes (which I LOVE) for my meal prep bowls and you can find them HERE on Amazon!\nI always like to make a big batch of brown rice to serve with these spicy meatballs along with a side of vegetables as the rice really helps to cut the spice from the honey sriracha glaze. Check out my post on how to make perfect brown rice right in your Instant Pot every single time! You could also serve these meatballs over quinoa or even cauliflower rice if you’re watching your carbs. Then just top everything with some green onions and sprinkle on a few sesame seeds and you’ve got a deliciously FILLING, healthy meal all ready to go!\nHow to Serve Honey Sriracha Meatballs\nAs a main dish – serve these tender meatballs over white rice, brown rice , or even cauliflower rice along with side dishes of broccoli, green beans, carrots or other vegetables. Making rice bowls are my favorite way to enjoy this recipe as an easy weeknight dinner.\nWith pasta – serve these baked meatballs over pasta, orzo, spaghetti squash or zucchini noodles.\nIn a wrap – serve the meatballs in a wrap or lettuce cups along with sliced veggies and this peach mango salsa . Make a double batch of the sauce and drizzle on top of these meatballs.\nAs a party appetizer – this delicious meatball recipe makes the perfect appetizer served with toothpicks for your next party! Just make sure to double or triple these cooked meatballs because they are always a huge hit and crowd favorite. You could also use the sauce and make honey sriracha chicken wings for game day!\nPrepping and Storage\nMake Ahead: These meatballs can easily be prepped ahead of time and stored in the fridge tightly covered for 2 or 3 days before baking. Then when you’re ready to bake, pop them in the oven and make the sauce on the stove as directed. You can also easily prep the sauce ahead of time too! Just reheat in a saucepan right before tossing with the meatballs.\nTo Store: If you’re planning on storing these meatballs for later, let them cool completely then store then in a sealed, airtight container in your fridge for 3 to 4 days while the sauce itself will last up to 2 weeks.\nTo Freeze: These meatballs are freezer-friendly too and will last for up to 3 to 4 months frozen. I recommend freezing the sauce separately in a sealed, airtight container. To reheat, simply thaw the meatballs out in the fridge and place them in a skillet on low heat, stirring often, until warmed through. You could also reheat them in the microwave for 1 to 2 minutes.\nPin this now to find it later\nPin It\nFollow on Instagram\nFollow\nMore Meatball Recipes\nMediterranean Chicken Meatballs\nAsian Glazed Turkey Meatballs\nBuffalo Chicken Meatballs\nCheesy Keto Meatball Casserole\nCranberry Cocktail Meatballs\nMore Sriracha Recipes\nMango Sriracha Chicken Skewers\nHoney Sriracha Salmon in Foil\nHomemade Sriracha Dipping Sauce\nMango Sriracha Salmon Tacos\nSpicy Tuna Avocado Wrap\nHope you all enjoy these Honey Sriracha Glazed Meatballs! If you love this amazing recipe as much as we do, please leave me ⭐️⭐️⭐️⭐️⭐️ below and don’t forget to tag me on Instagram using the hashtag #eatyourselfskinny! I love seeing all your delicious recreations!\n4.79 from 151 votes\nHoney Sriracha Glazed Meatballs\nThese Honey Sriracha Glazed Meatballs are sweet, spicy and full of so much flavor! They also take less than 30 minutes to make and are perfect for weekly meal prep!\nPrep Time: 10 minutes mins\nCook Time: 25 minutes mins\nTotal Time: 35 minutes mins\nServings: 8\nSave Saved Pin Print\nAdd as Google preferred source\nVideo\nIngredients\n1x 2x 3x\nFor the meatballs:\n▢ 2 lbs lean ground turkey\n▢ 1 cup whole wheat panko breadcrumbs\n▢ 2 eggs\n▢ 1/4 cup green onions , chopped\n▢ 1/2 teaspoon garlic powder\n▢ 1/2 teaspoon salt\n▢ 1/2 teaspoon black pepper\nFor the sauce:\n▢ 1/4 cup Sriracha\n▢ 3 tablespoons reduced-sodium soy sauce\n▢ 3 tablespoons rice vinegar\n▢ 3 tablespoons honey\n▢ 1 Tbsp grated fresh ginger\n▢ 3 cloves garlic , minced\n▢ 1/2 teaspoon sesame oil\nInstructions\nPreheat oven to 375 degrees F.\nIn a large bowl, mix together turkey, breadcrumbs, eggs, green onions, garlic powder and salt/pepper until well combined. Shape mixture into 1 1/2-inch balls (you’ll make roughly 40 balls) and place spaced apart on prepared baking sheets lightly sprayed with cooking spray.\nBake meatballs for 20 to 25 minutes, or until browned and cooked through.\nWhile the meatballs are baking, combine all the ingredients for the sauce in a small saucepan and bring to a boil over medium heat, whisking continuously. Reduce heat and simmer for 8 to 10 minutes (the sauce will start to thicken) then toss with the meatballs.\nServe immediately over brown rice and top with green onions and a few sesame seeds. Enjoy!\nNutrition\nServing: 5 meatballs | Calories: 296 kcal | Carbohydrates: 18.7 g | Protein: 26.9 g | Fat: 10.8 g | Saturated Fat: 3.2 g | Sodium: 648.9 mg | Fiber: 1.4 g | Sugar: 9 g\nNutrition information is automatically calculated, so should only be used as an approximation.\nLike this? Leave a comment below!\nLike this recipe?\nShare it with friends!\nPin Facebook Tweet Yummly Email\nAs a self-proclaimed foodie and fitness enthusiast, I have a passion for cooking and a huge desire to show that living a healthy lifestyle can actually be easy and fun! Feel free to use the meal guide above to find your new favorite meal ideas or the dietary guides to the right to narrow things down even more!\nMore about Kelly\nGF Gluten-Free LC Low Carb DF Dairy-Free HP High Protein KF Kid Friendly\nThe BEST Healthy Turkey Chili Recipe\nGF Gluten-Free CE Clean Eating DF Dairy-Free HP High Protein KF Kid Friendly\nDetox Immune-Boosting Chicken Soup\nLC Low Carb DF Dairy-Free HP High Protein\nAsian Turkey Lettuce Wraps\nKF Kid Friendly\nCreamy Chicken Sausage Orzo Skillet\n4.79 from 151 votes ( 22 ratings without comment )\nLeave a comment Cancel reply\nThis site uses Akismet to reduce spam. Learn how your comment data is processed.\n400 Comments\nThese are delicious! Have been making them for years as appetizers. We reheat them in and serve from a slow cooker. We at least double the sauce. So yummy, and spicy!\nReply\nA staple in every way: dinners, family gatherings, appetizers, main dish, potlucks… literally anything and everything. No notes!!! Multiple people have asked for this recipe!\nReply\nYou are right, I made this when you first posted it and have made it at least 10 times since. It is a great meatball recipe!!\nReply\nI’m so glad you love this recipe! 🙂\nReply\nMade it – LOVE IT!!! Thank you for sharing that recipe, I can see that’ll become part of my regular rotation and can also be adapted as appetizers. I omitted the butter altogether and it still delicious. It’s a keeper:))\nReply\nThis is one of best recipes I’ve ever came across. Thank you so much for sharing. I can’t wait to make again and again.\nReply\nBest meatballs we have ever had!! Husband was a bit skeptical since in his mind meatballs are beef only but he loved these and even asked me to make and freeze extras\nReply",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://www.eatyourselfskinny.com/honey-sriracha-glazed-meatballs/"
+}

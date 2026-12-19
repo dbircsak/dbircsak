@@ -1,0 +1,17 @@
+{
+  "recipe_id": "176792704023f86b",
+  "source_url": "http://www.aspicyperspective.com/kale-pesto-recipe/2",
+  "boards": [
+    "Food"
+  ],
+  "pins": [
+    {
+      "board": "Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909830712568/",
+      "pin_title": "This may contain: kale pesto recipe in a copper bowl with chopsticks on the side"
+    }
+  ],
+  "collected_at": "2026-12-19T06:20:55.542649+00:00",
+  "status": "fetch_error",
+  "error": "Publisher returned HTTP 410"
+}

@@ -1,0 +1,116 @@
+{
+  "recipe_id": "bb761ba63f190278",
+  "source_url": "https://easyfamilyrecipes.com/hawaiian-chicken-tacos/?tp_image_id=5746",
+  "boards": [
+    "Food"
+  ],
+  "pins": [
+    {
+      "board": "Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909841152072/",
+      "pin_title": "Hawaiian Chicken Tacos"
+    }
+  ],
+  "collected_at": "2026-12-19T05:54:15.278753+00:00",
+  "page_title": "Hawaiian Chicken Tacos · Easy Family Recipes",
+  "publisher": "Easy Family Recipes",
+  "canonical_hint": "https://easyfamilyrecipes.com/hawaiian-chicken-tacos/",
+  "recipe_data": [
+    {
+      "name": "Hawaiian Chicken Tacos",
+      "description": "These tacos are loaded with sweet and savory flavor!  Chicken is marinated in a teriyaki sauce and pineapple juice marinade and grilled to perfection. Then it is tossed in a glaze, and topped with a spicy pineapple slaw for the perfect combination of sweet, spicy, and savory.",
+      "author": {
+        "@id": "https://easyfamilyrecipes.com/#/schema/person/eebf5b300cf6124a3624d8ea00b2aa2b"
+      },
+      "recipeIngredient": [
+        "12 corn tortillas",
+        "Cilantro (for garnish)",
+        "2 lbs chicken breast",
+        "1 cup Kikkoman® Teriyaki Marinade &amp; Sauce",
+        "6 oz pineapple juice ((1 can))",
+        "1/2 cup brown sugar",
+        "2 tsp Kikkoman® Sesame Oil",
+        "2 cups cabbage (shredded )",
+        "1 cup carrots (shredded )",
+        "1 cup pineapple ( diced)",
+        "1/4 cup cilantro",
+        "1/4 cup mayonnaise",
+        "1 tbsp Kikkoman® Sriracha Hot Chili Sauce",
+        "2 tbsp lime juice"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Combine the  teriyaki sauce, pineapple juice, brown sugar and sesame oil in a medium bowl and whisk until all the sugar is dissolved. Divide the marinade in half and place the chicken in one half and chill for 30 minutes.",
+          "name": "Combine the  teriyaki sauce, pineapple juice, brown sugar and sesame oil in a medium bowl and whisk until all the sugar is dissolved. Divide the marinade in half and place the chicken in one half and chill for 30 minutes.",
+          "url": "https://easyfamilyrecipes.com/hawaiian-chicken-tacos/#wprm-recipe-5709-step-0-0"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "While the chicken is marinating, make the slaw by combining the cabbage, carrots, pineapple, cilantro, mayonnaise, sriracha, and lime juice together and tossing until evenly coated.",
+          "name": "While the chicken is marinating, make the slaw by combining the cabbage, carrots, pineapple, cilantro, mayonnaise, sriracha, and lime juice together and tossing until evenly coated.",
+          "url": "https://easyfamilyrecipes.com/hawaiian-chicken-tacos/#wprm-recipe-5709-step-0-1"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Next, take the remaining half of the marinade and place it in a sauce pan over medium high  heat until it comes to a simmer, continue to simmer for 5-8 minutes or until it is reduced by about half and thickened, then remove from the heat.",
+          "name": "Next, take the remaining half of the marinade and place it in a sauce pan over medium high  heat until it comes to a simmer, continue to simmer for 5-8 minutes or until it is reduced by about half and thickened, then remove from the heat.",
+          "url": "https://easyfamilyrecipes.com/hawaiian-chicken-tacos/#wprm-recipe-5709-step-0-2"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Remove the chicken from the refrigerator and grill over medium heat for 4-6 minutes per side. Once done, let rest for 5 minutes, then chop into small bite-sized pieces.  Toss the chopped chicken with the thickened marinade.",
+          "name": "Remove the chicken from the refrigerator and grill over medium heat for 4-6 minutes per side. Once done, let rest for 5 minutes, then chop into small bite-sized pieces.  Toss the chopped chicken with the thickened marinade.",
+          "url": "https://easyfamilyrecipes.com/hawaiian-chicken-tacos/#wprm-recipe-5709-step-0-3"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Assemble tacos by warming the tortillas in a hot skillet then filling it with a generous scoop of chicken, a spoonful of pineapple slaw and garnish with a sprinkle of cilantro.",
+          "name": "Assemble tacos by warming the tortillas in a hot skillet then filling it with a generous scoop of chicken, a spoonful of pineapple slaw and garnish with a sprinkle of cilantro.",
+          "url": "https://easyfamilyrecipes.com/hawaiian-chicken-tacos/#wprm-recipe-5709-step-0-4"
+        }
+      ],
+      "prepTime": "PT30M",
+      "cookTime": "PT10M",
+      "recipeYield": [
+        "6",
+        "6 servings"
+      ],
+      "recipeCategory": [
+        "Dinner"
+      ],
+      "recipeCuisine": [
+        "American"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "servingSize": "2 tacos",
+        "calories": "520 kcal",
+        "carbohydrateContent": "60 g",
+        "proteinContent": "39 g",
+        "fatContent": "14 g",
+        "saturatedFatContent": "2 g",
+        "cholesterolContent": "101 mg",
+        "sodiumContent": "2180 mg",
+        "fiberContent": "5 g",
+        "sugarContent": "33 g"
+      },
+      "image": [
+        "https://easyfamilyrecipes.com/wp-content/uploads/2020/05/Hawaiian-Chicken-Tacos-43.jpg",
+        "https://easyfamilyrecipes.com/wp-content/uploads/2020/05/Hawaiian-Chicken-Tacos-43-500x500.jpg",
+        "https://easyfamilyrecipes.com/wp-content/uploads/2020/05/Hawaiian-Chicken-Tacos-43-500x375.jpg",
+        "https://easyfamilyrecipes.com/wp-content/uploads/2020/05/Hawaiian-Chicken-Tacos-43-480x270.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://easyfamilyrecipes.com/wp-content/uploads/2020/05/Hawaiian-Chicken-Tacos-43.jpg",
+    "https://easyfamilyrecipes.com/wp-content/uploads/2020/05/Hawaiian-Chicken-Tacos-43-500x500.jpg",
+    "https://easyfamilyrecipes.com/wp-content/uploads/2020/05/Hawaiian-Chicken-Tacos-43-500x375.jpg",
+    "https://easyfamilyrecipes.com/wp-content/uploads/2020/05/Hawaiian-Chicken-Tacos-43-480x270.jpg"
+  ],
+  "page_text": "Home / Recipes / Chicken Recipes / Hawaiian Chicken Tacos\nHawaiian Chicken Tacos\nJump to Recipe\nDF\nBy:\nKimber Matherne\nUpdated:\nOct 9, 2023\nThis site runs ads and generates income from affiliate links. Read my disclosure policy.\nThese grilled Hawaiian Chicken Tacos are unbelievably delicious! Tender chicken is marinated in a teriyaki pineapple blend and grilled to perfection. The tacos are made by topping the chicken with the most flavorful sweet and spicy slaw. These are not your average tacos!\nthis Recipe\nTable of contents\nToggle\nView more View less\nThis post is sponsored by Kikkoman. The recipe and all opinions are cooked up right here at Easy Family Recipes.\nHawaiian Chicken Tacos – The EASY Way!\nThese aren’t your average tacos. They are LOADED with flavor and bring a new amazingly delicious Hawaiian twist to the classic taco.\nWith perfectly tender grilled chicken, and a quick sweet and spicy pineapple slaw, these tacos come together in no time and are the perfect grilling recipe for summer!\nThe key to this recipe is in the marinade!\nThe marinade is super easy, made with just 4 ingredients, but packs in so much flavor. Kikkoman® Teriyaki Marinade & Sauce is used as a base because its blend of traditionally brewed soy sauce, wine, sugar and spices give it a wonderfully rich flavor without having to use a long list of ingredients!\nWhat to Serve with Hawaiian Chicken Tacos\nThis dish has the sweet and savory combo that makes it so irresistible, its Asian overtones will pair well with many of your favorite Asian side dishes, but you can do more traditional taco sides as well. There are both classic options and some healthy options to keep it light.\nSide Dish Ideas\nRice- I like jasmine with these tacos\nBlack beans\nChips and salsa\nSide salad with ginger dressing\nSpring rolls\nGarlic green beans\nYou can choose one or add a few sides to make a wholesome, well rounded dinner.\nRecipe Notes\nThis Hawaiian Chicken Taco recipe is as simple as promised! Just a few everyday ingredients and a few basic steps for a family friendly meal.\nIn this section I am going to go through a few tips and tricks I use when making this recipe to get the absolute best and most delicious results.\nMake sure to scroll to the bottom for the FULL recipe card.\nIngredients\nFor the chicken marinade:\nChicken breast\nKikkoman® Teriyaki Marinade & Sauce\nPineapple juice\nBrown sugar\nKikkoman® Sesame oil\nThe marinade is simple but really makes all of the difference in this recipe. We love Kikkoman and use it frequently in many recipes on the site. I love that it is not only easy to find at any local market, but you know it is always a delicious and trusted way to add flavor. It makes Asian food easy to make at home!\nFor the slaw:\nCabbage\nCarrots\nPineapple\nCilantro\nMayonnaise\nKikkoman® Sriracha Hot Chili Sauce\n2 tbsp lime juice\nCorn tortillas\nThe slaw has a short list of ingredients but comes together FAST! You can also get creative and add in extra veggies or just use what you have on hand to make it easy and delicious for YOUR family!\nRecipe Tips\nMake the most of your time! By making the marinade first, and then preparing the slaw (and additional sides) while it marinates, you can get the benefit of packing the chicken with extra flavor while getting everything else ready.\nAdjust the heat. This dish has 1 tbsp of Kikkoman® Sriracha Hot Chili Sauce which will give you a medium heat level. You can adjust the quantity up or down to taste to make the slaw more or less spicy.\nReduce the sauce. The remainder of the marinade is reduced on the stovetop to give you a delicious glaze to toss the chicken in. Simmering for 5-8 minutes should be enough to get it to the right consistency. It will continue to thicken as it cools. You will want the sauce to be thick enough to coat a spoon. If you get it to thick, you can whisk in 1-2 tsp of water to thin it back out.\nExtra flavor . For a little bit of extra flavor, you can lightly heat and toast the tortillas in a frying pan over medium heat before assembling tacos.\nRecipe Short Cuts\nIf you need to make this recipe, but are extra short on time, here are a few ideas that can help make this recipe even faster!\nMarinate ahead of time – You can marinate the chicken for up to 24 hours in advance, so that it is ready to go when you are ready to cook.\nUse precut veggies – To make the prep for the slaw even faster, you can use precut veggies, or even prepackaged coleslaw mix.\nPrecook the meat – The meat can even be cooked in advance. You can grill the meat, then reheat and mix with the glaze when ready to serve.\nFreezer Meal Instructions\nIf you would like to make this as a freezer meal, the meat and marinade can be prepared this way. The sweet and spicy pineapple coleslaw will need to be prepared fresh.\nPrepare marinade and divide in half.\nPlace the chicken and half of the marinade in a freezer friendly container. Place the other half of the marinade in a separate freezer friendly container.\nFreeze.\nWhen ready to make the dish, thaw in the refrigerator for 24-48 hours.\nContinue with recipe as directed.\nHawaiian Chicken Taco Leftovers\nIf you have leftovers after making Hawaiian Chicken Tacos, then make sure to pack them up! They save and reheat well, and can make the start of another delicious dish.\nTo save leftovers, package each component of the tacos separately, the meat, the slaw and the tortillas. Place in an airtight container and store in the refrigerator for 3-4 days\nLeftover Recipes\nHere are a few ways to repurpose those leftovers and give them a delicious makeover!\nHawaiian Chicken Rice Bowl – Serve the chicken and slaw over jasmine rice.\nHawaiian Chicken Lettuce Wraps – Use butter lettuce leaves to wrap up the chicken and cabbage.\nHawaiian Chicken Subs – Toast sub rolls, then pile on the Hawaiian Chicken and top with slaw. You can add shredded lettuce and tomato if desired.\nMore Easy Dinner Recipes\nIf you enjoyed this recipe, I really hope you will take a moment to grab a few more easy recipes for another busy night!\nYou can check out all of my EASY Dinner recipes here, or see a few of our readers favorite recipes below.\nFreezer-Friendly Sesame Lime Chicken\nGreek Chicken Wraps\nEasy Butter Chicken\nCaprese Sheet Pan Chicken Dinner\nSlow Cooker Hawaiian Meatballs\nIngredients\n▢ 12 corn tortillas\n▢ Cilantro , for garnish\nFor the chicken:\n▢ 2 lbs chicken breast\n▢ 1 cup Kikkoman® Teriyaki Marinade & Sauce\n▢ 6 oz pineapple juice , (1 can)\n▢ 1/2 cup brown sugar\n▢ 2 tsp Kikkoman® Sesame Oil\nFor the slaw:\n▢ 2 cups cabbage , shredded\n▢ 1 cup carrots , shredded\n▢ 1 cup pineapple , diced\n▢ 1/4 cup cilantro\n▢ 1/4 cup mayonnaise\n▢ 1 tbsp Kikkoman® Sriracha Hot Chili Sauce\n▢ 2 tbsp lime juice\nInstructions\nCombine the teriyaki sauce, pineapple juice, brown sugar and sesame oil in a medium bowl and whisk until all the sugar is dissolved. Divide the marinade in half and place the chicken in one half and chill for 30 minutes.\nWhile the chicken is marinating, make the slaw by combining the cabbage, carrots, pineapple, cilantro, mayonnaise, sriracha, and lime juice together and tossing until evenly coated.\nNext, take the remaining half of the marinade and place it in a sauce pan over medium high heat until it comes to a simmer, continue to simmer for 5-8 minutes or until it is reduced by about half and thickened, then remove from the heat.\nRemove the chicken from the refrigerator and grill over medium heat for 4-6 minutes per side. Once done, let rest for 5 minutes, then chop into small bite-sized pieces. Toss the chopped chicken with the thickened marinade.\nAssemble tacos by warming the tortillas in a hot skillet then filling it with a generous scoop of chicken, a spoonful of pineapple slaw and garnish with a sprinkle of cilantro.\nLast step! Share a picture on Instagram\nand tag me at @easyfamilyrecipes !\nNutrition Information\nServing: 2 tacos , Calories: 520 kcal (26%) , Carbohydrates: 60 g (20%) , Protein: 39 g (78%) , Fat: 14 g (22%) , Saturated Fat: 2 g (13%) , Cholesterol: 101 mg (34%) , Sodium: 2180 mg (95%) , Potassium: 963 mg (28%) , Fiber: 5 g (21%) , Sugar: 33 g (37%) , Vitamin A: 3693 IU (74%) , Vitamin C: 31 mg (38%) , Calcium: 101 mg (10%) , Iron: 2 mg (11%)\nSign up to join our free recipe club & receive new recipes each week!\n5 from 2 votes ( 1 rating without comment )\nLeave a Reply Cancel reply\n3 responses\nArlene\nApril 27, 2025\nThis was phenomenal!! Can’t wait to make it again! Wouldn’t change a thing!!\nReply\nLaurie\nMay 21, 2020\nI love making food using teriyaki by making my own sauce but even if I use low sodium soy sauce, it is too salty. How is the saltiness of this bottled teriyaki sauce?\nReply\nDawn Nicole\nMay 20, 2020\nThis was so good! The sweet and spicy slaw was my favorite part. I used fish instead of chicken, just because it was already thawed and it made amazing fish tacos. Thanks for an awesome new go-to recipe to add to our rotation.\nReply\nHey there!\nI’m Kimber. Mom of 3 and home cook.\nLearn More\nNeed a done-for-you meal plan?\nFree Meal Plan\nRecipe Key\nLC Low Carb IP Instant Pot DF Dairy Free D Dessert GF Gluten Free S Soup V Vegetarian CA Casserole CP Crock Pot A Appetizers\nSign up to join our free recipe club & receive new recipes each week!\nPopular Posts\nMillion Dollar Chicken Bake (the Original!)\nCheeseburger Pasta\nMillion Dollar Baked Spaghetti\nMexican Street Corn Casserole\nCrock Pot Tuscan Chicken\nMexican Street Corn Chicken\nFall Potluck Staples\nBlack Bean and Corn Salsa\nJiffy Corn Casserole\nCrock Pot Pork Carnitas\n3 Ingredient Crock Pot Shredded Chicken Tacos\nChocolate Peanut Butter Ritz Cracker Cookies\nWhite Chocolate Macadamia Cookies",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://easyfamilyrecipes.com/hawaiian-chicken-tacos/"
+}

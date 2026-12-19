@@ -1,0 +1,17 @@
+{
+  "recipe_id": "86636ce5eeda0563",
+  "source_url": "http://www.texanerin.com/2015/11/perfect-paleo-chocolate-chip-cookies.html",
+  "boards": [
+    "Healthy Food"
+  ],
+  "pins": [
+    {
+      "board": "Healthy Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909823007807/",
+      "pin_title": "This may contain: two plates filled with chocolate chip cookies on top of each other and the same one"
+    }
+  ],
+  "collected_at": "2026-12-19T06:21:23.634799+00:00",
+  "status": "fetch_error",
+  "error": "Publisher returned HTTP 404"
+}

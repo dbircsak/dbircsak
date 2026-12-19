@@ -1,0 +1,117 @@
+{
+  "recipe_id": "f82ab5b53548b241",
+  "source_url": "http://damndelicious.net/2015/11/30/cajun-chicken-pasta/?m=",
+  "boards": [
+    "Food"
+  ],
+  "pins": [
+    {
+      "board": "Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909831437724/",
+      "pin_title": "This may contain: chicken with tomatoes and parmesan cheese on top"
+    }
+  ],
+  "manual_import": true,
+  "status": "collected",
+  "collected_at": "2026-12-19T06:36:08.113606+00:00",
+  "page_title": "Cajun Chicken Pasta",
+  "recipe_data": [
+    {
+      "name": "Cajun Chicken Pasta",
+      "description": "Chili's copycat recipe made at home with an amazingly creamy melt-in-your-mouth alfredo sauce. And you know it tastes 10000x better!",
+      "author": {
+        "@type": "Person",
+        "name": "Chungah",
+        "url": "https://damndelicious.net/about-me/"
+      },
+      "recipeIngredient": [
+        "2 boneless, skinless chicken breasts",
+        "2 tablespoons olive oil (divided)",
+        "1 tablespoon cajun seasoning",
+        "8 ounces penne pasta",
+        "2 tablespoons unsalted butter",
+        "3 cloves garlic (minced)",
+        "1 cup heavy cream (or more, to taste)",
+        "1/2 teaspoon lemon zest",
+        "1/4 cup freshly grated Parmesan",
+        "Kosher salt and freshly ground black pepper (to taste)",
+        "2 Roma tomatoes (diced)",
+        "2 tablespoons chopped fresh parsley leaves"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "In a large bowl, combine chicken, 1 tablespoon olive oil and cajun seasoning.",
+          "name": "In a large bowl, combine chicken, 1 tablespoon olive oil and cajun seasoning.",
+          "url": "https://damndelicious.net/2015/11/30/cajun-chicken-pasta/#wprm-recipe-34785-step-0-0"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Heat remaining 1 tablespoon olive oil in a cast iron grill pan over medium high heat. Add chicken and cook, flipping once, until cooked through, about 5-6 minutes on each side. Set aside and keep warm.",
+          "name": "Heat remaining 1 tablespoon olive oil in a cast iron grill pan over medium high heat. Add chicken and cook, flipping once, until cooked through, about 5-6 minutes on each side. Set aside and keep warm.",
+          "url": "https://damndelicious.net/2015/11/30/cajun-chicken-pasta/#wprm-recipe-34785-step-0-1"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "In a large pot of boiling salted water, cook pasta according to package instructions; drain well.",
+          "name": "In a large pot of boiling salted water, cook pasta according to package instructions; drain well.",
+          "url": "https://damndelicious.net/2015/11/30/cajun-chicken-pasta/#wprm-recipe-34785-step-0-2"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Melt butter in a saucepan over medium heat. Add garlic, and cook, stirring frequently, until fragrant, about 1-2 minutes.",
+          "name": "Melt butter in a saucepan over medium heat. Add garlic, and cook, stirring frequently, until fragrant, about 1-2 minutes.",
+          "url": "https://damndelicious.net/2015/11/30/cajun-chicken-pasta/#wprm-recipe-34785-step-0-3"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Gradually whisk in heavy cream and lemon zest. Cook, whisking constantly, until incorporated, about 1-2 minutes.",
+          "name": "Gradually whisk in heavy cream and lemon zest. Cook, whisking constantly, until incorporated, about 1-2 minutes.",
+          "url": "https://damndelicious.net/2015/11/30/cajun-chicken-pasta/#wprm-recipe-34785-step-0-4"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Stir in Parmesan until slightly thickened, about 1-2 minutes. If the mixture is too thick, add more heavy cream as needed; season with salt and pepper, to taste.",
+          "name": "Stir in Parmesan until slightly thickened, about 1-2 minutes. If the mixture is too thick, add more heavy cream as needed; season with salt and pepper, to taste.",
+          "url": "https://damndelicious.net/2015/11/30/cajun-chicken-pasta/#wprm-recipe-34785-step-0-5"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Stir in pasta and gently toss to combine.",
+          "name": "Stir in pasta and gently toss to combine.",
+          "url": "https://damndelicious.net/2015/11/30/cajun-chicken-pasta/#wprm-recipe-34785-step-0-6"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Serve immediately with chicken, garnished with tomatoes and parsley, if desired.",
+          "name": "Serve immediately with chicken, garnished with tomatoes and parsley, if desired.",
+          "url": "https://damndelicious.net/2015/11/30/cajun-chicken-pasta/#wprm-recipe-34785-step-0-7"
+        }
+      ],
+      "prepTime": "PT10M",
+      "cookTime": "PT20M",
+      "totalTime": "PT30M",
+      "recipeYield": [
+        "4",
+        "4 servings"
+      ],
+      "image": [
+        "https://damndelicious.net/wp-content/uploads/2015/11/IMG_8700edit.jpg",
+        "https://damndelicious.net/wp-content/uploads/2015/11/IMG_8700edit-500x500.jpg",
+        "https://damndelicious.net/wp-content/uploads/2015/11/IMG_8700edit-500x375.jpg",
+        "https://damndelicious.net/wp-content/uploads/2015/11/IMG_8700edit-480x270.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://damndelicious.net/wp-content/uploads/2015/11/IMG_8700edit.jpg",
+    "https://damndelicious.net/wp-content/uploads/2015/11/IMG_8700edit-500x500.jpg",
+    "https://damndelicious.net/wp-content/uploads/2015/11/IMG_8700edit-500x375.jpg",
+    "https://damndelicious.net/wp-content/uploads/2015/11/IMG_8700edit-480x270.jpg"
+  ],
+  "publisher": "Damn Delicious",
+  "canonical_hint": "https://damndelicious.net/2015/11/30/cajun-chicken-pasta/",
+  "final_url": "https://damndelicious.net/2015/11/30/cajun-chicken-pasta/",
+  "page_text": "",
+  "text_truncated": false
+}

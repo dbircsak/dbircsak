@@ -1,0 +1,129 @@
+{
+  "recipe_id": "fb56895892e2cabf",
+  "source_url": "http://thebakermama.com/recipes/sticky-buns/",
+  "boards": [
+    "Desserts"
+  ],
+  "pins": [
+    {
+      "board": "Desserts",
+      "pin_url": "https://www.pinterest.com/pin/183169909833350124/",
+      "pin_title": "This may contain: a person holding up a piece of bread with pecans on it"
+    }
+  ],
+  "collected_at": "2026-12-19T06:04:37.619070+00:00",
+  "page_title": "Sticky Buns Recipe - The BakerMamaclockcutleryflagfolderinstagrampinterestfacebookprintsquaresheartheart solid",
+  "publisher": "The BakerMama",
+  "canonical_hint": "https://thebakermama.com/recipes/sticky-buns/",
+  "recipe_data": [
+    {
+      "name": "Sticky Buns",
+      "description": "Soft and buttery Sticky Buns filled with cinnamon sugar and coated in a sweet sticky glaze with pecans all over and throughout.",
+      "author": {
+        "@type": "Person",
+        "name": "Maegan - The BakerMama"
+      },
+      "recipeIngredient": [
+        "4 tablespoons unsalted butter, melted &amp; slightly cooled",
+        "3/4 cup milk",
+        "1 large egg",
+        "1 teaspoon sugar",
+        "1 (1/4 ounce) package active dry yeast (2-1/4 teaspoons)",
+        "1/4 cup warm water",
+        "2 and 1/2 cups bread flour",
+        "1 teaspoon salt",
+        "1/2 cup unsalted butter, melted &amp; slightly cooled",
+        "2 tablespoons dark brown sugar",
+        "2 teaspoons cinnamon",
+        "1/2 cup chopped pecans",
+        "1/4 cup unsalted butter, melted &amp; slightly cooled",
+        "1/2 cup dark brown sugar",
+        "1/3 cup light corn syrup",
+        "3/4 cup pecan pieces"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "In a large bowl, melt the butter and let it cool slightly.",
+          "name": "For the dough",
+          "url": "https://thebakermama.com/recipes/sticky-buns/#instruction-step-1"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Add the yeast and sugar to a small bowl. Gently pour the warm water over it. Let proof until foamy, about 10 minutes.",
+          "url": "https://thebakermama.com/recipes/sticky-buns/#instruction-step-2"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Once butter is slightly cooled, whisk in the milk, egg and yeast mixture. Add the flour and salt and stir until well combined.",
+          "url": "https://thebakermama.com/recipes/sticky-buns/#instruction-step-3"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Using well-floured hands, form dough into a moist ball. Place in a buttered bowl and cover tightly in plastic wrap. Let dough rise in a warm place until doubled in size, about 1 and 1/2 hours.",
+          "url": "https://thebakermama.com/recipes/sticky-buns/#instruction-step-4"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Melt the butter in a small bowl &amp; let slightly cool before stirring in the brown sugar and cinnamon. Set aside.",
+          "name": "Make the filling",
+          "url": "https://thebakermama.com/recipes/sticky-buns/#instruction-step-5"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Gently punch down on the risen dough to release the air bubbles. Roll it out onto a well-floured surface to a 15&#215;10-inch rectangle. Spread the dough with the filling and sprinkle evenly with the 1/2 cup chopped pecans.",
+          "url": "https://thebakermama.com/recipes/sticky-buns/#instruction-step-6"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Beginning at the 15-inch side, roll the dough up tightly and pinch the edge against the side of the roll. Using a serrated knife cut the roll of dough into 12 slices.",
+          "url": "https://thebakermama.com/recipes/sticky-buns/#instruction-step-7"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "In a medium bowl, stir together the melted butter, brown sugar, corn syrup and pecan pieces. Spread sauce evenly into the bottom of a buttered 13&#215;9-inch baking dish.",
+          "name": "Make the sauce",
+          "url": "https://thebakermama.com/recipes/sticky-buns/#instruction-step-8"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Place the roll slices, cut side down, slightly apart on top of the sauce. Cover tightly with plastic wrap and let rise again in a warm place until doubled in size, about 1 hour.",
+          "url": "https://thebakermama.com/recipes/sticky-buns/#instruction-step-9"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Preheat oven to 375°F. Remove the plastic wrap from the sticky buns.",
+          "url": "https://thebakermama.com/recipes/sticky-buns/#instruction-step-10"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Bake the sticky buns for 25-30 minutes or until they start to turn golden brown on top. Remove from oven and let set for 5 minutes before inverting onto a sheet pan or serving plate to serve.",
+          "url": "https://thebakermama.com/recipes/sticky-buns/#instruction-step-11"
+        }
+      ],
+      "prepTime": "PT3H",
+      "cookTime": "PT30M",
+      "totalTime": "PT3H30M",
+      "recipeYield": "12",
+      "recipeCategory": "Breakfast",
+      "image": [
+        "https://thebakermama.com/wp-content/uploads/2014/11/Sticky-Buns-square-225x225.jpeg",
+        "https://thebakermama.com/wp-content/uploads/2014/11/Sticky-Buns-square-260x195.jpeg",
+        "https://thebakermama.com/wp-content/uploads/2014/11/Sticky-Buns-square-320x180.jpeg",
+        "https://thebakermama.com/wp-content/uploads/2014/11/Sticky-Buns-square.jpeg"
+      ],
+      "url": "https://thebakermama.com/recipes/sticky-buns/"
+    }
+  ],
+  "photo_urls": [
+    "https://thebakermama.com/wp-content/uploads/2014/11/Sticky-Buns-square-225x225.jpeg",
+    "https://thebakermama.com/wp-content/uploads/2014/11/Sticky-Buns-square-260x195.jpeg",
+    "https://thebakermama.com/wp-content/uploads/2014/11/Sticky-Buns-square-320x180.jpeg",
+    "https://thebakermama.com/wp-content/uploads/2014/11/Sticky-Buns-square.jpeg",
+    "https://thebakermama.com/wp-content/uploads/2014/11/Sticky-Buns.jpeg"
+  ],
+  "page_text": "Scratch-baked soft and buttery breakfast Sticky Buns are filled with cinnamon sugar and coated in a sweet sticky glaze with pecans all over and throughout. Talk about a terrific way to start your day!\nOut of This World Sticky Buns\nI don’t know if I can even put into words how amazing these homemade Sticky Buns are, y’all! You just have to bake and taste them for yourself to truly understand what I mean when I say they are out-of-this-world amazing!\nThe dough is soft and bakes up with a bit of a crisp on the outside edges while the insides are buttery and sweet, and they’re coated in a gooey glaze with plenty of pecans in every decadent bite.\nSet Aside Time!\nThe process is simple, but two rises are required to get that soft delicious dough. If you plan ahead, they’re well worth the wait.\nA Sweet Start to the Day\nIt’s hard to beat these babies warm out of the oven. Accompanied by a big breakfast spread or just a hot cup of coffee, they’re a sure sweet way to start the day!\nI absolutely adore these buns and can’t wait to bake them again and again for weekend breakfasts and brunches and special occasions! Simply delicious!\nIngredients and Supplies\n(see recipe card at the bottom of this post for measurements and details. To learn more about specific baking ingredients and how they function in baking recipes, reference my Complete Guide to Baking Ingredients )\nIngredients:\nUnsalted butter, melted & slightly cooled\nMilk\nEgg\nGranulated sugar\nDark brown sugar\nLight corn syrup\nGround cinnamon\nActive dry yeast\nWarm water\nAll-purpose flour\nSalt\nPecans\nSupplies:\n13×9 baking dish\nLarge microwave safe mixing bowl\nSmall mixing bowl\nWhisk\nPlastic wrap\nBaking s heet or large serving platter\nParchment paper\nHow to Make Sticky Buns\nFor the dough: In a large bowl, melt the butter and let it cool slightly.\nAdd the yeast and sugar to a small bowl. Gently pour the warm water over it. Let proof until foamy, about 10 minutes.\nOnce butter is slightly cooled, whisk in the milk, egg and yeast mixture.\nAdd the flour and salt and stir until well combined.\nUsing well-floured hands, form dough into a moist ball.\nPlace in a buttered bowl and cover tightly in plastic wrap. Let dough rise in a warm place until doubled in size, about 1 and 1/2 hours.\nMake the filling: Melt the butter in a small bowl.\nLet slightly cool before stirring in the brown sugar and cinnamon. Set aside.\nGently punch down on the risen dough to release the air bubbles. Roll it out onto a well-floured surface to a 15×10-inch rectangle.\nSpread the dough with the filling.\nSprinkle evenly with the 1/2 cup chopped pecans.\nBeginning at the 15-inch side, roll the dough up tightly and pinch the edge against the side of the roll.\nUsing a serrated knife cut the roll of dough into 12 slices.\nMake the sauce: In a medium bowl, stir together the melted butter, brown sugar, corn syrup and pecan pieces.\nSpread sauce evenly into the bottom of a buttered 13×9-inch baking dish.\nPlace the roll slices, cut side down, slightly apart on top of the sauce.\nCover tightly with plastic wrap and let rise again in a warm place until doubled in size, about 1 hour.\nPreheat oven to 375°F. Bake sticky buns for 25-30 minutes or until they start to turn golden brown on top.\nRemove from oven and let set for 5 minutes before inverting onto a serving plate or parchment lined baking sheet.\nMake Ahead Sticky Buns\nYou could definitely make these sticky buns the night before and just cover them in plastic wrap and place in the fridge before the second rise. When you’re ready to bake them, remove them from the refrigerator and let them come to room temperature and continue to rise before baking them as directed.\nStorage\nStore sticky buns in an airtight container or covered tightly with plastic wrap at room temperature for up to 3 days or in the refrigerator for up to 5 days.\nEnjoy leftover sticky buns at room temperature or reheat in individual portions the microwave for 30-45 seconds or covered with foil in a 350°F oven for 5-10 minutes, until heated through.\nMy Favorite Cinnamon Recipes\nFrom donuts to breads to every conceivable variation on the beloved ooey-gooey cinnamon roll, if you’re obsessed with cinnamon, My Favorite Cinnamon Recipes are sure to hit the spot!\nIf you make these Sticky Buns, be sure to snap a picture and share it with me on Instagram @thebakermama so I can see. If you’re on Facebook, be sure to join my Friends of The BakerMama group to connect and share all the fun and yummy recipes of mine that you make! 😍 I just love seeing how inspired and creative y’all get with the ideas I share. Enjoy!\nxoxo,\nPrint\nDescription\nSoft and buttery Sticky Buns filled with cinnamon sugar and coated in a sweet sticky glaze with pecans all over and throughout.\nIngredients\n4 tablespoons unsalted butter, melted & slightly cooled\n3/4 cup milk\n1 large egg\n1 teaspoon sugar\n1 (1/4 ounce) package active dry yeast ( 2 – 1/4 teaspoons)\n1/4 cup warm water\n2 and 1/2 cups bread flour\n1 teaspoon salt\nFilling:\n1/2 cup unsalted butter, melted & slightly cooled\n2 tablespoons dark brown sugar\n2 teaspoons cinnamon\n1/2 cup chopped pecans\nSauce:\n1/4 cup unsalted butter, melted & slightly cooled\n1/2 cup dark brown sugar\n1/3 cup light corn syrup\n3/4 cup pecan pieces\nInstructions\nFor the dough: In a large bowl, melt the butter and let it cool slightly.\nAdd the yeast and sugar to a small bowl. Gently pour the warm water over it. Let proof until foamy, about 10 minutes.\nOnce butter is slightly cooled, whisk in the milk, egg and yeast mixture. Add the flour and salt and stir until well combined.\nUsing well-floured hands, form dough into a moist ball. Place in a buttered bowl and cover tightly in plastic wrap. Let dough rise in a warm place until doubled in size, about 1 and 1/2 hours.\nMake the filling: Melt the butter in a small bowl & let slightly cool before stirring in the brown sugar and cinnamon. Set aside.\nGently punch down on the risen dough to release the air bubbles. Roll it out onto a well-floured surface to a 15×10-inch rectangle. Spread the dough with the filling and sprinkle evenly with the 1/2 cup chopped pecans.\nBeginning at the 15-inch side, roll the dough up tightly and pinch the edge against the side of the roll. Using a serrated knife cut the roll of dough into 12 slices.\nMake the sauce: In a medium bowl, stir together the melted butter, brown sugar, corn syrup and pecan pieces. Spread sauce evenly into the bottom of a buttered 13×9-inch baking dish.\nPlace the roll slices, cut side down, slightly apart on top of the sauce. Cover tightly with plastic wrap and let rise again in a warm place until doubled in size, about 1 hour.\nPreheat oven to 375°F. Remove the plastic wrap from the sticky buns.\nBake the sticky buns for 25-30 minutes or until they start to turn golden brown on top. Remove from oven and let set for 5 minutes before inverting onto a sheet pan or serving plate to serve.\nShare: Pin Facebook Tweet Yummly Email\nPosted in: Breads , Breakfast , Desserts , Family-Favorites , Holidays , Recipes\nAbout The BakerMama\nMaegan is the author of her best-selling Beautiful Boards, Spectacular Spreads and Brilliant Bites cookbooks. She started blogging in 2012 and features hundreds of original recipes on The BakerMama. She truly enjoys sharing her easy, family-friendly recipes, creative meal ideas, food board creations, and entertaining spreads to encourage others to get in the kitchen and make something memorable for their loved ones to enjoy together. Learn More\nFollow us on social media:\nPear Pistachio Coconut Bread\nPeanut Butter Granola\nSausage Gravy\nSingle-Serve Pancake\nLeave a Reply Cancel reply\nComments\nThese bites were a crowd pleaser! Everyone loved them and asked for the recipe!\nReply\nHi, Paige! Yay, I’m so glad! I love hearing how much y’all enjoyed them.\nReply\nThank you for sharing your recipe\nReply\nHi Jocelyn! You’re so welcome! I hope you enjoy!!\nReply\nI used to get the best raisin sticky buns at the local farm market. But the market is no longer open. Can I use this same recipe but substitute raisins for the pecans? I am not a big fan or pecans (or walnuts) plus my boyfriend is allergic. But I love raisin!\nReply\nHi Trina! Yes, absolutely! Sounds so good. Enjoy!\nReply\nMaegan, please give directions for making with kitchen aid..\nReply\nHi Ruth! You could definitely use your Kitchen Aid Mixer instead of stirring the dough in a mixing bowl. Just add everything to your mixer bowl instead. I would recommend using the dough attachment. Enjoy!\nReply\nI going to make this on Monday I have make them before my family love them they was going in min I have to make more\nReply\nHi, I make homemade cinnamon rolls all the time. I was recently ask by a friend to make her some pecan caramel rolls/sticky buns. She had sent me a video with Guy Fieri where they were making them. So, I made them for her. I know that these are best when just slightly cooled out of the oven. But, anyway, I knew that I couldn’t get them to her until they were completely cold. The caramel seemed to have hardened more than I wanted. But, a little warning in the microwave, should have softened it. So, my question for you about your recipe is, after your sticky buns have gotten completely cold, does the caramelization harden as I described with mine? I’m wanting mine to be more like a caramel sauce you would drizzle on. Can you help?\nReply\nHi Ronald! The filling and glaze on these sticky buns remain nice and gooey. Enjoy!\nReply\nI want to make these ahead and freeze. How far do I take the rolls? Can I freeze after last rise in pans with Carmel topping? So many questions.. thank you for your help.\nReply\nHi Linda! Sorry I’m just seeing your message. Yes, just prepare them all the way through up until you’re supposed to bake them. Freeze them and then when you’re ready to bake, let them defrost in the refrigerator overnight and bake the next morning. You can also par-bake them for 15 minutes, let cool, wrap and freeze. When you’re ready to bake them completely, just let defrost overnight and bake for another 15 minutes until they’re light golden brown all over. Hope this helps. Enjoy!\nReply\nHello,\nI don’t think I can find corn syrup in Bosnia, can I use agave nectar or maple syrup instead?\nReply\nHi Danni! Yes, you can use agave nectar, but it is much sweeter so it’s usually recommended to only use half the amount and maybe increase the butter to get the right consistency. Maple syrup or honey are other great substitutes too. Or you can replace the 1/3 cup light corn syrup with 1/2 cup granulated sugar dissolved in 1 tablespoon plus 1 teaspoon hot water. Hope this helps. Enjoy!\nReply\nWOW these look so good! I could just imagine the caramel and pecan stickiness, ooh and that cinnamon – and the smell as they came out of the oven. So perfect with a cup of coffee in the morning! (or anytime of day really – wish I had one now!) 🙂\nReply\nMmmm 🙂 I can smell these already! These remind me of my grandma and Christmas morning!\nReply\nThanks Jennifer! They’re so perfect for Christmas morning with the family! 🙂\nReply\nThey may remind Meagan of her Grandma but they remind me of my mama. Oh course, Meagan may be quite a bit younger than this 72 year old so my mama could be have been the same age as me!🤣😂 Loved my mama’s sticky buns too!",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://thebakermama.com/recipes/sticky-buns/"
+}

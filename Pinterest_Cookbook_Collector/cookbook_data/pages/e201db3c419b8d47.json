@@ -1,0 +1,124 @@
+{
+  "recipe_id": "e201db3c419b8d47",
+  "source_url": "https://www.gimmesomeoven.com/kung-pao-chicken-noodle-stir-fry/",
+  "boards": [
+    "Food"
+  ],
+  "pins": [
+    {
+      "board": "Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909830711379/",
+      "pin_title": "Kung Pao Chicken Noodle Stir-Fry"
+    }
+  ],
+  "collected_at": "2026-12-19T05:57:11.395103+00:00",
+  "page_title": "Kung Pao Chicken Noodle Stir-Fry - Gimme Some Oven",
+  "publisher": "Gimme Some Oven",
+  "canonical_hint": "https://www.gimmesomeoven.com/kung-pao-chicken-noodle-stir-fry/",
+  "recipe_data": [
+    {
+      "name": "Kung Pao Chicken Noodle Stir-Fry",
+      "description": "This Kung Pao Chicken Noodle Stir-Fry recipe is quick and easy to make, totally easy to customize (with your favorite noodles, veggies, protein...you name it), and tossed with the most delicious kung pao peanut sauce.",
+      "author": {
+        "@id": "https://www.gimmesomeoven.com/#/schema/person/f2ec3b8956be0c3431af79ad7e71d6b5"
+      },
+      "recipeIngredient": [
+        "8 ounces (uncooked) noodles of your choice (I used linguine)",
+        "2 tablespoons peanut oil or olive oil (divided)",
+        "1 pound boneless skinless chicken breasts (cut into bite-sized pieces)",
+        "1 small white onion (thinly sliced)",
+        "8 ounces baby bella or white button mushrooms (thinly sliced)",
+        "1 large zucchini (spiralized (or chopped into bite-sized pieces))",
+        "3 cloves garlic (peeled and minced)",
+        "1 batch Kung Pao Sauce (see below)",
+        "toppings: chopped peanuts (thinly sliced green onions, toasted sesame seeds)",
+        "1/2 cup low-sodium soy sauce",
+        "1/4 cup natural peanut butter",
+        "1/4 cup rice vinegar",
+        "1 tablespoon chili garlic sauce (or sriracha)",
+        "1 tablespoon cornstarch",
+        "1/2 teaspoon ground ginger",
+        "1 tablespoon sesame oil"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToSection",
+          "name": "To Make The Stir-Fry:",
+          "itemListElement": [
+            {
+              "@type": "HowToStep",
+              "text": "Cook noodles al dente according to package instructions.  Strain, drizzle with a bit of oil, and toss to combine.  Set aside until ready to use.",
+              "name": "Cook noodles al dente according to package instructions.  Strain, drizzle with a bit of oil, and toss to combine.  Set aside until ready to use.",
+              "url": "https://www.gimmesomeoven.com/kung-pao-chicken-noodle-stir-fry/#wprm-recipe-61422-step-0-0"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "While the noodles are being prepared, heat 1 tablespoon oil in a large sauté pan or wok over medium-high heat.  Season chicken evenly with a few pinches of salt and pepper, then add it to the pan.  Cook for 3-4 minutes, stirring occasionally, until the chicken is cooked through and no longer pink inside.  Transfer the chicken to a clean plate with a slotted spoon, and set aside.",
+              "name": "While the noodles are being prepared, heat 1 tablespoon oil in a large sauté pan or wok over medium-high heat.  Season chicken evenly with a few pinches of salt and pepper, then add it to the pan.  Cook for 3-4 minutes, stirring occasionally, until the chicken is cooked through and no longer pink inside.  Transfer the chicken to a clean plate with a slotted spoon, and set aside.",
+              "url": "https://www.gimmesomeoven.com/kung-pao-chicken-noodle-stir-fry/#wprm-recipe-61422-step-0-1"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Add the remaining 1 tablespoon oil to the pan, along with the onion and mushrooms.  Sauté for 4 minutes, stirring occasionally, until soft.  Add the zucchini* and garlic and sauté for 2 more minutes, stirring occasionally.",
+              "name": "Add the remaining 1 tablespoon oil to the pan, along with the onion and mushrooms.  Sauté for 4 minutes, stirring occasionally, until soft.  Add the zucchini* and garlic and sauté for 2 more minutes, stirring occasionally.",
+              "url": "https://www.gimmesomeoven.com/kung-pao-chicken-noodle-stir-fry/#wprm-recipe-61422-step-0-2"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Stir in the Kung Pao Sauce, cooked chicken and rice noodles, and toss until everything is evenly combined.  Cook for 1 more minute until it comes to a simmer.",
+              "name": "Stir in the Kung Pao Sauce, cooked chicken and rice noodles, and toss until everything is evenly combined.  Cook for 1 more minute until it comes to a simmer.",
+              "url": "https://www.gimmesomeoven.com/kung-pao-chicken-noodle-stir-fry/#wprm-recipe-61422-step-0-3"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Remove from heat and serve immediately, garnished with your desired toppings.",
+              "name": "Remove from heat and serve immediately, garnished with your desired toppings.",
+              "url": "https://www.gimmesomeoven.com/kung-pao-chicken-noodle-stir-fry/#wprm-recipe-61422-step-0-4"
+            }
+          ]
+        },
+        {
+          "@type": "HowToSection",
+          "name": "To Make The Kung Pao Sauce:",
+          "itemListElement": [
+            {
+              "@type": "HowToStep",
+              "text": "Whisk all ingredients together in a small bowl until combined.  If you would like a spicier sauce, add an extra tablespoon or two of the chili garlic sauce.",
+              "name": "Whisk all ingredients together in a small bowl until combined.  If you would like a spicier sauce, add an extra tablespoon or two of the chili garlic sauce.",
+              "url": "https://www.gimmesomeoven.com/kung-pao-chicken-noodle-stir-fry/#wprm-recipe-61422-step-1-0"
+            }
+          ]
+        }
+      ],
+      "prepTime": "PT20M",
+      "cookTime": "PT15M",
+      "totalTime": "PT35M",
+      "recipeYield": [
+        "4",
+        "4 servings"
+      ],
+      "recipeCategory": [
+        "Main Course"
+      ],
+      "recipeCuisine": [
+        "Chinese"
+      ],
+      "image": [
+        "https://www.gimmesomeoven.com/wp-content/uploads/2018/03/Kung-Pao-Chicken-Noodle-Stir-Fry-Recipe-1.jpg",
+        "https://www.gimmesomeoven.com/wp-content/uploads/2018/03/Kung-Pao-Chicken-Noodle-Stir-Fry-Recipe-1-500x500.jpg",
+        "https://www.gimmesomeoven.com/wp-content/uploads/2018/03/Kung-Pao-Chicken-Noodle-Stir-Fry-Recipe-1-500x375.jpg",
+        "https://www.gimmesomeoven.com/wp-content/uploads/2018/03/Kung-Pao-Chicken-Noodle-Stir-Fry-Recipe-1-480x270.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://www.gimmesomeoven.com/wp-content/uploads/2018/03/Kung-Pao-Chicken-Noodle-Stir-Fry-Recipe-1.jpg",
+    "https://www.gimmesomeoven.com/wp-content/uploads/2018/03/Kung-Pao-Chicken-Noodle-Stir-Fry-Recipe-1-500x500.jpg",
+    "https://www.gimmesomeoven.com/wp-content/uploads/2018/03/Kung-Pao-Chicken-Noodle-Stir-Fry-Recipe-1-500x375.jpg",
+    "https://www.gimmesomeoven.com/wp-content/uploads/2018/03/Kung-Pao-Chicken-Noodle-Stir-Fry-Recipe-1-480x270.jpg"
+  ],
+  "page_text": "This Kung Pao Chicken Noodle Stir-Fry recipe is quick and easy to make, totally easy to customize (with your favorite noodles, veggies, protein…you name it), and tossed with the most delicious kung pao peanut sauce.\nFor those days when you’re craving chicken and noodles…kicked up a notch. ♡\nSeriously, this quick and easy recipe is pretty much everything I love in a good stir-fry. It’s the perfect clean-out-the-fridge kind of meal, easy to customize whatever veggies or proteins (shrimp, beef, pork, or tofu would be other delicious options) you might have on hand. It can be made with whatever kind of noodles (pasta, rice noodles, udon, etc.) and/or veggie noodles (zucchini, sweet potato, etc.) you prefer. It’s tossed with the most delicious zesty kung pao peanut sauce, that you can make as spicy or as mild as you’d like. It’s perfect for easy dinners or meal prep lunches for the week ahead, and tastes just as delicious hot or cold. And more than anything…\n…it is just downright good, you guys. I think you’re going to love it.\nSo let’s make a batch!\nAs with any good stir-fry, the star of this recipe that ties everything together — and will undoubtedly have you going back for seconds — is this delicious sauce.\nI went with a traditional kung pao-ish base for this one, made with an extra heaping spoonful of peanut butter to give it that irresistible balance of sweet and savory with a bit of a kick. And good grief, it was delicious . That said, feel free to tinker around with the ingredients and customize them to taste. If you’d like more heat, you can always stir in some extra chili garlic sauce (or go the traditional route and add in some dried red chiles). If you like yours more mild, you can omit the spicy ingredients entirely. And of course, always season to taste with salt and pepper.\nThen also feel free to use whatever veggies you have on hand too! I finally just bought a new spiralizer for our kitchen here in Spain, so I went with some zoodles, mushrooms and onions. But if you don’t have a spiralizer, diced zucchini would work just as well here, or any other stir-fry friendly veggies.\nJust whisk together your sauce. Then sauté the chicken, followed by the veggies, while your noodles are busy cooking. And then once everything is ready to go, give it a good toss together in the skillet until everything is coated evenly and the sauce thickens.\nThen dish it up…\n…sprinkle on your favorite toppings (I went with chopped peanuts, green onions and toasted sesame seeds)…\n…and serve!\nLike I said, as much as I loved this one straight outta the sauté pan, I ended up munching on it for lunches over the course of the week (often cold, as more of a pasta salad). And notably, as someone who tends to get bored quickly with leftovers, I found myself legit looking forward to this one with each passing day. Definitely a great back-pocket recipe to make when the noodle cravings strike. Because it is always just a matter of “when”…isn’t it? :)\nEnjoy, everyone!\nKung Pao Chicken Noodle Stir-Fry\n4.44 from 23 votes\nPrep Time: 20 minutes minutes\nCook Time: 15 minutes minutes\nTotal Time: 35 minutes minutes\nMakes: 4 servings\nAuthor: Ali\nReview Pin Print\nADD AS A GOOGLE TRUSTED SOURCE\nThis Kung Pao Chicken Noodle Stir-Fry recipe is quick and easy to make, totally easy to customize (with your favorite noodles, veggies, protein...you name it), and tossed with the most delicious kung pao peanut sauce.\nVideo\nIngredients\n0.5x 1x 2x 3x Custom\nStir-Fry Ingredients:\n8 ounces (uncooked) noodles of your choice (I used linguine)\n2 tablespoons peanut oil or olive oil , divided\n1 pound boneless skinless chicken breasts , cut into bite-sized pieces\n1 small white onion , thinly sliced\n8 ounces baby bella or white button mushrooms , thinly sliced\n1 large zucchini , spiralized (or chopped into bite-sized pieces)\n3 cloves garlic , peeled and minced\n1 batch Kung Pao Sauce (see below)\ntoppings: chopped peanuts , thinly sliced green onions, toasted sesame seeds\nKung Pao Sauce Ingredients:\n1/2 cup low-sodium soy sauce\n1/4 cup natural peanut butter\n1/4 cup rice vinegar\n1 tablespoon chili garlic sauce (or sriracha)\n1 tablespoon cornstarch\n1/2 teaspoon ground ginger\n1 tablespoon sesame oil\nInstructions\nTo Make The Stir-Fry:\n▢\nCook noodles al dente according to package instructions. Strain, drizzle with a bit of oil, and toss to combine. Set aside until ready to use.\n▢\nWhile the noodles are being prepared, heat 1 tablespoon oil in a large sauté pan or wok over medium-high heat. Season chicken evenly with a few pinches of salt and pepper, then add it to the pan. Cook for 3-4 minutes, stirring occasionally, until the chicken is cooked through and no longer pink inside. Transfer the chicken to a clean plate with a slotted spoon, and set aside.\n▢\nAdd the remaining 1 tablespoon oil to the pan, along with the onion and mushrooms. Sauté for 4 minutes, stirring occasionally, until soft. Add the zucchini* and garlic and sauté for 2 more minutes, stirring occasionally.\n▢\nStir in the Kung Pao Sauce, cooked chicken and rice noodles, and toss until everything is evenly combined. Cook for 1 more minute until it comes to a simmer.\n▢\nRemove from heat and serve immediately, garnished with your desired toppings.\nTo Make The Kung Pao Sauce:\n▢\nWhisk all ingredients together in a small bowl until combined. If you would like a spicier sauce, add an extra tablespoon or two of the chili garlic sauce.\nAdditional Info\nCourse: Main Course\nCuisine: Chinese\nDid you make this? Let me know how it turned out in the comments below!\nShare This Post\nFacebook Tweet Pin Email\nPosted By Ali Martin\nUpdated Jul 16, 2025\nCategorized As:\nChicken Recipes Dinners\n38 Comments\nAbout Ali Martin\nHi, I'm Ali Martin! I created this site in 2009 to celebrate good food and gathering around the table. I live in San Diego with my husband and two young boys and love creating simple, reliable, delicious recipes that anyone can make!\nMore About Me\nRed Wine Braised Short Ribs\nCreamy Chicken Noodle Soup\n20 Delicious Ways To Use Leftover Turkey\nBrussels Sprouts Kale Salad\n4.44 from 23 votes\nLeave a comment Cancel reply\n38 Comments\nThis was disgusting!!! I had concerns just from the list of ingredients. But I took a chance… and the whole family hated it. This was so bad that I am leaving my first recipe review to hopefully save someone time and money. Do NOT make this!!!\nReply\nmade it today for lunch and my sweet family loved it. thanks for sharing!\nReply\nMade this tonight. I had some really good tahini on hand and used that instead of peanut butter. It was fantastic – even my picky son loved it and has requested it again. Heck! My 78-year-old mother had a little, which was a win in my book. I can always trust your recipes to be well thought out and tested. Thanks for another winner.\nReply",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://www.gimmesomeoven.com/kung-pao-chicken-noodle-stir-fry/"
+}

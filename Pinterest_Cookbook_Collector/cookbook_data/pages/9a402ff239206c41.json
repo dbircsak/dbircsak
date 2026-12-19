@@ -1,0 +1,123 @@
+{
+  "recipe_id": "9a402ff239206c41",
+  "source_url": "https://bakedbree.com/english-toffee-week-7-of-12-of-weeks-of-christmas",
+  "boards": [
+    "Desserts"
+  ],
+  "pins": [
+    {
+      "board": "Desserts",
+      "pin_url": "https://www.pinterest.com/pin/183169909832804998/",
+      "pin_title": "Rich and Crunchy English Toffee"
+    }
+  ],
+  "collected_at": "2026-12-19T05:56:34.701237+00:00",
+  "page_title": "Rich and Crunchy English Toffee | Baked Bree",
+  "publisher": "Baked Bree",
+  "canonical_hint": "https://bakedbree.com/english-toffee",
+  "recipe_data": [
+    {
+      "name": "Rich and Crunchy English Toffee",
+      "description": "Treat yourself to this Rich and Crunchy English Toffee recipe! Golden, buttery almond brittle topped with smooth chocolate. Perfect for gifting or a sweet indulgence.",
+      "author": {
+        "@id": "https://bakedbree.com/#/schema/person/6184dae9d842b95d451d5650a604ce1a"
+      },
+      "recipeIngredient": [
+        "1 cup chopped toasted almonds",
+        "1 cup butter",
+        "1/4 teaspoon salt",
+        "1 cup sugar",
+        "1 tablespoon light corn syrup",
+        "3 tablespoons water",
+        "3/4 cup semisweet chocolate chips"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Line a baking sheet (make sure that it has sides) with tin foil and sprinkle half of the toasted almonds on the foil.",
+          "name": "Prepare pan",
+          "url": "https://bakedbree.com/english-toffee#wprm-recipe-26702-step-0-0",
+          "image": "https://cdn.bakedbree.com/uploads/2011/11/english-toffee03.jpg"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "In a heavy saucepan, add butter, salt, sugar, corn syrup, and water. Cook over medium-high heat.",
+          "name": "Combine ingredients",
+          "url": "https://bakedbree.com/english-toffee#wprm-recipe-26702-step-0-1",
+          "image": "https://cdn.bakedbree.com/uploads/2011/11/english-toffee02.jpg"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Cook the mixture until it reaches 300 degrees using a candy thermometer, it is the soft crack stage. Be really careful at this step, at 290 it goes really fast, and can burn in mere seconds.",
+          "name": "Cook mixture",
+          "url": "https://bakedbree.com/english-toffee#wprm-recipe-26702-step-0-2",
+          "image": "https://cdn.bakedbree.com/uploads/2011/11/english-toffee04.jpg"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Pour the mixture immediately over the almonds. Let stand for 5 minutes, until it firm and still hot.",
+          "name": "Pour mixture",
+          "url": "https://bakedbree.com/english-toffee#wprm-recipe-26702-step-0-3",
+          "image": "https://cdn.bakedbree.com/uploads/2011/11/english-toffee05.jpg"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Sprinkle the chocolate chips over the toffee. Let stand for a minute or two.",
+          "name": "Add chocolate",
+          "url": "https://bakedbree.com/english-toffee#wprm-recipe-26702-step-0-4",
+          "image": "https://cdn.bakedbree.com/uploads/2011/11/english-toffee07.jpg"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Spread the chocolate over the top of the toffee and sprinkle with remaining nuts. Chill until it hardens completely.",
+          "name": "Spread chocolate",
+          "url": "https://bakedbree.com/english-toffee#wprm-recipe-26702-step-0-5",
+          "image": "https://cdn.bakedbree.com/uploads/2011/11/english-toffee09.jpg"
+        }
+      ],
+      "prepTime": "PT10M",
+      "cookTime": "PT15M",
+      "totalTime": "PT70M",
+      "recipeYield": [
+        "18"
+      ],
+      "recipeCategory": [
+        "Dessert"
+      ],
+      "recipeCuisine": [
+        "English"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "calories": "226 kcal",
+        "carbohydrateContent": "18 g",
+        "proteinContent": "2 g",
+        "fatContent": "17 g",
+        "saturatedFatContent": "8 g",
+        "transFatContent": "0.4 g",
+        "cholesterolContent": "28 mg",
+        "sodiumContent": "115 mg",
+        "fiberContent": "2 g",
+        "sugarContent": "15 g",
+        "unsaturatedFatContent": "7 g",
+        "servingSize": "1 serving"
+      },
+      "image": [
+        "https://cdn.bakedbree.com/uploads/2011/09/english-toffee18.jpg",
+        "https://cdn.bakedbree.com/uploads/2011/09/english-toffee18-500x500.jpg",
+        "https://cdn.bakedbree.com/uploads/2011/09/english-toffee18-500x375.jpg",
+        "https://cdn.bakedbree.com/uploads/2011/09/english-toffee18-480x270.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://cdn.bakedbree.com/uploads/2011/09/english-toffee18.jpg",
+    "https://cdn.bakedbree.com/uploads/2011/09/english-toffee18-500x500.jpg",
+    "https://cdn.bakedbree.com/uploads/2011/09/english-toffee18-500x375.jpg",
+    "https://cdn.bakedbree.com/uploads/2011/09/english-toffee18-480x270.jpg"
+  ],
+  "page_text": "By Bree Hester\nBree Hester Founder of Baked Bree\nBree Hester is the recipe developer, writer and food photographer behind Baked Bree. She started Baked Bree in February 2010 as a love letter to anyone that has ever come to her house for a meal. O…\nExpertise: Recipe Developer, Food Photographer And Writer View all posts →\nJump to Recipe\nThis is going to be your favorite English toffee recipe . It is very easy to make, tastes delicious and you can make a big batch at once!\nI found this English Toffee recipe in The Idea Room . I love English toffee, which is also sometimes called the almond buttercrunch.\nMake sure you have a thermometer for this recipe. Even though it is very easy to make, it must be babysat. It goes from just perfect to burnt in less than 5 seconds, and watching the temperature carefully is mandatory.\nAfter trying this recipe, I can guarantee you will never buy it again in a store. The only issue is that it will never last long in your house as it is unbelievably good. You may have to make some regularly!\nWhat is English Toffee?\nAs the name suggests, a classic English toffee is a confection made from caramelizing sugar and butter. The mixture is heated until it gets to the hard crack stage at a temperature of 300 F.\nWhat is the Difference Between Toffee and English Toffee?\nA classic English toffee is the result of caramelizing sugar and butter. However, in many other countries, including the U.S., toffee usually contains nuts, more specifically almonds. A lot of people also add a layer of chocolate on top of the toffee, which tastes delicious.\nVariations\nWhat is the best chocolate to use? I use semi-sweet chocolate to balance the sweetness of the toffee but feel free to use milk or even white chocolate.\nCan you use other nuts instead of almonds? You can use any nut you want. For example, I tried it a few weeks back with pecan nuts and it worked very well; the subtle flavor of the pecan worked like a beauty with the chocolate. I am also planning to try pistachios next.\nTip and Tricks for Making English Toffee\nUse a Thermometer: It is essential to ensure the mixture is cooking at the right temperature. A little mishap in the temperature will result in the mixture to either burning or not caramelizing.\nUse Semi-Sweet Chocolate: Since the toffee is made from sugar, it is recommended to use semi-sweet chocolate; otherwise, the toffee might be too sweet.\nUse Butter: Many people ask if they can use margarine, and I strongly recommend against it. Your toffee will not set if you use margarine, so make sure to use butter.\nWhat to Do if Your Toffee Separates\nWhen toffee separates, the sugar and butter in the mixture have not been sufficiently mixed together and are now in two separate layers. There are a few things you can try to fix this issue:\nReheat the mixture over low heat, stirring constantly, until the sugar has dissolved and the mixture is smooth.\nIf that doesn’t work, add a touch of water to the toffee mixture and stir until it combines. The water works to dissolve the sugar and unify the mix\nIf the toffee still won’t come together, it may be time to cut your losses with this batch and start anew. This time, pay strict attention to the amount of each ingredient you add and follow the recipe closely.\nDon’t be discouraged though. Toffee is a tough one to eat and a tough one to make. Lots can go wrong if even the slightest thing isn’t exact. Have that thermometer in hand and keep a close eye on proceedings.\nHow to Store Toffee\nI told you above that my homemade English Toffee doesn’t last very long at home so I never have to store it for more than a few days. I usually put it in an airtight container at room temperature and it lasts up to two weeks.\nAlternatively, you can keep it for up to 3 months in the freezer. Just take it out from the freezer a few hours before eating it.\nRich and Crunchy English Toffee\nBree Hester\n4.75 from 4 votes\nPrint Recipe Pin Recipe\nPrep Time 10 minutes mins\nCook Time 15 minutes mins\nAdditional Time 45 minutes mins\nTotal Time 1 hour hr 10 minutes mins\nCourse Dessert\nCuisine English\nServings 18\nCalories 226 kcal\nIngredients\n1x 2x 3x\n1 cup chopped toasted almonds\n1 cup butter\n1/4 teaspoon salt\n1 cup sugar\n1 tablespoon light corn syrup\n3 tablespoons water\n3/4 cup semisweet chocolate chips\nInstructions\nLine a baking sheet (make sure that it has sides) with tin foil and sprinkle half of the toasted almonds on the foil.\nIn a heavy saucepan, add butter, salt, sugar, corn syrup, and water. Cook over medium-high heat.\nCook the mixture until it reaches 300 degrees using a candy thermometer, it is the soft crack stage. Be really careful at this step, at 290 it goes really fast, and can burn in mere seconds.\nPour the mixture immediately over the almonds. Let stand for 5 minutes, until it firm and still hot.\nSprinkle the chocolate chips over the toffee. Let stand for a minute or two.\nSpread the chocolate over the top of the toffee and sprinkle with remaining nuts. Chill until it hardens completely.\nNutrition\nCalories: 226 kcal Carbohydrates: 18 g Protein: 2 g Fat: 17 g Saturated Fat: 8 g Sodium: 115 mg Fiber: 2 g\nKeyword almond buttercrunch, almond toffee, caramelized sugar and butte, chocolate-covered toffee, crunchy toffee, easy toffee recipe, English toffee, homemade toffee\nTried this recipe? Let us know how it was!\nAbout Bree Hester Recipe Developer, Food Photographer And Writer\nBree Hester is the recipe developer, writer and food photographer behind Baked Bree. She started Baked Bree in February 2010 as a love letter to anyone that has ever come to her house for a meal. Over the years it has evolved into so much more than that. While Bree may have hung up her apron for the last time, the reins have now been passed over to a passionate team of foodies.\nReader Interactions\nPublished: Jan 2, 2023 | Updated: Jun 3, 2026\n4.75 from 4 votes ( 3 ratings without comment )\nLeave a Comment Cancel reply\nHello! Lately I’ve been having problems because it always separates and I don’t know why! Any suggestions? Thank you!\nReply\nHi Alejandra.\nYou can try heating the toffee mixture again over low heat, stirring constantly, until the sugar has dissolved and the mixture is smooth. This may help to re-combine the separated ingredients.\nIf that doesn’t work, you can try adding a little bit of water to the toffee mixture and stirring well to combine. The water can help to dissolve the sugar and bring the mixture back together.\nBe sure to carefully measure the ingredients and follow the recipe closely. Also I recommend using a candy thermometer and cook the toffee to the correct temperature, and to carefully watch the mixture as it cooks to avoid burning it.\nHope helps!\nReply\n@BakedBree,\nReply\n@BakedBree, so I made this and pulled it off the burner at 290 and the temp kept climbing up until it was 299 but it never browned. So I am not sure what I am doing wrong. This is the second recipe I have tried because I didn’t like the pale color. I see some recipes say stir and some say don’t, I have stirred both recipes. They taste fine they just are pale\nReply\nMake sure candy thermometer is not touching bottom of pan.\nReply\nThanks for this recipe made it for christmas Thanks!\nReply\nMy pleasure, thank you for your message Sylvia!\nReply\nThis is the absolute best English Toffee Recipe. I have been making it for years now at Christmas. The first batch, my husband eats it all. I do at least 4 batches to give to family and friends.\nReply\nHey Charlene, making four batches sounds like a great idea. This toffee is pretty irresistible! Thanks so much for the 5-star review.\nReply\nPrevious Post\nPeppermint-White Chocolate Bars\nNext Post\nBoursin Cheese Pasta",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://bakedbree.com/english-toffee"
+}

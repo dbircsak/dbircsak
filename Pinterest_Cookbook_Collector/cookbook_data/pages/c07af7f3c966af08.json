@@ -1,0 +1,128 @@
+{
+  "recipe_id": "c07af7f3c966af08",
+  "source_url": "http://www.ambitiouskitchen.com/2012/08/peanut-butter-chocolate-chip-cookies-with-sea-salt/",
+  "boards": [
+    "Desserts"
+  ],
+  "pins": [
+    {
+      "board": "Desserts",
+      "pin_url": "https://www.pinterest.com/pin/183169909824288091/",
+      "pin_title": "Peanut Butter Chocolate Chip Cookies with Sea Salt - Ambitious Kitchen"
+    }
+  ],
+  "collected_at": "2026-12-19T06:06:25.522671+00:00",
+  "page_title": "Peanut Butter Chocolate Chip Cookies with Sea Salt - Ambitious Kitchenicon-search",
+  "publisher": "Ambitious Kitchen",
+  "canonical_hint": "https://www.ambitiouskitchen.com/peanut-butter-chocolate-chip-cookies-with-sea-salt/",
+  "recipe_data": [
+    {
+      "name": "Peanut Butter Chocolate Chip Cookies with Sea Salt",
+      "description": "Incredible, easy peanut butter chocolate chip cookies loaded with peanut butter flavor and topped with a sprinkle of sea salt. These soft peanut butter cookies have gooey chocolate in every bite.",
+      "author": {
+        "@type": "Person",
+        "name": "Monique Volz of Ambitious Kitchen",
+        "url": "https://www.ambitiouskitchen.com/about/",
+        "sameAs": [
+          "https://www.facebook.com/ambitiouskitchen",
+          "https://www.instagram.com/ambitiouskitchen/",
+          "https://www.pinterest.com/moniquevolz/",
+          "https://twitter.com/ambitiouskitch"
+        ]
+      },
+      "recipeIngredient": [
+        "1 1/3 cup all purpose flour",
+        "3/4 teaspoon baking soda",
+        "3/4 teaspoon baking powder",
+        "1/4 teaspoon sea salt, plus more for sprinkling",
+        "1/2 cup unsalted butter, at room temperature",
+        "1/2 cup creamy peanut butter at room temperature",
+        "3/4 cup dark brown sugar",
+        "1/4 cup granulated sugar",
+        "1/2 tablespoon honey",
+        "1  egg plus 1 egg yolk",
+        "1 teaspoon vanilla extract",
+        "1 tablespoon plain greek yogurt or sour cream",
+        "1 1/2 cups chocolate chips (I used mini chocolate chips)"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "In a large bowl, combine the flour, baking soda, baking powder, and salt. Set aside.",
+          "name": "In a large bowl, combine the flour, baking soda, baking powder, and salt. Set aside.",
+          "url": "https://www.ambitiouskitchen.com/peanut-butter-chocolate-chip-cookies-with-sea-salt/#wprm-recipe-25156-step-0-0"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "With an electric mixer, mix the softened butter and peanut butter together until thoroughly blended. Add the sugars and beat until smooth.&nbsp;",
+          "name": "With an electric mixer, mix the softened butter and peanut butter together until thoroughly blended. Add the sugars and beat until smooth.&nbsp;",
+          "url": "https://www.ambitiouskitchen.com/peanut-butter-chocolate-chip-cookies-with-sea-salt/#wprm-recipe-25156-step-0-1"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Next beat in the egg, honey, vanilla, and yogurt until combined.&nbsp;",
+          "name": "Next beat in the egg, honey, vanilla, and yogurt until combined.&nbsp;",
+          "url": "https://www.ambitiouskitchen.com/peanut-butter-chocolate-chip-cookies-with-sea-salt/#wprm-recipe-25156-step-0-2"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Add the dry ingredients slowly and beat on low-speed just until combined. Gently stir in the chocolate chips.&nbsp;",
+          "name": "Add the dry ingredients slowly and beat on low-speed just until combined. Gently stir in the chocolate chips.&nbsp;",
+          "url": "https://www.ambitiouskitchen.com/peanut-butter-chocolate-chip-cookies-with-sea-salt/#wprm-recipe-25156-step-0-3"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Chill dough in refrigerator for at least 30 minutes-1 hour, or place in freezer for 20 minutes.",
+          "name": "Chill dough in refrigerator for at least 30 minutes-1 hour, or place in freezer for 20 minutes.",
+          "url": "https://www.ambitiouskitchen.com/peanut-butter-chocolate-chip-cookies-with-sea-salt/#wprm-recipe-25156-step-0-4"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Preheat oven to 350 degrees F.",
+          "name": "Preheat oven to 350 degrees F.",
+          "url": "https://www.ambitiouskitchen.com/peanut-butter-chocolate-chip-cookies-with-sea-salt/#wprm-recipe-25156-step-0-5"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Once ready to bake, roll dough into 1-inch balls and place onto ungreased cookie sheet. Bake for 9-12 minutes (depends on size of your cookie) or until cookies begin to turn a tiny golden brown and crisp up around the edges. Do not overbake!&nbsp;",
+          "name": "Once ready to bake, roll dough into 1-inch balls and place onto ungreased cookie sheet. Bake for 9-12 minutes (depends on size of your cookie) or until cookies begin to turn a tiny golden brown and crisp up around the edges. Do not overbake!&nbsp;",
+          "url": "https://www.ambitiouskitchen.com/peanut-butter-chocolate-chip-cookies-with-sea-salt/#wprm-recipe-25156-step-0-6"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Remove from oven and let cool on cookie sheet for 3-5 minutes and sprinkle cookies generously with sea salt. Transfer to wire rack to cool completely or just inhale them like I do. Repeat with remaining dough.",
+          "name": "Remove from oven and let cool on cookie sheet for 3-5 minutes and sprinkle cookies generously with sea salt. Transfer to wire rack to cool completely or just inhale them like I do. Repeat with remaining dough.",
+          "url": "https://www.ambitiouskitchen.com/peanut-butter-chocolate-chip-cookies-with-sea-salt/#wprm-recipe-25156-step-0-7"
+        }
+      ],
+      "prepTime": "PT5M",
+      "cookTime": "PT10M",
+      "totalTime": "PT15M",
+      "recipeYield": [
+        "24",
+        "24 cookies"
+      ],
+      "recipeCategory": [
+        "Cookie",
+        "Dessert"
+      ],
+      "image": [
+        "https://www.ambitiouskitchen.com/wp-content/uploads/2012/08/peanut-butter-chocolate-chip-cookies-725x725.jpg",
+        "https://www.ambitiouskitchen.com/wp-content/uploads/fly-images/36315/peanut-butter-chocolate-chip-cookies-725x725-500x500-c.jpg",
+        "https://www.ambitiouskitchen.com/wp-content/uploads/fly-images/36315/peanut-butter-chocolate-chip-cookies-725x725-500x375-c.jpg",
+        "https://www.ambitiouskitchen.com/wp-content/uploads/fly-images/36315/peanut-butter-chocolate-chip-cookies-725x725-480x270-c.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://www.ambitiouskitchen.com/wp-content/uploads/2012/08/peanut-butter-chocolate-chip-cookies-725x725.jpg",
+    "https://www.ambitiouskitchen.com/wp-content/uploads/fly-images/36315/peanut-butter-chocolate-chip-cookies-725x725-500x500-c.jpg",
+    "https://www.ambitiouskitchen.com/wp-content/uploads/fly-images/36315/peanut-butter-chocolate-chip-cookies-725x725-500x375-c.jpg",
+    "https://www.ambitiouskitchen.com/wp-content/uploads/fly-images/36315/peanut-butter-chocolate-chip-cookies-725x725-480x270-c.jpg",
+    "https://www.ambitiouskitchen.com/wp-content/uploads/2012/08/IMG_49561-e1547748659408.jpg"
+  ],
+  "page_text": "Dessert Cookies\nAugust 17, 2012\nPeanut Butter Chocolate Chip Cookies with Sea Salt\nIncredible, easy peanut butter chocolate chip cookies loaded with peanut butter flavor and topped with a sprinkle of sea salt. These soft peanut butter cookies have gooey chocolate in every bite.\nPrep Time\n5 mins\nCook Time\n10 mins\nTotal Time\n15 mins\nThis post may contain affiliate links, which means that I make a small commission off items you purchase at no additional cost to you. Please read my policy page .\nJump to Recipe\nI have to tell you something.\nIt’s kinda weird.\nHere it goes…\nI keep having dreams about cheeseburgers! Seriously… juicy burgers hot off the grill are haunting me every single night.\nI’ve had these dreams consistently over the past two weeks. The strangest part is that I haven’t had beef in over two years, so I don’t know what’s going on in my subconscious. It’s translating over to real life too! For example, a couple of weeks ago, I found myself staring at a piece of steak on the grill like a freaking lion about to attack its prey; I almost had to wipe my drool.\nI decided it was best if I tried to clear my mind of burgers and all things beef. Dessert always helps.\nSometimes a classic chocolate chip cookie brings an unexplained comfort to the soul. The aroma of butter browning in your kitchen; blending the smooth texture of the peanut butter with eggs, sugar and vanilla; the mess of flour and the delicious flavor of sweet cookie dough in your mouth. Of course , I love baking cookies. And of course I can’t think of anything else when they come out of the oven. Not even how much I’d bake cookies for somebody special if they were here with me. Well, maybe I thought about that a little, but baking cookies always gives me a little romantic feeling.\nWhen it comes to cookies, simple is good. Oh yes, simple is perfect sometimes. But! when you want something unforgettable, then you NEED extraordinary . That’s why we add peanut butter and sea salt.\nMmmm salty sweet peanut butter and chocolate in a warm little cookie; it’s undeniable magic. I can’t explain how much I love them! They’re crisp on the outside but chewy in the middle. Eating them straight out of the oven is an outrageous experience you must try.\nIt’s really like this: they’re the type of cookie you want to bring to a party, the perfect cookie to bake for your boyfriend (and his parents), and most definitely the best solution for getting rid of cheeseburger dreams.\nMore cookie recipes you’ll love:\nThe Best Brown Butter Chocolate Chip Cookies You’ll Ever Eat\nFlourless Peanut Butter Oatmeal Chocolate Chip Cookies\nHealthier Flourless Monster Cookies\nFlourless Paleo Chocolate Almond Butter Cookies\nDank Coconut Oil Chocolate Chunk Cookies\nPeanut Butter Chocolate Chip Cookies with Sea Salt\n5 from 9 votes\nby by : Monique Volz of Ambitious Kitchen\nLeave A Review Print Recipe\nPrep Time 5 minutes minutes\nCook Time 10 minutes minutes\nTotal Time 15 minutes minutes\nServes Serves 24 cookies\nIncredible, easy peanut butter chocolate chip cookies loaded with peanut butter flavor and topped with a sprinkle of sea salt. These soft peanut butter cookies have gooey chocolate in every bite.\nIngredients\n1 1/3 cup all purpose flour\n3/4 teaspoon baking soda\n3/4 teaspoon baking powder\n1/4 teaspoon sea salt, plus more for sprinkling\n1/2 cup unsalted butter, at room temperature\n1/2 cup creamy peanut butter at room temperature\n3/4 cup dark brown sugar\n1/4 cup granulated sugar\n1/2 tablespoon honey\n1 egg plus 1 egg yolk\n1 teaspoon vanilla extract\n1 tablespoon plain greek yogurt or sour cream\n1 1/2 cups chocolate chips (I used mini chocolate chips)\nInstructions\nIn a large bowl, combine the flour, baking soda, baking powder, and salt. Set aside.\nWith an electric mixer, mix the softened butter and peanut butter together until thoroughly blended. Add the sugars and beat until smooth.\nNext beat in the egg, honey, vanilla, and yogurt until combined.\nAdd the dry ingredients slowly and beat on low-speed just until combined. Gently stir in the chocolate chips.\nChill dough in refrigerator for at least 30 minutes-1 hour, or place in freezer for 20 minutes.\nPreheat oven to 350 degrees F.\nOnce ready to bake, roll dough into 1-inch balls and place onto ungreased cookie sheet. Bake for 9-12 minutes (depends on size of your cookie) or until cookies begin to turn a tiny golden brown and crisp up around the edges. Do not overbake!\nRemove from oven and let cool on cookie sheet for 3-5 minutes and sprinkle cookies generously with sea salt. Transfer to wire rack to cool completely or just inhale them like I do. Repeat with remaining dough.\nRecipe Notes\nCookies may appear underdone in the middle, but they will become more firm as they cool. It's important to allow them to cool a few minutes before removing them from cookie sheet.\nYou may require less or more baking time depending on the size of your cookie.\nIf you are using all-natural peanut butter, try adding in another 1/2 tablespoon of flour, as cookies tend to spread too thin when baking with all-natural peanut butter.\nDownload My FREE 7-Day Meal Plan\nJoin the AK email list and get my brand new, FREE Simple & Nourishing 7-day Meal Plan delivered to your inbox.\nMalini says:\nJune 21, 2025\nDo you think these cookies would still work if I used vegan butter, and dairy free Greek yogurt, like maybe oatmilk skyr? I’m allergic to milk, and I know that some cookie recipes, especially ones that require chilling the dough, don’t turn out right if you use any sort of butter substitute.\nReply\nMonique replied:\nJune 25, 2025\nI think they should, but you can also try my vegan peanut butter cookies here !\nReply\nJackie says:\nApril 6, 2025\nMade these for a rainy Sunday dessert after a long day of work – quick to make and did the 20 min chill in the freezer. I substituted King Arthur gluten free flour and used sour cream (not yogurt ) unsalted kerry gold butter and creamy teddie PB. First batch was 10 min I left the second in for 12 min to get an actual hint of golden on top and a little more firmness outside. Absolutely delicious and highly recommend !\nReply\nMonique replied:\nApril 8, 2025\nPerfect! I’m glad they turned out beautifully!\nReply\nLori says:\nNovember 16, 2024\nThese are amazing!!! Seriously the best chocolate chip cookie!!\nReply\nMonique replied:\nNovember 20, 2024\nSo glad you loved them!!\nReply\nKrissy says:\nDecember 10, 2023\nHi! I’m looking forward to making these but realized I’m all out of baking powder – any substitutions or can I increase the baking soda? I have fresh baking soda but didn’t realize when I was at the store I needed baking powder too. Thanks!\nReply\nMonique replied:\nDecember 12, 2023\nHi! Unfortunately the texture will turn out differently without the baking powder – I’d suggest baking them once you grab some!\nReply\nElizabeth says:\nOctober 19, 2022\nMy family LOVES these, and they’re so easy to throw together. The addition of honey and yogurt make such a nice flavor. Rather than rolling them into balls, I just scoop them out onto the sheets like regular cookies, and the result is a soft, fluffy little cookie that no one can resist.\nReply\nMonique replied:\nOctober 19, 2022\nYay!! So happy to hear that this recipe came out great, Elizabeth!\nReply\nDana says:\nFebruary 18, 2021\nI need to make these! Ill make them on Saturday for a get together… hope you can see this comment in time!\nSo the flour measurements will work with a natural peanut butter?\nI want the cookies thick and chewy rather than flat!\nAlso Any thoughts on adding some crushed peanuts?\nReply\nMonique replied:\nFebruary 18, 2021\nHi! Yes, they should! And crushed peanuts sound great.\nReply\nDana replied:\nFebruary 19, 2021\nThank you so much!\nReply\nKathleen says:\nFebruary 11, 2021\nThese were great! My grandma and boyfriend absolutely loved them! I accidentally did not chill the dough before making cookies and the cookies still were great! The dough was a little hard to work with though so def recommend follow recipe (I accidentally missed the line).\nReply\nSolina says:\nMay 21, 2020\nI found this recipe five years ago. I LOVE these cookies. My family LOVES these cookies. I make these peanut butter cookies at least every three month. Excessive? Yes. Worth it? Yes!\nI have not changed a thing to the recipe and really don’t need to.\nReply\nMonique replied:\nMay 22, 2020\nAmazing! So happy you love these ones!\nReply\nKara says:\nDecember 18, 2019\nI make these cookies for Christmas every year! Everyone loves them. I believe this is the 4th or 5th year I’ve been making them. I don’t change anything. Thanks again!\nReply\nMonique replied:\nDecember 18, 2019\nAmazing! So happy to hear that 🙂\nReply\nMax says:\nOctober 31, 2019\nAmazing recipes…loveit\nReply\nMonique replied:\nNovember 4, 2019\nSo happy to hear that!\nReply\nBecca says:\nOctober 17, 2019\nWe love these cookies so much! I’ve lost count of how many times I’ve made them. They’ve become my signature cookie, with friends and relatives requesting I make them for parties and potlucks. Thank you so much for posting this recipe\nReply\nMonique replied:\nOctober 18, 2019\nAmazing! So happy to hear that. One of my all-time favorites, too 🙂\nReply\nJenny says:\nAugust 31, 2017\nHow many cookies does this make? Can’t wait!\nReply\nJustine says:\nSeptember 23, 2016\nI’ve made these so many times and love them! One of our favs. I have never froze them… Do you know if they keep frozen cooked or in dough balls?\nReply\nplasterers bristol says:\nSeptember 5, 2016\nYummy this sounds awesome. Gonna give this ok. Thanks for sharing this.\nSimon\nReply\nLiz @ Books n' Cooks says:\nSeptember 26, 2015\nThese are, no joke, my new favorite cookies. We can’t keep them in the house or my hubby and I will completely devour them.\nReply\nMonique replied:\nOctober 3, 2015\nGlad to hear it, Liz!\nReply\nHelga says:\nDecember 24, 2014\nI was looking for a nice recipe about peanut-flavoured cookies, and I chose to search English/American sites, as in my country (Austria) and generally in Europe, these are quite unknown. I just wanted to make somthing different, not the usual common sweets that are made here (we do have great stuff, but just everybody produces the same again and again) and I must say, I LOVE them!! These are the perfect gift for all my in-laws who we are going to visit on Christmas-days.\nReply\nJoy Kathleen Leopold says:\nJune 6, 2014\nI know your comment was forever ago BUT. In general if the batter is super soft and sticky the cookie will spread out and be runny and flat. My solution is to refrigerate the cookie dough after the cookies have been formed into little balls for about 20 minutes. Then you'll need a few more minutes baking time but they'll keep their shape and consistency way better when baking.\nReply\nJas says:\nMay 4, 2014\nThese cookies turned out great!! I used Kraft crunchy natural PB and added an extra 1/2 tbs of flour as suggested. I also noticed the fork marks in the picture and pressed mine down slightly with a fork. Baked them at 350 for 11 minutes and they turned out delicious 🙂\nReply\nH.A.G. says:\nJanuary 28, 2014\nYou must have fixed whatever issues were with this recipe, because these were/are/will be again soon, awesome! I just made them and seeing all the comments got a bit scared but they are sososo good! I just emailed the recipe link to three friends who were raving about them. My only tweak was raising the temp to 375 and as you said, just undercook, so I kept to 9 minutes only. Perfect. Thank you!\nReply\nJessica Varley says:\nDecember 18, 2013\nThese spread so much and came out SO flat…I couldn't even pick one up to eat it because it just broke in half.\nReply\nBianca says:\nNovember 28, 2013\nThese cookies are AMAZING. The only problem I had was they weren’t ooking at 350 I had to up the temp to 375\nReply\nShannon Hayes says:\nNovember 13, 2013\nor…just eat a cheeseburger\nReply\nVal Bass says:\nOctober 18, 2013\nPerfect dessert after a cheeseburger! Yum!!\nReply\nTerri Elofson Bly says:\nAugust 13, 2013\nThese are FANTASTIC! I made them with my favorite gluten-free all-purpose flour blend, and made a dozen like that. They were sort of flat, but otherwise deeelicious. I then added a 1/2 c of oats, and made another dozen, and those were less crumbly…and also deeeelicious! I also used all natural peanut butter (I know people have asked about that with some of your other recipes) – my absolute favorite brand, Parkers Farm – and they were perfect.\nReply\nJudy Dietrich-Perkins says:\nJuly 20, 2013\nHope things are well with you!\nReply\nAmy DePasquale says:\nJuly 20, 2013\nI bet everything tastes better in Italy!\nReply\nKaren Dodd says:\nJuly 20, 2013\neat a veggie burger with all the fixin's. Maybe that'll quench your cheeseburger cravings!\nReply\nRosie Dennis says:\nJune 24, 2013\nMy niece made these for Father’s Day Bar B Q, she didn’t have chocolate chips, but used peanut butter\nchips instead…they were a WOW! Great cookies, either way.\nReply\nMatt Charlton says:\nJune 21, 2013\nI just made these and they have absolutely no peanut butter flavor at all. I made the recipe as written and they leave much to be desired.\nReply\nGrace says:\nJune 17, 2013\nI’ve made a lot of cookies over the years, and these are hands-down the best I’ve made.\nThe batter was light and fluffy and so delicious, and the cookies themselves were perfect.\nI added more chocolate chips [of course I did] and wow, were they amazing!!!!\nReply\nAndrea says:\nMarch 26, 2013\nLooks great! How much flour should I use if I DO want to use a oily, all natural peanut butter? Thanks!\nReply\nMonique replied:\nMarch 27, 2013\nSame amount, maybe a tablespoon more?\nReply\nJudi Troncoso says:\nMarch 6, 2013\nYum made them last week. How about some chocolates coated caramel with sea salt . Had some from Whole foods would love to make them\nReply\nMartha Dana Lucas says:\nFebruary 21, 2013\nMade this the other day, followed recipe to a T and they were perfect! Thanks for helping my indulge my salty/sweet pregnancy craving!\nReply\nMindy says:\nFebruary 20, 2013\nMade these last night. They were awesome! The salt really makes the cookie.\nReply\nJen says:\nFebruary 5, 2013\nThese are delicious!\nReply\nAmy Kennedy says:\nFebruary 4, 2013\nMade these yesterday for a Superbowl Party. They are fabulous. Anyone who likes the salty sweet combo must try these cookies. I made them with bittersweet chocolate and they were rich and hit the spot.\nReply\nEileen Louise says:\nFebruary 4, 2013\nMy honey is lactose intolerant, what's a good substitute for the yogurt/ sour cream?\nThere's no way I'm NOT making these, even if I'm going to be the only one eating it! haha 🙂\nReply\nBrandi Wylie Moore replied:\nFebruary 5, 2013\nThere isn't much out there in the lactose free sour cream market unless you go to a health food store. But many Walmarts carry a soy yogurt called Stonyfield O'Soy.\nReply\nJennifer Stenger says:\nFebruary 3, 2013\nThese are the BEST cookies I have ever tasted. They came out perfect in 9 minutes, are are so delectable! PERFECT, PERFECT, PERFECT!!\nThanks for a fantastic cookie recipe!!\nReply\nPeanut Butter Oatmeal Cream Pies with Fluffy Peanut Butter Filling\nGrain Free Chocolate Orange Pinwheels\nMint Chocolate Cookies with Mint Frosting\nTruly Exceptional Salted Banana Chocolate Chunk Cookies",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://www.ambitiouskitchen.com/peanut-butter-chocolate-chip-cookies-with-sea-salt/"
+}

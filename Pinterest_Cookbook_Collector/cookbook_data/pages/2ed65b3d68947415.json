@@ -1,0 +1,129 @@
+{
+  "recipe_id": "2ed65b3d68947415",
+  "source_url": "http://cafedelites.com/2016/07/05/grilled-lemon-herb-mediterranean-chicken-salad-recipe/",
+  "boards": [
+    "Healthy Food"
+  ],
+  "pins": [
+    {
+      "board": "Healthy Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909827573333/",
+      "pin_title": "This may contain: chicken salad with cucumber, lettuce and tomatoes in a skillet"
+    }
+  ],
+  "collected_at": "2026-12-19T06:03:48.608614+00:00",
+  "page_title": "Grilled Mediterranean Salad - Cafe Delites",
+  "publisher": "Cafe Delites",
+  "canonical_hint": "https://cafedelites.com/grilled-lemon-herb-mediterranean-chicken-salad-recipe/",
+  "recipe_data": [
+    {
+      "name": "Lemon Herb Mediterranean Chicken Salad",
+      "description": "Grilled Lemon Herb Mediterranean Chicken Salad that is full of Mediterranean flavours with a dressing that doubles as a marinade!",
+      "author": {
+        "@id": "https://cafedelites.com/#/schema/person/41fb006b06c4b8e6baf2d320ebc85292"
+      },
+      "recipeIngredient": [
+        "2 tablespoons olive oil",
+        "1/4 cup lemon juice (juice of 1 lemon )",
+        "2 tablespoons water",
+        "2 tablespoons red wine vinegar",
+        "2 tablespoons fresh parsley",
+        "2 teaspoons dried basil",
+        "2 teaspoons garlic (minced)",
+        "1 teaspoon dried oregano",
+        "1 teaspoon salt",
+        "cracked pepper (to taste)",
+        "1 pound skinless boneless chicken thigh fillets (or chicken breasts)",
+        "4 cups Romaine lettuce (or Cos lettuce leaves, washed and dried)",
+        "1 cucumber (large, diced)",
+        "2 Roma tomatoes (diced)",
+        "1 red onion (sliced)",
+        "1 avocado (sliced)",
+        "1/3 cup pitted Kalamata olives (or black olives, sliced - optional)",
+        "2 lemon wedges (to serve)"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Whisk together all of the marinade/dressing ingredients in a large jug. Pour out half of the marinade into a large, shallow dish. Refrigerate the remaining marinade to use as the dressing later.",
+          "name": "Whisk together all of the marinade/dressing ingredients in a large jug. Pour out half of the marinade into a large, shallow dish. Refrigerate the remaining marinade to use as the dressing later.",
+          "url": "https://cafedelites.com/grilled-lemon-herb-mediterranean-chicken-salad-recipe/#wprm-recipe-40453-step-0-0",
+          "image": "https://cafedelites.com/wp-content/uploads/2016/07/STEP-1-1.jpg"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Add the chicken to the marinade in the bowl; marinade chicken for 15-30 minutes.",
+          "name": "Add the chicken to the marinade in the bowl; marinade chicken for 15-30 minutes.",
+          "url": "https://cafedelites.com/grilled-lemon-herb-mediterranean-chicken-salad-recipe/#wprm-recipe-40453-step-0-1",
+          "image": "https://cafedelites.com/wp-content/uploads/2016/07/STEP-2-1.jpg"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "While waiting for the chicken, prepare all of the salad ingredients and mix them in a large salad bowl.",
+          "name": "While waiting for the chicken, prepare all of the salad ingredients and mix them in a large salad bowl.",
+          "url": "https://cafedelites.com/grilled-lemon-herb-mediterranean-chicken-salad-recipe/#wprm-recipe-40453-step-0-3",
+          "image": "https://cafedelites.com/wp-content/uploads/2026/10/Grilled-Mediterranean-Salad-STEP-4_upscale.jpg"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Once chicken is ready, heat 1 tablespoon of oil in a grill pan or a grill plate over medium-high heat. Grill chicken on both sides until browned and completely cooked through.",
+          "name": "Once chicken is ready, heat 1 tablespoon of oil in a grill pan or a grill plate over medium-high heat. Grill chicken on both sides until browned and completely cooked through.",
+          "url": "https://cafedelites.com/grilled-lemon-herb-mediterranean-chicken-salad-recipe/#wprm-recipe-40453-step-0-4",
+          "image": "https://cafedelites.com/wp-content/uploads/2016/07/STEP-3-4.jpg"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Slice and arrange over the salad. Drizzle the salad with the remaining UNTOUCHED dressing. Serve with lemon wedges.",
+          "name": "Slice and arrange over the salad. Drizzle the salad with the remaining UNTOUCHED dressing. Serve with lemon wedges.",
+          "url": "https://cafedelites.com/grilled-lemon-herb-mediterranean-chicken-salad-recipe/#wprm-recipe-40453-step-0-5",
+          "image": "https://cafedelites.com/wp-content/uploads/2026/10/Grilled-Mediterranean-Salad-4_upscale.jpg"
+        }
+      ],
+      "prepTime": "PT10M",
+      "cookTime": "PT15M",
+      "totalTime": "PT25M",
+      "recipeYield": [
+        "4",
+        "4 people"
+      ],
+      "recipeCategory": [
+        "Salad"
+      ],
+      "recipeCuisine": [
+        "Mediterranean"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "calories": "364 kcal",
+        "carbohydrateContent": "15 g",
+        "proteinContent": "25 g",
+        "fatContent": "24 g",
+        "saturatedFatContent": "4 g",
+        "cholesterolContent": "108 mg",
+        "sodiumContent": "892 mg",
+        "fiberContent": "7 g",
+        "sugarContent": "5 g",
+        "transFatContent": "0.02 g",
+        "unsaturatedFatContent": "18 g",
+        "servingSize": "1 serving"
+      },
+      "image": [
+        "https://cafedelites.com/wp-content/uploads/2016/07/Lemon-Herb-Mediterranean-Chicken-Salad-208-1.jpg",
+        "https://cafedelites.com/wp-content/uploads/2016/07/Lemon-Herb-Mediterranean-Chicken-Salad-208-1-500x500.jpg",
+        "https://cafedelites.com/wp-content/uploads/2016/07/Lemon-Herb-Mediterranean-Chicken-Salad-208-1-500x375.jpg",
+        "https://cafedelites.com/wp-content/uploads/2016/07/Lemon-Herb-Mediterranean-Chicken-Salad-208-1-480x270.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://cafedelites.com/wp-content/uploads/2016/07/Lemon-Herb-Mediterranean-Chicken-Salad-208-1.jpg",
+    "https://cafedelites.com/wp-content/uploads/2016/07/Lemon-Herb-Mediterranean-Chicken-Salad-208-1-500x500.jpg",
+    "https://cafedelites.com/wp-content/uploads/2016/07/Lemon-Herb-Mediterranean-Chicken-Salad-208-1-500x375.jpg",
+    "https://cafedelites.com/wp-content/uploads/2016/07/Lemon-Herb-Mediterranean-Chicken-Salad-208-1-480x270.jpg",
+    "https://cafedelites.com/wp-content/uploads/2026/10/Grilled-Mediterranean-Salad-4_upscale.jpg"
+  ],
+  "page_text": "Jump to Recipe Rate Recipe\nThis post may contain affiliate links. Please read our disclosure policy .\nGrilled Lemon Herb Mediterranean Chicken Salad with a dressing that doubles as a marinade!\nThis Grilled Lemon Herb Mediterranean Chicken Salad recipe is as close to perfect as you can get! Full of Mediterranean flavors: olives, tomatoes, cucumber, avocados, and chicken for a complete meal in a salad bowl!\nTable of Contents\nBest Chicken Salad Recipe\nIngredients\nOptional Additions\nSalad Dressing\nHow To Make Chicken Salad\nWhat To Serve With Chicken Salad\nRecipe FAQ’s\nLemon Herb Mediterranean Chicken Salad Recipe\nStorage, Reheating and Make Ahead\nBest Chicken Salad Recipe\nWith all of the salads I post on here, I thought some might be getting sick of these meal-in-a-salad recipes. BUT. It turns out, you guys are wanting MORE of these GIANT salads. Racking my brains for another awesome recipe, what’s better than a fresh, Mediterranean salad with so much flavor you won’t be able to put your forks down? Yes, I sound like an infomercial. No, I don’t care.\nThis salad REALLY helped me in my weight loss journey. Salads were very difficult at the beginning, but a chicken salad doesn’t need to be boring; just integrate THE punch of flavor that makes you want to keep eating it! PLUS, it’s super easy to make: only 4 steps, and you have a big bowl to save for later.\nIngredients\nChicken: I used boneless, skinless chicken breasts. But ypu can use thighs. For breasts, you may want to pound them a bit to tenderize them if you want to.\nVeggies: You’ll need fresh garlic for the chicken marinade and some lettuce, cucumbers, tomatoes, onions and avocados for the salad.\nOlives: Kalamata olives are best, but if you don’t have them, just use any regular pitted olives you have.\nRed wine vinegar: You can use white wine vinegar or even regular vinegar if you want to.\nNote: Please see the recipe card for list of full ingredients and measurements.\nOptional Additions\nYou can ALSO top it with some crumbled feta or goat cheese, which I didn’t have at the time, BUT it’s included in the recipe as an option for you to enjoy!\nAlso, if you want a little crunch, throw in some nuts like toasted almonds, walnuts, or pecans. Even some diced celery and sliced green onion.\nI also love scattering fresh herbs like chives or fresh dill right at the end. And if you don’t feel like grilling, shredded rotisserie chicken works just as well!\nSalad Dressing\nAs usual, I always try to create salad recipes that you only need ONE dressing/marinade. A salad that uses one thing for two uses.\nThis comes from years of making salads that require completely different marinades for chicken or the meat of choice, then drowning it in a completely different tasting dressing, only confusing my brain and taste buds even more.\nWhy do that when you can create ONE delicious marinade and use it as a dressing? That kind makes more sense.\nIn a medium bowl, mix the dressing ingredients: olive oil, lemon juice, water, red vinegar, parsley, basil, garlic, oregano, salt, and black pepper. The texture and color are very similar to a chimichurri , but I promise you, it’s not the same!\nHow To Make Chicken Salad\nIn a separate bowl, prepare the chicken. Pour half of the dressing mixture over the breasts until they are fully coated, and let them rest for 20 minutes (or up to two hours in the fridge if time allows). Keep the remaining half in the fridge for later.\nHeat 1 tablespoon of oil in a grill pan over medium-high heat and start cooking the chicken with the marinade. Grill on both sides until browned and cooked through, when the juices run clear.\nLet the chicken rest for 5 minutes so it stays juicy. Slice the grilled chicken and start preparing the salad with simple ingredients. Use lettuce wraps as the base, cucumber, tomatoes, red onion, olives, AVOCADOS, pleaseeee, and then add the chicken right on top.\nSeason with black pepper and a lemon slice. Add the rest of the salad dressing, mix, and enjoy in a large bowl!\nWhat To Serve With Chicken Salad\nTurn it into a sandwich or wrap: Instead of a classic chicken salad, pile the grilled chicken and all the remaining ingredients inside a toasted croissant, warm pita bread, or a crusty baguette for a quick lunch.\nKeep it light and low-carb: Scoop everything straight into crisp lettuce wraps, or serve it alongside a bowl of roasted tomato soup or garlic bread to soak up the extra dressing.\nMake it a bigger spread: If I’m putting this out for a family lunch or weekend BBQ, it goes SOO GOOD next to crispy oven-baked wedges , grilled corn on the cob , or flatbreads.\nReplace the dressing with Greek yogurt or even just add it to the side to add more protein and make it a creamy salad.\nI don’t love adding extra sauces to my salads, but a drizzle of Dijon or sour cream can create a creamy texture and a twist on the flavor.\nRecipe FAQ’s\nWhat Is The Best Chicken To Use For Chicken Salad?\nBoneless and skinless chicken breasts are my favorite choice because they soak up the marinade quickly. If you prefer darker meat, boneless thighs are a great swap and stay super juicy on the grill pan. You can even chop up leftover roast chicken.\nHow Do I Keep Chicken Breast From Drying Out?\nMarinating the meat in half of the dressing before cooking is the REAL secret, along with not overcooking it on the pan. Once it is browned and cooked through, take it off the heat and let it rest for 5 minutes before slicing.\nShould The Chicken Be Served Warm Or Cold?\nYou can do either! I love adding the chicken warm after its 5-minute rest, which gives a nice contrast against the lettuce, tomatoes, and cold avocado.\nWatermelon Feta Salad\nClassic Creamy Potato Salad (Easy Recipe)\nEasy Black Eyed Pea Salad With Lime Dressing\nHealthy Burger Bowl with Secret Sauce\nGet a free eBook!\nSubscribe to Cafe Delites FOR FREE and receive recipes straight into your inbox!\nSave Saved Pin Print\n4.80 from 95 votes\nLemon Herb Mediterranean Chicken Salad\nBy Karina Carrel\nPrep Time: 10 minutes mins\nCook Time: 15 minutes mins\nTotal Time: 25 minutes mins\nServings: 4 people\nGrilled Lemon Herb Mediterranean Chicken Salad that is full of Mediterranean flavours with a dressing that doubles as a marinade!\nIngredients\nUS Metric\n1x 2x 3x\nMarinade/Dressing:\n▢ 2 tablespoons olive oil\n▢ 1/4 cup lemon juice juice of 1 lemon\n▢ 2 tablespoons water\n▢ 2 tablespoons red wine vinegar\n▢ 2 tablespoons fresh parsley\n▢ 2 teaspoons dried basil\n▢ 2 teaspoons garlic minced\n▢ 1 teaspoon dried oregano\n▢ 1 teaspoon salt\n▢ cracked pepper to taste\n▢ 1 pound skinless boneless chicken thigh fillets or chicken breasts\nSalad:\n▢ 4 cups Romaine lettuce or Cos lettuce leaves, washed and dried\n▢ 1 cucumber large, diced\n▢ 2 Roma tomatoes diced\n▢ 1 red onion sliced\n▢ 1 avocado sliced\n▢ 1/3 cup pitted Kalamata olives or black olives, sliced – optional\n▢ 2 lemon wedges to serve\nInstructions\nWhisk together all of the marinade/dressing ingredients in a large jug. Pour out half of the marinade into a large, shallow dish. Refrigerate the remaining marinade to use as the dressing later.\nAdd the chicken to the marinade in the bowl; marinade chicken for 15-30 minutes.\nFor even MORE taste, you can let the chicken marinades up to two hours in the refrigerator if time allows.\nWhile waiting for the chicken, prepare all of the salad ingredients and mix them in a large salad bowl.\nOnce chicken is ready, heat 1 tablespoon of oil in a grill pan or a grill plate over medium-high heat. Grill chicken on both sides until browned and completely cooked through.\nSlice and arrange over the salad. Drizzle the salad with the remaining UNTOUCHED dressing. Serve with lemon wedges.\nAllow chicken to rest for 5 minutes before slicing\nVideo\nNotes\nStorage, Reheating and Make Ahead\nIf you want to prep ahead of time or save leftovers for lunch, the trick is keeping the wet and dry ingredients separate so the lettuce stays crisp.\nMake Ahead: You can grill the chicken, chop the veggies (except the avocado), and mix the dressing up to 2 days in advance. Wait to slice the avocado and toss everything right before serving.\nFridge Storage: Store the sliced chicken and veggies in separate airtight containers in the fridge for up to 4 days. Keep the reserved dressing in a small jar and give it a quick shake or stir before pouring it over the greens.\nFreezer: Fresh salad greens, cucumbers, and tomatoes do not freeze well as they turn watery once thawed . However, you can freeze the cooked chicken (or even the raw chicken in its marinade!) in a freezer-safe bag for up to 2 months. Thaw it overnight in the fridge before assembling your salad.\nReheating: You can enjoy the leftover chicken cold straight from the fridge, or warm the slices in a skillet over medium-low heat with a splash of water or oil for 1-2 minutes, just until heated through.\nHappy cooking! Xx\nWait to season your cut tomatoes and cucumbers with kosher salt until right before you eat. Salting them too early draws out their water and pools at the bottom of the plate, which will water down your dressing!\nNutrition\nCalories: 364 kcal | Carbohydrates: 15 g | Protein: 25 g | Fat: 24 g | Saturated Fat: 4 g | Polyunsaturated Fat: 3 g | Monounsaturated Fat: 15 g | Trans Fat: 0.02 g | Cholesterol: 108 mg | Sodium: 892 mg | Potassium: 939 mg | Fiber: 7 g | Sugar: 5 g | Vitamin A: 5029 IU | Vitamin C: 31 mg | Calcium: 89 mg | Iron: 3 mg\nNutrition information is automatically calculated, so should only be used as an approximation.\nTried this? Leave a comment below!\nLike this recipe? Share it with friends!\nPin Facebook Tweet Yummly Email\nHey Good Food Lovers! It’s nice to see you! My name is Karina. Welcome to Cafe Delites, my beloved space for the last 10 years where my passion for food has flourished and connected millions!\nRead more about me\n4.80 from 95 votes ( 15 ratings without comment )\nLeave a comment Cancel reply\nThis site uses Akismet to reduce spam. Learn how your comment data is processed.\n141 Comments\nAbsolutely delicious! One of my family’s favorites!\nReply\nI have made this a few times with chicken thighs and we love it – especially with a little crumbled feta. We had good luck marinating the chicken in a plastic bag rather than a shallow dish -you can massage the ingredients around without getting your hands in, and it seems to coat them more evenly.\nReply\nI use a bowl cuz Mother Nature doesn’t like PLASTIC TRASH. Geez.\nReply\nlove it !!!\nReply\nIs this a heart healthy meal? I noticed the high cholesterol in the nutrition facts. That can’t be right it’s almost all healthy ingredients.\nReply\nHi John, yes it’s all healthy ingredients. The cholesterol comes from the chicken. You can use skinless chicken breast to lower the levels. Enjoy! Xx\nReply",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://cafedelites.com/grilled-lemon-herb-mediterranean-chicken-salad-recipe/"
+}

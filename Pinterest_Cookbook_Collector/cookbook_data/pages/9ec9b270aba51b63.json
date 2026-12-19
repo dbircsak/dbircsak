@@ -1,0 +1,17 @@
+{
+  "recipe_id": "9ec9b270aba51b63",
+  "source_url": "http://shesveggingout.blogspot.com/2012/05/avocado-tomato-salad.html",
+  "boards": [
+    "Food"
+  ],
+  "pins": [
+    {
+      "board": "Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909818903083/",
+      "pin_title": "This may contain: a salad with cucumbers, tomatoes and onions in a white bowl on a table"
+    }
+  ],
+  "collected_at": "2026-12-19T06:21:10.010890+00:00",
+  "status": "fetch_error",
+  "error": "Publisher returned HTTP 404"
+}

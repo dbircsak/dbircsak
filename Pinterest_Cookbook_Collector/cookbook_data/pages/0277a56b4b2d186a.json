@@ -1,0 +1,145 @@
+{
+  "recipe_id": "0277a56b4b2d186a",
+  "source_url": "http://sugarspunrun.com/bakery-style-chocolate-chip-muffins/",
+  "boards": [
+    "Desserts"
+  ],
+  "pins": [
+    {
+      "board": "Desserts",
+      "pin_url": "https://www.pinterest.com/pin/183169909833315976/",
+      "pin_title": "This may contain: chocolate chip muffins on a tray next to a glass of milk and napkin"
+    }
+  ],
+  "collected_at": "2026-12-19T06:04:38.558960+00:00",
+  "page_title": "Bakery Style Chocolate Chip Muffins - Sugar Spun Run",
+  "publisher": "Sugar Spun Run",
+  "canonical_hint": "https://sugarspunrun.com/bakery-style-chocolate-chip-muffins/",
+  "recipe_data": [
+    {
+      "name": "Bakery-Style Chocolate Chip Muffins",
+      "description": "These are truly bakery-style chocolate chip muffins! Huge, soft, and fluffy with mile-high sugared muffin tops, and so easy to prepare! Be sure to check out the how-to video!",
+      "author": {
+        "@id": "https://sugarspunrun.com/#/schema/person/b6ba1aeeb84932d0d50edeeeae0a1109"
+      },
+      "recipeIngredient": [
+        "4 Tablespoons unsalted butter (melted and cooled at least 5 minutes)",
+        "¼ cup avocado oil or vegetable oil or canola oil (may substitute vegetable oil)",
+        "1 cup granulated sugar",
+        "1 large egg + 1 egg white (room temperature preferred)",
+        "1 ½ teaspoons vanilla extract",
+        "½ cup buttermilk (room temperature preferred)",
+        "1 ¾ cup all-purpose flour",
+        "2 teaspoons baking powder",
+        "2 teaspoons corn starch",
+        "½ teaspoon table salt",
+        "1 cup chocolate chips (I used a mix of mini and regular sized, but you can use either or a combination)",
+        "⅓ cup additional granulated sugar, coarse sugar preferred (for topping)"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Combine butter, oil, and sugar in a large bowl and whisk together.",
+          "name": "Combine butter, oil, and sugar in a large bowl and whisk together.",
+          "url": "https://sugarspunrun.com/bakery-style-chocolate-chip-muffins/#wprm-recipe-8983-step-0-0"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Add egg, egg white, and vanilla extract.  Whisk together thoroughly, until all ingredients are well-combined, then stir in buttermilk until combined.",
+          "name": "Add egg, egg white, and vanilla extract.  Whisk together thoroughly, until all ingredients are well-combined, then stir in buttermilk until combined.",
+          "url": "https://sugarspunrun.com/bakery-style-chocolate-chip-muffins/#wprm-recipe-8983-step-0-1"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "In a separate bowl, whisk together flour, baking powder, corn starch, and salt.",
+          "name": "In a separate bowl, whisk together flour, baking powder, corn starch, and salt.",
+          "url": "https://sugarspunrun.com/bakery-style-chocolate-chip-muffins/#wprm-recipe-8983-step-0-2"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Fold dry ingredients into wet gently, taking care not to overmix. &nbsp;Once about half of the dry ingredients have been incorporated into the batter, add in chocolate chips and continue to fold in to batter until all ingredients are just combined.",
+          "name": "Fold dry ingredients into wet gently, taking care not to overmix. &nbsp;Once about half of the dry ingredients have been incorporated into the batter, add in chocolate chips and continue to fold in to batter until all ingredients are just combined.",
+          "url": "https://sugarspunrun.com/bakery-style-chocolate-chip-muffins/#wprm-recipe-8983-step-0-3"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Cover bowl with a dry towel and allow batter to sit while your oven preheats (see note).",
+          "name": "Cover bowl with a dry towel and allow batter to sit while your oven preheats (see note).",
+          "url": "https://sugarspunrun.com/bakery-style-chocolate-chip-muffins/#wprm-recipe-8983-step-0-4"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Preheat oven to 425F (215C) and line a 6-count jumbo muffin tin with paper liners.  ",
+          "name": "Preheat oven to 425F (215C) and line a 6-count jumbo muffin tin with paper liners.  ",
+          "url": "https://sugarspunrun.com/bakery-style-chocolate-chip-muffins/#wprm-recipe-8983-step-0-5"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Once your oven has preheated (maybe give it a few extra minutes or check your oven thermometer, my oven often says it&#39;s reached temperature when it really hasn&#39;t yet!), portion batter into prepared muffin tin, filling each tin all the way to the top with batter (without overflowing).",
+          "name": "Once your oven has preheated (maybe give it a few extra minutes or check your oven thermometer, my oven often says it&#39;s reached temperature when it really hasn&#39;t yet!), portion batter into prepared muffin tin, filling each tin all the way to the top with batter (without overflowing).",
+          "url": "https://sugarspunrun.com/bakery-style-chocolate-chip-muffins/#wprm-recipe-8983-step-0-6"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Sprinkle tops generously with additional sugar and place muffin tin in preheated oven.",
+          "name": "Sprinkle tops generously with additional sugar and place muffin tin in preheated oven.",
+          "url": "https://sugarspunrun.com/bakery-style-chocolate-chip-muffins/#wprm-recipe-8983-step-0-7"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Bake on 425F (218C) for 8 minutes and then, without opening the oven door, reduce the oven temperature to 350F (175C)  and bake another 15 minutes, or until tops are just beginning to turn golden brown Note: if you are using a standard 12-count muffin tin rather than jumbo-sized, they will not need to bake as long, check your muffins after 7-8 minutes on 350F (177C)).",
+          "name": "Bake on 425F (218C) for 8 minutes and then, without opening the oven door, reduce the oven temperature to 350F (175C)  and bake another 15 minutes, or until tops are just beginning to turn golden brown Note: if you are using a standard 12-count muffin tin rather than jumbo-sized, they will not need to bake as long, check your muffins after 7-8 minutes on 350F (177C)).",
+          "url": "https://sugarspunrun.com/bakery-style-chocolate-chip-muffins/#wprm-recipe-8983-step-0-8"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Allow muffins to cool in the muffin tin for 5-10 minutes then carefully remove from muffin tin and enjoy!",
+          "name": "Allow muffins to cool in the muffin tin for 5-10 minutes then carefully remove from muffin tin and enjoy!",
+          "url": "https://sugarspunrun.com/bakery-style-chocolate-chip-muffins/#wprm-recipe-8983-step-0-9"
+        }
+      ],
+      "prepTime": "PT15M",
+      "cookTime": "PT23M",
+      "totalTime": "PT38M",
+      "recipeYield": [
+        "6",
+        "6 Jumbo muffins"
+      ],
+      "recipeCategory": [
+        "Breakfast"
+      ],
+      "recipeCuisine": [
+        "American"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "calories": "637 kcal",
+        "servingSize": "1 muffin",
+        "carbohydrateContent": "95 g",
+        "proteinContent": "7 g",
+        "fatContent": "26 g",
+        "saturatedFatContent": "11 g",
+        "cholesterolContent": "62 mg",
+        "sodiumContent": "252 mg",
+        "fiberContent": "2 g",
+        "sugarContent": "64 g"
+      },
+      "image": [
+        "https://sugarspunrun.com/wp-content/uploads/2022/03/bakery-style-chocolate-chip-muffins-1-of-1.jpg",
+        "https://sugarspunrun.com/wp-content/uploads/2022/03/bakery-style-chocolate-chip-muffins-1-of-1-500x500.jpg",
+        "https://sugarspunrun.com/wp-content/uploads/2022/03/bakery-style-chocolate-chip-muffins-1-of-1-500x375.jpg",
+        "https://sugarspunrun.com/wp-content/uploads/2022/03/bakery-style-chocolate-chip-muffins-1-of-1-480x270.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://sugarspunrun.com/wp-content/uploads/2022/03/bakery-style-chocolate-chip-muffins-1-of-1.jpg",
+    "https://sugarspunrun.com/wp-content/uploads/2022/03/bakery-style-chocolate-chip-muffins-1-of-1-500x500.jpg",
+    "https://sugarspunrun.com/wp-content/uploads/2022/03/bakery-style-chocolate-chip-muffins-1-of-1-500x375.jpg",
+    "https://sugarspunrun.com/wp-content/uploads/2022/03/bakery-style-chocolate-chip-muffins-1-of-1-480x270.jpg"
+  ],
+  "page_text": "Home › Recipe Index › Breakfast › Muffins\n4.91 from 488 votes\nBakery Style Chocolate Chip Muffins\nBy Sam Merritt Published Mar 28, 2022\nJump to Recipe ▼\n1,141 Comments\nServings: 6 Jumbo muffins\n38 mins\nThis post may contain affiliate links. As an Amazon Associate I earn from qualifying purchases. Please read my disclosure policy .\nThese moist, light, & fluffy bakery style Chocolate Chip Muffins are perfect for impressing overnight guests or just treating yourself. They’ve got sky-high sugared tops, lots of chocolate chips, and the BEST flavor and texture. Recipe includes a how-to video!\n(Still) The Best Chocolate Chip Muffin Recipe\nWhen I first shared this recipe back in 2016, a google search for “chocolate chip muffins” generated roughly 1.2 million results. Today you’ll find that number is closer to 64 million. 🤯 Despite the stiff competition, I still firmly believe that I have the BEST chocolate chip muffin recipe out there…yes, better than 64 million other muffin recipes !\nWhat makes these muffins so good? Well for starters, they’re huge–we’re talking jumbo, bakery style chocolate chip muffins! They’re also perfectly soft and fluffy (in contrast to the crisp biscotti I just shared), and of course, they’re chock full of chocolate chips. As a finishing touch, they’re sprinkled with coarse sugar, so not only are the tops slightly crisp, but they’re also kind of glittery . These muffins truly belong in a New York City bakery display, but luckily, you don’t have to plan a trip to NYC to try them.\nLike my basic muffin recipe , this recipe uses a technique from The Kitchen Whisperer for nice, tall muffin tops. I use this technique in my banana muffins too, and so many of you have commented to let me know how well it works for you.\nLet’s dive right into the details!\nWhat You Need\nBesides technique, these muffins use carefully selected ingredients to claim their title as the BEST. Here are a few of the game changers we’ll be using today:\nButter + oil. I love to use this combination for a flavorful AND moist crumb. Don’t substitute one for the other–we need both!\nAn extra egg white. What makes these muffins so light and fluffy? To get that bakery style chocolate chip muffin texture, we’re adding an additional egg white. Both your egg and egg white should be at room temperature for best results.\nButtermilk. Buttermilk is the secret to moist muffins! These muffins begin their bake at a fairly high temperature, so it’s important that they have the right ingredients to prevent dryness. You could use my buttermilk substitute if you don’t have the real stuff on hand, but real buttermilk adds moisture and thickness that isn’t quite duplicated with a substitute. (And no, you do not need baking soda in this recipe just because we’re using buttermilk).\nCornstarch. This is my secret ingredient for extra soft, tender muffins. Don’t skip it!\nChocolate chips. I like to use a blend of mini and regular sized chocolate chips, and I always reserve a few for placing on the muffin tops just before baking.\nCoarse sugar. While you’ll use granulated sugar in the muffins, I recommend sprinkling coarse sugar on the tops. This is optional, but it really elevates the look and texture and makes these truly “bakery style” chocolate chip muffins!\nSAM’S TIP: Don’t have jumbo muffin liners? You can make muffin liners out of parchment paper ! Not only does this save you a trip to the store, but it also gives you that bakery-style look.\nRemember, this is just an overview of the ingredients I used and why . For the full recipe please scroll down to the bottom of the post!\nHow to Make Bakery Style Chocolate Chip Muffins\nWhisk together the butter and oil and sugar. Add the egg and egg white, plus the vanilla. Stir this until it is very well combined, then add the buttermilk and stir well.\nWhisk together the dry ingredients in a separate bowl, then carefully fold them into the wet ingredients.\nPause when the ingredients are about halfway mixed and add in the chocolate chips. Continue folding until everything is just combined.\nCover your bowl with a towel and let the batter rest for 15 minutes or up to one hour while your oven preheats\nResting the batter is optional, but doing so gives us fluffier chocolate chip muffins and taller muffin tops. If you’ve made my buttermilk pancakes , you know I like to allow that batter rest while the pan preheats for the same reason, the batter thickens and the results are fluffier!\nNow comes the special technique for chocolate chip muffins that rise higher than any others! You’ll start your oven on a high temperature and then drop the temperature about a third of the way through baking–without opening the door! This little trick makes your muffin tops spring to life without burning (or drying out) your muffin bottoms. Pretty cool, right?\nOnce batter has had time to rest, preheat your oven and line your muffin tin.\nFill your muffin liners with batter, making sure to fill them almost to the top (leave about ⅛ inch)–but don’t let them overflow.\nSprinkle each muffin with coarse sugar and bake at 425F for 8 minutes. Reduce the oven to 350F (don’t open the door!) and continue baking until they begin to turn golden brown. This can take anywhere from 7-15 minutes, so keep an eye on them!\nRemove the muffins from the pan and let them cool before enjoying.\nSAM’S TIP: (Carefully) remove your chocolate chip muffins from the pan within 5-10 minutes of them coming out of the oven. If you leave them in their hot pan, the bottoms may become soggy.\nFrequently Asked Questions\nHow do you make muffins rise higher?\nWe’re using a varying temperature technique here, which plays a big role in helping the muffins rise. But another key step is resting your batter. The longer it rests, the thicker it will be, and thicker batter means taller muffins! I recommend letting your batter rest for at least 15 minutes, but if you can let it sit for about an hour or so, you’ll be rewarded with beautifully tall muffin tops!\nCan I use this recipe with a 12-count muffin tin??\nYes! They won’t need to bake as long though, so just keep a close eye on them.\nWhat’s the best way to store muffins?\nYour chocolate chip muffins will stay fresh when stored in an airtight container at room temperature. You can also freeze them!\nIf you try these, I’d love it if you commented to let me know how they stack up against the 64 million (and counting) other chocolate chip muffin recipes out there!\nLet’s bake together! I’ll be walking you through all the steps in my written recipe and video below! If you try this recipe, be sure to tag me on Instagram , and you can also find me on YouTube and Facebook\n4.91 from 488 votes\nBakery-Style Chocolate Chip Muffins\nThese are truly bakery-style chocolate chip muffins! Huge, soft, and fluffy with mile-high sugared muffin tops, and so easy to prepare! Be sure to check out the how-to video!\nPrep: 15 minutes mins\nCook: 23 minutes mins\nTotal: 38 minutes mins\nServings: 6 Jumbo muffins\nSave Recipe Saved Recipe Pin Recipe Comment Print Recipe\nCook Mode Prevent your screen from going dark\nEquipment\nMixing bowls\n6-count Jumbo Muffin Tin (see note for making 12 muffins)\nIngredients\n▢ 4 Tablespoons ( 57 g ) unsalted butter , melted and cooled at least 5 minutes\n▢ ¼ cup ( 60 ml ) avocado oil or vegetable oil or canola oil , may substitute vegetable oil\n▢ 1 cup ( 200 g ) granulated sugar\n▢ 1 large egg + 1 egg white , room temperature preferred\n▢ 1 ½ teaspoons vanilla extract\n▢ ½ cup buttermilk , room temperature preferred\n▢ 1 ¾ cup ( 220 g ) all-purpose flour\n▢ 2 teaspoons baking powder\n▢ 2 teaspoons corn starch\n▢ ½ teaspoon table salt\n▢ 1 cup ( 175 g ) chocolate chips , I used a mix of mini and regular sized, but you can use either or a combination\n▢ ⅓ cup ( 67 g ) additional granulated sugar, coarse sugar preferred , for topping\nInstructions\nCombine butter, oil, and sugar in a large bowl and whisk together.\n4 Tablespoons ( 57 g ) unsalted butter, ¼ cup ( 60 ml ) avocado oil or vegetable oil or canola oil, 1 cup ( 200 g ) granulated sugar\nAdd egg, egg white, and vanilla extract. Whisk together thoroughly, until all ingredients are well-combined, then stir in buttermilk until combined.\n1 large egg + 1 egg white, 1 ½ teaspoons vanilla extract, ½ cup buttermilk\nIn a separate bowl, whisk together flour, baking powder, corn starch, and salt.\n1 ¾ cup ( 220 g ) all-purpose flour, 2 teaspoons baking powder, 2 teaspoons corn starch, ½ teaspoon table salt\nFold dry ingredients into wet gently, taking care not to overmix. Once about half of the dry ingredients have been incorporated into the batter, add in chocolate chips and continue to fold in to batter until all ingredients are just combined.\n1 cup ( 175 g ) chocolate chips\nCover bowl with a dry towel and allow batter to sit while your oven preheats (see note).\nPreheat oven to 425F (215C) and line a 6-count jumbo muffin tin with paper liners.\nOnce your oven has preheated (maybe give it a few extra minutes or check your oven thermometer, my oven often says it's reached temperature when it really hasn't yet!), portion batter into prepared muffin tin, filling each tin all the way to the top with batter (without overflowing).\nSprinkle tops generously with additional sugar and place muffin tin in preheated oven.\n⅓ cup ( 67 g ) additional granulated sugar, coarse sugar preferred\nBake on 425F (218C) for 8 minutes and then, without opening the oven door , reduce the oven temperature to 350F (175C) and bake another 15 minutes, or until tops are just beginning to turn golden brown\nNote: if you are using a standard 12-count muffin tin rather than jumbo-sized, they will not need to bake as long, check your muffins after 7-8 minutes on 350F (177C)).\nAllow muffins to cool in the muffin tin for 5-10 minutes then carefully remove from muffin tin and enjoy!\nNotes\nAllowing the muffin batter to sit\nThis step is optional, but it helps the batter thicken and ultimately results in taller muffin tops. Allowing the batter to sit for up to 60 minutes also works and will yield even taller tops.\nStoring\nStore leftover muffins in an airtight container at room temperature for up to 2 days. Baked muffins may also be cooled and then frozen in an airtight container for several months.\nNutrition\nServing: 1 muffin | Calories: 637 kcal | Carbohydrates: 95 g | Protein: 7 g | Fat: 26 g | Saturated Fat: 11 g | Cholesterol: 62 mg | Sodium: 252 mg | Potassium: 214 mg | Fiber: 2 g | Sugar: 64 g | Vitamin A: 384 IU | Vitamin C: 1 mg | Calcium: 129 mg | Iron: 2 mg\nNutrition information is automatically calculated, so should only be used as an approximation.\nLike this? Leave a comment below!\nLove my recipes?\nAdd Sugar Spun Run to your Google Favorites to find more of my recipes when you search!\nAdd to favorites\nRelated Recipes\nBasic Muffin Recipe (One Batter, Endless Flavors)\nThe Best Banana Muffin Recipe\nBlueberry Cream Cheese Muffins\nThe BEST Pumpkin Muffins\nThe Cookbook is HERE!\nMy very first hardcover cookbook is now available! Order now to secure your copy!\nGet your copy!\nDouble Chocolate Muffins\nSourdough Blueberry Muffins\nThe Best Blueberry Muffin Recipe\nApple Muffins\n4.91 from 488 votes ( 133 ratings without comment )\nLeave a comment Cancel reply\n1,141 Comments\nmilk chocolate or semi sweet?\nReply\nHi Colleen! Your preference, I personally like semisweet 🙂\nReply\nJust made these. They are lovely. I made 9 using the 12 muffin container. 8 minutes at 425 then 9 minutes at 350.\nI live in Canada 🇨🇦 and used powdered buttermilk mixed with water. 2 tablespoons with 1/2 cup of hot water. I did use 1/2 cup of whole wheat flour with 1 1/4 cups all purpose, just to use up my whole wheat flour.\nThis will be a regular tea time muffin in our house.\nReply\nThese didn’t have a lot of flavor, and even after experimenting with a couple batches with different bake lengths (and checking before the recommended time), they generally felt overcooked. They looked beautiful though!\nReply\nI’m so sorry to hear this happened, Renee! The most likely cause of lack of flavor is over-baking the muffins. If your oven is running hot they may be baking much more quickly than anticipated. 🙁\nReply\nawesome so FLUFFY!!!!\nI doubled the recipe and made them in medium size I got about 24 muffins I had to make 4 batches because of the dome and it was a little annoying but the recipe itself was extremely easy.\nReply\nOMG! These are DELICIOUS!!😋\nI followed the recipe as it’s written and made 12 regular-sized muffins. Once I lowered the temp to 350 degrees, I let them bake for 8 mins before removing them from the oven.\nDefinitely saving this recipe and making these again!\nReply\nHow do I adjust the recipe for mini muffins?\nReply\nHi Karen! I would follow the baking instructions listed for mini muffins in my cinnamon muffin recipe . 🙂\nReply\nI use your muffins recipes exclusively and they have always been amazing. One question I had – can you prepare the batter the night before and refrigerate and bake in the morning?\nReply\nThank you so much for trusting my recipes, Heather! I’m pretty sure I have tried this before. It did work, but I prefer to only rest the batter for an hour. The muffins turn out a little more dense when they sit that long. 🙂\nReply",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://sugarspunrun.com/bakery-style-chocolate-chip-muffins/"
+}

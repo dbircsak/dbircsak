@@ -1,0 +1,194 @@
+{
+  "recipe_id": "7657fa963fcef0d7",
+  "source_url": "https://juliasalbum.com/lamb-chops-with-mustard-thyme-sauce/",
+  "boards": [
+    "Food"
+  ],
+  "pins": [
+    {
+      "board": "Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909839517240/",
+      "pin_title": "This may contain: three pieces of meat covered in sauce and garnished with herbs"
+    }
+  ],
+  "collected_at": "2026-12-19T05:54:40.768799+00:00",
+  "page_title": "Lamb Chops with Mustard-Thyme Sauce - Julia's Albummenu iconFacebookInstagramPinterestsubscribesearch iconFacebookInstagramPinterest",
+  "publisher": "Julia's Album",
+  "canonical_hint": "https://juliasalbum.com/lamb-chops-with-mustard-thyme-sauce/",
+  "recipe_data": [
+    {
+      "name": "Pan-Seared Lamb Chops with Mustard-Thyme Sauce",
+      "description": "Make the best and the easiest sauce for lamb chops!&nbsp; This creamy mustard-thyme sauce is made with garlic, red or white wine, Dijon mustard, fresh herbs, sea salt, and cracked black pepper.&nbsp; This savory Mediterranean dish will become a family favorite dinner!",
+      "author": {
+        "@id": "https://juliasalbum.com/#/schema/person/fc71aa90e6cd8f959a39df193fcd9b3c"
+      },
+      "recipeIngredient": [
+        "2 tablespoons olive oil",
+        "2 tablespoons lemon juice",
+        "2 tablespoons snipped fresh thyme (no stems)",
+        "1/4 teaspoon black pepper (cracked)",
+        "1/4 teaspoon sea salt",
+        "3 cloves minced garlic (or 1 teaspoon garlic powder)",
+        "1 tablespoon olive oil",
+        "4 lamb chops",
+        "1 cup white wine (or red wine)",
+        "1/4 cup Dijon mustard",
+        "1 teaspoon fresh thyme",
+        "1 clove garlic (minced)",
+        "2 tablespoons heavy cream"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToSection",
+          "name": "How to marinate lamb chops:",
+          "itemListElement": [
+            {
+              "@type": "HowToStep",
+              "text": "Combine olive oil, lemon juice, thyme, blacked cracked pepper, sea salt, minced garlic in a medium bowl. Mix.",
+              "name": "Combine olive oil, lemon juice, thyme, blacked cracked pepper, sea salt, minced garlic in a medium bowl. Mix.",
+              "url": "https://juliasalbum.com/lamb-chops-with-mustard-thyme-sauce/#wprm-recipe-17019-step-0-0"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Arrange lamb chops on a large plate.&nbsp; Pour the marinade over the lamb chops.&nbsp; Make sure the lamb chops are covered with the marinade from all sides.",
+              "name": "Arrange lamb chops on a large plate.&nbsp; Pour the marinade over the lamb chops.&nbsp; Make sure the lamb chops are covered with the marinade from all sides.",
+              "url": "https://juliasalbum.com/lamb-chops-with-mustard-thyme-sauce/#wprm-recipe-17019-step-0-1"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Let the lamb chops sit at room temperature in this marinade for 30 minutes.",
+              "name": "Let the lamb chops sit at room temperature in this marinade for 30 minutes.",
+              "url": "https://juliasalbum.com/lamb-chops-with-mustard-thyme-sauce/#wprm-recipe-17019-step-0-2"
+            }
+          ]
+        },
+        {
+          "@type": "HowToSection",
+          "name": "How to sear lamb chops:",
+          "itemListElement": [
+            {
+              "@type": "HowToStep",
+              "text": "Heat 1 tablespoon of olive oil on medium heat in a large skillet until hot.  Add lamb chops.",
+              "name": "Heat 1 tablespoon of olive oil on medium heat in a large skillet until hot.  Add lamb chops.",
+              "url": "https://juliasalbum.com/lamb-chops-with-mustard-thyme-sauce/#wprm-recipe-17019-step-1-0"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Cook on medium heat about 4 minutes on one side.  Then 4 minutes on medium heat on another side.",
+              "name": "Cook on medium heat about 4 minutes on one side.  Then 4 minutes on medium heat on another side.",
+              "url": "https://juliasalbum.com/lamb-chops-with-mustard-thyme-sauce/#wprm-recipe-17019-step-1-1"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Remove the lamb chops from the skillet.",
+              "name": "Remove the lamb chops from the skillet.",
+              "url": "https://juliasalbum.com/lamb-chops-with-mustard-thyme-sauce/#wprm-recipe-17019-step-1-2"
+            }
+          ]
+        },
+        {
+          "@type": "HowToSection",
+          "name": "How to make the sauce for lamb:",
+          "itemListElement": [
+            {
+              "@type": "HowToStep",
+              "text": "Add wine to the same skillet and bring to boil.",
+              "name": "Add wine to the same skillet and bring to boil.",
+              "url": "https://juliasalbum.com/lamb-chops-with-mustard-thyme-sauce/#wprm-recipe-17019-step-2-0"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Add mustard, fresh thyme, and minced garlic.",
+              "name": "Add mustard, fresh thyme, and minced garlic.",
+              "url": "https://juliasalbum.com/lamb-chops-with-mustard-thyme-sauce/#wprm-recipe-17019-step-2-1"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Bring to boil and reduce the sauce, until it thickens.&nbsp; It should take a couple of minutes.",
+              "name": "Bring to boil and reduce the sauce, until it thickens.&nbsp; It should take a couple of minutes.",
+              "url": "https://juliasalbum.com/lamb-chops-with-mustard-thyme-sauce/#wprm-recipe-17019-step-2-2"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Add 2 tablespoons of heavy cream. It&#39;s optional but it might be good for mellowing the strong flavors! Taste the sauce and add another tablespoon or two of cream, if desired.",
+              "name": "Add 2 tablespoons of heavy cream. It&#39;s optional but it might be good for mellowing the strong flavors! Taste the sauce and add another tablespoon or two of cream, if desired.",
+              "url": "https://juliasalbum.com/lamb-chops-with-mustard-thyme-sauce/#wprm-recipe-17019-step-2-3"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Add back the pan-seared lamb chops.",
+              "name": "Add back the pan-seared lamb chops.",
+              "url": "https://juliasalbum.com/lamb-chops-with-mustard-thyme-sauce/#wprm-recipe-17019-step-2-4"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Simmer on low-medium heat to heat them through.",
+              "name": "Simmer on low-medium heat to heat them through.",
+              "url": "https://juliasalbum.com/lamb-chops-with-mustard-thyme-sauce/#wprm-recipe-17019-step-2-5"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Season the sauce with salt and cracked black pepper, if needed.",
+              "name": "Season the sauce with salt and cracked black pepper, if needed.",
+              "url": "https://juliasalbum.com/lamb-chops-with-mustard-thyme-sauce/#wprm-recipe-17019-step-2-6"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Note: Make sure the lamb chops are cooked to medium. If not, cook them in the sauce, covered with the lid, for a couple of minutes.&nbsp; Then, remove from heat, and allow the lamb chops rest, covered until they are cooked through.&nbsp;",
+              "name": "Note: Make sure the lamb chops are cooked to medium. If not, cook them in the sauce, covered with the lid, for a couple of minutes.&nbsp; Then, remove from heat, and allow the lamb chops rest, covered until they are cooked through.&nbsp;",
+              "url": "https://juliasalbum.com/lamb-chops-with-mustard-thyme-sauce/#wprm-recipe-17019-step-2-7"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "To serve, spoon the sauce over lamb chops and sprinkle more fresh thyme on top.",
+              "name": "To serve, spoon the sauce over lamb chops and sprinkle more fresh thyme on top.",
+              "url": "https://juliasalbum.com/lamb-chops-with-mustard-thyme-sauce/#wprm-recipe-17019-step-2-8"
+            }
+          ]
+        }
+      ],
+      "prepTime": "PT10M",
+      "cookTime": "PT20M",
+      "totalTime": "PT30M",
+      "recipeYield": [
+        "4",
+        "4 people"
+      ],
+      "recipeCategory": [
+        "Main Course"
+      ],
+      "recipeCuisine": [
+        "Mediterranean"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "calories": "449 kcal",
+        "carbohydrateContent": "4 g",
+        "proteinContent": "43 g",
+        "fatContent": "23 g",
+        "saturatedFatContent": "6 g",
+        "cholesterolContent": "128 mg",
+        "sodiumContent": "484 mg",
+        "fiberContent": "1 g",
+        "servingSize": "1 serving"
+      },
+      "image": [
+        "https://juliasalbum.com/wp-content/uploads/2019/01/lamb-chops-with-mustard-thyme-sauce-10.jpg",
+        "https://juliasalbum.com/wp-content/uploads/2019/01/lamb-chops-with-mustard-thyme-sauce-10-500x453.jpg",
+        "https://juliasalbum.com/wp-content/uploads/2019/01/lamb-chops-with-mustard-thyme-sauce-10-500x375.jpg",
+        "https://juliasalbum.com/wp-content/uploads/2019/01/lamb-chops-with-mustard-thyme-sauce-10-480x270.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://juliasalbum.com/wp-content/uploads/2019/01/lamb-chops-with-mustard-thyme-sauce-10.jpg",
+    "https://juliasalbum.com/wp-content/uploads/2019/01/lamb-chops-with-mustard-thyme-sauce-10-500x453.jpg",
+    "https://juliasalbum.com/wp-content/uploads/2019/01/lamb-chops-with-mustard-thyme-sauce-10-500x375.jpg",
+    "https://juliasalbum.com/wp-content/uploads/2019/01/lamb-chops-with-mustard-thyme-sauce-10-480x270.jpg",
+    "https://juliasalbum.com/wp-content/uploads/2019/01/lamb-chops-with-mustard-thyme-sauce-9.jpg"
+  ],
+  "page_text": "193.0K shares\nPinterest 191.8K\nFacebook 1.2K\nJump to Recipe Print Save Saved!\nThese easy and quick Lamb Chops with Mustard-Thyme Sauce make an amazing family favorite dinner! Creamy mustard sauce is made with garlic, Dijon mustard, red wine (or white wine), and fresh thyme. Lamb chops are tender and juicy .\nThese Mediterranean pan-fried lamb chops can be cooked in a stainless steel skillet or in a cast iron pan . The pan-searing process is very similar to how I cooked garlic lamb loin chops . Your family will love the creamy mustard sauce texture and the savory flavor of lamb chops ! They will go great with green beans and bacon or with oven-roasted asparagus with bacon .\nThe best part about the sauce? It takes just 4 ingredients. Garlic, fresh thyme, wine, and Dijon mustard. This combination produces the best sauce for lamb chops. I used white wine, but you can definitely use red wine for the sauce.\nThe best part about the lamb chops? It takes only 10 minutes to pan sear them. And, thanks to the creamy garlic sauce, the lamb chops are moist and tender !\nThe whole recipe takes only 30 minutes to make! Perfect choice for a weeknight dinner1\nHow long does it take to cook lamb chops?\nHeat 1 tablespoon of olive oil in stainless steel or cast iron skillet until hot.\nPan sear 4 lamb chops for about 4 minutes on each side.\nCover with the lid. Remove from heat.\nAllow the pan-seared lamb chops rest, covered, for about 5 more minutes.\nWhat herbs go with lamb chops?\nThe best herbs for lamb are fresh herbs:\nThyme\nRosemary\nParsley\nSage\nOregano\nSeasoning for lamb chops\nLamb has such a distinctive strong flavor, it doesn't need much seasoning. Salt and pepper and some garlic usually will do. If you want more flavor, try these seasonings:\nCumin\nCoriander\nRosemary\nThyme\nGarlic\nRed Pepper Flakes\nOregano\nPaprika\nCurry Powder\nMint\nLamb Chop Marinade\nIn a medium bowl, combine 2 tablespoons of olive oil, 2 tablespoons lemon juice, 0.4 oz fresh thyme, ¼ teaspoon of cracked black pepper, ¼ teaspoon sea salt, 4 garlic cloves, minced. Mix.\nArrange 4 lamb chops on a large plate. Pour the marinade over the lamb chops. Make sure that each side of lamb chops is coated with the marinade.\nAllow the lamb chops rest for 30 minutes in the marinade before cooking.\nHow to cook lamb chops\nPat dry lamb chops with paper towels to get rid of extra moisture. Coat the lamb chops with the marinade (as described in the previous section) and let it rest for 30 minutes.\nHeat 1 tablespoon of olive oil on medium heat in a large skillet until hot.\nAdd lamb chops.\nCook on medium heat about 4 minutes per side.\nRemove the lamb chops from the skillet.\nHow to make a sauce for lamb chops\nAdd wine, Dijon mustard, fresh thyme, and minced garlic to the skillet and bring to boil.\nContinue boiling to reduce the sauce, until it thickens.\nAdd back cooked lamb chops.\nSimmer on low-medium heat to heat them through.\nSpoon the creamy mustard sauce over the lamb chops and serve.\nWhat to serve with lamb chops\nRoasted potatoes\nSauteed spinach\nOven-roasted broccoli with cheese\nRoasted butternut squash and Brussels Sprouts\nScalloped potatoes\nSalads to serve with lamb\nTomato cucumber avocado salad\nCilantro lime potato salad\nPesto Mozzarella salad with avocado\nGreek Tortellini Salad\nGreek Pasta Salad\n4.74 from 234 votes\nPan-Seared Lamb Chops with Mustard-Thyme Sauce\nMake the best and the easiest sauce for lamb chops! This creamy mustard-thyme sauce is made with garlic, red or white wine, Dijon mustard, fresh herbs, sea salt, and cracked black pepper. This savory Mediterranean dish will become a family favorite dinner!\nPrint Recipe Pin Recipe Save Recipe Saved!\nPrep Time 10 minutes mins\nCook Time 20 minutes mins\nTotal Time 30 minutes mins\nCourse Main Course\nCuisine Mediterranean\nServings 4 people\nCalories per serving 449 kcal\nAuthor: Julia\nIngredients\nMarinade\n2 tablespoons olive oil\n2 tablespoons lemon juice\n2 tablespoons snipped fresh thyme no stems\n¼ teaspoon black pepper cracked\n¼ teaspoon sea salt\n3 cloves minced garlic or 1 teaspoon garlic powder\nLamb Chops\n1 tablespoon olive oil\n4 lamb chops\nSauce\n1 cup white wine or red wine\n¼ cup Dijon mustard\n1 teaspoon fresh thyme\n1 clove garlic minced\n2 tablespoons heavy cream\nCook Mode Prevent your screen from going dark\nInstructions\nHow to marinate lamb chops:\nCombine olive oil, lemon juice, thyme, blacked cracked pepper, sea salt, minced garlic in a medium bowl. Mix.\nArrange lamb chops on a large plate. Pour the marinade over the lamb chops. Make sure the lamb chops are covered with the marinade from all sides.\nLet the lamb chops sit at room temperature in this marinade for 30 minutes.\nHow to sear lamb chops:\nHeat 1 tablespoon of olive oil on medium heat in a large skillet until hot. Add lamb chops.\nCook on medium heat about 4 minutes on one side. Then 4 minutes on medium heat on another side.\nRemove the lamb chops from the skillet.\nHow to make the sauce for lamb:\nAdd wine to the same skillet and bring to boil.\nAdd mustard, fresh thyme, and minced garlic.\nBring to boil and reduce the sauce, until it thickens. It should take a couple of minutes.\nAdd 2 tablespoons of heavy cream. It's optional but it might be good for mellowing the strong flavors! Taste the sauce and add another tablespoon or two of cream, if desired.\nAdd back the pan-seared lamb chops.\nSimmer on low-medium heat to heat them through.\nSeason the sauce with salt and cracked black pepper, if needed.\nNote: Make sure the lamb chops are cooked to medium. If not, cook them in the sauce, covered with the lid, for a couple of minutes. Then, remove from heat, and allow the lamb chops rest, covered until they are cooked through.\nTo serve, spoon the sauce over lamb chops and sprinkle more fresh thyme on top.\nNutrition\nNutrition Information\nPan-Seared Lamb Chops with Mustard-Thyme Sauce\nAmount per Serving\nCalories\n449\n% Daily Value*\nFat\n23\ng\n35\n%\nSaturated Fat\n6\ng\n38\n%\nCholesterol\n128\nmg\n43\n%\nSodium\n484\nmg\n21\n%\nPotassium\n633\nmg\n18\n%\nCarbohydrates\n4\ng\n1\n%\nFiber\n1\ng\n4\n%\nProtein\n43\ng\n86\n%\nVitamin A\n150\nIU\n3\n%\nVitamin C\n8.7\nmg\n11\n%\nCalcium\n53\nmg\n5\n%\nIron\n4.7\nmg\n26\n%\n* Percent Daily Values are based on a 2000 calorie diet.\nNutrition Disclaimer:\nThe nutritional information on this website is only an estimate and is provided for convenience and as a courtesy only. The accuracy of the nutritional information for any recipe on this site is not guaranteed. It should not be used as a substitute for a professional nutritionist's advice.\nKeyword how to cook lamb chops, pan-seared lamb chops, sauce for lamb chops\n« Cajun Chicken with Bell Peppers\nHealthy Chickpea Salad with Avocado, Tomato, Cucumber »\n193.0K shares\nPinterest 191.8K\nFacebook 1.2K\nReader Interactions\nComments\nSubmit your question or provide a review of the recipe + star rating RIGHT HERE. Cancel reply\nI liked the recipe and made it as is, but it seemed like the mustard overpowered the other flavors. Next time I will reduce the mustard.\nReply\nThank you, Catherine, for the honest feedback! Dijon brands vary a lot in sharpness, so that can make a real difference. Cutting it back works well, and a splash more cream or a small drizzle of honey will mellow the mustard, too.\nReply\nI made this last night and it was VERY good. I had 2-inch chops (!!!), so I had to adjust my time, but cooking them in the sauce until they were the right temp like you suggested worked great and didn't dry them out at all. I had some guessing to do with the two mentions of thyme. In one place there is no indication at all of what amount to use and the other was the odd notation of .04 oz. - which was doubly hard to figure out because there was no indication of whether the leaves were on or off the stems. I did some research in other recipes and some educated guessing and it turned out well, but maybe think about editing that portion of an otherwise excellent recipe. Thank you for sharing this.\nReply\nSo glad they turned out great, Kim, especially with those 2-inch chops — sounds like you nailed the timing! 🙂 I took your advice and updated the recipe to provide the amounts of fresh thyme in tablespoons and teaspoons vs weight (which can be confusing).\nReply\nThank you so much for your quick response! I'm saving this recipe (with credit to you, of course) on my online recipe app and I'm glad to be able to put in your preferred amounts! Kim\nReply\nSounds good, Kim! I hope you find many other recipes you'd lke to try on my website! 🙂\nReply\nI made this with some modifications. Since we are not wine drinkers I used unsalted beef stock, dry Thyme, Hot horseradish mustard and garlic gloves that we had soaking in honey. Basically used what we had on hand in the house. Came out very well and tasty.\nReply\nOh wow, that sounds AMAZING! 🙂 I absolutely LOVE your version: horseradish mustard and honey-soaked garlic?! I seriously need to try your version myself. 🙂\nReply\nGreat flavor!\nA couple comments\n1. had 12 chops, so tripled everything as recommended elsewhere\n2. I recommend white wine. The cab I tried tasted too tanniny, the the dark color turned out too brownish, which isn't nearly as appetizing on lamb as a more mustard-color sauce would have been\n3. I served it with baked potatoes--which LOVED the dark sauce.\n4. In the ingredient, it would be instructive to say the thyme doesn't need to be stripped from the sprigs--whole sprigs. Also, it wouldn't hurt to say how many sprigs 0.4ozs might be\nI'm definitely making this again.\nReply\nThank you, Tom, for your detailed review, all the helpful tips, and great feedback!\nReply\nThis was my 1st recipe experimenting with lamb. And oh goodness, the flavors were amazing! I too, didn't change a thing and followed the recipe. I found myself licking the sauce off the plate lol! I marinated 3 of 4 over night and cooked one after marinating for only 30 mins. Definitely, recommend the former. But either one is still packed with flavor. The red wine based reduction is absolutely a star player! I can't say enough. I'll be cooking this for guests soon.\nReply\nSuper tasty, I've made it twice now! The second time, my guest didn't consume alcohol, so instead of the wine in the sauce I used the marinade liquid and it was still very yummy\nReply\nSo glad this recipe was a hit, Eliza! 🙂\nReply\nThis was wonderful! Didn't change a thing. Served it with roasted potatoes, asparagus and a mixed salad! Yum!\nReply\nSo glad this recipe turned out well for you, Kate! 🙂\nReply\nIf making 12 lamp loin chops, how much wine should I use?\nReply\nHi Alex, since I used 4 lamb chops, I would just mulitply all ingredients by 3 so that there is enough sauce for everyone.\nReply\nCan you use coconut milk in place of heavy cream?\nReply\nYes, that should work just fine!\nReply\nI can’t believe how incredible this sounds! I’m having guests for lamb chops next Monday and, instead of grilling, I’m going to do them this way! And your weekly recipes make me wish I was still cooking for a family!\nReply\nThis recipe should work great for entertaining, Judy! 🙂 🙂\nReply\nI made this for my guests and it was a hit! I did add more cream to the sauce than the recipe recommended as well as about a tablespoon of sugar to offset the strong flavor of the mustard. That solved the problem and it was delicious!\nReply\nSuch a helpful feedback, Judy, thank you! 🙂\nReply\nJulia I think there is too much wine in this resipeee it’s got a fery strong taste to it ??\nHi George, if it tastes like too much wine, I would just cook the sauce (without cream) longer, until the wine reduces considerably, and then add cream.\nThis was my first time making lamb. I got a good price, so I was browsing for recipes & yours looked amazing!\nIt was so good. Served with some mushroom wild rice and green beans.\nReply\nKristie, I am so happy my recipe did not disappoint! And, I love your choice of side dishes. 🙂\nReply\nCan the chops be in the marinade over night?\nReply\nKathy, I wouldn't do that.\nReply\nCan I use dried thyme if I dont have fresh?\nReply\nYes, you can. Use about 1 teaspoon of dried thyme.\nReply\nTonight I made just for me 2 lamb chops with your mustard sauce. I used 2 tbsp of cream and added caramelized onions and oyster mushrooms. Lamb only med-rare. The sauce is fabulous. I'll add it to my repertoire for guests.\nReply\nDee, I am so happy you loved the sauce! I love the addition of caramelized onions + mushrooms! 🙂\nReply\n« Older Comments",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://juliasalbum.com/lamb-chops-with-mustard-thyme-sauce/"
+}

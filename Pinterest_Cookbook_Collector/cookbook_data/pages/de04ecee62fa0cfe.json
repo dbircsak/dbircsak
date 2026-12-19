@@ -1,0 +1,135 @@
+{
+  "recipe_id": "de04ecee62fa0cfe",
+  "source_url": "https://platedcravings.com/moist-lemon-cake-recipe/",
+  "boards": [
+    "Desserts"
+  ],
+  "pins": [
+    {
+      "board": "Desserts",
+      "pin_url": "https://www.pinterest.com/pin/183169909834750759/",
+      "pin_title": "This may contain: lemon loaf cake with white frosting and sliced lemons in the background text reads starbucks lemon loaf so moist and tangy"
+    }
+  ],
+  "collected_at": "2026-12-19T05:56:50.874731+00:00",
+  "page_title": "Moist Lemon Cake Recipe {Homemade Starbucks Lemon Loaf}",
+  "publisher": "Plated Cravings",
+  "canonical_hint": "https://platedcravings.com/moist-lemon-cake-recipe/",
+  "recipe_data": [
+    {
+      "name": "Moist Lemon Cake Recipe",
+      "description": "This moist Lemon Cake Recipe is fluffy, tangy and so easy to make from scratch! Every bite of this supremely moist pound cake is bursting with lemon flavor. If you like the Starbucks Lemon Loaf then you'll love this homemade lemon pound cake!",
+      "author": {
+        "@id": "https://platedcravings.com/#/schema/person/0a5662b157b1e5cfce44311cdc321f58"
+      },
+      "recipeIngredient": [
+        "1 ½ cups all-purpose flour",
+        "1 ½ tsp baking powder",
+        "1 Tbsp lemon zest",
+        "½ tsp salt",
+        "½ cup unsalted butter (room temperature )",
+        "1 cup granulated sugar",
+        "2 large eggs (room temperature)",
+        "1 tsp vanilla extract",
+        "2 Tbsp lemon juice (about 1/2 lemon)",
+        "½ cup buttermilk (see below for substitution)",
+        "¼ cup lemon juice (about 1 lemon)",
+        "3 Tbsp powdered sugar",
+        "1 cup powdered sugar (sifted )",
+        "1 ½ Tbsp lemon juice",
+        "1 Tbsp milk"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Preheat oven to 350°F (177°C). Grease a 9x5-inch (or 8x4-inch) loaf pan (see note).",
+          "name": "Preheat oven to 350°F (177°C). Grease a 9x5-inch (or 8x4-inch) loaf pan (see note).",
+          "url": "https://platedcravings.com/moist-lemon-cake-recipe/#wprm-recipe-5618-step-0-0"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "In a medium bowl combine the flour, baking powder, lemon zest, and salt. Set aside.",
+          "name": "In a medium bowl combine the flour, baking powder, lemon zest, and salt. Set aside.",
+          "url": "https://platedcravings.com/moist-lemon-cake-recipe/#wprm-recipe-5618-step-0-1"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "In the bowl of a stand mixer fitted with the paddle attachment (or using an electric mixer), cream the butter and sugar together at medium-high speed until pale and fluffy, about 4-6 minutes. Scrape the sides of the bowl as needed.",
+          "name": "In the bowl of a stand mixer fitted with the paddle attachment (or using an electric mixer), cream the butter and sugar together at medium-high speed until pale and fluffy, about 4-6 minutes. Scrape the sides of the bowl as needed.",
+          "url": "https://platedcravings.com/moist-lemon-cake-recipe/#wprm-recipe-5618-step-0-2"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "With the mixer running on low-speed, add the eggs one at a time, then beat in the vanilla extract and lemon juice. Beat on medium-high speed until combined.",
+          "name": "With the mixer running on low-speed, add the eggs one at a time, then beat in the vanilla extract and lemon juice. Beat on medium-high speed until combined.",
+          "url": "https://platedcravings.com/moist-lemon-cake-recipe/#wprm-recipe-5618-step-0-3"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "With the mixer on low, add about one-third of the flour mixture and mix until almost combined, then add half the buttermilk and mix until just combined. Repeat with another third of flour mixture and then the last half of the buttermilk, ending with the last third of the flour. Beat until just incorporated.",
+          "name": "With the mixer on low, add about one-third of the flour mixture and mix until almost combined, then add half the buttermilk and mix until just combined. Repeat with another third of flour mixture and then the last half of the buttermilk, ending with the last third of the flour. Beat until just incorporated.",
+          "url": "https://platedcravings.com/moist-lemon-cake-recipe/#wprm-recipe-5618-step-0-4"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Scrape the batter into the prepared loaf pan and bake for 45-55 minutes until the cake is golden brown and a toothpick comes out mostly clean with only a couple moist crumbs. Baking times vary, so keep an eye on yours.",
+          "name": "Scrape the batter into the prepared loaf pan and bake for 45-55 minutes until the cake is golden brown and a toothpick comes out mostly clean with only a couple moist crumbs. Baking times vary, so keep an eye on yours.",
+          "url": "https://platedcravings.com/moist-lemon-cake-recipe/#wprm-recipe-5618-step-0-5"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Let the cake cool for about 15 minutes in the pan. Stir together the lemon juice and confectioners’ sugar for the lemon syrup. Carefully invert the loaf pan, and transfer the cake to a cooling rack, then brush the syrup on the cake while it’s still warm. Allow cake to cool completely.",
+          "name": "Let the cake cool for about 15 minutes in the pan. Stir together the lemon juice and confectioners’ sugar for the lemon syrup. Carefully invert the loaf pan, and transfer the cake to a cooling rack, then brush the syrup on the cake while it’s still warm. Allow cake to cool completely.",
+          "url": "https://platedcravings.com/moist-lemon-cake-recipe/#wprm-recipe-5618-step-0-6"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "When the cake is cooled, combine all the icing ingredients, start with 1 tbsp lemon juice and milk and add the remaining lemon juice as needed. The icing should be thick and not runny. Pour icing over cake and let dry before serving.",
+          "name": "When the cake is cooled, combine all the icing ingredients, start with 1 tbsp lemon juice and milk and add the remaining lemon juice as needed. The icing should be thick and not runny. Pour icing over cake and let dry before serving.",
+          "url": "https://platedcravings.com/moist-lemon-cake-recipe/#wprm-recipe-5618-step-0-7"
+        }
+      ],
+      "prepTime": "PT15M",
+      "cookTime": "PT45M",
+      "totalTime": "PT60M",
+      "recipeYield": [
+        "10"
+      ],
+      "recipeCategory": [
+        "Baking"
+      ],
+      "recipeCuisine": [
+        "American"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "calories": "306 kcal",
+        "carbohydrateContent": "49 g",
+        "proteinContent": "3 g",
+        "fatContent": "10 g",
+        "saturatedFatContent": "6 g",
+        "cholesterolContent": "58 mg",
+        "sodiumContent": "144 mg",
+        "sugarContent": "34 g",
+        "servingSize": "1 serving"
+      },
+      "image": [
+        "https://platedcravings.com/wp-content/uploads/2017/08/Moist-Lemon-Cake-Recipe-Plated-Cravings-2.jpg",
+        "https://platedcravings.com/wp-content/uploads/2017/08/Moist-Lemon-Cake-Recipe-Plated-Cravings-2-500x500.jpg",
+        "https://platedcravings.com/wp-content/uploads/2017/08/Moist-Lemon-Cake-Recipe-Plated-Cravings-2-500x375.jpg",
+        "https://platedcravings.com/wp-content/uploads/2017/08/Moist-Lemon-Cake-Recipe-Plated-Cravings-2-480x270.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://platedcravings.com/wp-content/uploads/2017/08/Moist-Lemon-Cake-Recipe-Plated-Cravings-2.jpg",
+    "https://platedcravings.com/wp-content/uploads/2017/08/Moist-Lemon-Cake-Recipe-Plated-Cravings-2-500x500.jpg",
+    "https://platedcravings.com/wp-content/uploads/2017/08/Moist-Lemon-Cake-Recipe-Plated-Cravings-2-500x375.jpg",
+    "https://platedcravings.com/wp-content/uploads/2017/08/Moist-Lemon-Cake-Recipe-Plated-Cravings-2-480x270.jpg",
+    "https://platedcravings.com/wp-content/uploads/2017/08/Moist-Lemon-Cake-Recipe-Plated-Cravings-3.jpg"
+  ],
+  "page_text": "Jump to Recipe Rate Recipe\nThis post may contain affiliate links.Please read our disclosure policy .\nThis moist Lemon Cake Recipe is fluffy, tangy and so easy to make from scratch! Every bite of this supremely moist pound cake is bursting with fresh lemon flavor and the easy lemon glaze on top will have you hooked after just one bite.\nThis homemade lemon pound cake tastes even better than the Starbucks Lemon Loaf!\nIf you like the Starbucks Lemon Loaf then you’ll love this delicious, moist lemon cake recipe that’s made completely from scratch in less than 10 minutes. It’s one of my favorite afternoon or breakfast treats and it always gets rave reviews, everyone loves it! It’s gone in minutes whenever I make it.\nThis batter is made with freshly grated lemon zest and fresh lemon juice. When it the cake comes out of the oven it is infused with a homemade lemon syrup to give it an extra lemon kick, and then after cooling down the pound cake is topped with the most delicious lemon glaze.\nThis easy lemon cake is not dry and not fudgy, it’s perfectly moist while still being fluffy and it keeps fresh for a few days! A perfect cake for every occasion. If you like lemon desserts, you have got to give this cake a try!\nTips and Tricks for Making This Easy Lemon Cake Recipe\nYou can also make this recipe in a bundt pan. It looks prettier than in a loaf pan but make sure to grease your bundt pan generously so that your cake will come out of the pan.\nDon’t leave out the lemon zest, that is what gives it the wonderful lemony flavor! I always use organic lemons and my favorite grater that I’ll like below.\nFor the best flavor use freshly squeezed lemon juice! Don’t use the bottled stuff, trust me fresh lemon juice tastes so much better.\nWhen you make the lemon glaze for this pound cake don’t add too much liquid. You want the glaze to be nice and thick not runny. Start with 1 tbsp lemon juice and 1 tbsp milk and add the remaining 1/2 tbsp as needed.\nThis cake keeps well covered at room temperature for up to 4 days.\nLooking for more Lemon Dessert Recipes?\nEasy Lemon Cream Pie Recipe\nLemon Poppy Seed Cake\nLemon Blueberry Bundt Cake\nEasy Lemon Raspberry Cake\nEasy Lemon Curd Mousse\nYou might have realized by now that I love lemon desserts. My husband even complained that all I do is make lemon desserts … until he tried today’s recipe and demanded more. Bahaha! If you love everything lemon like me check out my whole collection of recipes with lemon there is even a delicious lemon risotto.\nTools used for making this Recipe:\nLoaf Pan: I can recommend all the baking pans from this brand! They’re super easy to clean and cakes bake evenly.\nCitrus Zester: This one easily zests the rind without the pith, I really love this tool. It’s perfect for zesting citrus fruits, grating hard cheeses, and ginger.\nLemon Squeezer: This tool makes it super easy to juice lemons AND limes. It is a 2-in-1 tool that is super sturdy and easy to use. You’ll be amazed at how much juice you’ll get out of a lemon.\nWant to try this Lemon Loaf Recipe?\nPIN IT TO YOUR BAKING BOARD TO SAVE IT OR SHARE ON FACEBOOK!\nFollow Plated Cravings on Pinterest for more great recipes!\n[social_warfare buttons=”Pinterest, Facebook”]\nSave Saved Pin Print\n4.94 from 1828 votes\nMoist Lemon Cake Recipe\nBy: Julia Foerster\nThis moist Lemon Cake Recipe is fluffy, tangy and so easy to make from scratch! Every bite of this supremely moist pound cake is bursting with lemon flavor. If you like the Starbucks Lemon Loaf then you'll love this homemade lemon pound cake!\nPrep Time: 15 minutes minutes\nCook Time: 45 minutes minutes\nTotal Time: 1 hour hour\nServings: 10\nIngredients\n1x 2x 3x\nFor the lemon pound cake:\n▢ 1 ½ cups all-purpose flour\n▢ 1 ½ tsp baking powder\n▢ 1 Tbsp lemon zest\n▢ ½ tsp salt\n▢ ½ cup unsalted butter , room temperature\n▢ 1 cup granulated sugar\n▢ 2 large eggs , room temperature\n▢ 1 tsp vanilla extract\n▢ 2 Tbsp lemon juice , about 1/2 lemon\n▢ ½ cup buttermilk , see below for substitution\nFor the lemon syrup:\n▢ ¼ cup lemon juice , about 1 lemon\n▢ 3 Tbsp powdered sugar\nFor the lemon icing:\n▢ 1 cup powdered sugar , sifted\n▢ 1 ½ Tbsp lemon juice\n▢ 1 Tbsp milk\nCups - Metric\nInstructions\nPreheat oven to 350°F (177°C). Grease a 9x5-inch (or 8x4-inch) loaf pan (see note).\nIn a medium bowl combine the flour, baking powder, lemon zest, and salt. Set aside.\nIn the bowl of a stand mixer fitted with the paddle attachment (or using an electric mixer), cream the butter and sugar together at medium-high speed until pale and fluffy, about 4-6 minutes. Scrape the sides of the bowl as needed.\nWith the mixer running on low-speed, add the eggs one at a time, then beat in the vanilla extract and lemon juice. Beat on medium-high speed until combined.\nWith the mixer on low, add about one-third of the flour mixture and mix until almost combined, then add half the buttermilk and mix until just combined. Repeat with another third of flour mixture and then the last half of the buttermilk, ending with the last third of the flour. Beat until just incorporated.\nScrape the batter into the prepared loaf pan and bake for 45-55 minutes until the cake is golden brown and a toothpick comes out mostly clean with only a couple moist crumbs. Baking times vary, so keep an eye on yours.\nLet the cake cool for about 15 minutes in the pan. Stir together the lemon juice and confectioners’ sugar for the lemon syrup. Carefully invert the loaf pan, and transfer the cake to a cooling rack, then brush the syrup on the cake while it’s still warm. Allow cake to cool completely.\nWhen the cake is cooled, combine all the icing ingredients, start with 1 tbsp lemon juice and milk and add the remaining lemon juice as needed. The icing should be thick and not runny. Pour icing over cake and let dry before serving.\nVideo\nNotes\nIf you don't have buttermilk, you can make your own by combining 1/2 cup of milk with 1.5 tsp lemon juice or white vinegar. Let the mixture sit for a few minutes until it starts to curdle.\nThe longer you beat the sugar and butter, the better the result will be because this process incorporates air into the batter and makes the cake fluffy and tender\nI recommend using fresh lemon juice but you can also use bottled lemon juice\nThis cake would also taste great with lime juice or orange juice\nSome readers have commented that their cake stuck to the pan . If you're unsure how well your cake pans perform, line the pan with parchment paper . In my experience, this cake always comes out of the pan easily if it is greased well . I use these OXO cake pans (affiliate link).\nNutrition\nCalories: 306 kcal | Carbohydrates: 49 g | Protein: 3 g | Fat: 10 g | Saturated Fat: 6 g | Cholesterol: 58 mg | Sodium: 144 mg | Potassium: 98 mg | Sugar: 34 g | Vitamin A: 350 IU | Vitamin C: 0.9 mg | Calcium: 48 mg | Iron: 1.1 mg\nLike this recipe? Rate and comment below!\nNutrition Facts\nMoist Lemon Cake Recipe\nAmount Per Serving\nCalories 306 Calories from Fat 90\n% Daily Value*\nFat 10g 15%\nSaturated Fat 6g 30%\nCholesterol 58mg 19%\nSodium 144mg 6%\nPotassium 98mg 3%\nCarbohydrates 49g 16%\nSugar 34g 38%\nProtein 3g 6%\nVitamin A 350IU 7%\nVitamin C 0.9mg 1%\nCalcium 48mg 5%\nIron 1.1mg 6%\n* Percent Daily Values are based on a 2000 calorie diet.\nNEVER MISS A RECIPE!\nPINTEREST / FACEBOOK / INSTAGRAM / TWITTER\nIf you’ve tried this or any other of my recipes, don’t forget to rate the recipe and to leave me a comment. I love hearing from you!\nLike this recipe? Share it with friends!\nPin Facebook Tweet Yummly Email\nCategorized as:\nCakes & Cupcakes\nAbout Julia Foerster\nHi, I'm Julia! Born in Germany, I call Canada now my home and love to share my favorite dishes with you! Here you'll find hundreds of recipes, all made from scratch, with lots of tips and detailed step-by-step instructions.\nRead More About Me\nGerman Recipes\nMarmorkuchen\nCakes\nBlack Forest Cake\nCakes\nEasy Carrot Cake Recipe\nNo Bake & Chilled Desserts\nChocolate Mousse Cake\n4.94 from 1828 votes ( 915 ratings without comment )\nLeave a comment Cancel reply\nThis site uses Akismet to reduce spam. Learn how your comment data is processed.\n1,700 Comments\nLove!!\nReply\nI love this recipe and will bake more loaves to give away during the holidays\nReply\nthis is an amazing cake..the whole family loved it, was gone in a few minutes. even my invited chef has given it 5 stars. I think i will have to make one every day.\nThanks again for sharing the full details and tips. A+\nReply",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://platedcravings.com/moist-lemon-cake-recipe/"
+}

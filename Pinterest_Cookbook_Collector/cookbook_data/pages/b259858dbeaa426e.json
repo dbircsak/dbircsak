@@ -1,0 +1,132 @@
+{
+  "recipe_id": "b259858dbeaa426e",
+  "source_url": "https://www.simplyhappenings.com/pork-medallions/",
+  "boards": [
+    "Food"
+  ],
+  "pins": [
+    {
+      "board": "Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909839388973/",
+      "pin_title": "Pork Medallions"
+    }
+  ],
+  "collected_at": "2026-12-19T05:54:42.229829+00:00",
+  "page_title": "Pan-Seared Pork Medallions - Simply Happeningsmenu iconsubscribesearch icon",
+  "publisher": "Simply Happenings",
+  "canonical_hint": "https://www.simplyhappenings.com/pork-medallions/",
+  "recipe_data": [
+    {
+      "name": "Pan-Seared Pork Medallions",
+      "description": "This is a quick 30-minute pork medallions recipe. They're tender, pan-seared pork tenderloin with caramelized onions, mushrooms, and garlic in a rich brown gravy.",
+      "author": {
+        "@type": "Person",
+        "name": "Tiffany"
+      },
+      "recipeIngredient": [
+        "2 Pork Tenderloins (approximately 1–1 ½ pounds each)",
+        "1 tablespoon Olive Oil",
+        "3 tablespoons Butter",
+        "8 ounces Sliced Cremini Mushrooms",
+        "½ cup Chopped Yellow Onion",
+        "1 tablespoon Minced Garlic",
+        "¼ cup All-Purpose Flour",
+        "2 cups Chicken Broth",
+        "1 tablespoon Worcestershire Sauce",
+        "1 teaspoon Dried Rosemary",
+        "½ teaspoon Salt",
+        "¼ teaspoon Black Pepper",
+        "¼ cup Cold Water",
+        "3 tablespoons Cornstarch"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToSection",
+          "name": "Pork Medallions",
+          "itemListElement": [
+            {
+              "@type": "HowToStep",
+              "text": "Slice both pork tenderloins into equal pieces approximately 2″ wide. Pat each piece dry with a paper towel. Season with salt and pepper.",
+              "name": "Slice both pork tenderloins into equal pieces approximately 2″ wide. Pat each piece dry with a paper towel. Season with salt and pepper.",
+              "url": "https://www.simplyhappenings.com/pork-medallions/#wprm-recipe-6295-step-0-0"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Heat oil in a large cast-iron skillet or large non-stick pan over medium-high heat, then add the pork slices once hot. Cook for 2-3 minutes per side until they are golden brown. Set aside.",
+              "name": "Heat oil in a large cast-iron skillet or large non-stick pan over medium-high heat, then add the pork slices once hot. Cook for 2-3 minutes per side until they are golden brown. Set aside.",
+              "url": "https://www.simplyhappenings.com/pork-medallions/#wprm-recipe-6295-step-0-1"
+            }
+          ]
+        },
+        {
+          "@type": "HowToSection",
+          "name": "Gravy",
+          "itemListElement": [
+            {
+              "@type": "HowToStep",
+              "text": "Melt butter and add onions and mushrooms. Cook for 5-7 minutes, until tender. Add minced garlic and cook for 30-60 seconds until fragrant.",
+              "name": "Melt butter and add onions and mushrooms. Cook for 5-7 minutes, until tender. Add minced garlic and cook for 30-60 seconds until fragrant.",
+              "url": "https://www.simplyhappenings.com/pork-medallions/#wprm-recipe-6295-step-1-0"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Add flour and coat the onions, mushrooms, and garlic. Slowly add chicken broth while continuously stirring until smooth. Add Worcestershire sauce and all seasonings, and then simmer for 5 minutes.",
+              "name": "Add flour and coat the onions, mushrooms, and garlic. Slowly add chicken broth while continuously stirring until smooth. Add Worcestershire sauce and all seasonings, and then simmer for 5 minutes.",
+              "url": "https://www.simplyhappenings.com/pork-medallions/#wprm-recipe-6295-step-1-1"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "If the gravy does not thicken, mix cornstarch and cold water together in a small dish. Add it to the pan over high heat and stir. Once you have reached the desired consistency, add the pork back to the pan and allow it to warm before serving.",
+              "name": "If the gravy does not thicken, mix cornstarch and cold water together in a small dish. Add it to the pan over high heat and stir. Once you have reached the desired consistency, add the pork back to the pan and allow it to warm before serving.",
+              "url": "https://www.simplyhappenings.com/pork-medallions/#wprm-recipe-6295-step-1-2"
+            }
+          ]
+        }
+      ],
+      "prepTime": "PT10M",
+      "cookTime": "PT19M",
+      "totalTime": "PT29M",
+      "recipeYield": [
+        "6",
+        "6 Servings"
+      ],
+      "recipeCategory": [
+        "Main Dishes"
+      ],
+      "recipeCuisine": [
+        "American"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "calories": "317 kcal",
+        "carbohydrateContent": "12 g",
+        "proteinContent": "35 g",
+        "fatContent": "14 g",
+        "saturatedFatContent": "6 g",
+        "transFatContent": "0.3 g",
+        "cholesterolContent": "113 mg",
+        "sodiumContent": "382 mg",
+        "fiberContent": "1 g",
+        "sugarContent": "2 g",
+        "unsaturatedFatContent": "6 g",
+        "servingSize": "1 serving"
+      },
+      "image": [
+        "https://www.simplyhappenings.com/wp-content/uploads/2020/05/IMG_2464.jpg",
+        "https://www.simplyhappenings.com/wp-content/uploads/2020/05/IMG_2464-500x500.jpg",
+        "https://www.simplyhappenings.com/wp-content/uploads/2020/05/IMG_2464-500x375.jpg",
+        "https://www.simplyhappenings.com/wp-content/uploads/2020/05/IMG_2464-480x270.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://www.simplyhappenings.com/wp-content/uploads/2020/05/IMG_2464.jpg",
+    "https://www.simplyhappenings.com/wp-content/uploads/2020/05/IMG_2464-500x500.jpg",
+    "https://www.simplyhappenings.com/wp-content/uploads/2020/05/IMG_2464-500x375.jpg",
+    "https://www.simplyhappenings.com/wp-content/uploads/2020/05/IMG_2464-480x270.jpg"
+  ],
+  "page_text": "Jump to Recipe\nThis is a quick 30-minute pork medallions recipe. They’re tender, pan-seared pork tenderloin with caramelized onions, mushrooms, and garlic in a rich brown gravy.\nI’ve loved this pork medallion gravy recipe because it is one of the easiest ways to cook pork. If you are in a pinch, this is a great recipe to follow with very little prep time.\nIt’s one of my readers’ favorites, and many have added it to their weeknight meal rotation.\nOf all the tender pork medallion recipes out there, this will undoubtedly be a huge hit for the whole family and is a quick dinner for those busy weeknights.\nWhat cut are pork medallions?\nPork medallions are cut from lean pork tenderloin, also called the fillet or gentleman's cut.\nIt's a long, thin cut and is not the same as the pork loin. It’s one of the most tender cuts of pork.\nThe pork tenderloin I used was Hormel brand, and they all come in 1.2 to 1.3-pound packages. Most grocery stores sell Hormel or a similar brand of pork tenderloin.\nHormel sells them in a variety of flavors like peppercorn, teriyaki, lemon garlic, mesquite barbecue, and apple bourbon.\nThis recipe is meant for the plain or original style pork tenderloin medallions with no seasonings or sauces added. There will be plenty of flavor added!\nPork Tenderloin vs Pork Chop\nPork tenderloin is a long, narrow cut of pork that runs along the backbone of the pig. It’s known to be very tender and lean meat.\nWhereas pork chops are cut from the loin of the pig, running from the shoulder to the hip. It’s wider and can be cut boneless or bone-in. It is larger in diameter than a pork tenderloin.\nIngredients for Pork Medallions\nPork Tenderloins, approximately 1-1.5 pounds each\nCanola or Olive Oil\nButter\nMushrooms\nChopped Yellow Onion\nMinced Garlic\nAll-Purpose Flour\nChicken Broth or Chicken Stock\nWorcestershire Sauce\nRosemary\nSalt\nBlack Pepper\nCornstarch, optional\nCold Water, optional\nTips\nCooking pork tenderloin medallions can seem intimidating, but it doesn’t have to be. Here are some of the best tips and advice that I can give you.\nPat the Pork Dry. Patting the pork pieces dry on all sides with a paper towel allows them to brown on both sides in the pan. If they’re not patted dry, more pork juices cook out into the pan, and they only turn a gray color instead of properly browning.\nGet Your Pan Hot. For pork medallions, you need to get your pan very hot before adding them to the pan. This gives it that nice golden brown sear. I like to use a cast-iron skillet for this recipe, but any large pan will work.\nDon’t Cook for Too Long. If you end up cooking longer than 2-3 minutes, they will overcook and turn dry very quickly. In this recipe, they are flashed in the hot pan until browned on the outside and then set aside. After making the gravy, they are returned to the pan and will cook through the center with the flavors of the mushrooms, onions, and garlic together.\nHow to Cook Pork Medallions\nCut the pork tenderloins down to approximately 2-inch-thick pieces, like in the above photo.\nYou should get approximately 8 pieces of meat from each package of pork tenderloin.\nBring a large skillet or cast-iron skillet to medium-high heat. Place pork in the skillet once it’s very hot. Cook the pork on one side for 3 minutes, flip, then cook an additional 3 minutes.\nSet the pork tenderloin slices to the side while making the gravy.\nAdd butter to the same pan. Once it’s melted, add the mushrooms and onions. Scrape up any browned bits left on the bottom of the skillet from the pork.\nAdd minced garlic and cook for an additional minute. Coat in flour and slowly whisk in chicken broth.\nAdd Worcestershire sauce and all seasonings and bring to a simmer for 5 minutes.\nIf the gravy does not thicken, add cornstarch and cold water together in a small dish, then whisk into the pan while very hot.\nAdd pork back to the pan and allow it to heat through with the gravy.\nServe pork with fresh herbs to make a beautiful plate.\nWhat temperature should pork be?\nPork Internal Temperature\nThe USDA recommends pork tenderloin reach a temperature of at least 140 degrees Fahrenheit. Using a meat thermometer is the easiest way to check the internal temperature of pork.\nHere are the internal temperature ranges:\nMedium-Rare: 145-150 Degrees Fahrenheit\nMedium: 150-155 Degrees Fahrenheit\nMedium-Well: 155-160 Degrees Fahrenheit\nWell Done: 165 Degrees Fahrenheit\nWine Pairings\nChoosing a pork tenderloin wine pairing is easy because it’s a versatile and relatively mild-flavored cut of meat. This makes it suitable for a wide range of wine pairings. Here are some wine options that complement pork tenderloin nicely:\nPinot Noir : I find Pinot Noir is the best wine with pork tenderloin. Its light to medium body, along with its red fruit flavors and earthy undertones, complements the tender texture and mild flavor of the pork.\nChardonnay : A lightly oaked Chardonnay can also be a great match for pork tenderloin. The wine’s richness and subtle buttery notes can complement the meat without overpowering it.\nRiesling : If you prefer white wine, a slightly off-dry Riesling can be an excellent pairing. Its acidity helps cut through any richness in the dish, while its fruity and floral notes can complement the pork’s flavor.\nSide Dishes for Pork Tenderloin\nMany side dishes pair well with pork tenderloin, complementing its mild flavor and versatility. Here are some of my favorites:\nEasy Instant Pot Mashed Potatoes : Creamy mashed potatoes make a classic and comforting side dish for pork tenderloin. You can flavor them with garlic, herbs, or cheese for added depth.\nFirecracker Brussels Sprouts : This side will light a fire in your mouth and warm your belly. They are oven-roasted and full of flavor with spices like garlic, smoked paprika, cumin, and cayenne pepper.\nApple Chutney : A homemade apple chutney made with apples, warm spices, and brown sugar can add a sweet and tangy element to balance the flavors of the pork.\nRoasted Fall Vegetables : Roasting vegetables like carrots, baby potatoes, butternut squash, and parsnips alongside the pork tenderloin adds flavor and texture to the meal.\nSautéed Green Beans, Bacon, and Mushrooms : This is a one-pot side dish of green beans, tender mushrooms, and salty bacon cooked in garlic.\nSeasoned Buttered Noodles : Cook egg noodles in chicken broth for added flavor and then toss in melted butter with seasoned salt to get a delicious savory side.\nWild Rice : Tender, flavorful wild rice that can be cooked with a hint of garlic.\nStoring Leftovers\nRefrigerating\nStore leftover pork tenderloin in the refrigerator in an airtight container for up to 3-4 days.\nFreezing\nTo freeze cooked tenderloin, place it in a freezer bag or an airtight container. Pork tenderloin can be stored in the freezer for up to 6-12\nHow to Reheat Pork Tenderloin\nOven\nPreheat your oven to around 325°F.\nPlace the pork tenderloin on a baking sheet.\nCover the dish or the tenderloin with foil to prevent it from drying out.\nReheat for about 15-20 minutes until the center of each piece is hot.\nPan-fry\nHeat a skillet over medium-low heat.\nAdd the pork slices and gravy to the pan, and add broth or water to loosen the gravy.\nTurn the pork slices to help them heat evenly to the center of each piece.\nMicrowave\nPlace the pork tenderloin slices and gravy on a microwave-safe dish and cover it.\nMicrowave on medium power (50-70%) in 1-minute increments, checking for doneness after each interval. Avoid overheating, as it can dry out the meat quickly.\nRecommended Recipes\nAir Fryer Pork Tenderloin Stuffed with Cheese\nBBQ Smoked Bacon-Wrapped Pork Tenderloin\nCrown Rib Roast\nGrilled Beef Tenderloin Roast Recipe with a Fresh Herb Crust\nHoney Garlic Grilled Pork Tenderloin\nSlow Cooker Maple Dijon Pork Tenderloin\nSmoked Pork Belly Kabobs\nSmoked Pork Tenderloin\nPan-Seared Pork Medallions\nTiffany\nThis is a quick 30-minute pork medallions recipe. They're tender, pan-seared pork tenderloin with caramelized onions, mushrooms, and garlic in a rich brown gravy.\n4.55 from 293 votes\nPrint Recipe Pin Recipe\nPrep Time 10 minutes mins\nCook Time 19 minutes mins\nTotal Time 29 minutes mins\nCourse Main Dishes\nCuisine American\nServings 6 Servings\nCalories 317 kcal\nEquipment\n2 Black Stainless Steel Tongs\nIngredients\n½x 1x 2x\nPork Medallions\n2 Pork Tenderloins approximately 1-1 ½ pounds each\n1 tablespoon Olive Oil\nGravy\n3 tablespoons Butter\n8 ounces Sliced Cremini Mushrooms\n½ cup Chopped Yellow Onion\n1 tablespoon Minced Garlic\n¼ cup All-Purpose Flour\n2 cups Chicken Broth\n1 tablespoon Worcestershire Sauce\n1 teaspoon Dried Rosemary\n½ teaspoon Salt\n¼ teaspoon Black Pepper\nOptional Thickener\n¼ cup Cold Water\n3 tablespoons Cornstarch\nInstructions\nPork Medallions\nSlice both pork tenderloins into equal pieces approximately 2″ wide. Pat each piece dry with a paper towel. Season with salt and pepper.\nHeat oil in a large cast-iron skillet or large non-stick pan over medium-high heat, then add the pork slices once hot. Cook for 2-3 minutes per side until they are golden brown. Set aside.\nGravy\nMelt butter and add onions and mushrooms. Cook for 5-7 minutes, until tender. Add minced garlic and cook for 30-60 seconds until fragrant.\nAdd flour and coat the onions, mushrooms, and garlic. Slowly add chicken broth while continuously stirring until smooth. Add Worcestershire sauce and all seasonings, and then simmer for 5 minutes.\nIf the gravy does not thicken, mix cornstarch and cold water together in a small dish. Add it to the pan over high heat and stir. Once you have reached the desired consistency, add the pork back to the pan and allow it to warm before serving.\nNutrition\nCalories: 317 kcal Carbohydrates: 12 g Protein: 35 g Fat: 14 g Saturated Fat: 6 g Polyunsaturated Fat: 1 g Monounsaturated Fat: 5 g Trans Fat: 0.3 g Cholesterol: 113 mg Sodium: 382 mg Potassium: 887 mg Fiber: 1 g Sugar: 2 g Vitamin A: 182 IU Vitamin C: 2 mg Calcium: 31 mg Iron: 2 mg\nNutritional information is provided as an estimate only and may vary depending on the ingredients and brands used. Accuracy is not guaranteed.\nMore Main Dishes\nChicken Cordon Bleu Casserole\nCheesecake Croissant French Toast Casserole\nItalian Sausage and Potato Soup\nCottage Cheese Oat Pancakes\nComments\n4.55 from 293 votes ( 265 ratings without comment )\nLeave a Reply Cancel reply\nLove the recipe\nReply\nLoved how you didn’t use cream. Made with homemade chicken broth and pork loin. Was delicious!! My 20 year grandson ate two servings. Wanted it again for dinner.\nReply\n10/10 this is a repeat dish now. Going in the recipe book, ty\nReply\nCan you freeze it.\nReply\nI have been making this for years I first roll the pork in flour pepper and salt then cook in butter plus olive oil put them in a pan then add onions garlic fry add over pork then mushrooms when cooked add to pan then add some dry sherry to the pan and scrape out all the brown bits then add cream pour over the other ingredients in the pan bake in oven until hot and bubbly delicious serve with mashed potatoes and veggies of choice\nReply\nFantastic recipe. Definitely quick and easy, my family loved it!!!\nReply\nThis recipe is great I love it!! Would also be great for a beef stroganoff recipe highly recommended.\nReply\nMade this recipe tonight and it was delicious. My husband and mom loved it. I will definately make this again. Thank you for the recipe.\nReply\nLovely. Will do it again\nReply\nThis was a 36 min meal. Very tasty. I made a few substitutions. I used low sodium beef broth because I didn’t have any chicken broth. I left out all the salt. I used only 2 TBSP of unsalted butter to saute the mushrooms and onions. I served along with mashed potatoes and buttered peas. Definitely will make again.\nReply\nJust made it for my picky husband, and he LOVED IT!! Was very easy to prepare. I twisted a bit by adding a scoop of greek yogurt to the sauce, red wine instead of the horse-something sauce, and finally blending it -picky husband-. The result was GREAT! Thanks so much for such a delicious and easy recipe 🙂\nReply\nHi, was wondering do I need to pound them to make them tender.\n2 inches is kind of thick.\nThanks\nReply\nHi Michelle!\nThe pork tenderloin does not need to be tenderized because it is already a tender cut of meat.\nIt turns out incredibly tender and juicy in this recipe and is one of my personal favorites. I often find I can actually cut the meat with a fork.\n-Tiffany\nReply\nThis meal is easy and quickly prepared, Has to be good when my husband has a second helping.\nThanks for the recipe.\nReply\nThis was incredible, even my picky eater loved this, thanks!\nReply\nI followed this recipe to what it called for and my family was happy with it\nThe flavor was great would make this again\nReply\nLoved this! Very rich and filling. I make about 2 1/2 lbs of loin, cut as directed, and up the amount of mushrooms. I also add a shallot to the onion and add the chopped rosemary with the vegetable sauté step. Final addition: I add 1/2 to 3/4 cup of good red wine with the chicken broth. This amount gives the two of us two meals and a third meal to share with elderly neighbors. I always wish I had made more!\nReply\nAbsolutely loved this recipe. Definitely will make again!\nReply\nMade this tonight 22/09/2021 for me and my son and we both loved it. The only thing I did was used less salt but otherwise it was really good will definitely make again.\nReply\nBig hit with the hubby and kiddo! I will for sure make this again:)\nReply\nThis dish looks delicious, however, I usually don’t make recipes with such a high calorie count. Looking at the ingredients * cannot imagine why or how this is 853 calories per serving. Is this a misprint? Thank you.\nReply\nHi Shelly,\nI apologize for the misprint. I changed my recipe cards last week and it automatically entered everything for me, without me manually checking each one. I really appreciate you bringing this to my attention.\nI have recalculated it with the new recipe card’s nutrition facts. From here on, I am going to spend some time manually checking each nutrition label.\nThank you again,\nTiffany\nReply\nDelicious! Will make again. Next time I’ll probably cut the salt and pepper in half.\nReply\nThis was awesome recipe very tasty but I will cut the salt and pepper down to half next time . Delicious\nReply\nThis is a real winner. We dislike rosemary so we just skipped it and added mushrooms with onions. It was a real hit with my meat-loving husband.\nReply\nJoannah, I’m glad you and your husband enjoyed it!\n-Tiffany\nReply\nThese came out great! I will keep this recipe on rotation for my family. My only critique is that I felt 1 Tbsp of Worcestershire was a little much. I ended up adding more water to mellow it out a bit.\nReply\nI’m so glad you enjoyed it!\nReply\nI received this recipe on a Pinterest email the pictures of the dish looked delicious. Made it last night, we loved it. Will definitely make again.\nReply",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://www.simplyhappenings.com/pork-medallions/"
+}

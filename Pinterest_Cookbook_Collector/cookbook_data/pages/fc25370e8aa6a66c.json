@@ -1,0 +1,125 @@
+{
+  "recipe_id": "fc25370e8aa6a66c",
+  "source_url": "https://burrataandbubbles.com/2018/06/25/chocolate-chip-coconut-macadamia-nut-cookies/",
+  "boards": [
+    "Desserts"
+  ],
+  "pins": [
+    {
+      "board": "Desserts",
+      "pin_url": "https://www.pinterest.com/pin/183169909835556425/",
+      "pin_title": "This may contain: chocolate chip coconut macadamia nut cookies on a green napkin"
+    }
+  ],
+  "collected_at": "2026-12-19T05:56:26.366164+00:00",
+  "page_title": "Chocolate Chip-Coconut-Macadamia Nut Cookies - Burrata and Bubblesmenu iconsubscribesearch icon",
+  "publisher": "Burrata and Bubbles",
+  "canonical_hint": "https://burrataandbubbles.com/chocolate-chip-coconut-macadamia-nut-cookies/",
+  "recipe_data": [
+    {
+      "name": "Chocolate Chip-Coconut-Macadamia Nut Cookies",
+      "description": "Filled with tropical coconut and macadamia nuts, this twist on chocolate chip cookies will make you think you magically transported to a Hawaiian bakery. These chocolate chip-coconut-macadamia nut cookies are perfectly soft and chewy, simple to make and give you a taste of the tropics any time of year.",
+      "author": {
+        "@id": "https://burrataandbubbles.com/#/schema/person/e5da05df4f30ccec66b3525c66c97429"
+      },
+      "recipeIngredient": [
+        "2 ¼ cups all-purpose flour",
+        "2 teaspoons cornstarch",
+        "1 teaspoon baking soda",
+        "1 teaspoon salt",
+        "1 cup softened salted butter",
+        "¾ cup white sugar",
+        "¾ cup packed dark brown sugar",
+        "2 teaspoons vanilla extract or paste",
+        "2 large eggs (room temperature)",
+        "2 cups chocolate chips (plus 1 optional cup)",
+        "1 ⅓ cups sweetened shredded coconut",
+        "¾ cup chopped macadamia nuts"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "In a small bowl, stir together the flour, cornstarch, baking soda and salt.",
+          "name": "In a small bowl, stir together the flour, cornstarch, baking soda and salt.",
+          "url": "https://burrataandbubbles.com/chocolate-chip-coconut-macadamia-nut-cookies/#wprm-recipe-2882-step-0-0"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "In a mixing bowl, beat the butter, sugars and vanilla on medium speed until creamy. This should take about four minutes. Pause every so often to scrap the mixture from the side of the bowl.",
+          "name": "In a mixing bowl, beat the butter, sugars and vanilla on medium speed until creamy. This should take about four minutes. Pause every so often to scrap the mixture from the side of the bowl.",
+          "url": "https://burrataandbubbles.com/chocolate-chip-coconut-macadamia-nut-cookies/#wprm-recipe-2882-step-0-1"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Add one egg and then beat until incorporated. Add the other egg and beat until incorporated.",
+          "name": "Add one egg and then beat until incorporated. Add the other egg and beat until incorporated.",
+          "url": "https://burrataandbubbles.com/chocolate-chip-coconut-macadamia-nut-cookies/#wprm-recipe-2882-step-0-2"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Scrap the mixture off the side of the bowl again and gradually beat in the flour mixture. Stir in 2 cups of chocolate chips, coconut and macadamia nuts.",
+          "name": "Scrap the mixture off the side of the bowl again and gradually beat in the flour mixture. Stir in 2 cups of chocolate chips, coconut and macadamia nuts.",
+          "url": "https://burrataandbubbles.com/chocolate-chip-coconut-macadamia-nut-cookies/#wprm-recipe-2882-step-0-3"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Refrigerate until the dough stiffens, at least 30-60 minutes, and heat the oven to 375 degrees.",
+          "name": "Refrigerate until the dough stiffens, at least 30-60 minutes, and heat the oven to 375 degrees.",
+          "url": "https://burrataandbubbles.com/chocolate-chip-coconut-macadamia-nut-cookies/#wprm-recipe-2882-step-0-4"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Form the dough into golf ball-size rounds and drop onto parchment paper-lined baking sheet. If desired, drop a few chocolate chips from the remaining cup on top of each dough ball. Bake for 9 minutes. The cookies will look a little undercooked in the center, but they&#39;ll solidify as they cool.",
+          "name": "Form the dough into golf ball-size rounds and drop onto parchment paper-lined baking sheet. If desired, drop a few chocolate chips from the remaining cup on top of each dough ball. Bake for 9 minutes. The cookies will look a little undercooked in the center, but they&#39;ll solidify as they cool.",
+          "url": "https://burrataandbubbles.com/chocolate-chip-coconut-macadamia-nut-cookies/#wprm-recipe-2882-step-0-5"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Let the cookies cool on the baking sheet for a minute or two and move to wire racks to finish cooling. Enjoy!",
+          "name": "Let the cookies cool on the baking sheet for a minute or two and move to wire racks to finish cooling. Enjoy!",
+          "url": "https://burrataandbubbles.com/chocolate-chip-coconut-macadamia-nut-cookies/#wprm-recipe-2882-step-0-6"
+        }
+      ],
+      "prepTime": "PT15M",
+      "cookTime": "PT9M",
+      "totalTime": "PT24M",
+      "recipeYield": [
+        "24",
+        "24 cookies"
+      ],
+      "recipeCategory": [
+        "Desserts"
+      ],
+      "recipeCuisine": [
+        "American"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "servingSize": "1 cookie",
+        "calories": "280 kcal",
+        "sugarContent": "20 g",
+        "sodiumContent": "168 mg",
+        "fatContent": "16 g",
+        "carbohydrateContent": "32 g",
+        "proteinContent": "3 g",
+        "cholesterolContent": "35 mg"
+      },
+      "image": [
+        "https://burrataandbubbles.com/wp-content/uploads/2023/01/coconut-chocolate-chip-cookies.jpg",
+        "https://burrataandbubbles.com/wp-content/uploads/2023/01/coconut-chocolate-chip-cookies-500x500.jpg",
+        "https://burrataandbubbles.com/wp-content/uploads/2023/01/coconut-chocolate-chip-cookies-500x375.jpg",
+        "https://burrataandbubbles.com/wp-content/uploads/2023/01/coconut-chocolate-chip-cookies-480x270.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://burrataandbubbles.com/wp-content/uploads/2023/01/coconut-chocolate-chip-cookies.jpg",
+    "https://burrataandbubbles.com/wp-content/uploads/2023/01/coconut-chocolate-chip-cookies-500x500.jpg",
+    "https://burrataandbubbles.com/wp-content/uploads/2023/01/coconut-chocolate-chip-cookies-500x375.jpg",
+    "https://burrataandbubbles.com/wp-content/uploads/2023/01/coconut-chocolate-chip-cookies-480x270.jpg"
+  ],
+  "page_text": "Updated: May 11, 2022 by Amanda McGrory-Dixon\nJump to Recipe\nFilled with tropical coconut and macadamia nuts, this twist on chocolate chip cookies will make you think you magically transported to a Hawaiian bakery. These chocolate chip-coconut-macadamia nut cookies are perfectly soft and chewy, simple to make and give you a taste of the tropics any time of year. What's not to love about that?\nBaking cookies is one of my favorite kitchen pastimes. Maybe it's because I have fond memories of baking cookies with my mom, especially around the holidays. Whatever it is, baking cookies makes me feel warm and fuzzy on the inside, and these chocolate chip-coconut-macadamia nut cookies definitely give me that happy vibe with their island-inspired ingredients.\nCoconut and macadamia nuts --- could there be a more perfect tropical cookie? Call me biased but I don't think so.\nExpert Tips and FAQs\nMy mom and I usually baked the classic Tollhouse chocolate chip cookie. I love the prominent buttery flavor of Tollhouse chocolate chip cookies, so these cookies are based off that classic recipe with a few changes I've incorporated over the years for best results.\nNow, I don't mind somewhat flat cookies. I find most overly puffy cookies to be too dry, but I like a little lift. Nestle Tollhouse cookies can be on the flat side if you're not careful, so some of these changes help give this recipe the perfect height. I also included a few ingredient tweaks for a richer flavor.\nHere's a rundown of all the changes I now make to the Tollhouse recipe for the perfect cookie.\nReplace light brown sugar with dark brown sugar for a richer flavor.\nAdd cornstarch to help prevent spreading.\nUp the vanilla extract from 1 teaspoon to 2 teaspoons.\nRefrigerate the dough for 30 minutes before baking and keep chilled as the cookies bake.\nForm cookie dough into golf-size balls rather than 1-inch balls.\nTop each dough ball with additional chocolate chips for a prettier presentation.\nBake the cookies on a parchment-lined baking sheet to prevent overspreading. This also allows you to easily move the cookies soon after baking to prevent them from continuing to bake on the sheet.\nWith these changes, you'll get the perfect cookie base, which you can customize with your favorite mix-ins. White chocolate chips, peanut butter chips, crushed pretzels, orange zest, your favorite dried fruit or nut - seriously, you have so many possibilities.\nPerfect Pairing\nI love pairing cookies with beer. In fact, I love it so much that I did a week of holiday cookie and beer pairings leading up to Christmas last year on Instagram. I feel extra excited about today's pairing.\nThese cookies are made for a big bourbon barrel-aged stout . Not only are bourbon barrel-aged stouts perfect with many desserts but the barrel also tends to lend a coconut flavor to the beer. You may have noticed by now that I love mimicking flavors. With that in mind, bourbon on its own isn't a bad choice either.\nFor wine, a Madeira is perfect with these chocolate chip-coconut-macadamia nut cookies. Madeira has a caramel-like backbone to it, which is great with the dark brown sugar. You may also pick up some nutty notes for a delicious match with the coconut and macadamia nuts.\nBaking a batch of fresh cookies is always a good idea, so please give these chocolate chip-coconut-macadamia nut cookies a try.\nCheers!\nNeed More Cookie Recipes?\nEspresso and Kahlua cookies\nCranberry-orange cookies with white chocolate chips\nToasted coconut sugar cookies\nFudgy brownie cookies\nIf you love this recipe, please leave a comment with a five-star rating - or simply hit the five-star button in the recipe card. Don't forget to sign up for my newsletter , and you can follow me on Facebook , Instagram , Pinterest and TikTok .\n📖 Recipe\nChocolate Chip-Coconut-Macadamia Nut Cookies\nFilled with tropical coconut and macadamia nuts, this twist on chocolate chip cookies will make you think you magically transported to a Hawaiian bakery. These chocolate chip-coconut-macadamia nut cookies are perfectly soft and chewy, simple to make and give you a taste of the tropics any time of year.\n5 from 14 votes\nPrint Pin Rate\nCourse: Desserts\nCuisine: American\nPrep Time: 15 minutes minutes\nCook Time: 9 minutes minutes\nTotal Time: 24 minutes minutes\nServings: 24 cookies\nCalories: 280 kcal\nAuthor: Amanda McGrory-Dixon\nIngredients\n▢ 2 ¼ cups all-purpose flour\n▢ 2 teaspoons cornstarch\n▢ 1 teaspoon baking soda\n▢ 1 teaspoon salt\n▢ 1 cup softened salted butter\n▢ ¾ cup white sugar\n▢ ¾ cup packed dark brown sugar\n▢ 2 teaspoons vanilla extract or paste\n▢ 2 large eggs room temperature\n▢ 2 cups chocolate chips plus 1 optional cup\n▢ 1 ⅓ cups sweetened shredded coconut\n▢ ¾ cup chopped macadamia nuts\nInstructions\nIn a small bowl, stir together the flour, cornstarch, baking soda and salt.\nIn a mixing bowl, beat the butter, sugars and vanilla on medium speed until creamy. This should take about four minutes. Pause every so often to scrap the mixture from the side of the bowl.\nAdd one egg and then beat until incorporated. Add the other egg and beat until incorporated.\nScrap the mixture off the side of the bowl again and gradually beat in the flour mixture. Stir in 2 cups of chocolate chips, coconut and macadamia nuts.\nRefrigerate until the dough stiffens, at least 30-60 minutes, and heat the oven to 375 degrees.\nForm the dough into golf ball-size rounds and drop onto parchment paper-lined baking sheet. If desired, drop a few chocolate chips from the remaining cup on top of each dough ball. Bake for 9 minutes. The cookies will look a little undercooked in the center, but they'll solidify as they cool.\nLet the cookies cool on the baking sheet for a minute or two and move to wire racks to finish cooling. Enjoy!\nNotes\nNutritional information is only an estimate. The accuracy of the nutritional information for any recipe on this site is not guaranteed.\nNutrition\nServing: 1 cookie | Calories: 280 kcal | Carbohydrates: 32 g | Protein: 3 g | Fat: 16 g | Cholesterol: 35 mg | Sodium: 168 mg | Sugar: 20 g\nTried this Recipe? Pin it for Later! Mention @BurrataandBubbles or tag #burratandbubbles !\nSave Save\nMore Dessert Recipes\nTriple Chocolate Tiramisu\nSwirled Passion Fruit Cheesecake\nPassion Fruit Curd\nHomemade Oreo Ice Cream Recipe\n709 shares\nShare\nPin\nMix\nTwitter\nReader Interactions\nComments\n5 from 14 votes ( 4 ratings without comment )\nLeave a Reply Cancel reply\nI made these before and they are delicious! Ready to make a batch for Christmas but I bought unsweetened coconut by mistake. Will that cause a problem with the flavor?\nReply\nHi, Cheryl! I’ve haven’t made them either unsweetened coconut, but I bet it’ll be fine. You’ll still get the sweetness from the cookies and chocolate chips. Happy holidays!\nReply\nMade these for a cookie swap party. They are delicious and a very hearty cookie. I love Almond Joys, so I may try it with chopped or sliced almonds too. Happy Holidays!\nReply\nAlmonds sound like a wonderful addition! That’s one of my favorite candies too. I’m so glad you loved these cookies and happy holidays to you!\nReply\nThis is a wonderful recipe. The cookies were perfectly sized, fluffy, yet had a nice texture. Thank you for sharing!\nReply\nThanks so much, Heather! Glad you liked them.\nReply\nThese look and sound like absolutely delicious cookies!!! And your photography rocks! Thanks so much for sharing :).\nReply\nI still remember the first time I had a macadamia nut cookie, on a trip to Hawaii when I was 11 or 12. It was delicious -- and I still haven't made my own version at home. I can't wait to try this and bring back memories from two decades ago!\nReply\nI'm a sucker for anything chocolate chip, and these sound perfectly decadent! I'm going to have to make these soon!\nReply\nWhat is not to love about these cookies? It has everything that makes a cookie great.\nReply\nYum! I love a good cookie recipe. I've been promising my daughter we'd make a batch together this week. I think I just decided what kind to make!\nReply\nOoooo these cookies are right up my alley! They look like the perfect amount of chewy soft without falling apart. The combination of the macadamia nut and coconut sounds so delicious...and of course, the chocolate chip is a must!\nReply\nThese cookies look and sound fabulous. Love that you've used macadamia nuts! Cookies with beer! Now that is great idea!\nReply\nThese cookies look amazing, and I absolutely love having drink recommendations to pair with cookies, what a genius idea 🙂\nReply\nMy mouth started watering juice reading the title of this recipe. These chocolate chip macadamia nut cookies are a great twist on a classic cookie that I would take anytime. My oldest son loves anything with coconut and chocolate chip cookies are his kryptonite so this are going on my to bake list.\nReply\nHmm yum! This Chocolate Chip-Coconut-Macadamia Nut Cookies looks sooo tasty! Can't wait to try making this at home. My son will surely love this.\nReply\nI've always been a sucker for plain old chocolate chip cookies -- but let me tell ya, I'm so glad you gave them a face-lift! Those tropical flavors look so delicious, and so perfect for summer!\nReply\nI love macadamia nuts in cookies, they have the perfect texture to them, and I will never say no to coconut anything! Bookmarking to bake soon!\nReply\nRight there with you! Hope you love them.\nReply",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://burrataandbubbles.com/chocolate-chip-coconut-macadamia-nut-cookies/"
+}

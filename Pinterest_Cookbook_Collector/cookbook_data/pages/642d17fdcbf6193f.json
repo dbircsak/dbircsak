@@ -1,0 +1,100 @@
+{
+  "recipe_id": "642d17fdcbf6193f",
+  "source_url": "http://damndelicious.net/2015/03/21/slow-cooker-sausage-spinach-and-white-bean-soup/",
+  "boards": [
+    "Food"
+  ],
+  "pins": [
+    {
+      "board": "Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909830749538/",
+      "pin_title": "This may contain: crock pot vegetable soup with sausage and spinach in a slow - cooker"
+    }
+  ],
+  "page_title": "Slow Cooker Sausage, Spinach and White Bean Soup",
+  "publisher": "Damn Delicious",
+  "canonical_hint": "https://damndelicious.net/2015/03/21/slow-cooker-sausage-spinach-and-white-bean-soup/",
+  "recipe_data": [
+    {
+      "name": "Slow Cooker Sausage, Spinach and White Bean Soup",
+      "description": "So hearty, so comforting, and so easy to make right in the crockpot with just 10 min prep!",
+      "author": {
+        "@type": "Person",
+        "name": "Chungah",
+        "url": "https://damndelicious.net/about-me/"
+      },
+      "recipeIngredient": [
+        "1 tablespoon olive oil",
+        "1 (12.8-ounce) package smoked andouille sausage (thinly sliced)",
+        "3 cloves garlic (minced)",
+        "1 onion (diced)",
+        "3 carrots (peeled and diced)",
+        "2 celery ribs (diced)",
+        "2 (15-ounce) cans Great Northern beans (drained and rinsed)",
+        "1/2 teaspoon dried oregano",
+        "2 bay leaves",
+        "4 cups chicken broth",
+        "Kosher salt and freshly ground black pepper (to taste)",
+        "3 cups baby spinach",
+        "1/2 cup shaved Parmesan"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Heat olive oil in a large cast iron skillet over medium high heat. Add sausage, and cook, stirring frequently, until lightly browned, about 3-4 minutes.",
+          "name": "Heat olive oil in a large cast iron skillet over medium high heat. Add sausage, and cook, stirring frequently, until lightly browned, about 3-4 minutes.",
+          "url": "https://damndelicious.net/2015/03/21/slow-cooker-sausage-spinach-and-white-bean-soup/#wprm-recipe-34743-step-0-0"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Place sausage, garlic, onion, carrots, celery, beans, oregano and bay leaves into a 6-qt slow cooker; season with salt and pepper, to taste.",
+          "name": "Place sausage, garlic, onion, carrots, celery, beans, oregano and bay leaves into a 6-qt slow cooker; season with salt and pepper, to taste.",
+          "url": "https://damndelicious.net/2015/03/21/slow-cooker-sausage-spinach-and-white-bean-soup/#wprm-recipe-34743-step-0-1"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Stir in chicken broth and 2 cups water. Cover and cook on low heat for 7-8 hours or high heat for 3-4 hours.",
+          "name": "Stir in chicken broth and 2 cups water. Cover and cook on low heat for 7-8 hours or high heat for 3-4 hours.",
+          "url": "https://damndelicious.net/2015/03/21/slow-cooker-sausage-spinach-and-white-bean-soup/#wprm-recipe-34743-step-0-2"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Stir in spinach until wilted.",
+          "name": "Stir in spinach until wilted.",
+          "url": "https://damndelicious.net/2015/03/21/slow-cooker-sausage-spinach-and-white-bean-soup/#wprm-recipe-34743-step-0-3"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Serve immediately, topped with Parmesan.",
+          "name": "Serve immediately, topped with Parmesan.",
+          "url": "https://damndelicious.net/2015/03/21/slow-cooker-sausage-spinach-and-white-bean-soup/#wprm-recipe-34743-step-0-4"
+        }
+      ],
+      "prepTime": "PT10M",
+      "cookTime": "PT485M",
+      "totalTime": "PT495M",
+      "recipeYield": [
+        "8",
+        "8 servings"
+      ],
+      "image": [
+        "https://damndelicious.net/wp-content/uploads/2015/03/121205_DD_Sausage-Spinach-Wh-Bean-Soup_128.jpg",
+        "https://damndelicious.net/wp-content/uploads/2015/03/121205_DD_Sausage-Spinach-Wh-Bean-Soup_128-500x500.jpg",
+        "https://damndelicious.net/wp-content/uploads/2015/03/121205_DD_Sausage-Spinach-Wh-Bean-Soup_128-500x375.jpg",
+        "https://damndelicious.net/wp-content/uploads/2015/03/121205_DD_Sausage-Spinach-Wh-Bean-Soup_128-480x270.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://damndelicious.net/wp-content/uploads/2015/03/121205_DD_Sausage-Spinach-Wh-Bean-Soup_128.jpg",
+    "https://damndelicious.net/wp-content/uploads/2015/03/121205_DD_Sausage-Spinach-Wh-Bean-Soup_128-500x500.jpg",
+    "https://damndelicious.net/wp-content/uploads/2015/03/121205_DD_Sausage-Spinach-Wh-Bean-Soup_128-500x375.jpg",
+    "https://damndelicious.net/wp-content/uploads/2015/03/121205_DD_Sausage-Spinach-Wh-Bean-Soup_128-480x270.jpg"
+  ],
+  "page_text": "",
+  "text_truncated": false,
+  "final_url": "https://damndelicious.net/2015/03/21/slow-cooker-sausage-spinach-and-white-bean-soup/",
+  "collected_at": "2026-12-19T06:43:17.662733+00:00",
+  "status": "collected",
+  "manual_import": true
+}

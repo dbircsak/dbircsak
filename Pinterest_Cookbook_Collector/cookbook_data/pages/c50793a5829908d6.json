@@ -1,0 +1,115 @@
+{
+  "recipe_id": "c50793a5829908d6",
+  "source_url": "https://www.spoonforkbacon.com/honey-brulee-brie/",
+  "boards": [
+    "Food"
+  ],
+  "pins": [
+    {
+      "board": "Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909833582170/",
+      "pin_title": "Honey Brûlée Brie Recipe | Spoon Fork Bacon"
+    }
+  ],
+  "collected_at": "2026-12-19T05:55:08.459839+00:00",
+  "page_title": "Honey Brûlée Brie Recipe | Spoon Fork Baconmenu iconsubscribesearch icon",
+  "publisher": "Spoon Fork Bacon",
+  "canonical_hint": "https://www.spoonforkbacon.com/honey-brulee-brie/",
+  "recipe_data": [
+    {
+      "name": "Honey Brûlée Brie Recipe",
+      "description": "This Honey Brûlée Brie Recipe is always a crowd pleaser. It can be made in under 15 minutes, and is delicious served with crisp crostini, crackers, endives, and much more.",
+      "author": {
+        "@id": "https://www.spoonforkbacon.com/#/schema/person/91908c0e683b775548ebb0daa849c38c"
+      },
+      "recipeIngredient": [
+        "1 (8 ounce) wheel triple cream brie, top rind cut off",
+        "1 tablespoon honey, plus more for drizzling",
+        "3 tablespoons turbinado sugar",
+        "Crostini, crackers and/or crudité for serving"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Preheat oven to 350F.",
+          "name": "Preheat oven to 350F.",
+          "url": "https://www.spoonforkbacon.com/honey-brulee-brie/#wprm-recipe-17669-step-0-0"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Place brie onto a baking sheet, cut-side up. Spread honey evenly over the top of the brie. Spread sugar onto a plate in an even layer. Firmly press the honey side of the brie into the sugar to create a crust.",
+          "name": "Place brie onto a baking sheet, cut-side up. Spread honey evenly over the top of the brie. Spread sugar onto a plate in an even layer. Firmly press the honey side of the brie into the sugar to create a crust.",
+          "url": "https://www.spoonforkbacon.com/honey-brulee-brie/#wprm-recipe-17669-step-0-1"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Spread sugar onto a plate in an even layer. Firmly press the honey side of the brie into the sugar to create a crust.",
+          "name": "Spread sugar onto a plate in an even layer. Firmly press the honey side of the brie into the sugar to create a crust.",
+          "url": "https://www.spoonforkbacon.com/honey-brulee-brie/#wprm-recipe-17669-step-0-2"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Bake brie for 5 to 6 minutes.",
+          "name": "Bake brie for 5 to 6 minutes.",
+          "url": "https://www.spoonforkbacon.com/honey-brulee-brie/#wprm-recipe-17669-step-0-3"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Preheat broiler. Place brie under broiler and broil for about 1 to 2 minute or until sugar melts and caramelizes. (alternatively, remove brie from oven and brulee top of brie with a hand held torch). Remove from heat and allow sugar to cool and harden, 1 to 2 minutes.",
+          "name": "Preheat broiler. Place brie under broiler and broil for about 1 to 2 minute or until sugar melts and caramelizes. (alternatively, remove brie from oven and brulee top of brie with a hand held torch). Remove from heat and allow sugar to cool and harden, 1 to 2 minutes.",
+          "url": "https://www.spoonforkbacon.com/honey-brulee-brie/#wprm-recipe-17669-step-0-4"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Serve with crostini, crackers, and crudité.",
+          "name": "Serve with crostini, crackers, and crudité.",
+          "url": "https://www.spoonforkbacon.com/honey-brulee-brie/#wprm-recipe-17669-step-0-5"
+        }
+      ],
+      "prepTime": "PT3M",
+      "cookTime": "PT12M",
+      "totalTime": "PT15M",
+      "recipeYield": [
+        "6"
+      ],
+      "recipeCategory": [
+        "Appetizer",
+        "Snack"
+      ],
+      "recipeCuisine": [
+        "American"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "servingSize": "1 g",
+        "calories": "149 kcal",
+        "carbohydrateContent": "6 g",
+        "proteinContent": "8 g",
+        "fatContent": "10 g",
+        "saturatedFatContent": "7 g",
+        "cholesterolContent": "38 mg",
+        "sodiumContent": "238 mg",
+        "fiberContent": "0.01 g",
+        "sugarContent": "6 g",
+        "unsaturatedFatContent": "3.3 g"
+      },
+      "image": [
+        "https://www.spoonforkbacon.com/wp-content/uploads/2025/12/brulee-brie-recipe-card.jpg",
+        "https://www.spoonforkbacon.com/wp-content/uploads/2025/12/brulee-brie-recipe-card-500x500.jpg",
+        "https://www.spoonforkbacon.com/wp-content/uploads/2025/12/brulee-brie-recipe-card-500x375.jpg",
+        "https://www.spoonforkbacon.com/wp-content/uploads/2025/12/brulee-brie-recipe-card-480x270.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://www.spoonforkbacon.com/wp-content/uploads/2025/12/brulee-brie-recipe-card.jpg",
+    "https://www.spoonforkbacon.com/wp-content/uploads/2025/12/brulee-brie-recipe-card-500x500.jpg",
+    "https://www.spoonforkbacon.com/wp-content/uploads/2025/12/brulee-brie-recipe-card-500x375.jpg",
+    "https://www.spoonforkbacon.com/wp-content/uploads/2025/12/brulee-brie-recipe-card-480x270.jpg",
+    "https://www.spoonforkbacon.com/wp-content/uploads/2025/12/Brulee-Brie-appetizer.jpg"
+  ],
+  "page_text": "Jump to Recipe\nThis Honey Brûlée Brie Recipe is always a crowd pleaser. It can be made in under 15 minutes, and is delicious served with crisp crostini, crackers, endives, and much more.\nHungry for more?\nSubscribe to never miss a recipe.\nEmail Pin Tweet Share Yummly\nHoney Brûlée Brie Recipe\n5 from 27 votes\nPRINT RECIPE Pin Recipe\nThis Honey Brûlée Brie Recipe is always a crowd pleaser. It can be made in under 15 minutes, and is delicious served with crisp crostini, crackers, endives, and much more.\nRECIPE BY Teri & Jenny\nPrep Time: 3 minutes mins\nCook Time: 12 minutes mins\nTotal Time: 15 minutes mins\nServings: 6\nEQUIPMENT\n▢\n1 hand held blow torch optional\nINGREDIENTS\nUS Customary Metric\n▢ 1 (8 ounce) wheel triple cream brie, top rind cut off\n▢ 1 tablespoon honey, plus more for drizzling\n▢ 3 tablespoons turbinado sugar\n▢ Crostini, crackers and/or crudité for serving\nINSTRUCTIONS\nPreheat oven to 350F.\nPlace brie onto a baking sheet, cut-side up. Spread honey evenly over the top of the brie. Spread sugar onto a plate in an even layer. Firmly press the honey side of the brie into the sugar to create a crust.\nSpread sugar onto a plate in an even layer. Firmly press the honey side of the brie into the sugar to create a crust.\nBake brie for 5 to 6 minutes.\nPreheat broiler. Place brie under broiler and broil for about 1 to 2 minute or until sugar melts and caramelizes. (alternatively, remove brie from oven and brulee top of brie with a hand held torch). Remove from heat and allow sugar to cool and harden, 1 to 2 minutes.\nServe with crostini, crackers, and crudité.\nNOTES\nTips and Tricks for Success\nSince this recipe only uses three ingredients, you want to give your brie a little extra attention. Triple cream brie has a rich, gooey texture and should have a light, mild, milky smell. Avoid brie that’s too hard when pressed or smells like ammonia.\nLet the brie sit out at room temperature for 30 minutes before baking to help it melt more evenly.\nUse a sharp knife to cut just the top rind off the wheel of cheese. Leaving the bottom and sides will help hold its shape as it warms.\nWhether you’re using the broiler or a handheld torch to caramelize the honey, watch it closely ! In just a matter of seconds, the honey can go from perfectly caramelized to burnt.\nServing: 1 g Calories: 149 kcal Carbohydrates: 6 g Protein: 8 g Fat: 10 g Saturated Fat: 7 g Polyunsaturated Fat: 0.3 g Monounsaturated Fat: 3 g Cholesterol: 38 mg Sodium: 238 mg Potassium: 60 mg Fiber: 0.01 g Sugar: 6 g Vitamin A: 224 IU Vitamin C: 0.02 mg Calcium: 70 mg Iron: 0.2 mg\nCUISINE: American\nKEYWORD: brie, cheese, melted brie appetizer\nCOURSE: Appetizer, Snack\nOur Honey Brûlée Brie is elegant, insanely delicious, and takes just 15 minutes to put together, which is a major win when it comes to party prep. Whether you’re getting ready for a holiday party or need a quick platter for a girls’ night in, you can’t go wrong with this three-ingredient appetizer.\nBrie is rich and silky smooth, instantly elevating any meal or snack, like our Crispy Cranberry Brie Bites . A wheel of warm, gooey brie topped with a crackling caramelized honey crust shines at the center of any charcuterie board. The only thing more satisfying than cracking through the caramelized crust is the flavor combination itself, as sweet honey meets warm, tangy, melty cheese. This is the kind of recipe that makes you look like a pro in the kitchen without requiring any complex cooking skills.\nHow to Make Our Honey Brûlée Brie Recipe\nIngredients\nProcess\nPreheat oven to 350F. Place brie onto a baking sheet, cut-side up. Spread honey evenly over the top of the brie.\nSpread sugar onto a plate in an even layer. Firmly press the honey side of the brie into the sugar to create a crust.\nPlace brie back onto the baking sheet, sugar side up. Bake brie for 5 to 6 minutes.\nPreheat broiler to high. Place brie under broiler and broil for about 1 to 2 minute or until sugar melts and caramelizes. (alternatively, remove brie from oven and brûlée top of brie with a hand held torch).\nRemove from heat and allow sugar to cool and harden, 1 to 2 minutes. Serve with crostini, crackers, and crudité.\nWhy We Love Our Honey Brûlée Brie Recipe\nIt’s a ridiculously easy appetizer, taking just 15 minutes to make and using only three ingredients and a platter of crackers, meats, and veggies to serve it with.\nDid we mention how versatile it is? Make it for a classy dinner party or set it out during book club. It really works for any get-together.\nThe flavor balance is out of this world, proving that delicious and elegant does not have to be complicated.\nRestaurant-quality results without the upscale price tag. This looks like something we’ve ordered from an upscale wine bar and spent upwards of $30 on. You can easily get this appetizer on the table at home for under $15, toppings and all.\nTips and Tricks for Success\nSince this recipe only uses three ingredients, you want to give your brie a little extra attention. Triple cream brie has a rich, gooey texture and should have a light, mild, milky smell. Avoid brie that’s too hard when pressed or smells like ammonia.\nLet the brie sit out at room temperature for 30 minutes before baking to help it melt more evenly.\nUse a sharp knife to cut just the top rind off the wheel of cheese. Leaving the bottom and sides will help hold its shape as it warms.\nWhether you’re using the broiler or a handheld torch to caramelize the honey, watch it closely ! In just a matter of seconds, the honey can go from perfectly caramelized to burnt.\nHoney Alternatives\nIf you don’t have honey or prefer to make your Brûlée Brie without it, you can use one of these liquid sweetener alternatives:\nAgave: This sweetener is milder in flavor and sweeter than honey. It also caramelizes in a similar way, so you’ll get the same sweet and browned crust.\nMaple Syrup: You’ll get the richest flavor from Grade A amber syrup. It won’t look quite the same, but it will still taste incredible!\nWhat to Serve with Our Honey Brûlée Brie\nWe love serving this honey brie at the center of a charcuterie board, loaded with foods ready to dip in and scoop. Here are some of our favorite foods to include:\nCrackers and breads: Thinly sliced crostini, water crackers, almond crisps, olive oil crackers.\nFresh fruit: Sliced pears, apples, grapes, and figs. A jar of boozy bacon jam also goes well alongside brie.\nCrudité : Endive spears, sliced radishes, snap peas.\nNuts : Toasted almonds, pecans, and walnuts.\nMore Delicious Brie Recipes You Will Love\nThe BEST Baked Brie\nBrie Filled Baklava\nWhipped Brie\nSavory S’mores\nYou Might Also Love...\nCaesar Salad Recipe\nStanding Rib Roast with Au Jus and Creamy Horseradish Sauce\nCrispy Cranberry Brie Bites\nAbout Jenny Park\nJenny Park is half of Spoon Fork Bacon. She is also a food stylist and recipe developer. One of her favorite foods is donuts. #sfbJENNY\nPrevious Post: < Previous Post Million Dollar Dip\nNext Post: Sesame Ginger Chicken Salad Next Post >\nReader Interactions\nDecember 29, 2025 / 24 Comments\nComments\n5 from 27 votes ( 23 ratings without comment )\nLeave a Reply Cancel reply\nDid you make this recipe? We want to see!\ntag @SpoonForkBacon and #SpoonForkBacon on Instagram\nDo you think a wedge of brie can work? If the rind comes off probably will melt too much. Maybe keep the wedge top rind on and proceed as you instruct? any thoughts on this?\nReply\nHi! We’ve seen people do this (with the rind on, and it seems to have worked very well!\nReply\nI’ve tried this a few times and the caramelization never happens fore… even though I broil it! I’ve tried for 1 min and over 5 min. am I doing something wrong? Thanks!\nReply\nHi Christine! The sugar topping needs to be really close to the flames of the broiler for it to caramelize..about 1 inch or so.\nReply\nCan I use a kitchen torch instead of the boiler??? This looks wonderful.\nReply\nDefinitely! You may want to pop it into the oven for a couple minutes before torching the top, just so the cheese gets a little melty\nReply\nThis was very good! I loved cracking into the top of the sugar crust with the gooey cheese underneath\nReply\nCould you use Brulee torch?\nReply\nYes!…Although it may not melt the actual Brie enough\nReply\nI did. I put it in my microwave first at 50% power for 1 min (I have a 1200 watt unit) then put the honey and sugar on top and hit it with my torch. The recipe is excellent and everyone LOVED it!\nReply\ncan you make this in a regular oven?\nReply\nMy only concern is that you may not get a nice caramelized sugar top\nReply\nCould you use normal white sugar?\nReply\nyes!\nReply\nShould the brie be at room temperature or is it okay to place it in the oven cold?\nReply\nShould work fine either way!\nReply\nI wonder if replacing the honey with jam and topping with the sugar would be good. Only one way to find out!\nReply\nOh wow, that sounds really good and i bet definitely work!!\nReply\nCould you do this with a torch as well?\nReply\nOh 100%!\nReply\nCan you coat the side of the rind with the honey and sugar mix as well or is it excessive?\nReply\nYou can, but I’m not sure how well it’ll stay on the rind (without burning it!), so i wouldn’t recommend it\nReply\nDoes the broiler for 1 minute heat the brie enough to make it soft?\nReply\nYep. The Brie gets soft without it turning into an oily mess :)\nReply",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://www.spoonforkbacon.com/honey-brulee-brie/"
+}

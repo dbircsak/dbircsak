@@ -1,0 +1,124 @@
+{
+  "recipe_id": "b71651ab93446357",
+  "source_url": "https://mmmrecipes.com/garlic-parmesan-cheeseburger-bombs-recipe/?tp_image_id=8540",
+  "boards": [
+    "Food"
+  ],
+  "pins": [
+    {
+      "board": "Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909839790298/",
+      "pin_title": "Garlic Parmesan Cheeseburger Bombs – The Ultimate Cheesy Snack Recipe Everyone Will Love!"
+    }
+  ],
+  "collected_at": "2026-12-19T05:54:29.332834+00:00",
+  "page_title": "Garlic Parmesan Cheeseburger Bombs Recipeclockcutleryflagfolderinstagrampinterestfacebookprintsquaresheartheart solid",
+  "publisher": "MmmRecipes : Easy and Delicious Recipes",
+  "canonical_hint": "https://mmmrecipes.com/garlic-parmesan-cheeseburger-bombs-recipe/",
+  "recipe_data": [
+    {
+      "name": "Garlic Parmesan Cheeseburger Bombs Recipe",
+      "description": "Garlic Parmesan Cheeseburger Bombs are buttery, golden pockets filled with savory ground beef, gooey cheeses, and a touch of garlic. Perfect for snacks, dinner, or parties, these cheesy delights are quick, easy, and guaranteed to impress!",
+      "author": {
+        "@type": "Person",
+        "name": "Emma",
+        "url": "https://mmmrecipes.com/about-me/"
+      },
+      "recipeIngredient": [
+        "1 lb ground beef",
+        "1 cup shredded cheddar cheese",
+        "1/2 cup cream cheese, softened",
+        "1 tsp garlic powder",
+        "1 tsp onion powder",
+        "Salt and pepper, to taste",
+        "1 can (16 oz) refrigerated biscuit dough",
+        "1/4 cup grated Parmesan cheese",
+        "2 tbsp butter, melted",
+        "Fresh parsley, chopped (for garnish)"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Preheat your oven to 375°F (190°C) and line a baking sheet with parchment paper.",
+          "url": "https://mmmrecipes.com/garlic-parmesan-cheeseburger-bombs-recipe/#instruction-step-1"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "In a skillet over medium heat, brown the ground beef until fully cooked. Drain any excess grease.",
+          "url": "https://mmmrecipes.com/garlic-parmesan-cheeseburger-bombs-recipe/#instruction-step-2"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Add garlic powder, onion powder, salt, and pepper to the beef. Mix in the cream cheese and shredded cheddar cheese until well combined, then remove from heat.",
+          "url": "https://mmmrecipes.com/garlic-parmesan-cheeseburger-bombs-recipe/#instruction-step-3"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Open the can of biscuit dough and separate into individual biscuits. Flatten each biscuit into a circle.",
+          "url": "https://mmmrecipes.com/garlic-parmesan-cheeseburger-bombs-recipe/#instruction-step-4"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Place a spoonful of the beef and cheese mixture in the center of each flattened biscuit. Fold the dough over the filling and pinch the edges tightly to seal completely.",
+          "url": "https://mmmrecipes.com/garlic-parmesan-cheeseburger-bombs-recipe/#instruction-step-5"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "In a small bowl, mix melted butter with grated Parmesan cheese. Brush the tops of the bombs with the mixture.",
+          "url": "https://mmmrecipes.com/garlic-parmesan-cheeseburger-bombs-recipe/#instruction-step-6"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Arrange the bombs on the prepared baking sheet and bake for 12-15 minutes, or until golden brown.",
+          "url": "https://mmmrecipes.com/garlic-parmesan-cheeseburger-bombs-recipe/#instruction-step-7"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Let the bombs cool slightly before serving. Garnish with fresh parsley for a pop of color and enjoy!",
+          "url": "https://mmmrecipes.com/garlic-parmesan-cheeseburger-bombs-recipe/#instruction-step-8"
+        }
+      ],
+      "prepTime": "PT15M",
+      "cookTime": "PT15M",
+      "totalTime": "PT30M",
+      "recipeYield": [
+        "8",
+        "8 bombs"
+      ],
+      "recipeCategory": "Appetizer",
+      "recipeCuisine": "American",
+      "nutrition": {
+        "servingSize": "1 bomb",
+        "calories": "245 calories",
+        "sugarContent": "2g",
+        "sodiumContent": "520mg",
+        "fatContent": "14g",
+        "saturatedFatContent": "7g",
+        "unsaturatedFatContent": "5g",
+        "transFatContent": "0g",
+        "carbohydrateContent": "18g",
+        "fiberContent": "1g",
+        "proteinContent": "11g",
+        "cholesterolContent": "50mg",
+        "@type": "nutritionInformation"
+      },
+      "image": [
+        "https://mmmrecipes.com/wp-content/uploads/2024/11/Garlic-Parmesan-Cheeseburger-Bombs-225x225.webp",
+        "https://mmmrecipes.com/wp-content/uploads/2024/11/Garlic-Parmesan-Cheeseburger-Bombs-260x195.webp",
+        "https://mmmrecipes.com/wp-content/uploads/2024/11/Garlic-Parmesan-Cheeseburger-Bombs-320x180.webp",
+        "https://mmmrecipes.com/wp-content/uploads/2024/11/Garlic-Parmesan-Cheeseburger-Bombs.webp"
+      ],
+      "url": "https://mmmrecipes.com/garlic-parmesan-cheeseburger-bombs-recipe/"
+    }
+  ],
+  "photo_urls": [
+    "https://mmmrecipes.com/wp-content/uploads/2024/11/Garlic-Parmesan-Cheeseburger-Bombs-225x225.webp",
+    "https://mmmrecipes.com/wp-content/uploads/2024/11/Garlic-Parmesan-Cheeseburger-Bombs-260x195.webp",
+    "https://mmmrecipes.com/wp-content/uploads/2024/11/Garlic-Parmesan-Cheeseburger-Bombs-320x180.webp",
+    "https://mmmrecipes.com/wp-content/uploads/2024/11/Garlic-Parmesan-Cheeseburger-Bombs.webp"
+  ],
+  "page_text": "Medical Disclaimer:\nThe content on mmmrecipes is for informational purposes only and is not medical advice. Always consult a qualified healthcare professional before changing your diet, wellness routine, or supplement use. Individual results may vary.\nShare\nPin 32K\nShare\nTweet\n32K Shares\nThis post may contain affiliate links learn more\nJump to Recipe · Print Recipe\nGarlic Parmesan Cheeseburger Bombs are the ultimate comfort food wrapped in a buttery, golden biscuit crust. Packed with savory ground beef, creamy cheeses, and a kiss of garlic, these bombs are guaranteed to be a hit for dinner, parties, or game nights. Trust me—you’ll want to make these on repeat once you try them!\nWhy You’ll Love This Recipe\nPerfectly Cheesy : Cream cheese and cheddar combine for a gooey, melty filling that pairs perfectly with savory beef.\nSimple to Make : Thanks to store-bought biscuit dough, these come together quickly with minimal prep time.\nVersatile : Great as a snack, appetizer, or main course.\nFamily-Friendly : Everyone will rave about these cheesy, garlicky pockets of joy!\nWhat Do Garlic Parmesan Cheeseburger Bombs Taste Like?\nImagine biting into a soft, golden biscuit crust that gives way to an explosion of cheesy, garlicky goodness. The beef filling is rich, creamy, and seasoned just right with garlic and onion powder. The final touch? A buttery Parmesan topping that crisps up beautifully in the oven and adds a savory crunch.\nBenefits of This Recipe\nCrowd Pleaser : Perfect for gatherings, game days, or potlucks.\nCustomizable : You can swap ingredients to suit your taste (see substitutions below!).\nQuick and Easy : A beginner-friendly recipe that looks impressive but requires minimal effort.\nIngredients for Garlic Parmesan Cheeseburger Bombs\nthis Recipe\nHere’s everything you need to create these cheesy delights:\n1 lb ground beef: The star of the filling! Choose lean beef for less grease.\n1 cup shredded cheddar cheese: Adds a sharp, cheesy kick.\n1/2 cup cream cheese, softened: For that creamy, melt-in-your-mouth texture.\n1 tsp garlic powder: Enhances the flavor with a garlicky twist.\n1 tsp onion powder: Balances the beef’s savory notes.\nSalt and pepper: To taste.\n1 can (16 oz) refrigerated biscuit dough: Makes this recipe super convenient.\n1/4 cup grated Parmesan cheese: For a cheesy topping.\n2 tbsp butter, melted: Helps the Parmesan stick and adds richness.\nFresh parsley, chopped: For garnish and a pop of color.\nTools You’ll Need\nSkillet: To cook the beef mixture.\nBaking Sheet: Line it with parchment paper to prevent sticking.\nRolling Pin : Optional, for flattening the biscuit dough.\nBrush: To apply the garlic butter mixture.\nIngredient Additions and Substitutions\nSwap the meat: Try ground turkey or chicken for a lighter option.\nAdd veggies: Diced onions, mushrooms, or bell peppers can be sautéed with the beef for extra flavor.\nSpice it up: Add a pinch of cayenne or red pepper flakes for a kick.\nDifferent cheeses: Mozzarella, Monterey Jack, or even pepper jack are delicious alternatives.\nHow to Make Garlic Parmesan Cheeseburger Bombs\nFollow these simple steps to create these irresistible cheesy bombs:\nStep 1: Preheat the Oven\nPreheat your oven to 375°F (190°C) and line a baking sheet with parchment paper for easy cleanup.\nStep 2: Cook the Beef Mixture\nIn a skillet over medium heat, brown the ground beef until fully cooked. Drain any excess grease. Add garlic powder, onion powder, salt, and pepper, then stir in the cream cheese and shredded cheddar cheese until the mixture is smooth and well combined. Remove from heat and set aside.\nStep 3: Prepare the Biscuit Dough\nOpen the can of refrigerated biscuit dough and separate it into individual biscuits. Flatten each biscuit into a circle large enough to hold the filling.\nStep 4: Assemble the Cheeseburger Bombs\nPlace a spoonful of the beef and cheese mixture in the center of each flattened biscuit. Fold the dough over the filling, pinching the edges tightly to seal completely.\nStep 5: Add the Garlic Parmesan Topping\nIn a small bowl, mix the melted butter with the grated Parmesan cheese. Brush the tops of the sealed bombs generously with the garlic Parmesan mixture.\nStep 6: Bake to Golden Perfection\nArrange the bombs on the prepared baking sheet, leaving space between them. Bake in the preheated oven for 12-15 minutes, or until the bombs are golden brown and cooked through.\nStep 7: Garnish and Serve\nLet the bombs cool slightly before serving. Garnish with freshly chopped parsley for a burst of color and freshness.\nWhat to Serve with Garlic Parmesan Cheeseburger Bombs\nThese bombs are versatile and pair well with:\nDipping Sauces: Serve with ketchup, ranch, marinara, or garlic aioli for added flavor.\nSalad: A fresh garden salad or coleslaw balances the richness of the bombs.\nSoup: Pair with tomato soup or a hearty beef stew for a complete meal.\nTips for Perfect Garlic Parmesan Cheeseburger Bombs\nSeal Tightly: Ensure the edges of the dough are pinched tightly to prevent the filling from leaking.\nDon’t Overfill: A heaping tablespoon of filling is just right for each bomb.\nCool Slightly: Let the bombs cool for a few minutes before serving to avoid burns from the hot filling.\nStorage Instructions\nRefrigerate: Store leftover bombs in an airtight container in the fridge for up to 3 days.\nReheat: Warm them in the oven at 350°F (175°C) for 8-10 minutes to regain their crispy texture.\nFreeze: Freeze uncooked bombs for up to 3 months. Bake straight from frozen, adding 5-7 minutes to the cook time.\nFrequently Asked Questions (FAQ)\nCan I use homemade biscuit dough?\nAbsolutely! Homemade biscuit dough works wonderfully if you have the time.\nCan I make these ahead of time?\nYes, you can prepare the bombs up to the baking step, refrigerate them, and bake when ready.\nAre there vegetarian options?\nSwap the ground beef for plant-based meat or a mixture of sautéed mushrooms and onions for a vegetarian version.\nConclusion\nGarlic Parmesan Cheeseburger Bombs are everything you want in a snack—cheesy, savory, and utterly satisfying. Whether you’re making them for a family dinner or a party appetizer, these cheesy delights are bound to impress everyone at the table.\nIf you loved this recipe, be sure to check out these other mouthwatering creations:\nCheesy Garlic Parmesan Cauliflower\nGarlic Parmesan Chicken Pasta Bake\nApple Pie Bombs\nDon’t forget to rate this recipe and share your photos on Pinterest—I’d love to see your creations! You can find more inspiration on my Pinterest page .\nNutritional Information (Per Serving)\nCalories: 245\nProtein: 11g\nCarbohydrates: 18g\nFat: 14g\nFiber: 1g\nSugar: 2g\nEnjoy your Garlic Parmesan Cheeseburger Bombs and happy cooking!\nPrint\nPin Recipe\nPrint Recipe\nDescription\nGarlic Parmesan Cheeseburger Bombs are buttery, golden pockets filled with savory ground beef, gooey cheeses, and a touch of garlic. Perfect for snacks, dinner, or parties, these cheesy delights are quick, easy, and guaranteed to impress!\nIngredients\nScale 1x 2x 3x\n1 lb ground beef\n1 cup shredded cheddar cheese\n1/2 cup cream cheese, softened\n1 tsp garlic powder\n1 tsp onion powder\nSalt and pepper, to taste\n1 can (16 oz) refrigerated biscuit dough\n1/4 cup grated Parmesan cheese\n2 tbsp butter, melted\nFresh parsley, chopped (for garnish)\nCook Mode Prevent your screen from going dark\nInstructions\nPreheat your oven to 375°F (190°C) and line a baking sheet with parchment paper .\nIn a skillet over medium heat, brown the ground beef until fully cooked. Drain any excess grease.\nAdd garlic powder, onion powder, salt, and pepper to the beef. Mix in the cream cheese and shredded cheddar cheese until well combined, then remove from heat.\nOpen the can of biscuit dough and separate into individual biscuits. Flatten each biscuit into a circle.\nPlace a spoonful of the beef and cheese mixture in the center of each flattened biscuit. Fold the dough over the filling and pinch the edges tightly to seal completely.\nIn a small bowl, mix melted butter with grated Parmesan cheese. Brush the tops of the bombs with the mixture.\nArrange the bombs on the prepared baking sheet and bake for 12-15 minutes, or until golden brown.\nLet the bombs cool slightly before serving. Garnish with fresh parsley for a pop of color and enjoy!\nNotes\nFor extra flavor, add a pinch of cayenne or red pepper flakes to the beef mixture.\nSwap the ground beef with turkey, chicken, or plant-based meat for variations.\nLeftovers can be stored in the fridge for up to 3 days and reheated in the oven at 350°F (175°C).\nTo freeze, assemble the bombs but skip baking. Store in the freezer for up to 3 months and bake directly from frozen, adding 5-7 minutes to the cook time.\nPrep Time: 15 minutes\nCook Time: 15 minutes\nCategory: Appetizer, Snack, Dinner\nMethod: Baking\nCuisine: American\nNutrition\nServing Size: 1 bomb\nCalories: 245\nSugar: 2g\nSodium: 520mg\nFat: 14g\nSaturated Fat: 7g\nUnsaturated Fat: 5g\nTrans Fat: 0g\nCarbohydrates: 18g\nFiber: 1g\nProtein: 11g\nCholesterol: 50mg\nBrown Butter Pecan Cookies: Buttery, Chewy, and Perfect for the Holidays\nEggless-Flourless Chocolate Fudge Cookies\nReaders Love These Recipes!\nBest protein bars for weight loss\nBest smoothie recipes for weight loss\nSalt lemon water benefits\nLeave a Comment Cancel reply\nBest smoothie recipes for weight loss\nJune 27, 2026\nSalt lemon water benefits\nJune 27, 2026\nHoney trick recipe\nJune 27, 2026\nApple cider vinegar weight loss recipe\nJune 27, 2026",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://mmmrecipes.com/garlic-parmesan-cheeseburger-bombs-recipe/"
+}

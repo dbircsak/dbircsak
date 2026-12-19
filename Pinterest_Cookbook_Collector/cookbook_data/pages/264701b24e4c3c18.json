@@ -1,0 +1,102 @@
+{
+  "recipe_id": "264701b24e4c3c18",
+  "source_url": "https://www.gimmesomeoven.com/cabbage-sausage-potato-soup/",
+  "boards": [
+    "Food"
+  ],
+  "pins": [
+    {
+      "board": "Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909831523408/",
+      "pin_title": "Cabbage, Sausage and Potato Soup"
+    }
+  ],
+  "collected_at": "2026-12-19T05:57:00.326488+00:00",
+  "page_title": "Cabbage, Sausage and Potato Soup - Gimme Some Oven",
+  "publisher": "Gimme Some Oven",
+  "canonical_hint": "https://www.gimmesomeoven.com/cabbage-sausage-potato-soup/",
+  "recipe_data": [
+    {
+      "name": "Cabbage, Sausage and Potato Soup",
+      "description": "This Cabbage, Sausage and Potato Soup recipe is nice and hearty and comforting, it's full of the best savory flavors, and it's guaranteed to warm you right up!",
+      "author": {
+        "@id": "https://www.gimmesomeoven.com/#/schema/person/f2ec3b8956be0c3431af79ad7e71d6b5"
+      },
+      "recipeIngredient": [
+        "1 pound kielbasa sausage* (sliced into bite-sized pieces)",
+        "2 tablespoons extra-virgin olive oil",
+        "3 medium leeks",
+        "2 medium carrots (peeled and diced)",
+        "1 stalk celery (diced)",
+        "1 small green cabbage (chopped into bite-sized pieces)",
+        "3 cloves garlic (minced)",
+        "6 cups chicken or vegetable stock",
+        "1 pound red potatoes (diced)",
+        "1 tablespoon Italian seasoning",
+        "1 bay leaf",
+        "Kosher salt and freshly-cracked black pepper"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Add sausage to a large stockpot and cook over medium-heat for 5-6 minutes, stirring and flipping occasionally, until the sausage is lightly browned.  Use a slotted spoon to transfer the sausage to a separate plate, and set aside.",
+          "name": "Add sausage to a large stockpot and cook over medium-heat for 5-6 minutes, stirring and flipping occasionally, until the sausage is lightly browned.  Use a slotted spoon to transfer the sausage to a separate plate, and set aside.",
+          "url": "https://www.gimmesomeoven.com/cabbage-sausage-potato-soup/#wprm-recipe-61990-step-0-0"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Add the olive oil, leeks, carrots and celery to the pan, and stir to combine.  Sauté for 5 minutes, stirring occasionally.  Then add the cabbage and garlic, and sauté for 4 more minutes, stirring occasionally.",
+          "name": "Add the olive oil, leeks, carrots and celery to the pan, and stir to combine.  Sauté for 5 minutes, stirring occasionally.  Then add the cabbage and garlic, and sauté for 4 more minutes, stirring occasionally.",
+          "url": "https://www.gimmesomeoven.com/cabbage-sausage-potato-soup/#wprm-recipe-61990-step-0-1"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Add the stock, potatoes, Italian seasoning, bay leaf, cooked sausage, and stir to combine.  Continue cooking until the soup reaches a simmer.  Then reduce heat to medium-low, cover, and simmer for 15 minutes, or until the potatoes are cooked and tender.",
+          "name": "Add the stock, potatoes, Italian seasoning, bay leaf, cooked sausage, and stir to combine.  Continue cooking until the soup reaches a simmer.  Then reduce heat to medium-low, cover, and simmer for 15 minutes, or until the potatoes are cooked and tender.",
+          "url": "https://www.gimmesomeoven.com/cabbage-sausage-potato-soup/#wprm-recipe-61990-step-0-2"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Remove and discard the bay leaf.  Taste and season with a few generous pinches of salt and black pepper as needed.  (Also, depending on how seasoned your sausage is, feel free to stir in a extra few teaspoons of Italian seasoning if you think it needs some extra flavor.  A pinch of crushed red pepper flakes will also help bring out the flavors.)",
+          "name": "Remove and discard the bay leaf.  Taste and season with a few generous pinches of salt and black pepper as needed.  (Also, depending on how seasoned your sausage is, feel free to stir in a extra few teaspoons of Italian seasoning if you think it needs some extra flavor.  A pinch of crushed red pepper flakes will also help bring out the flavors.)",
+          "url": "https://www.gimmesomeoven.com/cabbage-sausage-potato-soup/#wprm-recipe-61990-step-0-3"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Serve warm.  Or refrigerate in sealed containers for up to 3 days, or freeze for up to 3 months.",
+          "name": "Serve warm.  Or refrigerate in sealed containers for up to 3 days, or freeze for up to 3 months.",
+          "url": "https://www.gimmesomeoven.com/cabbage-sausage-potato-soup/#wprm-recipe-61990-step-0-4"
+        }
+      ],
+      "prepTime": "PT10M",
+      "cookTime": "PT35M",
+      "totalTime": "PT45M",
+      "recipeYield": [
+        "8",
+        "8 servings"
+      ],
+      "recipeCategory": [
+        "Soup"
+      ],
+      "recipeCuisine": [
+        "American"
+      ],
+      "image": [
+        "https://www.gimmesomeoven.com/wp-content/uploads/2017/09/Cabbage-Leek-and-Kielbasa-Sausage-Soup-Recipe-2-1.jpg",
+        "https://www.gimmesomeoven.com/wp-content/uploads/2017/09/Cabbage-Leek-and-Kielbasa-Sausage-Soup-Recipe-2-1-500x500.jpg",
+        "https://www.gimmesomeoven.com/wp-content/uploads/2017/09/Cabbage-Leek-and-Kielbasa-Sausage-Soup-Recipe-2-1-500x375.jpg",
+        "https://www.gimmesomeoven.com/wp-content/uploads/2017/09/Cabbage-Leek-and-Kielbasa-Sausage-Soup-Recipe-2-1-480x270.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://www.gimmesomeoven.com/wp-content/uploads/2017/09/Cabbage-Leek-and-Kielbasa-Sausage-Soup-Recipe-2-1.jpg",
+    "https://www.gimmesomeoven.com/wp-content/uploads/2017/09/Cabbage-Leek-and-Kielbasa-Sausage-Soup-Recipe-2-1-500x500.jpg",
+    "https://www.gimmesomeoven.com/wp-content/uploads/2017/09/Cabbage-Leek-and-Kielbasa-Sausage-Soup-Recipe-2-1-500x375.jpg",
+    "https://www.gimmesomeoven.com/wp-content/uploads/2017/09/Cabbage-Leek-and-Kielbasa-Sausage-Soup-Recipe-2-1-480x270.jpg"
+  ],
+  "page_text": "This Cabbage, Sausage and Potato Soup recipe is totally hearty and comforting, full of the best savory flavors, easy to make, and it’s guaranteed to warm you right up!\nGuys, this soup.\nIt’s only the middle of September, and I have already made it three times this past month. And when I say three times, keep in mind that I’m now married to a handsome vegetarian who won’t come anywhere near this one. Which means this huge, simmering, delicious pot of soup (plus leftovers) are exclusively for Yours Truly.\nAnd I still can’t get enough of it!\nThis is probably due in part to the fact that I’m about 30 years late to the party that is cabbage soup. I’m not sure why, but our family never grew up eating it, and for years I used to only think of it only in terms of those crazy fad diets, and never really tried a good bowl until a few years ago. But the second I did — oh man, guys — it was cabbage soup love at first bite. Especially when you add some smoked kielbasa sausage to the picture, and some hearty potatoes, and lots of savory and garlicky seasonings — this feel-good, hearty, savory, delicious soup is comfort food to the max.\nI wish I squeeze you all around my table and ladle you up a steaming bowl for yourself right now. But instead, I’m just going to beg you to stir up a pot for yourself. Because this soup = magic. ?\nAnd the good news? It’s also incredibly easy to make!\nBegin with your starring ingredient — a small head of green cabbage. We’re going to use it all in this pot of soup. And even though it’s going to turn into a small mountain of greens once it has been chopped, don’t worry, because it’ll all wilt down once we add it to the soup.\nThe second most important ingredient here is a good package of kielbasa sausage. Really, you can use just about any kind of smoked sausage here (or even bratwurst). But I’m partial to kielbasa here with its smoky, garlicky flavors (that usually include caraway, too). You’re welcome to use traditional pork sausage here, or chicken or turkey or vegan sausage. You pick.\nBegin by sautéing the sausage for a few minutes in a large stockpot (affiliate link) until it is lightly browned. Then transfer it to a separate plate to save for later.\nSauté the rest of your veggies and all of that cabbage, then add the remaining ingredients and let the soup simmer until those potatoes are nice and tender. Season with salt and pepper (I recommend extra black pepper with this one), and soon enough…\n… these delicious bowls of cabbage soup will be yours to serve and enjoy.\nHope you love this one as much as I do, friends!\n(This recipe contains affiliate links.)\nCabbage, Sausage and Potato Soup\n4.87 from 419 votes\nPrep Time: 10 minutes minutes\nCook Time: 35 minutes minutes\nTotal Time: 45 minutes minutes\nMakes: 8 servings\nAuthor: Ali\nReview Pin Print\nADD AS A GOOGLE TRUSTED SOURCE\nThis Cabbage, Sausage and Potato Soup recipe is nice and hearty and comforting, it's full of the best savory flavors, and it's guaranteed to warm you right up!\nVideo\nEquipment\n▢\nSlotted Spoon\nIngredients\n0.5x 1x 2x 3x Custom\n1 pound kielbasa sausage* , sliced into bite-sized pieces\n2 tablespoons extra-virgin olive oil\n3 medium leeks , sliced into ⅛ inch rounds , white and pale green parts only\n2 medium carrots , peeled and diced\n1 stalk celery , diced\n1 small green cabbage , chopped into bite-sized pieces\n3 cloves garlic , minced\n6 cups chicken or vegetable stock\n1 pound red potatoes , diced\n1 tablespoon Italian seasoning , homemade or store-bought\n1 bay leaf\nKosher salt and freshly-cracked black pepper\nInstructions\n▢\nAdd sausage to a large stockpot and cook over medium-heat for 5-6 minutes, stirring and flipping occasionally, until the sausage is lightly browned. Use a slotted spoon to transfer the sausage to a separate plate, and set aside.\n▢\nAdd the olive oil, leeks, carrots and celery to the pan, and stir to combine. Sauté for 5 minutes, stirring occasionally. Then add the cabbage and garlic, and sauté for 4 more minutes, stirring occasionally.\n▢\nAdd the stock, potatoes, Italian seasoning, bay leaf, cooked sausage, and stir to combine. Continue cooking until the soup reaches a simmer. Then reduce heat to medium-low, cover, and simmer for 15 minutes, or until the potatoes are cooked and tender.\n▢\nRemove and discard the bay leaf. Taste and season with a few generous pinches of salt and black pepper as needed. (Also, depending on how seasoned your sausage is, feel free to stir in a extra few teaspoons of Italian seasoning if you think it needs some extra flavor. A pinch of crushed red pepper flakes will also help bring out the flavors.)\n▢\nServe warm. Or refrigerate in sealed containers for up to 3 days, or freeze for up to 3 months.\nNotes\n*Feel free to use traditional kielbasa sausage, or any kind of smoked pork, chicken, turkey, or vegan sausage that you'd like. (Bratwurst also works!)\n**If making this recipe gluten-free, be sure to double-check that your sausage is certified GF.\nAdditional Info\nCourse: Soup\nCuisine: American\nDid you make this? Let me know how it turned out in the comments below!\nShare This Post\nFacebook Tweet Pin Email\nPosted By Ali Martin\nUpdated Jul 16, 2025\nCategorized As:\nDairy-free Dinners Gluten-Free Recipes Pork Recipes Soup Recipes St. Patrick's Day Recipes\n720 Comments\nAbout Ali Martin\nHi, I'm Ali Martin! I created this site in 2009 to celebrate good food and gathering around the table. I live in San Diego with my husband and two young boys and love creating simple, reliable, delicious recipes that anyone can make!\nMore About Me\nRed Wine Braised Short Ribs\nCreamy Chicken Noodle Soup\n20 Delicious Ways To Use Leftover Turkey\nBrussels Sprouts Kale Salad\n4.87 from 419 votes ( 1 rating without comment )\nLeave a comment Cancel reply\n720 Comments\nThe family loved it as directed to make. To me it felt like a stew rather than a soup.\nReply\nRecipe please\nReply\nI added sauteed onions, andouli sausage and russett potatoes still turn out really good.\nReply\nYummy. I also make this Cajun Style. Cajun Seasoning, and or Old Bay, add Shrimp served over rice very respectable. Made it w Kidney Beans too. I prefer the Cajun seasoning. It’s very versatile when you need to clean out the fridge:)\nReply\nWow!\nYummy and easy!! I didn’t have leeks on hand, used sweet onion. Added red bell pepper because they needed to be used. Added my favorite seasonings. Husband raving about goodness on this cold and snowy day. So delicious- Thank you!\nReply",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://www.gimmesomeoven.com/cabbage-sausage-potato-soup/"
+}

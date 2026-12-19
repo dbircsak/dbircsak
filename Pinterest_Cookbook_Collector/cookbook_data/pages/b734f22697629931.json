@@ -1,0 +1,155 @@
+{
+  "recipe_id": "b734f22697629931",
+  "source_url": "https://www.delish.com/cooking/recipe-ideas/recipes/a49949/creme-brulee-french-toast-recipe/",
+  "boards": [
+    "Food"
+  ],
+  "pins": [
+    {
+      "board": "Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909832063615/",
+      "pin_title": "This may contain: two pieces of cake sitting on top of a white plate covered in powdered sugar"
+    }
+  ],
+  "collected_at": "2026-12-19T05:55:14.280555+00:00",
+  "page_title": "Best Crème Brûlée French Toast - How To Make Crème Brûlée French Toast",
+  "publisher": "Delish",
+  "canonical_hint": "https://www.delish.com/cooking/recipe-ideas/a62739895/creme-brulee-french-toast-casserole-recipe/",
+  "recipe_data": [
+    {
+      "name": "Crème Brûlée French Toast",
+      "description": "Challah is soaked in a custard mix made of rich egg yolks, cream, and granulated sugar, before being brûléed for a showstopping brunch main. ",
+      "author": {
+        "name": "Francesca Zani",
+        "url": "https://www.delish.com/author/246878/francesca-zani/",
+        "@type": "Person",
+        "alumniOf": {
+          "@type": "EducationalOrganization",
+          "name": "Associate in Culinary Arts and Bachelor’s in Applied Food Studies, with a concentration in Italian cuisine, from The Culinary Institute of America."
+        },
+        "description": "Ciao! Francesca Zani is a Food Editor at Delish specializing in recipe development, culinary production, food styling, on-camera hosting, and brand partnerships. She develops original recipes and produces multi-platform video content, working with internal talent and celebrities like Dan Barber, Priyanka Chopra, Eva Longoria, Nancy Silverton, and Carolina Gelen. Her work has included creating a Pizza of the Month for Charlie Palmer’s Aperibar and developing a signature martini for The Knickerbocker Hotel in partnership with Citymeals on Wheels. My self-shot brie crisps video went viral, reaching more than 2 million views on Instagram. She’s also Delish’s in-house Italian food expert, hosting educational and entertaining videos focused on ingredients, techniques, and global food culture.Before joining Delish, she was a Culinary Producer at Powerhouse Productions, where she worked on television series including the James Beard Award-nominated EatUp! New York, and served as lead stylist and producer for Jernard Wells’ cookbook, Southern Inspired. She loves dining out at top-rated restaurants, traveling to food cities that spark storytelling and content. Subscribe and follow her on Substack: Ciao Franki and @francescadzani. You’ll also find her sipping lattes, thrifting depression glass, making pasta on Sundays, sending memes to friends, practicing Italian, and taking drum lessons!",
+        "jobTitle": "Food Editor",
+        "image": "https://hips.hearstapps.com/scribe-users-prod/user_images/4dbb1046-3e02-4955-bddd-25247c6ed276.png",
+        "honorificPrefix": "Food Editor",
+        "email": "francesca.zani@hearst.com",
+        "knowsAbout": [
+          "Meals & Cooking",
+          "Kitchen Tips",
+          "Food Trends",
+          "Food News",
+          "Occasions"
+        ]
+      },
+      "recipeIngredient": [
+        "1 tbsp. unsalted butter, softened",
+        "1 (1-lb.) challah loaf, cut into 8 to 10 (1\" to 1/2\") slices",
+        "6 large egg yolks",
+        "1 large egg",
+        "2 1/2 c. heavy cream",
+        "1 tsp. vanilla bean paste or extract",
+        "1/4 tsp. kosher salt",
+        "1/3 c. (66 g.) plus 1/2 c. (100 g.) granulated sugar, divided"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Grease a 13\" x 9\" baking pan with butter. Arrange challah cut side down in prepared dish, making sure not to overlap; it’s okay if they fit a little snuggly."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "In a large bowl, whisk egg yolks, egg, cream, vanilla, salt, and 1/3 c. sugar until pale yellow and smooth. Pour egg mixture over bread. Using your fingers, gently press so bread is submerged. Let soak 10 to 15 minutes."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Arrange a rack in center of oven; preheat to 300°. Cover dish with foil."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Bake French toast until custard mixture around bread is slightly firm and pale yellow, and an instant-read thermometer inserted into custard registers 170° (to ensure eggs are cooked), 40 to 45 minutes."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Sprinkle remaining 1/2 c. sugar on top. Using a blow torch, caramelize the top (or broil, watching closely, until caramelized, 8 to 10 minutes)."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Let sit 10 to 15 minutes before serving."
+        }
+      ],
+      "prepTime": "PT10M",
+      "cookTime": "PT0S",
+      "totalTime": "PT1H20M",
+      "recipeYield": "6 - 8 serving(s)",
+      "recipeCategory": [
+        "brunch",
+        "Sunday lunch",
+        "breakfast",
+        "dessert"
+      ],
+      "recipeCuisine": [
+        "Sugar Cuisine",
+        "Granulated Sugar Cuisine",
+        "Bread Cuisine",
+        "Challah Cuisine",
+        "Vanilla Extract Cuisine",
+        "Vanilla Bean Paste Cuisine",
+        "Cream Cuisine",
+        "Heavy Cream Cuisine",
+        "Kosher Salt Cuisine",
+        "Butter Cuisine",
+        "Unsalted Butter Cuisine",
+        "Egg Yolk Cuisine",
+        "Custard Cuisine",
+        "European Cuisine",
+        "French Cuisine"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "calories": " 747 Calories",
+        "fatContent": "48 g",
+        "saturatedFatContent": "27 g",
+        "transFatContent": "1 g",
+        "cholesterolContent": "370 mg",
+        "sodiumContent": "449 mg",
+        "carbohydrateContent": "66 g",
+        "fiberContent": "2 g",
+        "sugarContent": "32 g",
+        "proteinContent": "14 g"
+      },
+      "image": [
+        {
+          "@type": "ImageObject",
+          "height": 1200,
+          "thumbnail": "https://hips.hearstapps.com/hmg-prod/images/sheet-pan-creme-brulee-french-index-671c1a8c72c8c.jpg?crop=0.502xw:1.00xh;0.478xw,0&resize=100:*",
+          "url": "https://hips.hearstapps.com/hmg-prod/images/sheet-pan-creme-brulee-french-index-671c1a8c72c8c.jpg?crop=0.502xw:1.00xh;0.478xw,0&resize=1200:*",
+          "width": 1200
+        },
+        {
+          "@type": "ImageObject",
+          "height": 900,
+          "thumbnail": "https://hips.hearstapps.com/hmg-prod/images/sheet-pan-creme-brulee-french-index-671c1a8c72c8c.jpg?crop=0.502xw:1.00xh;0.478xw,0&resize=100:*",
+          "url": "https://hips.hearstapps.com/hmg-prod/images/sheet-pan-creme-brulee-french-index-671c1a8c72c8c.jpg?crop=0.6664419728120435xw:1xh;center,top&resize=1200:*",
+          "width": 1200
+        },
+        {
+          "@type": "ImageObject",
+          "height": 675,
+          "thumbnail": "https://hips.hearstapps.com/hmg-prod/images/sheet-pan-creme-brulee-french-index-671c1a8c72c8c.jpg?crop=0.502xw:1.00xh;0.478xw,0&resize=100:*",
+          "url": "https://hips.hearstapps.com/hmg-prod/images/sheet-pan-creme-brulee-french-index-671c1a8c72c8c.jpg?crop=0.8885892970827247xw:1xh;center,top&resize=1200:*",
+          "width": 1200
+        }
+      ],
+      "url": "https://www.delish.com/cooking/recipe-ideas/a62739895/creme-brulee-french-toast-casserole-recipe/"
+    }
+  ],
+  "photo_urls": [
+    "https://hips.hearstapps.com/hmg-prod/images/sheet-pan-creme-brulee-french-index-671c1a8c72c8c.jpg?crop=0.502xw:1.00xh;0.478xw,0&resize=1200:*",
+    "https://hips.hearstapps.com/hmg-prod/images/sheet-pan-creme-brulee-french-index-671c1a8c72c8c.jpg?crop=0.6664419728120435xw:1xh;center,top&resize=1200:*",
+    "https://hips.hearstapps.com/hmg-prod/images/sheet-pan-creme-brulee-french-index-671c1a8c72c8c.jpg?crop=0.8885892970827247xw:1xh;center,top&resize=1200:*",
+    "https://hips.hearstapps.com/hmg-prod/images/sheet-pan-creme-brulee-french-index-671c1a8c72c8c.jpg?crop=1.00xw:1.00xh;0,0&resize=1200:*"
+  ],
+  "page_text": "PHOTO: MURRAY HALL; FOOD STYLING: TAYLOR ANN SPENCER\nYields:\n6 - 8 serving(s)\nPrep Time:\n10 mins\nTotal Time:\n1 hr 20 mins\nCal/Serv:\n747\nSave Print I made it\nThe kingdom of French toast has expanded to dessert territory, and I’m inviting you in. This custard-soaked breakfast staple, often grouped in a trio of carby favorites— waffles and pancakes —has so many iterations: stuffed with ricotta, soaked overnight with a pecan topping, and Hong Kong-style with peanut butter and sweetened condensed milk. Inspired by all these variations, I unlocked another French toast concept that I think you’re going to go back to many times again.\nThis crème brûlée French toast is done casserole-style, with 8 to 10 slices of bread snuggled together in a 13\" x 9\" pan. Everyone gets a serving, no worries there! The custard mixture, inspired by my own take on crème brûlée , is made with rich egg yolks, cream, and granulated sugar. Allowing the bread to soak will lead to a softer creamier pudding-like texture; however, it’s okay if certain sections, such as the center of the piece, are drier.\nThe other principal step here is the crackly golden sugar crusted top. Burnt sugar crunch meets warm eggy bread for a memorable French toast experience.\nStorage:\nStore the cooled French toast in the refrigerator in a covered dish or portion out into airtight containers. It should keep for up to 3 days. The French toast can be eaten cold or reheated low and slow in the oven at 325°.\nMake this recipe and let me know how it goes in the comments below!\nPHOTO: MURRAY HALL; FOOD STYLING: TAYLOR ANN SPENCER\nAdvertisement - Continue Reading Below\nMake this recipe faster with Cook Mode.\nDownload the Delish app for free!\nPrint I made it\nIngredients\nSee All Nutritional Information\n1 Tbsp. unsalted butter, softened\n1 ( 1-lb. ) challah loaf, cut into 8 to 10 (1\" to 1/2\") slices\n6 large egg yolks\n1 large egg\n2 1/2 cups heavy cream\n1 tsp. vanilla bean paste or extract\n1/4 tsp. kosher salt\n1/3 cup ( 66 g. ) plus 1/2 c. ( 100 g. ) granulated sugar, divided\nDirections\nStep 1 Grease a 13\" x 9\" baking pan with butter. Arrange challah cut side down in prepared dish, making sure not to overlap; it’s okay if they fit a little snuggly.\nStep 2 In a large bowl, whisk egg yolks, egg, cream, vanilla, salt, and 1/3 c. sugar until pale yellow and smooth. Pour egg mixture over bread. Using your fingers, gently press so bread is submerged. Let soak 10 to 15 minutes.\nStep 3 Arrange a rack in center of oven; preheat to 300°. Cover dish with foil.\nStep 4 Bake French toast until custard mixture around bread is slightly firm and pale yellow, and an instant-read thermometer inserted into custard registers 170° (to ensure eggs are cooked), 40 to 45 minutes.\nStep 5 Sprinkle remaining 1/2 c. sugar on top. Using a blow torch, caramelize the top (or broil, watching closely, until caramelized, 8 to 10 minutes).\nStep 6 Let sit 10 to 15 minutes before serving.\nI made it\nRate it\nPHOTO: MURRAY HALL; FOOD STYLING: TAYLOR ANN SPENCER\nAdvertisement - Continue Reading Below\nReaders Also Read\nClassic Chili\n40 mins\n45 Beyond-Cozy Winter Dinners\n46 Easy Bite-Sized Appetizer Recipes\n20 Best Slow-Cooker Chicken Recipes\nAdvertisement - Continue Reading Below\nGingerbread Cookies\n3 hrs 15 mins\nCreamy Tuscan Chicken\n45 mins\n35 Best Weeknight Chicken Dinners\nSimple Slow-Cooker & Crockpot Recipes\nCopycat Olive Garden Zuppa Toscana\n45 mins\nPrime Rib\n3 hrs 10 mins\n33 Best Weeknight Dinners\nBest Shepherd's Pie\n2 hrs\nAdvertisement - Continue Reading Below",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://www.delish.com/cooking/recipe-ideas/a62739895/creme-brulee-french-toast-casserole-recipe/"
+}

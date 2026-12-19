@@ -1,0 +1,17 @@
+{
+  "recipe_id": "d7cf7fd26874611c",
+  "source_url": "https://www.twopeasandtheirpod.com/chocolate-zucchini-bread/print/",
+  "boards": [
+    "Desserts"
+  ],
+  "pins": [
+    {
+      "board": "Desserts",
+      "pin_url": "https://www.pinterest.com/pin/183169909828884521/",
+      "pin_title": "This may contain: chocolate zucchini bread on a cutting board with two pieces cut out and the title overlay reads, chocolate zucchini bread"
+    }
+  ],
+  "collected_at": "2026-12-19T06:43:53.959484+00:00",
+  "status": "fetch_error",
+  "error": "Not an HTML recipe page (image/jpeg)"
+}

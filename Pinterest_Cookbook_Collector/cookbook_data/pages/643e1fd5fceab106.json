@@ -1,0 +1,115 @@
+{
+  "recipe_id": "643e1fd5fceab106",
+  "source_url": "https://www.tasteofhome.com/recipes/slow-cooker-barbacoa/",
+  "boards": [
+    "Food"
+  ],
+  "pins": [
+    {
+      "board": "Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909838853950/",
+      "pin_title": "Slow-Cooker Barbacoa"
+    }
+  ],
+  "collected_at": "2026-12-19T05:54:45.940757+00:00",
+  "page_title": "Slow-Cooker Barbacoa Recipe",
+  "publisher": "Taste of Home",
+  "canonical_hint": "https://www.tasteofhome.com/recipes/slow-cooker-barbacoa/",
+  "recipe_data": [
+    {
+      "name": "Slow-Cooker Barbacoa",
+      "description": "This slow-cooker barbacoa is simmered in lime juice, chipotle and cumin for a tender, flavorful beef dish. Top it with cilantro and a spritz of lime. Serve it with rice, tortillas or salad greens.",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "Perry Santanachote"
+        }
+      ],
+      "recipeIngredient": [
+        "1/4 cup lime juice",
+        "1/4 cup cider vinegar",
+        "3 chipotle peppers in adobo sauce",
+        "4 garlic cloves, thinly sliced",
+        "4 teaspoons ground cumin",
+        "3 teaspoons dried oregano",
+        "1-1/2 teaspoons pepper",
+        "3/4 teaspoon salt",
+        "1/2 teaspoon ground cloves",
+        "1 cup reduced-sodium chicken broth",
+        "1 boneless beef chuck roast (3 to 4 pounds)",
+        "3 bay leaves",
+        "RICE:",
+        "3 cups water",
+        "2 cups uncooked jasmine rice, rinsed and drained",
+        "3 tablespoons butter",
+        "1-1/2 teaspoons salt",
+        "1/2 cup minced fresh cilantro",
+        "2 tablespoons lime juice",
+        "Optional: sliced radishes, fresh cilantro leaves and lime wedges"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "name": "Blend the sauce",
+          "text": "Combine the lime juice, cider vinegar, chipotle peppers, garlic, cumin, oregano, pepper, salt and cloves in a blender. Cover and process until smooth. Add the chicken broth and pulse until well mixed.",
+          "image": "https://www.tasteofhome.com/wp-content/uploads/2025/02/Slow-Cooker-Barbacoa-TOHVS21_188730_BL_07_26_1.jpg?fit=700,1024"
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Prepare the roast",
+          "text": "Place the boneless beef chuck roast and bay leaves in a 5-quart slow cooker. Pour the blended sauce over the roast's top, ensuring it's evenly coated. Cover and cook on low for seven to nine hours or until the beef is tender and easily shreddable.",
+          "image": "https://www.tasteofhome.com/wp-content/uploads/2025/02/Slow-Cooker-Barbacoa-TOHVS21_188730_BL_07_26_3.jpg?fit=700,1024"
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Make the rice",
+          "text": "Start cooking the rice about 30 minutes before serving. In a large saucepan, combine the water, jasmine rice, butter and salt. Bring the mixture to a boil. Then, reduce the heat and simmer, covered, for 12 to 15 minutes or until the liquid is absorbed and the rice is tender. Remove from the heat, and stir in the cilantro and lime juice for freshness and flavor.",
+          "image": "https://www.tasteofhome.com/wp-content/uploads/2025/02/Slow-Cooker-Barbacoa-TOHVS21_188730_BL_07_26_4.jpg?fit=700,1024"
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Shred the beef",
+          "text": "Once the beef is fully cooked, remove it from the slow cooker and let it cool slightly. Discard the bay leaves, and skim excess fat from the cooking juices. Use two forks to shred the beef, then return it to the slow cooker to absorb more sauce.",
+          "image": "https://www.tasteofhome.com/wp-content/uploads/2025/02/Slow-Cooker-Barbacoa-TOHVS21_188730_BL_07_26_5.jpg?fit=700,1024"
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Serve the barbacoa",
+          "text": "Serve the slow-cooker beef barbacoa over the cilantro-lime rice and garnish with optional toppings like sliced radishes, fresh cilantro leaves and lime wedges. For a versatile meal, you can also use the barbacoa in tacos, burritos or nachos.",
+          "image": "https://www.tasteofhome.com/wp-content/uploads/2025/02/Slow-Cooker-Barbacoa-TOHVS21_188730_BL_07_26_6.jpg?fit=700,1024"
+        }
+      ],
+      "prepTime": "PT45M",
+      "cookTime": "PT07H00M",
+      "totalTime": "PT07H45M",
+      "recipeYield": "8 servings",
+      "recipeCategory": [
+        "Dinner"
+      ],
+      "recipeCuisine": "North America, Mexican",
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "calories": " 513 calories",
+        "fatContent": "21g fat (9g saturated fat)",
+        "cholesterolContent": "122mg cholesterol",
+        "sodiumContent": "882mg sodium",
+        "carbohydrateContent": "40g carbohydrate (1g sugars",
+        "fiberContent": "1g fiber)",
+        "proteinContent": "37g protein."
+      },
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://www.tasteofhome.com/wp-content/uploads/2025/02/Slow-Cooker-Barbacoa_EXPS_TOHD25_188730_ChristineMa_2.jpg",
+        "height": 1200,
+        "width": 1200
+      }
+    }
+  ],
+  "photo_urls": [
+    "https://www.tasteofhome.com/wp-content/uploads/2025/02/Slow-Cooker-Barbacoa_EXPS_TOHD25_188730_ChristineMa_2.jpg"
+  ],
+  "page_text": "How to Make Slow-Cooker Carne Asada\nHow to Make the Best Pulled Pork in Your Slow Cooker\n28 Slow Cooker BBQ Recipes\nHow to Make Irresistible Instant Pot Carnitas\nHow to Make Slow-Cooker Korean Beef\nHow to Fix Tough Meat in the Slow Cooker\n42 Mexican Crockpot Recipes\n38 of Our Favorite Slow-Cooker Beef Recipes\nHow to Make Low-Carb Keto Chili in a Slow Cooker\n5-Star Recipes You Can Toss in the Slow Cooker\n49 Favorite Slow-Cooker Pork Recipes\nHow to Make the Best Pot Roast in Your Slow Cooker\n94 Best Slow Cooker Recipes\nSlow Cooker Recipes from Around the World\nOur Favorite 5-Ingredient Slow-Cooker Recipes\n27 of Our Favorite Slow-Cooker Stew Recipes\n28 Unbelievably Tender Slow-Cooker Ribs\nThe Best Slow-Cooker Recipes of 2026\n28 Super Bowl Slow-Cooker Recipes\nTop 10 Slow Cooker Recipes\nSlow-Cooker Barbacoa Recipe photo by Christine Ma for Taste of Home TEST KITCHEN APPROVED\nSlow-Cooker Barbacoa\nSlow-Cooker Barbacoa Recipe photo by Christine Ma for Taste of Home TEST KITCHEN APPROVED\n44 Reviews\nTotal Time: Prep: 45 min. Cook: 7 hours\nBy Perry Santanachote\nRecipe by Aundrea McCormick, Denver, Colorado\nTested by Taste of Home Test Kitchen\nTaste of Home's Editorial Process\nUpdated on Mar. 04, 2025\nJump to Recipe Save Saved Saving\nGetting your Trinity Audio player ready...\nThis slow-cooker barbacoa is simmered in lime juice, chipotle and cumin for a tender, flavorful beef dish. Top it with cilantro and a spritz of lime. Serve it with rice, tortillas or salad greens.\nThis Mexican-inspired slow-cooker barbacoa recipe is packed with bold, smoky flavors and a tangy lime-cider vinegar sauce that will have your taste buds dancing.\nBarbacoa is traditionally made with beef, goat or lamb and slow-cooked to tender, juicy perfection. While the authentic version is roasted over an open fire, this barbacoa recipe in the slow-cooker is much more convenient for home kitchens. Learning how to make barbacoa in a slow cooker still delivers all the flavor with minimal effort. Serve this barbacoa slow-cooker recipe over cilantro-lime rice or use it in tacos , burritos or enchiladas .\nSlow-Cooker Barbacoa Ingredients\nLime juice: Lime adds a zesty brightness, balancing the richness of the beef.\nVinegar: Cider vinegar helps tenderize the beef during the long slow-cooking process.\nChipotles in adobo sauce: These smoky, spicy peppers add heat and depth to the dish. Their rich flavor is a hallmark of authentic barbacoa, providing the perfect spice.\nGarlic: Thinly sliced garlic infuses the dish with a pungent, savory aroma.\nGround spices: Cumin adds an earthy warmth, while oregano offers an herbal note. Together, these spices give the slow-cooker beef barbacoa a well-rounded, traditional Mexican flavor. Cloves add a hint of sweetness and spice for dimension.\nBroth: Using reduced-sodium chicken broth helps create a flavorful sauce without overwhelming the dish with salt.\nBoneless beef chuck roast: This cut of beef is ideal for slow-cooking. As it simmers, it becomes melt-in-your-mouth tender, perfect for shredding and soaking up the flavorful sauce.\nBay leaves: Bay leaves bring a subtle herbal flavor that complements the spices.\nCilantro-lime rice: Add butter, minced fresh cilantro and lime juice to freshly steamed jasmine rice for a bright, herbaceous side dish that goes perfectly with the barbacoa recipe in the slow cooker.\nDirections\nStep 1: Blend the sauce\nTASTE OF HOME\nCombine the lime juice, cider vinegar, chipotle peppers, garlic, cumin, oregano, pepper, salt and cloves in a blender.\nTASTE OF HOME\nCover and process until smooth. Add the chicken broth and pulse until well mixed.\nStep 2: Prepare the roast\nTASTE OF HOME\nPlace the boneless beef chuck roast and bay leaves in a 5-quart slow cooker. Pour the blended sauce over the roast’s top, ensuring it’s evenly coated. Cover and cook on low for seven to nine hours or until the beef is tender and easily shreddable.\nStep 3: Make the rice\nTASTE OF HOME\nStart cooking the rice about 30 minutes before serving. In a large saucepan, combine the water, jasmine rice, butter and salt. Bring the mixture to a boil. Then, reduce the heat and simmer, covered, for 12 to 15 minutes or until the liquid is absorbed and the rice is tender. Remove from the heat, and stir in the cilantro and lime juice for freshness and flavor.\nStep 4: Shred the beef\nTASTE OF HOME\nOnce the beef is fully cooked, remove it from the slow cooker and let it cool slightly. Discard the bay leaves, and skim excess fat from the cooking juices. Use two forks to shred the beef, then return it to the slow cooker to absorb more sauce.\nStep 5: Serve the barbacoa\nTASTE OF HOME\nServe the slow-cooker beef barbacoa over the cilantro-lime rice and garnish with optional toppings like sliced radishes, fresh cilantro leaves and lime wedges.\nFor a versatile meal, you can also use the barbacoa in tacos, burritos or nachos.\nCHRISTINE MA FOR TASTE OF HOME\nSlow-Cooker Barbacoa Variations\nTry in tacos: Serve the shredded beef in soft corn tortillas with pico de gallo, avocado slices and a squeeze of lime for a delicious taco night.\nUse in a salad: For a lighter option, serve the barbacoa over a bed of mixed greens with avocado, black beans, corn and a drizzle of chipotle-lime dressing.\nHow to Store Slow-Cooker Barbacoa\nAfter the barbacoa in the slow cooker has cooled, store it in an airtight container in the refrigerator for up to three days. Be sure to include some of the cooking juices to keep the beef moist.\nCan you freeze barbacoa?\nTo freeze, let the barbacoa cool completely. Place the meat and cooking juices in a freezer-safe container or bag, separating it into portions if desired. Freeze for up to three months. Thaw it in the refrigerator overnight before reheating.\nHow do you reheat barbacoa?\nReheat the barbacoa in a skillet over medium heat, adding a little bit of broth or water if necessary to prevent it from drying out. You can also reheat it in the microwave or in a slow cooker on the warm setting.\nCan you make barbacoa in the slow cooker ahead of time?\nYou can prepare the barbacoa recipe in the slow cooker up to two days in advance and store it in the refrigerator. When you’re ready to serve, reheat the meat in the slow cooker or on the stovetop with a little bit of the reserved cooking liquid.\nSlow-Cooker Barbacoa Tips\nCHRISTINE MA FOR TASTE OF HOME\nWhat does barbacoa mean?\nBarbacoa is the Spanish word for “barbecue.” It traditionally refers to a Mexican method of slow-cooking beef, goat or lamb over an open fire or in a pit. Today, it is often prepared in slow cookers or pressure cookers.\nWhat does barbacoa taste like?\nBarbacoa is juicy, tender and packed with flavor. The combination of chipotle peppers, lime and spices gives it a smoky, spicy and slightly tangy taste.\nHow do you serve slow-cooker barbacoa?\nBarbacoa can be served over rice; in tacos, burritos and enchiladas; or as a topping for nachos and salads. We recommend garnishing slow-cooker beef barbacoa with lime wedges, fresh cilantro, and perhaps some guacamole or salsa .\nWatch How to Make Slow-Cooker Barbacoa\nⓘ\nback to content\nTEST KITCHEN APPROVED\nSlow-Cooker Barbacoa\nContest Winner\n44 Reviews Add your review\nYield: 8 servings\nPrep: 45 min\nCook: 7 hours\nSave Saved Saving email print\nIngredients\n1/4 cup lime juice\n1/4 cup cider vinegar\n3 chipotle peppers in adobo sauce\n4 garlic cloves, thinly sliced\n4 teaspoons ground cumin\n3 teaspoons dried oregano\n1-1/2 teaspoons pepper\n3/4 teaspoon salt\n1/2 teaspoon ground cloves\n1 cup reduced-sodium chicken broth\n1 boneless beef chuck roast (3 to 4 pounds)\n3 bay leaves\nRICE:\n3 cups water\n2 cups uncooked jasmine rice, rinsed and drained\n3 tablespoons butter\n1-1/2 teaspoons salt\n1/2 cup minced fresh cilantro\n2 tablespoons lime juice\nOptional: sliced radishes, fresh cilantro leaves and lime wedges\nText Ingredients\nShop Recipe\nDirections\n1\nPlace the first 9 ingredients in a blender; cover and process until smooth. Add broth; pulse to combine.\n2\nPlace roast and bay leaves in a 4- or 5-qt. slow cooker; pour sauce over top. Cook, covered, on low until meat is tender, 7-9 hours.\n3\nPrepare rice about 30 minutes before serving. In a large saucepan, combine water, rice, butter and salt; bring to a boil. Reduce heat; simmer, covered, until liquid is absorbed and rice is tender, 12-15 minutes. Remove from heat; gently stir in cilantro and lime juice.\n4\nRemove roast from slow cooker; cool slightly. Discard bay leaves and skim fat from cooking juices. Shred beef with 2 forks; return to slow cooker. Serve with rice and, if desired, radishes, cilantro and limes.\nNutrition Facts\n1/2 cup beef mixture with 2/3 cup cooked rice: 513 calories, 21g fat (9g saturated fat), 122mg cholesterol, 882mg sodium, 40g carbohydrate (1g sugars, 1g fiber), 37g protein.\nAuthor\nPerry Santanachote\nPerry is an accomplished recipe developer, writer and photographer, creating everything from health-focused meals to viral recipes for titles like Thrillist, Food & Wine, Serious Eats and Eating Well. She is also a product tester for any and all kinds of recipes and kitchen gadgets for Consumer Reports and Good Housekeeping.\nRead More\n'Tis the Season\nFestive Feast Holiday Potluck Recipes No One Thinks to Bring\nCozy Treats Cookies to Bake All Season Long\nCrowd-Pleaser Easy, Festive Christmas Appetizers\nSeason of Giving This Is the Best Gift for Bakers\nMy husband adores this slow-cooker barbacoa simmered in lime juice, chipotle and cumin. He would eat it one a week if I would make it that often! We have it over rice with cilantro and a spritz of lime. —Aundrea McCormick, Denver, Colorado\nRecipe Creator\nThis reviews section is powered by Viafoura, whose privacy policy governs its data practices.",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://www.tasteofhome.com/recipes/slow-cooker-barbacoa/"
+}

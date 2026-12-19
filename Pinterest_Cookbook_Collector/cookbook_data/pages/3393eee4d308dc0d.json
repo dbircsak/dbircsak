@@ -1,0 +1,111 @@
+{
+  "recipe_id": "3393eee4d308dc0d",
+  "source_url": "https://delicrunch.co/chicken-kabobs/",
+  "boards": [
+    "Food"
+  ],
+  "pins": [
+    {
+      "board": "Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909841246867/",
+      "pin_title": "Oven-Baked Chicken Kabobs Recipe with Vegetables"
+    }
+  ],
+  "collected_at": "2026-12-19T05:54:13.025179+00:00",
+  "page_title": "Juicy Grilled Chicken Kabobs Recipe with Vegetablesmenu iconFacebookInstagramPinterestsearch iconFacebookInstagramPinterest",
+  "publisher": "Delicious Crunch",
+  "canonical_hint": "https://delicrunch.co/chicken-kabobs/",
+  "recipe_data": [
+    {
+      "name": "Chicken Kabobs with Vegetables",
+      "description": "It's time to make the best chicken kabobs recipe with the juiciest and tastiest chicken meat! Also adding bright and colorful vegetables in a flavorful honey and soy sauce marinade!",
+      "author": {
+        "@type": "Person",
+        "name": "Shem",
+        "url": "https://delicrunch.co/about/"
+      },
+      "recipeIngredient": [
+        "1/4 cup olive oil",
+        "1/3 cup soy sauce",
+        "1/4 cup honey",
+        "2 cloves garlic (minced)",
+        "1/2 teaspoon salt",
+        "1/2 teaspoon pepper",
+        "1 pound chicken breast (cut into 1 inch cube, you may also use skinless boneless chicken thighs)",
+        "1 yellow bell pepper (cut into 1 inch size)",
+        "1 red bell pepper (cut into 1 inch size)",
+        "1 zucchini (cut into 1 inch size)",
+        "1 red onion (cut into 1 inch size)",
+        "fresh parsley (chopped, to sprinkle)"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Prepare the marinade by combining the oil, soy sauce, honey, garlic, salt and pepper together in a large bowl.",
+          "name": "Prepare the marinade by combining the oil, soy sauce, honey, garlic, salt and pepper together in a large bowl.",
+          "url": "https://delicrunch.co/chicken-kabobs/#wprm-recipe-2471-step-0-0"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Add the chicken to the marinade. Make sure to coat the chicken well with the marinade. Cover and let it marinate in the fridge for 1 hour or more. (Do not add the veggies on the marinade, they'll get soggy and make the mixture watery).",
+          "name": "Add the chicken to the marinade. Make sure to coat the chicken well with the marinade. Cover and let it marinate in the fridge for 1 hour or more. (Do not add the veggies on the marinade, they'll get soggy and make the mixture watery).",
+          "url": "https://delicrunch.co/chicken-kabobs/#wprm-recipe-2471-step-0-1"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "If using wood skewers, prepare the wood skewers and the grill. Soak the wood skewers in water for 20 minutes or so to make it easier to insert the chicken.",
+          "name": "If using wood skewers, prepare the wood skewers and the grill. Soak the wood skewers in water for 20 minutes or so to make it easier to insert the chicken.",
+          "url": "https://delicrunch.co/chicken-kabobs/#wprm-recipe-2471-step-0-2"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Thread the chicken and vegetables alternately into the wood skewers. Cook for 5 to 6 minutes each side using any cooking options below.",
+          "name": "Thread the chicken and vegetables alternately into the wood skewers. Cook for 5 to 6 minutes each side using any cooking options below.",
+          "url": "https://delicrunch.co/chicken-kabobs/#wprm-recipe-2471-step-0-3"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Cooking Options:Outdoor Grill: Preheat your grill to medium-high heat. Place the skewers directly on the grates and cook for about 10–12 minutes, turning occasionally until the chicken is fully cooked and nicely charred.Stovetop Grill Pan: Heat a grill pan over medium-high heat and brush lightly with oil. Cook the skewers for 10–12 minutes, turning them now and then until the chicken is tender and has grill marks.Oven Broiler: If you prefer using the oven, switch to the broiler setting. Arrange the skewers on a sheet pan in a single layer, drizzle with oil, and broil until golden and cooked through (10-12 minutes). Flip from time to time.",
+          "name": "Cooking Options:Outdoor Grill: Preheat your grill to medium-high heat. Place the skewers directly on the grates and cook for about 10–12 minutes, turning occasionally until the chicken is fully cooked and nicely charred.Stovetop Grill Pan: Heat a grill pan over medium-high heat and brush lightly with oil. Cook the skewers for 10–12 minutes, turning them now and then until the chicken is tender and has grill marks.Oven Broiler: If you prefer using the oven, switch to the broiler setting. Arrange the skewers on a sheet pan in a single layer, drizzle with oil, and broil until golden and cooked through (10-12 minutes). Flip from time to time.",
+          "url": "https://delicrunch.co/chicken-kabobs/#wprm-recipe-2471-step-0-4"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "While cooking, you can brush some of the marinade to the skewers. Sprinkle with parsley when ready to serve.",
+          "name": "While cooking, you can brush some of the marinade to the skewers. Sprinkle with parsley when ready to serve.",
+          "url": "https://delicrunch.co/chicken-kabobs/#wprm-recipe-2471-step-0-5"
+        }
+      ],
+      "prepTime": "PT15M",
+      "cookTime": "PT20M",
+      "totalTime": "PT95M",
+      "recipeYield": [
+        "12",
+        "12 sticks"
+      ],
+      "recipeCategory": [
+        "Main Dish"
+      ],
+      "recipeCuisine": [
+        "American",
+        "Asian"
+      ],
+      "image": [
+        "https://delicrunch.co/wp-content/uploads/2020/07/chicken_kabobs_1200.jpg",
+        "https://delicrunch.co/wp-content/uploads/2020/07/chicken_kabobs_1200-500x500.jpg",
+        "https://delicrunch.co/wp-content/uploads/2020/07/chicken_kabobs_1200-500x375.jpg",
+        "https://delicrunch.co/wp-content/uploads/2020/07/chicken_kabobs_1200-480x270.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://delicrunch.co/wp-content/uploads/2020/07/chicken_kabobs_1200.jpg",
+    "https://delicrunch.co/wp-content/uploads/2020/07/chicken_kabobs_1200-500x500.jpg",
+    "https://delicrunch.co/wp-content/uploads/2020/07/chicken_kabobs_1200-500x375.jpg",
+    "https://delicrunch.co/wp-content/uploads/2020/07/chicken_kabobs_1200-480x270.jpg"
+  ],
+  "page_text": "12.1K shares\nJump to Recipe\nIt's time to make the best chicken kabobs recipe with the juiciest and tastiest chicken meat! Also adding bright and colorful vegetables in a flavorful honey and soy sauce marinade. Grilled either on the hot grill, stovetop or broiled in the oven. They are perfect for BBQs, summer parties, or weeknight dinners.\nWant to Save This Recipe?\nEnter your email & I'll send it to your inbox. Plus, get great new recipes from me every week!\nContent Summary hide\nWhy You'll Love This\nIngredients\nSteps\nHow to Easily Thread the Meat into the Skewers?\nCooking Options:\nHelpful Tips\nStorage and Reheating\nFAQ\n📖Recipe Card\nWhy You'll Love This\nFood always feels more fun on a stick, and these chicken kabobs are proof. They're juicy, flavorful, and full of texture from the mix of marinated chicken and tender-crisp veggies. Perfect for sharing, this dish works well for gatherings like the 4th of July, game days, or outdoor picnics. Just place a platter on the table and watch them disappear.\nIngredients\nNow, let's talk about this chicken kabobs recipe.\nBoneless, skinless chicken breasts in 1-inch chunks . You can also use boneless thighs if you want your kabobs to be a bit heartier and fattier. I prefer lean chicken but see what works for you.\nVegetables: red and yellow bell peppers, zucchini, and red onion . All are cut into 1-inch segments. We'll be alternating the chicken with the veggies for a gorgeous rainbow effect.\nMarinade . We'll combine olive oil, soy sauce, honey, minced garlic, and a few pinches of salt and pepper in a bowl. We're marinating the chicken. Leave out the veggies though as they will make the mixture watery. And you want them crunchy and nice on the grill.\nSteps\nMarinate the Chicken . Make sure everything is well coated. Do not add the veggies on the marinade, they will get soggy and will make the marinade watery.\nLet It Rest. Cover the bowl and refrigerate for about an hour to let the flavors soak in. For a stronger flavor, you can marinate overnight.\nPrepare the Skewers. If you're using wooden skewers, soak them in water for about 20 minutes to prevent burning.\nAssemble the Kabobs. Thread the marinated chicken, bell peppers, zucchini, and onion alternately onto the skewers for a colorful look.\nGrill the Kabobs. Place the skewers on a hot grill (or grill pan on the stovetop) and cook for about 5-6 minutes per side, or until the chicken is cooked through and lightly charred.\nOven Option. If using the oven, set it to the broiler setting. Arrange the skewers in a single layer on a sheet pan, drizzle with a little oil, and broil for 5 to 10 minutes, flipping halfway through until cooked through.\nFinish and Serve. Sprinkle a handful of chopped parsley over the kabobs before serving for a bright, fresh touch.\nHow to Easily Thread the Meat into the Skewers?\nYou can either use stainless steel skewer sticks (affiliate link) or bamboo skewers (affiliate link). If using bamboo skewers, make sure to soak the sticks in a container with cold water for 20-30 minutes for easy threading.\nCooking Options:\nOutdoor Grill: Preheat your grill to medium-high heat. Place the skewers directly on the grates and cook for about 10-12 minutes, turning occasionally until the chicken is fully cooked and nicely charred.\nStovetop Grill Pan: Heat a grill pan over medium-high heat and brush lightly with oil. Cook the skewers for 10-12 minutes, turning them now and then until the chicken is tender and has grill marks.\nOven Broiler: If you prefer using the oven, switch to the broiler setting. Arrange the skewers on a sheet pan in a single layer, drizzle with oil, and broil until golden and cooked through.\nHelpful Tips\nCut the chicken and vegetables into even sizes for uniform cooking.\nDon't skip the marinating time. It's the secret to juicy, flavorful meat.\nAvoid overcrowding the grill or pan to get that perfect sear.\nStorage and Reheating\nStore leftovers in an airtight container in the fridge for up to a few days. Reheat in a skillet or oven until warmed through (they stay juicy and flavorful even the next day.)\nFAQ\nCan I use chicken thighs instead of chicken breast?\nYes. Thighs add more flavor and tend to stay juicier on the grill.\nCan I make the skewers ahead of time?\nYou can prep the veggies and marinate the chicken a day in advance. Assemble and keep the skewers covered in the fridge until ready to grill.\nOther Chicken Recipes on the blog:\nCreamy Chicken Mushroom\nChicken Adobo\nChicken Teriyaki\n📖Recipe Card\nChicken Kabobs with Vegetables\nShem\nIt's time to make the best chicken kabobs recipe with the juiciest and tastiest chicken meat! Also adding bright and colorful vegetables in a flavorful honey and soy sauce marinade!\n5 from 2 votes\nPrint Recipe Pin Recipe\nPrep Time 15 minutes mins\nCook Time 20 minutes mins\nMarinating Time 1 hour hr\nTotal Time 1 hour hr 35 minutes mins\nCourse Main Dish\nCuisine American, Asian\nServings 12 sticks\nWant to Save This Recipe?\nEnter your email & I'll send it to your inbox. Plus, get great new recipes from me every week!\nEquipment\ngrill pan if grilling on stovetop\nwood or stainless steel bbq skewers\nIngredients\nChicken Kabobs Marinade\n¼ cup olive oil\n⅓ cup soy sauce\n¼ cup honey\n2 cloves garlic minced\n½ teaspoon salt\n½ teaspoon pepper\nChicken and Vegetables\n1 pound chicken breast cut into 1 inch cube, you may also use skinless boneless chicken thighs\n1 yellow bell pepper cut into 1 inch size\n1 red bell pepper cut into 1 inch size\n1 zucchini cut into 1 inch size\n1 red onion cut into 1 inch size\nfresh parsley chopped, to sprinkle\nInstructions\nPrepare the marinade by combining the oil, soy sauce, honey, garlic, salt and pepper together in a large bowl.\nAdd the chicken to the marinade. Make sure to coat the chicken well with the marinade. Cover and let it marinate in the fridge for 1 hour or more. (Do not add the veggies on the marinade, they'll get soggy and make the mixture watery).\nIf using wood skewers, prepare the wood skewers and the grill. Soak the wood skewers in water for 20 minutes or so to make it easier to insert the chicken.\nThread the chicken and vegetables alternately into the wood skewers. Cook for 5 to 6 minutes each side using any cooking options below.\nCooking Options:\nOutdoor Grill: Preheat your grill to medium-high heat. Place the skewers directly on the grates and cook for about 10-12 minutes, turning occasionally until the chicken is fully cooked and nicely charred.\nStovetop Grill Pan: Heat a grill pan over medium-high heat and brush lightly with oil. Cook the skewers for 10-12 minutes, turning them now and then until the chicken is tender and has grill marks.\nOven Broiler: If you prefer using the oven, switch to the broiler setting. Arrange the skewers on a sheet pan in a single layer, drizzle with oil, and broil until golden and cooked through (10-12 minutes). Flip from time to time.\nWhile cooking, you can brush some of the marinade to the skewers. Sprinkle with parsley when ready to serve.\nKeyword kabobs, kebabs, skewers\nMore Chicken\n15+ Easy Leftover Turkey Recipes\n40+ Best Rotisserie Chicken Recipes\n40 Best Chicken Casserole Recipes\n25 Best Asian Chicken Recipes\n12.1K shares\nComments\nLeave a Comment Cancel reply\nThese are absolutely delicious! My husband said that recipe is a keeper, definitely making again! Thanks!\nReply\nI am trying these as we speak. I hope they are good. My husband is cooking them on the grill.\nReply",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://delicrunch.co/chicken-kabobs/"
+}

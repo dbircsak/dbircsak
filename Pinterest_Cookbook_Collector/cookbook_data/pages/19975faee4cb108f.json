@@ -1,0 +1,127 @@
+{
+  "recipe_id": "19975faee4cb108f",
+  "source_url": "https://www.chilitochoc.com/stuffed-chicken-with-sundried-tomatoes/",
+  "boards": [
+    "Food"
+  ],
+  "pins": [
+    {
+      "board": "Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909839627688/",
+      "pin_title": "Sun Dried Tomato Stuffed Chicken - Chili to Choc"
+    }
+  ],
+  "collected_at": "2026-12-19T05:54:38.826069+00:00",
+  "page_title": "Sun Dried Tomato Stuffed Chicken - Chili to ChocFacebookInstagramPinterestYouTubemenu iconsubscribesearch icon",
+  "publisher": "Chili to Choc",
+  "canonical_hint": "https://www.chilitochoc.com/stuffed-chicken-with-sundried-tomatoes/",
+  "recipe_data": [
+    {
+      "name": "Sun Dried Tomato Stuffed Chicken",
+      "description": "Chicken breasts are stuffed with a flavorful mix of sun-dried tomatoes, cheese, and herbs, then pan-fried to juicy perfection in garlic-infused oil. This easy yet elegant dish is perfect for a weeknight dinner or a special occasion.",
+      "author": {
+        "@id": "https://www.chilitochoc.com/#/schema/person/2b9d487de29c6328529a7ccd466b0bf3"
+      },
+      "recipeIngredient": [
+        "2 chicken boneless breasts (~200g (7oz) each)",
+        "1 tsp salt",
+        "1 tsp ground black pepper",
+        "1/2 tsp ginger powder",
+        "1/2 tsp garlic powder",
+        "1 tbsp olive oil",
+        "2-3 garlic cloves (thinly sliced)",
+        "1/2 cup Gouda cheese",
+        "1/2 cup sundried tomatoes (sliced)",
+        "15-20 leaves baby spinach",
+        "1/2 tsp dried basil (optional)"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Slice each chicken breast in the middle but don’t cut all the way through. It should look like a pocket.",
+          "name": "Slice each chicken breast in the middle but don’t cut all the way through. It should look like a pocket.",
+          "url": "https://www.chilitochoc.com/stuffed-chicken-with-sundried-tomatoes/#wprm-recipe-1212-step-0-0"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Mix together salt, black pepper, ginger garlic powder and olive oil. Slather this all over the outside and inside of the chicken breasts. Leave for at least 30 mins.",
+          "name": "Mix together salt, black pepper, ginger garlic powder and olive oil. Slather this all over the outside and inside of the chicken breasts. Leave for at least 30 mins.",
+          "url": "https://www.chilitochoc.com/stuffed-chicken-with-sundried-tomatoes/#wprm-recipe-1212-step-0-1"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Open the chicken and place some Gouda cheese first, then add sundried tomatoes and finally add some baby spinach. Sprinkle some dried basil leaves on top (optional) and then seal with two toothpicks (each breast) threaded along the edges of the chicken. This will prevent the stuffing from falling out.",
+          "name": "Open the chicken and place some Gouda cheese first, then add sundried tomatoes and finally add some baby spinach. Sprinkle some dried basil leaves on top (optional) and then seal with two toothpicks (each breast) threaded along the edges of the chicken. This will prevent the stuffing from falling out.",
+          "url": "https://www.chilitochoc.com/stuffed-chicken-with-sundried-tomatoes/#wprm-recipe-1212-step-0-2"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Heat some olive oil in a pan, put the chicken and cook each side for approximately 5-8 mins. Cover the pan in between.",
+          "name": "Heat some olive oil in a pan, put the chicken and cook each side for approximately 5-8 mins. Cover the pan in between.",
+          "url": "https://www.chilitochoc.com/stuffed-chicken-with-sundried-tomatoes/#wprm-recipe-1212-step-0-3"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "When the chicken is almost cooked add the garlic cloves to the oil and let them roast. Take a spoon and pour that oil on the chicken to infuse it with the garlic flavour and also to give it colour.",
+          "name": "When the chicken is almost cooked add the garlic cloves to the oil and let them roast. Take a spoon and pour that oil on the chicken to infuse it with the garlic flavour and also to give it colour.",
+          "url": "https://www.chilitochoc.com/stuffed-chicken-with-sundried-tomatoes/#wprm-recipe-1212-step-0-4"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Take out the chicken and let rest for a few mins before serving.",
+          "name": "Take out the chicken and let rest for a few mins before serving.",
+          "url": "https://www.chilitochoc.com/stuffed-chicken-with-sundried-tomatoes/#wprm-recipe-1212-step-0-5"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Top with some more fresh baby spinach, sundried tomatoes and serve with a side of grilled vegetables.",
+          "name": "Top with some more fresh baby spinach, sundried tomatoes and serve with a side of grilled vegetables.",
+          "url": "https://www.chilitochoc.com/stuffed-chicken-with-sundried-tomatoes/#wprm-recipe-1212-step-0-6"
+        }
+      ],
+      "prepTime": "PT10M",
+      "cookTime": "PT20M",
+      "totalTime": "PT30M",
+      "recipeYield": [
+        "2"
+      ],
+      "recipeCategory": [
+        "Main Course"
+      ],
+      "recipeCuisine": [
+        "American"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "calories": "551 kcal",
+        "carbohydrateContent": "20 g",
+        "proteinContent": "43 g",
+        "fatContent": "35 g",
+        "saturatedFatContent": "15 g",
+        "transFatContent": "0.1 g",
+        "cholesterolContent": "140 mg",
+        "sodiumContent": "1755 mg",
+        "fiberContent": "4 g",
+        "sugarContent": "12 g",
+        "unsaturatedFatContent": "18 g",
+        "servingSize": "1 serving"
+      },
+      "image": [
+        "https://www.chilitochoc.com/wp-content/uploads/2019/12/stuffed-chicken-4-scaled-e1634115675577.jpg",
+        "https://www.chilitochoc.com/wp-content/uploads/2019/12/stuffed-chicken-4-scaled-e1634115656751-500x500.jpg",
+        "https://www.chilitochoc.com/wp-content/uploads/2019/12/stuffed-chicken-4-scaled-e1634115656751-500x375.jpg",
+        "https://www.chilitochoc.com/wp-content/uploads/2019/12/stuffed-chicken-4-scaled-e1634115656751-480x270.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://www.chilitochoc.com/wp-content/uploads/2019/12/stuffed-chicken-4-scaled-e1634115675577.jpg",
+    "https://www.chilitochoc.com/wp-content/uploads/2019/12/stuffed-chicken-4-scaled-e1634115656751-500x500.jpg",
+    "https://www.chilitochoc.com/wp-content/uploads/2019/12/stuffed-chicken-4-scaled-e1634115656751-500x375.jpg",
+    "https://www.chilitochoc.com/wp-content/uploads/2019/12/stuffed-chicken-4-scaled-e1634115656751-480x270.jpg"
+  ],
+  "page_text": "Jump to Recipe\nSun Dried Tomato Stuffed Chicken is an easy yet fancy grilled chicken recipe that makes plain chicken breast desirable again. This stuffed chicken is bursting with flavours from the tartness of sundried tomatoes to the mild and nutty Gouda cheese to the freshness of baby spinach to the garlic-infused oil.\nThe possibilities with stuffed chicken are endless and the best part is how it elevates boring old chicken breasts. And it may look complex and fancy but trust me it is super simple.\nYou just slice the chicken breasts, season them and then stuff with whatever you love, in today's recipe we are doing a combination of sun dried tomatoes, baby spinach and Gouda cheese.\nCook in your grill pan and voila you have it, a delicious chicken breast oozing with cheese and the exquisite sundried tomatoes.\nJuicy and moist from the inside and beautifully charred from the outside this dish will soon become your family favorite.\nHow To Make Sun Dried Tomato Stuffed Chicken\nSlice the chicken breast lengthwise, add the seasonings and place the Gouda cheese .\nTop it off with some sun dried tomatoes .\nFinally add the baby spinach and close the chicken breast.\nSeal it with a toothpick or a thread.\nAdd some oil in a pan and cook the stuffed chicken breasts , with some sliced garlic in the pan.\nWhen the stuffed chicken is fully cooked and slightly charred from both sides, remove from the pan and serve .\nVariations\nMix and match your favorite fillings to create a deliciously stuffed chicken breast. Try adding:\nMushrooms\nCaramelized onions\nMozzarella cheese\nBasil pesto\nCherry tomatoes\nBroccoli\nFeta cheese\nRoasted peppers\nAsparagus\nAnd if you have some leftover sun-dried tomatoes make sure you try out my super flavorful Pasta with Pesto Rosso (sun-dried tomato pesto).\nMore Fancy Dinner Recipes\nChicken Shawarma Bowl\nChicken Schnitzel with Mushroom Sauce\nFirecracker Chicken\nLet's stay connected! Follow me on Instagram , Facebook and Pinterest for the latest updates. And subscribe to my YouTube channel for video recipes.\n📖 Recipe\nSun Dried Tomato Stuffed Chicken\nChicken breasts are stuffed with a flavorful mix of sun-dried tomatoes, cheese, and herbs, then pan-fried to juicy perfection in garlic-infused oil. This easy yet elegant dish is perfect for a weeknight dinner or a special occasion.\n4.78 from 9 votes\nPrint Pin Rate\nPrep Time: 10 minutes mins\nCook Time: 20 minutes mins\nTotal Time: 30 minutes mins\nServings: 2\nAuthor: Qashang\nIngredients\n2 chicken boneless breasts ~200g (7oz) each\n1 teaspoon salt\n1 teaspoon ground black pepper\n½ teaspoon ginger powder\n½ teaspoon garlic powder\n1 tablespoon olive oil\n2-3 garlic cloves thinly sliced\nFOR THE STUFFING\n½ cup Gouda cheese\n½ cup sundried tomatoes sliced\n15-20 leaves baby spinach\n½ teaspoon dried basil optional\nCook Mode Prevent your screen from going dark\nInstructions\nSlice each chicken breast in the middle but don't cut all the way through. It should look like a pocket.\nMix together salt, black pepper, ginger garlic powder and olive oil. Slather this all over the outside and inside of the chicken breasts. Leave for at least 30 mins.\nOpen the chicken and place some Gouda cheese first, then add sundried tomatoes and finally add some baby spinach. Sprinkle some dried basil leaves on top (optional) and then seal with two toothpicks (each breast) threaded along the edges of the chicken. This will prevent the stuffing from falling out.\nHeat some olive oil in a pan, put the chicken and cook each side for approximately 5-8 mins. Cover the pan in between.\nWhen the chicken is almost cooked add the garlic cloves to the oil and let them roast. Take a spoon and pour that oil on the chicken to infuse it with the garlic flavour and also to give it colour.\nTake out the chicken and let rest for a few mins before serving.\nTop with some more fresh baby spinach, sundried tomatoes and serve with a side of grilled vegetables.\nNotes\nIf you are buying dried sundried tomatoes rather than the ones packed in oil you'll need to rehydrate them. Before using put them in a microwave-safe bowl and add some salt. Microwave for 2 mins and let sit for an hour till they are soft. Use them straightway or leave them in olive oil for a couple of hours and add some oregano. The oil can be later used to flavour any dish or in your normal cooking procedure.\nNutrition\nCalories: 551 kcal | Carbohydrates: 20 g | Protein: 43 g | Fat: 35 g | Saturated Fat: 15 g | Polyunsaturated Fat: 4 g | Monounsaturated Fat: 14 g | Trans Fat: 0.1 g | Cholesterol: 140 mg | Sodium: 1755 mg | Potassium: 1353 mg | Fiber: 4 g | Sugar: 12 g | Vitamin A: 1378 IU | Vitamin C: 14 mg | Calcium: 482 mg | Iron: 4 mg\nDid you make this recipe? Please leave a star rating and a review in the comments. You can also tag @chilitochoc on Instagram. I love hearing your feedback!\nPIN IT FOR LATER\nMore Chicken Recipes\nChicken Cheese Handi\nChicken Alfredo Stuffed Potatoes\nBang Bang Chicken Bowl\nAir Fryer Tandoori Chicken Wings\nReader Interactions\nComments\n4.78 from 9 votes ( 8 ratings without comment )\nLeave a Review Cancel reply\nThis site uses Akismet to reduce spam. Learn how your comment data is processed.\nInstead of using toothpicks to seal up the pocket with baking twine work just as well\nReply\nI love this recipe. It’s so easy to make and it always comes out perfect. With a salad and pasta on the side, it’s complete and so satisfying. Great to serve my guests as well!\nReply",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://www.chilitochoc.com/stuffed-chicken-with-sundried-tomatoes/"
+}

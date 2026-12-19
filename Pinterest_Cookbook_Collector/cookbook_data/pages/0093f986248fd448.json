@@ -1,0 +1,118 @@
+{
+  "recipe_id": "0093f986248fd448",
+  "source_url": "https://spicysouthernkitchen.com/spicy-chicken-and-corn-chowder/",
+  "boards": [
+    "Food"
+  ],
+  "pins": [
+    {
+      "board": "Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909832252077/",
+      "pin_title": "Spicy Chicken and Corn Chowder"
+    }
+  ],
+  "collected_at": "2026-12-19T05:56:47.003047+00:00",
+  "page_title": "Spicy Chicken and Corn Chowder - Spicy Southern Kitchen",
+  "publisher": "Spicy Southern Kitchen",
+  "canonical_hint": "https://spicysouthernkitchen.com/spicy-chicken-and-corn-chowder/",
+  "recipe_data": [
+    {
+      "name": "Spicy Chicken and Corn Chowder",
+      "description": "Spicy Chicken and Corn Chowder is loaded with chunks of chicken and lots of corn in a thick cream-based broth that's full of spicy, smoky flavor.&nbsp;",
+      "author": {
+        "@id": "https://spicysouthernkitchen.com/#/schema/person/4cb96cd5e44e7b2c540a0029912eac39"
+      },
+      "recipeIngredient": [
+        "1/4 cup butter",
+        "1 large onion (chopped)",
+        "1/2 red bell pepper (chopped)",
+        "1 jalapeno (seeded and chopped)",
+        "1/4 cup all-purpose flour",
+        "1 tablespoon paprika",
+        "1 (32-ounce) carton chicken broth",
+        "2 medium red potatoes (peeled and cut into 1/2-inch pieces)",
+        "1 tablespoon Worcestershire sauce",
+        "meat from 1 rotisserie chicken (skin removed)",
+        "1 (11-ounce) pacakge frozen corn, defrosted",
+        "1/4 to 1/2 teaspoon crushed red pepper flakes",
+        "1/2 teaspoon salt",
+        "1/4 cup heavy cream"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "In a Dutch oven, heat butter until melted. Add onion, red bell pepper, and jalapeno and cook until soft, about 4 to 5 minutes.",
+          "name": "In a Dutch oven, heat butter until melted. Add onion, red bell pepper, and jalapeno and cook until soft, about 4 to 5 minutes.",
+          "url": "https://spicysouthernkitchen.com/spicy-chicken-and-corn-chowder/#wprm-recipe-14874-step-0-0"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Stir in flour and paprika and cook 1 minute.",
+          "name": "Stir in flour and paprika and cook 1 minute.",
+          "url": "https://spicysouthernkitchen.com/spicy-chicken-and-corn-chowder/#wprm-recipe-14874-step-0-1"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Gradually stir in broth. Add potatoes and bring to a simmer. Simmer until potatoes are tender, about 10 to 12 minutes.",
+          "name": "Gradually stir in broth. Add potatoes and bring to a simmer. Simmer until potatoes are tender, about 10 to 12 minutes.",
+          "url": "https://spicysouthernkitchen.com/spicy-chicken-and-corn-chowder/#wprm-recipe-14874-step-0-2"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Stir in Worcestershire sauce, chicken, corn, red pepper flakes, and salt.",
+          "name": "Stir in Worcestershire sauce, chicken, corn, red pepper flakes, and salt.",
+          "url": "https://spicysouthernkitchen.com/spicy-chicken-and-corn-chowder/#wprm-recipe-14874-step-0-3"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Simmer 2 to 3 minutes. Stir in heavy cream and remove from heat.",
+          "name": "Simmer 2 to 3 minutes. Stir in heavy cream and remove from heat.",
+          "url": "https://spicysouthernkitchen.com/spicy-chicken-and-corn-chowder/#wprm-recipe-14874-step-0-4"
+        }
+      ],
+      "prepTime": "PT10M",
+      "cookTime": "PT20M",
+      "totalTime": "PT30M",
+      "recipeYield": [
+        "6"
+      ],
+      "recipeCategory": [
+        "Soup"
+      ],
+      "recipeCuisine": [
+        "American"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "calories": "581 kcal",
+        "carbohydrateContent": "33 g",
+        "proteinContent": "34 g",
+        "fatContent": "36 g",
+        "saturatedFatContent": "14 g",
+        "transFatContent": "0.5 g",
+        "cholesterolContent": "150 mg",
+        "sodiumContent": "982 mg",
+        "fiberContent": "4 g",
+        "sugarContent": "4 g",
+        "unsaturatedFatContent": "19 g",
+        "servingSize": "1 serving"
+      },
+      "image": [
+        "https://spicysouthernkitchen.com/wp-content/uploads/chicken-corn-chowder-12.jpg",
+        "https://spicysouthernkitchen.com/wp-content/uploads/chicken-corn-chowder-12-500x500.jpg",
+        "https://spicysouthernkitchen.com/wp-content/uploads/chicken-corn-chowder-12-500x375.jpg",
+        "https://spicysouthernkitchen.com/wp-content/uploads/chicken-corn-chowder-12-480x270.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://spicysouthernkitchen.com/wp-content/uploads/chicken-corn-chowder-12.jpg",
+    "https://spicysouthernkitchen.com/wp-content/uploads/chicken-corn-chowder-12-500x500.jpg",
+    "https://spicysouthernkitchen.com/wp-content/uploads/chicken-corn-chowder-12-500x375.jpg",
+    "https://spicysouthernkitchen.com/wp-content/uploads/chicken-corn-chowder-12-480x270.jpg"
+  ],
+  "page_text": "Spicy Chicken and Corn Chowder is loaded with chunks of chicken and lots of corn in a thick cream-based broth that’s full of spicy, smoky flavor. Serve with some crusty bread for a filling and hearty cold weather meal.\nThis hearty soup can be made in just 30 minutes making it a convenient option for busy weeknights.\nHow Spicy Is It?\nCrushed red pepper flakes and a jalapeno add plenty of heat to this delicious soup. You can vary the heat by the amount of red pepper flakes you add.\nA full tablespoon of paprika really flavors this chowder up and adds some smokiness, plus it gives it a pretty reddish hue.\nSpicy Chicken and Corn Chowder is thickened by a roux which gives it that thick and hearty chowder texture.\nWhat Type Of Corn To Use?\nI’ve used frozen corn, but fresh or canned would work instead. Be sure to drain canned corn well before adding it.\nWhat Type Of Chicken To Use?\nFor convenience, I use the meat off of a rotisserie chicken, but you could also poach 2 or 3 chicken breasts to use. Leftover Thanksgiving turkey could be used instead of chicken for this recipe.\nHow To Make Spicy Chicken and Corn Chowder\n(More detailed instructions in recipe card below.)\nCook onion, bell pepper, and jalapeno in butter until soft.\nAdd flour and paprika and cook for 1 minute.\nGradually stir in broth. Add potatoes and simmer until tender.\nAdd Worcestershire sauce, corn, chicken, red pepper flakes, and salt.\nSimmer 2 to 3 minutes and then stir in heavy cream and remove from heat.\nAdditions and Substitutions\nAdd bacon.\nYou can use Yukon Gold potatoes or russet potatoes in place of red potatoes.\nAdd half a cup of shredded sharp cheddar cheese.\nHow To Serve\nI love to serve this soup with fresh bread. Jalapeno Cheese Pull-Apart Bread , Crackling Cornbread , or Sally Lunn Bread go really well with this chowder. If your a fan of soup and salad, serve a garden salad with Creamy Italian Dressing .\nMore Fabulous Soup Recipes\nBroccoli Cheese Soup\nCajun Shrimp and Corn Chowder\nChicken Pot Pie Soup\nEasy Bacon and Potato Soup\nJalapeno Popper Corn Chowder\nStuffed Pepper Soup\nCreamy Potato Soup with Shrimp\nPin this now to find it later\nPin It\nSpicy Chicken and Corn Chowder\n4.91 from 33 votes\nBy Christin Mahrlig\nPrep: 10 minutes mins\nCook: 20 minutes mins\nTotal: 30 minutes mins\nServings: 6\nSave Saved Pin Print\nSpicy Chicken and Corn Chowder is loaded with chunks of chicken and lots of corn in a thick cream-based broth that’s full of spicy, smoky flavor.\nEquipment\nDutch Oven\nIngredients\n▢ 1/4 cup butter\n▢ 1 large onion , chopped\n▢ 1/2 red bell pepper , chopped\n▢ 1 jalapeno , seeded and chopped\n▢ 1/4 cup all-purpose flour\n▢ 1 tablespoon paprika\n▢ 1 (32-ounce) carton chicken broth\n▢ 2 medium red potatoes , peeled and cut into 1/2-inch pieces\n▢ 1 tablespoon Worcestershire sauce\n▢ meat from 1 rotisserie chicken , skin removed\n▢ 1 (11-ounce) pacakge frozen corn, defrosted\n▢ 1/4 to 1/2 teaspoon crushed red pepper flakes\n▢ 1/2 teaspoon salt\n▢ 1/4 cup heavy cream\nInstructions\nIn a Dutch oven, heat butter until melted. Add onion, red bell pepper, and jalapeno and cook until soft, about 4 to 5 minutes.\nStir in flour and paprika and cook 1 minute.\nGradually stir in broth. Add potatoes and bring to a simmer. Simmer until potatoes are tender, about 10 to 12 minutes.\nStir in Worcestershire sauce, chicken, corn, red pepper flakes, and salt.\nSimmer 2 to 3 minutes. Stir in heavy cream and remove from heat.\nVideo\nNotes\nNutritional info is provided as an estimate only and will vary based on brands of products used. Not to be used for specific dietary needs.\nNutrition\nCalories: 581 kcal | Carbohydrates: 33 g | Protein: 34 g | Fat: 36 g | Saturated Fat: 14 g | Polyunsaturated Fat: 6 g | Monounsaturated Fat: 13 g | Trans Fat: 0.5 g | Cholesterol: 150 mg | Sodium: 982 mg | Potassium: 926 mg | Fiber: 4 g | Sugar: 4 g | Vitamin A: 1546 IU | Vitamin C: 30 mg | Calcium: 55 mg | Iron: 3 mg\nNutrition information is automatically calculated, so should only be used as an approximation.\nDid you make this? Leave a comment below and tag us @spicysouthernkitchen on social media!\nLike this recipe? Share it with friends!\nPin Facebook Tweet Yummly Email\nSoups and Stews\nWhite Chicken Chili\nSoups and Stews\nPulled Pork Vegetable Soup\nRecipes\nOyster Stew with Brie and Spinach\nSoups and Stews\nSouthern Minestrone\nLeave a comment Cancel reply\n48 Comments\nReally delicious. This will be in my soup rotation from now on.\nReply\nAbsolutely delicious and so easy!! Served this soup with corn muffins.\nReply\nI didn’t have paprika, so added a jar of red roasted peppers. Also added some pico de Gallo. Skipped the potatoes and just before serving, added chicken and spinach tortellini. Very good recipe.\nReply\nI’ve been making this for a very long time! My family absolutely Loves it!!!\nReply",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://spicysouthernkitchen.com/spicy-chicken-and-corn-chowder/"
+}

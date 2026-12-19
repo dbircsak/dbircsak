@@ -1,0 +1,151 @@
+{
+  "source_url": "https://www.kingarthurflour.com/recipes/ginger-spice-cookies-recipe",
+  "recipe_id": "90d679d3dd40a0c9",
+  "boards": [
+    "Desserts"
+  ],
+  "pins": [
+    {
+      "board": "Desserts",
+      "pin_url": "https://www.pinterest.com/pin/183169909832613397/",
+      "pin_title": "Ginger Spice Cookies"
+    }
+  ],
+  "collected_at": "2026-12-19T06:13:28.745013+00:00",
+  "page_title": "Ginger Spice Cookies Recipe | King Arthur Baking",
+  "publisher": "King Arthur Baking",
+  "canonical_hint": "https://www.kingarthurbaking.com/recipes/ginger-spice-cookies-recipe",
+  "recipe_data": [
+    {
+      "name": "Ginger Spice Cookies",
+      "description": "The combination of molasses, ginger, cloves, allspice, and cinnamon come together in these crunchy-on-the-outside/soft-on-the-inside cookies for a lasting impression. The diced crystallized ginger and festive sparkling sugar are must-haves for optimal results. Prep the cookie dough a day ahead of when you plan to bake the cookies to allow the flavors to blend and enhance one another.",
+      "author": {
+        "@type": "Organization",
+        "name": "King Arthur Baking",
+        "url": "https://www.kingarthurbaking.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://www.kingarthurbaking.com/themes/custom/kaf_nextgenweb/images/KA_Logo_Small.svg"
+        },
+        "sameAs": [
+          "https://www.facebook.com/kingarthurbaking/",
+          "https://www.tiktok.com/@kingarthurbakingcompany",
+          "https://www.instagram.com/kingarthurbaking/",
+          "https://www.threads.net/@kingarthurbaking",
+          "https://www.pinterest.com/kingarthurbaking/",
+          "https://www.linkedin.com/company/king-arthur-baking-company/",
+          "https://www.youtube.com/KingArthurBakingCompany"
+        ]
+      },
+      "recipeIngredient": [
+        "2 1/4 cups (270g) King Arthur Unbleached All-Purpose Flour",
+        "2 teaspoons baking soda",
+        "1/2 teaspoon table salt",
+        "1 teaspoon ground cinnamon",
+        "2 teaspoons ground ginger",
+        "1/2 teaspoon ground cloves",
+        "1/4 teaspoon ground allspice",
+        "12 tablespoons (170g) unsalted butter, room temperature",
+        "1 cup (213g) light brown sugar, packed",
+        "1 large egg",
+        "1/2 cup (92g) crystallized ginger, finely diced",
+        "1/4 cup (85g) molasses",
+        "coarse sparkling sugar, for coating"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "Step 1",
+          "text": "In a small bowl, whisk together the flour, baking soda, salt, and spices. Set aside."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Step 2",
+          "text": "In a separate large bowl, beat together the butter and brown sugar until light and fluffy."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "Step 3",
+          "text": "Beat in the egg, crystallized ginger, and molasses."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 4,
+          "name": "Step 4",
+          "text": "Add the dry ingredients, beating gently until evenly blended."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 5,
+          "name": "Step 5",
+          "text": "Cover the bowl and chill the dough for a minimum of 10 to 15 minutes; overnight refrigeration is preferable, if you have the time."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 6,
+          "name": "Step 6",
+          "text": "Preheat the oven to 400°F. Lightly grease two baking sheets, or line with parchment paper."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 7,
+          "name": "Step 7",
+          "text": "Shape the dough into 1\" balls, and roll each ball in sparkling sugar."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 8,
+          "name": "Step 8",
+          "text": "Place the balls of dough 2\" to 3\" apart on the prepared pans."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 9,
+          "name": "Step 9",
+          "text": "Bake the cookies in the center of the oven for 10 to 15 minutes, until they're golden and set."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 10,
+          "name": "Step 10",
+          "text": "Remove the cookies from the oven, and cool them right on the pans."
+        }
+      ],
+      "prepTime": "PT15M",
+      "cookTime": "PT15M",
+      "totalTime": "PT35M",
+      "recipeYield": [
+        "36",
+        "3 dozen cookies"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "servingSize": "1 cookie (32g)",
+        "calories": "130 calories",
+        "carbohydrateContent": "22g",
+        "cholesterolContent": "15mg",
+        "fiberContent": "0g",
+        "proteinContent": "1g",
+        "sodiumContent": "110mg",
+        "sugarContent": "16g",
+        "fatContent": "4g",
+        "saturatedFatContent": "2.5g",
+        "transFatContent": "0g"
+      },
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://www.kingarthurbaking.com/sites/default/files/2019-08/ginger-spice-cookies.jpg"
+      }
+    }
+  ],
+  "photo_urls": [
+    "https://www.kingarthurbaking.com/sites/default/files/2019-08/ginger-spice-cookies.jpg"
+  ],
+  "page_text": "Ginger Spice Cookies\nUpdated on December 7, 2025\n4.6 out of 5 stars 71 Reviews\nRecipe by Julie Christopher\nThe combination of molasses, ginger, cloves, allspice, and cinnamon come together in these crunchy-on-the-outside/soft-on-the-inside cookies for a lasting impression. The diced crystallized ginger and festive sparkling sugar are must-haves for optimal results. Prep the cookie dough a day ahead of when you plan to bake the cookies to allow the flavors to blend and enhance one another.\nInstructions\nBake Mode\nOff On\nKeep screen from going dark\nIn a small bowl, whisk together the flour, baking soda, salt, and spices. Set aside.\nIn a separate large bowl, beat together the butter and brown sugar until light and fluffy.\nBeat in the egg, crystallized ginger, and molasses.\nAdd the dry ingredients, beating gently until evenly blended.\nCover the bowl and chill the dough for a minimum of 10 to 15 minutes; overnight refrigeration is preferable, if you have the time.\nPreheat the oven to 400°F. Lightly grease two baking sheets, or line with parchment paper.\nShape the dough into 1\" balls, and roll each ball in sparkling sugar.\nPlace the balls of dough 2\" to 3\" apart on the prepared pans.\nBake the cookies in the center of the oven for 10 to 15 minutes, until they're golden and set.\nRemove the cookies from the oven, and cool them right on the pans.\nBaker’s Resources\nRecipe success guide\nBaking guides\nHigh-altitude baking\nBaker’s yeast\nIngredient weight chart\nTools & pans\nHow to measure flour\nSafe handling instructions\nShop\nRecommended for you\n4.9 out of 5 stars out of 5 stars 3582 Reviews Reviews\nAll-Purpose Flour\n$6.95\n4.9 out of 5 stars out of 5 stars 3151 Reviews Reviews\nVietnamese Cinnamon\n$8.95\n4.9 out of 5 stars out of 5 stars 693 Reviews Reviews\nMini Diced Ginger\n$16.95\n4.9 out of 5 stars out of 5 stars 2147 Reviews Reviews\nSparkling Sugar\nFor more recipes like this subscribe to our newsletter\nView our privacy policy\nRecipes\nRecommended Recipes\nDrop cookies\nGluten-Free Orange-Cinnamon Lace Cookies\nDrop cookies\nSoft Molasses Cookies\nDrop cookies\nLemon Crinkle Cookies\nDrop cookies\nGingerbread Crinkle Cookies",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://www.kingarthurbaking.com/recipes/ginger-spice-cookies-recipe"
+}

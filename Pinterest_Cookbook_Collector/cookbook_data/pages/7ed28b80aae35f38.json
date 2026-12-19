@@ -1,0 +1,104 @@
+{
+  "recipe_id": "7ed28b80aae35f38",
+  "source_url": "http://www.gimmesomeoven.com/chicken-parmesan-baked-ziti-recipe/",
+  "boards": [
+    "Food"
+  ],
+  "pins": [
+    {
+      "board": "Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909828567586/",
+      "pin_title": "Chicken Parmesan Baked Ziti"
+    }
+  ],
+  "collected_at": "2026-12-19T06:05:52.690856+00:00",
+  "page_title": "Chicken Parmesan Baked Ziti | Gimme Some Oven",
+  "publisher": "Gimme Some Oven",
+  "canonical_hint": "https://www.gimmesomeoven.com/chicken-parmesan-baked-ziti-recipe/",
+  "recipe_data": [
+    {
+      "name": "Chicken Parmesan Baked Ziti",
+      "description": "This Chicken Parmesan Baked Ziti recipe is incredibly quick and easy to make with just 6 basic ingredients, and always tastes so comforting and delicious!",
+      "author": {
+        "@id": "https://www.gimmesomeoven.com/#/schema/person/f2ec3b8956be0c3431af79ad7e71d6b5"
+      },
+      "recipeIngredient": [
+        "12 ounces ziti",
+        "1 pound shredded cooked chicken (about 2 to 3 cups)",
+        "1 (25 ounce) jar marinara sauce",
+        "2 cups shredded mozzarella cheese",
+        "3/4 cup freshly-grated Parmesan cheese",
+        "1/2 cup chopped fresh basil leaves",
+        "optional garnishes: extra Parmesan (fresh basil, crushed red pepper flakes)"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Prep oven and baking dish. Heat oven to 375°F. Mist a 9x13-inch baking dish with cooking spray.",
+          "name": "Prep oven and baking dish. Heat oven to 375°F. Mist a 9x13-inch baking dish with cooking spray.",
+          "url": "https://www.gimmesomeoven.com/chicken-parmesan-baked-ziti-recipe/#wprm-recipe-64865-step-0-0"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Cook the pasta. Cook the pasta in a large stockpot of generously-salted boiling water until it is just shy of al dente. ",
+          "name": "Cook the pasta. Cook the pasta in a large stockpot of generously-salted boiling water until it is just shy of al dente. ",
+          "url": "https://www.gimmesomeoven.com/chicken-parmesan-baked-ziti-recipe/#wprm-recipe-64865-step-0-1"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Mix everything together. Drain and return pasta to the stockpot. Add chicken and marinara sauce and gently toss until combined. ",
+          "name": "Mix everything together. Drain and return pasta to the stockpot. Add chicken and marinara sauce and gently toss until combined. ",
+          "url": "https://www.gimmesomeoven.com/chicken-parmesan-baked-ziti-recipe/#wprm-recipe-64865-step-0-2"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Layer. Pour half of the pasta into the baking dish and spread in an even layer. Sprinkle evenly with 1 cup mozzarella, ½ cup Parmesan, and all of the basil. Layer on the remaining pasta, followed by 1 cup mozzarella and ¼ cup Parmesan.",
+          "name": "Layer. Pour half of the pasta into the baking dish and spread in an even layer. Sprinkle evenly with 1 cup mozzarella, ½ cup Parmesan, and all of the basil. Layer on the remaining pasta, followed by 1 cup mozzarella and ¼ cup Parmesan.",
+          "url": "https://www.gimmesomeoven.com/chicken-parmesan-baked-ziti-recipe/#wprm-recipe-64865-step-0-3"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Bake. Bake for 20-25 minutes until the cheese is melted and lightly golden. Transfer the pan to a wire baking rack and let it rest for 5 minutes.",
+          "name": "Bake. Bake for 20-25 minutes until the cheese is melted and lightly golden. Transfer the pan to a wire baking rack and let it rest for 5 minutes.",
+          "url": "https://www.gimmesomeoven.com/chicken-parmesan-baked-ziti-recipe/#wprm-recipe-64865-step-0-4"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Serve. Serve warm, sprinkled with any extra garnishes that you would like. Enjoy!",
+          "name": "Serve. Serve warm, sprinkled with any extra garnishes that you would like. Enjoy!",
+          "url": "https://www.gimmesomeoven.com/chicken-parmesan-baked-ziti-recipe/#wprm-recipe-64865-step-0-5"
+        }
+      ],
+      "prepTime": "PT15M",
+      "cookTime": "PT30M",
+      "totalTime": "PT45M",
+      "recipeYield": [
+        "6",
+        "6 -8 servings"
+      ],
+      "recipeCategory": [
+        "Main Course"
+      ],
+      "recipeCuisine": [
+        "Italian"
+      ],
+      "image": [
+        "https://www.gimmesomeoven.com/wp-content/uploads/2014/09/Chicken-Parmesan-Baked-Ziti-11.jpg",
+        "https://www.gimmesomeoven.com/wp-content/uploads/2014/09/Chicken-Parmesan-Baked-Ziti-11-500x500.jpg",
+        "https://www.gimmesomeoven.com/wp-content/uploads/2014/09/Chicken-Parmesan-Baked-Ziti-11-500x375.jpg",
+        "https://www.gimmesomeoven.com/wp-content/uploads/2014/09/Chicken-Parmesan-Baked-Ziti-11-480x270.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://www.gimmesomeoven.com/wp-content/uploads/2014/09/Chicken-Parmesan-Baked-Ziti-11.jpg",
+    "https://www.gimmesomeoven.com/wp-content/uploads/2014/09/Chicken-Parmesan-Baked-Ziti-11-500x500.jpg",
+    "https://www.gimmesomeoven.com/wp-content/uploads/2014/09/Chicken-Parmesan-Baked-Ziti-11-500x375.jpg",
+    "https://www.gimmesomeoven.com/wp-content/uploads/2014/09/Chicken-Parmesan-Baked-Ziti-11-480x270.jpg",
+    "https://www.gimmesomeoven.com/wp-content/uploads/2014/09/Chicken-Parm-Baked-Ziti_HighRes-010.jpg"
+  ],
+  "page_text": "The Coziest Easy Pasta Bake\nThis Chicken Parmesan Baked Ziti is one of those comforting, cheesy pasta recipes I still come back to again and again. And in the decade-plus since I first shared it, thousands of you have made and loved it too. ♡\nIt has all of the classic chicken Parmesan flavors we love, just without the breading and frying. Instead, everything gets layered into a simple, bubbly pasta bake with plenty of marinara, melty mozzarella, salty Parmesan and fresh basil. I mean, there’s really no way to go wrong here.\nI highly recommend grabbing a rotisserie chicken to keep things extra easy, although any cooked chicken will work. Just toss everything together while the pasta cooks, layer it up, pop it in the oven, and dinner is done. Cozy, cheesy, easy and always a winner.\nBaked Ziti Tips\nThis recipe is wonderfully forgiving, but here are a few little things I’ve learned over the years that make it even better.\nUndercook the pasta slightly. It’s important to drain the ziti when it’s *just* shy of al dente since it will continue cooking in the oven. This helps keep the pasta from getting too soft and soggy.\nSalt your pasta water generously. This is your only chance to season the pasta from the inside out, so don’t skip this step.\nUse a marinara you genuinely love. The sauce is one of the main flavors in this dish, so this is a good place to use your favorite jarred marinara. A really good homemade marinara is wonderful too, of course.\nDon’t skip the basil. That little layer of fresh basil in the middle adds so much freshness to an otherwise rich, cheesy casserole. I usually sprinkle even more on top before serving.\nLet it rest before serving. Five or ten minutes gives the sauce and cheese a chance to settle a bit, which makes the baked ziti much easier to scoop.\nBroil the top if you’d like. If you want those irresistible browned, bubbly spots on the mozzarella, switch the oven to broil for the final minute or two. Just keep a close eye on it because cheese can go from golden to burnt surprisingly fast.\nVariations You Can Try\nThere are all sorts of ways you can play around with this baked ziti depending on what you have in the fridge.\nMake it vegetarian. Leave out the chicken and add an extra few cups of roasted or sautéed vegetables instead, or add in your favorite plant-based cooked ground sausage.\nAdd some veggies. Stir in sautéed spinach, zucchini, mushrooms, bell peppers or broccoli before baking.\nMake it spicy. Add crushed red pepper flakes to the marinara or use a spicy arrabbiata sauce.\nAdd ricotta. Spoon little dollops of ricotta between the layers if you want the casserole to be extra creamy and lasagna-ish.\nSwap the chicken. Use cooked Italian sausage, ground turkey or ground beef instead.\nAdd some crunch. Sprinkle the top with seasoned breadcrumbs or panko tossed with a little olive oil before baking for more of that traditional chicken Parmesan feel.\nFAQ\nCan I make this baked ziti ahead of time?\nYes. Assemble everything in the baking dish, cover tightly and refrigerate for up to 24 hours. When you’re ready to bake, let the dish sit at room temperature while the oven heats, then bake as directed. It may need an extra 5 to 10 minutes in the oven if it’s still quite cold.\nCan I freeze this?\nAbsolutely. You can freeze the assembled casserole before baking or freeze leftovers afterward. Wrap it tightly and freeze for up to 3 months. Thaw overnight in the refrigerator before reheating or baking.\nDo I need to cover the ziti while it bakes?\nNope. I leave it uncovered so that the mozzarella can melt and lightly brown on top. If yours starts getting darker than you’d like before the center is hot, loosely lay a piece of foil over the top.\nBaked Mac and Cheese\nBaked Ziti\nChicken Alfredo Baked Ziti\nOne Pan Baked Gnocchi and Meatballs\nChicken Parmesan Baked Ziti\n4.84 from 24 votes\nPrep Time: 15 minutes minutes\nCook Time: 30 minutes minutes\nTotal Time: 45 minutes minutes\nMakes: 6 -8 servings\nAuthor: Ali\nReview Pin Print\nADD AS A GOOGLE TRUSTED SOURCE\nThis Chicken Parmesan Baked Ziti recipe is incredibly quick and easy to make with just 6 basic ingredients, and always tastes so comforting and delicious!\nEquipment\n▢\nDOWAN 9×13 Baking Dish\nIngredients\n0.5x 1x 2x 3x Custom\n12 ounces ziti\n1 pound shredded cooked chicken (about 2 to 3 cups)\n1 (25 ounce) jar marinara sauce\n2 cups shredded mozzarella cheese\n3/4 cup freshly-grated Parmesan cheese\n1/2 cup chopped fresh basil leaves\noptional garnishes: extra Parmesan , fresh basil, crushed red pepper flakes\nInstructions\n▢\nPrep oven and baking dish. Heat oven to 375°F. Mist a 9×13-inch baking dish with cooking spray.\n▢\nCook the pasta. Cook the pasta in a large stockpot of generously-salted boiling water until it is just shy of al dente.\n▢\nMix everything together. Drain and return pasta to the stockpot. Add chicken and marinara sauce and gently toss until combined.\n▢\nLayer. Pour half of the pasta into the baking dish and spread in an even layer. Sprinkle evenly with 1 cup mozzarella, ½ cup Parmesan, and all of the basil. Layer on the remaining pasta, followed by 1 cup mozzarella and ¼ cup Parmesan.\n▢\nBake. Bake for 20-25 minutes until the cheese is melted and lightly golden. Transfer the pan to a wire baking rack and let it rest for 5 minutes.\n▢\nServe. Serve warm, sprinkled with any extra garnishes that you would like. Enjoy!\nAdditional Info\nCourse: Main Course\nCuisine: Italian\nDid you make this? Let me know how it turned out in the comments below!\nThis is a sponsored post in partnership with DeLallo. All opinions are my own as always. I do genuinely adore this brand and the family and team behind it, and use their food in my home constantly. Many thanks for supporting brands like them that help make this site possible.\nFor another delicious meal idea using DeLallo’s Pomodoro Fresco sauces, check out my friend Maria’s Easy Cheesy Baked Tortellini over at Two Peas and Their Pod . And if you’d like to try a creamier version of this pasta, check out this delicious Chicken Alfredo Baked Ziti (pictured below).\nShare This Post\nFacebook Tweet Pin Email\nPosted By Ali Martin\nUpdated Aug 14, 2026\nCategorized As:\nChicken Recipes Dinners Pasta Recipes\n126 Comments\nAbout Ali Martin\nHi, I'm Ali Martin! I created this site in 2009 to celebrate good food and gathering around the table. I live in San Diego with my husband and two young boys and love creating simple, reliable, delicious recipes that anyone can make!\nMore About Me\nRed Wine Braised Short Ribs\nCreamy Chicken Noodle Soup\n20 Delicious Ways To Use Leftover Turkey\nBrussels Sprouts Kale Salad\n4.84 from 24 votes ( 1 rating without comment )\nLeave a comment Cancel reply\n126 Comments\nI don’t usually like pasta dishes but we all really enjoyed this one. It was hearty and flavourful.\nReply\nEveryone loves this dish, and that is hard to find with a picky husband, a toddler and a preschooler! I added a step to get some extra veggies in: Sautéed some diced bell pepper, onion and garlic, and added that to the sauce and chicken. I’ll be making an extra batch to freeze next time! Thank you. :)\nReply\nMade this last night for my hubby and my kids, I was a little stressed just because my kids are such picky eaters…but they loved it! It was so good and served it with some garlic bread :) definitely is a new favorite of ours.\nReply\nHi! I loooove this baked ziti! We’re having friends over this weekend and I’m wondering if I can make it ahead of time and leave it in the fridge and bake right before they arrive? Maybe. The night before? Hard to get anything done during the day with little running around!\nReply\nI never leave comments, but just wanted to say we made this with leftover smoked Thanksgiving turkey last year and it came out delicious! If you’re looking for a way to use your leftovers, this is it! It’s just 2 of us, so I like to prep 2 in 8×8 pans and freeze one for later.\nReply\nSounds delicious. Going to try it tonight. Question, should I bake it covered or uncovered? Thanks\nReply\nHi, I just wanted to inquire about the calories per serving? I can’t find the info on the recipe card\nReply",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://www.gimmesomeoven.com/chicken-parmesan-baked-ziti-recipe/"
+}

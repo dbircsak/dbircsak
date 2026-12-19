@@ -1,0 +1,131 @@
+{
+  "recipe_id": "c6e6cbb56f3cb431",
+  "source_url": "https://cleanfoodcrush.com/firecracker-chicken/?mibextid=keu0s2",
+  "boards": [
+    "Healthy Food"
+  ],
+  "pins": [
+    {
+      "board": "Healthy Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909838116164/",
+      "pin_title": "This may contain: chicken with sesame seeds and rice in a white bowl with chopsticks on the side"
+    }
+  ],
+  "collected_at": "2026-12-19T05:58:30.915185+00:00",
+  "page_title": "Firecracker Chicken | Clean Food Crush",
+  "publisher": "Clean Food Crush | CLEAN eating made EASY & FUN. SIMPLE real food recipes",
+  "canonical_hint": "https://cleanfoodcrush.com/firecracker-chicken/",
+  "recipe_data": [
+    {
+      "name": "Firecracker Chicken",
+      "description": "This saucy, sweet, and spicy chicken is about to become a favorite on your family dinner menu.",
+      "author": {
+        "@type": "Person",
+        "name": "Rachel Maser",
+        "url": "https://cleanfoodcrush.com/about-us/"
+      },
+      "recipeIngredient": [
+        "2 lb boneless (skinless chicken breasts, chopped into bite-sized pieces)",
+        "sea salt and ground pepper to taste",
+        "1/4 cup gluten-free flour",
+        "2 large eggs",
+        "2 Tbsps avocado oil (or olive oil)",
+        "1 Tbsp ghee or clarified butter",
+        "4 fresh garlic cloves (minced)",
+        "¼ cup hot sauce of choice",
+        "2 tsps apple cider vinegar",
+        "3 Tbsps raw honey",
+        "½ tsp crushed red-pepper flakes (or to taste)",
+        "2 Tbsps green onions (thinly sliced)",
+        "1 Tbsp sesame seeds"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Add your chicken pieces to a large reusable bag or into a sealable container (with lid) together with the flour, sea salt, and pepper. Toss gently to evenly coat the chicken.",
+          "name": "Add your chicken pieces to a large reusable bag or into a sealable container (with lid) together with the flour, sea salt, and pepper. Toss gently to evenly coat the chicken.",
+          "url": "https://cleanfoodcrush.com/firecracker-chicken/#wprm-recipe-60574-step-0-0"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "In a medium bowl, beat the eggs.",
+          "name": "In a medium bowl, beat the eggs.",
+          "url": "https://cleanfoodcrush.com/firecracker-chicken/#wprm-recipe-60574-step-0-1"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Heat your oil in a large skillet over medium heat.",
+          "name": "Heat your oil in a large skillet over medium heat.",
+          "url": "https://cleanfoodcrush.com/firecracker-chicken/#wprm-recipe-60574-step-0-2"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Working in small batches, dip each flour-coated chicken piece into the beaten eggs then add to your preheated skillet. Cook them for about 3 minutes per side, or until golden brown and fully cooked through. Set chicken aside on a plate.",
+          "name": "Working in small batches, dip each flour-coated chicken piece into the beaten eggs then add to your preheated skillet. Cook them for about 3 minutes per side, or until golden brown and fully cooked through. Set chicken aside on a plate.",
+          "url": "https://cleanfoodcrush.com/firecracker-chicken/#wprm-recipe-60574-step-0-3"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Into that same preheated skillet, melt the ghee or clarified butter then add in your minced garlic. Cook, stirring constantly for 1 minute. Add in the hot sauce, vinegar, honey, and pepper flakes, stirring constantly for a minute or so, or just until the sauce has thickened.",
+          "name": "Into that same preheated skillet, melt the ghee or clarified butter then add in your minced garlic. Cook, stirring constantly for 1 minute. Add in the hot sauce, vinegar, honey, and pepper flakes, stirring constantly for a minute or so, or just until the sauce has thickened.",
+          "url": "https://cleanfoodcrush.com/firecracker-chicken/#wprm-recipe-60574-step-0-4"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Return your chicken pieces into the skillet and toss to coat with the firecracker sauce.",
+          "name": "Return your chicken pieces into the skillet and toss to coat with the firecracker sauce.",
+          "url": "https://cleanfoodcrush.com/firecracker-chicken/#wprm-recipe-60574-step-0-5"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Serve hot with cauliflower rice, garnished with thinly sliced green onions and sesame seeds.",
+          "name": "Serve hot with cauliflower rice, garnished with thinly sliced green onions and sesame seeds.",
+          "url": "https://cleanfoodcrush.com/firecracker-chicken/#wprm-recipe-60574-step-0-6"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Enjoy!",
+          "name": "Enjoy!",
+          "url": "https://cleanfoodcrush.com/firecracker-chicken/#wprm-recipe-60574-step-0-7"
+        }
+      ],
+      "prepTime": "PT10M",
+      "cookTime": "PT45M",
+      "totalTime": "PT55M",
+      "recipeYield": [
+        "6"
+      ],
+      "recipeCategory": [
+        "Main Course"
+      ],
+      "recipeCuisine": [
+        "Chinese"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "calories": "318 kcal",
+        "carbohydrateContent": "14 g",
+        "proteinContent": "35 g",
+        "fatContent": "13 g",
+        "saturatedFatContent": "4 g",
+        "transFatContent": "0.02 g",
+        "cholesterolContent": "158 mg",
+        "sodiumContent": "465 mg",
+        "fiberContent": "1 g",
+        "sugarContent": "9 g",
+        "unsaturatedFatContent": "8 g",
+        "servingSize": "1 serving"
+      },
+      "image": [
+        "https://cleanfoodcrush.com/wp-content/uploads/2021/05/Firecracker-Chicken-Clean-Food-Crush-Recipe.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://cleanfoodcrush.com/wp-content/uploads/2021/05/Firecracker-Chicken-Clean-Food-Crush-Recipe.jpg"
+  ],
+  "page_text": "This post contains affiliate links. Please see our disclosure policy .\nFirecracker Chicken 💥💥💥\nLooking to spice up your life? Well, we can’t exactly promise THAT, but we can spice up your dinner!\nTruth is, you can make these lil’ babies as spicy or as mild as you like. Depending on the hot sauce you choose to use…add a bit more or less to fit YOUR personal spice preferences.\nThis is currently my family’s ABSOLUTE favorite chicken recipe, so I know you’re gonna LOVE it too! We’ve had this on repeat for a few days now during recipe testing. A HUGE HIT with my teenagers.\nI recommend doubling this recipe because leftovers heated up in a skillet or in an air fryer the next day for lunch are way better than anything found on the fast-food menu!\nServe alongside cauliflower rice, brown rice, or quinoa, and a big serving of steamed broccoli.\nTry making this with some Homemade Ghee .\n6 servings\nIngredients:\nFor chicken:\n2 lb boneless, skinless chicken breasts, chopped into bite-sized pieces\nsea salt and ground pepper to taste\n1/4 cup gluten-free flour\n2 large eggs\n2 Tbsps avocado oil, or olive oil\nFor sauce:\n1 Tbsp ghee or clarified butter\n4 fresh garlic cloves, minced\n¼ cup hot sauce of choice\n2 tsps apple cider vinegar\n3 Tbsps raw honey\n½ tsp crushed red-pepper flakes, or to taste\n2 Tbsps green onions, thinly sliced\n1 Tbsp sesame seeds\nCauliflower rice, brown rice, or quinoa for serving\nInstructions:\nAdd your chicken pieces to a large reusable bag or into a sealable container (with lid) together with the flour, sea salt, and pepper.\nToss gently to evenly coat the chicken.\nIn a medium bowl, beat the eggs.\nHeat your oil in a large skillet over medium heat.\nWorking in small batches, dip each flour-coated chicken piece into the beaten eggs then add to your preheated skillet. Cook them for about 3 minutes per side, or until golden brown and fully cooked through. Set chicken aside on a plate.\nInto that same preheated skillet, melt the ghee or clarified butter then add in your minced garlic. Cook, stirring constantly for 1 minute. Add in the hot sauce, vinegar, honey, and pepper flakes, stirring constantly for a minute or so, or just until the sauce has thickened.\nReturn your chicken pieces into the skillet and toss to coat with the firecracker sauce.\nServe hot with cauliflower rice, garnished with thinly sliced green onions and sesame seeds.\nEnjoy!\n❤Rachel\n5 from 1 vote\nServings: 6\nFirecracker Chicken\nThis saucy, sweet, and spicy chicken is about to become a favorite on your family dinner menu.\nPrep: 10 minutes mins\nCook: 45 minutes mins\nTotal: 55 minutes mins\nPin Rate Print\nIngredients\n1x 2x 3x\nFor chicken:\n▢ 2 lb boneless , skinless chicken breasts, chopped into bite-sized pieces\n▢ sea salt and ground pepper to taste\n▢ 1/4 cup gluten-free flour\n▢ 2 large eggs\n▢ 2 Tbsps avocado oil , or olive oil\nFor sauce:\n▢ 1 Tbsp ghee or clarified butter\n▢ 4 fresh garlic cloves , minced\n▢ ¼ cup hot sauce of choice\n▢ 2 tsps apple cider vinegar\n▢ 3 Tbsps raw honey\n▢ ½ tsp crushed red-pepper flakes , or to taste\n▢ 2 Tbsps green onions , thinly sliced\n▢ 1 Tbsp sesame seeds\nInstructions\nAdd your chicken pieces to a large reusable bag or into a sealable container (with lid) together with the flour, sea salt, and pepper. Toss gently to evenly coat the chicken.\nIn a medium bowl, beat the eggs.\nHeat your oil in a large skillet over medium heat.\nWorking in small batches, dip each flour-coated chicken piece into the beaten eggs then add to your preheated skillet. Cook them for about 3 minutes per side, or until golden brown and fully cooked through. Set chicken aside on a plate.\nInto that same preheated skillet, melt the ghee or clarified butter then add in your minced garlic. Cook, stirring constantly for 1 minute. Add in the hot sauce, vinegar, honey, and pepper flakes, stirring constantly for a minute or so, or just until the sauce has thickened.\nReturn your chicken pieces into the skillet and toss to coat with the firecracker sauce.\nServe hot with cauliflower rice, garnished with thinly sliced green onions and sesame seeds.\nEnjoy!\nNutrition\nCalories: 318 kcal , Carbohydrates: 14 g , Protein: 35 g , Fat: 13 g , Saturated Fat: 4 g , Polyunsaturated Fat: 2 g , Monounsaturated Fat: 6 g , Trans Fat: 0.02 g , Cholesterol: 158 mg , Sodium: 465 mg , Potassium: 624 mg , Fiber: 1 g , Sugar: 9 g , Vitamin A: 210 IU , Vitamin C: 10 mg , Calcium: 39 mg , Iron: 1 mg\nNutrition information is automatically calculated, so should only be used as an approximation.\nLike this? Leave a comment below!\nDelicious!\nReply\nThank you so much for the feedback Jennifer! <3 Glad you enjoyed this! - Rachel\nReply\nShare This Post\nPin Facebook Tweet Flipboard Email\nHi, I'm Rachel!\nWelcome to CleanFoodCrush! Here you will find SIMPLE and FUN recipes. We’re all about REAL Food for REAL Life. Eating a little bit better, not “perfect”.\nI’ve been creating recipes, inspiration, and supportive online communities through Cleanfoodcrush for over 12 years! I hope you feel supported and inspired to make some small changes that add up big time!\nREad More About Me\nRecipes\nHow To Make Comforting Meals And Remedies When Everyone’s Sick\nRecipes\nEasy Parmesan Homemade Crackers: A Gluten Free Recipe\nRecipes\nInstant Pot Short Ribs: A Surprisingly Easy Dinner\nSides\nCreamy Cauliflower Mashed Potatoes: An Easy Side Dish\nRecipes\nAn Easy Christmas Caprese Salad Wreath with Lemon Pesto Dressing\nRecipes\n21 High Fiber High Protein Soup Recipes That Will Actually Keep You Full\nRecipes\nEasy Salsa Verde Chicken Soup (Chicken Verde Soup)\nRecipes\nEasy Chocolate Peppermint Chia Seed Pudding (A Holiday Treat!)\nRecipes\nEasy Prime Rib Recipe: Perfectly Cooked with Garlic-Herb Crust\nRecipes\nHealthy Sweet Potato Casserole with Pecan-Oat Praline Topping\nRecipes\nEasy Christmas Egg Strata: The Family Stone Breakfast Casserole\nRecipes\nAir Fryer Carrots: A Quick and Easy Side Dish\nRecipes\nEasy Chicken and Mushroom Stir Fry in 20 Minutes\nRecipes\nHungarian Beef Goulash Soup: An Easy Low-Carb Dinner\nRecipes\nChicken Fried Rice: An Easy Instant Pot Recipe\nRecipes\nBeef and Bean Soup: An Easy Slow Cooker Recipe",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://cleanfoodcrush.com/firecracker-chicken/?mibextid=keu0s2"
+}

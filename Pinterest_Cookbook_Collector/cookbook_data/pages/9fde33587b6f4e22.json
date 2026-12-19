@@ -1,0 +1,127 @@
+{
+  "recipe_id": "9fde33587b6f4e22",
+  "source_url": "http://lilluna.com/french-toast-bake/?sf=ggznyll",
+  "boards": [
+    "Food"
+  ],
+  "pins": [
+    {
+      "board": "Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909832537843/",
+      "pin_title": "This may contain: a casserole dish with powdered sugar on top and a beer in the background"
+    }
+  ],
+  "collected_at": "2026-12-19T06:01:21.900839+00:00",
+  "page_title": "The Best French Toast Casserole Recipe",
+  "publisher": "Lil' Luna",
+  "canonical_hint": "https://lilluna.com/french-toast-bake/",
+  "recipe_data": [
+    {
+      "name": "French Toast Casserole Recipe",
+      "description": "This French Toast Casserole is soft, sweet, and baked to perfection. It is an easy overnight breakfast everyone will love.",
+      "author": {
+        "@id": "https://lilluna.com/#/schema/person/1a479e7439ad5192814030d1b3b849eb"
+      },
+      "recipeIngredient": [
+        "1 (24-ounce) loaf sourdough bread ((or brioche, challah or French bread))",
+        "8 large eggs",
+        "2 cups milk",
+        "½ cup heavy cream",
+        "1 tablespoon vanilla extract",
+        "¾ cup sugar",
+        "½ cup all-purpose flour",
+        "½ cup packed light brown sugar",
+        "1 teaspoon ground cinnamon",
+        "¼ teaspoon salt",
+        "½ cup cold unsalted butter, (cut into pieces)"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Cut bread into 1-inch cubes and scatter evenly in a greased 9-x-13-inch baking dish.",
+          "name": "Cut bread into 1-inch cubes and scatter evenly in a greased 9-x-13-inch baking dish.",
+          "url": "https://lilluna.com/french-toast-bake/#wprm-recipe-96635-step-0-0"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "In a medium bowl, mix eggs, milk, heavy cream, vanilla, and sugar together, then pour evenly over bread.",
+          "name": "In a medium bowl, mix eggs, milk, heavy cream, vanilla, and sugar together, then pour evenly over bread.",
+          "url": "https://lilluna.com/french-toast-bake/#wprm-recipe-96635-step-0-1"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Cover the dish with plastic wrap and refrigerate for at least 4 hours, or overnight.",
+          "name": "Cover the dish with plastic wrap and refrigerate for at least 4 hours, or overnight.",
+          "url": "https://lilluna.com/french-toast-bake/#wprm-recipe-96635-step-0-2"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "To make the topping, mix flour, brown sugar, cinnamon, and salt in a medium bowl. Cut butter into this mixture until crumbly. Place the topping in a small resealable plastic bag and refrigerate overnight as well.",
+          "name": "To make the topping, mix flour, brown sugar, cinnamon, and salt in a medium bowl. Cut butter into this mixture until crumbly. Place the topping in a small resealable plastic bag and refrigerate overnight as well.",
+          "url": "https://lilluna.com/french-toast-bake/#wprm-recipe-96635-step-0-3"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "When ready to bake, preheat the oven to 350 degrees F.",
+          "name": "When ready to bake, preheat the oven to 350 degrees F.",
+          "url": "https://lilluna.com/french-toast-bake/#wprm-recipe-96635-step-0-4"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Unwrap the baking dish and sprinkle the topping evenly over the bread.",
+          "name": "Unwrap the baking dish and sprinkle the topping evenly over the bread.",
+          "url": "https://lilluna.com/french-toast-bake/#wprm-recipe-96635-step-0-5"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Bake, uncovered, for 45-60 minutes, depending on how soft you like it.",
+          "name": "Bake, uncovered, for 45-60 minutes, depending on how soft you like it.",
+          "url": "https://lilluna.com/french-toast-bake/#wprm-recipe-96635-step-0-6"
+        }
+      ],
+      "prepTime": "PT15M",
+      "cookTime": "PT45M",
+      "totalTime": "PT300M",
+      "recipeYield": [
+        "8"
+      ],
+      "recipeCategory": [
+        "Breakfast"
+      ],
+      "recipeCuisine": [
+        "American"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "calories": "564 kcal",
+        "carbohydrateContent": "72 g",
+        "proteinContent": "15 g",
+        "fatContent": "25 g",
+        "saturatedFatContent": "14 g",
+        "cholesterolContent": "218 mg",
+        "sodiumContent": "599 mg",
+        "fiberContent": "2 g",
+        "sugarContent": "38 g",
+        "servingSize": "1 g",
+        "transFatContent": "0.5 g",
+        "unsaturatedFatContent": "9 g"
+      },
+      "image": [
+        "https://lilluna.com/wp-content/uploads/2022/10/french-toast-bake-final-resize-3.jpg",
+        "https://lilluna.com/wp-content/uploads/2022/10/french-toast-bake-final-resize-3-500x500.jpg",
+        "https://lilluna.com/wp-content/uploads/2022/10/french-toast-bake-final-resize-3-500x375.jpg",
+        "https://lilluna.com/wp-content/uploads/2022/10/french-toast-bake-final-resize-3-480x270.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://lilluna.com/wp-content/uploads/2022/10/french-toast-bake-final-resize-3.jpg",
+    "https://lilluna.com/wp-content/uploads/2022/10/french-toast-bake-final-resize-3-500x500.jpg",
+    "https://lilluna.com/wp-content/uploads/2022/10/french-toast-bake-final-resize-3-500x375.jpg",
+    "https://lilluna.com/wp-content/uploads/2022/10/french-toast-bake-final-resize-3-480x270.jpg"
+  ],
+  "page_text": "French Toast Casserole is one of our family’s favorite breakfast recipes. In fact, we make it for special occasions all year long and ALWAYS on Christmas Day . Thick cubes of bread are soaked in a sweet vanilla custard and topped with a buttery cinnamon crumble. It is simple enough for a weekend breakfast and special enough for holiday breakfast or brunch.\nThe best part is that you can prepare everything the night before. In the morning, just pop it in the oven and let it bake. It’s not only delicious, but feeds a crowd and is especially perfect for feeding guests in town.\nFor other breakfast favorites, check out our Sausage breakfast casserole and classic holiday breakfast casserole . And if oyu are looking for something equally as impressive to pair it with, try our Easy Candied Bacon .\nWhy we think you’ll love it:\nSimple. The easiest make-ahead breakfast for holidays or weekends.\nCustomize. Easy to customize with fruit, nuts, or chocolate chips.\nHoliday perfection. Perfect for Thanksgiving, Christmas, or any special occasion AND perfect for feeding a crowd or enjoying leftovers later.\nYour house will thank you . Our French Toast Bake smells amazing and looks beautiful with minimal effort.\nRead More Read Less\nFrench Toast Casserole Ingredients\nBread (1 24-ounce loaf of sourdough, brioche, French bread or challah): The main idea is that you want the bread to be sturdy enough that the bread cubes will hold up after being combined with the egg mixture.\nPRO TIP: For any of these breads, you can slice and toast or let slices sit out for 24 hours to make them more stale and sturdy.\nEggs (8 large): Create the rich custard and give the casserole structure.\nMilk (2 cups) and heavy cream (½ cup): Add moisture and richness.\nVanilla extract (1 tablespoon): Adds warm, sweet flavor.\nSugar (¾ cup): Sweetens the custard perfectly.\nTopping\nAll-purpose flour (½ cup): Helps create the crumble texture.\nPacked light brown sugar (½ cup): Adds caramel-like sweetness.\nGround cinnamon (1 teaspoon): Brings warm, cozy flavor.\nSalt (¼ teaspoon): Balances the sweetness.\nCold unsalted butter (½ cup, cut into pieces): Creates the crumbly, golden topping.\nHow to Make French Toast Bake\nBREAD. Cut bread into 1-inch cubes and scatter evenly in a greased 9-x-13-inch baking dish.\nEGG MIXTURE. In a medium bowl, whisk eggs, milk, heavy cream, vanilla, and sugar together, then pour evenly over the bread.\nCHILL. Cover the dish with plastic wrap and refrigerate for at least 4 hours, or overnight.\nTOPPING. Mix flour, brown sugar, cinnamon, and salt in a medium bowl. Cut butter into this mixture until crumbly. Place the topping in a small resealable plastic bag and refrigerate overnight as well.\nBAKE. When ready to bake, preheat the oven to 350°F. Unwrap the baking dish and sprinkle the topping evenly over the bread. Bake, uncovered, for 45–60 minutes, depending on how soft you like it. This overnight French toast casserole should be soft on the bottom and crisp on the top.\nServe it with some of our favorites, including: Buttermilk Syrup , Cinnamon Buttermilk Syrup , Whipped Cream and sliced strawberries\nKristyn’s Recipe Tips\nBREAD. Choose sturdy bread such as sourdough, challah, or brioche so it can soak up the custard without getting soggy.\nOVERNIGHT. Soak overnight to let the flavors deepen and the bread fully absorb the custard.\nTOPPING. Keep the topping chilled until you are ready to bake, then sprinkle it over the bread for the best texture.\nTOO SOGGY. If your casserole comes out too soggy try some of these tips:\nSoak the bread in a separate bowl. If there’s too much egg in the pan it may be left a little soggy. One way around this is to store your bread mixture overnight in a bowl. In the morning, transfer the bread to the baking dish leaving behind the extra liquid.\nNot soaking the bread long enough. You want the egg mixture to seep deep into the bread for a soft custardy center. If the mixture doesn’t have time to soak into the bread it may end up creating a soggy mess.\n5 from 3514 votes\nFrench Toast Casserole Recipe\nBy: Kristyn Merkley\nThis French Toast Casserole is soft, sweet, and baked to perfection. It is an easy overnight breakfast everyone will love.\nServings: 8\nPrep: 15 minutes mins\nCook: 45 minutes mins\nTotal: 5 hours hrs\nSave Saved Pin Print\nIngredients\n1x 2x 3x\nFrench Toast\n▢ 1 (24-ounce) loaf sourdough bread (or brioche, challah or French bread)\n▢ 8 large eggs\n▢ 2 cups milk\n▢ ½ cup heavy cream\n▢ 1 tablespoon vanilla extract\n▢ ¾ cup sugar\nTopping\n▢ ½ cup all-purpose flour\n▢ ½ cup packed light brown sugar\n▢ 1 teaspoon ground cinnamon\n▢ ¼ teaspoon salt\n▢ ½ cup cold unsalted butter, cut into pieces\nInstructions\nCut bread into 1-inch cubes and scatter evenly in a greased 9-x-13-inch baking dish.\nIn a medium bowl, mix eggs, milk, heavy cream, vanilla, and sugar together, then pour evenly over bread.\nCover the dish with plastic wrap and refrigerate for at least 4 hours, or overnight.\nTo make the topping, mix flour, brown sugar, cinnamon, and salt in a medium bowl. Cut butter into this mixture until crumbly. Place the topping in a small resealable plastic bag and refrigerate overnight as well.\nWhen ready to bake, preheat the oven to 350 degrees F.\nUnwrap the baking dish and sprinkle the topping evenly over the bread.\nBake, uncovered, for 45-60 minutes, depending on how soft you like it.\nNotes\nMake ahead of time. This bake can be prepared through step 4 and frozen; store the topping separately and add it once the bake is thawed. It can also be frozen after baking. Wrap the dish with plastic wrap, then aluminum foil, and store for up to 2 months in the freezer. When you are ready to eat it, thaw it overnight in the fridge. Remove all the wrapping and bake at 350°F. If it had been prebaked, bake for 20 minutes; if not, bake according to the recipe directions above.\nVariations.\no For a more savory casserole, add ham and cheese, chorizo, green chilies, sausage, or crumbled bacon.\no For a sweet casserole, add thinly sliced apple, orange zest, sliced apricots, sliced pineapple, blueberries, or chopped pecans.\nNutrition\nServing: 1 g , Calories: 564 kcal , Carbohydrates: 72 g , Protein: 15 g , Fat: 25 g , Saturated Fat: 14 g , Polyunsaturated Fat: 2 g , Monounsaturated Fat: 7 g , Trans Fat: 0.5 g , Cholesterol: 218 mg , Sodium: 599 mg , Potassium: 267 mg , Fiber: 2 g , Sugar: 38 g , Vitamin A: 910 IU , Vitamin C: 0.1 mg , Calcium: 158 mg , Iron: 3 mg\nRecipe FAQ\nWhat are the best variations?\nFor a more savory casserole: ham and cheese, chorizo, green chiles, sausage, or crumbled bacon.\nFor a sweet casserole: thinly sliced apple, orange zest, sliced apricots, sliced pineapple, blueberries, raspberries, and chopped pecans.\nYou can also swap ingredients, like milk for almond milk, cinnamon for nutmeg and more!\nHow to freeze?\nFREEZE. Freeze this easy French toast casserole before or after baking. Wrap the dish with plastic wrap then foil and freeze for up to 2 months. When you’re ready to eat, thaw overnight in the fridge, remove all the wrapping, and bake.\nIf it has been pre-baked, cook it at 350°F for 20 minutes. If it has not been pre-baked, cook according to the recipe directions.\nHow to store French Toast casserole?\nIf you have any leftover baked French toast casserole, cover the pan with plastic or divide it into individual airtight containers. Keep it in the refrigerator for 3-4 days. Reheat in the microwave.\nPumpkin French Toast Casserole\n55 mins\nCinnamon Roll French Toast Casserole\n6 hrs 50 mins\nBlueberry French Toast Casserole\n9 hrs 5 mins\nFrench Toast Casserole with Cream Cheese\n5 hrs\nLike this recipe? Share it with friends!\nPin Facebook Email\nCategorized as: American Recipes , Breakfast , Christmas , Cuisines , Holidays , Recipes\nAbout Kristyn\nKristyn Merkley is a published cookbook author, wife, mom of six, and major food enthusiast! For the past 15 years, she has been sharing foolproof, family-friendly recipes—each one tested in her kitchen—that anyone can master. As a seasoned recipe creator, she loves making cooking simple, stress-free, and totally doable for everyone!\nMore About Kristyn\nGet my cookbook!\nMy cookbook is the ultimate resource for feeding your friends and family with 200+ simple recipes with videos, tips & more!\nOrder Today\n5 from 3514 votes ( 2,597 ratings without comment )\nLeave a comment Cancel reply\n2,150 Comments\nWe make this every year but we recently discovered my daugther has a dairy intolerance and my husband an almond allergy. Any specific alternatives you would use for the milk?\nReply\nI’d try 2½ cups of unsweetened extra creamy oat milk in place of both the milk and heavy cream, plus cold dairy free butter sticks for the topping.\nReply\ncan you add chocolate chips to this recipe\nReply\nAbsolutely!\nReply\nused raisins in this recipe and it put it over the top!\nReply\nCan you add some cream cheese to this dish???\nReply\nYes! Beat 8 ounces of softened cream cheese with 2 tablespoons of powdered sugar and 1 teaspoon of vanilla. Drop spoonfuls between two layers of bread cubes before pouring the custard over the top. We have a French Toast Casserole with Cream Cheese recipe that walks you through it!\nReply\nIt was delicious,and very easy to make\nReply\nCan I make this with croissants?!\nReply\nExactly what was just going to post! I can’t imagine why not though, I think they would bake down a little more so I think I will add just a little extra.\nReply\nI did it with mini croissants and it was a huge success! Will definitely make again!!\nI’m so glad the mini croissants worked so well! Thanks for coming back to let us know.\nReply\nThis recipe is amazing! I make it every Christmas!!\nReply\nIt makes me so happy you enjoyed the recipe so much. Merry Christmas!\nReply\nThis dish was a hit at a recent family brunch! It was full of flavor and so easy to put together! I prepped it the evening before and baked it just prior to the event. Chef’s kiss!\nReply\nI’m so glad it was a hit!\nReply\nI would definitely use a shallow dish and not a deep one. Take it out of the refrigerator if you’ve kept it in there overnight and leave it out for 30 minutes you don’t want fridge cold dish going in the oven otherwise it will never cook. Make sure you use enough bread and probably day old is better not following any of these tips. May leave you hovering by the stove for two hours which has happened to me as I’ve made a few before this time the flavor profile was really nice. We are not a fan of cinnamon so I substitute a quarter of a teaspoon of cardamom powder, a zest of an orange and a zest of a small lemon the rest of the ingredients are fine.\nReply\nThe cardamom and citrus zest sound delicious together!\nReply\nSee More Comments",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://lilluna.com/french-toast-bake/?sf=ggznyll"
+}

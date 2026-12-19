@@ -1,0 +1,156 @@
+{
+  "recipe_id": "13be2d8aabe64436",
+  "source_url": "http://www.delish.com/cooking/recipe-ideas/recipes/a50099/maple-bacon-baked-brie-recipe/",
+  "boards": [
+    "Food"
+  ],
+  "pins": [
+    {
+      "board": "Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909830940408/",
+      "pin_title": "Maple-Cranberry Jam Is The Best Way To Upgrade Your Baked Brie"
+    }
+  ],
+  "collected_at": "2026-12-19T05:56:50.322175+00:00",
+  "page_title": "Best Maple-Cranberry Baked Brie Recipe - How To Make Maple-Cranberry Brie",
+  "publisher": "Delish",
+  "canonical_hint": "https://www.delish.com/cooking/a46106738/maple-cranberry-baked-brie-recipe/",
+  "recipe_data": [
+    {
+      "name": "Maple-Cranberry Baked Brie",
+      "description": "Rather than reaching for a jar of jam, prepare an easy-to-make homemade maple and cranberry jam and layer it into the buttery puff pastry-wrapped brie.",
+      "author": {
+        "name": "Laura Rege",
+        "url": "https://www.delish.com/author/224875/laura-rege/",
+        "@type": "Person",
+        "description": "Expertise: One Pot Meals, Quick Easy Weeknight Meals, Comfort Food, and Indulgent Desserts.\nEducation: Culinary Arts degree from The French Culinary Institute, Bachelor's degree from Tulane University\nAbout Me: As a Contributing Recipe Developer for Delish, Laura Rege crafts indulgent, approachable, and eye-catching recipes. Her most popular Delish recipes include Lemon-Cranberry Cheesecake Bars and One-Pot Coconut Lime Chicken.  Laura's work has been featured in publications such as Martha Stewart Living, Food & Wine, and Pioneer Woman's magazine. She is currently the Food Director at HexClad. Beyond the kitchen, Laura enjoys exploring the vibrant culinary scene of her hometown, Los Angeles, and finding moments of balance through activities like yoga and breathwork. ",
+        "jobTitle": "Contributing Recipe Developer",
+        "image": "https://hips.hearstapps.com/rover/profile_photos/cc9183d9-718d-455c-ac4f-ab7c7714517f_1581914086.file",
+        "email": "info@delish.com",
+        "knowsAbout": [
+          "Meals & Cooking",
+          "Occasions",
+          "Entertaining & Parties"
+        ]
+      },
+      "recipeIngredient": [
+        "1 c. frozen or fresh cranberries",
+        "1/3 c. granulated sugar",
+        "1/4 c. pure maple syrup, plus more for drizzling",
+        "1/2 tsp. finely grated orange zest",
+        "2 tbsp. fresh orange juice",
+        "2 tsp. cornstarch",
+        "Kosher salt",
+        "Large pinch of ground cinnamon",
+        "All-purpose flour, for dusting",
+        "1 (8-oz.) sheet frozen puff pastry, thawed",
+        "1 (8-oz.) wheel brie",
+        "1 large egg, lightly beaten",
+        "2 tbsp. turbinado sugar"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Preheat oven to 425°. In a small saucepan over medium-high heat, bring cranberries, granulated sugar, syrup, orange zest, orange juice, cornstarch, and a large pinch of salt to a boil. Cook, stirring frequently and smashing cranberries with the back of a spoon, until cranberries burst and jam thickens, 4 to 6 minutes. Remove from heat, stir in cinnamon, and let cool."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "On a lightly floured surface, roll pastry to a 10\" square. Transfer to a parchment-lined baking sheet. Place brie in the center and top with maple-cranberry jam. Fold edges of 4 corners of dough in about 1/2\", then drape up and over brie. The dough should mostly cover the brie, with small gaps in between each folded corner. Brush dough all over with egg. Generously sprinkle with turbinado sugar."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Bake brie, tenting with foil if browning too fast, until pastry is lightly golden brown, 25 to 30 minutes."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Transfer brie to a platter. Drizzle with syrup."
+        }
+      ],
+      "prepTime": "PT10M",
+      "cookTime": "PT0S",
+      "totalTime": "PT50M",
+      "recipeYield": "6 - 8 serving(s)",
+      "recipeCategory": [
+        "Christmas",
+        "Thanksgiving",
+        "appetizers"
+      ],
+      "recipeCuisine": [
+        "Christmas Recipe Cuisine",
+        "Thanksgiving Recipe Cuisine",
+        "Berry Cuisine",
+        "Cranberry Cuisine",
+        "Cheese Cuisine",
+        "Brie Cheese Cuisine",
+        "Pastry Dough Cuisine",
+        "Puff Pastry Cuisine",
+        "Syrup Cuisine",
+        "Maple Syrup Cuisine",
+        "Fruit Juice Cuisine",
+        "Orange Juice Cuisine",
+        "Sugar Cuisine",
+        "Granulated Sugar Cuisine",
+        "Cornstarch Cuisine",
+        "Turbinado Sugar Cuisine",
+        "Kosher Salt Cuisine",
+        "Pastry Cuisine",
+        "Spice Cuisine",
+        "Cinnamon Cuisine",
+        "Citrus Fruit Cuisine",
+        "Citrus Zest Cuisine",
+        "Orange Zest Cuisine",
+        "Wheat Flour Cuisine",
+        "White Flour Cuisine",
+        "All-Purpose Flour Cuisine",
+        "Orange Cuisine"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "calories": " 459 Calories",
+        "fatContent": "26 g",
+        "saturatedFatContent": "10 g",
+        "transFatContent": "0 g",
+        "cholesterolContent": "69 mg",
+        "sodiumContent": "346 mg",
+        "carbohydrateContent": "45 g",
+        "fiberContent": "1 g",
+        "sugarContent": "25 g",
+        "proteinContent": "12 g"
+      },
+      "image": [
+        {
+          "@type": "ImageObject",
+          "height": 1200,
+          "thumbnail": "https://hips.hearstapps.com/hmg-prod/images/maple-cranberry-baked-brie-index-655d3913758d1.jpg?crop=0.503xw:1.00xh;0.244xw,0&resize=100:*",
+          "url": "https://hips.hearstapps.com/hmg-prod/images/maple-cranberry-baked-brie-index-655d3913758d1.jpg?crop=0.503xw:1.00xh;0.244xw,0&resize=1200:*",
+          "width": 1200
+        },
+        {
+          "@type": "ImageObject",
+          "height": 900,
+          "thumbnail": "https://hips.hearstapps.com/hmg-prod/images/maple-cranberry-baked-brie-index-655d3913758d1.jpg?crop=0.503xw:1.00xh;0.244xw,0&resize=100:*",
+          "url": "https://hips.hearstapps.com/hmg-prod/images/maple-cranberry-baked-brie-index-655d3913758d1.jpg?crop=0.6669563957699551xw:1xh;center,top&resize=1200:*",
+          "width": 1200
+        },
+        {
+          "@type": "ImageObject",
+          "height": 675,
+          "thumbnail": "https://hips.hearstapps.com/hmg-prod/images/maple-cranberry-baked-brie-index-655d3913758d1.jpg?crop=0.503xw:1.00xh;0.244xw,0&resize=100:*",
+          "url": "https://hips.hearstapps.com/hmg-prod/images/maple-cranberry-baked-brie-index-655d3913758d1.jpg?crop=0.8892751943599401xw:1xh;center,top&resize=1200:*",
+          "width": 1200
+        }
+      ],
+      "url": "https://www.delish.com/cooking/a46106738/maple-cranberry-baked-brie-recipe/"
+    }
+  ],
+  "photo_urls": [
+    "https://hips.hearstapps.com/hmg-prod/images/maple-cranberry-baked-brie-index-655d3913758d1.jpg?crop=0.503xw:1.00xh;0.244xw,0&resize=1200:*",
+    "https://hips.hearstapps.com/hmg-prod/images/maple-cranberry-baked-brie-index-655d3913758d1.jpg?crop=0.6669563957699551xw:1xh;center,top&resize=1200:*",
+    "https://hips.hearstapps.com/hmg-prod/images/maple-cranberry-baked-brie-index-655d3913758d1.jpg?crop=0.8892751943599401xw:1xh;center,top&resize=1200:*",
+    "https://hips.hearstapps.com/hmg-prod/images/maple-cranberry-baked-brie-index-655d3913758d1.jpg?crop=1.00xw:1.00xh;0,0&resize=1200:*"
+  ],
+  "page_text": "PHOTO: JOSEPH DE LEO; FOOD STYLING: BROOKE CAISON\nYields:\n6 - 8 serving(s)\nPrep Time:\n10 mins\nTotal Time:\n50 mins\nCal/Serv:\n459\nSave Print I made it\nGet your holiday parties started right with this seasonal spin on the classic appetizer . Rather than reaching for a jar of jam, prepare an easy-to-make homemade maple and cranberry jam and layer it into the buttery puff pastry -wrapped brie . Then to top it all off, drizzle the cooked puff pastry and warm brie with extra maple syrup before serving. Don’t worry, the crust won't get soggy as it bakes nice and crisp in the oven.\nTo display the beautiful cranberry filling, don’t fully wrap the cheese in the puff pastry. Just fold and drape the four corners up, leaving gaps. The end result is that the baked brie looks like a beautiful, showstopping pastry.\nDid you try making this? Let us know how it went in the comments!\nAdvertisement - Continue Reading Below\nMake this recipe faster with Cook Mode.\nDownload the Delish app for free!\nPrint I made it\nIngredients\nSee All Nutritional Information\n1 cup frozen or fresh cranberries\n1/3 cup granulated sugar\n1/4 cup pure maple syrup, plus more for drizzling\n1/2 tsp. finely grated orange zest\n2 Tbsp. fresh orange juice\n2 tsp. cornstarch\nKosher salt\nLarge pinch of ground cinnamon\nAll-purpose flour, for dusting\n1 ( 8-oz. ) sheet frozen puff pastry, thawed\n1 ( 8-oz. ) wheel brie\n1 large egg, lightly beaten\n2 Tbsp. turbinado sugar\nDirections\nStep 1 Preheat oven to 425°. In a small saucepan over medium-high heat, bring cranberries, granulated sugar, syrup, orange zest, orange juice, cornstarch, and a large pinch of salt to a boil. Cook, stirring frequently and smashing cranberries with the back of a spoon, until cranberries burst and jam thickens, 4 to 6 minutes. Remove from heat, stir in cinnamon, and let cool.\nStep 2 On a lightly floured surface, roll pastry to a 10\" square. Transfer to a parchment-lined baking sheet. Place brie in the center and top with maple-cranberry jam. Fold edges of 4 corners of dough in about 1/2\", then drape up and over brie. The dough should mostly cover the brie, with small gaps in between each folded corner. Brush dough all over with egg. Generously sprinkle with turbinado sugar.\nStep 3 Bake brie, tenting with foil if browning too fast, until pastry is lightly golden brown, 25 to 30 minutes.\nStep 4 Transfer brie to a platter. Drizzle with syrup.\nI made it\nRate it\nPHOTO: JOSEPH DE LEO; FOOD STYLING: BROOKE CAISON\nRelated Video: Cranberry Brie Biscuit Dip ​\nAdvertisement - Continue Reading Below\nReaders Also Read\nClassic Chili\n40 mins\n45 Beyond-Cozy Winter Dinners\n46 Easy Bite-Sized Appetizer Recipes\n20 Best Slow-Cooker Chicken Recipes\nAdvertisement - Continue Reading Below\nGingerbread Cookies\n3 hrs 15 mins\nCreamy Tuscan Chicken\n45 mins\n35 Best Weeknight Chicken Dinners\nSimple Slow-Cooker & Crockpot Recipes\nCopycat Olive Garden Zuppa Toscana\n45 mins\nPrime Rib\n3 hrs 10 mins\n33 Best Weeknight Dinners\nBest Shepherd's Pie\n2 hrs\nAdvertisement - Continue Reading Below",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://www.delish.com/cooking/a46106738/maple-cranberry-baked-brie-recipe/"
+}

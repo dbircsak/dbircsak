@@ -1,0 +1,118 @@
+{
+  "recipe_id": "270d5a4c1c385462",
+  "source_url": "https://www.dontgobaconmyheart.co.uk/tomato-butter-pasta/",
+  "boards": [
+    "Food"
+  ],
+  "pins": [
+    {
+      "board": "Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909838132963/",
+      "pin_title": "Tomato Butter Pasta"
+    }
+  ],
+  "collected_at": "2026-12-19T05:54:52.719833+00:00",
+  "page_title": "Tomato Butter Pasta | Don't Go Bacon My Heart",
+  "publisher": "Don't Go Bacon My Heart",
+  "canonical_hint": "https://www.dontgobaconmyheart.co.uk/tomato-butter-pasta/",
+  "recipe_data": [
+    {
+      "name": "Tomato Butter Pasta",
+      "description": "This tomato butter pasta is such a simple recipe, but it always hits the spot!",
+      "author": {
+        "@id": "https://www.dontgobaconmyheart.co.uk/#/schema/person/817f2c4427a6a6deac369ffa385922ec"
+      },
+      "recipeIngredient": [
+        "9oz / 250g Spaghetti, (or other long cut pasta)",
+        "1lb / 500g Tomatoes ((see notes))",
+        "4 tbsp / 2oz / 60g Butter",
+        "1/3 cup / 1oz / 30g freshly grated Parmesan",
+        "2 cloves of Garlic, (finely diced)",
+        "handful of Fresh Basil, (finely diced)",
+        "pinch of Chilli Flakes, (to taste)",
+        "Salt &amp; Pepper, (to taste)"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Use a box grater to grate each tomato into a bowl. Discard the skin when you get to it.",
+          "name": "Use a box grater to grate each tomato into a bowl. Discard the skin when you get to it.",
+          "url": "https://www.dontgobaconmyheart.co.uk/tomato-butter-pasta/#wprm-recipe-18813-step-0-0"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Melt 3.5 tbsp butter in a large pan over medium heat (save the remaining 1/2 tbsp butter for later). Add in garlic &amp; chilli flakes and fry for a couple of minutes. Pour in the tomatoes, generously season with salt &amp; pepper and give it a good stir.",
+          "name": "Melt 3.5 tbsp butter in a large pan over medium heat (save the remaining 1/2 tbsp butter for later). Add in garlic &amp; chilli flakes and fry for a couple of minutes. Pour in the tomatoes, generously season with salt &amp; pepper and give it a good stir.",
+          "url": "https://www.dontgobaconmyheart.co.uk/tomato-butter-pasta/#wprm-recipe-18813-step-0-1"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Keep on a gentle simmer and occasionally stir for 15mins, or until sauce begins to thicken and emulsify with the butter.",
+          "name": "Keep on a gentle simmer and occasionally stir for 15mins, or until sauce begins to thicken and emulsify with the butter.",
+          "url": "https://www.dontgobaconmyheart.co.uk/tomato-butter-pasta/#wprm-recipe-18813-step-0-2"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Meanwhile, place the pasta in heavily salted water and cook until al dente.",
+          "name": "Meanwhile, place the pasta in heavily salted water and cook until al dente.",
+          "url": "https://www.dontgobaconmyheart.co.uk/tomato-butter-pasta/#wprm-recipe-18813-step-0-3"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Use tongs to transfer the pasta straight into the pan and toss to combine with the sauce. Toss in basil, then toss in parmesan, adding starchy pasta water from the pot to thin out the sauce as needed. If you go overboard with the pasta water, just continue to simmer &amp; toss the pasta in the sauce until it thickens and clings around the pasta.",
+          "name": "Use tongs to transfer the pasta straight into the pan and toss to combine with the sauce. Toss in basil, then toss in parmesan, adding starchy pasta water from the pot to thin out the sauce as needed. If you go overboard with the pasta water, just continue to simmer &amp; toss the pasta in the sauce until it thickens and clings around the pasta.",
+          "url": "https://www.dontgobaconmyheart.co.uk/tomato-butter-pasta/#wprm-recipe-18813-step-0-4"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Add in the final 1/2 tbsp butter and toss until melted. Check for seasoning and adjust accordingly, then serve up with any extra basil/parmesan and enjoy!",
+          "name": "Add in the final 1/2 tbsp butter and toss until melted. Check for seasoning and adjust accordingly, then serve up with any extra basil/parmesan and enjoy!",
+          "url": "https://www.dontgobaconmyheart.co.uk/tomato-butter-pasta/#wprm-recipe-18813-step-0-5"
+        }
+      ],
+      "prepTime": "PT10M",
+      "cookTime": "PT20M",
+      "totalTime": "PT30M",
+      "recipeYield": [
+        "2"
+      ],
+      "recipeCategory": [
+        "Lunch"
+      ],
+      "recipeCuisine": [
+        "Italian"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "calories": "794 kcal",
+        "carbohydrateContent": "107.72 g",
+        "proteinContent": "24.13 g",
+        "fatContent": "30.1 g",
+        "saturatedFatContent": "17.549 g",
+        "transFatContent": "1.075 g",
+        "cholesterolContent": "75 mg",
+        "sodiumContent": "500 mg",
+        "fiberContent": "7.1 g",
+        "sugarContent": "9.47 g",
+        "unsaturatedFatContent": "9.501 g",
+        "servingSize": "1 serving"
+      },
+      "image": [
+        "https://www.dontgobaconmyheart.co.uk/wp-content/uploads/2022/08/tomato-butter-pasta.jpg",
+        "https://www.dontgobaconmyheart.co.uk/wp-content/uploads/2022/08/tomato-butter-pasta-500x500.jpg",
+        "https://www.dontgobaconmyheart.co.uk/wp-content/uploads/2022/08/tomato-butter-pasta-500x375.jpg",
+        "https://www.dontgobaconmyheart.co.uk/wp-content/uploads/2022/08/tomato-butter-pasta-480x270.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://www.dontgobaconmyheart.co.uk/wp-content/uploads/2022/08/tomato-butter-pasta.jpg",
+    "https://www.dontgobaconmyheart.co.uk/wp-content/uploads/2022/08/tomato-butter-pasta-500x500.jpg",
+    "https://www.dontgobaconmyheart.co.uk/wp-content/uploads/2022/08/tomato-butter-pasta-500x375.jpg",
+    "https://www.dontgobaconmyheart.co.uk/wp-content/uploads/2022/08/tomato-butter-pasta-480x270.jpg"
+  ],
+  "page_text": "Jump to Recipe Jump to Video\nThis tomato butter pasta is such a simple recipe, but it always hits the spot!\nReader, Lauryn says: ‘I think this is the best pasta I have ever eaten. I will make this when I want to impress guests, or when I need a dinner that will make me experience food joy. Simple, but fantastic. 10/10 ★★★★★’\nFresh Tomato Pasta Sauce\nThis recipe is an awesome excuse to use up some fresh tomatoes, and one of the key steps in this recipe is actually grating them on a box grater.\nWhy grate the tomatoes?\nGrating the tomatoes leaves you with the perfect texture for a sauce , and you get the bonus of not needing to peel the tomatoes – the grater does it for you! Just discard the skin when you get to it.\nWhat kind of tomatoes should I use?\nThe tomatoes make up a big bulk of the sauce, so try and get some nice ripe good good-quality tomatoes . Here I’ve used plum tomatoes, which work perfectly, so do grab them if you can. Regular vine-ripened tomatoes will work just fine though.\nTop Tip\nWhen looking for ripe tomatoes, check it is fully coloured and has a little squeeze to it. It should also come off the vine with ease.\nProcess shots: weigh tomatoes (photo 1), begin grating on box grater (photo 2), carefully grate up until the point only the skin is left (photo 3), discard skin (photo 4).\nTomato Butter Sauce\nThe butter makes up a good bulk of the sauce, so just like the tomatoes, make sure you’re using a good quality butter! We’re Lurpak people in this house, but follow your tastebuds.\nCreating an emulsion\nThe tomatoes are obviously going to be fairly watery, and to form the sauce, we need to blend them with the butter. You will form an emulsion by just simmering and stirring the two of them, but to help along, you’ll want to toss in some starchy pasta water . The starch molecules will help create a glossy , ever-so-slightly creamy sauce . Just pour this in as needed after adding the pasta.\nExtra goodies\nAlongside the butter and tomatoes, I love frying off some garlic and chilli flakes , just for a gorgeous base flavour. I also love tossing in some fresh basil and parmesan alongside the pasta, just to really lift the whole dish.\nProcess shots: melt butter (photo 1), fry garlic and chilli flakes (photo 2), add tomatoes and seasoning (photo 3), toss in cooked pasta (photo 4), toss in basil (photo 5), toss in parmesan (photo 6).\nServing Tomato Butter Pasta\nOnce I’ve tossed in the parmesan, I love stirring in one final knob of butter , just to give the pasta a gorgeously glossy, buttery texture to finish. From there, just serve up with any leftover basil/parmesan and tuck in! I usually whip this up for a no-fuss and relatively quick Lunch .\nAlrighty, let’s tuck into the full recipe for this tomato butter pasta shall we?!\nHow to make Tomato Butter Pasta (Full Recipe & Video)\n5 from 52 votes\nTomato Butter Pasta\nBy: Chris Collins\nThis tomato butter pasta is such a simple recipe, but it always hits the spot!\nPrep: 10 minutes mins\nCook: 20 minutes mins\nTotal: 30 minutes mins\nServings: 2\nSave Saved Pin Recipe Comment Print Recipe\nEquipment\nLarge Pan & Wooden Spoon\nLarge Pot & Tongs\nBox Grater & Bowl\nFine Cheese Grater\nIngredients\n1x 2x 3x\n▢ 9oz / 250g Spaghetti , or other long cut pasta\n▢ 1lb / 500g Tomatoes (see notes)\n▢ 4 tbsp / 2oz / 60g Butter\n▢ 1/3 cup / 1oz / 30g freshly grated Parmesan\n▢ 2 cloves of Garlic , finely diced\n▢ handful of Fresh Basil , finely diced\n▢ pinch of Chilli Flakes , to taste\n▢ Salt & Pepper , to taste\nCook Mode Prevent your screen from going dark\nInstructions\nUse a box grater to grate each tomato into a bowl. Discard the skin when you get to it.\nMelt 3.5 tbsp butter in a large pan over medium heat (save the remaining 1/2 tbsp butter for later). Add in garlic & chilli flakes and fry for a couple of minutes. Pour in the tomatoes, generously season with salt & pepper and give it a good stir.\nKeep on a gentle simmer and occasionally stir for 15mins, or until sauce begins to thicken and emulsify with the butter.\nMeanwhile, place the pasta in heavily salted water and cook until al dente.\nUse tongs to transfer the pasta straight into the pan and toss to combine with the sauce. Toss in basil, then toss in parmesan, adding starchy pasta water from the pot to thin out the sauce as needed. If you go overboard with the pasta water, just continue to simmer & toss the pasta in the sauce until it thickens and clings around the pasta.\nAdd in the final 1/2 tbsp butter and toss until melted. Check for seasoning and adjust accordingly, then serve up with any extra basil/parmesan and enjoy!\nVideo\nNotes\na) Tomatoes – Here I’ve used some ripe plum tomatoes, which I recommend using if you can get your hands on them (they have a gorgeous sweet flavour with bright red flesh). Failing that, just grab some good-quality ripe tomatoes that are going to be easy to grate.\nb) Grating the tomatoes – This helps create a nice texture to form the base of the sauce. It’s also a really simple way of peeling the tomatoes. As you grate the tomatoes just keep them flat and you’ll be left with the entirety of the skin, which you can just discard. If you don’t have a grater just slice an X at the top of each tomato, then simmer in boiling water for 1 min. Immediately place in an ice bath and peel the skin when cool enough to handle. From there, just dice as finely as you can.\nc) Seasoning – This is a really simple sauce, so season well to bring out the best in it! Also make sure your pasta water is seasoned well, just so you don’t dilute the flavour of the sauce.\nd) Calories – Whole recipe divided by 2.\nYour Private Notes:\nClick here to add your own private notes or reminders about this recipe.\nNutrition\nCalories: 794 kcal | Carbohydrates: 107.72 g | Protein: 24.13 g | Fat: 30.1 g | Saturated Fat: 17.549 g | Polyunsaturated Fat: 2.055 g | Monounsaturated Fat: 7.446 g | Trans Fat: 1.075 g | Cholesterol: 75 mg | Sodium: 500 mg | Potassium: 906 mg | Fiber: 7.1 g | Sugar: 9.47 g | Vitamin A: 3393 IU | Vitamin C: 34.2 mg | Calcium: 224 mg | Iron: 5.34 mg\nLooking for more?\nYou’ll find plenty more delicious comfort food like this in my Debut Cookbook ‘Comfy’\nTomato Butter Pasta FAQ\nCan I use canned tomatoes instead?\nSome readers have had success in the comments with a can of good-quality tomatoes, so I’m sure it’ll still be delicious if you don’t have fresh tomatoes.\nCan I leave out the chilli flakes?\nIf you don’t like spice at all, you can leave out the chilli flakes, yes.\nCan I add a protein?\nI imagine grilled chicken or sauce would go perfectly in this dish!\nFor more similar recipes check out these beauties:\nTomato Pasta Recipes\nPasta Pomodoro\nCreamy Tomato Pasta\nTomato Mushroom Pasta\nTomato Bacon Pasta\nTomato Spinach Pasta\n308.2K shares\nPinterest\nFacebook\nLeave a comment Cancel reply\n138 Comments\nHi Chris\nDo you have any ideas to bump up carrots, mine always seem boring\nLove all your recipes!\nI’m a Brit living in Canada and your recipes bring a nostalgic reminder\nYour hunters chicken is a family favourite\nReply\nHi Julie! I have a Garlic Butter Carrots recipe and Honey Balsamic Carrots recipe you might like! 🙂 C.\nReply\nI’ve just come across this recipe about a month ago, and have already made it four times! It’s SO good! My new favorite! Thanks for sharing, Chris! And my three boys thank you, too!\nReply\nKim, thanks so much for the lovely review! Glad you and the boys love the recipe! C.\nReply\nAt the top of the recipe it shows this recipes is for 2 people. Is that correct? 9 oz. of pasta is a lot for 2 people.\nReply\nHey Kathi! Yes, it’s two big portions, but you could do 3 if you like a more modest portion. C.\nReply\nI’ve made this too many times to count, but never written a review. My family and I love how light and lovely this pasta is, with shrimp, chicken, veggies etc… tonight I’m making it with shrimp and asparagus\nReply\nThanks so much for popping back for a review, Jennifer! Appreciate it! C.\nReply\nFantastic and easy. We were looking to use up some end-of-the-season garden tomatoes that we’d let ripen on the counter. We were scared that the amount of sauce wouldn’t be enough for the pasta, but we were wrong! It was perfect as written, and even my kids commented how fresh it tasted.\nReply\nThanks so much for the review, Sara! C.\nReply\nAmazing fresh tomato taste. I had to make some regular pasta and some gluten free. I will be making this forever!\nReply\nThanks so much for the review, Jennifer! C.\nReply\nThis is so good! I ran a 15 ounce can of whole tomatoes through my food processor instead of using whole tomatoes. Lots of garlic sauteed in butter, and butter at the end. It’s amazing how three ingredients (plus pasta) can be so delicious.\nDon’t let the lack of fresh tomatoes slow you down!\nReply\nThanks so much for the review, Karen! C.\nReply",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://www.dontgobaconmyheart.co.uk/tomato-butter-pasta/"
+}

@@ -1,0 +1,135 @@
+{
+  "recipe_id": "444730762a2c96d0",
+  "source_url": "https://www.ambitiouskitchen.com/slow-cooker-pulled-chicken-sandwiches/?tp_image_id=79860",
+  "boards": [
+    "Food"
+  ],
+  "pins": [
+    {
+      "board": "Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909841269236/",
+      "pin_title": "The BEST Pulled Chicken Sandwiches Ever"
+    }
+  ],
+  "collected_at": "2026-12-19T05:54:12.787219+00:00",
+  "page_title": "Slow Cooker Pulled Chicken Sandwiches | Ambitious Kitchenicon-search",
+  "publisher": "Ambitious Kitchen",
+  "canonical_hint": "https://www.ambitiouskitchen.com/slow-cooker-pulled-chicken-sandwiches/",
+  "recipe_data": [
+    {
+      "name": "Incredible Slow Cooker Pulled Chicken Sandwiches",
+      "description": "Easy pulled chicken sandwiches topped with a sweet and tangy cabbage slaw. This healthy slow cooker pulled chicken sandwich recipe is is perfect for BBQ&#039;s, potlucks, or a delicious weeknight dinner all year round! Try the healthy BBQ pulled chicken on a bun, in lettuce wraps, on salads and more.",
+      "author": {
+        "@type": "Person",
+        "name": "Monique Volz of AmbitiousKitchen.com",
+        "url": "https://www.ambitiouskitchen.com/about/",
+        "sameAs": [
+          "https://www.facebook.com/ambitiouskitchen",
+          "https://www.instagram.com/ambitiouskitchen/",
+          "https://www.pinterest.com/moniquevolz/",
+          "https://twitter.com/ambitiouskitch"
+        ]
+      },
+      "recipeIngredient": [
+        "For the chicken:",
+        "1 ½ pound boneless skinless chicken thighs",
+        "½ cup ketchup",
+        "½ cup low sugar bbq sauce (I love Stubb’s Spicy BBQ sauce)",
+        "¼ cup water or chicken broth",
+        "½ tablespoon Worcestershire sauce",
+        "½ tablespoon apple cider vinegar",
+        "1 teaspoon yellow mustard",
+        "½ teaspoon cumin",
+        "⅛ teaspoon cayenne pepper",
+        "For the slaw:",
+        "½ cup shredded carrots",
+        "½ cup shredded red cabbage",
+        "¼ cup chopped cilantro",
+        "1 tablespoon apple cider vinegar",
+        "½ tablespoon toasted sesame oil",
+        "1 teaspoon pure maple syrup",
+        "Freshly ground salt and pepper",
+        "For serving:",
+        "4  whole grain or gluten free seedy hamburger buns"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Add ketchup, bbq sauce, water, worcestershire, apple cider vinegar, yellow mustard, cumin and cayenne pepper to the slow cooker and stir to combine.&nbsp;",
+          "name": "Add ketchup, bbq sauce, water, worcestershire, apple cider vinegar, yellow mustard, cumin and cayenne pepper to the slow cooker and stir to combine.&nbsp;",
+          "url": "https://www.ambitiouskitchen.com/slow-cooker-pulled-chicken-sandwiches/#wprm-recipe-32153-step-0-0"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Place chicken thighs on top and flip over to coat the chicken thighs with the sauce. Cook on low for 6 to 7 hours or on high for 3 hours.",
+          "name": "Place chicken thighs on top and flip over to coat the chicken thighs with the sauce. Cook on low for 6 to 7 hours or on high for 3 hours.",
+          "url": "https://www.ambitiouskitchen.com/slow-cooker-pulled-chicken-sandwiches/#wprm-recipe-32153-step-0-1"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Once done, shred chicken and place back in the slow cooker and stir with the sauce. Serve immediately or turn slow cooker to the warm setting and serve later.",
+          "name": "Once done, shred chicken and place back in the slow cooker and stir with the sauce. Serve immediately or turn slow cooker to the warm setting and serve later.",
+          "url": "https://www.ambitiouskitchen.com/slow-cooker-pulled-chicken-sandwiches/#wprm-recipe-32153-step-0-2"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Make the slaw while the chicken is cooking: In a medium bowl combine carrots, cabbage, cilantro, apple cider vinegar, maple syrup, sesame oil and salt and pepper. Set aside to marinate until you are ready to serve.&nbsp;",
+          "name": "Make the slaw while the chicken is cooking: In a medium bowl combine carrots, cabbage, cilantro, apple cider vinegar, maple syrup, sesame oil and salt and pepper. Set aside to marinate until you are ready to serve.&nbsp;",
+          "url": "https://www.ambitiouskitchen.com/slow-cooker-pulled-chicken-sandwiches/#wprm-recipe-32153-step-0-3"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Once ready to serve, use a slotted spoon to add chicken to bun, top with slaw and remaining bun. You can also serve these with sliced cheese if you prefer. Serves 4.",
+          "name": "Once ready to serve, use a slotted spoon to add chicken to bun, top with slaw and remaining bun. You can also serve these with sliced cheese if you prefer. Serves 4.",
+          "url": "https://www.ambitiouskitchen.com/slow-cooker-pulled-chicken-sandwiches/#wprm-recipe-32153-step-0-4"
+        }
+      ],
+      "prepTime": "PT10M",
+      "cookTime": "PT180M",
+      "totalTime": "PT190M",
+      "recipeYield": [
+        "4",
+        "4 servings"
+      ],
+      "recipeCategory": [
+        "Dairy Free",
+        "Dinner",
+        "Gluten Free",
+        "Lunch",
+        "Nut Free",
+        "Slow Cooker"
+      ],
+      "recipeCuisine": [
+        "American"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "servingSize": "1 sandwich (with whole grain bun)",
+        "calories": "392 kcal",
+        "carbohydrateContent": "35.7 g",
+        "proteinContent": "28.4 g",
+        "fatContent": "13.9 g",
+        "saturatedFatContent": "3.8 g",
+        "fiberContent": "1.6 g",
+        "sugarContent": "13.1 g"
+      },
+      "image": [
+        "https://www.ambitiouskitchen.com/wp-content/uploads/2019/05/Incredible-Slow-Cooker-Pulled-Chicken-Sandwiches-3-725x725.jpg",
+        "https://www.ambitiouskitchen.com/wp-content/uploads/fly-images/35383/Incredible-Slow-Cooker-Pulled-Chicken-Sandwiches-3-725x725-500x500-c.jpg",
+        "https://www.ambitiouskitchen.com/wp-content/uploads/fly-images/35383/Incredible-Slow-Cooker-Pulled-Chicken-Sandwiches-3-725x725-500x375-c.jpg",
+        "https://www.ambitiouskitchen.com/wp-content/uploads/fly-images/35383/Incredible-Slow-Cooker-Pulled-Chicken-Sandwiches-3-725x725-480x270-c.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://www.ambitiouskitchen.com/wp-content/uploads/2019/05/Incredible-Slow-Cooker-Pulled-Chicken-Sandwiches-3-725x725.jpg",
+    "https://www.ambitiouskitchen.com/wp-content/uploads/fly-images/35383/Incredible-Slow-Cooker-Pulled-Chicken-Sandwiches-3-725x725-500x500-c.jpg",
+    "https://www.ambitiouskitchen.com/wp-content/uploads/fly-images/35383/Incredible-Slow-Cooker-Pulled-Chicken-Sandwiches-3-725x725-500x375-c.jpg",
+    "https://www.ambitiouskitchen.com/wp-content/uploads/fly-images/35383/Incredible-Slow-Cooker-Pulled-Chicken-Sandwiches-3-725x725-480x270-c.jpg",
+    "https://www.ambitiouskitchen.com/wp-content/uploads/2019/06/Incredible-Slow-Cooker-Pulled-Chicken-Sandwiches-2.jpg"
+  ],
+  "page_text": "Dinner Slow Cooker\nAugust 24, 2025\nIncredible Slow Cooker Pulled Chicken Sandwiches\nEasy pulled chicken sandwiches topped with a sweet and tangy cabbage slaw. This healthy slow cooker pulled chicken sandwich recipe is is perfect for BBQ’s, potlucks, or a delicious weeknight dinner all year round! Try the healthy BBQ pulled chicken on a bun, in lettuce wraps, on salads and more.\nPrep Time\n10 mins\nCook Time\n3 hours\nTotal Time\n3 hours 10 mins\nThis post may contain affiliate links, which means that I make a small commission off items you purchase at no additional cost to you. Please read my policy page .\nJump to Recipe\nToday, I’m bringing you one of my favorite dinners for any time you need something super easy or want to serve a crowd: slow cooker pulled chicken sandwiches ! Throw it all into a crockpot and then forget about them until you’re ready to serve. They’re nutritious, made with a homemade sauce, and perfect for weeknight dinners.\nThe best part about these pulled chicken sandwiches isn’t just that they’re easy though, it’s also that you can keep them warm in the slow cooker until they’re ready to be served. BOOM!\nWant more slow cooker recipes?\nEnter your email to get one of our BEST slow cooker dinner recipes straight to your inbox each day for 7 days. Totally FREE!\nIngredients in slow cooker pulled chicken sandwiches\nThese easy pulled chicken sandwiches are made with super simple ingredients that you probably already have in your pantry and refrigerator. The best part? You just add the following to your slow cooker with your chicken and let your slow cooker work some magic:\nChicken thighs: I like using boneless skinless chicken thighs because they’re more tender, cheaper, and flavorful than regular chicken breast.\nKetchup: feel free to use any kind. I prefer a lower sugar ketchup .\nBBQ sauce: again, you can use any kind of BBQ sauce you like. I prefer Stubb’s Spicy BBQ sauce because it’s lower in sugar.\nWorcestershire sauce: a bit of Worcestershire adds an amazing savory flavor.\nApple cider vinegar: you’ll want to add a little acidity to the sauce. This is the kind I use!\nYellow mustard: some tangy yellow mustard pairs perfectly with the sweetness of the BBQ sauce.\nSpices: we’re adding cumin and cayenne for additional delicious flavor.\nHamburger buns: I love a whole grain, seedy hamburger bun but feel free to use any brand you’d like (even gluten free).\nToppings: don’t forget my famous homemade healthy coleslaw to go on top! You could also add a slice of cheese, red onion, fresh tomato, crisp lettuce — the options are endless.\nHow do you pull chicken?\nPulling chicken is much easier than it sounds. All you have to do is:\nOnce your chicken is done cooking in your slow cooker (after 6-7 hours on low, or 3-4 hours on high) you’ll remove each chicken thigh with a slotted spoon and place it onto a cutting board or onto a sheet pan to catch all the juices.\nTake two forks and pull apart each chicken thigh until your chicken is fully shredded\nAdd your newly pulled chicken back to your slow cooker and stir it into your sauce to soak up all of that saucy flavor. Done!\nHow to store, freeze & reheat BBQ pulled chicken\nTo store: If you have leftover pulled chicken, simply store it in an airtight bag or container and keep it in the refrigerator for up to 4 days.\nTo freeze: allow the pulled chicken to cool completely before transferring it to a freezer safe bag or container. It will stay good in the freezer for up to 3 months. Allow the pulled chicken to thaw in the refrigerator before fully reheating or using it.\nTo reheat: for a hands-off option, you can add the leftover pulled chicken to your crock pot and place it on “warm” to warm it back up. Otherwise, you can simply reheat it in the microwave or on the stovetop.\nMore ways to use this crockpot pulled chicken\nAdd it to these delicious zucchini boats\nThrow it on a big salad like this one\nPut it into a wrap or on top of a naan pizza with shredded cheddar cheese, onion and pineapple!\nTop a yummy, loaded quinoa bowl\nUse it as a topping for your favorite homemade pizza !\nWhat goes well with pulled chicken sandwiches?\nAfter topping your crock pot pulled chicken sandwiches with the delicious cilantro cabbage slaw , I love serving them with any of these healthy side dishes:\nStreet Corn Pasta Salad\nSesame Garlic Grilled Sweet Potato Fries with Yogurt Curry Dip\nCashew Crunch Shredded Brussels Sprouts Salad\nAvocado Tomato Chickpea Pasta Salad\nJalapeño-Goat Cheese Grilled Stuffed Mini Peppers\nThe Easiest Chopped Greek Chickpea Salad\nSpicy Maple Dijon Grilled Brussels Sprouts\nYou can also serve the slow cooker pulled chicken in lettuce cups, on top of salad, or even in tacos. SO GOOD.\nMore easy chicken recipes you’ll love\nBaked or Grilled Honey Mustard Chicken (with the best honey mustard marinade!)\nHot Honey Bangin’ Crunchy Cornflake Baked Chicken\nHealthy White Chicken Chili\nOne Pan Sazon Skillet Chicken\nHealthy Orange Chicken Stir Fry with Coconut Cauliflower Rice\nGet all of my chicken recipes here !\nI know you’re going to love these pulled chicken sandwiches, please let me know if you make them by leaving a comment and rating the recipe below. I’d love to hear from you and it helps encourage others to make the recipe too! xo.\nIncredible Slow Cooker Pulled Chicken Sandwiches\n4.93 from 93 votes\nby by : Monique Volz of AmbitiousKitchen.com\nLeave A Review Print Recipe\nPrep Time 10 minutes minutes\nCook Time 3 hours hours\nTotal Time 3 hours hours 10 minutes minutes\nServes Serves 4 servings\nEasy pulled chicken sandwiches topped with a sweet and tangy cabbage slaw. This healthy slow cooker pulled chicken sandwich recipe is is perfect for BBQ's, potlucks, or a delicious weeknight dinner all year round! Try the healthy BBQ pulled chicken on a bun, in lettuce wraps, on salads and more.\nIngredients\nFor the chicken:\n1 ½ pound boneless skinless chicken thighs\n½ cup ketchup\n½ cup low sugar bbq sauce (I love Stubb’s Spicy BBQ sauce)\n¼ cup water or chicken broth\n½ tablespoon Worcestershire sauce\n½ tablespoon apple cider vinegar\n1 teaspoon yellow mustard\n½ teaspoon cumin\n⅛ teaspoon cayenne pepper\nFor the slaw:\n½ cup shredded carrots\n½ cup shredded red cabbage\n¼ cup chopped cilantro\n1 tablespoon apple cider vinegar\n½ tablespoon toasted sesame oil\n1 teaspoon pure maple syrup\nFreshly ground salt and pepper\nFor serving:\n4 whole grain or gluten free seedy hamburger buns\nInstructions\nAdd ketchup, bbq sauce, water, worcestershire, apple cider vinegar, yellow mustard, cumin and cayenne pepper to the slow cooker and stir to combine.\nPlace chicken thighs on top and flip over to coat the chicken thighs with the sauce. Cook on low for 6 to 7 hours or on high for 3 hours.\nOnce done, shred chicken and place back in the slow cooker and stir with the sauce. Serve immediately or turn slow cooker to the warm setting and serve later.\nMake the slaw while the chicken is cooking: In a medium bowl combine carrots, cabbage, cilantro, apple cider vinegar, maple syrup, sesame oil and salt and pepper. Set aside to marinate until you are ready to serve.\nOnce ready to serve, use a slotted spoon to add chicken to bun, top with slaw and remaining bun. You can also serve these with sliced cheese if you prefer. Serves 4.\nRecipe Notes\nFeel free to double, triple, or quadruple recipe to serve a crowd!\nNutrition\nServing: 1 sandwich (with whole grain bun) Calories: 392 cal Carbohydrates: 35.7 g Protein: 28.4 g Fat: 13.9 g Saturated Fat: 3.8 g Fiber: 1.6 g Sugar: 13.1 g\nRecipe by: Monique Volz // Ambitious Kitchen | Photography by: Eat Love Eats\nThis post was originally published on May 13th, 2019, republished on September 30th, 2020, republished on September 3rd, 2023, and republished on August 24th, 2025.\nShop This Post\nDid you make these slow cooker pulled chicken sandwiches?\nPost a photo to Instagram and tag #ambitiouskitchen\nDownload My FREE 7-Day Meal Plan\nJoin the AK email list and get my brand new, FREE Simple & Nourishing 7-day Meal Plan delivered to your inbox.\nMagi says:\nSeptember 26, 2026\nLoved the recipe. The first night we put it on naan with pineapple, red onion, a sprinkle of colby jack and Feta. Then sprinkled with cilantro when it came out of the oven. We had vinegar based slaw with it. Delish. The next time we had it on sliders with slaw and Fresno chilies. We cheated and had the Kinders sticky sweet potato fries with them and the remaining slaw. The only reason I’m not giving it 5 stars is because the Stubbs Spicy BBQ we used lost some of it’s UMPFH with the other additions. Will definitely make it again. But the next time I will double down on the BBQ sauce! 🙂\nReply\nMonique Volz replied:\nSeptember 30, 2026\nThis one’s great for customizing! Glad you enjoyed, and yes, feel free to add more BBQ sauce 🙂\nReply\nLindsey Young says:\nApril 7, 2026\nI have only made the chicken portion and it is so good! Love this with thighs or breasts I have done both!\nReply\nMonique Volz replied:\nApril 9, 2026\nAbsolutely! Glad it’s a favorite!\nReply\nEmma says:\nMarch 19, 2026\nDelicious and so dang simple! Huge hit with my family. Will make again.\nReply\nMonique Volz replied:\nMarch 24, 2026\nSo happy to hear that!\nReply\nEileen says:\nFebruary 27, 2026\nThis recipe is a huge staple, I make it every month. The chicken comes out really tasty and it can be served in many different ways. This is a great dish to make ahead if you are bringing food to an event or on a trip.\nReply\nMonique replied:\nMarch 4, 2026\nAbsolutely! This one’s so versatile 🙂\nReply\nLauren says:\nFebruary 27, 2026\nSo easy for a group! The mayo-less slaw is a hit.\nReply\nMonique replied:\nMarch 4, 2026\nThe best!\nReply\nKate says:\nSeptember 1, 2025\nLooks amazing! How long does the slaw last once made? Thanks 🙂\nReply\nMonique replied:\nSeptember 9, 2025\nIt should last 3-4 days in the fridge!\nReply\nMadison says:\nAugust 15, 2025\nI’ve made this recipe a couple times now and it is really delicious and super easy to come together! I like to serve it with sweet potato fries and top it with a spicy coleslaw. I keep the recipe saved in my “favorite recipes” notes on my phone!\nReply\nMonique replied:\nAugust 21, 2025\nSo happy to hear that!!\nReply\nAngie says:\nJuly 12, 2025\nMy five year old that hates chicken loved the pulled chicken sandwich (with cheese instead of the coleslaw). My husband, who dislikes veggies, really enjoyed the coleslaw on the sandwich while I preferred it on the side. I doubled the serving for coleslaw and it was all consumed by my husband and I! I did chicken breast instead of thigh and it was really good. A new family fav.\nReply\nMonique replied:\nJuly 22, 2025\nAmazing! Dinner wins all around!\nReply\nWendy Brannen says:\nMarch 28, 2025\nAbsolutely love this pulled chicken!! So easy to make, and so good. I didn’t even do the slaw or make into a sandwich – just ate it by itself! Thanks, Monique. Delicious and going in my must-cook-regularly rotation!\nReply\nMonique replied:\nApril 2, 2025\nAmazing! Glad you enjoyed!\nReply\nLaura says:\nMarch 14, 2025\nThis recipe is so easy and so good! My 3 and 7-year olds both gobble this up every time. I make it on the stove top- letting it simmer for about an hour. We love it!\nReply\nMonique replied:\nMarch 18, 2025\nThe perfect weeknight meal!\nReply\nJenny says:\nDecember 31, 2024\nI’ve made this recipe a handful of times and shared with family & friends. The BEST pulled chicken sliders and slaw I’ve ever tasted. Making it tonight for a NYE celebration. We just buy the Hawaiin rolls from the store because it’s quick and easy. Perfect just how it is!\nReply\nMonique replied:\nJanuary 6, 2025\nSo happy to hear that!\nReply\nMissy says:\nDecember 11, 2024\nDELISH! Easy and healthy meal. Will be adding to the regular dinner rotation!!!!\nReply\nMonique replied:\nDecember 19, 2024\nSo glad you enjoyed!!\nReply\nGwen says:\nOctober 25, 2024\nCan this recipe be made in the instant pot? Do you have directions for that? Thank you!\nReply\nMonique replied:\nOctober 29, 2024\nI actually don’t own an instant pot so I’m not sure what the instructions would be!\nReply\nlaura says:\nSeptember 9, 2024\nThis was a crowd pleaser. Doubled the recipe! So good!\nReply\nMonique replied:\nSeptember 16, 2024\nSo happy to hear that!\nReply\nKayla says:\nAugust 29, 2024\nReally tasty, we loved the slaw especially. We found the chicken to be literally swimming in sauce and verified that we did have measurements correct. I’d almost half the wet sauce ingredients if I were to make this again.\nReply\nMonique replied:\nAugust 30, 2024\nThese are meant to be pretty saucy but not overly so! Let me know if you give it a try reducing the ingredients. Glad you found them tasty!\nReply\nLor says:\nMay 15, 2024\nI quadrupled the recipe and used sweet baby Ray’s bbq sauce and chicken broth instead of water. It was very watery. It tasted pretty good, but I should have used a second slow cooker on high and not in one 7qt cooker to the tippy top.\nReply\nMonique replied:\nMay 17, 2024\nAh, yes I’d suggest dividing between two slow cookers next time!\nReply\nMorgan Riegert says:\nFebruary 13, 2024\nMy husband requests this recipe weekly! Such a simple recipe, with simple ingredients. Plus, who doesn’t love throwing everything in a crock pot and walking away!? Don’t skip the homemade slaw, ITS AMAZING! Everything ambitious kitchen does is fantastic and you can’t go wrong!\nReply\nMonique replied:\nFebruary 15, 2024\nLove it!! Glad it’s a favorite!\nReply\nJennifer says:\nJanuary 22, 2024\nOK I have made this recipe multiple, multiple times but this time I was out of buns so I put it on a flatbread with red onions and pineapple and some mozzarella and it was FIRE. Boyfriend added jalapenos too. Chicken is great as sandwiches (how I usually make them) but sometimes I like creative uses for leftovers!\nReply\nMonique replied:\nJanuary 24, 2024\nOmg that sounds amazing! Great idea!\nReply\nTessa says:\nJanuary 13, 2024\nI followed this recipe exactly and was not impressed. The chicken was very tender but not flavorful and the sauce became incredibly watery. The coleslaw just tasted like cilantro which was expected given the amount in it but I don’t think it paired well with the meat. I would not make this recipe again because of the lack of flavor but all the other comments seem to love it so maybe it was just me!\nReply\nMonique replied:\nJanuary 16, 2024\nHi Tessa! So sorry to hear that this wasn’t a hit. With the various sauces and seasonings I’ve always found the sauce to be plenty flavorful, so I might suggest trying out a different BBQ sauce? I always suggest tasting the slaw, too, after it marinates to add extra salt and pepper as needed (that should help!)\nReply\nCaroline says:\nDecember 20, 2023\nMade this for my partner recently and we absolutely loved it. 10/10 so easy and the slaw is to die for!\nReply\nCindy says:\nOctober 23, 2023\nThis sounds delicious. I need this for about 12 people. Do i iust tripple up on all ingredients im assuming and is everything gluten free besides bread?\nReply\nMonique replied:\nOctober 24, 2023\nHi Cindy – Yes, you can triple this recipe. I would double check your ingredients to make sure they are certified GF in case of an allergy. Hope you enjoy!\nReply\nKatrina says:\nSeptember 29, 2023\nExcellent!! Love the combo of flavours. The sauce is so good!\nReply\nMonique replied:\nOctober 3, 2023\nYUM! Glad you are enjoying this recipe, Katrina 🙂\nReply\nRegina says:\nSeptember 9, 2023\nVery easy weeknight meal and so delicious! I used chicken breast and it came out perfect . Made the coleslaw recommended with it.\nReply\nMonique replied:\nSeptember 11, 2023\nYUM! So glad youre loving this recipe and it turned out fabulous for you 🙂\nReply\nHealthy White Chicken Chili\nCreamy White Bean Chicken Enchilada Soup\n30+ of The Best Healthy Slow Cooker Recipes\nSlow Cooker White Wine Chicken Stew",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://www.ambitiouskitchen.com/slow-cooker-pulled-chicken-sandwiches/"
+}

@@ -1,0 +1,147 @@
+{
+  "recipe_id": "e66f850a75b18072",
+  "source_url": "https://www.justsotasty.com/oatmeal-raisin-cookies/",
+  "boards": [
+    "Desserts"
+  ],
+  "pins": [
+    {
+      "board": "Desserts",
+      "pin_url": "https://www.pinterest.com/pin/183169909838336044/",
+      "pin_title": "Oatmeal Raisin Cookies"
+    }
+  ],
+  "collected_at": "2026-12-19T05:56:06.332494+00:00",
+  "page_title": "Oatmeal Raisin Cookies - Just so Tasty",
+  "publisher": "Just so Tasty",
+  "canonical_hint": "https://www.justsotasty.com/oatmeal-raisin-cookies/",
+  "recipe_data": [
+    {
+      "name": "Oatmeal Raisin Cookies",
+      "description": "These classic oatmeal raisin cookies are made with brown sugar, cinnamon, vanilla and lots of oats. They&#x27;re soft and chewy, never dry, and definitely win in the flavor and texture categories for the perfect, homemade oatmeal raisin cookie. ",
+      "author": {
+        "@id": "https://www.justsotasty.com/#/schema/person/e0daec014310c0c791d844954e6d90a5"
+      },
+      "recipeIngredient": [
+        "1 cups all-purpose flour (125 grams)",
+        "1/2 - 1 teaspoon cinnamon (to taste)",
+        "1/8 teaspoon nutmeg",
+        "1/2 teaspoon baking soda",
+        "1/4 teaspoon salt",
+        "1/2 cup unsalted butter (112 grams) (softened to room temperature)",
+        "1/2 cup packed brown sugar (105 grams)",
+        "1/4 cup granulated sugar (50 grams)",
+        "1 large egg",
+        "1 tablespoon honey (15 ml) (or molasses)",
+        "2 teaspoons vanilla",
+        "1 and 1/2 cups oats (old fashioned or large flake)",
+        "2/3 cup raisins"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "In a medium bowl, whisk together the flour, cinnamon, nutmeg, baking soda and salt. Set aside",
+          "name": "In a medium bowl, whisk together the flour, cinnamon, nutmeg, baking soda and salt. Set aside",
+          "url": "https://www.justsotasty.com/oatmeal-raisin-cookies/#wprm-recipe-3188-step-0-0"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "In a large bowl using an electric mixer, beat together the butter, brown sugar and granulated sugar until fluffy (about 2 minutes).",
+          "name": "In a large bowl using an electric mixer, beat together the butter, brown sugar and granulated sugar until fluffy (about 2 minutes).",
+          "url": "https://www.justsotasty.com/oatmeal-raisin-cookies/#wprm-recipe-3188-step-0-1"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Beat the honey, vanilla extract and egg into the butter mixture.",
+          "name": "Beat the honey, vanilla extract and egg into the butter mixture.",
+          "url": "https://www.justsotasty.com/oatmeal-raisin-cookies/#wprm-recipe-3188-step-0-2"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "With the mixer on low speed, beat the flour mixture into the butter mixture.",
+          "name": "With the mixer on low speed, beat the flour mixture into the butter mixture.",
+          "url": "https://www.justsotasty.com/oatmeal-raisin-cookies/#wprm-recipe-3188-step-0-3"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Stir in the oats and raisins. The batter will be sticky.",
+          "name": "Stir in the oats and raisins. The batter will be sticky.",
+          "url": "https://www.justsotasty.com/oatmeal-raisin-cookies/#wprm-recipe-3188-step-0-4"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Cover the bowl with plastic wrap, and refrigerate for 30 minutes or overnight.",
+          "name": "Cover the bowl with plastic wrap, and refrigerate for 30 minutes or overnight.",
+          "url": "https://www.justsotasty.com/oatmeal-raisin-cookies/#wprm-recipe-3188-step-0-5"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "When ready to bake, preheat the oven to 350F (180C) degrees. Line 2 cookie sheets with parchment paper.",
+          "name": "When ready to bake, preheat the oven to 350F (180C) degrees. Line 2 cookie sheets with parchment paper.",
+          "url": "https://www.justsotasty.com/oatmeal-raisin-cookies/#wprm-recipe-3188-step-0-6"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Using a cookie scoop or tablespoon, form the dough into balls of about 1 to 1.5 tablespoons and place 2 inches apart on the lined cookie sheets.",
+          "name": "Using a cookie scoop or tablespoon, form the dough into balls of about 1 to 1.5 tablespoons and place 2 inches apart on the lined cookie sheets.",
+          "url": "https://www.justsotasty.com/oatmeal-raisin-cookies/#wprm-recipe-3188-step-0-7"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Bake 1 tray at a time, on the middle rack of the oven for 9-11 minutes or until the tops look just set.",
+          "name": "Bake 1 tray at a time, on the middle rack of the oven for 9-11 minutes or until the tops look just set.",
+          "url": "https://www.justsotasty.com/oatmeal-raisin-cookies/#wprm-recipe-3188-step-0-8"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Remove from the oven and cool fully on the cookie tray.",
+          "name": "Remove from the oven and cool fully on the cookie tray.",
+          "url": "https://www.justsotasty.com/oatmeal-raisin-cookies/#wprm-recipe-3188-step-0-9"
+        }
+      ],
+      "prepTime": "PT15M",
+      "cookTime": "PT12M",
+      "totalTime": "PT60M",
+      "recipeYield": [
+        "24",
+        "24 cookies"
+      ],
+      "recipeCategory": [
+        "Dessert"
+      ],
+      "recipeCuisine": [
+        "American"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "calories": "108 kcal",
+        "carbohydrateContent": "16 g",
+        "proteinContent": "1 g",
+        "fatContent": "4 g",
+        "saturatedFatContent": "3 g",
+        "cholesterolContent": "19 mg",
+        "sodiumContent": "54 mg",
+        "fiberContent": "1 g",
+        "sugarContent": "7 g",
+        "servingSize": "1 serving"
+      },
+      "image": [
+        "https://www.justsotasty.com/wp-content/uploads/2019/11/Oatmeal-Raisin-Cookies.jpg",
+        "https://www.justsotasty.com/wp-content/uploads/2019/11/Oatmeal-Raisin-Cookies-500x500.jpg",
+        "https://www.justsotasty.com/wp-content/uploads/2019/11/Oatmeal-Raisin-Cookies-500x375.jpg",
+        "https://www.justsotasty.com/wp-content/uploads/2019/11/Oatmeal-Raisin-Cookies-480x270.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://www.justsotasty.com/wp-content/uploads/2019/11/Oatmeal-Raisin-Cookies.jpg",
+    "https://www.justsotasty.com/wp-content/uploads/2019/11/Oatmeal-Raisin-Cookies-500x500.jpg",
+    "https://www.justsotasty.com/wp-content/uploads/2019/11/Oatmeal-Raisin-Cookies-500x375.jpg",
+    "https://www.justsotasty.com/wp-content/uploads/2019/11/Oatmeal-Raisin-Cookies-480x270.jpg",
+    "https://www.justsotasty.com/wp-content/uploads/2019/11/Oatmeal-Raisin-Cookies-3.jpg"
+  ],
+  "page_text": "Home › Cookies\nOatmeal Raisin Cookies\nBy Fiona Published May 18, 2023\nJump to Recipe ▼\nReader Rating\nTotal Time 1 hour hr\nServings 24 cookies\nI may receive compensation in the form of payment or products to supplement my posts, but all opinions remain my own. Read our disclosure policy .\nThese classic oatmeal raisin cookies are made with brown sugar, cinnamon, vanilla and lots of oats. They’re soft and chewy, never dry, and definitely win in the flavor and texture categories. It’s the the perfect recipe if you’re looking for cookies that are full of flavor and never boring.\n**This post was updated May 18, 2023 with new photos and baking tips**\nThe Perfect Oatmeal Raisin Cookies\nThe perfect oatmeal raisin cookies are extra soft with a deliciously chewy texture. They need a hint of cinnamon and lots of flavor to complement the raisins. They should taste comforting, homey, and just like grandma made. And that’s exactly what these oatmeal raisin cookies are. It’s an easy recipe that turns out way better than anything store-bought, and tastes delicious with a cold glass of milk.\nTo be totally honest, as a child I was not a fan of oatmeal raisin cookies. I firmly believed that 1) raisins did not belong in cookies, and 2) adding oatmeal was my parents’ way of secretly making cookies healthy. I was not OK with either. But even if you don’t like raisins in cookies – I urge you to try these. There’s so much flavor and chewy texture that you just might be changing your mind.\nNow – if you’re wondering why I don’t just take my oatmeal chocolate chip cookie recipe and swap the chocolate chips for raisins – here’s why. With oatmeal chocolate chip cookies I like them extra thick so that they can hold a ton of chocolate chips. Whereas, for oatmeal raisin cookies I prefer them a little softer and with more spices to complement the raisins.\nIngredients\nOften when I hear people say that they don’t like oatmeal raisin cookies it’s usually that they find them too bland or dry and crumbly. So for this recipe, there’s a few tricks and secret ingredients to ensure they’re flavorful, soft, and chewy. You’ll need:\n1 cup all-purpose flour (AKA plain flour in Australia)\n1/2 to 1 teaspoon cinnamon. Key for the perfect flavor – I typically use 1 teaspoon\n1/8 teaspoon ground nutmeg. If you’re really in a pinch, you could leave this out. But I recommend adding nutmeg for the perfect combo of spices.\n1/2 teaspoon baking soda to help the cookies rise.\n1/4 teaspoon salt to balance out the sweetness.\n1/2 cup unsalted butter, softened to room temperature.\n1/2 cup brown sugar – you can use light or dark.\n1/4 cup granulated sugar.\n1 large egg – the egg should be at room temperature to avoid the batter curdling.\n1 tablespoon honey or molasses. The honey not only adds flavor – but it also key for creating cookies with the perfect chewy texture.\n1 1/2 teaspoons vanilla extract – again for more flavor.\n1 1/2 cup old-fashioned oats. You want to ensure that you’re using rolled oats (as opposed to steel-cut oats). I prefer old-fashioned over quick oats for this recipe because they give more texture. If you’re in a pinch – quick oats will work.\n2/3 cup raisins. You want to make sure that the raisins aren’t all stuck together in 1 lump.\nMaking the Cookies\nI’ve included step-by-step photos below so you can see exactly what to do in each step of the process.\nIn a small bowl, whisk together the dry ingredients: flour, cinnamon, nutmeg, baking soda, and salt. This step ensures that the spices and baking soda are evenly distributed within the flour for easier mixing later.\nIn a separate large bowl, beat together the softened butter, brown sugar and granulated sugar. Beat together until creamed – meaning you shouldn’t see lumps of sugar or butter and the mixture should look almost fluffy.\nThen mix in the honey, vanilla and egg until smooth.\nAdd the flour mixture into the butter mixture and slowly mix together. I typically do a few stirs by hand first so that the flour doesn’t blow everywhere when you turn on the mixer. You’ll notice that the batter is sticky at this point – that’s OK and expected.\nThen stir in the oats and the raisins. I always do this by hand because the batter is thick.\nCover the bowl with plastic and refrigerate for at least 30 minutes or up to 48 hours. The dough needs to chill for at least 30 minutes to avoid the cookies spreading too thin. If want extra thick cookies, then I recommend chilling for at least 2 hours.\nTake the dough out of the fridge, preheat the oven to 350F (180C) and line cookie sheets with parchment paper.\nForm the dough into balls with about 1.5 tablespoons of dough each and place 2 inches apart on the lined cookie sheets.\nBake 1 sheet at a time for about 11-3 minutes, or until the tops look just set. It’s important to only bake 1 cookie sheet at a time in the middle of the oven. If you bake 2 trays at a time, the top tray tends to end up with cookies where the tops are overbaked, whereas the bottom tray has cookie bottoms that are too brown.\nBaking Tips & Tricks\nMake sure your butter is softened to room temperature, but not melted. I typically take my butter out of the fridge 30-60 minutes before making the cookie dough.\nUse a cookie scoop for more uniform shaped cookies.\nIf you feel that your cookie dough balls aren’t flattening down enough as they bake, you can press them down slightly before baking.\nOatmeal raisin cookie dough is sticky. This is normal. Using the cookie scoop also makes it easier to work with the sticky dough, as well as chilling the dough.\nSlightly underbake the cookies. The tops should look just set when you take them out of the oven. Then let the cookies cool completely on the baking tray. This makes the cookies extra soft.ake\nSo, if you love oatmeal raisin cookies – high five, you’re going to love these. If you don’t – I dare you to try them. Soft and chewy with a delicious brown sugar and cinnamon flavor – you just might cross over to the oatmeal raisin loving dark side.\nOr for more oatmeal cookie recipes, be sure to try:\nOatmeal Chocolate Chip Cookies\nPeanut Butter Oatmeal Cookies\nNo-Bake Chocolate Peanut Butter Cookies\n4.94 from 83 votes\nOatmeal Raisin Cookies\nBy: Fiona Dowling\nThese classic oatmeal raisin cookies are made with brown sugar, cinnamon, vanilla and lots of oats. They're soft and chewy, never dry, and definitely win in the flavor and texture categories for the perfect, homemade oatmeal raisin cookie.\nPrep: 15 minutes mins\nCook: 12 minutes mins\nChilling: 30 minutes mins\nTotal: 1 hour hr\nServings: 24 cookies\nPin Recipe Rate Recipe Print Recipe\nEquipment\nCookie Sheets\nIngredients\n▢ 1 cups all-purpose flour (125 grams)\n▢ 1/2 - 1 teaspoon cinnamon , to taste\n▢ 1/8 teaspoon nutmeg\n▢ 1/2 teaspoon baking soda\n▢ 1/4 teaspoon salt\n▢ 1/2 cup unsalted butter (112 grams) , softened to room temperature\n▢ 1/2 cup packed brown sugar (105 grams)\n▢ 1/4 cup granulated sugar (50 grams)\n▢ 1 large egg\n▢ 1 tablespoon honey (15 ml) , or molasses\n▢ 2 teaspoons vanilla\n▢ 1 and 1/2 cups oats , old fashioned or large flake\n▢ 2/3 cup raisins\nUS Customary - Metric\nCook Mode Prevent your screen from going dark\nInstructions\nIn a medium bowl, whisk together the flour, cinnamon, nutmeg, baking soda and salt. Set aside\nIn a large bowl using an electric mixer, beat together the butter, brown sugar and granulated sugar until fluffy (about 2 minutes).\nBeat the honey, vanilla extract and egg into the butter mixture.\nWith the mixer on low speed, beat the flour mixture into the butter mixture.\nStir in the oats and raisins. The batter will be sticky.\nCover the bowl with plastic wrap, and refrigerate for 30 minutes or overnight.\nWhen ready to bake, preheat the oven to 350F (180C) degrees. Line 2 cookie sheets with parchment paper.\nUsing a cookie scoop or tablespoon, form the dough into balls of about 1 to 1.5 tablespoons and place 2 inches apart on the lined cookie sheets.\nBake 1 tray at a time, on the middle rack of the oven for 9-11 minutes or until the tops look just set.\nRemove from the oven and cool fully on the cookie tray.\nNotes\nOats: This recipe is developed using large rolled oats (sometimes called old-fashioned oats). Quick oats will work, but I personally prefer the texture with large rolled oats. Do not use instant oats or steel-cut oats (AKA Irish oats).\nFreezing Cookie Dough: Cookie dough balls can be placed in a freezer bag and frozen for up to 2 months. Bake form frozen, as directed in the recipe. They will need 1-2 minutes longer baking.\nStorage: Store cookies in an airtight container at room temperature for up to 4 days. Baked and cooled cookies can be frozen in a freezer safe container for up to 3 months, then thaw overnight in the fridge.\nNutrition: Details provided are an estimate only and based on 1 cookie, assuming the recipe yields 24 uniform cookies.\nNutrition\nCalories: 108 kcal , Carbohydrates: 16 g , Protein: 1 g , Fat: 4 g , Saturated Fat: 3 g , Cholesterol: 19 mg , Sodium: 54 mg , Potassium: 58 mg , Fiber: 1 g , Sugar: 7 g , Vitamin A: 131 IU , Vitamin C: 1 mg , Calcium: 11 mg , Iron: 1 mg\nLike this recipe? Rate and comment below!\nBrownies & Bars\nChristmas M&M Cookie Bars\nChristmas & New Years\nPeppermint Mocha Cheesecake\nCakes\nPeppermint Hot Chocolate Cupcakes\nChristmas & New Years\nHot Chocolate Cupcakes\nLike this recipe? Share it with friends!\nPin Facebook Tweet Yummly Email\nLeave a comment Cancel reply\n183 Comments\nMagnificent! I keep frozen cookie ball for an anytime treat thanks! These are BEST EVER! I use 1 tsp cinnamon instead of 1/2 tsp. AND definitely Honey instead of molasses, The flavor and texture is perfect!\nReply\nThese are the best cookies I’ve ever made! I first starting using this recipe about two years ago. I always make them for company and holidays and everyone absolutely loves them! They are very soft and stay fresh for about 3 to 4 days. Love them!!! 😋❤️\nReply\nThe very best Oatmeal Raisin Cookies I’ve ever had. Friends love having me share the recipe.\nReply\nWithout a doubt, the best oatmeal raisin cookies I’ve every had or made. Don’t overbake. Wen they come out of the oven the center needs to be soft and a lighter shade of gold. For my oven, that is 13 minutes baked at 350 degrees.\nReply\nThese are scrumptious!! I used the molasses and it really added depth to the flavor! This is the best Oatmeal raisin cookie recipe ever!!\nReply\nBest Cookies ive ever made\nReply",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://www.justsotasty.com/oatmeal-raisin-cookies/"
+}

@@ -1,0 +1,153 @@
+{
+  "recipe_id": "5c490a3acbecc931",
+  "source_url": "https://cookiesandcups.com/perfect-carrot-cake/",
+  "boards": [
+    "Desserts"
+  ],
+  "pins": [
+    {
+      "board": "Desserts",
+      "pin_url": "https://www.pinterest.com/pin/183169909833386821/",
+      "pin_title": "This may contain: a piece of carrot cake with cream cheese frosting on a plate next to a fork"
+    }
+  ],
+  "collected_at": "2026-12-19T05:56:53.092181+00:00",
+  "page_title": "Moist Carrot Cake Recipe | Cookies & Cupsclockcutleryflagfolderinstagrampinterestfacebookprintsquaresheartheart solid",
+  "publisher": "Cookies and Cups",
+  "canonical_hint": "https://cookiesandcups.com/perfect-carrot-cake/",
+  "recipe_data": [
+    {
+      "name": "Moist Carrot Cake with Cream Cheese Frosting",
+      "description": "This is my favorite moist carrot cake recipe filled with pineapple, walnuts, coconut, and raisins, topped with rich and tangy cream cheese frosting. Make this easy carrot cake as a classic layer cake or as a single-layer sheet cake.",
+      "author": {
+        "@type": "Person",
+        "name": "Cookies & Cups"
+      },
+      "recipeIngredient": [
+        "1 cup granulated sugar",
+        "1 cup light brown sugar",
+        "1 1/4 cup vegetable oil",
+        "4 large eggs",
+        "1 tablespoon vanilla",
+        "1 tablespoon ground cinnamon",
+        "2 teaspoons baking powder",
+        "1 teaspoon baking soda",
+        "1 teaspoon kosher salt",
+        "2 cups all purpose flour",
+        "2 3/4 cups grated carrots, approximately 5",
+        "1 (8 ounce) can crushed pineapple, drained",
+        "3/4 cup chopped walnuts",
+        "1/2 cup raisins (regular or golden)",
+        "1 cup sweetened flaked coconut",
+        "1 (8 ounce) block cream cheese, room temperature",
+        "1/2 cup butter, room temperature",
+        "5 cups powdered sugar",
+        "Optional: 1 teaspoon vanilla extract or 1/2 teaspoon almond extract"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Preheat oven to 350°F. Coat a 9&#215;13 pan (or three 8-inch pans) with nonstick spray. *See note. Set aside.",
+          "url": "https://cookiesandcups.com/perfect-carrot-cake/#instruction-step-1"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "In the bowl of your stand mixer fitted with the paddle attachment mix both sugars, vegetable oil, eggs and vanilla together on medium speed until smooth, 1 minute.",
+          "url": "https://cookiesandcups.com/perfect-carrot-cake/#instruction-step-2"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Add in the cinnamon, baking powder, baking soda, and salt and continue mixing for 30 seconds, scraping the sides of the bowl as necessary.",
+          "url": "https://cookiesandcups.com/perfect-carrot-cake/#instruction-step-3"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Mix in the flour until just combined.",
+          "url": "https://cookiesandcups.com/perfect-carrot-cake/#instruction-step-4"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Add in the carrots, pineapple, walnuts, coconut, and raisins and stir until evenly incorporated.",
+          "url": "https://cookiesandcups.com/perfect-carrot-cake/#instruction-step-5"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Pour batter into the prepared pan.",
+          "url": "https://cookiesandcups.com/perfect-carrot-cake/#instruction-step-6"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Bake for 40-45 minutes for 9&#215;13 cake (or 25-30 minutes for a layered cake), until a toothpick inserted in the center comes out clean. Allow to cool completely.",
+          "url": "https://cookiesandcups.com/perfect-carrot-cake/#instruction-step-7"
+        },
+        {
+          "@type": "HowToSection",
+          "name": "Frosting",
+          "itemListElement": [
+            {
+              "@type": "HowToStep",
+              "text": "In the bowl of your stand mixer fitted with the paddle attachment mix the cream cheese and butter together on medium speed until combined.",
+              "url": "https://cookiesandcups.com/perfect-carrot-cake/#instruction-step-8"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "With mixer on low, slowly add in the powdered sugar.",
+              "url": "https://cookiesandcups.com/perfect-carrot-cake/#instruction-step-9"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Once incorporated, turn the speed up to medium and mix for 1-2 minutes until smooth and creamy, scraping the sides of the bowl as necessary.",
+              "url": "https://cookiesandcups.com/perfect-carrot-cake/#instruction-step-10"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Spread the frosting on top of the cooled cake.",
+              "url": "https://cookiesandcups.com/perfect-carrot-cake/#instruction-step-11"
+            }
+          ]
+        }
+      ],
+      "prepTime": "PT20M",
+      "cookTime": "PT45M",
+      "totalTime": "PT1H5M",
+      "recipeYield": [
+        "12",
+        "serves 12"
+      ],
+      "recipeCategory": "Cake",
+      "recipeCuisine": "Dessert",
+      "nutrition": {
+        "servingSize": "1 slice",
+        "calories": "595 calories",
+        "sugarContent": "58.1 g",
+        "sodiumContent": "409.3 mg",
+        "fatContent": "28.1 g",
+        "saturatedFatContent": "8.6 g",
+        "transFatContent": "0 g",
+        "carbohydrateContent": "85.1 g",
+        "fiberContent": "1.8 g",
+        "proteinContent": "4 g",
+        "cholesterolContent": "76.2 mg",
+        "@type": "nutritionInformation"
+      },
+      "image": [
+        "https://cookiesandcups.com/wp-content/uploads/2020/04/layeredcarrotcake-10-225x225.jpg",
+        "https://cookiesandcups.com/wp-content/uploads/2020/04/layeredcarrotcake-10-260x195.jpg",
+        "https://cookiesandcups.com/wp-content/uploads/2020/04/layeredcarrotcake-10-320x180.jpg",
+        "https://cookiesandcups.com/wp-content/uploads/2020/04/layeredcarrotcake-10.jpg"
+      ],
+      "url": "https://cookiesandcups.com/perfect-carrot-cake/"
+    }
+  ],
+  "photo_urls": [
+    "https://cookiesandcups.com/wp-content/uploads/2020/04/layeredcarrotcake-10-225x225.jpg",
+    "https://cookiesandcups.com/wp-content/uploads/2020/04/layeredcarrotcake-10-260x195.jpg",
+    "https://cookiesandcups.com/wp-content/uploads/2020/04/layeredcarrotcake-10-320x180.jpg",
+    "https://cookiesandcups.com/wp-content/uploads/2020/04/layeredcarrotcake-10.jpg",
+    "https://cookiesandcups.com/wp-content/uploads/2020/04/layeredcarrotcake-6.jpg"
+  ],
+  "page_text": "Cookies & Cups > Recipes > Dessert > Cakes > Moist Carrot Cake with Cream Cheese Frosting\nBy: Shelly Posted: Apr 1, 2020 Updated: Jun 17, 2023 407 Comments\n★ ★ ★ ★ ★ 5 from 170 reviews\nJump to Recipe\nSave\nMy Favorites\nThis is my favorite moist carrot cake, filled with freshly shredded carrots, warm spices, and all the fixings, including juicy pineapple, walnuts, coconut, and raisins! It’s made with oil instead of butter and topped with rich and tangy homemade cream cheese frosting. Below, you’ll find directions on how to make this easy carrot cake recipe as a classic layer cake or a single-layer sheet cake.\nThis is the ultimate, hands-down, over-and-above my favorite homemade carrot cake. I created this recipe many years ago, and it continues to be one of my most beloved (and highly rated) cake recipes from readers, and pretty much everyone who tastes a slice! This moist carrot cake is tender and chock-full of shredded carrots, sweet flavor, and unbeatable texture. To top it off, a thick layer of rich cream cheese frosting, truly the icing on the cake for any classic carrot cake recipe.\nYou can make this carrot cake as a two- or three-layer cake or bake it in a 9×13 pan. Both are very easy, and it’s what makes this the ONLY carrot cake recipe you’ll ever need. It’s even inspired spin-offs like my carrot bundt cake and hummingbird cake . Let’s get baking!\nWhat to Expect From the Best Carrot Cake Ever\nAlong with carrots, my moist carrot cake recipe comes loaded with juicy pineapple, crunchy walnuts, raisins, AND shredded coconut . Each ingredient brings something special to the recipe, creating the fluffiest, most flavorful version of this iconic dessert I’ve ever had.\nI include two ways to bake your carrot cake: As a show-stopping layered carrot cake , perfect for Easter dessert or a special occasion. Or, you can make this as a sheet cake in a 9×13 pan, which makes it quick to prep and transport.\nThis carrot cake is oil-based, key to its mega-moist, tender crumb. It stays that way for days, and the flavors develop even more after the cake rests a bit. It’s a great dessert to make the day before holidays , like Easter .\nHomemade cream cheese frosting is a detail I’ll never compromise on. This frosting is delicious and easy to handle, whether you’re piping it onto a layer cake or spreading it over your sheet cake.\nCarrot Cake Ingredients\nHere are the ingredients you’ll need to make this moist carrot cake with cream cheese frosting from scratch. See the recipe card for the complete recipe, including exact measurements.\nFor the Cake\nAll-Purpose Flour – Measure your flour using a digital kitchen scale if you have one. If not, avoid overmeasuring by using the spoon-and-level method: Spoon the flour into your measuring cup, and level it off with the back of a knife. Don’t scoop directly from the bag of flour, or you may add too much.\nSugar – Using half granulated white sugar and half brown sugar brings extra moisture to the cake. You can use only granulated sugar, however, if that’s all you have.\nVegetable Oil – A moist yet light cake calls for vegetable oil. Canola oil can also be used.\nEggs – Bring the eggs to room temperature so they mix more smoothly with the other ingredients.\nVanilla – I use a whole tablespoon of pure vanilla extract in my carrot cake batter. Which sounds like a lot, but I find it lets the flavor stand out next to the other ingredients.\nCinnamon – Fresh or pre-ground cinnamon brings just enough cozy spice to the cake. You can use nutmeg, or even a blend, like pie spice, if preferred.\nGrated Carrots – If there’s one takeaway from this carrot cake recipe, it’s that grating your own carrots is key to the freshest texture and flavor. Pre-grated carrots are often thicker, coated in preservatives, and can end up tough and crunchy, even after baking. See below for tips.\nPineapple – Fresh or canned crushed pineapple adds another dimension of sweetness and moisture to the cake. Make sure you drain the pineapple well to avoid the cake becoming too mushy. If buying canned, the pineapple should be in water and not syrup.\nWalnuts – Finely chopped walnuts give the otherwise tender cake an unexpected and satisfying crunch. Pecans are a good alternative, or you can omit the nuts for a nut-free cake.\nCoconut – Shredded coconut adds another layer of flavor and texture. It can be sweetened or unsweetened.\nRaisins – Personally, raisins in carrot cake are non-negotiable. They’re absolutely magic scattered throughout the cake like little pockets of juicy sweetness! However, I’m also aware that raisins are a controversial ingredient. Leave them out, but only if you must.\nFor the Frosting\nCream Cheese – Use a block of cream cheese (not the spreadable tub kind) and bring it to room temperature.\nButter – Unsalted and also at room temperature.\nPowdered Sugar – Also known as confectioner’s sugar, a nice-quality powdered sugar will give you a fluffy, smooth frosting.\nVanilla – Pure vanilla extract or almond extract for an extra punch of flavor.\nShredding the Carrots for Carrot Cake\nUse the large holes on a standard box grater to shred the carrots by hand, or you can take a shortcut and use the food processor. Take care not to overprocess the carrots, though, or you’ll end up with mush!\nWash and peel the carrots. Grate them.\nDo I need to peel the carrots first? I usually do, as the outer part can occasionally be a bit tough. But it’s totally up to you. If you aren’t peeling your carrots, make sure to wash and scrub them thoroughly.\nHow many carrots will I need? You’ll need about 5 large carrots to make the required 2 ¾ cups when grated. You may need more or fewer depending on their size.\nHow to Make a Moist Carrot Cake From Scratch\nThis cake can be baked as a single-layer sheet cake or as a multi-layered cake in separate round pans. You don’t even need a mixer to make the easy carrot cake batter, though it does come in handy when whipping the cream cheese frosting. These are the steps to make this recipe as a spectacular two- or three-layer cake:\nMix the cake batter. Start by creaming both sugars with oil, eggs, and vanilla until smooth. Next, mix in the cinnamon, baking powder, baking soda, and salt. Don’t forget to scrape the sides of the bowl as needed. Slowly mix in the flour, being careful not to overmix the cake batter.\nAdd the extras. Finally, gently fold in the grated carrots, pineapple, walnuts, coconut, and raisins just until they’re evenly distributed.\nFill your pans. Divide the batter between three 8-inch round cake pans, or two 9-inch pans. Grease the pans and line the bottoms with parchment paper for easy removal. Keep in mind that the baking time will vary by a few minutes depending on your pan size.\nBake. Bake the cakes at 350ºF for 25-30 minutes, until a toothpick comes out clean.\nAssembling and Frosting the Cake\nWhen the cake has cooled completely, prepare a batch of the best cream cheese frosting. You’ll need to increase the amount of frosting by half for a three-layer cake as pictured.\nRemove domes. Layer. Frost the outside.\nMake the frosting. Beat cream cheese and butter together until they’re fully combined. Slowly add the powdered sugar (if you’re using a stand mixer , do this on the lowest setting). Then, up the speed to medium and beat the frosting until it’s smooth and creamy.\nTrim the cake layers. As you can see in the images here, I level the cake layers after they’re baked. This is to allow for perfect stacking, like a bakery cake. I use a serrated knife and carefully remove the top of the domes, so the cakes are flat and even.\nStack the cake. Spread a thick layer of frosting over the first carrot cake layer, and place the second cake on top. Repeat with the remaining layers. If needed, check out my perfect chocolate layer cake for detailed steps to stack a cake. Finally, use the remaining frosting to frost the top and sides of the layer cake.\nMake a Sheet Cake Instead\nThis classic carrot cake recipe turns out just as moist as a single-layer cake. It’s an easy carrot cake for beginners and perfect for parties, potlucks, or any setting that calls for a more casual (but still supremely delicious) dessert. I also have a similar pineapple cake recipe that you can try. Here are the steps:\nMake the batter. Bake. Frost.\nPrepare the cake batter. Follow the same steps as above to prepare your carrot cake batter. No adjustments needed! Meanwhile, coat a 9×13-inch pan with cooking spray.\nBake. Pour the batter into your prepared pan. Bake the sheet cake at 350ºF for 40 minutes, or until a toothpick inserted in the center comes out clean.\nFrost the cake. Allow the carrot cake to cool completely before frosting. Prepare a fresh batch of cream cheese frosting, and spread it over the cooled cake.\nCan I Make This Carrot Cake Without Pineapple?\nI don’t usually recommend skipping the pineapple in this recipe. The crushed pineapple doesn’t impact the flavor, but it does impart moisture to the cake. If you’d prefer less texture, for example, you can omit extras like walnuts, raisins, and coconut. But if you absolutely must leave out the crushed pineapple, I suggest increasing the shredded carrots to 3 cups.\nFAQ\nHow can I keep carrot cake moist?\nThe key to this moist carrot cake is using vegetable oil instead of butter, freshly grating the carrots, and using brown sugar in addition to granulated sugar.\nWhy is my carrot cake dry?\nThis could be due to overmeasuring the flour or overbaking. If you don’t have a kitchen scale, spoon the flour from the bag into the cup, and level it off. Also, don’t skip ingredients like pineapple, which impart moisture to the cake.\nHow long does carrot cake last?\nCarrot cake tastes best the day after it’s prepared, and it lasts for 1-2 days at room temperature and up to 5 days in the fridge. See the How to Store section for details.\nTips and Variations\nUse vegetable oil instead of butter. Oil yields a lighter, more tender cake than one made with butter.\nDon’t overmix the batter. Too much mixing deflates the batter and overdevelops the gluten, and your carrot cake will turn out dense. This is true with just about all baked goods.\nLine the pan. Lining the cake pan with parchment paper and giving it a light spray with cooking oil will ensure that cakes don’t stick.\nMake the cake ahead of time: Allowing the freshly baked carrot cake to rest for a day gives the flavors time to develop, the frosting to mingle with the cake, and the overall texture to settle. Carrot cake is actually a wonderful make-ahead dessert for this reason.\nDifferent frosting. If you are fully opposed to cream cheese frosting, there are alternatives! Classic buttercream frosting , heritage frosting , and brown sugar frosting are all wonderful frosting options for a homemade carrot cake.\nHow to Store\nStore the cake airtight. For longer storage and fresher cream cheese frosting, keep your frosted carrot cake covered in the fridge for up to 5 days. This cake will also keep well on the counter at room temperature, albeit for a shorter time, due to the cream cheese frosting. Store the cake using a cake carrier or airtight container to keep everything protected.\nFreeze. Carrot cake is surprisingly easy to freeze after baking, and even after frosting! For best results, let the cake chill in the refrigerator for a few hours to allow the icing to firm up. Afterwards, wrap the whole cake well in a double layer of plastic wrap, plus a layer of aluminum foil to help with freezer burn. Store the whole cake in an airtight, freezer-safe container to freeze for up to 2-3 months.\nMore Easy Cake Recipes to Try\nCoffee Cake\nClassic Pound Cake\nRed Velvet Cheesecake\nPerfect Vanilla Cake\nCoconut Poke Cake\nLemon Chiffon Cake\nPrint\nDescription\nThis is my favorite moist carrot cake recipe filled with pineapple, walnuts, coconut, and raisins, topped with rich and tangy cream cheese frosting. Make this easy carrot cake as a classic layer cake or as a single-layer sheet cake.\nIngredients\nScale 1x 2x 3x\nFor the Cake\n1 cup granulated sugar\n1 cup light brown sugar\n1 1/4 cup vegetable oil\n4 large eggs\n1 tablespoon vanilla\n1 tablespoon ground cinnamon\n2 teaspoons baking powder\n1 teaspoon baking soda\n1 teaspoon kosher salt\n2 cups all purpose flour\n2 3/4 cups grated carrots, approximately 5\n1 (8 ounce) can crushed pineapple, drained\n3/4 cup chopped walnuts\n1/2 cup raisins (regular or golden)\n1 cup sweetened flaked coconut\nCream Cheese Frosting\n1 (8 ounce) block cream cheese, room temperature\n1/2 cup butter, room temperature\n5 cups powdered sugar\nOptional: 1 teaspoon vanilla extract or 1/2 teaspoon almond extract\nInstructions\nPreheat oven to 350°F. Coat a 9×13 pan (or three 8-inch pans) with nonstick spray. *S ee note . Set aside.\nIn the bowl of your stand mixer fitted with the paddle attachment mix both sugars, vegetable oil, eggs and vanilla together on medium speed until smooth, 1 minute.\nAdd in the cinnamon, baking powder, baking soda, and salt and continue mixing for 30 seconds, scraping the sides of the bowl as necessary.\nMix in the flour until just combined.\nAdd in the carrots, pineapple, walnuts, coconut, and raisins and stir until evenly incorporated.\nPour batter into the prepared pan.\nBake for 40-45 minutes for 9×13 cake (or 25-30 minutes for a layered cake), until a toothpick inserted in the center comes out clean. Allow to cool completely.\nFrosting\nIn the bowl of your stand mixer fitted with the paddle attachment mix the cream cheese and butter together on medium speed until combined.\nWith mixer on low, slowly add in the powdered sugar.\nOnce incorporated, turn the speed up to medium and mix for 1-2 minutes until smooth and creamy, scraping the sides of the bowl as necessary.\nSpread the frosting on top of the cooled cake.\nNotes\nStore airtight for up to 3 days.\nYou can bake this as a sheet cake-style cake in a 9×13 pan, or as a layered cake in three 8-inch round pans or two 9-inch round pans. Coat the pans with baking spray and place a parchment round into the bottom of each pan and coat again with baking spray.\nFrosting a layered cake: For a three-layer 8-inch cake, you will need to increase the frosting ingredients by 50%. Especially if you plan on using the frosting for decorating. You don’t have to increase the frosting, however, if you choose to leave this as a “naked” cake and leave the outside unfrosted.\nNutrition\nServing Size: 1 slice\nCalories: 595\nSugar: 58.1 g\nSodium: 409.3 mg\nFat: 28.1 g\nCarbohydrates: 85.1 g\nProtein: 4 g\nCholesterol: 76.2 mg\nWant To Save This Recipe?\nSave Recipe\nMy Favorites\nFind more recipes like this:\nCakes\nDessert\nEaster\nFall Baking\nRecipes\nYou might also like...\nRate this recipe and share a comment Cancel Reply\n407 comments on “Moist Carrot Cake with Cream Cheese Frosting”\nWe love this cake! This has been our families go to carrot cake for several years. I do have one question, sometimes the cakes sink in middle – what do you attribute this to? Still taste delicious! And frosting is delicious!\nReply\nI’ve made this recipe about a dozen times and it disappears real quick and is requested regularly by people who don’t even eat desserts! I’ve halfed the recipe and put it in a smaller 6×9 pan… I’ve made it as a double or triple decker. It never disappoints! Thank you for the fabulous recipe!!!\nReply\nEveryone loves this cake. It really is the best carrot cake ever\nReply\nI have made this recipe many times. Everyone loves it. Best carrot cake I’ve ever had was everyone’s comment.\nReply\nI have made this recipe three times now and it’s a winner. Everyone raves about it.\nSo moist and tasty even without the frosting. I often cook it in a lamington pan and just ice the top or lightly dust with icing sugar.\nReply",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://cookiesandcups.com/perfect-carrot-cake/"
+}

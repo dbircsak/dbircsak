@@ -1,0 +1,99 @@
+{
+  "recipe_id": "8386db98229c63ac",
+  "source_url": "https://damndelicious.net/2018/06/24/maple-rosemary-grilled-chicken/",
+  "boards": [
+    "Healthy Food"
+  ],
+  "pins": [
+    {
+      "board": "Healthy Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909839360544/",
+      "pin_title": "MAPLE ROSEMARY GRILLED CHICKEN"
+    }
+  ],
+  "page_title": "Maple Rosemary Grilled Chicken",
+  "publisher": "Damn Delicious",
+  "canonical_hint": "https://damndelicious.net/2018/06/24/maple-rosemary-grilled-chicken/",
+  "recipe_data": [
+    {
+      "name": "Maple Rosemary Grilled Chicken",
+      "description": "The best grilled chicken! Made with the easiest marinade, packed with so much flavor (great make-ahead recipe too). So juicy and so tender!",
+      "author": {
+        "@type": "Person",
+        "name": "Chungah",
+        "url": "https://damndelicious.net/about-me/"
+      },
+      "recipeIngredient": [
+        "1/2 cup maple syrup",
+        "1/4 cup reduced sodium soy sauce",
+        "3 tablespoons olive oil (divided)",
+        "1 shallot (diced)",
+        "2 tablespoons chopped fresh rosemary",
+        "1 tablespoon freshly squeezed lemon juice",
+        "1 tablespoon Dijon mustard",
+        "3 cloves garlic (minced)",
+        "Kosher salt and freshly ground black pepper (to taste)",
+        "6 boneless, skinless chicken breasts",
+        "2 sprigs fresh rosemary"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "In a small bowl, combine maple syrup, soy sauce, 2 tablespoons olive oil, shallot, rosemary, lemon juice, Dijon and garlic; season with salt and pepper, to taste.",
+          "name": "In a small bowl, combine maple syrup, soy sauce, 2 tablespoons olive oil, shallot, rosemary, lemon juice, Dijon and garlic; season with salt and pepper, to taste.",
+          "url": "https://damndelicious.net/2018/06/24/maple-rosemary-grilled-chicken/#wprm-recipe-34958-step-0-0"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "In a gallon size Ziploc bag, combine maple syrup mixture and chicken; marinate for at least 30 minutes to overnight, turning the bag occasionally. Drain the chicken from the marinade, discarding the marinade.",
+          "name": "In a gallon size Ziploc bag, combine maple syrup mixture and chicken; marinate for at least 30 minutes to overnight, turning the bag occasionally. Drain the chicken from the marinade, discarding the marinade.",
+          "url": "https://damndelicious.net/2018/06/24/maple-rosemary-grilled-chicken/#wprm-recipe-34958-step-0-1"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Preheat grill to medium high heat.",
+          "name": "Preheat grill to medium high heat.",
+          "url": "https://damndelicious.net/2018/06/24/maple-rosemary-grilled-chicken/#wprm-recipe-34958-step-0-2"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Brush chicken with remaining 1 tablespoon olive oil; season with salt and pepper, to taste. Add chicken to grill, and cook, turning occasionally, until chicken is completely cooked through, reaching an internal temperature of 165 degrees F, about 10 minutes.",
+          "name": "Brush chicken with remaining 1 tablespoon olive oil; season with salt and pepper, to taste. Add chicken to grill, and cook, turning occasionally, until chicken is completely cooked through, reaching an internal temperature of 165 degrees F, about 10 minutes.",
+          "url": "https://damndelicious.net/2018/06/24/maple-rosemary-grilled-chicken/#wprm-recipe-34958-step-0-3"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Serve immediately, garnished with rosemary, if desired.",
+          "name": "Serve immediately, garnished with rosemary, if desired.",
+          "url": "https://damndelicious.net/2018/06/24/maple-rosemary-grilled-chicken/#wprm-recipe-34958-step-0-4"
+        }
+      ],
+      "prepTime": "PT45M",
+      "cookTime": "PT10M",
+      "totalTime": "PT55M",
+      "recipeYield": [
+        "6",
+        "6 servings"
+      ],
+      "image": [
+        "https://damndelicious.net/wp-content/uploads/2018/06/260401_DD_maple-rosemary-grilled-chk_732.jpg",
+        "https://damndelicious.net/wp-content/uploads/2018/06/260401_DD_maple-rosemary-grilled-chk_732-500x500.jpg",
+        "https://damndelicious.net/wp-content/uploads/2018/06/260401_DD_maple-rosemary-grilled-chk_732-500x375.jpg",
+        "https://damndelicious.net/wp-content/uploads/2018/06/260401_DD_maple-rosemary-grilled-chk_732-480x270.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://damndelicious.net/wp-content/uploads/2018/06/260401_DD_maple-rosemary-grilled-chk_732.jpg",
+    "https://damndelicious.net/wp-content/uploads/2018/06/260401_DD_maple-rosemary-grilled-chk_732-500x500.jpg",
+    "https://damndelicious.net/wp-content/uploads/2018/06/260401_DD_maple-rosemary-grilled-chk_732-500x375.jpg",
+    "https://damndelicious.net/wp-content/uploads/2018/06/260401_DD_maple-rosemary-grilled-chk_732-480x270.jpg",
+    "https://damndelicious.net/wp-content/uploads/2018/06/260401_DD_maple-rosemary-grilled-chk_732-760x1140.jpg"
+  ],
+  "page_text": "",
+  "text_truncated": false,
+  "final_url": "https://damndelicious.net/2018/06/24/maple-rosemary-grilled-chicken/",
+  "collected_at": "2026-12-19T06:43:17.496961+00:00",
+  "status": "collected",
+  "manual_import": true
+}

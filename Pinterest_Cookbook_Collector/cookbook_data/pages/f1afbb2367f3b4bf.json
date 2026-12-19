@@ -1,0 +1,127 @@
+{
+  "recipe_id": "f1afbb2367f3b4bf",
+  "source_url": "http://www.pickledplum.com/honey-sriracha-oven-baked-salmon/",
+  "boards": [
+    "Food"
+  ],
+  "pins": [
+    {
+      "board": "Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909829119171/",
+      "pin_title": "This may contain: honey sriraca baked salmon on a cutting board"
+    }
+  ],
+  "collected_at": "2026-12-19T06:02:09.348355+00:00",
+  "page_title": "Baked Honey Sriracha Salmon | Pickled PlumCopy to clipboard",
+  "publisher": "Pickled Plum",
+  "canonical_hint": "https://pickledplum.com/honey-sriracha-oven-baked-salmon/",
+  "recipe_data": [
+    {
+      "name": "Baked Honey Sriracha Salmon",
+      "description": "This is a sweet, spicy and smoky honey sriracha oven baked salmon recipe you won't be able to stop eating - and you only need 10 ingredients and 25 minutes to make it!",
+      "author": {
+        "@type": "Person",
+        "name": "Caroline Phelps",
+        "url": "https://pickledplum.com/about/"
+      },
+      "recipeIngredient": [
+        "1 pound boneless salmon fillet",
+        "handful cilantro leaves (optional)",
+        "1 tablespoon vegetable oil (or other neutral oil)",
+        "1 clove garlic (finely chopped)",
+        "2 tablespoons sriracha sauce",
+        "1 tablespoon soy sauce",
+        "1 1/2 tablespoon honey",
+        "1 tablespoon rice vinegar",
+        "1 teaspoon sesame oil",
+        "1 tablespoon sesame seeds"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Preheat oven to 425ºF.",
+          "name": "Turn on the oven",
+          "url": "https://pickledplum.com/honey-sriracha-oven-baked-salmon/#instruction-step-1"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Line a cooking tray with parchment paper and lay salmon fillet on top (skin side down). Season with salt and pepper.",
+          "name": "Season the salmon",
+          "url": "https://pickledplum.com/honey-sriracha-oven-baked-salmon/#instruction-step-2"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Cover salmon with another piece of parchment paper and bake for 10 minutes.",
+          "name": "Bake it",
+          "url": "https://pickledplum.com/honey-sriracha-oven-baked-salmon/#instruction-step-3"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Meanwhile, put the oil, garlic, sriracha sauce, soy sauce, honey, and rice vinegar in a pan and bring to a boil. Lower heat to a bubbling simmer and cook for 8 to 10 minutes, until sauce has thickened and reduced by about half. Transfer to a bowl and stir in sesame oil and seeds. Set aside.",
+          "name": "Make the honey sriracha glaze",
+          "url": "https://pickledplum.com/honey-sriracha-oven-baked-salmon/#instruction-step-4"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Take the salmon out of the oven and use a brush or the back of a spoon to cover the top of the fish with the glaze mixture, spreading it as evenly as possible.",
+          "name": "Glaze the salmon",
+          "url": "https://pickledplum.com/honey-sriracha-oven-baked-salmon/#instruction-step-5"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Return the salmon in the oven for 8 to 10 minutes, until it&#8217;s cooked through.",
+          "name": "Bake it a bit longer",
+          "url": "https://pickledplum.com/honey-sriracha-oven-baked-salmon/#instruction-step-6"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Top the salmon with fresh cilantro and serve.",
+          "name": "Serve",
+          "url": "https://pickledplum.com/honey-sriracha-oven-baked-salmon/#instruction-step-7"
+        }
+      ],
+      "prepTime": "PT5M",
+      "cookTime": "PT20M",
+      "totalTime": "PT25M",
+      "recipeYield": [
+        "4",
+        "4 people"
+      ],
+      "recipeCategory": "Fish and seafood",
+      "recipeCuisine": "Thai",
+      "nutrition": {
+        "servingSize": "1 serving",
+        "calories": "223 calories",
+        "sugarContent": "7.7g",
+        "sodiumContent": "359mg",
+        "fatContent": "9.4g",
+        "saturatedFatContent": "1.8g",
+        "unsaturatedFatContent": "2.6g",
+        "transFatContent": "0g",
+        "carbohydrateContent": "9.3g",
+        "fiberContent": "0.5g",
+        "proteinContent": "26.2g",
+        "cholesterolContent": "59.7mg",
+        "@type": "nutritionInformation"
+      },
+      "image": [
+        "https://pickledplum.com/wp-content/uploads/2016/01/honey-sriracha-salmon-1200-8-225x225.jpg",
+        "https://pickledplum.com/wp-content/uploads/2016/01/honey-sriracha-salmon-1200-8-260x195.jpg",
+        "https://pickledplum.com/wp-content/uploads/2016/01/honey-sriracha-salmon-1200-8-320x180.jpg",
+        "https://pickledplum.com/wp-content/uploads/2016/01/honey-sriracha-salmon-1200-8.jpg"
+      ],
+      "url": "https://pickledplum.com/honey-sriracha-oven-baked-salmon/"
+    }
+  ],
+  "photo_urls": [
+    "https://pickledplum.com/wp-content/uploads/2016/01/honey-sriracha-salmon-1200-8-225x225.jpg",
+    "https://pickledplum.com/wp-content/uploads/2016/01/honey-sriracha-salmon-1200-8-260x195.jpg",
+    "https://pickledplum.com/wp-content/uploads/2016/01/honey-sriracha-salmon-1200-8-320x180.jpg",
+    "https://pickledplum.com/wp-content/uploads/2016/01/honey-sriracha-salmon-1200-8.jpg",
+    "https://pickledplum.com/wp-content/uploads/2016/01/honey-sriracha-salmon-1200-1.jpg"
+  ],
+  "page_text": "My recipe for baked honey sriracha salmon will convert any salmon hater into a lover! Packed with savory, sweet, peppery and smoky flavors, this tender piece of fish has just enough heat to warm the palate. Only 10 easy to find ingredients are needed.\nAbout This Recipe\nI decided to make this honey sriracha salmon recipe (and deviled eggs, and roasted chickpeas ) after seeing how popular the tofu version had become. After all these years, it still remains a favorite among readers! Although I have to say I’m not surprised since the smoky glaze is so delicious and pairs well with just about any protein such as chicken or shrimp.\nThe result is a baked piece of salmon that’s perfectly tender and moist. The addition of fresh cilantro gives the dish a refreshing bite and the sesame seeds a little nuttiness.\nTable of contents\nIngredients Needed\nOther Types Of Fish You Can Use\nSteps To Make This Recipe\nExpert Cooking Tip\nStorage and Reheating\nFrequently Asked Questions\nWhat to Serve with It\nIngredients Needed\nSalmon Fillet: I’m using boneless salmon fillet but feel free to use any type of cut for this recipe. Whether you like your salmon with or without bones will not affect the final result.\nOil: Choose a neutral oil with a high smoke point such as vegetable oil or grapeseed oil. You can use olive oil but make sure to use one that’s not too fragrant as it may affect the overall taste of the dish.\nGarlic: Minced garlic is added for a floral element.\nSriracha Sauce: I prefer using Huy Fong Sriracha sauce because it’s the original sriracha sauce, and it’s also very peppery and not too sweet.\nSoy Sauce: The soy sauce adds saltiness, umami and earthiness to the glaze.\nHoney: Honey is for sweetness and to balance the saltiness of the glaze. Feel free to add an additional half a tablespoon if you like it sweeter.\nRice Vinegar: Use plain rice vinegar to add a layer of tanginess to the sauce.\nSesame Oil: A little sesame oil goes a long way. One teaspoon is plenty to infuse the glaze with nuttiness.\nSesame Seeds: The seeds are mostly decorative but also adds a little crunch and nuttiness.\nCilantro: Cilantro is optional but highly recommended! If you like pungent Asian dishes like I do, go wild on chopped cilantro, you won’t regret it!\nOther Types Of Fish You Can Use\nIf you really don’t like salmon or happen to have another type of fish in your fridge or freezer, it’s okay to use it. I recommend using firm fish such as tuna, arctic char, cod, or haddock because they don’t flake easily.\nSteps To Make This Recipe\nPreheat the oven to 425ºF (22ºC).\nLine a cooking tray with parchment paper and place the salmon fillet on top with the skin side down. Lightly season with salt and pepper on both sides.\nCover the salmon fillet with another piece of parchment paper and bake in the oven for 10 minutes.\nWhile the salmon is baking, place all the ingredients for the sauce in a small pot and cook on low to medium heat until it boils. Turn the heat to low and cook for 8-10 minutes until the sauce has reduced by half and has thickened.\nTransfer the sauce to a bowl and stir in the sesame seeds.\nTake the salmon out of the oven and brush the top of the fillet with the sauce, covering the surface evenly. Use all the sauce.\nBake the salmon for an additional 8-10 minutes until it’s cooked through and top with fresh cilantro.\nExpert Cooking Tip\nChoose wild caught salmon over farmed . That’s because wild caught salmon is much more flavorful and buttery than farmed. It’s also healthier for you and the environment because the fish was free to roam in clean waters before getting caught. Farmed fish can live in contaminated water and therefore can carry more diseases.\nStorage and Reheating\nSave the leftover baked honey sriracha salmon in an airtight storage container (with a lid) and refrigerate for up to 2 days.\nReheating : Transfer the salmon to a plate and microwave on medium for about 30 seconds. Or, warm it up in a skillet over low heat. It’s important not to cook it for too long so it doesn’t get dry.\nFrequently Asked Questions\nMy sauce almost burned before the salmon was baked. What should I do?\nEvery oven is slightly different so it probably has to do with a difference in temperature between mine and yours. If your salmon still hasn’t cooked through, transfer it to a skillet and cook it on medium low heat for 3 to 5 minutes. This should do it.\nIs this salmon recipe gluten-free?\nNo, this recipe isn’t gluten-free because it uses soy sauce (Huy Fong sriracha sauce is naturally gluten-free). To make this recipe gluten-free, simply swap regular soy sauce for gluten-free soy sauce or tamari sauce.\nCan I make this recipe vegan?\nYes you can! Please refer to my honey sriracha tofu recipe to find out how you can make it vegan.\nWhat to Serve with It\nSince honey sriracha salmon is quite assertive in flavor, I like to serve sides that are milder and in keeping with the Asian influenced theme of the dish. It also goes well with a side of white or brown rice, with a simple salad, or even with pasta! Some of my favorites sides to serve this dish with are:\nJapanese fried rice (yakimeshi)\nGreen salad with Japanese carrot ginger salad dressing\nJapanese cabbage salad\nEdamame with soy and sesame sauce\nKorean bean sprouts salad\nOther salmon recipes you might like to try : Miso salmon , salmon croquettes , Japanese salted salmon , ginger garlic air fryer salmon , honey mustard salmon , warm Asian salmon salad , and salmon with black bean glaze , tomato and smoked salmon salad\nDid you like this recipe? Are there changes you made that you would like to share? Share your tips and recommendations in the comments section below!\nPrint\nBaked Honey Sriracha Salmon\nPrint Recipe\nSave Recipe Recipe Saved\n5 Stars 4 Stars 3 Stars 2 Stars 1 Star\n4.9 from 27 reviews\nThis is a sweet, spicy and smoky honey sriracha oven baked salmon recipe you won’t be able to stop eating – and you only need 10 ingredients and 25 minutes to make it!\nAuthor: Caroline Phelps\nPrep Time: 5 minutes\nCook Time: 20 minutes\nTotal Time: 25 minutes\nYield: 4 people 1 x\nCategory: Fish and seafood\nMethod: Baking\nCuisine: Thai\nIngredients\nUnits US M Scale 1x 2x 3x\n1 pound boneless salmon fillet\nhandful cilantro leaves (optional)\nHoney Sriracha Glaze\n1 tablespoon vegetable oil (or other neutral oil)\n1 clove garlic (finely chopped)\n2 tablespoons sriracha sauce\n1 tablespoon soy sauce\n1 1/2 tablespoon honey\n1 tablespoon rice vinegar\n1 teaspoon sesame oil\n1 tablespoon sesame seeds\nCook Mode Prevent your screen from going dark\nInstructions\nTurn on the oven : Preheat oven to 425ºF.\nSeason the salmon : Line a cooking tray with parchment paper and lay salmon fillet on top (skin side down). Season with salt and pepper.\nBake it : Cover salmon with another piece of parchment paper and bake for 10 minutes.\nMake the honey sriracha glaze : Meanwhile, put the oil, garlic, sriracha sauce, soy sauce, honey, and rice vinegar in a pan and bring to a boil. Lower heat to a bubbling simmer and cook for 8 to 10 minutes, until sauce has thickened and reduced by about half. Transfer to a bowl and stir in sesame oil and seeds. Set aside.\nGlaze the salmon : Take the salmon out of the oven and use a brush or the back of a spoon to cover the top of the fish with the glaze mixture, spreading it as evenly as possible.\nBake it a bit longer : Return the salmon in the oven for 8 to 10 minutes, until it’s cooked through.\nServe : Top the salmon with fresh cilantro and serve.\nNotes\nThis Honey Sriracha Oven Bake Salmon Recipe will keep refrigerated for up to 2 days, stored in a storage container.\nNutrition\nServing Size: 1 serving\nCalories: 223\nSugar: 7.7g\nSodium: 359mg\nFat: 9.4g\nSaturated Fat: 1.8g\nUnsaturated Fat: 2.6g\nTrans Fat: 0g\nCarbohydrates: 9.3g\nFiber: 0.5g\nProtein: 26.2g\nCholesterol: 59.7mg\nThis post may contain affiliate links. Read our disclosure policy .\nGet My Digital Cookbook!\nPickled Plum’s 51 most popular recipes along with 7 new recipes, tips and tricks on how to cook healthier meals and be more efficient in the kitchen.\nBUY NOW!\nJoin The Discussion Cancel reply\nQuestions and Reviews\nThis is a longtime favorite. The sauce is good enough to drink! I serve it with broccoli rabe and white rice. It’s super simple to entertain with – prep the sauce in advance, use parchment paper when you bake the salmon for easy cleanup, and my rice cooker helps me stay focused on entertaining. If I have guests who don’t like spice, I reduce the siracha by half. Great recipe, definitely keep in the rotation!\nReply\nWhere is the neutral oil used?\nReply\nHi Rich! The oil is part of the glaze so it’s mixed in with all the other ingredients 🙂\nReply\nThis recipe is INCREDIBLE. I’ve been making it for well over a year. It’s a staple in our house. We’ve also made the sauce with chicken, tofu, and steak. 10/10.\nReply\nWe love all your recipes This our second time on this. We were hooked on your Sticky Chicken! Gochugarusauce is delicious and low sodium. Comes together so fast.\nReply\nThank you so much 🙂\nReply\nWhat a great recipe! I baked the salmon skin side down for a few minutes less and then flipped it and switched the oven to broil for a few more minutes to crisp the skin.\nReply\nCan it also be frozen for future meals (perhaps wrapped in Parchment paper and then aluminum foil)?\nReply\nHi Donna, I’m not sure if this recipe can be frozen. I assume it should be fine as long as it’s wrapped properly 🙂\nReply\nSkipped cilantro because it didn’t seem a good fit and also skipped sesame seeds as I had none. Otherwise I followed the recipe, adding a small amount of powdered ginger and this was amazing. I like heat but next time will use only a tbsp of sriracha. Thank you for this recipe\nReply\nWhat is the chicken version of this recipe? Craving it and am out of salmon lol!\nReply\nHi Kelly! The recipe would pretty much be the same except for the baking time, depending on how thick the chicken breasts are. I would suggest following the recipe step by step and maybe add an additional 5 minutes in the oven 🙂 Let me know how it turns out!\nReply\nKorean Sticky Chicken (Sweet & Spicy)\n76 Comments\nQuick Bok Choy Stir Fry\n2 Comments\nEdamame with Soy and Sesame Sauce\n48 Comments\nMiso Soup (Easy & Authentic)\n65 Comments\nBasic Congee Recipe- 粥\n11 Comments\nSpicy Tuna Roll (Easy Canned Tuna Version)\n29 Comments",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://pickledplum.com/honey-sriracha-oven-baked-salmon/"
+}

@@ -1,0 +1,126 @@
+{
+  "recipe_id": "470871117d5bcb8d",
+  "source_url": "https://www.skinnytaste.com/bruschetta-with-tomato-and-basil-1-ww/",
+  "boards": [
+    "Food"
+  ],
+  "pins": [
+    {
+      "board": "Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909832234282/",
+      "pin_title": "This may contain: several pieces of bread topped with tomatoes and basil"
+    }
+  ],
+  "collected_at": "2026-12-19T05:55:13.588802+00:00",
+  "page_title": "Bruschetta Recipe (Fresh and Easy) - SkinnytasteGoogle",
+  "publisher": "Skinnytaste",
+  "canonical_hint": "https://www.skinnytaste.com/bruschetta-with-tomato-and-basil-1-ww/",
+  "recipe_data": [
+    {
+      "name": "Bruschetta Recipe",
+      "description": "One of my favorite ways to use up summer tomatoes is with this easy tomato bruschetta recipe—perfect as a simple appetizer or side dish.",
+      "author": {
+        "@id": "https://www.skinnytaste.com/#/schema/person/d30ee2b4f0b2b8cff8d010fbf4228b72"
+      },
+      "recipeIngredient": [
+        "6 to 7 large beefsteak tomatoes (or ripe plum tomatoes, diced)",
+        "2 cloves garlic (minced)",
+        "1/4 small red onion (chopped)",
+        "1 tablespoon extra virgin olive oil",
+        "2 tablespoons balsamic vinegar",
+        "olive oil spray",
+        "8 fresh basil leaves (chopped)",
+        "kosher salt",
+        "freshly ground black pepper ( to taste)",
+        "16 ounce baguette ( or French bread)",
+        "2 garlic cloves (peeled)"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Combine tomatoes, chopped garlic, red onion, vinegar, oil, salt, pepper, and basil. Set aside to let the flavors meld 10 minutes.",
+          "name": "Combine tomatoes, chopped garlic, red onion, vinegar, oil, salt, pepper, and basil. Set aside to let the flavors meld 10 minutes.",
+          "url": "https://www.skinnytaste.com/bruschetta-with-tomato-and-basil-1-ww/#wprm-recipe-50480-step-0-0"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Slice bread into 1/2 inch thick slices.",
+          "name": "Slice bread into 1/2 inch thick slices.",
+          "url": "https://www.skinnytaste.com/bruschetta-with-tomato-and-basil-1-ww/#wprm-recipe-50480-step-0-1"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Place on a tray and spray lightly with olive oil.",
+          "name": "Place on a tray and spray lightly with olive oil.",
+          "url": "https://www.skinnytaste.com/bruschetta-with-tomato-and-basil-1-ww/#wprm-recipe-50480-step-0-2"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Toast bread under broiler, until golden, watching closely not to let it burn.",
+          "name": "Toast bread under broiler, until golden, watching closely not to let it burn.",
+          "url": "https://www.skinnytaste.com/bruschetta-with-tomato-and-basil-1-ww/#wprm-recipe-50480-step-0-3"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "When bread is toasted, rub each piece with whole garlic clove.",
+          "name": "When bread is toasted, rub each piece with whole garlic clove.",
+          "url": "https://www.skinnytaste.com/bruschetta-with-tomato-and-basil-1-ww/#wprm-recipe-50480-step-0-4"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Place bread on a platter and top with tomato mixture.",
+          "name": "Place bread on a platter and top with tomato mixture.",
+          "url": "https://www.skinnytaste.com/bruschetta-with-tomato-and-basil-1-ww/#wprm-recipe-50480-step-0-5"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Serve immediately so the bread doesn&#39;t become soggy or serve on the side.",
+          "name": "Serve immediately so the bread doesn&#39;t become soggy or serve on the side.",
+          "url": "https://www.skinnytaste.com/bruschetta-with-tomato-and-basil-1-ww/#wprm-recipe-50480-step-0-6"
+        }
+      ],
+      "prepTime": "PT10M",
+      "cookTime": "PT15M",
+      "totalTime": "PT25M",
+      "recipeYield": [
+        "26",
+        "26 servings"
+      ],
+      "recipeCategory": [
+        "Appetizer",
+        "Lunch"
+      ],
+      "recipeCuisine": [
+        "Italian"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "servingSize": "1 slice bread with tomatoes",
+        "calories": "50 kcal",
+        "carbohydrateContent": "9.1 g",
+        "proteinContent": "1.1 g",
+        "fatContent": "0.6 g",
+        "sodiumContent": "2 mg",
+        "fiberContent": "0.5 g",
+        "sugarContent": "0.2 g"
+      },
+      "image": [
+        "https://www.skinnytaste.com/wp-content/uploads/2008/04/Bruschetta-8.jpg",
+        "https://www.skinnytaste.com/wp-content/uploads/2008/04/Bruschetta-8-500x500.jpg",
+        "https://www.skinnytaste.com/wp-content/uploads/2008/04/Bruschetta-8-500x375.jpg",
+        "https://www.skinnytaste.com/wp-content/uploads/2008/04/Bruschetta-8-480x270.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://www.skinnytaste.com/wp-content/uploads/2008/04/Bruschetta-8.jpg",
+    "https://www.skinnytaste.com/wp-content/uploads/2008/04/Bruschetta-8-500x500.jpg",
+    "https://www.skinnytaste.com/wp-content/uploads/2008/04/Bruschetta-8-500x375.jpg",
+    "https://www.skinnytaste.com/wp-content/uploads/2008/04/Bruschetta-8-480x270.jpg",
+    "https://www.skinnytaste.com/wp-content/uploads/2008/04/Bruschetta-5.jpg"
+  ],
+  "page_text": "18032 shares\nAdd Us as a Google Trusted Source\nThis post may contain affiliate links. Read my disclosure policy .\nOne of my favorite ways to use up summer tomatoes is with this easy tomato bruschetta recipe—perfect as a simple appetizer or side dish.\nTomato Bruschetta\nIf you’re looking for a fresh, flavorful way to enjoy ripe summer tomatoes, this easy tomato bruschetta recipe is a must-try. Juicy tomatoes are tossed with garlic, olive oil, red onion, balsamic and fresh basil, then spooned over toasted crusty bread for the perfect bite. It’s quick to make, requires just a handful of ingredients, and works beautifully as an appetizer, light lunch, or side dish for pasta, grilled meats, or seafood. It’s one of the best ways to use fresh summer tomatoes!\nWhy This Works\nWe’ve been making this tomato bruschetta every summer for years to use up garden tomatoes, and it’s a family favorite at backyard dinners and cookouts. Here’s why you need to make it with your summer tomatoes!\nFresh, simple ingredients – Ripe tomatoes, fragrant basil, and good-quality olive oil deliver big flavor with minimal effort.\nPerfect texture – Toasted garlic-rubbed bread stays crisp while the marinated tomato mixture stays juicy and refreshing.\nBalanced temperatures – Warm bread paired with cool topping makes every bite satisfying.\nMake-ahead friendly – The tomato mixture can be prepped ahead, then spooned on just before serving for the best texture.\nFeatured Comment\nAMAZING! I was at the store thinking of what to get and when i started looking at recipes this was one of the first ones to come up and let me just say it came out sooo good and super easy to do 😊 will definitely be making this again\n– Devina Perez\n35 More Comments\nHow to Make Bruschetta\nMaking bruschetta at home is quick and easy. Here’s how:\nMarinate the tomatoes Toast the bread Rub with garlic and serve and serve\nAssemble and serve – Spoon the tomato mixture over the bread just before serving so it stays crisp. Drizzle with a little more olive oil or balsamic glaze if desired.\nPrep the tomatoes – Dice fresh, ripe tomatoes and toss them with olive oil, balsamic, red onion, minced garlic, fresh basil, salt, and pepper. Let the mixture sit for 10–15 minutes so the flavors meld.\nToast the bread – Slice a baguette or Italian bread and brush each side lightly with olive oil. Toast in the oven or grill until golden and crisp on the outside but still chewy inside.\nRub with garlic – For extra flavor, gently rub the warm toast with a cut clove of garlic.\nMore ways to use the tomatoes: I love using them over Grilled Salmon Bruschetta with Avocado , Grilled Bruschetta Chicken or even Bruschetta Burgers .\nHow To Eat\nNo one wants a soggy bruschetta—the key is in that perfect contrast between the crispy, toasted exterior and the chewy bread inside, topped with cool, juicy tomato mixture. For the best texture, serve the bread freshly toasted (or grilled for a nice char) and the tomato topping at room temperature or chilled. Assemble just before serving so every bite stays fresh and crisp.\nMake Ahead Tip\nYou can make the tomato salad up to a day ahead and keep it in the fridge to really let the all the flavors combine. Then when the time comes, all that’s needed to do is cut and toast your bread, and voila!\nMore Summer Tomato Recipes:\nSummer Tomato Salad\nAngel Hair Pasta with Zucchini and Tomatoes\nTomato Basil Soup\nPesto Parmesan Baked Tomatoes\nCaprese Salad\nBruschetta Recipe\n5 from 14 votes\n2\nCals: 50\nProtein: 1.1\nCarbs: 9.1\nFat: 0.6\nFiber: 0.5\nOne of my favorite ways to use up summer tomatoes is with this easy tomato bruschetta recipe—perfect as a simple appetizer or side dish.\nCourse: Appetizer, Lunch\nCuisine: Italian\nPrep: 10 minutes mins\nCook: 15 minutes mins\nTotal: 25 minutes mins\nPrint Rate Pin Save Saved! WW Points\nYield: 26 servings\nServing Size: 1 slice bread with tomatoes\n1x 2x 3x\nCook Mode\nIngredients\n▢ 6 to 7 large beefsteak tomatoes , or ripe plum tomatoes, diced\n▢ 2 cloves garlic , minced\n▢ 1/4 small red onion , chopped\n▢ 1 tablespoon extra virgin olive oil\n▢ 2 tablespoons balsamic vinegar\n▢ olive oil spray\n▢ 8 fresh basil leaves , chopped\n▢ kosher salt\n▢ freshly ground black pepper , to taste\n▢ 16 ounce baguette , or French bread\n▢ 2 garlic cloves , peeled\nInstructions\nCombine tomatoes, chopped garlic, red onion, vinegar, oil, salt, pepper, and basil. Set aside to let the flavors meld 10 minutes.\nSlice bread into 1/2 inch thick slices.\nPlace on a tray and spray lightly with olive oil.\nToast bread under broiler, until golden, watching closely not to let it burn.\nWhen bread is toasted, rub each piece with whole garlic clove.\nPlace bread on a platter and top with tomato mixture.\nServe immediately so the bread doesn't become soggy or serve on the side.\nLast Step:\nPlease leave a rating and comment letting us know how you liked this recipe! This helps our business to thrive and continue providing free, high-quality recipes for you.\nNotes\nMakes approximately 26 small slices.\nNutrition\nServing: 1 slice bread with tomatoes , Calories: 50 kcal , Carbohydrates: 9.1 g , Protein: 1.1 g , Fat: 0.6 g , Sodium: 2 mg , Fiber: 0.5 g , Sugar: 0.2 g\nDid You Make This Recipe?\nPost a pic and mention @skinnytaste or tag #skinnytaste !\nShare This Follow Us Pin This Rate This\nCategories:\nAppetizers\nBudget Friendly Meals\nDairy Free Recipes\nItalian Inspired Recipes\nLunch\nParty Apps\nRecipes\nUnder 30 Minutes\nVegan Recipes\nVegetarian Meals\nWeight Watchers – WW Recipes",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://www.skinnytaste.com/bruschetta-with-tomato-and-basil-1-ww/"
+}

@@ -1,0 +1,153 @@
+{
+  "recipe_id": "83bd55a1099dad25",
+  "source_url": "https://sugarspunrun.com/creamy-potato-soup-recipe/",
+  "boards": [
+    "Food"
+  ],
+  "pins": [
+    {
+      "board": "Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909839991393/",
+      "pin_title": "This may contain: three bowls filled with food sitting on top of a table"
+    }
+  ],
+  "collected_at": "2026-12-19T05:56:46.476841+00:00",
+  "page_title": "The Ultimate Creamy Potato Soup - Sugar Spun Run",
+  "publisher": "Sugar Spun Run",
+  "canonical_hint": "https://sugarspunrun.com/creamy-potato-soup-recipe/",
+  "recipe_data": [
+    {
+      "name": "The Ultimate Potato Soup Recipe",
+      "description": "An easy and delicious creamy potato soup recipe that can be made in just one pot!  Loaded with bacon and creamy potato goodness, this is a favorite comfort food in my household.",
+      "author": {
+        "@id": "https://sugarspunrun.com/#/schema/person/b6ba1aeeb84932d0d50edeeeae0a1109"
+      },
+      "recipeIngredient": [
+        "6 strips (uncooked) bacon (cut into small pieces)",
+        "3 Tablespoons butter (unsalted or salted will work)",
+        "1 medium yellow onion (chopped (about 1.5 cup/200g))",
+        "3 large garlic cloves (minced)",
+        "⅓ cup all-purpose flour ((42g))",
+        "2 ½ lbs gold potatoes (peeled and diced into pieces no larger than 1” (this was about 6 Large potatoes for me/1.15kg))",
+        "4 cups chicken broth ((945ml))",
+        "2 cups milk ((475ml))",
+        "⅔ cup heavy cream ((155ml))",
+        "1 ½ teaspoon* salt",
+        "1 teaspoon ground pepper",
+        "¼ - ½ teaspoon ancho chili powder**",
+        "⅔ cup sour cream ((160g))",
+        "Shredded cheddar cheese, chives, and additional sour cream and bacon for topping (optional)"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Place bacon pieces in a large Dutch Oven or soup pot over medium heat and cook until bacon is crisp and browned.",
+          "name": "Place bacon pieces in a large Dutch Oven or soup pot over medium heat and cook until bacon is crisp and browned.",
+          "url": "https://sugarspunrun.com/creamy-potato-soup-recipe/#wprm-recipe-12507-step-0-0"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Remove bacon pieces and set aside, leaving the fat in the pot.",
+          "name": "Remove bacon pieces and set aside, leaving the fat in the pot.",
+          "url": "https://sugarspunrun.com/creamy-potato-soup-recipe/#wprm-recipe-12507-step-0-1"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Add butter and chopped onion and cook over medium heat until onions are tender (3-5 minutes).",
+          "name": "Add butter and chopped onion and cook over medium heat until onions are tender (3-5 minutes).",
+          "url": "https://sugarspunrun.com/creamy-potato-soup-recipe/#wprm-recipe-12507-step-0-2"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Add garlic and cook until fragrant (about 30 seconds).",
+          "name": "Add garlic and cook until fragrant (about 30 seconds).",
+          "url": "https://sugarspunrun.com/creamy-potato-soup-recipe/#wprm-recipe-12507-step-0-3"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Sprinkle the flour over the ingredients in the pot and stir until smooth (use whisk if needed).",
+          "name": "Sprinkle the flour over the ingredients in the pot and stir until smooth (use whisk if needed).",
+          "url": "https://sugarspunrun.com/creamy-potato-soup-recipe/#wprm-recipe-12507-step-0-4"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Add diced potatoes to the pot along with chicken broth, milk, heavy cream, salt, pepper, and ancho chili powder.  Stir well.",
+          "name": "Add diced potatoes to the pot along with chicken broth, milk, heavy cream, salt, pepper, and ancho chili powder.  Stir well.",
+          "url": "https://sugarspunrun.com/creamy-potato-soup-recipe/#wprm-recipe-12507-step-0-5"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Bring to a boil and cook until potatoes are tender when pierced with a fork (about 10 minutes).",
+          "name": "Bring to a boil and cook until potatoes are tender when pierced with a fork (about 10 minutes).",
+          "url": "https://sugarspunrun.com/creamy-potato-soup-recipe/#wprm-recipe-12507-step-0-6"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Reduce heat to simmer and remove approximately half*** of the soup to a blender (be careful, it will be hot!) and puree until smooth (half is about 5 cups of soup, but just eyeballing the amount will be fine. Alternatively you can use an immersion blender.).",
+          "name": "Reduce heat to simmer and remove approximately half*** of the soup to a blender (be careful, it will be hot!) and puree until smooth (half is about 5 cups of soup, but just eyeballing the amount will be fine. Alternatively you can use an immersion blender.).",
+          "url": "https://sugarspunrun.com/creamy-potato-soup-recipe/#wprm-recipe-12507-step-0-7"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Return the pureed soup to the pot and add sour cream and reserved bacon pieces, stir well.",
+          "name": "Return the pureed soup to the pot and add sour cream and reserved bacon pieces, stir well.",
+          "url": "https://sugarspunrun.com/creamy-potato-soup-recipe/#wprm-recipe-12507-step-0-8"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Allow soup to simmer for 15 minutes before serving.",
+          "name": "Allow soup to simmer for 15 minutes before serving.",
+          "url": "https://sugarspunrun.com/creamy-potato-soup-recipe/#wprm-recipe-12507-step-0-9"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Top with additional sour cream, bacon, cheddar cheese, or chives.  Enjoy!",
+          "name": "Top with additional sour cream, bacon, cheddar cheese, or chives.  Enjoy!",
+          "url": "https://sugarspunrun.com/creamy-potato-soup-recipe/#wprm-recipe-12507-step-0-10"
+        }
+      ],
+      "prepTime": "PT30M",
+      "totalTime": "PT30M",
+      "recipeYield": [
+        "8",
+        "8 servings (recipe makes 3.5 qts of soup)"
+      ],
+      "recipeCategory": [
+        "Soup"
+      ],
+      "recipeCuisine": [
+        "American"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "servingSize": "1 serving",
+        "calories": "521 kcal",
+        "carbohydrateContent": "47 g",
+        "proteinContent": "12 g",
+        "fatContent": "32 g",
+        "saturatedFatContent": "17 g",
+        "transFatContent": "1 g",
+        "cholesterolContent": "87 mg",
+        "sodiumContent": "1326 mg",
+        "fiberContent": "5 g",
+        "sugarContent": "7 g"
+      },
+      "image": [
+        "https://sugarspunrun.com/wp-content/uploads/2018/01/potato-soup-recipe-1-of-1.jpg",
+        "https://sugarspunrun.com/wp-content/uploads/2018/01/potato-soup-recipe-1-of-1-500x500.jpg",
+        "https://sugarspunrun.com/wp-content/uploads/2018/01/potato-soup-recipe-1-of-1-500x375.jpg",
+        "https://sugarspunrun.com/wp-content/uploads/2018/01/potato-soup-recipe-1-of-1-480x270.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://sugarspunrun.com/wp-content/uploads/2018/01/potato-soup-recipe-1-of-1.jpg",
+    "https://sugarspunrun.com/wp-content/uploads/2018/01/potato-soup-recipe-1-of-1-500x500.jpg",
+    "https://sugarspunrun.com/wp-content/uploads/2018/01/potato-soup-recipe-1-of-1-500x375.jpg",
+    "https://sugarspunrun.com/wp-content/uploads/2018/01/potato-soup-recipe-1-of-1-480x270.jpg"
+  ],
+  "page_text": "Home › Recipe Index › Soups & Chilis\n4.98 from 5236 votes\nThe Ultimate Creamy Potato Soup\nBy Sam Merritt Updated Feb 25, 2019\nJump to Recipe ▼\n7,927 Comments\nServings: 8 servings (recipe makes 3.5 qts of soup)\n30 mins\nThis post may contain affiliate links. As an Amazon Associate I earn from qualifying purchases. Please read my disclosure policy .\nAn easy and delicious creamy potato soup recipe that can be made in just one pot! Loaded with bacon and creamy potato goodness, this is a favorite comfort food in my household.\nSomething savory today!\nSavory, creamy, and loaded with bacon, sour cream, and cheese . You guys already know that we don’t exactly do health food around here, right? 😉\nEven when I’m not sharing desserts, the food is always comfort food, and that’s usually best served with extra cheese (have you tried my baked mac and cheese yet!?) and usually comes with a few calories. Let’s not think about that too much, alright?\nI know I mentioned to you guys that I had this potato soup recipe for you back when I posted my Oreo Balls ; I made it when Zach had a bad cold and I haven’t stopped thinking about it since (you might think that’s an exaggeration, but I can assure you that my food obsessions run deep… Please see photo below to understand why).\n]\nZach prefers to eat healthy most of the time (I pretend that I do, too, but really if I lived alone I’m pretty sure I’d eat creamy cheesy foods every night and never fit through any doors ever again), so the soup was a good break from baked chicken breast, but this definitely isn’t an every night kind of meal in our house.\nPotato soup is definitely on the menu for this weekend, though… it’s so frigid outside I’ve convinced myself that I need soup, specifically creamy potato soup, to survive. Potato soup makes me dramatic, evidently.\nIf you’re in the midst of a cold spell yourself (or even if you’re not) I think you’re going to enjoy this creamy potato soup as much as we do. Read on for some tips on how to make it!\nTips for Perfect Creamy Potato Soup\nCut your potatoes into pieces no larger than 3/4″ and try to keep them around the same size so that they cook at the same time. Nothing worse than biting into a crisp, raw-inside chunk of potato!\nTo make this soup nice and creamy, I recommend pureeing about half of it either by using an immersion blender or by transferring a portion of the soup to a blender, pureeing, and then stirring the pureed soup back into the pot (maybe you recognize this technique from my corn chowder ). If you want a completely smooth soup you can puree all of it, but I prefer to have a few actual pieces of potato, so I think pureeing half gives it the best taste and texture.\nDon’t return the bacon to the pot until after you have pureed some of the soup. It’s best not to blend the bacon 😉.\nThe ancho chili powder is, in my humble opinion, a must and gives this soup the most perfect depth of flavor. I blend it into the potato soup and also sprinkle it on top before serving. I recommend adding just a 1/4 teaspoon and then taste testing before adding more.\nThis would make a great comfort food for this cold and windy weekend (is there anything more cozy than a pot of soup simmering on the stove while the wind is howling at your window? Anything!? ), and while I don’t follow football at all I do know that this would be great to make ahead and enjoy during the big game this weekend.\nWho really cares about football when you can make yourself a Super Bowl of soup! 🤣😂 OK OK I’m sorry, enough of that!\nEnjoy!\nHow to Make Potato Soup\n4.98 from 5236 votes\nThe Ultimate Potato Soup Recipe\nAn easy and delicious creamy potato soup recipe that can be made in just one pot! Loaded with bacon and creamy potato goodness, this is a favorite comfort food in my household.\nPrep: 30 minutes mins\nTotal: 30 minutes mins\nServings: 8 servings (recipe makes 3.5 qts of soup)\nSave Recipe Saved Recipe Pin Recipe Comment Print Recipe\nCook Mode Prevent your screen from going dark\nEquipment\nImmersion blender\nDutch Oven\nIngredients\n▢ 6 strips (uncooked) bacon , cut into small pieces\n▢ 3 Tablespoons butter , unsalted or salted will work\n▢ 1 medium yellow onion , chopped (about 1.5 cup/200g)\n▢ 3 large garlic cloves , minced\n▢ ⅓ cup all-purpose flour , (42g)\n▢ 2 ½ lbs gold potatoes , peeled and diced into pieces no larger than 1” (this was about 6 Large potatoes for me/1.15kg)\n▢ 4 cups chicken broth , (945ml)\n▢ 2 cups milk , (475ml)\n▢ ⅔ cup heavy cream , (155ml)\n▢ 1 ½ teaspoon* salt\n▢ 1 teaspoon ground pepper\n▢ ¼ - ½ teaspoon ancho chili powder**\n▢ ⅔ cup sour cream , (160g)\n▢ Shredded cheddar cheese, chives, and additional sour cream and bacon for topping , optional\nInstructions\nPlace bacon pieces in a large Dutch Oven or soup pot over medium heat and cook until bacon is crisp and browned.\nRemove bacon pieces and set aside, leaving the fat in the pot.\nAdd butter and chopped onion and cook over medium heat until onions are tender (3-5 minutes).\nAdd garlic and cook until fragrant (about 30 seconds).\nSprinkle the flour over the ingredients in the pot and stir until smooth (use whisk if needed).\nAdd diced potatoes to the pot along with chicken broth, milk, heavy cream, salt, pepper, and ancho chili powder. Stir well.\nBring to a boil and cook until potatoes are tender when pierced with a fork (about 10 minutes).\nReduce heat to simmer and remove approximately half*** of the soup to a blender (be careful, it will be hot!) and puree until smooth (half is about 5 cups of soup, but just eyeballing the amount will be fine. Alternatively you can use an immersion blender.).\nReturn the pureed soup to the pot and add sour cream and reserved bacon pieces, stir well.\nAllow soup to simmer for 15 minutes before serving.\nTop with additional sour cream, bacon, cheddar cheese, or chives. Enjoy!\nNotes\n*I recommend starting with a more reserved amount of salt and then adding more as needed, the amount of salt needed will vary depending on the type/brand of broth you use\n**If you haven't used ancho chili powder before, I recommend starting with 1/4 teaspoon and then taste-testing before increasing to 1/2 teaspoon if you like the taste.\n***If you want a completely creamy soup you can puree all of it, just puree in batches, about half of the soup at a time. I prefer my potato soup with actual chunks of potatoes and prefer to puree just half of it.\nNutrition\nServing: 1 serving | Calories: 521 kcal | Carbohydrates: 47 g | Protein: 12 g | Fat: 32 g | Saturated Fat: 17 g | Trans Fat: 1 g | Cholesterol: 87 mg | Sodium: 1326 mg | Potassium: 1176 mg | Fiber: 5 g | Sugar: 7 g | Vitamin A: 897 IU | Vitamin C: 50 mg | Calcium: 182 mg | Iron: 2 mg\nNutrition information is automatically calculated, so should only be used as an approximation.\nLike this? Leave a comment below!\nLove my recipes?\nAdd Sugar Spun Run to your Google Favorites to find more of my recipes when you search!\nAdd to favorites\nThe Cookbook is HERE!\nMy very first hardcover cookbook is now available! Order now to secure your copy!\nGet your copy!\nChicken Corn Chowder\nBroccoli Cheddar Soup\nSummer Corn Chowder\nCream of Crab Soup\n4.98 from 5236 votes ( 2,119 ratings without comment )\nLeave a comment Cancel reply\n7,927 Comments\nHow does this soup freeze? Can I make it now\nFor Christmas Eve and warm up that day?\nReply\nHi Brett! I don’t recommend freezing this soup as there is a possibility it could separate when frozen. 🙁\nReply\nYes, this was a perfect easy recipe for loaded potato soup for a cold night. Thank you so much!\nReply\nThis is hands down the best soup I’ve ever had! It’s a family favorite and I’ve made it so many times. It’s easy to make and has a lot of flavor.\nReply\nLove Love Love this soup recipe! I make it every Christmas Eve for the family. My husband is in love with it and looks forward to me making it. And this is a special year, because we are just newly married!\nI am needing to make double the batch this year for the family. My question is, do you suggest making two separate batches? Or should I double it all at once in the same stock pot? I don’t want to diminish the quality of the soup by kicking up the servings to 16. Your input is appreciated!\nReply\nThank you so much for trusting my recipes, Sam! As long as your pot is big enough to hold all of the soup you shouldn’t have any issues making a double batch. 🙂\nReply\nThanks Sam! For years, I check your recipe book, first, before going anywhere else. This page has been my tried and true. 🙂\nMade this over Thanksgiving weekend and it was a hit!\nMaking it again on this snowy night!\nReply\nInstead of the chili I added some Philly cheese and some smoked paprika. And instead of puréed potatoes I removed some the potatoes to a plate and lightly mashed them. It turned out yummy.\nReply\nSo so yummy! I subbed 1/2 tsp adobo seasoningfor the anchor chili since I can’t handle almost and hot spice. Gives it the perfect warmth in each bite!\nReply\nThe absolute Best loaded potato soup recipe to go by!! My whole family raves about it! Thank you for sharing 🤍\nReply",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://sugarspunrun.com/creamy-potato-soup-recipe/"
+}

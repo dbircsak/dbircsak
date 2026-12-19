@@ -1,0 +1,152 @@
+{
+  "recipe_id": "fe07633b0a63174b",
+  "source_url": "https://www.atablefullofjoy.com/orange-buttermilk-scones/",
+  "boards": [
+    "Desserts"
+  ],
+  "pins": [
+    {
+      "board": "Desserts",
+      "pin_url": "https://www.pinterest.com/pin/183169909837995199/",
+      "pin_title": "Orange Buttermilk Scones Recipe"
+    }
+  ],
+  "collected_at": "2026-12-19T05:56:12.203311+00:00",
+  "page_title": "Orange Buttermilk Scones Recipe • A Table Full Of Joymenu iconEmailFacebookInstagramPinterestTwitterYouTubesubscribesearch iconEmailFacebookInstagramPinterestTwitterYouTubeHTMLFont size",
+  "publisher": "A Table Full Of Joy",
+  "canonical_hint": "https://www.atablefullofjoy.com/orange-buttermilk-scones/",
+  "recipe_data": [
+    {
+      "name": "Orange Buttermilk Scones Recipe",
+      "description": "Orange Buttermilk Scones Recipe- easy to make and bursting with fresh orange flavor and delicious chocolate chips. These buttermilk scones are THE BEST hands down!",
+      "author": {
+        "@id": "https://www.atablefullofjoy.com/#/schema/person/df518add637b91f387431e0d712ec6a1"
+      },
+      "recipeIngredient": [
+        "3 cups flour",
+        "1/3 cup sugar (plus extra for sprinkling on top)",
+        "2 ½ tsp baking powder",
+        "½ tsp baking soda",
+        "½ tsp salt",
+        "¾ cup cold butter (cubed)",
+        "orange zest from one orange",
+        "1 cup buttermilk (plus more for brushing on top)",
+        "2 tsp orange extract",
+        "½ cup mini chocolate chips",
+        "1/2 cup powdered sugar",
+        "1 ½ tbs milk",
+        "1 tsp orange extract"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Preheat oven to 400˚F and line a baking sheet with parchment paper.",
+          "name": "Preheat",
+          "url": "https://www.atablefullofjoy.com/orange-buttermilk-scones/#wprm-recipe-3936-step-0-0"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Combine flour, sugar, baking powder, baking soda and salt in a medium sized bowl.",
+          "name": "Dry",
+          "url": "https://www.atablefullofjoy.com/orange-buttermilk-scones/#wprm-recipe-3936-step-0-1"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Cut in the butter by using a pastry cutter, a fork or your hands (the easiest and what I do!)  The flour mixture should look sandy once the butter is cut in. Then stir in the orange zest.",
+          "name": "Butter",
+          "url": "https://www.atablefullofjoy.com/orange-buttermilk-scones/#wprm-recipe-3936-step-0-2"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Mix in the buttermilk and orange extract until just combined- you don’t want to over mix the batter,",
+          "name": "Wet",
+          "url": "https://www.atablefullofjoy.com/orange-buttermilk-scones/#wprm-recipe-3936-step-0-3"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Add chocolate chips to dough and mix until evenly distributed.",
+          "name": "Chocolate",
+          "url": "https://www.atablefullofjoy.com/orange-buttermilk-scones/#wprm-recipe-3936-step-0-4"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Turn dough onto a lightly floured surface and roll out.  Separate the dough into three balls, flatten each ball until they are about 5 inches in diameter, then cut into four wedges.",
+          "name": "Cut",
+          "url": "https://www.atablefullofjoy.com/orange-buttermilk-scones/#wprm-recipe-3936-step-0-5"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Place scones on the lined baking sheet and brush each scone with buttermilk and sprinkle a little sugar on each one.",
+          "name": "Sugar",
+          "url": "https://www.atablefullofjoy.com/orange-buttermilk-scones/#wprm-recipe-3936-step-0-6"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Bake for 15-20 minutes, or until golden brown.&nbsp;",
+          "name": "Bake",
+          "url": "https://www.atablefullofjoy.com/orange-buttermilk-scones/#wprm-recipe-3936-step-0-7"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "While baking mix together the powdered sugar, milk, and orange extract to make the glaze. You can add more or less powdered sugar or milk to get the thickness you prefer.",
+          "name": "Glaze",
+          "url": "https://www.atablefullofjoy.com/orange-buttermilk-scones/#wprm-recipe-3936-step-0-8"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "When the scones are done baking, drizzle with the glaze and sprinkle with any extra orange zest.",
+          "name": "Drizzle",
+          "url": "https://www.atablefullofjoy.com/orange-buttermilk-scones/#wprm-recipe-3936-step-0-9"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Enjoy!",
+          "name": "Enjoy!",
+          "url": "https://www.atablefullofjoy.com/orange-buttermilk-scones/#wprm-recipe-3936-step-0-10"
+        }
+      ],
+      "prepTime": "PT10M",
+      "cookTime": "PT20M",
+      "totalTime": "PT30M",
+      "recipeYield": [
+        "12",
+        "12 scones"
+      ],
+      "recipeCategory": [
+        "Breakfast"
+      ],
+      "recipeCuisine": [
+        "American"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "calories": "308 kcal",
+        "carbohydrateContent": "41 g",
+        "proteinContent": "4 g",
+        "fatContent": "14 g",
+        "saturatedFatContent": "8 g",
+        "cholesterolContent": "34 mg",
+        "sodiumContent": "279 mg",
+        "fiberContent": "1 g",
+        "sugarContent": "16 g",
+        "servingSize": "1 serving"
+      },
+      "image": [
+        "https://www.atablefullofjoy.com/wp-content/uploads/2019/04/buttermilk-scones-recipe-featured.jpg",
+        "https://www.atablefullofjoy.com/wp-content/uploads/2019/04/buttermilk-scones-recipe-featured-500x500.jpg",
+        "https://www.atablefullofjoy.com/wp-content/uploads/2019/04/buttermilk-scones-recipe-featured-500x375.jpg",
+        "https://www.atablefullofjoy.com/wp-content/uploads/2019/04/buttermilk-scones-recipe-featured-480x270.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://www.atablefullofjoy.com/wp-content/uploads/2019/04/buttermilk-scones-recipe-featured.jpg",
+    "https://www.atablefullofjoy.com/wp-content/uploads/2019/04/buttermilk-scones-recipe-featured-500x500.jpg",
+    "https://www.atablefullofjoy.com/wp-content/uploads/2019/04/buttermilk-scones-recipe-featured-500x375.jpg",
+    "https://www.atablefullofjoy.com/wp-content/uploads/2019/04/buttermilk-scones-recipe-featured-480x270.jpg"
+  ],
+  "page_text": "Jump to Recipe\nOrange Buttermilk Scones Recipe - easy to make and bursting with fresh orange flavor and delicious chocolate chips. These buttermilk scones are THE BEST hands down!\nJump to:\nHow to make buttermilk scones?\nOrange Buttermilk Scones Recipe\nThese orange chocolate chip buttermilk scones are amazing! They are delicious and easy to make. Perfect for breakfast or anytime, really!\nFor more delicious recipes, check out:\nOrange Cranberry Muffins\nOven Baked Bacon\nEasy Sticky Buns\nHomemade Grapefruit Cupcakes\nI love the combo of orange and chocolate!\nOriginally, I was just going to come up with a basic buttermilk scone recipe, but then I got to thinking chocolate chips would be really good in these- especially those mini ones.\nThen I had a beautiful orange on hand and realized orange and chocolate are a delicious combo (just like my chocolate candied orange peels! ).\nThese orange scones are seriously so addictive.\nWhat ingredients do I use for buttermilk scones?\nAll Purpose Flour\nSugar\nBaking Powder\nBaking Soda\nSalt\nCold Butter\nButtermilk\nOrange Extract\nOrange zest\nMini Chocolate Chips\nThese scones only use a few ingredients!\nButtermilk Substitution - Simply add 1 tbs of lemon juice or vinegar to a cup of milk, let it curdle a bit, then use in place of buttermilk!\nIf using up store-bought buttermilk, read my article on how to tell if buttermilk is bad.\nHow to make buttermilk scones?\nCombine the dry ingredients in one bowl.\nCut in the butter so the dry ingredients become a sandy texture.\nAdd in your orange zest.\nStir in the buttermilk and orange extract.\nMix in the chocolate chips.\nRoll the dough out on a lightly floured surface.\nDivide into three balls, then flatten into 5-inch circles and cut into wedges.\nPlace on a parchment-lined baking sheet, brush with additional buttermilk, and sprinkle with sugar.\nBake until golden brown, drizzle with orange glaze, extra zest, and enjoy!\nMake sure to cut the butter in and keep it cold- helps with the perfect scone texture!\nCan you use orange juice instead of orange extract?\nYes, but you will want to add at least 2 tablespoon of juice and any extra zest that you can get from the orange. The extract is concentrated, and so you don't need much, but adding too much orange juice to substitute could end up making the batter too runny.\nHow to cut scones into wedges?\nDivide the dough into 3 balls\nFlatten each ball into circles with a 5-inch diameter and then cut in half, then cut in half again, but perpendicular to the first cut\nSave this for later!\nWe'll email this post to you, so you can come back to it later!\nDon't worry, I promise not to spam you!\nDo I have to cut the scones into wedges?\nNope. You can make these into any shape you want! Cut them into circles, rectangles, squares- anything.\nI like to make wedges with my dough- what about you?\nTips for making the best buttermilk scones:\nDon't over-mix the dough- once it is combined, it's ready- expect it to be a little lumpy!\nKeep the dough cold- you don't want the butter to melt before you bake them\nCan you use blueberries in this recipe?\nAbsolutely! The base buttermilk scone recipe (everything minus the chocolate chips, orange zest, and orange extract) is perfect for making any kind of scone that you want!\nStir in a cup of fresh blueberries, cranberries, or add some cinnamon! There are so many possibilities!\nCan you freeze scones?\nIf you want to make these ahead of time, I recommend freezing the dough after you cut it into the shape you want it. Freeze the wedges (or whatever shape) on a parchment-lined baking sheet, then transfer to a ziploc bag once frozen.\nWhen ready to bake, pop them in the freezer, but you will need to bake them a few minutes longer.\nHow to store scones?\nI've made these several times and had a few extras that I popped in the fridge and snacked on over the next few days.\nSome people say you have to make scones right before you eat them- but I love these fresh or a few days after baking! This is seriously an easy scone recipe!\nDon't miss these other tasty recipes:\nCinnamon Roll French Toast\nOrange Cupcakes\nOrange Smoothie\nMini Apple Crumb Cakes\nHomemade Brownies\nOrange Buttermilk Scones Recipe\nOrange Buttermilk Scones Recipe- easy to make and bursting with fresh orange flavor and delicious chocolate chips. These buttermilk scones are THE BEST hands down!\n4 from 15 votes\nPrint Pin\nAuthor: Lisa Killian\nPrep Time: 10 minutes minutes\nCook Time: 20 minutes minutes\nTotal Time: 30 minutes minutes\nCourse: Breakfast\nCuisine: American\nServings: 12 scones\nIngredients\nButtermilk Scones\n▢ 3 cups flour\n▢ ⅓ cup sugar plus extra for sprinkling on top\n▢ 2 ½ teaspoon baking powder\n▢ ½ teaspoon baking soda\n▢ ½ teaspoon salt\n▢ ¾ cup cold butter cubed\n▢ orange zest from one orange\n▢ 1 cup buttermilk plus more for brushing on top\n▢ 2 teaspoon orange extract\n▢ ½ cup mini chocolate chips\nEasy Glaze\n▢ ½ cup powdered sugar\n▢ 1 ½ tbs milk\n▢ 1 teaspoon orange extract\nInstructions\nPreheat oven to 400˚F and line a baking sheet with parchment paper.\nCombine flour, sugar, baking powder, baking soda and salt in a medium sized bowl.\nCut in the butter by using a pastry cutter, a fork or your hands (the easiest and what I do!) The flour mixture should look sandy once the butter is cut in. Then stir in the orange zest.\nMix in the buttermilk and orange extract until just combined- you don't want to over mix the batter,\nAdd chocolate chips to dough and mix until evenly distributed.\nTurn dough onto a lightly floured surface and roll out. Separate the dough into three balls, flatten each ball until they are about 5 inches in diameter, then cut into four wedges.\nPlace scones on the lined baking sheet and brush each scone with buttermilk and sprinkle a little sugar on each one.\nBake for 15-20 minutes, or until golden brown.\nWhile baking mix together the powdered sugar, milk, and orange extract to make the glaze. You can add more or less powdered sugar or milk to get the thickness you prefer.\nWhen the scones are done baking, drizzle with the glaze and sprinkle with any extra orange zest.\nEnjoy!\nNotes\nTips and Tricks:\nDon't over mix the dough- once it is combined it's read- expect it to be a little lumpy!\nKeep the dough cold- you don't want the butter to melt before you bake them\nNutrition\nCalories: 308 kcal | Carbohydrates: 41 g | Protein: 4 g | Fat: 14 g | Saturated Fat: 8 g | Cholesterol: 34 mg | Sodium: 279 mg | Potassium: 169 mg | Fiber: 1 g | Sugar: 16 g | Vitamin A: 405 IU | Calcium: 87 mg | Iron: 1.6 mg\nMore Delicious Breakfast Recipes\nBacon Roses\nMaple Bacon Breakfast Pie\nBacon Pancakes\nCinnamon Pull Apart Bread\nComments\n4 from 15 votes ( 12 ratings without comment )\nLeave a Reply Cancel reply\nThe best scones i’ve ever made! So soft even the next day, these have just the right amount of sweetness perfect to go with your cup of coffee in the morning.\nReply\nYay! So glad you liked them!\nReply\nThese scones are wonderful! I did tweak the recipe slightly— I grate the cold butter which eliminates the need to cut the butter into the flour. I also use orange juice instead of orange extract. Today was my third time making the scones and I used dried cranberries instead of chocolate chips— delicious! I love that these scones come out perfect every time.\nReply\nI love your changes! It sounds so delicious and I am so glad you enjoy this recipe!\nReply\nI absolutely love this recipe. My daughter and I have made these several times already and it’s a family favourite!! We used more orange zest and some of the juice of the orange for more flavour.\nThanks!!\nReply\nYay! I am so glad you love this recip! It's a favorite of mine too!\nReply\nLoved these! Orange/chocolate is one of my fave flavor combos. I subbed in extra zest for the extract, and used dried buttermilk instead of fresh. The texture was perfect—crisp tops and fluffy interiors!\nReply\nMade my day! So glad you enjoyed them!\nReply\nCan never go wrong with extra zest! So glad you enjoyed them!\nReply\nThese are so perfect. I've made them twice now, and we pulled some out of the freezer tonight and popped them in the oven for 6-7 minutes. I don't have orange extract, but the orange flavor from the zest is lovely!\nReply\nTHis makes me so happy! I am so glad you enjoy them!!\nReply",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://www.atablefullofjoy.com/orange-buttermilk-scones/"
+}

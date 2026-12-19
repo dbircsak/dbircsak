@@ -1,0 +1,97 @@
+{
+  "page_title": "Fettuccine Alfredo",
+  "publisher": "Food Network",
+  "canonical_hint": "https://www.foodnetwork.com/recipes/giada-de-laurentiis/fettuccine-alfredo-recipe-1942555",
+  "recipe_data": [
+    {
+      "name": "Fettuccine Alfredo",
+      "description": "This Fettuccine Alfredo recipe is easy to follow and packed with flavor. Perfect for any home cook. Get the full recipe now.",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "Giada De Laurentiis",
+          "url": "https://www.foodnetwork.com/profiles/talent/giada-de-laurentiis"
+        }
+      ],
+      "recipeIngredient": [
+        "18 ounces fresh fettuccine",
+        "2 1/2 cups heavy cream",
+        "1/2 cup fresh lemon juice",
+        "12 tablespoons unsalted butter",
+        "2 cups grated Parmesan",
+        "2 teaspoons grated lemon zest",
+        "Pinch freshly grated nutmeg",
+        "Salt and freshly ground white pepper"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Cook the pasta in a large pot of boiling salted water until tender but still firm to the bite, stirring occasionally, about 4 minutes. Drain. Stir 2 cups of the cream and the lemon juice in a heavy large skillet to blend. Add the butter and cook over medium heat just until the butter melts, stirring occasionally, about 3 minutes. Remove from the heat. Add the pasta and toss. Add the remaining 1/2 cup of cream, and Parmesan to the cream sauce in the skillet. Add the lemon zest, nutmeg, salt, and white pepper. Toss the pasta mixture over low heat until the sauce thickens slightly, about 1 minute."
+        }
+      ],
+      "cookTime": "P0Y0M0DT0H20M0.000S",
+      "totalTime": "P0Y0M0DT0H20M0.000S",
+      "recipeYield": "6 to 8 servings",
+      "recipeCategory": "main-dish",
+      "recipeCuisine": "italian",
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "servingSize": "1 of 8 servings",
+        "calories": "742",
+        "fatContent": "56g",
+        "saturatedFatContent": "34g",
+        "carbohydrateContent": "39g",
+        "fiberContent": "0g",
+        "sugarContent": "3g",
+        "proteinContent": "22g",
+        "cholesterolContent": "220mg",
+        "sodiumContent": "559mg"
+      },
+      "image": [
+        {
+          "@type": "ImageObject",
+          "url": "https://food.fnr.sndimg.com/content/dam/images/food/fullset/2004/5/10/0/ei1c11_fettuccine_alfredo1.jpg.rend.hgtvcom.1280.1280.suffix/1389392714662.webp",
+          "height": "1280",
+          "width": "1280"
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://food.fnr.sndimg.com/content/dam/images/food/fullset/2004/5/10/0/ei1c11_fettuccine_alfredo1.jpg.rend.hgtvcom.1280.960.suffix/1389392714662.webp",
+          "height": "960",
+          "width": "1280"
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://food.fnr.sndimg.com/content/dam/images/food/fullset/2004/5/10/0/ei1c11_fettuccine_alfredo1.jpg.rend.hgtvcom.1280.720.suffix/1389392714662.webp",
+          "height": "720",
+          "width": "1280"
+        }
+      ],
+      "url": "https://www.foodnetwork.com/recipes/giada-de-laurentiis/fettuccine-alfredo-recipe-1942555"
+    }
+  ],
+  "photo_urls": [
+    "https://food.fnr.sndimg.com/content/dam/images/food/fullset/2004/5/10/0/ei1c11_fettuccine_alfredo1.jpg.rend.hgtvcom.1280.1280.suffix/1389392714662.webp",
+    "https://food.fnr.sndimg.com/content/dam/images/food/fullset/2004/5/10/0/ei1c11_fettuccine_alfredo1.jpg.rend.hgtvcom.1280.960.suffix/1389392714662.webp",
+    "https://food.fnr.sndimg.com/content/dam/images/food/fullset/2004/5/10/0/ei1c11_fettuccine_alfredo1.jpg.rend.hgtvcom.1280.720.suffix/1389392714662.webp",
+    "https://food.fnr.sndimg.com/content/dam/images/food/fullset/2004/5/10/0/ei1c11_fettuccine_alfredo1.jpg.rend.hgtvcom.616.462.suffix/1389392714662.webp"
+  ],
+  "page_text": "",
+  "text_truncated": false,
+  "recipe_id": "0b63fbc73ae8dfa5",
+  "source_url": "http://www.foodnetwork.com/recipes/giada-de-laurentiis/fettuccine-alfredo-recipe.html?soc=sharingpinterest",
+  "boards": [
+    "Food"
+  ],
+  "pins": [
+    {
+      "board": "Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909834544753/",
+      "pin_title": "This may contain: a bowl of noodles and two plates of food on a white tablecloth with napkins"
+    }
+  ],
+  "final_url": "https://www.foodnetwork.com/recipes/giada-de-laurentiis/fettuccine-alfredo-recipe-1942555",
+  "status": "collected",
+  "manual_import": true,
+  "collected_at": "2026-12-19T06:39:18.258402+00:00"
+}

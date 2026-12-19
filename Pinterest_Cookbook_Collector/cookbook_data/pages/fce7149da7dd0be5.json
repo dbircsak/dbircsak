@@ -1,0 +1,119 @@
+{
+  "page_title": "Breakfast Cookies",
+  "publisher": "Food Network",
+  "canonical_hint": "https://www.foodnetwork.com/recipes/ree-drummond/breakfast-cookies-3864548",
+  "recipe_data": [
+    {
+      "name": "Breakfast Cookies",
+      "description": "This Breakfast Cookies recipe is a sweet, indulgent treat worth baking from scratch. Easy steps and incredible flavor. Get the full recipe today.",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "Ree Drummond",
+          "url": "https://www.foodnetwork.com/profiles/talent/ree-drummond"
+        }
+      ],
+      "recipeIngredient": [
+        "1 1/2 sticks unsalted butter",
+        "1 cup brown sugar",
+        "3/4 cup granulated sugar",
+        "1 teaspoon vanilla extract",
+        "2 eggs",
+        "2 heaping cups all-purpose flour",
+        "2 teaspoons baking soda",
+        "1/2 teaspoon salt",
+        "1 heaping cup quick oats",
+        "1/2 cup shredded coconut",
+        "1/4 cup flax seeds",
+        "1/4 cup sunflower seeds",
+        "3/4 cup dried apricots, chopped",
+        "1/2 cup dried cherries",
+        "1/2 cup chopped pecans",
+        "1/4 cup golden raisins"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Preheat the oven to 375 degrees F."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "In the bowl of an electric mixer, cream the butter together with the brown sugar and granulated sugar. Add the vanilla and eggs. Next, add the flour, baking soda and salt. Add the oats, coconut, flax seeds and sunflower seeds. Fold in the apricots, cherries, pecans and raisins."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Drop the batter onto cookie sheets with a cookie scoop or two spoons. Bake for 12 minutes, then cool on a rack."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Eat and feel guiltless, because there's no chocolate in this cookie!"
+        }
+      ],
+      "cookTime": "P0Y0M0DT0H20M0.000S",
+      "totalTime": "P0Y0M0DT0H35M0.000S",
+      "recipeYield": "18 servings",
+      "recipeCategory": "main-dish",
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "servingSize": "1 of 18 servings",
+        "calories": "299",
+        "fatContent": "14g",
+        "saturatedFatContent": "7g",
+        "carbohydrateContent": "41g",
+        "fiberContent": "3g",
+        "sugarContent": "24g",
+        "proteinContent": "4g",
+        "cholesterolContent": "38mg",
+        "sodiumContent": "166mg"
+      },
+      "image": [
+        {
+          "@type": "ImageObject",
+          "url": "https://food.fnr.sndimg.com/content/dam/images/food/fullset/2017/8/17/0/WU1611H_Breakfast-Cookies_s4x3.jpg.rend.hgtvcom.1280.1280.suffix/1540410024410.webp",
+          "height": "1280",
+          "width": "1280",
+          "description": "Ree Drummond’s Breakfast Cookies."
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://food.fnr.sndimg.com/content/dam/images/food/fullset/2017/8/17/0/WU1611H_Breakfast-Cookies_s4x3.jpg.rend.hgtvcom.1280.960.suffix/1540410024410.webp",
+          "height": "960",
+          "width": "1280",
+          "description": "Ree Drummond’s Breakfast Cookies."
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://food.fnr.sndimg.com/content/dam/images/food/fullset/2017/8/17/0/WU1611H_Breakfast-Cookies_s4x3.jpg.rend.hgtvcom.1280.720.suffix/1540410024410.webp",
+          "height": "720",
+          "width": "1280",
+          "description": "Ree Drummond’s Breakfast Cookies."
+        }
+      ],
+      "url": "https://www.foodnetwork.com/recipes/ree-drummond/breakfast-cookies-3864548"
+    }
+  ],
+  "photo_urls": [
+    "https://food.fnr.sndimg.com/content/dam/images/food/fullset/2017/8/17/0/WU1611H_Breakfast-Cookies_s4x3.jpg.rend.hgtvcom.1280.1280.suffix/1540410024410.webp",
+    "https://food.fnr.sndimg.com/content/dam/images/food/fullset/2017/8/17/0/WU1611H_Breakfast-Cookies_s4x3.jpg.rend.hgtvcom.1280.960.suffix/1540410024410.webp",
+    "https://food.fnr.sndimg.com/content/dam/images/food/fullset/2017/8/17/0/WU1611H_Breakfast-Cookies_s4x3.jpg.rend.hgtvcom.1280.720.suffix/1540410024410.webp",
+    "https://food.fnr.sndimg.com/content/dam/images/food/fullset/2017/8/17/0/WU1611H_Breakfast-Cookies_s4x3.jpg.rend.hgtvcom.616.462.suffix/1540410024410.webp"
+  ],
+  "page_text": "",
+  "text_truncated": false,
+  "recipe_id": "fce7149da7dd0be5",
+  "source_url": "https://www.foodnetwork.com/recipes/ree-drummond/breakfast-cookies-3864548",
+  "boards": [
+    "Desserts"
+  ],
+  "pins": [
+    {
+      "board": "Desserts",
+      "pin_url": "https://www.pinterest.com/pin/183169909833236510/",
+      "pin_title": "This may contain: several cookies in a glass jar stacked on top of each other"
+    }
+  ],
+  "final_url": "https://www.foodnetwork.com/recipes/ree-drummond/breakfast-cookies-3864548",
+  "status": "collected",
+  "manual_import": true,
+  "collected_at": "2026-12-19T06:39:18.334561+00:00"
+}

@@ -1,0 +1,130 @@
+{
+  "recipe_id": "54592a0a9601edaf",
+  "source_url": "http://www.passionforsavings.com/creamy-spinach-roll-ups-recipe/",
+  "boards": [
+    "Food"
+  ],
+  "pins": [
+    {
+      "board": "Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909830940450/",
+      "pin_title": "This may contain: spinach and cheese bites on a plate with text overlay that reads, creamy spinach bites"
+    }
+  ],
+  "page_title": "Creamy Spinach Roll Ups Recipe!",
+  "publisher": "Passion For Savings",
+  "canonical_hint": "https://www.passionforsavings.com/creamy-spinach-roll-ups-recipe/",
+  "recipe_data": [
+    {
+      "name": "Creamy Spinach Roll Ups Recipe!",
+      "description": "Bite-sized appetizers are perfect for Super Bowl Parties! This Creamy Spinach Roll-Ups Recipe is a great one to try this year!",
+      "author": {
+        "@type": "Person",
+        "name": "Heather Schisler"
+      },
+      "recipeIngredient": [
+        "8 Oz. Cream Cheese",
+        "8 oz. Monterey Jack Cheese Shredded",
+        "1/4 tsp. Garlic Powder",
+        "1/4 Yellow Onion Diced Small",
+        "1 - 10 oz. Package of Frozen Spinach, Thawed and Drained Really Well",
+        "1 Box of Puff Pastry Sheets (2 Sheets)",
+        "1 Egg",
+        "1 Tbsp. Water"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Combine the Egg and Water and Beat until well mixed.",
+          "position": 1,
+          "name": "Combine the Egg and Water and Beat until...",
+          "url": "https://www.passionforsavings.com/creamy-spinach-roll-ups-recipe/#mv_create_507_1"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Combine Softened Cream Cheese, Monterey Jack Cheese, Garlic Powder and Onion in a bowl and mix well.",
+          "position": 2,
+          "name": "Combine Softened Cream Cheese, Monterey Jack Cheese, Garlic...",
+          "url": "https://www.passionforsavings.com/creamy-spinach-roll-ups-recipe/#mv_create_507_2"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Add Spinach into the Cream Cheese Mixture and stir.",
+          "position": 3,
+          "name": "Add Spinach into the Cream Cheese Mixture and...",
+          "url": "https://www.passionforsavings.com/creamy-spinach-roll-ups-recipe/#mv_create_507_3"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Unroll Puff Pastry Sheets and Brush both sides with Egg and Water Mixture.",
+          "position": 4,
+          "name": "Unroll Puff Pastry Sheets and Brush both sides...",
+          "url": "https://www.passionforsavings.com/creamy-spinach-roll-ups-recipe/#mv_create_507_4"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Spread Cream Cheese and Spinach Mixture over one side of the Puff Pastry.",
+          "position": 5,
+          "name": "Spread Cream Cheese and Spinach Mixture over one...",
+          "url": "https://www.passionforsavings.com/creamy-spinach-roll-ups-recipe/#mv_create_507_5"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Roll Up the Puff Pastry and Slice.",
+          "position": 6,
+          "name": "Roll Up the Puff Pastry and Slice.",
+          "url": "https://www.passionforsavings.com/creamy-spinach-roll-ups-recipe/#mv_create_507_6"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Place rolls on a Baking Sheet and bake at 400 Degrees for 20 minutes or until the Puff Pastry turns a golden color.",
+          "position": 7,
+          "name": "Place rolls on a Baking Sheet and bake...",
+          "url": "https://www.passionforsavings.com/creamy-spinach-roll-ups-recipe/#mv_create_507_7"
+        }
+      ],
+      "prepTime": "PT10M",
+      "cookTime": "PT20M",
+      "totalTime": "PT30M",
+      "recipeYield": 24,
+      "recipeCategory": "Appetizer",
+      "recipeCuisine": "American",
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "calories": "82 calories",
+        "carbohydrateContent": "2 grams carbohydrates",
+        "cholesterolContent": "26 milligrams cholesterol",
+        "fatContent": "7 grams fat",
+        "fiberContent": "0 grams fiber",
+        "proteinContent": "4 grams protein",
+        "saturatedFatContent": "4 grams saturated fat",
+        "servingSize": "1",
+        "sodiumContent": "104 milligrams sodium",
+        "sugarContent": "1 grams sugar",
+        "transFatContent": "0 grams trans fat",
+        "unsaturatedFatContent": "2 grams unsaturated fat"
+      },
+      "image": [
+        "https://www.passionforsavings.com/content/uploads/2016/01/spinach-pinwheel-feature-image-480x480.png",
+        "https://www.passionforsavings.com/content/uploads/2016/01/spinach-pinwheel-feature-image-720x540.png",
+        "https://www.passionforsavings.com/content/uploads/2016/01/spinach-pinwheel-feature-image-360x480.png",
+        "https://www.passionforsavings.com/content/uploads/2016/01/spinach-pinwheel-feature-image-720x405.png",
+        "https://www.passionforsavings.com/content/uploads/2016/01/spinach-pinwheel-feature-image.png"
+      ],
+      "url": "https://www.passionforsavings.com/creamy-spinach-roll-ups-recipe/"
+    }
+  ],
+  "photo_urls": [
+    "https://www.passionforsavings.com/content/uploads/2016/01/spinach-pinwheel-feature-image-480x480.png",
+    "https://www.passionforsavings.com/content/uploads/2016/01/spinach-pinwheel-feature-image-720x540.png",
+    "https://www.passionforsavings.com/content/uploads/2016/01/spinach-pinwheel-feature-image-360x480.png",
+    "https://www.passionforsavings.com/content/uploads/2016/01/spinach-pinwheel-feature-image-720x405.png",
+    "https://www.passionforsavings.com/content/uploads/2016/01/spinach-pinwheel-feature-image.png"
+  ],
+  "page_text": "",
+  "text_truncated": false,
+  "final_url": "https://www.passionforsavings.com/creamy-spinach-roll-ups-recipe/",
+  "collected_at": "2026-12-19T06:35:13.189252+00:00",
+  "status": "collected",
+  "manual_import": true
+}

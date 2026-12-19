@@ -1,0 +1,115 @@
+{
+  "recipe_id": "e3c3a959ffd56df4",
+  "source_url": "https://recipesworthrepeating.com/basil-strawberry-and-cream-cheese-appetizer/",
+  "boards": [
+    "Food"
+  ],
+  "pins": [
+    {
+      "board": "Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909838959681/",
+      "pin_title": "Strawberry Cream Cheese Dip"
+    }
+  ],
+  "collected_at": "2026-12-19T05:54:43.478027+00:00",
+  "page_title": "Strawberry Cream Cheese Dip - Recipes Worth RepeatingFacebookInstagramPinterestTwittermenu iconEmailFacebookInstagramPinterestTwitterYouTubesearch iconEmailFacebookInstagramPinterestTwitterYouTube",
+  "publisher": "Recipes Worth Repeating",
+  "canonical_hint": "https://recipesworthrepeating.com/basil-strawberry-and-cream-cheese-appetizer/",
+  "recipe_data": [
+    {
+      "name": "Strawberry Cream Cheese Dip",
+      "description": "This is the easiest and most flavorful cream cheese dip ever! It&#39;s perfect for any get together and is always gone by the end of the event. The combined flavors of fresh basil, balsamic vinegar, and strawberry sauce over cream cheese is simply divine!",
+      "author": {
+        "@id": "https://recipesworthrepeating.com/#/schema/person/f7f2e969c1c8ffb29c81c58fb4df1dff"
+      },
+      "recipeIngredient": [
+        "1 ½ cups frozen whole strawberries",
+        "2 Tablespoons granulated sugar",
+        "1 Tablespoon balsamic vinegar",
+        "1 8 ounce package cream cheese",
+        "¼ cup fresh basil, (thinly sliced)"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Put the frozen strawberries, sugar, and balsamic vinegar in a medium bowl.",
+          "name": "Put",
+          "url": "https://recipesworthrepeating.com/basil-strawberry-and-cream-cheese-appetizer/#wprm-recipe-2756-step-0-0"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Allow the strawberries to thaw, about 45 minutes, and then mash the ingredients together using a hand held masher or a large fork. Expert Tip: You want the sauce to be a little bit chunky so don&#39;t completely mash all the strawberries.",
+          "name": "Thaw",
+          "url": "https://recipesworthrepeating.com/basil-strawberry-and-cream-cheese-appetizer/#wprm-recipe-2756-step-0-1"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Remove the cream cheese from the package and place on a serving plate.",
+          "name": "Place",
+          "url": "https://recipesworthrepeating.com/basil-strawberry-and-cream-cheese-appetizer/#wprm-recipe-2756-step-0-2"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Slowly spoon the strawberry sauce over the the block of cheese.",
+          "name": "Drizzle",
+          "url": "https://recipesworthrepeating.com/basil-strawberry-and-cream-cheese-appetizer/#wprm-recipe-2756-step-0-3"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Top with thinly sliced basil.",
+          "name": "Top",
+          "url": "https://recipesworthrepeating.com/basil-strawberry-and-cream-cheese-appetizer/#wprm-recipe-2756-step-0-4"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Serve with your favorite crackers or pita chips. Store any leftovers in the refrigerator.",
+          "name": "Serve",
+          "url": "https://recipesworthrepeating.com/basil-strawberry-and-cream-cheese-appetizer/#wprm-recipe-2756-step-0-5"
+        }
+      ],
+      "prepTime": "PT35M",
+      "totalTime": "PT35M",
+      "recipeYield": [
+        "8",
+        "8 people"
+      ],
+      "recipeCategory": [
+        "Appetizer"
+      ],
+      "recipeCuisine": [
+        "Appetizer"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "calories": "106 kcal",
+        "carbohydrateContent": "7 g",
+        "proteinContent": "2 g",
+        "fatContent": "8 g",
+        "saturatedFatContent": "1 g",
+        "cholesterolContent": "1 mg",
+        "sodiumContent": "1 mg",
+        "fiberContent": "1 g",
+        "sugarContent": "5 g",
+        "unsaturatedFatContent": "2 g",
+        "servingSize": "1 serving"
+      },
+      "image": [
+        "https://recipesworthrepeating.com/wp-content/uploads/2021/06/1-Strawberry-Cream-Cheese-Appetizer-Chip-533x800-2.jpg",
+        "https://recipesworthrepeating.com/wp-content/uploads/2021/06/1-Strawberry-Cream-Cheese-Appetizer-Chip-533x800-2-500x500.jpg",
+        "https://recipesworthrepeating.com/wp-content/uploads/2021/06/1-Strawberry-Cream-Cheese-Appetizer-Chip-533x800-2-500x375.jpg",
+        "https://recipesworthrepeating.com/wp-content/uploads/2021/06/1-Strawberry-Cream-Cheese-Appetizer-Chip-533x800-2-480x270.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://recipesworthrepeating.com/wp-content/uploads/2021/06/1-Strawberry-Cream-Cheese-Appetizer-Chip-533x800-2.jpg",
+    "https://recipesworthrepeating.com/wp-content/uploads/2021/06/1-Strawberry-Cream-Cheese-Appetizer-Chip-533x800-2-500x500.jpg",
+    "https://recipesworthrepeating.com/wp-content/uploads/2021/06/1-Strawberry-Cream-Cheese-Appetizer-Chip-533x800-2-500x375.jpg",
+    "https://recipesworthrepeating.com/wp-content/uploads/2021/06/1-Strawberry-Cream-Cheese-Appetizer-Chip-533x800-2-480x270.jpg",
+    "https://recipesworthrepeating.com/wp-content/uploads/2021/06/1-Strawberry-Cream-Cheese-Basil-App-533x800-1.jpg"
+  ],
+  "page_text": "Yield 8 people\nPrep 35 minutes minutes\nJump to Recipe Jump to Video\nStart Cooking\nThis is the easiest and most flavorful cream cheese dip ever! It's perfect for any get together and is always gone by the end of the event. The combined flavors of fresh basil, balsamic vinegar, and strawberry sauce over cream cheese is simply divine !\nJump to:\n✔️ Quick Recipe Overview\nℹ️ Why This Recipe Works\n🛒 Ingredients You'll Need\n📋 Step-by-Step Recipe Instructions\n🙋 Frequently Asked Questions\n💭 Expert Tips\n🍽️ More Cream Cheese Appetizer Recipes\nStrawberry Cream Cheese Dip\n✔️ Quick Recipe Overview\nWhy This Is The Best Cream Cheese Dip: Topped with strawberry sauce, this appetizer dip is loaded with flavor and will quickly become your new go-to recipe!\nHow Long It Takes: 45 minutes\nEquipment You'll Need: medium bowl, sharp knife, cutting board, serving dish\nIf you're looking for a new appetizer dip, this one needs to be added to your collection. This cream cheese dip is topped with a sweet and savory strawberry sauce that's smooth and creamy. And it pairs amazingly well with any type of cracker. Deliciously light and refreshingly cool, this appetizer recipe is a huge crowd pleaser.\nTypically I serve this easy to make marinated cheese recipe or these grab-and-go chicken mayo baguettes and they are always a crowd favorite. But when I started serving this cream cheese dip topped with strawberry sauce, it quickly became the star of the show.\nℹ️ Why This Recipe Works\n1. Both cool and refreshing, it's perfect to serve during the summer months and can be enjoyed as a snack or as an appetizer!\n2. This easy strawberry appetizer comes together really quickly. After you marinate the strawberries in balsamic vinegar and sugar, you'll drizzle it on the block of cheese and then serve.\n3. If you're looking for Christmas appetizers, this one should be on your menu! The colors are vibrant and perfect for the holiday season. It's also great for Memorial Day, July 4th, and Labor Day.\n4. You can also use the leftover strawberry sauce in a bowl of oatmeal, over a scoop of ice cream, spread over a bagel, or mixed in with yogurt and granola!\nThis dip is amazingly delicious and when it's top with thinly sliced fresh basil, the party gets started! I've served this appetizer dip at least a dozen times and I've not met one person who hasn't loved it. It's just that good!\n🛒 Ingredients You'll Need\nOnly 5 simple ingredients are needed to make savory strawberry appetizer. The key is to use frozen strawberries when making the strawberry sauce. When they defrost, the moisture melds exceptionally well with the balsamic vinegar and sugar. You can use fresh strawberries if that is all you have on hand, but you won't get the same consistency and delicious results.\n📋 Step-by-Step Recipe Instructions\nStart by letting the bag of frozen strawberries thaw at room temperature. Place them in a medium-size bowl and then add the balsamic vinegar and white granulated sugar.\nLet these ingredient sit in the bowl for about 45 minutes so the strawberries can slowly thaw. The goal is to let the strawberries, balsamic vinegar, and sugar meld together and marinate. It should take about 45 minutes for the strawberries to thaw and the strawberry glaze to finish marinating.\nOnce the strawberries are thawed enough to mash, use a fork or a hand held masher and gently press down on the strawberries, balsamic vinegar, and sugar.\nExpert Tip: The strawberry sauce should be a little bit chunky so don't completely smash all the strawberries.\nWANT TO SAVE THIS RECIPE?\nEnter your email to receive this recipe, along with weekly food inspiration!\nPlace the block of cream cheese on a serving plate. If you are entertaining, this slate plate is perfect and absolutely gorgeous to serve from. Then, take a spoonful of the strawberry sauce and spoon it onto the block of cheese.\nNext, slice the fresh basil into slivers and sprinkle it on top of the cream cheese dip.\nExpert Tip: I always add extra fresh basil to this spread. But when I can get my hands on fresh Thai basil, I use it for this recipe. Thai Basil is a sweet basil and has a tiny little bit of a \"spice\" to it. It pairs extremely well with the strawberry sauce.\nUsing a cheese spreader knife, slice into it, and enjoy!\nSpread this onto your favorite cracker or onto a pita chip. Or, take your cracker and enjoy this as a dip!\nNo matter how you eat it, it has so much flavor and is a must have for parties or gatherings!\n🙋 Frequently Asked Questions\nCan I freeze cream cheese?\nIt can be frozen in its original container, yes. But once you make this recipe, it can't be frozen to enjoy at a later time. The strawberry sauce is best fresh.\nCan I make the strawberry sauce ahead of time?\nYes! Simply put the frozen strawberries, sugar, and balsamic vinegar in a container with a lid. Place the container in the refrigerator and use with 24 hours. Right before you're ready to serve, drizzle on the strawberry sauce.\nWhat can I use this cream cheese dip for?\nNot only does it pair exceptionally well with any type of cracker, it's also great with pita chips. I've also used this as a spread on top of a freshly toasted bagel for a quick breakfast. It's also really good served with fresh strawberries!\n💭 Expert Tips\nThe best way to soften cream cheese is to let it sit out at room temperature. When making this, I like to soften it at the same time the whole strawberries are thawing. Remove the block of cheese from the wrapping and set it on a plate. After about 30 minutes at room temperature, it will become soft and easy to slice into, as well as spread.\nRegular balsamic vinegar works well with this recipe but if you have a flavored balsamic vinegar, use it. I've used a cherry almond and a raspberry balsamic vinegar and the flavor popped even more. Balsamic reduction also works extremely well is this recipe. This will produce a thicker strawberry sauce.\nSome people refer to this as a spread and some call it a dip. I don't think it matters what you call it...it's a versatile recipe. It's great when it is spread on top of bagels or crackers. It can also be stirred together and used as a dip for crackers and pita chips. Eat it however you want!\nI do not recommend freezing this recipe. When you freeze cream cheese and then let it thaw, the texture is not as creamy and it does not spread well.\nBoth pita chips and crackers work well with this recipe. The crunch and granularity of the cracker really helps bring all the flavors and textures together.\nThis dip should only sit out for a maximum of 2 hours at room temperature. From there, cover it with plastic wrap and place it in the refrigerator for at least 30 minutes before serving again.\nThis one is best to enjoy when fresh.\n🍽️ More Cream Cheese Appetizer Recipes\nThis cream cheese walnut spread is another easy appetizer recipe everyone will love! The finely chopped walnuts leave a nutty taste with a smooth texture that is perfectly paired with your favorite cracker, fresh vegetables, olives, or even dried fruit! And these shrimp stuffed mushrooms are loaded with so much flavor and are super easy to make. Hearty and filling, these are filled with shrimp, spinach, cream cheese, and seasoned crouton. You can make them ahead of time and then just pop them in the oven when your ready to eat!\nMake sure to check out my entire collection of appetizer recipes ! Search through a large selection of appetizers that are perfect for family gatherings, social events, or just an evening hanging out with friends!\nStrawberry Cream Cheese Dip\nThis is the easiest and most flavorful cream cheese dip ever! It's perfect for any get together and is always gone by the end of the event. The combined flavors of fresh basil, balsamic vinegar, and strawberry sauce over cream cheese is simply divine !\n4.97 from 64 votes\nPrint Pin Rate\nCourse: Appetizer\nCuisine: Appetizer\nPrep Time: 35 minutes minutes\nTotal Time: 35 minutes minutes\nServings: 8 people\nCalories: 106 kcal\nAuthor: Amanda Mason\nIngredients\n▢ 1 ½ cups frozen whole strawberries\n▢ 2 Tablespoons granulated sugar\n▢ 1 Tablespoon balsamic vinegar\n▢ 1 8 ounce package cream cheese\n▢ ¼ cup fresh basil, thinly sliced\nCook Mode Prevent your screen from going dark\nInstructions\nPut the frozen strawberries, sugar, and balsamic vinegar in a medium bowl.\nAllow the strawberries to thaw, about 45 minutes, and then mash the ingredients together using a hand held masher or a large fork.\nExpert Tip: You want the sauce to be a little bit chunky so don't completely mash all the strawberries.\nRemove the cream cheese from the package and place on a serving plate.\nSlowly spoon the strawberry sauce over the the block of cheese.\nTop with thinly sliced basil.\nServe with your favorite crackers or pita chips. Store any leftovers in the refrigerator.\nVideo\nNotes\nThe best way to soften cream cheese is to let it sit out at room temperature. When making this, I like to soften it at the same time the whole strawberries are thawing. Remove the cheese from the wrapping and set it on a plate. After about 30 minutes at room temperature, it will become soft and easy to slice into, as well as spread.\nRegular balsamic vinegar works well, but if you have a flavored balsamic vinegar, use it. I've used a cherry almond and a raspberry balsamic vinegar and the flavor was amazing. Balsamic reduction also works extremely well is this recipe. A reduction produces a thicker strawberry sauce.\nSome people refer to this as a spread and some call it a dip. Regardless, it's great when spread on top of bagels or crackers. It can also be stirred together and used as a dip for pita chips.\nI don't recommend freezing. When you freeze it and then let it thaw, the texture is not as creamy and it does not spread well.\nBoth pita chips and crackers work well with this recipe. The crunch and granularity of the cracker really helps bring all the flavors and textures together.\nThis dip should only sit out for 2 hours at room temperature. From there, cover it with plastic wrap and place it in the refrigerator for at least 30 minutes before serving again.\nThis one is best to enjoy when fresh.\nWANT TO SAVE THIS RECIPE?\nEnter your email to receive this recipe, along with weekly food inspiration!\nNutrition\nCalories: 106 kcal | Carbohydrates: 7 g | Protein: 2 g | Fat: 8 g | Saturated Fat: 1 g | Polyunsaturated Fat: 1 g | Monounsaturated Fat: 1 g | Cholesterol: 1 mg | Sodium: 1 mg | Potassium: 46 mg | Fiber: 1 g | Sugar: 5 g | Vitamin A: 44 IU | Vitamin C: 16 mg | Calcium: 6 mg | Iron: 1 mg\nAdd as a Google Trusted Source\nTried this Recipe? Pin it for Later! Mention @RecipesWorthRep or tag #RecipesWorthRepeating !\nUpdate Notes: This post was originally published in May 2016, but was re-published with updated step-by-step instructions, pictures, and tips in July 2022.\n« Summer Corn Salad with Champagne Vinaigrette Dressing\nBalsamic Glazed Peach Chicken »\n112.4K shares\nAbout Amanda Mason\nHi! I'm Amanda, the founder and creator behind Recipes Worth Repeating! Simply put, I focus on creating delicious recipes for everyone. I offer variety. I offer convenience. I offer yumminess! And that's why people keep coming back. The recipes I create are absolutely worth repeating.\nFounded in 2012, Recipes Worth Repeating grew from people routinely asking me to email them the recipe for my latest dish. Recipe development comes naturally to me and I find cooking relaxing. Originally from Nashville, Tennessee, I developed a passion for cooking at an early age and I love to showcase a variety of recipes on my blog.Creating delicious new recipes, still photography, and video for Recipes Worth Repeating is the driving force behind what engages my readers to keep coming back for more recipes they will love.\nReader Interactions\nComments\n4.97 from 64 votes ( 41 ratings without comment )\nLeave a Reply Cancel reply\nThis is delicious! My family favorite now.\nReply\nI'm so glad you loved it!! It's definitely a fan favorite too!\nReply\nI add chopped fresh jalapeño peppers on top. It takes it up level. I do usually seed them so they aren't too hot, just right.\nReply\nI love the spicy addition, too!\nReply\nWhy do you make so much strawberry mixture and only use a few tablespoons of it? Thanks!\nReply\nI use way more than a few Tablespoons of the strawberry sauce...way more. The recipe calls for a lot because people have different preferences with how much they use. And, you can store any leftovers and use it on pancakes, French Toast, cheesecake, etc.\nReply\nHi Amanda, thanks so much for responding, a real rarity these days with cooks and chefs! I just watched your video again. I counted, three spoonfuls went onto the cream cheese block and a few on the slate. I wasn't trying to be difficult or sound like a \"PITA\", I do look forward to making this, I just thought I was missing something. : )\nNo worries, Ally! Yeah - for video purposes and making it super pretty, I kept it minimal. BUT - it's always better to have more in case you want more and it's great to keep in the fridge to use on other things! Let me know how it turns out! It's one of my favorite recipes!!\nI am so happy that I found this recipe! I had to pull a last-minute out of the hat kind of recipe, and this worked perfectly! Uberly delicious and easy. Txs!\nReply\nYeah!! I'm so so so glad you liked it and that it was so easy for you to make!!\nReply\nI love this dip! It tastes rich and creamy, with a hint of basil and strawberry. It's perfect for dipping my crackers. Thank you for sharing!\nReply\nSo glad you enjoyed and yes, you nailed the flavors!!!\nReply\nSO good! Made this for a happy hour and it was a big hit. Making it again today to enjoy as part of a picnic in the park.\nReply\nSo glad you loved it and it turned out so great!!! And what a GREAT Addition to a picnic!!!\nReply\n« Older Comments",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://recipesworthrepeating.com/basil-strawberry-and-cream-cheese-appetizer/"
+}

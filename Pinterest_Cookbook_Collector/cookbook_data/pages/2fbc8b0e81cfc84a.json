@@ -1,0 +1,91 @@
+{
+  "recipe_id": "2fbc8b0e81cfc84a",
+  "source_url": "http://www.gimmesomeoven.com/bbq-chicken-quinoa-casserole-recipe/",
+  "boards": [
+    "Food"
+  ],
+  "pins": [
+    {
+      "board": "Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909830712566/",
+      "pin_title": "BBQ Chicken Quinoa Casserole"
+    }
+  ],
+  "collected_at": "2026-12-19T06:01:49.616968+00:00",
+  "page_title": "BBQ Chicken Quinoa Casserole | Gimme Some Oven",
+  "publisher": "Gimme Some Oven",
+  "canonical_hint": "https://www.gimmesomeoven.com/bbq-chicken-quinoa-casserole-recipe/",
+  "recipe_data": [
+    {
+      "name": "BBQ Chicken Quinoa Casserole",
+      "description": "This BBQ Chicken Quinoa Casserole only calls for 6 main ingredients, it’s quick and easy to make, and it is so hearty and delicious!",
+      "author": {
+        "@id": "https://www.gimmesomeoven.com/#/schema/person/f2ec3b8956be0c3431af79ad7e71d6b5"
+      },
+      "recipeIngredient": [
+        "3 cups cooked quinoa* (see tutorial for how to cook quinoa)",
+        "2 cups (8 ounces) shredded Colby Jack cheese** (divided)",
+        "2 cups shredded cooked chicken",
+        "1 (15-ounce) can black beans (rinsed and drained)",
+        "1 cup whole-kernel corn (canned or frozen (then thawed))",
+        "1 1/4 cups KC Masterpiece Kansas City Classic BBQ Sauce (plus extra for drizzling on top)",
+        "optional garnishes: chopped fresh cilantro (finely-chopped red or green onions, diced avocado, sour cream, etc.)"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Preheat oven to 375°F.",
+          "name": "Preheat oven to 375°F.",
+          "url": "https://www.gimmesomeoven.com/bbq-chicken-quinoa-casserole-recipe/#wprm-recipe-63872-step-0-0"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "In a large bowl or baking dish, stir together quinoa, 1 1/2 cups cheese, chicken, black beans, corn and bbq sauce until combined.  Transfer the quinoa mixture to a baking dish (or leave it, if you’re mixing this up in the baking dish), and sprinkle the remaining 1/2 cup cheese evenly on top.",
+          "name": "In a large bowl or baking dish, stir together quinoa, 1 1/2 cups cheese, chicken, black beans, corn and bbq sauce until combined.  Transfer the quinoa mixture to a baking dish (or leave it, if you’re mixing this up in the baking dish), and sprinkle the remaining 1/2 cup cheese evenly on top.",
+          "url": "https://www.gimmesomeoven.com/bbq-chicken-quinoa-casserole-recipe/#wprm-recipe-63872-step-0-1"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Bake for 15-20 minutes, or until the cheese is melted and the casserole is warmed through.  Remove from the oven, and drizzle the top of the casserole with a little extra bbq sauce, and top with your desired (optional) garnishes.",
+          "name": "Bake for 15-20 minutes, or until the cheese is melted and the casserole is warmed through.  Remove from the oven, and drizzle the top of the casserole with a little extra bbq sauce, and top with your desired (optional) garnishes.",
+          "url": "https://www.gimmesomeoven.com/bbq-chicken-quinoa-casserole-recipe/#wprm-recipe-63872-step-0-2"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Serve immediately.",
+          "name": "Serve immediately.",
+          "url": "https://www.gimmesomeoven.com/bbq-chicken-quinoa-casserole-recipe/#wprm-recipe-63872-step-0-3"
+        }
+      ],
+      "prepTime": "PT10M",
+      "cookTime": "PT20M",
+      "totalTime": "PT30M",
+      "recipeYield": [
+        "6",
+        "6 -8 servings"
+      ],
+      "recipeCategory": [
+        "Main Course"
+      ],
+      "recipeCuisine": [
+        "American"
+      ],
+      "image": [
+        "https://www.gimmesomeoven.com/wp-content/uploads/2015/11/BBQ-Chicken-Quinoa-Casserole-1.jpg",
+        "https://www.gimmesomeoven.com/wp-content/uploads/2015/11/BBQ-Chicken-Quinoa-Casserole-1-500x500.jpg",
+        "https://www.gimmesomeoven.com/wp-content/uploads/2015/11/BBQ-Chicken-Quinoa-Casserole-1-500x375.jpg",
+        "https://www.gimmesomeoven.com/wp-content/uploads/2015/11/BBQ-Chicken-Quinoa-Casserole-1-480x270.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://www.gimmesomeoven.com/wp-content/uploads/2015/11/BBQ-Chicken-Quinoa-Casserole-1.jpg",
+    "https://www.gimmesomeoven.com/wp-content/uploads/2015/11/BBQ-Chicken-Quinoa-Casserole-1-500x500.jpg",
+    "https://www.gimmesomeoven.com/wp-content/uploads/2015/11/BBQ-Chicken-Quinoa-Casserole-1-500x375.jpg",
+    "https://www.gimmesomeoven.com/wp-content/uploads/2015/11/BBQ-Chicken-Quinoa-Casserole-1-480x270.jpg"
+  ],
+  "page_text": "This post is sponsored by KC Masterpiece .\nI must say, this has been quite the year to live in Kansas City.\nBetween our hometown team killin’ it last month at the World Series (Royalssssss!), to watching a gorgeous new streetcar roll into the city (with a stop oh-so-conveniently in front of my building), to cheering on a handful of awesome new restaurants and bands and entrepreneurs, even to watching on our hometown Gone Girl author flip the switch last night for our annual Plaza lighting event, I feel like everyone I know in this city is just beaming lately with local pride. And I’m definitely one of ’em. It’s a great time to live in Kansas City.\nThat said, though, whenever I’m traveling and tell people that I’m from Kansas City, the first subject that comes up in conversation is inevitably the first subject that has always come up. One that is very near and dear to the hearts of all who live here. One that you are expected to form strong opinions about, and “research” often. One that makes this town more sweet, more smoky, and more delicious than just about any other I know.\nOh yes.\nEveryone always wants to talk about Kansas City BBQ.\nHaving grown up just 3 hours away from here in Wichita, Kansas, I had always heard the rumors about how seriously KC took its bbq. From the American Royal competition, to the legendary bbq joints around town, and — of course — always associating the bottles of KC Masterpiece with “the big city” nearby, I learned from a young age that Kansas City loves its bbq.\nNow after having lived here for over a decade, I can vouch that this is probably an understatement. Kansas City loves its bbq to the moon grill and back, and any Kansas Citians I know will arm wrestle you any day — or bbq up a dish or take you to a favorite restaurant — to prove to you that our bbq is indeed the best. I’m now definitely one of ’em.\nBut the good news for all of us home cooks is that you don’t even necessarily need to be in town or dining out at one of our local joints to get good bbq. The original winner of the American Royal Barbeque (the world’s largest bbq competition that’s held annually in KC) is actually available in stores for you to pick up any day — good ol’ KC Masterpiece Kansas City Classic.\nI recently found out that this sauce was created back in 1978 by a home cook himself who loved the “Kansas City style” bbq sauce that’s a little bit sweet, a little tangy, a little smoky, and a whole lotta delicious. I’ve been a big fan of it for years too, especially because the Kansas City Classic sauce is sweetened with molasses instead of high-fructose corn syrup, and made with everyday ingredients. It also happens to be naturally gluten-free, and iss perfect for grilling, marinades, soups, enchiladas, and even simple 1-dish casseroles like this one!\nFor any of you who are burned out on cooking after Thanksgiving this week, rest easy — this easy chicken casserole only calls for 6 main ingredients, it can be stirred together in minutes, and will bake up quickly to warm, cheesy, delicious perfection. Oh and bonus? It’s also gluten-free!\nTo make the casserole, simply stir all of the casserole ingredients together — either in the baking dish you’re going to use, or in a separate bowl if that’s easier.\nThen transfer and/or spread the mixture out in your baking dish, top it all with a little extra cheese, and bake it up until everything’s warmed through and the cheese is melted.\nLiiiiiike that. Easy peasy.\nThen drizzle it all with a little extra bbq sauce, sprinkle on your desired garnishes, and voila!\nDinner is served.\nKansas City style. :) :) :)\nYet one more delicious reason I’m proud to be from this city. So from my hometown to yours — enjoy!\nBBQ Chicken Quinoa Casserole\n4.72 from 7 votes\nPrep Time: 10 minutes minutes\nCook Time: 20 minutes minutes\nTotal Time: 30 minutes minutes\nMakes: 6 -8 servings\nAuthor: Ali\nReview Pin Print\nADD AS A GOOGLE TRUSTED SOURCE\nThis BBQ Chicken Quinoa Casserole only calls for 6 main ingredients, it’s quick and easy to make, and it is so hearty and delicious!\nIngredients\n0.5x 1x 2x 3x Custom\n3 cups cooked quinoa* (see tutorial for how to cook quinoa )\n2 cups (8 ounces) shredded Colby Jack cheese** , divided\n2 cups shredded cooked chicken\n1 (15-ounce) can black beans , rinsed and drained\n1 cup whole-kernel corn , canned or frozen (then thawed)\n1 1/4 cups KC Masterpiece Kansas City Classic BBQ Sauce , plus extra for drizzling on top\noptional garnishes: chopped fresh cilantro , finely-chopped red or green onions, diced avocado, sour cream, etc.\nInstructions\n▢\nPreheat oven to 375°F.\n▢\nIn a large bowl or baking dish, stir together quinoa, 1 1/2 cups cheese, chicken, black beans, corn and bbq sauce until combined. Transfer the quinoa mixture to a baking dish (or leave it, if you’re mixing this up in the baking dish), and sprinkle the remaining 1/2 cup cheese evenly on top.\n▢\nBake for 15-20 minutes, or until the cheese is melted and the casserole is warmed through. Remove from the oven, and drizzle the top of the casserole with a little extra bbq sauce, and top with your desired (optional) garnishes.\n▢\nServe immediately.\nNotes\n*3 cups cooked quinoa is made from 1 cup uncooked quinoa, cooked with 2 cups chicken or vegetables stock.\n**Feel free to use just about any shredded cheese here. I used part-skim Colby Jack.\nAdditional Info\nCourse: Main Course\nCuisine: American\nDid you make this? Let me know how it turned out in the comments below!\nThis recipe has been sponsored by KC Masterpiece. I’m partnering with them because I love some good Kansas City bbq, and all opinions are my own as always. Thanks for continuing to support the brands who help make this site possible!\nShare This Post\nFacebook Tweet Pin Email\nPosted By Ali Martin\nUpdated Jul 16, 2025\nCategorized As:\nCasserole Recipes Chicken Recipes Dinners\n49 Comments\nAbout Ali Martin\nHi, I'm Ali Martin! I created this site in 2009 to celebrate good food and gathering around the table. I live in San Diego with my husband and two young boys and love creating simple, reliable, delicious recipes that anyone can make!\nMore About Me\nRed Wine Braised Short Ribs\nCreamy Chicken Noodle Soup\n20 Delicious Ways To Use Leftover Turkey\nBrussels Sprouts Kale Salad\n4.72 from 7 votes\nLeave a comment Cancel reply\n49 Comments\nMade this tonight it was delicious and so easy. I will make it again.\nReply",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://www.gimmesomeoven.com/bbq-chicken-quinoa-casserole-recipe/"
+}

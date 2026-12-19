@@ -1,0 +1,130 @@
+{
+  "recipe_id": "b55be7621982798c",
+  "source_url": "http://lilluna.com/snickerdoodle-bread/",
+  "boards": [
+    "Desserts"
+  ],
+  "pins": [
+    {
+      "board": "Desserts",
+      "pin_url": "https://www.pinterest.com/pin/183169909818902961/",
+      "pin_title": "This may contain: some food that is sitting on a wire rack with the words, snickkeddoodle bread"
+    }
+  ],
+  "collected_at": "2026-12-19T06:05:48.278392+00:00",
+  "page_title": "Snickerdoodle Bread {with Cinnamon Chips! + VIDEO} | Lil' Luna",
+  "publisher": "Lil' Luna",
+  "canonical_hint": "https://lilluna.com/snickerdoodle-bread-3/",
+  "recipe_data": [
+    {
+      "name": "Snickerdoodle Bread Recipe",
+      "description": "This Snickerdoodle Bread is so delicious and easy (no yeast involved)! It's filled with cinnamon chips and topped with cinnamon and sugar!",
+      "author": {
+        "@id": "https://lilluna.com/#/schema/person/1a479e7439ad5192814030d1b3b849eb"
+      },
+      "recipeIngredient": [
+        "1 cup unsalted butter, (softened)",
+        "2 cups sugar",
+        "2 teaspoons ground cinnamon",
+        "½ teaspoon salt",
+        "3 large eggs",
+        "¾ cup sour cream",
+        "1 teaspoon vanilla extract",
+        "2 ½ cups all-purpose flour",
+        "2 teaspoons baking powder",
+        "1 (10-ounce) package Hershey's Cinnamon Chips",
+        "3 tablespoons sugar",
+        "1½ teaspoons ground cinnamon"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Preheat the oven to 350 degrees F. Lightly grease two large 5 x 9-inch loaf pans with cooking spray and set aside.",
+          "name": "Preheat the oven to 350 degrees F. Lightly grease two large 5 x 9-inch loaf pans with cooking spray and set aside.",
+          "url": "https://lilluna.com/snickerdoodle-bread-3/#wprm-recipe-99005-step-0-0"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "In a large bowl, cream butter, sugar, cinnamon, and salt with a hand mixer until fluffy. Add eggs and mix well. Then add sour cream and vanilla and mix well.",
+          "name": "In a large bowl, cream butter, sugar, cinnamon, and salt with a hand mixer until fluffy. Add eggs and mix well. Then add sour cream and vanilla and mix well.",
+          "url": "https://lilluna.com/snickerdoodle-bread-3/#wprm-recipe-99005-step-0-1"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Mix flour and baking powder in a separate bowl. Add to wet ingredients and mix until all combined.",
+          "name": "Mix flour and baking powder in a separate bowl. Add to wet ingredients and mix until all combined.",
+          "url": "https://lilluna.com/snickerdoodle-bread-3/#wprm-recipe-99005-step-0-2"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Add cinnamon chips and stir into batter. Set aside.",
+          "name": "Add cinnamon chips and stir into batter. Set aside.",
+          "url": "https://lilluna.com/snickerdoodle-bread-3/#wprm-recipe-99005-step-0-3"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Spoon batter evenly into the prepared loaf pans.",
+          "name": "Spoon batter evenly into the prepared loaf pans.",
+          "url": "https://lilluna.com/snickerdoodle-bread-3/#wprm-recipe-99005-step-0-4"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "TO make the cinnamon-sugar mixture, mix sugar and cinnamon in a bowl and sprinkle over the batter in each loaf pan.",
+          "name": "TO make the cinnamon-sugar mixture, mix sugar and cinnamon in a bowl and sprinkle over the batter in each loaf pan.",
+          "url": "https://lilluna.com/snickerdoodle-bread-3/#wprm-recipe-99005-step-0-5"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Tent pans with aluminum foil and bake for 40-45 minutes, or until a toothpick inserted into the middle comes out clean. Let cool before removing from pan and slicing.",
+          "name": "Tent pans with aluminum foil and bake for 40-45 minutes, or until a toothpick inserted into the middle comes out clean. Let cool before removing from pan and slicing.",
+          "url": "https://lilluna.com/snickerdoodle-bread-3/#wprm-recipe-99005-step-0-6"
+        }
+      ],
+      "prepTime": "PT5M",
+      "cookTime": "PT40M",
+      "totalTime": "PT45M",
+      "recipeYield": [
+        "2",
+        "2 loaves"
+      ],
+      "recipeCategory": [
+        "Bread"
+      ],
+      "recipeCuisine": [
+        "American"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "calories": "2507 kcal",
+        "carbohydrateContent": "346 g",
+        "proteinContent": "28 g",
+        "fatContent": "117 g",
+        "saturatedFatContent": "69 g",
+        "cholesterolContent": "540 mg",
+        "sodiumContent": "724 mg",
+        "fiberContent": "6 g",
+        "sugarContent": "222 g",
+        "servingSize": "1  loaf",
+        "transFatContent": "4 g",
+        "unsaturatedFatContent": "36 g"
+      },
+      "image": [
+        "https://lilluna.com/wp-content/uploads/2012/11/snickerdoodle-bread-4-final.jpg",
+        "https://lilluna.com/wp-content/uploads/2012/11/snickerdoodle-bread-4-final-500x500.jpg",
+        "https://lilluna.com/wp-content/uploads/2012/11/snickerdoodle-bread-4-final-500x375.jpg",
+        "https://lilluna.com/wp-content/uploads/2012/11/snickerdoodle-bread-4-final-480x270.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://lilluna.com/wp-content/uploads/2012/11/snickerdoodle-bread-4-final.jpg",
+    "https://lilluna.com/wp-content/uploads/2012/11/snickerdoodle-bread-4-final-500x500.jpg",
+    "https://lilluna.com/wp-content/uploads/2012/11/snickerdoodle-bread-4-final-500x375.jpg",
+    "https://lilluna.com/wp-content/uploads/2012/11/snickerdoodle-bread-4-final-480x270.jpg",
+    "https://lilluna.com/wp-content/uploads/2012/01/snickerdoodle-bread-4-final.jpg"
+  ],
+  "page_text": "This post may contain affiliate links. Please read our disclosure policy .\nThis Snickerdoodle Bread is so delicious and easy (no yeast involved)! It’s filled with cinnamon chips and topped with cinnamon and sugar!\nI love making bread , especially quick bread like Banana Bread or this cinnamon-studded Snickerdoodle Bread that tastes just like a Snickerdoodle Cookie ! Be sure to also try our Snickerdoodle Bars and Blondies .\nNo yeast involved!\nI about died when my mom tried out this new recipe for Snickerdoodle Bread. We love it so much, we’ve made it at least two dozen times since then.\nIf you like bread , especially sweet bread, and you like Snickerdoodles , you will definitely LOVE this recipe!\nThe good news is that it doesn’t involve yeast. I’m not a yeast expert, which means I can easily handle this bread recipe with no problem.\nThe bad news? Cinnamon chips are usually only seasonal and can be found at most grocery stores during the holidays .\nAlthough a few stores carry them the rest of the year (like Albertson’s), you can always order them online at the Hershey’s Store . Having said that, be sure to stock up when you do see them!\nHow to Make Snickerdoodle Bread\nClassic Snickerdoodle Cookies are made with cream of tartar. When cream of tartar is combined with baking soda it helps act as a leavening agent and produces the classic tangy taste of a Snickerdoodle.\nThis Snickerdoodle Bread recipe does not use a baking soda and cream of tartar combination, instead, it uses baking powder to help the bread rise.\nPREP. Preheat the oven to 350°F. Lightly grease two large (5 x 9 inch) loaf pans with cooking spray and set aside.\nWET INGREDIENTS. In a large bowl, cream butter, 2 cups sugar, 2 teaspoons cinnamon, and salt until fluffy. Add eggs and mix well. Then add sour cream and vanilla and mix well.\nDRY INGREDIENTS. Mix flour and baking powder in a separate bowl. Add to wet ingredients and mix until combined. Add cinnamon chips and stir into batter. Set aside.\nTOPPING. Spoon batter evenly into the prepared loaf pans. Mix the remaining 3 tablespoons sugar and 1½ teaspoons cinnamon in a bowl and sprinkle on top of the batter in each loaf pan.\nBAKE. Tent pans with foil and then bake for 40-45 minutes (or until a toothpick inserted into the middle comes out clean). Let cool before removing from pan and slicing.\nRecipe Tips\nGetting a good rise.\nDon’t overfill the pan. If the batter reaches the top of the pan and still needs to rise, it will collapse .\nGrease the pan. Get a good rise by only greasing the bottom and lower 1” of the pan. This will allow the batter to “cling” to the top portion of the pan.\nA crack down the middle is a good sign the bread is baking properly.\nFresh ingredients. Check the expiration of your baking powder and soda. Stale leavening agents can cause the bread to fall in the center.\nBread pans. Adjust the temp and cook time according to the pan type. Glass and stoneware tend to retain heat more than metal pans (reduce oven by 25° when using stone or glass) .\nTemperature. Be sure your oven temperature is accurat e.\nDo not overmix. Utilize the ‘muffin method’ and combine the wet and dry ingredients separately. This helps to keep you from over-mixing the batter.\nVariations\nMini loaves. This recipe makes 4-6 mini loaves depending on the size of pan you use. You can also use the small aluminum mini loaf pans and make 5 loaves.\nLarge loaves. It can be made in 2 large loaf pans. Bake at 350° for about 60-70 minutes (until a toothpick inserted comes out clean).\nMuffins. Makes about 2 dozen muffins. Bake for about 20 minutes.\nChip substitutions. If you can’t find cinnamon chips, many readers have tried toffee chips or white chocolate chips and said they turned out great!! Butterscotch chips would also be delicious.\nFor a healthier version , substitute the sour cream for greek vanilla yogurt.\nStoring Info\nMake ahead of time. Prepare the Cinnamon Chip Bread batter according to the recipe. Cover the bowl and store it in the fridge for up to 24 hours. Because the batter has been chilled, it may need to bake for a few extra minutes.\nSTORE baked bread covered at room temperature for 4-5 days. Storing in the fridge will add a couple of days to the shelf life.\nFREEZE. For longer storage, wrap the loaves individually with plastic wrap then again with foil. Freeze for up to 3 months.\nFor more SNICKERDOODLE creations, check out:\nThe Best Snickerdoodle Cookies\nSnickerdoodle Bars\nWhite Chocolate Snickerdoodles\nSnickerdoodle Waffles\nSnickerdoodle Milkshake\nSnickerdoodle Blondies\n4.90 from 105 votes\nSnickerdoodle Bread Recipe\nBy: Kristyn Merkley\nThis Snickerdoodle Bread is so delicious and easy (no yeast involved)! It’s filled with cinnamon chips and topped with cinnamon and sugar!\nServings: 2 loaves\nPrep: 5 minutes mins\nCook: 40 minutes mins\nTotal: 45 minutes mins\nSave Saved Pin Print\nIngredients\n1x 2x 3x\nDough\n▢ 1 cup unsalted butter, softened\n▢ 2 cups sugar\n▢ 2 teaspoons ground cinnamon\n▢ ½ teaspoon salt\n▢ 3 large eggs\n▢ ¾ cup sour cream\n▢ 1 teaspoon vanilla extract\n▢ 2 ½ cups all-purpose flour\n▢ 2 teaspoons baking powder\n▢ 1 (10-ounce) package Hershey’s Cinnamon Chips\nCinnamon-Sugar Mixture\n▢ 3 tablespoons sugar\n▢ 1½ teaspoons ground cinnamon\nInstructions\nPreheat the oven to 350 degrees F. Lightly grease two large 5 x 9-inch loaf pans with cooking spray and set aside.\nIn a large bowl, cream butter, sugar, cinnamon, and salt with a hand mixer until fluffy. Add eggs and mix well. Then add sour cream and vanilla and mix well.\nMix flour and baking powder in a separate bowl. Add to wet ingredients and mix until all combined.\nAdd cinnamon chips and stir into batter. Set aside.\nSpoon batter evenly into the prepared loaf pans.\nTO make the cinnamon-sugar mixture, mix sugar and cinnamon in a bowl and sprinkle over the batter in each loaf pan.\nTent pans with aluminum foil and bake for 40-45 minutes, or until a toothpick inserted into the middle comes out clean. Let cool before removing from pan and slicing.\nNotes\nMake Ahead: Place cooled loaves in a large resealable plastic bag and store at room temperature for 3-4 days or in the refrigerator for 7 days. This bread also freezes well. Wrap each loaf in plastic wrap, then place in a resealable plastic freezer bag and freeze for up to 4 months. Thaw at room temperature before warming to your liking.\nCinnamon Chips: Although few stores carry cinnamon chips throughout the year, you can alwasy order them online at the Hershey’s Store. Having said that, be sure to stock up when you do see them (they last longer in the freezer)! White chocolate chips make a great substitution for this recipe.\nKeep the Chips From Sinking: Toss cinnamon chips in a bowl with 2 tablepsoons flour before folding them into the batter to prevent them from sinking to the bottom of the bread.\nSnickerdoodle Muffins: To make Snickerdoodle Muffins, use the recipe above but divide the batter among the wells of two lined 12-cup muffin tins. Fill each well about two-thirds full and bake at 350 degrees F for 18-20 minutes. Makes 18 larger or 24 smaller muffins.\nNutrition\nServing: 1 loaf , Calories: 2507 kcal , Carbohydrates: 346 g , Protein: 28 g , Fat: 117 g , Saturated Fat: 69 g , Polyunsaturated Fat: 6 g , Monounsaturated Fat: 30 g , Trans Fat: 4 g , Cholesterol: 540 mg , Sodium: 724 mg , Potassium: 820 mg , Fiber: 6 g , Sugar: 222 g , Vitamin A: 3740 IU , Vitamin C: 1 mg , Calcium: 386 mg , Iron: 9 mg\nAdapted from Barbara Bakes\nLike this recipe? Share it with friends!\nPin Facebook Email\nCategorized as: American Recipes , Bread , Cuisines , Recipes\nAbout Kristyn\nKristyn Merkley is a published cookbook author, wife, mom of six, and major food enthusiast! For the past 15 years, she has been sharing foolproof, family-friendly recipes—each one tested in her kitchen—that anyone can master. As a seasoned recipe creator, she loves making cooking simple, stress-free, and totally doable for everyone!\nMore About Kristyn\nGet my cookbook!\nMy cookbook is the ultimate resource for feeding your friends and family with 200+ simple recipes with videos, tips & more!\nOrder Today\n4.90 from 105 votes ( 45 ratings without comment )\nLeave a comment Cancel reply\n399 Comments\nAmazing!! These snickerdoodle cake(s) turned outGREAT!! Delicious!! I used an 8-bread muffin type pan (8 mini-loaves in one pan)!! 50 minutes and YUM!!\nThank you so much for all of this!\nReply\nI’m so glad they turned out so well. Thanks for sharing the mini loaf tip. I’m sure other bakers appreciate the baking details.\nReply\nLove this!!! Making later tonight!\nReply\nI hope it turned out!\nReply\nThis is a question I have before I want to try it. With the cookies, cream of tartar is a must have ingredient and it has a specific taste. I have had Snickerdoodle cookies that didn’t use the cream of tartar and they just didn’t have that little spark of flavor. Could cream of tartar be added to this recipe, and if so, any suggestions to how much.\nAnd btw I have made your Lemon zucchini bread a few times and it’s awesome. There’s been times it’s come out too wet or too dry and I’m not sure why, but I’m assuming it’s either the moisture in the zucchini or maybe the weather. Who knows…but it usually is wonderful. I do add more lemon zest and some lemon flavoring because I love lemon.\nThank you for your great recipes.\nReply\nGreat question, and thanks so much for your kind words about the lemon zucchini bread!\nYou can add cream of tartar if you’d like that classic snickerdoodle flavor, and I’d suggest about 1 teaspoon. If you do, you can reduce the baking powder slightly to about 1½ teaspoons to keep everything balanced. Hope you love it if you give it a try!\nReply\nI have made this recipe several times and it is a big hit. The outside has a little crunch to it the inside is moist. Only thing that I did wrong the first time making this was to not let the breads cool before removing them from the baking tins, taking them out too soon they stuck to the tins, despite having been sprayed with no nonstick spray.\nReply\nThat’s a great tip! I’m happy to hear that you continued to make it with success.\nReply\nThe taste is good but it keep collapsing? Help!\nReply\nWas the batter up to the top of the pan? It still needs to rise, so if it’s up to the top, it will collapse or it could have used more time in the oven.\nReply\nI have been using this recipe for YEARS. I can get 8 mini loaves from one batch. Everyone is always wanting to make sure that I am doing it again. It’s a great Christmas gift. Thank you for sharing!\nReply\nMade this last night. Had to cook it 20-25 minutes longer than the recipe called for and the edges were rock hard. I also had to take the foil off because it wouldn’t get done in the middle.\nReply\nIt says to put foil tent over pan and did not cook\nReply\nLOVE this recipe!! So easy and delicious. I made 12 jumbo muffins and they were a huge hit!!! Thank you again for a wonderful recipe!!!\nReply\nI have made this recipe for years, the first time I made it ,it came out perfect I can’t eat it because of the cinnamon but my family and friends love it bread. Thanks for the recipe\nReply\nSee More Comments",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://lilluna.com/snickerdoodle-bread-3/"
+}

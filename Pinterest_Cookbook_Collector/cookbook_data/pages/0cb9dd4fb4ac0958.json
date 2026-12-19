@@ -1,0 +1,129 @@
+{
+  "recipe_id": "0cb9dd4fb4ac0958",
+  "source_url": "https://oursaltykitchen.com/whole30-steak-bites/",
+  "boards": [
+    "Healthy Food"
+  ],
+  "pins": [
+    {
+      "board": "Healthy Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909832872753/",
+      "pin_title": "This may contain: steak bites with sweet potato and pepper on a white plate next to a wooden spoon"
+    }
+  ],
+  "collected_at": "2026-12-19T05:56:57.388786+00:00",
+  "page_title": "Steak Bites with Sweet Potatoes and Peppers - Our Salty Kitchenmenu iconFacebookInstagramPinterestTwittersubscribesearch iconFacebookInstagramPinterestTwitter",
+  "publisher": "Our Salty Kitchen",
+  "canonical_hint": "https://oursaltykitchen.com/whole30-steak-bites/",
+  "recipe_data": [
+    {
+      "name": "Whole30 Steak Bites with Sweet Potatoes and Peppers",
+      "description": "This recipe for Whole30 steak bites is packed with tons of flavor and huge pops of vitamins thanks to colorful sweet potatoes and bell peppers. It's an easy, approachable weeknight dinner recipe that's ready in under 45 minutes.",
+      "author": {
+        "@id": "https://oursaltykitchen.com/#/schema/person/b1512ee001784bc6ea6ef3b2fc403bd5"
+      },
+      "recipeIngredient": [
+        "1 large sweet potato (about 12 ounces) (diced into 1\" pieces)",
+        "1 tsp sea or kosher salt",
+        "1 lb flat iron steak (diced into 1\" pieces)",
+        "3 tbsp olive oil (divided)",
+        "2 cloves garlic (minced)",
+        "2 bell peppers (seeded and diced into 1\" pieces)",
+        "4 green onions (thinly sliced)",
+        "2 tbsp coconut aminos",
+        "2 tsp cracked black pepper",
+        "2 tbsp fresh chopped cilantro"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Place the diced sweet potatoes into a microwave safe bowl, then sprinkle with 1 teaspoon salt. Cover with a plate and microwave on high until just barely tender, 4-6 minutes. Stir once halfway through. The potatoes are ready when you can piece one with the tip of a knife and meet just a bit of resistance. Take care not to overcook at this stage or they'll turn out mushy later.",
+          "name": "Place the diced sweet potatoes into a microwave safe bowl, then sprinkle with 1 teaspoon salt. Cover with a plate and microwave on high until just barely tender, 4-6 minutes. Stir once halfway through. The potatoes are ready when you can piece one with the tip of a knife and meet just a bit of resistance. Take care not to overcook at this stage or they'll turn out mushy later.",
+          "url": "https://oursaltykitchen.com/whole30-steak-bites/#wprm-recipe-6730-step-0-0"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Heat a 12” skillet over high heat. Add 2 tablespoons olive oil and heat until shimmering. Add the steak in a single layer. Cook, turning every two minutes, until the pieces are browned and the center is medium, about 10 minutes. Remove the steak from the skillet using a slotted spoon and set aside onto a plate.&nbsp;",
+          "name": "Heat a 12” skillet over high heat. Add 2 tablespoons olive oil and heat until shimmering. Add the steak in a single layer. Cook, turning every two minutes, until the pieces are browned and the center is medium, about 10 minutes. Remove the steak from the skillet using a slotted spoon and set aside onto a plate.&nbsp;",
+          "url": "https://oursaltykitchen.com/whole30-steak-bites/#wprm-recipe-6730-step-0-1"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Add the third tablespoon olive oil to the skillet. Add the sweet potatoes, toss to coat in the fat and cook until browned, stirring occasionally, until browned, 3-4 minutes.",
+          "name": "Add the third tablespoon olive oil to the skillet. Add the sweet potatoes, toss to coat in the fat and cook until browned, stirring occasionally, until browned, 3-4 minutes.",
+          "url": "https://oursaltykitchen.com/whole30-steak-bites/#wprm-recipe-6730-step-0-2"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Make a well in the center of the pan and add the garlic. Sautee, stirring occasionally, until fragrant, about 1 minute.",
+          "name": "Make a well in the center of the pan and add the garlic. Sautee, stirring occasionally, until fragrant, about 1 minute.",
+          "url": "https://oursaltykitchen.com/whole30-steak-bites/#wprm-recipe-6730-step-0-3"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Add the bell pepper and scallions and toss with the potatoes. Sautee, stirring occasionally, until the peppers are bite tender, 3-4 minutes.&nbsp;",
+          "name": "Add the bell pepper and scallions and toss with the potatoes. Sautee, stirring occasionally, until the peppers are bite tender, 3-4 minutes.&nbsp;",
+          "url": "https://oursaltykitchen.com/whole30-steak-bites/#wprm-recipe-6730-step-0-4"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Add the steak and juices back to the pan along with the coconut aminos. Toss all ingredients and cook an additional 1- 2 minutes until the liquid has evaporated.",
+          "name": "Add the steak and juices back to the pan along with the coconut aminos. Toss all ingredients and cook an additional 1- 2 minutes until the liquid has evaporated.",
+          "url": "https://oursaltykitchen.com/whole30-steak-bites/#wprm-recipe-6730-step-0-5"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Add the pepper and cilantro, toss, and remove from heat. Portion onto plates, top with additional fresh cilantro if desired, and serve immediately.",
+          "name": "Add the pepper and cilantro, toss, and remove from heat. Portion onto plates, top with additional fresh cilantro if desired, and serve immediately.",
+          "url": "https://oursaltykitchen.com/whole30-steak-bites/#wprm-recipe-6730-step-0-6"
+        }
+      ],
+      "prepTime": "PT15M",
+      "cookTime": "PT30M",
+      "totalTime": "PT45M",
+      "recipeYield": [
+        "4"
+      ],
+      "recipeCategory": [
+        "Dinner",
+        "Main Course"
+      ],
+      "recipeCuisine": [
+        "American",
+        "Paleo",
+        "Whole30"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "calories": "460 kcal",
+        "carbohydrateContent": "25 g",
+        "proteinContent": "22 g",
+        "fatContent": "30 g",
+        "saturatedFatContent": "10 g",
+        "cholesterolContent": "81 mg",
+        "sodiumContent": "650 mg",
+        "fiberContent": "6 g",
+        "sugarContent": "8 g",
+        "unsaturatedFatContent": "8 g",
+        "servingSize": "1 serving"
+      },
+      "image": [
+        "https://oursaltykitchen.com/wp-content/uploads/2019/01/whole30-steak-bites-11.jpg",
+        "https://oursaltykitchen.com/wp-content/uploads/2019/01/whole30-steak-bites-11-500x500.jpg",
+        "https://oursaltykitchen.com/wp-content/uploads/2019/01/whole30-steak-bites-11-500x375.jpg",
+        "https://oursaltykitchen.com/wp-content/uploads/2019/01/whole30-steak-bites-11-480x270.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://oursaltykitchen.com/wp-content/uploads/2019/01/whole30-steak-bites-11.jpg",
+    "https://oursaltykitchen.com/wp-content/uploads/2019/01/whole30-steak-bites-11-500x500.jpg",
+    "https://oursaltykitchen.com/wp-content/uploads/2019/01/whole30-steak-bites-11-500x375.jpg",
+    "https://oursaltykitchen.com/wp-content/uploads/2019/01/whole30-steak-bites-11-480x270.jpg",
+    "https://oursaltykitchen.com/wp-content/uploads/2019/01/whole30-steak-bites-9.jpg"
+  ],
+  "page_text": "May contain affiliate links. See our Privacy Policy and disclosure.\nJUMP TO RECIPE\nSteak Bites with Sweet Potatoes and Peppers are one-skillet wonder you'll return to again and again! Easy, fast, filling and nutritious, this is really good real food at it's most delicious.\nJump to:\nHow to Make Healthy Steak Bites\nDietary Accommodations, Variations, and Storage\nMore Flavor-Packed Whole30 Dinner Recipes\nWhole30 Steak Bites with Sweet Potatoes and Peppers\nRatings\nOh, hey there Whole30 friends! And non-Whole30 friends! How about, hey there friends who love real food that's fast, easy, healthy and loaded with flavor?? Yep - that works, because that's exactly what we're serving up today.\nThese Whole30 steak bites are flavor-filled, nutrient dense, and finger-licking delicious. With sweet potatoes, bell peppers, and a big pop of cilantro, this is a fast and filling weeknight dinner recipe that everyone will love.\nWhole30 steak bites with sweet potatoes and peppers require one pan and are ready in under 45 minutes. Whole30 or not, this is a family friendly recipe you'll return to again and again!\nHow to Make Healthy Steak Bites\nThis recipe for Whole30 steak bites is packed with tons of flavor and huge pops of vitamins thanks to colorful sweet potatoes and bell peppers. It's an easy, approachable weeknight dinner recipe that's ready in under 45 minutes. Flat iron steak pan sears well, and retains a tender texture and meaty flavor. If you have a few extra bucks, sirloin is also an excellent cut for this recipe.\nFirst prepare the sweet potatoes. You'll pre-cook them in the microwave so that they pan-sear quickly later in the recipe. Dice a large sweet potato into 1\" chunks, place into a microwave-safe bowl, sprinkle with sea salt, then cover and microwave until tender, but not soft - anywhere from 4-6 minutes. They're ready when you can insert the tip of a knife into a piece and meet just a bit of resistance. Be mindful not to overcook or you'll end up with mush. No bueno.\nPat your steak dry with paper towels or a clean kitchen towel, then trim of any excessive fat and sinew; dice into 1\" pieces. Heat a cast iron skillet over high heat and add 2 tablespoons olive oil. Add the diced steak to the pan in a single layer and allow the pieces to sear for about 2 minutes. Turn the pieces and sear for another 2 minutes per side, about 10 minutes total.\nAt around the 10-minute mark, the steak should be seared and slightly charred on the outside and medium on the inside. AKA, perfect. Remove the steak from the skillet using a slotted spoon and set aside onto a plate.\nReduce the heat to medium low, add another tablespoon of oil to the pan, and then add the sweet potatoes. Toss 'em in the fat and saute until slightly charred, about 4 minutes. Give them a good stir halfway through. If they start to stick, add a bit more oil.\nMake a well in the center of the potatoes and add some minced garlic. Stir and saute the garlic until it's fragrant, about a minute, then add the diced bell peppers and sliced green onions to the pan. Saute the vegetables, stirring frequently, until the onions wilt and the peppers just start to soften - another 3 or 4 minutes.\nAdd the steak back to the pan, along with any juices accumulated on the plate, and pour in 2 tablespoons coconut aminos. Saute and stir continuously until the liquid evaporates and the ingredients are thoroughly tossed - about a minute. Sprinkle the everything with a healthy dusting of cracked black pepper. Plate it up, and sprinkle generously with fresh cilantro.\nSo easy. So good. So delicious! These steak bites are the perfect Whole30 dinner recipe to keep you fueled and feelin' fine.\nDietary Accommodations, Variations, and Storage\nNaturally Whole30 and paleo\nGluten free, dairy free, nut free\nLow carb, with 19 grams net carbs per serving\nI like using flat iron steak for this recipe. Sirloin works well too.\nAdd a diced jalapeno along with the garlic in step 4 for a kick of spice, or top with Whole30 sriracha\nThis recipe works great for meal prep! Divide into meal prep containers and store in the fridge for up to 3 days. To reheat, pan sear in a hot skillet for 3-4 minutes; or, microwave for one minute, stir, then microwave in additional 30 second intervals until desired temperature is reached.\nMore Flavor-Packed Whole30 Dinner Recipes\nJuicy Thick Cut Pork Chops with Apple Jicama Slaw\nPaleo Turkey Burgers with Guacamole\nItalian Sausage Zucchini Boats\nSteak Fajita Salad with Cilantro Vinaigrette\nChili Con Carne with Roasted Peppers\nSlow Cooker Apple Cider Pulled Pork\nDid you make these Whole30 Steak Bites? I'd love to know how they turned out! Leave a comment and a rating below.\nWhile you're at it, let's be friends - follow me on Pinterest and Instagram for the latest and greatest.\nWhole30 Steak Bites with Sweet Potatoes and Peppers\n5 from 86 votes\nauthor: Danielle Esposti\nyield: 4\ncalories per serving: 460\nprep time: 15 minutes mins\ncook time: 30 minutes mins\ntotal time: 45 minutes mins\nPRINT RECIPE PIN RECIPE\nDescription\nThis recipe for Whole30 steak bites is packed with tons of flavor and huge pops of vitamins thanks to colorful sweet potatoes and bell peppers. It's an easy, approachable weeknight dinner recipe that's ready in under 45 minutes.\nCook Mode Prevent your screen from going dark\nIngredients\n½x 1x 2x\n▢ 1 large sweet potato (about 12 ounces) , diced into 1\" pieces\n▢ 1 teaspoon sea or kosher salt\n▢ 1 lb flat iron steak , diced into 1\" pieces\n▢ 3 tablespoon olive oil , divided\n▢ 2 cloves garlic , minced\n▢ 2 bell peppers , seeded and diced into 1\" pieces\n▢ 4 green onions , thinly sliced\n▢ 2 tablespoon coconut aminos\n▢ 2 teaspoon cracked black pepper\n▢ 2 tablespoon fresh chopped cilantro\nInstructions\nPlace the diced sweet potatoes into a microwave safe bowl, then sprinkle with 1 teaspoon salt. Cover with a plate and microwave on high until just barely tender, 4-6 minutes. Stir once halfway through. The potatoes are ready when you can piece one with the tip of a knife and meet just a bit of resistance. Take care not to overcook at this stage or they'll turn out mushy later.\nHeat a 12” skillet over high heat. Add 2 tablespoons olive oil and heat until shimmering. Add the steak in a single layer. Cook, turning every two minutes, until the pieces are browned and the center is medium, about 10 minutes. Remove the steak from the skillet using a slotted spoon and set aside onto a plate.\nAdd the third tablespoon olive oil to the skillet. Add the sweet potatoes, toss to coat in the fat and cook until browned, stirring occasionally, until browned, 3-4 minutes.\nMake a well in the center of the pan and add the garlic. Sautee, stirring occasionally, until fragrant, about 1 minute.\nAdd the bell pepper and scallions and toss with the potatoes. Sautee, stirring occasionally, until the peppers are bite tender, 3-4 minutes.\nAdd the steak and juices back to the pan along with the coconut aminos. Toss all ingredients and cook an additional 1- 2 minutes until the liquid has evaporated.\nAdd the pepper and cilantro, toss, and remove from heat. Portion onto plates, top with additional fresh cilantro if desired, and serve immediately.\nNutrition Facts\nserving size:\ncalories per serving: 460 kcal\ntotal fat: 30 g\nsaturated fat: 10 g\nmonounsaturated fat: 7 g\npolyunsaturated fat: 1 g\ntrans fat: 0 g\ncholesterol: 81 mg\nsodium: 650 mg\nprotein: 22 g\ntotal carbohydrates: 25 g\nfiber: 6 g\nsugars: 8 g\npotassium: 535 mg\nvitamin a: 12700 %\nvitamin c: 186.5 %\ncalcium: 50 %\niron: 4 %\nDID YOU MAKE THIS RECIPE? Tag @oursaltykitchen on Instagram and hashtag it #oursaltykitchen !\n« Bittersweet Winter Chopped Salad with Endive, Pears, and Pomegranate\nGinger Scallion Pork Poppers with Citrusy Asian Slaw »\nDisclaimer: This post and the recipe card may contain affiliate links, which means we receive a small commission (at no cost to you!) if you make a purchase using these links. Rest assured, we only endorse products we own and truly love!\nReader Interactions\nComments\n4.99 from 86 votes ( 52 ratings without comment )\nLeave a Reply Cancel reply\nCould not stop eating this. So easy and good!\nReply\nFantastic! I've made this recipe already 5 times since finding it a few weeks ago and find it full of flavor, not super fatty, and very filling. My question is actually in the Nutrition facts; I understand the recipe is for 4 servings but are the nutrition facts for one serving or for the total of 4 servings?\nReply\nThe nutrition facts are per serving; they're calculated using My Fitness Pal, but only an estimate as I am not a dietician.\nReply\n« Older Comments",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://oursaltykitchen.com/whole30-steak-bites/"
+}

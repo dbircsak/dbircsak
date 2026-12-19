@@ -1,0 +1,111 @@
+{
+  "recipe_id": "483e0335c7fc09bb",
+  "source_url": "http://www.wellplated.com/chicken-apple-sweet-potato-and-brussels-sprouts-skillet/",
+  "boards": [
+    "Food"
+  ],
+  "pins": [
+    {
+      "board": "Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909830712061/",
+      "pin_title": "This may contain: a pan filled with cooked vegetables on top of a wooden table next to an iphone"
+    }
+  ],
+  "collected_at": "2026-12-19T06:01:58.509413+00:00",
+  "page_title": "Harvest Chicken Skillet {One-Pan Recipe!} – WellPlated.com",
+  "publisher": "Well Plated by Erin Clarke",
+  "canonical_hint": "https://www.wellplated.com/chicken-apple-sweet-potato-and-brussels-sprouts-skillet/",
+  "recipe_data": [
+    {
+      "name": "Harvest Chicken Skillet with Sweet Potatoes and Brussels Sprouts",
+      "description": "With sweet potatoes, apples, Brussels sprouts and bacon, this healthy Paleo and Whole30 approved chicken skillet is packed with flavor and delivers every food group in one pan!",
+      "author": {
+        "@id": "https://www.wellplated.com/erin-clarke/#person"
+      },
+      "recipeIngredient": [
+        "1 tablespoon extra-virgin olive oil",
+        "1 pound boneless, skinless chicken breasts (cut into 1/2-inch cubes)",
+        "1 teaspoon kosher salt (divided)",
+        "1/2 teaspoon ground black pepper",
+        "4 slices thick-cut bacon (chopped)",
+        "3 cups Brussels sprouts (trimmed and quartered (about 3/4 pound))",
+        "1 medium sweet potato (peeled and cut into 1/2 inch cubes (about 8 ounces))",
+        "1 medium onion (chopped)",
+        "2 Granny Smith apples (peeled, cored and cut into 3/4 inch cubes)",
+        "4 cloves garlic (minced (about 2 teaspoons))",
+        "2 teaspoons chopped fresh thyme (or 1/2 teaspoon dried thyme)",
+        "1 teaspoon ground cinnamon",
+        "1 cup reduced-sodium chicken broth (divided)"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Heat the olive oil in a large, nonstick or cast iron skillet over medium high, until hot and shimmering. Add the chicken, 1/2 teaspoon kosher salt, and black pepper. Cook until lightly browned and cooked through, about 5 minutes. Transfer to plate lined with paper towels.",
+          "name": "Heat",
+          "url": "https://www.wellplated.com/chicken-apple-sweet-potato-and-brussels-sprouts-skillet/#wprm-recipe-33748-step-0-0"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Reduce skillet heat to medium low. Add the chopped bacon and cook until crisp and brown and the fat has rendered, about 8 minutes. With a slotted spoon, transfer the bacon to a paper towel-lined plate (I simply laid another paper towel on top of the plate with the chicken, then stacked the bacon on that). Discard all but 1 1/2 tablespoons bacon drippings from the pan.",
+          "name": "Cook",
+          "url": "https://www.wellplated.com/chicken-apple-sweet-potato-and-brussels-sprouts-skillet/#wprm-recipe-33748-step-0-1"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Increase skillet heat back to medium high. Add Brussels sprouts, sweet potato, onion, and remaining 1/2 teaspoon salt. Cook, stirring occasionally, until crisp-tender and the onions are beginning to look translucent, about 10 minutes.",
+          "name": "Stir",
+          "url": "https://www.wellplated.com/chicken-apple-sweet-potato-and-brussels-sprouts-skillet/#wprm-recipe-33748-step-0-2"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Stir in the apples, garlic, thyme, and cinnamon. Cook 30 seconds, then pour in 1/2 cup of the broth. Bring to a boil and cook until evaporated, about 2 minutes. Add the reserved chicken and remaining 1/2 cup broth. Cook until heated through, about 2 minutes. Stir in reserved bacon and serve warm.",
+          "name": "Cook",
+          "url": "https://www.wellplated.com/chicken-apple-sweet-potato-and-brussels-sprouts-skillet/#wprm-recipe-33748-step-0-3"
+        }
+      ],
+      "prepTime": "PT25M",
+      "cookTime": "PT25M",
+      "totalTime": "PT50M",
+      "recipeYield": [
+        "4",
+        "4 servings"
+      ],
+      "recipeCategory": [
+        "Side Dish"
+      ],
+      "recipeCuisine": [
+        "American"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "servingSize": "1 (of 4)",
+        "calories": "397 kcal",
+        "carbohydrateContent": "35 g",
+        "fatContent": "16 g",
+        "saturatedFatContent": "4 g",
+        "transFatContent": "1 g",
+        "cholesterolContent": "87 mg",
+        "fiberContent": "7 g",
+        "proteinContent": "31 g",
+        "sugarContent": "15 g",
+        "unsaturatedFatContent": "9 g"
+      },
+      "image": [
+        "https://www.wellplated.com/wp-content/uploads/2013/01/Chicken-Apple-Sweet-Potato-Skillet-with-Bacon-and-Brussels-Sprouts.-A-healthy-one-pan-dinner-with-all-of-your-favorite-fall-ingredients.jpg",
+        "https://www.wellplated.com/wp-content/uploads/2013/01/Chicken-Apple-Sweet-Potato-Skillet-with-Bacon-and-Brussels-Sprouts.-A-healthy-one-pan-dinner-with-all-of-your-favorite-fall-ingredients-500x500.jpg",
+        "https://www.wellplated.com/wp-content/uploads/2013/01/Chicken-Apple-Sweet-Potato-Skillet-with-Bacon-and-Brussels-Sprouts.-A-healthy-one-pan-dinner-with-all-of-your-favorite-fall-ingredients-500x375.jpg",
+        "https://www.wellplated.com/wp-content/uploads/2013/01/Chicken-Apple-Sweet-Potato-Skillet-with-Bacon-and-Brussels-Sprouts.-A-healthy-one-pan-dinner-with-all-of-your-favorite-fall-ingredients-480x270.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://www.wellplated.com/wp-content/uploads/2013/01/Chicken-Apple-Sweet-Potato-Skillet-with-Bacon-and-Brussels-Sprouts.-A-healthy-one-pan-dinner-with-all-of-your-favorite-fall-ingredients.jpg",
+    "https://www.wellplated.com/wp-content/uploads/2013/01/Chicken-Apple-Sweet-Potato-Skillet-with-Bacon-and-Brussels-Sprouts.-A-healthy-one-pan-dinner-with-all-of-your-favorite-fall-ingredients-500x500.jpg",
+    "https://www.wellplated.com/wp-content/uploads/2013/01/Chicken-Apple-Sweet-Potato-Skillet-with-Bacon-and-Brussels-Sprouts.-A-healthy-one-pan-dinner-with-all-of-your-favorite-fall-ingredients-500x375.jpg",
+    "https://www.wellplated.com/wp-content/uploads/2013/01/Chicken-Apple-Sweet-Potato-Skillet-with-Bacon-and-Brussels-Sprouts.-A-healthy-one-pan-dinner-with-all-of-your-favorite-fall-ingredients-480x270.jpg"
+  ],
+  "page_text": "This post contains affiliate links.\nHarvest Chicken Skillet with Sweet Potatoes and Brussels Sprouts is one of the most popular recipes on my site, and it’s not hard to see why. It will satisfy your taste buds in the best way, fulfill your desire for a nutritious meal, and leave you with only one skillet to clean up afterward.\nThe original version of harvest chicken skillet with sweet potatoes, Brussels sprouts, and sautéed apples first appeared in my recipe archives nearly 10 years ago (!!), when I was still snapping haphazard recipe photos with my non-smartphone.\nFast forward to today, and this harvest chicken recipe is still one of my (and your) favorites!\nIn addition to being an undeniably simple one-pan recipe, it’s also incredibly cozy and delicious.\nThe fall-inspired flavors will wrap you in a hug so comforting, you’ll want to keep going back for more.\nFrom the creaminess of the sweet potatoes to the savoriness of the bacon to the sweetness of the apples, this easy skillet meal truly has it all.\nPlus, you have the added bonus of easy cleanup (SCORE!).\nIt’s also Paleo and Whole30 approved, so if you are following either diet, you can enjoy it too.\nWith this chicken sweet potato Brussels sprouts skillet, you can sneak oodles of veggies, lean protein, and fruit into one single meal.\nThat’s my kind of multitasking!\n5 Star Review\n“My family has made this recipe every fall for 4 years now. It has SO much flavor and is perfect for leftovers! It’s a crowd-pleaser for sure.”\n— Rory —\nHow to Make Harvest Chicken Skillet with Sweet Potatoes and Brussels Sprouts\nThis harvest chicken breast skillet recipe features all of my favorite fall ingredients—sweet potatoes, apples, Brussels sprouts, and a touch of cinnamon—along with one of my favorite year-round ingredients, BACON.\nI love that it’s made in a single pan, is healthy and filling, and reheats well too (just like this Sweet Potato Pasta ).\nPssst . If you’re a fellow lover of bacon and Brussels sprouts, give these Maple Bacon Brussels Sprouts a try.\nThe Ingredients\nChicken Breasts . A source of lean protein with mild flavor, chicken breasts are a healthy and versatile ingredient. I love how well they pair with the bacon and veggies.\nSubstitution Tip\nYou can also make this recipe with diced boneless, skinless chicken thighs or diced pork tenderloin.\nBacon . This bacon harvest chicken skillet wouldn’t be complete without the pieces of salty, crispy thick-cut bacon.\nBrussels Sprouts . Sautéed Brussels sprouts are just as yummy as roasted Brussels sprouts with garlic . In the pan, they become caramelized on the outside and melt-in-your-mouth tender on the inside. Brussels sprouts are rich in fiber, vitamins, and antioxidants.\nSweet Potato . One of my go-to fall veggies. They’re naturally sweet and packed with vitamins.\nGranny Smith Apples . Granny Smith apples are ideal for this recipe because they will hold up during the cooking process. Their crisp texture and tart flavor are ideal complements to the more creamy, savory elements in this dish.\nFresh Thyme . For a touch of fresh, savory herb flavor.\nCinnamon . The secret cozy ingredient that makes this dish extra comforting. It’s especially delicious with the sweet potatoes.\nThe Directions\nBrown the chicken. Remove it to a paper towel-lined plate. Cook the bacon, then remove it to a paper towel-lined plate. Remove most of the bacon drippings from the pan.\nSaute the Brussels sprouts, sweet potato, and onion in the bacon drippings.\nStir in the apples, garlic, thyme, and cinnamon. Add the broth. Bring to a boil, then return the chicken to the skillet with the remaining broth. Cook for a few minutes. Stir in the bacon and ENJOY!\nStorage Tips\nTo Store . Refrigerate leftovers in an airtight storage container for up to 3 days. The bacon will soften a little, but it will still be yummy.\nTo Reheat . Gently rewarm leftovers in a skillet on the stovetop over medium-low heat or in the microwave, adding a splash of chicken stock to keep it from drying out.\nMeal Prep Tip\nUp to 1 day in advance, cut the chicken into cubes and chop the veggies. Refrigerate each in a separate airtight storage container.\nLeftover Ideas\nEnjoy leftovers from this chicken skillet over a bed of spaghetti squash (use my easy Crockpot Spaghetti Squash or Roasted Spaghetti Squash method) or farro (just like in my Warm Brussels Sprouts Salad ). To turn leftovers into a hearty harvest chicken salad, toss them with some spinach.\nApple Walnut Salad\nRosemary Olive Oil Bread\nSauteed Cabbage\nRecommended Tools to Make this Recipe\nCast Iron Skillet . A must-have kitchen tool! This is another excellent, more budget-friendly option.\nNon-Slip Cutting Board . This cutting board will stay put while you chop.\nVegetable Peeler . Makes light work of peeling potatoes, carrots, apples, and more.\nFrequently Asked Questions\nCan I Use a Red Apple Variety?\nGranny Smith apples are wonderful in this recipe because they hold up well during cooking and have great flavor. However, I think you could use any firm, crisp variety of red apples with good results.\nCan I Omit the Cinnamon?\nThe cinnamon adds a wonderful warmth and coziness to the dish, but you can omit it if you prefer.\nWhat Can I Use Instead of Brussels Sprouts?\nFor a swap with a similar flavor profile, try using cabbage. I think you could also substitute the Brussels sprouts for broccoli florets (I’d recommend adding the florets in with the apples).\nSave Saved Review\n396k Pinterest Facebook Email\n396k\nSHARES\nPrint\nHarvest Chicken Skillet with Sweet Potatoes and Brussels Sprouts\n4.74 From 181 reviews . Help us out! Review HERE . Help out & review HERE\nAUTHOR: Erin Clarke\nPrep: 25 minutes mins\nCook: 25 minutes mins\nTotal: 50 minutes mins\nServings: 4 servings\nSave Saved Review\n396k Pinterest Facebook Email\n396k\nSHARES\nPrint\nAdd Well Plated to Google Favorites\nVideo\nWith sweet potatoes, apples, Brussels sprouts and bacon, this healthy Paleo and Whole30 approved chicken skillet is packed with flavor and delivers every food group in one pan!\nEmail Me the Recipe!\nFrom time to time, we’ll send you Well Plated emails. You can unsubscribe anytime. Have an account? Log In .\nIngredients\n1x 2x 3x\n1 tablespoon extra-virgin olive oil\n1 pound boneless, skinless chicken breasts cut into 1/2-inch cubes\n1 teaspoon kosher salt divided\n½ teaspoon ground black pepper\n4 slices thick-cut bacon chopped\n3 cups Brussels sprouts trimmed and quartered (about 3/4 pound)\n1 medium sweet potato peeled and cut into 1/2 inch cubes (about 8 ounces)\n1 medium onion chopped\n2 Granny Smith apples peeled, cored and cut into 3/4 inch cubes\n4 cloves garlic minced (about 2 teaspoons)\n2 teaspoons chopped fresh thyme or 1/2 teaspoon dried thyme\n1 teaspoon ground cinnamon\n1 cup reduced-sodium chicken broth divided\nInstructions\nSHOW IMAGES\nHeat the olive oil in a large, nonstick or cast iron skillet over medium high, until hot and shimmering. Add the chicken, 1/2 teaspoon kosher salt, and black pepper. Cook until lightly browned and cooked through, about 5 minutes. Transfer to plate lined with paper towels.\nReduce skillet heat to medium low. Add the chopped bacon and cook until crisp and brown and the fat has rendered, about 8 minutes. With a slotted spoon, transfer the bacon to a paper towel-lined plate (I simply laid another paper towel on top of the plate with the chicken, then stacked the bacon on that). Discard all but 1 1/2 tablespoons bacon drippings from the pan.\nIncrease skillet heat back to medium high. Add Brussels sprouts, sweet potato, onion, and remaining 1/2 teaspoon salt. Cook, stirring occasionally, until crisp-tender and the onions are beginning to look translucent, about 10 minutes.\nStir in the apples, garlic, thyme, and cinnamon. Cook 30 seconds, then pour in 1/2 cup of the broth. Bring to a boil and cook until evaporated, about 2 minutes. Add the reserved chicken and remaining 1/2 cup broth. Cook until heated through, about 2 minutes. Stir in reserved bacon and serve warm.\nNotes\nTO STORE : Refrigerate leftovers in an airtight storage container for up to 3 days. The bacon will soften a little, but it will still be yummy.\nTO REHEAT : Gently rewarm leftovers in a skillet on the stovetop over medium-low heat or in the microwave, adding a splash of chicken stock to keep it from drying out.\nNutrition\nServing: 1 (of 4) Calories: 397 kcal Carbohydrates: 35 g Protein: 31 g Fat: 16 g Saturated Fat: 4 g Polyunsaturated Fat: 2 g Monounsaturated Fat: 7 g Trans Fat: 1 g Cholesterol: 87 mg Potassium: 1089 mg Fiber: 7 g Sugar: 15 g Vitamin A: 8656 IU Vitamin C: 68 mg Calcium: 81 mg Iron: 2 mg\nSheet Pan Chicken with Sweet Potatoes Apples and Brussels Sprouts\nApple Cider Chicken\nQuick Chicken Sweet Potato Kale Skillet with Cranberries and Goat Cheese\nAir Fryer Chicken Breast\nBaked Salmon\nSlow Cooker Honey Garlic Chicken\nGround Beef and Potatoes\nDid you try this recipe?\nI want to see!\nFollow @wellplated on Instagram, snap a photo, and tag it #wellplated . I love to know what you are making!\nErin Clarke\nHi, I’m Erin Clarke, cookbook author and the home cook behind Well Plated. I’ve helped millions of people cook healthier meals that actually taste amazing and sold over 220,000 books! I’m here to help you save time, dirty fewer dishes, and feel great about what you’re eating, without overthinking it. Welcome!\nLearn more about Erin\nLeave a Comment Cancel reply\nDid you make this recipe?\nDon't forget to leave a review!\nComments\nLeave a comment\nAll Comments (431)\nMost Helpful (4)\nWe absolutely loved it! Could eat that every week!!!\nReply\nGreat to hear! Thank you NancyM!\nReply\nMade it, loved it! I think I would omit the 2nd addition of broth. I didn’t think mine needed it.\nReply\nGlad to hear you enjoyed it, Bree! Thank you!\nReply\nThis worked exactly as written, thanks!\nReply\nHello ! this recipe is specially tasty ! But…. I surely had a “problem” with Instruction no. 3… sweet potatoes and onions were cooked a long time before brussel sprouts !!! And the brussel sprout were particularly small… and firm ! Next time, because there will be a next time, I think I will cook the brussel sproutsat least 10 minutes in water before. And I like them “al dente” !\nThank you for that very original and tasty recipe !\nDoris B\n1\nReply\nThanks for the feedback, Doris!\nReply\nFor some reason mine turned out all mushy even though I followed the instructions exactly. It looks pretty gross but tastes okay.\n1\nReply\nI’m sorry to hear you had problems with the recipe, Katherine. It has worked well for myself (and others) and I wished it would have been a hit for you too. It sounds like it might of been overcooked or the heat not high enough to sautee everything up. Hope this helps!\nReply\nSame. Would make again, but plan to toss everything with EVOO & seasonings, and then roast in a large pan with bacon pieces laid atop. I think they may yield more of a crispy texture I prefer.\nReply\nSuper great recipe. Mine didn’t turn out as pretty as the picture but it was super yummy! It is kind of a lengthy one with all the chopping but so worth it! Can’t wait to make this for the fall!\nReply\nGreat to hear, thank you Emily!\nReply\nLots of chopping, but so worth it! Delicious! Thank you\nReply\nGlad you enjoyed it Jeannie! Thank you!\nReply\nLove this one. I have made this several times now. I usually add a bit of regular potato as well as the sweet potato.\nReply\nSo glad you enjoyed the recipe! Thank you for this kind review, Suz!\nReply\nMade this tonight and teenage son approved even though I forgot to add the bacon drippings back in.\nReply\nSo happy to hear! Thank you Kerrie!\nReply\nDelicious recipe! I added a dash of bourbon to deglaze the pan and a little nutmeg and a little maple syrup at the end.\nReply\nI just made this and I’m standing at the stove sneaking bites in before I plate it up for my family. It smells amazing and tastes just as good as it smells! I love this combination of flavors – fall in a skillet!\nReply\nDefinitely something we all do! ;) Thank you Emily!\nReply\nI want to roast the sweet potatoes? How would that change the recipe? Should I omit half of the chicken broth?\nReply\nHi Nabila! I’ve only tested the recipe as is so it would be hard for me to say exactly how to change the recipe. Maybe stir the sweet potatoes at the end? I’d probably keep the same amount. If you decide to experiment I’d love to know how it goes.\n1\nReply\nHi there, was just wondering if there was another veggie that I could substitute for the brusel sprouts? This looks amazing but my house isn’t a fan of them.\nReply\nHi Jodie! I actually covered this in the post. For a swap with a similar flavor profile, try using cabbage. I think you could also substitute the Brussels sprouts for broccoli florets (I’d recommend adding the florets in with the apples). Hope this helps!\nReply\nIt says to put onions, sweet potato, and brussels in at once….NO!\nYou put onions in last as they cook faster…learned this the hard way\n2\nReply\nSorry to hear that you had trouble with the recipe, E. The amounts and timing have worked well for myself (and others) so I wished it would have been a hit for you too! I know it can be so disappointing to try a new recipe and it does not turn out for you.\nReply\nVery tasty! Followed recipe as written. Worth all the chopping 😋\nThank you.\nReply\nThank you Michelle!\nReply\nI just made this for the first time, and I love it! The flavors meld so well. I’ll definitely be making it again!\nReply\nHi Lisa! So glad you enjoyed the recipe! Thank you for this kind review!\nReply\nLoad More Comments\nHi Nabila! I’ve only tested the recipe as is so it would be hard for me to say exactly how to change the recipe. Maybe stir the sweet potatoes at the end? I’d probably keep the same amount. If you decide to experiment I’d love to know how it goes.\n1\nFor some reason mine turned out all mushy even though I followed the instructions exactly. It looks pretty gross but tastes okay.\n1\nHello ! this recipe is specially tasty ! But…. I surely had a “problem” with Instruction no. 3… sweet potatoes and onions were cooked a long time before brussel sprouts !!! And the brussel sprout were particularly small… and firm ! Next time, because there will be a next time, I think I will cook the brussel sproutsat least 10 minutes in water before. And I like them “al dente” !\nThank you for that very original and tasty recipe !\nDoris B\n1\nIt says to put onions, sweet potato, and brussels in at once….NO!\nYou put onions in last as they cook faster…learned this the hard way\n2",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://www.wellplated.com/chicken-apple-sweet-potato-and-brussels-sprouts-skillet/"
+}

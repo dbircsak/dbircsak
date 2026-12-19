@@ -1,0 +1,134 @@
+{
+  "recipe_id": "5dfc54322043f5b2",
+  "source_url": "https://flavormosaic.com/mexican-wedding-cookies/",
+  "boards": [
+    "Desserts"
+  ],
+  "pins": [
+    {
+      "board": "Desserts",
+      "pin_url": "https://www.pinterest.com/pin/183169909835975274/",
+      "pin_title": "This may contain: powdered doughnuts piled on top of each other with pecans in the background"
+    }
+  ],
+  "collected_at": "2026-12-19T05:56:22.182044+00:00",
+  "page_title": "Mexican Wedding Cookies (Christmas Snowballs) - Flavor Mosaicmenu iconsearch icon",
+  "publisher": "Flavor Mosaic",
+  "canonical_hint": "https://flavormosaic.com/mexican-wedding-cookies/",
+  "recipe_data": [
+    {
+      "name": "Mexican Wedding Cookies (Christmas Snowballs) Recipe",
+      "description": "Mexican Wedding Cookies, AKA Christmas Snowballs, Russian Tea Cookies, are butter pecan shortbread cookies coated in powdered sugar that melts in your mouth with sweet buttery goodness.",
+      "author": {
+        "@type": "Person",
+        "name": "Michele @ Flavor Mosaic",
+        "url": "https://flavormosaic.com/about-this-blog/"
+      },
+      "recipeIngredient": [
+        "1 cup (16 Tablespoons or 2 sticks) unsalted butter (room temperature)",
+        "½ cup confectioners sugar (sifted)",
+        "1 teaspoon vanilla extract",
+        "½ teaspoon almond extract",
+        "2 cups (about 240 - 250 grams or 8.5 ounces) all purpose flour (sifted)",
+        "½ teaspoon salt",
+        "1 cup pecans or walnuts (chopped)",
+        "1 cup confectioners sugar (sifted - for rolling cookies in)"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Preheat the oven to 350° F. Spray a cookie sheets with nonstick cooking spray.",
+          "name": "Preheat the oven to 350° F. Spray a cookie sheets with nonstick cooking spray.",
+          "url": "https://flavormosaic.com/?p=82248#wprm-recipe-57084-step-0-0"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Place the room temperature butter in a stand mixer and add the powdered sugar and vanilla and almond extract.  Beat till well combined.",
+          "name": "Place the room temperature butter in a stand mixer and add the powdered sugar and vanilla and almond extract.  Beat till well combined.",
+          "url": "https://flavormosaic.com/?p=82248#wprm-recipe-57084-step-0-1",
+          "image": "https://flavormosaic.com/wp-content/uploads/2021/10/Mexican-Wedding-Cookies-3.jpg"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Sift the flour and salt into the butter and beat on medium speed.  It will take a minute or two to combine well as the dough will be thick.",
+          "name": "Sift the flour and salt into the butter and beat on medium speed.  It will take a minute or two to combine well as the dough will be thick.",
+          "url": "https://flavormosaic.com/?p=82248#wprm-recipe-57084-step-0-2",
+          "image": "https://flavormosaic.com/wp-content/uploads/2021/10/Mexican-Wedding-Cookies-10.jpg"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Add in the chopped pecans and mix.",
+          "name": "Add in the chopped pecans and mix.",
+          "url": "https://flavormosaic.com/?p=82248#wprm-recipe-57084-step-0-3",
+          "image": "https://flavormosaic.com/wp-content/uploads/2021/10/Mexican-Wedding-Cookies-15.jpg"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Scoop 1 tablespoon of dough and roll it into a ball.  Place on the cookie sheet. Repeat for each cookie.",
+          "name": "Scoop 1 tablespoon of dough and roll it into a ball.  Place on the cookie sheet. Repeat for each cookie.",
+          "url": "https://flavormosaic.com/?p=82248#wprm-recipe-57084-step-0-4",
+          "image": "https://flavormosaic.com/wp-content/uploads/2021/10/Mexican-Wedding-Cookies-20.jpg"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Place the cookie sheet with the cookies in the oven and bake for 10-12 minutes.",
+          "name": "Place the cookie sheet with the cookies in the oven and bake for 10-12 minutes.",
+          "url": "https://flavormosaic.com/?p=82248#wprm-recipe-57084-step-0-5",
+          "image": "https://flavormosaic.com/wp-content/uploads/2021/10/Mexican-Wedding-Cookies-22.jpg"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Cool the baked cookies, then roll each one generously in the powdered sugar.",
+          "name": "Cool the baked cookies, then roll each one generously in the powdered sugar.",
+          "url": "https://flavormosaic.com/?p=82248#wprm-recipe-57084-step-0-6",
+          "image": "https://flavormosaic.com/wp-content/uploads/2021/10/Mexican-Wedding-Cookies-26.jpg"
+        }
+      ],
+      "prepTime": "PT20M",
+      "cookTime": "PT10M",
+      "totalTime": "PT30M",
+      "recipeYield": [
+        "36",
+        "36 cookies"
+      ],
+      "recipeCategory": [
+        "Dessert"
+      ],
+      "recipeCuisine": [
+        "American",
+        "Mexican"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "calories": "97 kcal",
+        "carbohydrateContent": "8 g",
+        "proteinContent": "1 g",
+        "fatContent": "7 g",
+        "saturatedFatContent": "3 g",
+        "transFatContent": "1 g",
+        "cholesterolContent": "14 mg",
+        "sodiumContent": "33 mg",
+        "fiberContent": "1 g",
+        "sugarContent": "5 g",
+        "unsaturatedFatContent": "3 g",
+        "servingSize": "1 serving"
+      },
+      "image": [
+        "https://flavormosaic.com/wp-content/uploads/2021/07/Mexican-Wedding-Cookies-46.jpg",
+        "https://flavormosaic.com/wp-content/uploads/2021/07/Mexican-Wedding-Cookies-46-500x500.jpg",
+        "https://flavormosaic.com/wp-content/uploads/2021/07/Mexican-Wedding-Cookies-46-500x375.jpg",
+        "https://flavormosaic.com/wp-content/uploads/2021/07/Mexican-Wedding-Cookies-46-480x270.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://flavormosaic.com/wp-content/uploads/2021/07/Mexican-Wedding-Cookies-46.jpg",
+    "https://flavormosaic.com/wp-content/uploads/2021/07/Mexican-Wedding-Cookies-46-500x500.jpg",
+    "https://flavormosaic.com/wp-content/uploads/2021/07/Mexican-Wedding-Cookies-46-500x375.jpg",
+    "https://flavormosaic.com/wp-content/uploads/2021/07/Mexican-Wedding-Cookies-46-480x270.jpg"
+  ],
+  "page_text": "This post may contain affiliate links. Please read our disclosure policy .\nButtery, nutty ball-shaped shortbread cookies rolled in powdered sugar that melt in your mouth.\nYou might also know them as Snowballs, Russian Tea Cakes, or Pecan Sandies (close cousins).\nThey’re holiday heroes, wedding-staple-adjacent, and they vanish fast on any Christmas cookie tray.\nTable of Contents\nWhy You’ll Love This Recipe\nRecipe at a Glance\nIngredient Notes and Substitutions\nEquipment You'll Need\nInstructions\nPro Tips\nVariations and Substitutions\nMexican Wedding Cookies vs. Other Cookies\nHow To Store & Freeze Mexican Wedding Cookies\nFrequently Asked Questions (FAQs)\nChristmas Cookie Tray Tips\nA Short History\nMore Holiday Cookies to Try\nRecipe\nReviews\nWhy You’ll Love This Recipe\nMelt-in-your-mouth texture thanks to buttery shortbread and classic chopped pecans, making them perfect pecan wedding cookies\nQuick and easy : No chill time required, done in under 30 minutes\nPerfect for holidays and celebrations : Christmas, weddings, showers, and gifting\nCustomizable : Includes a nut-free version and flavor twists\nRecipe at a Glance\nTexture : tender, sandy, melt-in-your-mouth\nFlavor : buttery shortbread with toasted nutty crunch\nShape : rolled into balls\nDifficulty : easy\nPerfect for : Christmas trays, weddings, showers, coffee breaks\nFreezer-friendly : yes ( see FAQ )\nIngredient Notes and Substitutions\nUnsalted Butter: Use high-quality unsalted butter for best results. European-style butter (like Kerrygold) has a higher butterfat content, which creates a richer flavor and slightly softer texture. Avoid margarine: it’s missing that creamy, melt-in-your-mouth quality.\nConfectioners Sugar (Powdered Sugar): Sift before mixing and rolling to avoid clumps. This fine sugar gives the cookies their smooth dough and snowy coating.\nVanilla Extract: Real vanilla offers the deepest flavor. You can also use Mexican vanilla for a warm, aromatic twist. Avoid imitation vanilla if possible.\nAlmond Extract: Optional but recommended for extra depth. A little goes a long way.\nAll-Purpose Flour: Sift to lighten and aerate the flour. Stick to all-purpose; bread flour is too strong and cake flour is too soft.\nSalt: Enhances flavor and balances sweetness.\nPecans or Walnuts: Pecans are traditional in the U.S. South and Mexico; walnuts are used in many European versions. Toast them first for extra flavor-either in a dry skillet over medium heat for 3 to 5 minutes, stirring frequently, or on a baking sheet at 300°F for 8 to 10 minutes, tossing halfway through. Let them cool before adding to the dough.\nExtra Confectioners Sugar (for rolling): Don't skimp. This outer layer gives the cookies their \"snowball\" appeal. Roll once while warm, then again once fully cool.\nEquipment You'll Need\nStand mixer or hand mixer\nMixing bowls\nSifter or fine mesh strainer\nCookie scoop (1 tablespoon size)\nBaking sheet\nCooling rack\nInstructions\nPreheat the oven to 350°F. Spray cookie sheets with nonstick cooking spray.\nIn a stand mixer, cream together the room-temperature butter, ½ cup powdered sugar, vanilla, and almond extract until well combined.\nSift the flour and salt into the butter mixture and beat on medium speed. The dough will be thick.\nAdd chopped pecans and mix until fully incorporated.\nScoop 1 tablespoon of dough and roll into a ball. Place on cookie sheet. Repeat.\nBake for 10 to 12 minutes, until set.\nCool baked cookies for 10 to 15 minutes on the baking sheet before rolling. They should be cool enough to handle but still warm to the touch for the best sugar adhesion.\nRoll each cookie generously in powdered sugar.\nPro Tips\nCooled Butter (But Not Cold): It’s important to let the butter sit out to cool to room temperature (about 67°F. or 19°C.) before starting the recipe.\nToo cold, the cookies can be excessively crumbly;\nToo warm , and the cookies spread too much.\nCool, then roll : Let cookies cool 10 to 15 minutes before coating. Too hot and the sugar melts; too cold and it won't stick.\nUniform Size and Shape of Cookies : Use a cookie scoop for even-sized balls that bake uniformly.\nEasier Mixing: A stand mixer makes thick shortbread dough easier to handle. A hand mixer works too with a little extra effort.\nFeeling sticky, chill: If dough feels soft or sticky, cover and chill for 15 to 30 minutes before rolling.\nVariations and Substitutions\nNut-Free Version: Omit pecans or walnuts. Use mini chocolate chips or toasted sunflower seeds instead.\nFlavor Twists: Add a pinch of cinnamon or citrus zest to the dough.\nOther Nuts: Walnuts, almonds, or hazelnuts work well too.\nMexican Wedding Cookies vs. Other Cookies\nMexican Wedding Cookies\nNuts ? Yes\nShape : Balls\nCoating : Powdered sugar\nTexture : Buttery shortbread\nNotable : Family-favorite for holidays and celebrations; melt-in-your-mouth texture\nPecan Sandies\nNuts? Yes\nShape : Discs\nCoating: None\nTexture : Crumbly\nNotable : Often commercially produced; no sugar coating\nItalian Wedding Cookies\nNuts? Varies\nShape : Balls\nCoating : Glazed or powdered\nTexture : Sometimes cakier\nNotable : Often lemon or anise flavored with a soft, cake-like bite\nGreek Kourabiedes\nNuts ? Often almonds\nShape : Crescents or balls\nCoating : Powdered sugar\nTexture : Crumbly\nNotable : Flavored with brandy or ouzo for a festive touch\nHow To Store & Freeze Mexican Wedding Cookies\nStoring: Store in an airtight container at room temperature for up to a week. Do not refrigerate because the powdered sugar on the cookies can melt and make them soggy.\nFreezing: After the cookies have cooled, but before coating with powdered sugar, you can “flash freeze” the cookies on a sheet pan. This means placing the uncoated cookies on a sheet pan, cover the cookies with parchment or wax paper between layers to prevent sticking or crushing. Then transfer the uncoated cookies to a freezer-safe, airtight container to freeze for up to 2 to 3 months.\nThawing: Remove the container of cookies and place on a counter at room temperature for about 2 hours. Leave the lid on to prevent condensation on the cookies. Then you can roll the thawed cookies in the powdered sugar before serving.\nFrequently Asked Questions (FAQs)\nAre Mexican Wedding Cookies and Snowball Cookies the same?\nYes-just different names for similar buttery, powdered-sugar-coated shortbread cookies.\nWhat are they called in Spanish?\nPolvorones de Nuez means dust – fitting for these crumbly, powder-dusted treats.\nWhy are my cookies crumbly?\nThese cookies will be a little crumbly. However, if it is overly crumbly to where they fall apart easily and won’t hold their shape. Then it could be that 1) the butter was too cold, or 2) there was too much flour and not enough butter.\nWhy did my cookies flatten?\nIt is likely that 1) the temperature of the butter was too warm, or 2) possibly the butter to flour ratio was off; too much butter or not enough flour. For the most accurate measurement, weigh the flour on a scale either in grams or ounces (about 240 grams or 8.5 ounces) for this recipe.\nCan I make them without nuts?\nYes! See variation above using chocolate chips or seeds.\nCan Mexican Wedding Cookies be frozen?\nAbsolutely. Freeze uncoated cookies for up to 2 months. Thaw at room temp for a few hours or overnight in the refrigerator, then roll in fresh powdered sugar before serving.\nAre they Christmas cookies?\nDefinitely. They're classics on holiday cookie trays and make beautiful edible gifts.\nHow do I make uniform wedding cookie balls?\nUse a 1-tablespoon cookie scoop and roll each ball by hand. A chilled dough can also help with shaping.\nChristmas Cookie Tray Tips\nRoll cookies twice in powdered sugar for extra snowy effect.\nAdd cinnamon or nutmeg to the sugar for a holiday spice.\nPackage in cookie tins with wax paper for festive gifts.\nA Short History\nThese cookies go by many names around the world: Mexican Wedding Cookies, Russian Tea Cakes, Snowballs, and more. They're all variations on a nutty, buttery shortbread-style cookie rolled in powdered sugar.\nIn Mexico, they're known as Polvorones de Nuez , often served not just at weddings, but at quinceañeras, baptisms, Christmas gatherings, and other family celebrations . The Spanish name \"Polvorones\" comes from polvo (dust), referring to their crumbly texture and sugar-dusted exterior.\nSimilar cookies were popular in Europe as tea-time treats , especially in Eastern Europe and the Mediterranean, and were brought to the Americas through cultural exchange. During the Cold War, the name \"Russian Tea Cakes\" fell out of favor in the U.S., and \"Mexican Wedding Cookies\" became more widely used.\nMore Holiday Cookies to Try\nChristmas Shortbread Thumbprint Cookies\nShortbread Chocolate-Filled Christmas Cookies\nChocolate Peppermint Cookies\nOld-Fashioned Chocolate Crinkle Cookies\nMolasses Crinkle Cookies\nReady to bake? These sweet little snowballs are quick to make and impossible to resist. Perfect for your next celebration, or just a cozy afternoon treat.\nRecipe\nMexican Wedding Cookies (Christmas Snowballs) Recipe\nBy Michele @ Flavor Mosaic\n4.64 from 11 votes\nMexican Wedding Cookies, AKA Christmas Snowballs, Russian Tea Cookies, are butter pecan shortbread cookies coated in powdered sugar that melts in your mouth with sweet buttery goodness.\nPrint\nPin\nSave Saved!\nAdd as Google trusted source\nPrep Time 20 minutes minutes\nCook Time 10 minutes minutes\nTotal Time 30 minutes minutes\nServings 36 cookies\nCalories 97\nVideo\nIngredients\n▢ 1 cup (16 Tablespoons or 2 sticks) unsalted butter room temperature\n▢ ½ cup confectioners sugar sifted\n▢ 1 teaspoon vanilla extract\n▢ ½ teaspoon almond extract\n▢ 2 cups (about 240 – 250 grams or 8.5 ounces) all purpose flour sifted\n▢ ½ teaspoon salt\n▢ 1 cup pecans or walnuts chopped\n▢ 1 cup confectioners sugar sifted – for rolling cookies in\nInstructions\nPreheat the oven to 350° F. Spray a cookie sheets with nonstick cooking spray.\nPlace the room temperature butter in a stand mixer and add the powdered sugar and vanilla and almond extract. Beat till well combined.\n1 cup (16 Tablespoons or 2 sticks) unsalted butter, ½ cup confectioners sugar, 1 teaspoon vanilla extract, ½ teaspoon almond extract\nSift the flour and salt into the butter and beat on medium speed. It will take a minute or two to combine well as the dough will be thick.\n2 cups (about 240 – 250 grams or 8.5 ounces) all purpose flour, ½ teaspoon salt\nAdd in the chopped pecans and mix.\n1 cup pecans or walnuts\nScoop 1 tablespoon of dough and roll it into a ball. Place on the cookie sheet. Repeat for each cookie.\nPlace the cookie sheet with the cookies in the oven and bake for 10-12 minutes.\nCool the baked cookies, then roll each one generously in the powdered sugar.\n1 cup confectioners sugar\nTried this recipe? Please Rate this Recipe !\nNotes\nIt’s important to use cool, room temperature butter to start with. Therefore, take the butter out about 30 minutes before you start the recipe.\nMake sure that your cookies have cooled somewhat prior to rolling them in the powdered sugar otherwise the powdered sugar will melt from the heat of the freshly baked cookies. At the same time, if your cookies are completely cooled before you coat them, there is a chance that the sugar won't stick to the cookies properly.\nIf you're struggling to roll your raw cookie balls into smooth balls, consider chilling the dough first in the refrigerator. This will make the dough firmer which will make it easier to roll.\nI always prefer using a standing mixer when it comes to mixing thicker dough such as shortbread – it's just that much easier. If you don't have a standing mixer then use a handheld mixer – it will work just as well but may require a little extra arm work!\nThese Mexican wedding cookies are perfect for special occasions or holidays. Consider whipping up a batch for Christmas, weddings and baby showers, parties, high tea with the girls, or as boxed gifts to friends and family!\nUsing a cookie scoop is a great way to ensure that you make uniform-sized cookie balls for these wedding cookies.\nNutrition\nCalories: 97 kcal | Carbohydrates: 8 g | Protein: 1 g | Fat: 7 g | Saturated Fat: 3 g | Polyunsaturated Fat: 1 g | Monounsaturated Fat: 2 g | Trans Fat: 1 g | Cholesterol: 14 mg | Sodium: 33 mg | Potassium: 17 mg | Fiber: 1 g | Sugar: 5 g | Vitamin A: 159 IU | Vitamin C: 1 mg | Calcium: 4 mg | Iron: 1 mg\nMichele Feuerborn\nHi, I’m Michele Feuerborn, a home cook with 25+ years experience, and former AllRecipes Allstar, creating bold & easy Southern, Mexican, Tex-Mex, and Instant Pot recipes. Featured in publications like Parade and BuzzFeed. Read More…\nMore American\n30 American Restaurant Copycat Recipes\nBuffalo Chicken Bowl (With Rice)\nCranberry Crumb Bars\nChristmas Tree Charcuterie Board\nComments\nLove snowball cookies! Can’t wait to try these ones!\nReply\nThanks for the thorough instructions. These looked so delicious and they tasted even better. I am going to make double next time because the disappeared pretty quickly at my house!\nReply\nThis looks delicious. It kinda remind me the Middle eastern cookies at home where they also add powders on it.\nReply\nThese look like such fun cookies, they are perfect with a cup of tea.\nReply\nThese cookies are a holiday favorite of mine. So more-ish, I need to exercise self-control with these! YUM!\nReply\nI have been looking for a Mexican Wedding Cookie recipe every since my daughter made some in her baking class in school and brought them home. Your recipe looks pretty straight forward so will try it out. Thanks again for sharing this!\nReply\nHi Libby,\nYou’re welcome. I hope you like them.\nThanks,\nMichele\nReply\nDo you measure the sugar and flour before or after sifting?\nReply\nHi,\nI measured and then sifted.\nThanks,\nMichele\nReply\nThis is my 3rd time making these cookies. I made them for the Spanish speaking teachers at my sisters school. (Not trying to offend if I didn’t identify correctly). But I added a Rumchata drizzle and it kicked up the taste YUMMY!!! A great coffee cookie also. I’ll add these to my baking repertoire. Thank you for clear instructions.\nReply\nThey taste great but were more crumbly than I was hoping. Clearly, I did something different I just don’t know what. Either way, the recipe tastes wonderful. I just have to figure out why they crumbled. I will try them again.\nReply\n. How do I store them and how long will they keep?\nReply\nHi Maggie,\nI’m glad you like the cookies. You can store them in an airtight container for about a week.\nThanks,\nMichele\nReply\nNo need to worry about storing these ! They will be gone before you know it! I will double the batch next year. These were delicious and easy to make. I might cut down the sugar a bit as they are overall sweet, but they are melt in your mouth delicious!\nI had an aunt, years ago that made these but I never knew the recipe…we were allowed one only! Took me about 50 years to get this secret! Love them!\nReply\nCan’t wait to try. I want to make mini ones. Would I bake for the same time?\nReply\nHi Jackie,\nThanks for your question. In general, the smaller the cookies, the faster they cook. So I would watch the cookies while they bake and check them at about 6 minutes and, if they are not ready, keep checking them until they are done. It’s hard to give a specific time when I don’t know what the specific size of the cookies will be.\nHappy Baking,\nMichele\nReply\nExcellent recipe! I’ve made this recipe various times. A keeper for sure!\nReply\nHi Lee,\nI’m so happy you like this recipe. Thanks for sharing your experience with this recipe.\nMichele\nReply\nMade these today for Christmas and everyone loved them! Recipe will be added to my favorites!\nReply\nhow do they freeze if I want to make them ahead of time?\nThanks Tracy\nReply\nHi Tracey,\nGreat question!\nFreezing: After the cookies have cooled, but before coating, you can “flash freeze” the cookies on a sheet pan. This means placing the uncoated cookies on a sheet pan, cover the cookies with parchment or wax paper between layers to prevent sticking or crushing. Then transfer the uncoated cookies to a freezer-safe, airtight container to freeze for up to 2 to 3 months.\nThawing: Remove the container of cookies and place on a counter at room temperature for about 2 hours. Leave the lid on to prevent condensation on the cookies. Then you can roll the thawed cookies in the powdered sugar before serving.\nThanks,\nMichele\nReply\n4.64 from 11 votes ( 11 ratings without comment )\nLeave a Reply Cancel reply",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://flavormosaic.com/mexican-wedding-cookies/"
+}

@@ -1,0 +1,17 @@
+{
+  "recipe_id": "a15dc1d85c21f2cf",
+  "source_url": "http://thebitesizedbaker.com/2012/09/18/nutella-stuffed-browned-butter-chocolate-chip-cookies-with-sea-salt/",
+  "boards": [
+    "Desserts"
+  ],
+  "pins": [
+    {
+      "board": "Desserts",
+      "pin_url": "https://www.pinterest.com/pin/183169909816156038/",
+      "pin_title": "This may contain: two chocolate chip cookies stacked on top of each other"
+    }
+  ],
+  "collected_at": "2026-12-19T06:44:04.724123+00:00",
+  "status": "fetch_error",
+  "error": "<urlopen error [WinError 10054] An existing connection was forcibly closed by the remote host>"
+}

@@ -1,0 +1,220 @@
+{
+  "recipe_id": "1ef1ee1db4104a50",
+  "source_url": "https://www.kingarthurbaking.com/recipes/neapolitan-style-pizza-crust-recipe",
+  "boards": [
+    "Food"
+  ],
+  "pins": [
+    {
+      "board": "Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909837338152/",
+      "pin_title": "This may contain: a pizza sitting on top of a wooden cutting board next to a knife and fork"
+    }
+  ],
+  "collected_at": "2026-12-19T06:12:12.344111+00:00",
+  "page_title": "Neapolitan-Style Pizza Crust Recipe | King Arthur Baking",
+  "publisher": "King Arthur Baking",
+  "canonical_hint": "https://www.kingarthurbaking.com/recipes/neapolitan-style-pizza-crust-recipe",
+  "recipe_data": [
+    {
+      "name": "Neapolitan-Style Pizza Crust",
+      "description": "Our Pizza Flour is milled from 100% American-grown wheat to precise “00” standards: perfect for homemade Neapolitan-style pizza. Its silky smooth texture creates an easy-to-shape dough that yields a wonderfully chewy, crispy crust. This is destined to be your new go-to recipe for pizza night!",
+      "author": {
+        "@type": "Person",
+        "name": "King Arthur Test Kitchen",
+        "url": "https://www.kingarthurbaking.com/author/king-arthur-test-kitchen"
+      },
+      "recipeIngredient": [
+        "2 cups (232g) King Arthur ‘00’ Pizza Flour",
+        "1/8 teaspoon instant yeast or active dry yeast",
+        "1/2 teaspoon granulated sugar",
+        "1 1/4 teaspoons (8g) table salt",
+        "3/4 cup (170g) water, lukewarm, (105° to 115°F)"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "Step 1",
+          "text": "To make the dough: Weigh your flour; or measure it by gently spooning it into a cup, then sweeping off any excess. In a medium bowl, mix the dry ingredients, then add the water. Stir until just combined, making a rough but cohesive dough."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Step 2",
+          "text": "Cover the bowl and allow the dough to rise at room temperature overnight, for at least 12 hours and up to 24 hours. After being mixed (left) this dough probably won't double in size; instead it will simply become a bit puffy (right)."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "Step 3",
+          "text": "Place a rack in the center of your oven and preheat the oven to 500°F to 550°F (if your oven goes to 550°F) with a baking steel or stone inside. The position of the rack is important, particularly if you're using parchment paper — too close to the broiler (you need at least 8\" clearance) and the top of your pizza (and any visible edges of parchment) will burn before the bottom has had time to bake through. Make sure your oven is at the required temperature for at least 30 minutes before baking, so the steel or stone can fully preheat."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 4,
+          "name": "Step 4",
+          "text": "To shape the dough: Divide the dough in half (about 200g per piece). Working with one piece at a time, transfer the dough to a well-floured surface."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 5,
+          "name": "Step 5",
+          "text": "Stretch and fold it, as follows: holding onto the dough at both ends, pull one end away from the other, then fold it back onto itself. Repeat on the other side. The dough will likely be sticky — don't worry about it looking neat as you fold. Be sure to keep your hands floured as you work."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 6,
+          "name": "Step 6",
+          "text": "Repeat this process on the other side of the dough, so that all four corners of the dough have been stretched and folded."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 7,
+          "name": "Step 7",
+          "text": "Next, pull the ends of the dough towards the middle, then turn it over. Using your fingers, pull the dough under itself to make a smooth, round ball with the seams tucked into the bottom."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 8,
+          "name": "Step 8",
+          "text": "Repeat with the second piece of dough, and place each ball seam-side down into a floured bowl."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 9,
+          "name": "Step 9",
+          "text": "Cover the bowls and allow the dough to rise for 45 minutes to an hour, while your oven preheats. In colder weather, place the bowls on the stove top (above the preheating oven) to stay warm."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 10,
+          "name": "Step 10",
+          "text": "Generously flour a wooden peel, rubbing flour into the board to completely coat. If you're using a metal peel, or if this is your first attempt at homemade pizza, place a piece of parchment on your peel instead of using flour."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 11,
+          "name": "Step 11",
+          "text": "Scoop the risen dough onto a well-floured work surface seam-side down (a bowl scraper is helpful here), using care to shape it as round as possible for easier stretching. If the dough feels wet, use a generous dusting of flour on top. For dough that feels drier, use slightly less flour."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 12,
+          "name": "Step 12",
+          "text": "Use your fingertips to gently depress the dough, being careful not to touch the outer edge of the crust. This step is important — leaving the circumference untouched at this stage will result in a beautiful bubbly outer crust post-bake."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 13,
+          "name": "Step 13",
+          "text": "Again, using care to not touch the outermost edge of the crust, lift the pizza from the work surface and use your knuckles to gently stretch the dough into a 10\" to 12\" circle. If the dough is at all sticky, use more flour. Use two hands at once to gently move the dough in a circle, allowing gravity to perform the stretch. Let gravity do most of the work for you, as pulling will stretch the center more than the edges. If you find your dough is difficult to stretch, set it down on a floured surface for 5 to 10 minutes to allow the gluten to relax."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 14,
+          "name": "Step 14",
+          "text": "Move the dough to the floured peel (or floured sheet of parchment) and adjust it so none is hanging off the edge. Remember — if the dough is sticky when you put it on the peel, it will stick to the peel! Make sure it's well-floured."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 15,
+          "name": "Step 15",
+          "text": "If you're using parchment, trim the excess around the dough to prevent it from burning. To be safe we recommend trimming the paper flush with the dough, especially if your parchment's heat rating is below 500°F, as many are."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 16,
+          "name": "Step 16",
+          "text": "Lightly sauce the dough, then top with the cheese of your choice. Add additional toppings as desired."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 17,
+          "name": "Step 17",
+          "text": "If you're using a wooden peel, jiggle the uncooked pizza back and forth until it moves easily on the peel before quickly transferring it to the steel. If you're using parchment, gently slide the pizza and parchment onto the steel or stone. The parchment will blacken around any exposed edges but remain intact under the pizza."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 18,
+          "name": "Step 18",
+          "text": "Bake the pizza for approximately 6 minutes on the steel or 7 minutes on the stone (give or take)."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 19,
+          "name": "Step 19",
+          "text": "Turn on the oven’s top broiler and continue cooking the pizza for 2 to 3 minutes or until bubbly and charred around the edges. Keep a close eye on the pizza at this stage and rotate it as needed to prevent burning on the top. If you only have a bottom broiler (in a drawer underneath the oven), don't use it — there's not enough clearance (see \"tips,\" below). But no worries; even if you can't use a broiler you can simply bake your pie for a few minutes longer, and with a steel or stone it will turn out just fine. When the pizza is done baking, remove it from the oven and top it with fresh basil leaves, if desired."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 20,
+          "name": "Step 20",
+          "text": "Switch your oven back to bake mode and allow the steel or stone to reheat while you shape and top your second pizza. Bake the second pizza using the method described above (steps 17 through 19). Cool slightly before slicing and serving warm."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 21,
+          "name": "Step 21",
+          "text": "Storage information: This Neapolitan-style pizza is best enjoyed fresh from the oven but can be stored, covered, in the refrigerator for up to 3 days. Slices can be reheated in a 300°F oven for 5 to 10 minutes or until warm."
+        },
+        {
+          "@type": "HowToTip",
+          "text": "For a shorter-rise version of this recipe, proceed as follows: Increase the yeast to 1/2 teaspoon. After mixing the ingredients into a rough but cohesive dough, cover and let rest for 20 to 30 minutes. After this rest, grasp one edge of the dough, pull it up and out, and tuck it into the center. Give the bowl a quarter turn and repeat three more times, until you’ve gone all the way around. Cover and allow the dough to rise at room temperature for at least 8 hours; this can be done before leaving for work. When you're ready to bake pizza, follow the recipe above starting with preheating the oven and then dividing the dough in half."
+        },
+        {
+          "@type": "HowToTip",
+          "text": "Warning: DO NOT place your pizza under a broiler with less than 8\" of space between it and the cooking surface. Broiling instructions for this recipe are written for an oven equipped with a top broiler. If you have an oven where the broiler is on the bottom (usually in the bottom compartment of the oven) or on top in a smaller, separate compartment, make sure there's at least 8\" between the broiler and the cooking surface. If you can't use the broiler, preheat your oven and steel or stone as instructed, but bake your pizza (do not switch to “broil” mode) — you’ll need to add a few additional minutes to the cook time."
+        },
+        {
+          "@type": "HowToTip",
+          "text": "Why use parchment instead of flour on a metal peel? Releasing the dough from a wooden peel (even a generously floured one) takes some practice, and is even more difficult using a metal peel. Parchment is easier to use while you perfect your technique, and renders equally delicious crusts."
+        },
+        {
+          "@type": "HowToTip",
+          "text": "Make absolutely sure the pizza moves easily on the peel before you transfer it to the stone or steel. If you're using a wooden peel, be sure to apply your toppings quickly. The longer the dough sits on the peel, the more it'll want to stick. See baker Martin Philip's tips for loading pizza into the oven like a pro."
+        },
+        {
+          "@type": "HowToTip",
+          "text": "Join King Arthur baking ambassador Martin Philip as he makes grilled pizza using our '00' Pizza Flour. Watch Martin Bakes Grilled Pizza now."
+        },
+        {
+          "@type": "HowToTip",
+          "text": "The maximum temperature rating for most parchment paper is below 500°F, and at temperatures between 450°F and 500°F parchment’s exposed edges begin to char. To be safe, keep a close eye on anything being cooked at temperatures above 450°F (especially anything on an upper rack). Burned edges can also be minimized by trimming away excess parchment before baking."
+        }
+      ],
+      "prepTime": "PT15M",
+      "cookTime": "PT8M",
+      "totalTime": "P1DT0H30M",
+      "recipeYield": [
+        "16",
+        "two 10\" to 12\" pizzas"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "servingSize": "1 slice, no toppings (26g)",
+        "calories": "50 calories",
+        "carbohydrateContent": "10g",
+        "cholesterolContent": "0mg",
+        "fiberContent": "2g",
+        "proteinContent": "2g",
+        "sodiumContent": "180mg",
+        "sugarContent": "0g",
+        "fatContent": "0g",
+        "saturatedFatContent": "0g",
+        "transFatContent": "0g"
+      },
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://www.kingarthurbaking.com/sites/default/files/2023-07/Neapolitan-Pizza-0038.jpg"
+      }
+    }
+  ],
+  "photo_urls": [
+    "https://www.kingarthurbaking.com/sites/default/files/2023-07/Neapolitan-Pizza-0038.jpg"
+  ],
+  "page_text": "Neapolitan-Style Pizza Crust\nUpdated on June 4, 2025\n4.3 out of 5 stars 208 Reviews\nRecipe by\nKing Arthur Test Kitchen\nOur Pizza Flour is milled from 100% American-grown wheat to precise “00” standards: perfect for homemade Neapolitan-style pizza. Its silky smooth texture creates an easy-to-shape dough that yields a wonderfully chewy, crispy crust. This is destined to be your new go-to recipe for pizza night!\nDigital On-Demand Baking Class: Homemade Pizza: From Pan to Neapolitan\nInstructions\nHide images\nBake Mode\nOff On\nKeep screen from going dark\nTo make the dough: Weigh your flour; or measure it by gently spooning it into a cup, then sweeping off any excess. In a medium bowl, mix the dry ingredients, then add the water. Stir until just combined, making a rough but cohesive dough.\nCover the bowl and allow the dough to rise at room temperature overnight, for at least 12 hours and up to 24 hours.\nAfter being mixed (left) this dough probably won't double in size; instead it will simply become a bit puffy (right).\nPlace a rack in the center of your oven and preheat the oven to 500°F to 550°F (if your oven goes to 550°F) with a baking steel or stone inside. The position of the rack is important, particularly if you're using parchment paper — too close to the broiler (you need at least 8\" clearance) and the top of your pizza (and any visible edges of parchment) will burn before the bottom has had time to bake through. Make sure your oven is at the required temperature for at least 30 minutes before baking, so the steel or stone can fully preheat.\nTo shape the dough: Divide the dough in half (about 200g per piece). Working with one piece at a time, transfer the dough to a well-floured surface.\nStretch and fold it, as follows: holding onto the dough at both ends, pull one end away from the other, then fold it back onto itself. Repeat on the other side. The dough will likely be sticky — don't worry about it looking neat as you fold. Be sure to keep your hands floured as you work.\nRepeat this process on the other side of the dough, so that all four corners of the dough have been stretched and folded.\nNext, pull the ends of the dough towards the middle, then turn it over. Using your fingers, pull the dough under itself to make a smooth, round ball with the seams tucked into the bottom.\nRepeat with the second piece of dough, and place each ball seam-side down into a floured bowl.\nCover the bowls and allow the dough to rise for 45 minutes to an hour, while your oven preheats. In colder weather, place the bowls on the stove top (above the preheating oven) to stay warm.\nGenerously flour a wooden peel, rubbing flour into the board to completely coat. If you're using a metal peel, or if this is your first attempt at homemade pizza, place a piece of parchment on your peel instead of using flour.\nScoop the risen dough onto a well-floured work surface seam-side down (a bowl scraper is helpful here), using care to shape it as round as possible for easier stretching. If the dough feels wet, use a generous dusting of flour on top. For dough that feels drier, use slightly less flour.\nUse your fingertips to gently depress the dough, being careful not to touch the outer edge of the crust. This step is important — leaving the circumference untouched at this stage will result in a beautiful bubbly outer crust post-bake.\nAgain, using care to not touch the outermost edge of the crust, lift the pizza from the work surface and use your knuckles to gently stretch the dough into a 10\" to 12\" circle. If the dough is at all sticky, use more flour. Use two hands at once to gently move the dough in a circle, allowing gravity to perform the stretch. Let gravity do most of the work for you, as pulling will stretch the center more than the edges. If you find your dough is difficult to stretch, set it down on a floured surface for 5 to 10 minutes to allow the gluten to relax.\nMove the dough to the floured peel (or floured sheet of parchment) and adjust it so none is hanging off the edge. Remember — if the dough is sticky when you put it on the peel, it will stick to the peel! Make sure it's well-floured.\nIf you're using parchment, trim the excess around the dough to prevent it from burning. To be safe we recommend trimming the paper flush with the dough, especially if your parchment's heat rating is below 500°F, as many are.\nLightly sauce the dough, then top with the cheese of your choice. Add additional toppings as desired.\nIf you're using a wooden peel, jiggle the uncooked pizza back and forth until it moves easily on the peel before quickly transferring it to the steel. If you're using parchment, gently slide the pizza and parchment onto the steel or stone. The parchment will blacken around any exposed edges but remain intact under the pizza.\nBake the pizza for approximately 6 minutes on the steel or 7 minutes on the stone (give or take).\nTurn on the oven’s top broiler and continue cooking the pizza for 2 to 3 minutes or until bubbly and charred around the edges. Keep a close eye on the pizza at this stage and rotate it as needed to prevent burning on the top. If you only have a bottom broiler (in a drawer underneath the oven), don't use it — there's not enough clearance (see \"tips,\" below). But no worries; even if you can't use a broiler you can simply bake your pie for a few minutes longer, and with a steel or stone it will turn out just fine. When the pizza is done baking, remove it from the oven and top it with fresh basil leaves, if desired.\nSwitch your oven back to bake mode and allow the steel or stone to reheat while you shape and top your second pizza. Bake the second pizza using the method described above (steps 17 through 19). Cool slightly before slicing and serving warm.\nStorage information: This Neapolitan-style pizza is best enjoyed fresh from the oven but can be stored, covered, in the refrigerator for up to 3 days. Slices can be reheated in a 300°F oven for 5 to 10 minutes or until warm.\nTips from our Bakers\nFor a shorter-rise version of this recipe, proceed as follows: Increase the yeast to 1/2 teaspoon. After mixing the ingredients into a rough but cohesive dough, cover and let rest for 20 to 30 minutes. After this rest, grasp one edge of the dough, pull it up and out, and tuck it into the center. Give the bowl a quarter turn and repeat three more times, until you’ve gone all the way around. Cover and allow the dough to rise at room temperature for at least 8 hours; this can be done before leaving for work. When you're ready to bake pizza, follow the recipe above starting with preheating the oven and then dividing the dough in half.\nWarning: DO NOT place your pizza under a broiler with less than 8\" of space between it and the cooking surface. Broiling instructions for this recipe are written for an oven equipped with a top broiler. If you have an oven where the broiler is on the bottom (usually in the bottom compartment of the oven) or on top in a smaller, separate compartment, make sure there's at least 8\" between the broiler and the cooking surface. If you can't use the broiler, preheat your oven and steel or stone as instructed, but bake your pizza (do not switch to “broil” mode) — you’ll need to add a few additional minutes to the cook time.\nWhy use parchment instead of flour on a metal peel? Releasing the dough from a wooden peel (even a generously floured one) takes some practice, and is even more difficult using a metal peel. Parchment is easier to use while you perfect your technique, and renders equally delicious crusts.\nMake absolutely sure the pizza moves easily on the peel before you transfer it to the stone or steel. If you're using a wooden peel, be sure to apply your toppings quickly. The longer the dough sits on the peel, the more it'll want to stick. See baker Martin Philip's tips for loading pizza into the oven like a pro.\nJoin King Arthur baking ambassador Martin Philip as he makes grilled pizza using our '00' Pizza Flour. Watch Martin Bakes Grilled Pizza now.\nThe maximum temperature rating for most parchment paper is below 500°F, and at temperatures between 450°F and 500°F parchment’s exposed edges begin to char. To be safe, keep a close eye on anything being cooked at temperatures above 450°F (especially anything on an upper rack). Burned edges can also be minimized by trimming away excess parchment before baking.\nBaker’s Resources\nRecipe success guide\nBaking guides\nHigh-altitude baking\nBaker’s yeast\nIngredient weight chart\nTools & pans\nHow to measure flour\nSafe handling instructions\nShop\nRecommended for you\n4.8 out of 5 stars out of 5 stars 1138 Reviews Reviews\n'00' Pizza Flour\n$9.95\n4.9 out of 5 stars out of 5 stars 3176 Reviews Reviews\nSAF Red Instant Yeast\n$9.95\n4.9 out of 5 stars out of 5 stars 686 Reviews Reviews\nRed Star Active Dry Yeast\n$9.95\n4.9 out of 5 stars out of 5 stars 3582 Reviews Reviews\nAll-Purpose Flour\n$6.95\nFor more recipes like this subscribe to our newsletter\nView our privacy policy\nRecipes\nRecommended Recipes\nPizza\nCrisp Pizza Crust\nPizza\nSourdough Pizza Crust\nPizza\nMini Pizzas\nPizza\nNow or Later Pizza Crust",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://www.kingarthurbaking.com/recipes/neapolitan-style-pizza-crust-recipe"
+}

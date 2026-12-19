@@ -1,0 +1,127 @@
+{
+  "recipe_id": "849d21f5db1acdfe",
+  "source_url": "https://thefirstyearblog.com/lemon-sugar-cookies/",
+  "boards": [
+    "Desserts"
+  ],
+  "pins": [
+    {
+      "board": "Desserts",
+      "pin_url": "https://www.pinterest.com/pin/183169909834223569/",
+      "pin_title": "Lemon Cookies"
+    }
+  ],
+  "collected_at": "2026-12-19T05:56:31.119664+00:00",
+  "page_title": "Lemon Sugar Cookies (Soft, Chewy, Tested 5 Times)",
+  "publisher": "The First Year",
+  "canonical_hint": "https://thefirstyearblog.com/lemon-sugar-cookies/",
+  "recipe_data": [
+    {
+      "name": "Lemon Cookie Recipe",
+      "description": "With over 2 million views and counting, this lemon sugar cookies recipe is one of the most popular cookie recipes on my website, and for good reason! These soft lemon sugar cookies can be made with one bowl, are thick, chewy and easy to freeze.",
+      "author": {
+        "@id": "https://thefirstyearblog.com/#/schema/person/345c3f0e7b5883dd2f691b01d0f27a9c"
+      },
+      "recipeIngredient": [
+        "1 cup (226g) unsalted butter (room temperature)",
+        "1 1/2 cups (300g) granulated sugar",
+        "3 Tbsp lemon zest",
+        "2 Tbsp fresh lemon juice",
+        "1 large egg",
+        "3 cups (360g) all-purpose flour",
+        "1 tsp baking soda",
+        "1/4 tsp salt",
+        "1/4 cup (50g) sugar (for rolling cookies)"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "In a mixing bowl, beat the butter, sugar, and lemon zest with an electric mixer for 1-2 minutes.",
+          "name": "In a mixing bowl, beat the butter, sugar, and lemon zest with an electric mixer for 1-2 minutes.",
+          "url": "https://thefirstyearblog.com/lemon-sugar-cookies/#wprm-recipe-32842-step-0-0"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Add in the lemon juice and egg, beat again to combine.",
+          "name": "Add in the lemon juice and egg, beat again to combine.",
+          "url": "https://thefirstyearblog.com/lemon-sugar-cookies/#wprm-recipe-32842-step-0-1"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Gradually add in the flour, baking soda and salt, mixing by hand with a spatula until combined.",
+          "name": "Gradually add in the flour, baking soda and salt, mixing by hand with a spatula until combined.",
+          "url": "https://thefirstyearblog.com/lemon-sugar-cookies/#wprm-recipe-32842-step-0-2"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Cover the bowl with plastic wrap and refrigerate for 30-60 minutes.",
+          "name": "Cover the bowl with plastic wrap and refrigerate for 30-60 minutes.",
+          "url": "https://thefirstyearblog.com/lemon-sugar-cookies/#wprm-recipe-32842-step-0-3"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Remove the dough from the fridge. Pre-heat the oven to 350ºF. Place 1/4 cup sugar in a bowl for rolling the cookies.",
+          "name": "Remove the dough from the fridge. Pre-heat the oven to 350ºF. Place 1/4 cup sugar in a bowl for rolling the cookies.",
+          "url": "https://thefirstyearblog.com/lemon-sugar-cookies/#wprm-recipe-32842-step-0-4"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Use a cookie scoop to form balls, rolling each ball into the sugar. Place the cookies 2 inches apart on a silicone lined baking sheet. Bake for 11-13 minutes or until the edges have a faint golden color.",
+          "name": "Use a cookie scoop to form balls, rolling each ball into the sugar. Place the cookies 2 inches apart on a silicone lined baking sheet. Bake for 11-13 minutes or until the edges have a faint golden color.",
+          "url": "https://thefirstyearblog.com/lemon-sugar-cookies/#wprm-recipe-32842-step-0-5"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Allow the cookies to cool on the baking sheet for 5 minutes, then move to a cooling rack to cool completely.",
+          "name": "Allow the cookies to cool on the baking sheet for 5 minutes, then move to a cooling rack to cool completely.",
+          "url": "https://thefirstyearblog.com/lemon-sugar-cookies/#wprm-recipe-32842-step-0-6"
+        }
+      ],
+      "prepTime": "PT10M",
+      "cookTime": "PT12M",
+      "totalTime": "PT82M",
+      "recipeYield": [
+        "24",
+        "24 cookies"
+      ],
+      "recipeCategory": [
+        "Dessert"
+      ],
+      "recipeCuisine": [
+        "American"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "calories": "184 kcal",
+        "carbohydrateContent": "27 g",
+        "proteinContent": "2 g",
+        "fatContent": "8 g",
+        "saturatedFatContent": "5 g",
+        "transFatContent": "1 g",
+        "cholesterolContent": "28 mg",
+        "sodiumContent": "74 mg",
+        "fiberContent": "1 g",
+        "sugarContent": "15 g",
+        "unsaturatedFatContent": "3 g",
+        "servingSize": "1 serving"
+      },
+      "image": [
+        "https://thefirstyearblog.com/wp-content/uploads/2020/04/lemon-sugar-cookies-Square2.png",
+        "https://thefirstyearblog.com/wp-content/uploads/2020/04/lemon-sugar-cookies-Square2-500x500.png",
+        "https://thefirstyearblog.com/wp-content/uploads/2020/04/lemon-sugar-cookies-Square2-500x375.png",
+        "https://thefirstyearblog.com/wp-content/uploads/2020/04/lemon-sugar-cookies-Square2-480x270.png"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://thefirstyearblog.com/wp-content/uploads/2020/04/lemon-sugar-cookies-Square2.png",
+    "https://thefirstyearblog.com/wp-content/uploads/2020/04/lemon-sugar-cookies-Square2-500x500.png",
+    "https://thefirstyearblog.com/wp-content/uploads/2020/04/lemon-sugar-cookies-Square2-500x375.png",
+    "https://thefirstyearblog.com/wp-content/uploads/2020/04/lemon-sugar-cookies-Square2-480x270.png",
+    "https://thefirstyearblog.com/wp-content/uploads/2018/05/Lemon-Sugar-Cookies-2020-12.jpg"
+  ],
+  "page_text": "Jump to Recipe Pin Recipe\nThis post may contain affiliate links. Please read our disclosure policy .\nWith over 2 million views and counting, this lemon sugar cookies recipe is one of the most popular cookie recipes on my website, and for good reason! These soft lemon sugar cookies can be made with one bowl, are thick, chewy and easy to freeze.\nLiterally the most amazing recipe. As an 11 year old that has little experience on baking they turned out amazing! My mum brought them at work so that she can give some to her co-workers and they wanted the recipe! One of the best recipes I’ve made!\n-Teddy\nSoft and Chewy Lemon Cookies\nWith over 1.5 million views and counting, this lemon sugar cookie recipe is one of the most popular cookie recipes on my website, and for good reason. These cookies are soft, chewy, made in one bowl, and have that bright, real lemon flavor that bottled juice just can’t replicate.\nI spent a full week testing this recipe before it was ready to share. My first batch came out paper thin and nearly see through, which sent me back to the drawing board on butter temperature and chill time. By batch five, I finally had the texture I wanted: thick, chewy, and packed with lemon flavor in every bite.\nThe Lemon Cookie Trial and Error\nWhen I first started developing this recipe, I assumed lemon cookies would behave like any standard sugar cookie. They didn’t.\nThe first batch spread so much they were nearly transparent by the time they came out of the oven. After some digging, I realized the issue was twofold: my butter was too soft going into the dough, and I’d skipped chilling it before baking. Lemon zest also adds a small amount of extra moisture that regular sugar cookies don’t have to account for, which makes the chill step even more important here than in a basic sugar cookie.\nBy batch three, chilling the dough for a full hour fixed most of the spread. By batch five, I’d also adjusted my flour measuring method, which gave me the thick, chewy texture I’d been after the whole time. That’s the version you’ll find in the recipe card below.\nWhy This Recipe Works\nReal lemon flavor. Fresh zest does the heavy lifting here, not bottled juice, which is why these taste so much brighter than most lemon cookie recipes.\nThick and chewy, not flat. Chilling the dough is non-negotiable in this recipe. It’s the difference between a cookie that holds its shape and one that spreads thin in the oven.\nOne bowl, no mixer required. You can make the whole batch by hand if you don’t have a stand mixer.\nBeginner friendly. Simple pantry ingredients and straightforward steps make this a great first cookie recipe for new bakers.\nThis lemon cookie recipe is chewy on the outside and soft on the inside. And they are just puffy enough! And the lemon flavor is everything you’d want it to be in a cookie. The fresh lemon zest really gives them a bright lemon flavor.\nThey are one of my favorite lemon desserts to make with whenever we have fresh lemons. If you’re in the mood for something more classic, my version of the original Nestle Toll House recipe is another favorite in my cookie rotation. And if you want to turn a classic cookie into a shareable dessert, my cookie pizookie recipe bakes a giant chocolate chip cookie in a skillet and tops it with a few scoops of ice cream.\nThey follow similar steps as classic sugar cookies where you cream butter and white sugar together in a medium bowl. Add the remaining wet ingredients, including plenty of lemon zest. Then add in the flour mixture and use a hand mixer to gently combine.\nRoll into balls and bake on parchment paper or a silicone mat . They turn out to be the best chewy lemon cookies!\nAnd if your kids love a themed treat, my cookie monster recipe turns that same cookie loving spirit into a bright blue, cookie stuffed cookie.\nKey Ingredients for Lemon Cookies\nUnsalted butter: Needs to be true room temperature, soft enough to press a finger into but not shiny or greasy. Butter that’s too soft is the number one reason these cookies spread too much.\nGranulated sugar: Adds sweetness and helps the edges turn a faint golden color as they bake.\nLemon zest: This is where almost all the lemon flavor comes from, not the juice, so don’t be shy with it.\nFresh lemon juice: Adds a touch of brightness and moisture, but zest is doing the real flavor work.\nEgg: Binds the dough together and adds structure.\nAll-purpose flour: Measure with the spoon and sweep method, since scooping straight from the bag packs in extra flour and dries out the cookies.\nBaking soda: Helps the cookies rise slightly and affects how they brown.\nSalt: Balances the sweetness and makes the lemon flavor pop more.\nWhere’s the extract?\nYou can add in 1 teaspoon of vanilla extract. If you’d like a more intense lemon flavor (hello lemon lovers) add 1 teaspoon lemon extract.\nLemon Cookie Recipe Variations\nStronger lemon flavor: Add 1 teaspoon lemon extract and increase the zest to 5 tablespoons for a more intense citrus punch.\nLemon glaze: Whisk together 1 cup powdered sugar with 2 to 3 tablespoons fresh lemon juice and drizzle over cooled cookies for extra lemon flavor and a bakery-style finish.\nExtra zest on top: Sprinkle a small pinch of fresh lemon zest on top of each cookie right before baking for a more vibrant look and a stronger lemon aroma.\nGluten-free: Use a 1:1 gluten-free flour blend, such as King Arthur’s Gluten Free Measure for Measure Flour. I’ve also made this recipe with gluten free flour with awesome results.\nBigger cookies : Follow my giant lemon cookie recipe – we’re talking the size of your hand!\nHow to Make Lemon Cookies\nCream together. In a mixing bowl, beat the butter, sugar, and lemon zest with an electric mixer for 1-2 minutes.\n2. Mix in. Add in the fresh lemon juice and egg, beat again until smooth.\n3. Dry ingredients. Gently add in the dry ingredients, mixing on low or by hand just until combined.\n4. Refrigerate. Cover the bowl with plastic wrap and refrigerate for 30-60 minutes.\n5. Scoop. Use a cookie scoop to form dough balls, roll the balls in sugar then place on a silicone mat lined baking sheet. Bake and Cool.\nTime Required\n10 minutes to make the cookie dough\n30-60 minutes to chill the dough in the fridge\n11-13 minutes to bake the cookies\n15 minutes to cool the cookies\nHow to Store Lemon Sugar Cookies\nStore lemon sugar cookies in an airtight container on the counter for up to 5 days.\nHow to Freeze Lemon Cookie Dough\nDrop cookie dough balls onto a silicone mat lined baking sheet. You can place the dough balls close together since you won’t be baking them.\nPlace the baking sheet in the freezer until the cookies are frozen solid, about 1 hour.\nRemove the baking sheet from the freezer and transfer the frozen cookie dough balls to a ziplock freezer bag. Label the bag with baking directions.\nFreeze the cookie dough for up to 3 months.\nTo bake: remove the dough from the freezer. Pre-heat the oven to 350ºF. Roll the balls in sugar and bake for 13-15 minutes. Frozen cookies may need to bake for 1-2 minutes longer than non frozen cookies.\nPlanning your Christmas cookie plates? Here are the Christmas cookies and candy that freeze well , plus how to freeze each one.\nTroubleshooting Lemon Sugar Cookies\nProblem #1: Cookies Spread Too Thin or Turn Out See-Through\nThis is the exact issue I ran into on my very first test batch, and it almost always comes down to two things: butter that’s too soft and skipping the chill time. If your butter is melted or overly soft instead of true room temperature, the dough won’t hold its shape once it hits the oven’s heat. Skipping the fridge time has the same effect, since chilled dough holds together far better than dough baked right away. Stick to the full 30 to 60 minutes in the fridge and make sure your butter is soft enough to press a finger into, not so soft it looks shiny or greasy.\nProblem #2: Cookies Don’t Taste Lemony Enough\nIf your cookies taste more like a plain sugar cookie than a lemon one, the most common cause is using bottled lemon juice instead of fresh, or skipping the zest (or not enough zest). Fresh lemon zest is where most of the bright lemon flavor actually comes from, not the juice, so don’t be shy with it. For an even bolder lemon punch, add the teaspoon of lemon extract mentioned in the ingredient notes along with 5 tablespoons of lemon zest instead of the original 3 tablespoons.\nProblem #3: Cookies Turn Out Dry or Hard\nDry cookies usually mean too much flour or too much time in the oven. Measure your flour using the spoon and sweep method instead of scooping straight from the bag, since scooping packs in extra flour you don’t realize you’re adding. Pull the cookies from the oven as soon as the edges turn a faint golden color. They’ll continue to set as they cool, so they should look slightly underdone in the center when you take them out.\nProblem #4: Dough Is Too Sticky to Scoop\nIf the dough feels too sticky to form into balls, it likely needs more time in the fridge or the butter was on the warmer side when you started. A quick fix is to pop the bowl back in the fridge for another 10 to 15 minutes before scooping. If you’re working through multiple batches, keep the unscooped dough chilled between rounds so it doesn’t soften as it sits out.\nTips for Making Lemon Sugar Cookies\nProperly measure the all purpose flour using the spoon and sweep method.\nUse room temperature butter for easier creaming of the butter and sugar.\nRefrigerate the cookie dough for 30-60 minutes. I’m telling you, this helps to make the best thick & chewy cookies!\nUse a cookie scoop to form cookie dough balls.\nBake cookies on a silicone baking mat .\nOur lemony cookies have a chewy texture that is to die for! They complement our soft sugar cookies really well.\nLemon Cookies Recipe FAQs\nWhy refrigerate cookie dough?\nThe King Arthur website explains, “Chilling cookie dough before baking solidifies the fat in the cookies. As the cookies bake, the fat in the chilled cookie dough takes longer to melt than room-temperature fat. And the longer the fat remains solid, the less cookies spread.”\nRefrigerating the cookie dough will help produce cookies that are chewier and softer because they won’t spread as much.\nBut I get it. Sometimes I really dislike chilling dough. So here’s my suggestion – if you can fit it in, refrigerate the dough, even for 15 minutes.\nIf not, at least refrigerate the dough between baking batches. For example, if you can fit 8 cookies on one baking sheet, bake those and put the dough in the fridge while you’re waiting.\nHow do you make cookies moist and not dry?\nIt’s important to properly measure the flour to ensure the cookies are moist and not dry. Follow the section How To Properly Measure Flour. Also be sure to bake the cookies for the proper amount of time. Over-baking will produce dry cookies.\nWhy do sugar cookies get hard?\nSugar cookies can become hard if they are over-baked. Remove the cookie sheet from the oven as soon as the cookies have set and developed a bit of color. We do not want the edges of the cookies to brown.\nShould you refrigerate sugar cookie dough before baking?\nThis specific recipe does require that you refrigerate the cookie dough for 30-60 minutes before baking. Refrigerating the cookie dough will help produce cookies that are chewier and softer because they won’t spread as much.\nWhat’s the difference between a sugar cookie and a regular cookie?\nThe main difference between a sugar cookie and a regular cookie lies in their ingredients and flavor profile. Sugar cookies are primarily made with a higher proportion of sugar and butter, resulting in a sweeter and more delicate taste. Regular cookies, on the other hand, have a more balanced combination of ingredients like sugar, butter, flour, eggs, and often include mix-ins like chocolate chips, oats, or nuts, leading to a broader range of flavors and textures.\nCan I make these cookies ahead of time?\nYes, the dough can be made up to 2 days in advance and kept covered in the fridge. You can also freeze the dough balls for up to 3 months and bake straight from frozen, adding 1 to 2 extra minutes to the bake time.\nLove these so much. Perfect amount of lemon flavor. They were a hit with my coworkers!\n-Alexis\nMore Dessert Recipes\nBakery Style Chocolate Chips Cookies\nLofthouse Cookies\nNo Bake Cookies\n4.39 from 1241 ratings\nTap stars to rate!\nLemon Cookie Recipe\nBy: Beth\nPrep Time: 10 minutes minutes\nCook Time: 12 minutes minutes\nAdditional Time: 1 hour hour\nTotal Time: 1 hour hour 22 minutes minutes\nServings: 24 cookies\nPin Rate Print\nWith over 2 million views and counting, this lemon sugar cookies recipe is one of the most popular cookie recipes on my website, and for good reason! These soft lemon sugar cookies can be made with one bowl, are thick, chewy and easy to freeze.\nVideo\nEquipment\nKitchenAid 9-Speed Mixer\nMy favorite spatula!\nZester\nIngredients\n▢ 1 cup (226g) unsalted butter , room temperature\n▢ 1 ½ cups (300g) granulated sugar\n▢ 3 Tbsp lemon zest\n▢ 2 Tbsp fresh lemon juice\n▢ 1 large egg\n▢ 3 cups (360g) all-purpose flour\n▢ 1 tsp baking soda\n▢ ¼ tsp salt\n▢ ¼ cup (50g) sugar , for rolling cookies\nInstructions\nIn a mixing bowl, beat the butter, sugar, and lemon zest with an electric mixer for 1-2 minutes.\n1 cup (226g) unsalted butter, 1 1/2 cups (300g) granulated sugar, 3 Tbsp lemon zest\nAdd in the lemon juice and egg, beat again to combine.\n2 Tbsp fresh lemon juice, 1 large egg\nGradually add in the flour, baking soda and salt, mixing by hand with a spatula until combined.\n3 cups (360g) all-purpose flour, 1 tsp baking soda, 1/4 tsp salt\nCover the bowl with plastic wrap and refrigerate for 30-60 minutes.\nRemove the dough from the fridge. Pre-heat the oven to 350ºF. Place 1/4 cup sugar in a bowl for rolling the cookies.\n1/4 cup (50g) sugar\nUse a cookie scoop to form balls, rolling each ball into the sugar. Place the cookies 2 inches apart on a silicone lined baking sheet. Bake for 11-13 minutes or until the edges have a faint golden color.\nAllow the cookies to cool on the baking sheet for 5 minutes, then move to a cooling rack to cool completely.\nLast Step: I’d love to hear what you think. Leave a rating and comment here.\nNotes\nRefrigerating the cookie dough will help produce cookies that are chewier and thicker because they won’t spread as much. But I get it. Sometimes I really dislike chilling dough. So here’s my suggestion – if you can fit it in, refrigerate the dough, even for 15 minutes. If not, at least refrigerate the dough between baking batches. For example, if you can fit 8 cookies on one baking sheet, bake those and put the dough in the fridge while you’re waiting.\nFor more lemon flavor, increase the lemon zest to 5 tablespoons.\nThis recipe turned out great using gluten free flour too! We love King Arthur Gluten Free Measure for Measure Flour .\nShow Nutrition Info Hide Nutrition Info\nNutrition\nCalories: 184 kcal | Carbohydrates: 27 g | Protein: 2 g | Fat: 8 g | Saturated Fat: 5 g | Polyunsaturated Fat: 1 g | Monounsaturated Fat: 2 g | Trans Fat: 1 g | Cholesterol: 28 mg | Sodium: 74 mg | Potassium: 25 mg | Fiber: 1 g | Sugar: 15 g | Vitamin A: 247 IU | Vitamin C: 1 mg | Calcium: 7 mg | Iron: 1 mg\nNutrition Disclosure\nAll nutritional values are approximate and provided to the reader as a courtesy. Changing ingredients and/or quantities will alter the estimated nutritional calculations.\nLike this recipe? Rate and comment below!\nLike this recipe? Share it with friends!\nPin Facebook Email\nAbout Beth\nI believe that everyone should have a go-to dessert to bring to parties! With hundreds of recipes, I'll help you find yours!\nRead More About Me\nCookies\nAvalanche Cookies Recipe (No Bake)\nCookies\nPumpkin Snickerdoodles\nCookies\nGiant Lemon Sugar Cookies\nCookies\nLofthouse Sugar Cookies\n4.39 from 1241 votes ( 1,097 ratings without comment )\nLeave a comment Cancel reply\n437 Comments\nDo you think you could use meyer lemons in this? Or at least for the zest part if not the juice? I have a meyer lemon tree and would love to be able to use these in this recipe!\nReply\nYes, I think you could use Meyer lemons for the juice and zest!\nThese are great cookies! Easy to make, cooling the dough works perfect!\nReply\nA family favorite, works perfectly every time.\nReply\nTurn down your ad rate, please. I’m trying to read and scroll through your recipe, but I keep getting full-page ad bombed and have to scroll to find where I left off in the recipe. Very annoying and not very likable.\nReply\nTry an ad blocker, Paul, instead of impacting the financial opportunities for the creator.\nthese cookies are surely delicious\nReply\nGreat cookies, however after adding the flour the dough becomes very crumbly and dry, any way to correct this?\nReply\nHow did you measure the flour? Did you measure by..\nA. grams on a kitchen scale\nB. aerate, then spoon the flour into the cup and level\nC. sticking the measuring cup into the flour then level\nAll 3 of these methods change the actual weight of the flour – sometimes by adding an additional 1/2 cup without knowing it!\nI measure all my flour in grams on a kitchen scale.\nIf you don’t have a kitchen scale, aerate the flour with a fork, use a spoon to spoon it into the measuring cup, then level it off with a kitchen knife. You’ll need to repeat the aerating process after filling each cup.\nmade these last night – soooooo yummy!!!!! i added extra zest and some lemon extract to get a stronger lemon flavor. i also had to cook them a bit longer to get the brown edges. there was some spreading despite keeping the dough in the freezer for an hour before baking and in between bakes but they came out really delicious! the texture is so light and chewy. very easy recipe. it’s a keeper! i highly recommend it!\nReply",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://thefirstyearblog.com/lemon-sugar-cookies/"
+}

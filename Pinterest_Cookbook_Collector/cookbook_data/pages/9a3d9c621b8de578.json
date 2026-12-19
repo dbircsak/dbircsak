@@ -1,0 +1,213 @@
+{
+  "recipe_id": "9a3d9c621b8de578",
+  "source_url": "https://sugarspunrun.com/blueberry-cream-cheese-muffins/",
+  "boards": [
+    "Desserts"
+  ],
+  "pins": [
+    {
+      "board": "Desserts",
+      "pin_url": "https://www.pinterest.com/pin/183169909833369899/",
+      "pin_title": "This may contain: blueberry muffins sitting on top of a paper plate next to a muffin tin"
+    }
+  ],
+  "collected_at": "2026-12-19T05:56:59.801338+00:00",
+  "page_title": "Blueberry Cream Cheese Muffins",
+  "publisher": "Sugar Spun Run",
+  "canonical_hint": "https://sugarspunrun.com/blueberry-cream-cheese-muffins/",
+  "recipe_data": [
+    {
+      "name": "Blueberry Cream Cheese Muffins",
+      "description": "If you like classic blueberry muffins you&#039;ll love blueberry cream cheese muffins that are filled with rich cream cheese and sweet streusel on top! Recipe includes a how-to video!",
+      "author": {
+        "@id": "https://sugarspunrun.com/#/schema/person/b6ba1aeeb84932d0d50edeeeae0a1109"
+      },
+      "recipeIngredient": [
+        "¼ cup vegetable oil (you may substitute canola oil or other neutral cooking oil)",
+        "4 Tablespoons unsalted butter (melted)",
+        "1 cup granulated sugar",
+        "1 large egg + 1 large egg white (room temperature preferred)",
+        "½ cup buttermilk",
+        "1 ½ teaspoons vanilla extract",
+        "1 ¾ cup all-purpose flour",
+        "1 Tablespoon cornstarch",
+        "2 teaspoons baking powder",
+        "½ teaspoon salt",
+        "1 ½ cups blueberries ((see note))",
+        "8 oz cream cheese (brick) (softened )",
+        "⅓ cup granulated sugar",
+        "½ teaspoon vanilla extract",
+        "¼ cup all-purpose flour",
+        "¼ cup brown sugar (firmly packed )",
+        "⅛ teaspoon salt",
+        "2 Tablespoons butter ((melted but not too hot))"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToSection",
+          "name": "Muffins",
+          "itemListElement": [
+            {
+              "@type": "HowToStep",
+              "text": "Preheat oven to 375F (190C) and line a muffin tin with paper liners.",
+              "name": "Preheat oven to 375F (190C) and line a muffin tin with paper liners.",
+              "url": "https://sugarspunrun.com/blueberry-cream-cheese-muffins/#wprm-recipe-27673-step-0-0"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "In a large bowl, stir together oil and butter.",
+              "name": "In a large bowl, stir together oil and butter.",
+              "url": "https://sugarspunrun.com/blueberry-cream-cheese-muffins/#wprm-recipe-27673-step-0-1"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Add sugar, egg, and egg white and whisk very well until combined.",
+              "name": "Add sugar, egg, and egg white and whisk very well until combined.",
+              "url": "https://sugarspunrun.com/blueberry-cream-cheese-muffins/#wprm-recipe-27673-step-0-2"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Add buttermilk and vanilla extract and whisk to combine.",
+              "name": "Add buttermilk and vanilla extract and whisk to combine.",
+              "url": "https://sugarspunrun.com/blueberry-cream-cheese-muffins/#wprm-recipe-27673-step-0-3"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "In a separate, medium-sized, bowl whisk together flour, cornstarch, baking powder, and salt.",
+              "name": "In a separate, medium-sized, bowl whisk together flour, cornstarch, baking powder, and salt.",
+              "url": "https://sugarspunrun.com/blueberry-cream-cheese-muffins/#wprm-recipe-27673-step-0-4"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Add all of the dry ingredients to the wet ingredients and use a spatula to gently fold ingredients together until mostly combined.",
+              "name": "Add all of the dry ingredients to the wet ingredients and use a spatula to gently fold ingredients together until mostly combined.",
+              "url": "https://sugarspunrun.com/blueberry-cream-cheese-muffins/#wprm-recipe-27673-step-0-5"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Add blueberries and stir until batter is just combined and blueberries are well incorporated. Set aside while you prepare the filling and topping.",
+              "name": "Add blueberries and stir until batter is just combined and blueberries are well incorporated. Set aside while you prepare the filling and topping.",
+              "url": "https://sugarspunrun.com/blueberry-cream-cheese-muffins/#wprm-recipe-27673-step-0-6"
+            }
+          ]
+        },
+        {
+          "@type": "HowToSection",
+          "name": "Filling",
+          "itemListElement": [
+            {
+              "@type": "HowToStep",
+              "text": "Combine softened cream cheese, sugar, and vanilla extract and stir until smooth and well-combined. Set aside.",
+              "name": "Combine softened cream cheese, sugar, and vanilla extract and stir until smooth and well-combined. Set aside.",
+              "url": "https://sugarspunrun.com/blueberry-cream-cheese-muffins/#wprm-recipe-27673-step-1-0"
+            }
+          ]
+        },
+        {
+          "@type": "HowToSection",
+          "name": "Streusel",
+          "itemListElement": [
+            {
+              "@type": "HowToStep",
+              "text": "Whisk together flour, brown sugar, and salt.",
+              "name": "Whisk together flour, brown sugar, and salt.",
+              "url": "https://sugarspunrun.com/blueberry-cream-cheese-muffins/#wprm-recipe-27673-step-2-0"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Drizzle in melted butter and use a fork to toss ingredients together until combined, no flour/sugar remains unmoistened by the butter, and mixture is clumpy. Don’t over-mix or the streusel will become like a paste, you want it to be clumpy.",
+              "name": "Drizzle in melted butter and use a fork to toss ingredients together until combined, no flour/sugar remains unmoistened by the butter, and mixture is clumpy. Don’t over-mix or the streusel will become like a paste, you want it to be clumpy.",
+              "url": "https://sugarspunrun.com/blueberry-cream-cheese-muffins/#wprm-recipe-27673-step-2-1"
+            }
+          ]
+        },
+        {
+          "@type": "HowToSection",
+          "name": "Assembly",
+          "itemListElement": [
+            {
+              "@type": "HowToStep",
+              "text": "Divide batter into 15 muffin cups, filling each liner ⅔ of the way full.",
+              "name": "Divide batter into 15 muffin cups, filling each liner ⅔ of the way full.",
+              "url": "https://sugarspunrun.com/blueberry-cream-cheese-muffins/#wprm-recipe-27673-step-3-0"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Use a spoon to make a crater in the center of each muffin and portion about 2 teaspoons of your cream cheese mixture in the center.",
+              "name": "Use a spoon to make a crater in the center of each muffin and portion about 2 teaspoons of your cream cheese mixture in the center.",
+              "url": "https://sugarspunrun.com/blueberry-cream-cheese-muffins/#wprm-recipe-27673-step-3-1"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Top with a heaping spoonful of remaining muffin batter and use a knife to gently swirl together the cream cheese mixture and muffin batter.",
+              "name": "Top with a heaping spoonful of remaining muffin batter and use a knife to gently swirl together the cream cheese mixture and muffin batter.",
+              "url": "https://sugarspunrun.com/blueberry-cream-cheese-muffins/#wprm-recipe-27673-step-3-2"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Sprinkle muffins evenly with streusel.",
+              "name": "Sprinkle muffins evenly with streusel.",
+              "url": "https://sugarspunrun.com/blueberry-cream-cheese-muffins/#wprm-recipe-27673-step-3-3"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Transfer to 375F (190C) oven and bake for 25 minutes or muffins are baked through.",
+              "name": "Transfer to 375F (190C) oven and bake for 25 minutes or muffins are baked through.",
+              "url": "https://sugarspunrun.com/blueberry-cream-cheese-muffins/#wprm-recipe-27673-step-3-4"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Allow to cool for 10 minutes or so before digging in (the cream cheese filling will be very hot!). Muffins will puff up in the oven, but due to the cream cheese filling they will deflate and maybe even cave in a bit (like a black bottom) as they cool. This is normal!",
+              "name": "Allow to cool for 10 minutes or so before digging in (the cream cheese filling will be very hot!). Muffins will puff up in the oven, but due to the cream cheese filling they will deflate and maybe even cave in a bit (like a black bottom) as they cool. This is normal!",
+              "url": "https://sugarspunrun.com/blueberry-cream-cheese-muffins/#wprm-recipe-27673-step-3-5"
+            }
+          ]
+        }
+      ],
+      "prepTime": "PT20M",
+      "cookTime": "PT25M",
+      "totalTime": "PT45M",
+      "recipeYield": [
+        "15",
+        "15 muffins"
+      ],
+      "recipeCategory": [
+        "Breakfast",
+        "Dessert"
+      ],
+      "recipeCuisine": [
+        "American"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "servingSize": "1 muffin",
+        "calories": "288 kcal",
+        "carbohydrateContent": "38 g",
+        "proteinContent": "3 g",
+        "fatContent": "14 g",
+        "saturatedFatContent": "9 g",
+        "transFatContent": "1 g",
+        "cholesterolContent": "43 mg",
+        "sodiumContent": "170 mg",
+        "fiberContent": "1 g",
+        "sugarContent": "24 g"
+      },
+      "image": [
+        "https://sugarspunrun.com/wp-content/uploads/2021/03/Blueberry-Muffins-with-Cream-Cheese-Filling-1-of-1.jpg",
+        "https://sugarspunrun.com/wp-content/uploads/2021/03/Blueberry-Muffins-with-Cream-Cheese-Filling-1-of-1-500x500.jpg",
+        "https://sugarspunrun.com/wp-content/uploads/2021/03/Blueberry-Muffins-with-Cream-Cheese-Filling-1-of-1-500x375.jpg",
+        "https://sugarspunrun.com/wp-content/uploads/2021/03/Blueberry-Muffins-with-Cream-Cheese-Filling-1-of-1-480x270.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://sugarspunrun.com/wp-content/uploads/2021/03/Blueberry-Muffins-with-Cream-Cheese-Filling-1-of-1.jpg",
+    "https://sugarspunrun.com/wp-content/uploads/2021/03/Blueberry-Muffins-with-Cream-Cheese-Filling-1-of-1-500x500.jpg",
+    "https://sugarspunrun.com/wp-content/uploads/2021/03/Blueberry-Muffins-with-Cream-Cheese-Filling-1-of-1-500x375.jpg",
+    "https://sugarspunrun.com/wp-content/uploads/2021/03/Blueberry-Muffins-with-Cream-Cheese-Filling-1-of-1-480x270.jpg"
+  ],
+  "page_text": "Home › Recipe Index › Breakfast › Muffins\n4.97 from 163 votes\nBlueberry Cream Cheese Muffins\nBy Sam Merritt Updated Aug 07, 2023\nJump to Recipe ▼\n399 Comments\nServings: 15 muffins\n45 mins\nThis post may contain affiliate links. As an Amazon Associate I earn from qualifying purchases. Please read my disclosure policy .\nThese streusel-topped blueberry cream cheese muffins are super soft, packed with plump juicy berries, and are filled with a cream cheese surprise. Ready in under 30 minutes! My recipe includes a how-to video!\nThe Best Blueberry Cream Cheese Muffins\nBlueberry cream cheese muffins aren’t your average blueberry muffins , though they may seem that way from the outside.\nSure they’re soft, fluffy and full of fat juicy berries, but they have a rich and decadent cheesecake -esque surprise.\nThis recipe is one of the oldest on the blog and was one of my first popular recipes (for obvious reason). I published it 7 years ago, way back when Zach and I were in the midst of planning our wedding, and it was in dire need of a refresh. Some small (very small) tweaks were in order, a photo re-shoot was desperately needed, and a how-to video has been added to the recipe card. Let’s get to it!\nWhat You Need\nIngredients for blueberry cream cheese muffins.\nLet’s go over just a few of the ingredients:\nOil & Butter . If you’ve made my vanilla cake or chocolate chip muffins , you already know why I like to use a blend of oil and butter in many of my recipes. The butter adds flavor, oil adds moisture. You get the best of both worlds by using both. For the oil, I use canola but any neutral cooking oil (like vegetable oil) would be fine.\nEggs . You’ll use one whole egg and one egg white. The extra white helps to make the muffins fluffier and adds a bit of lift to them.\nButtermilk. This helps to make the muffins tender, moist, soft, and adds a subtle tangy flavor that plays nicely with the blueberries. If you don’t have buttermilk on hand, you can make your own buttermilk substitute (see the recipe card and follow the link in the ingredients). You may notice there’s no baking soda in this recipe and typically baking soda and buttermilk are used together. It’s not an accident that I left it out of this recipe and it’s not needed.\nCorn Starch . One of my favorite “secret” ingredients in so many baked goods. This helps to make the muffins soft and tender.\nBlueberries. I use fresh blueberries, but frozen would work. You do not need to thaw, but keep in mind frozen blueberries often leave purple streaks through your muffin batter . This isn’t a problem for taste, just something to be aware of!\nCream Cheese. This is for the cheesecake filling. Use full-fat/brick-style cream cheese for best results.\nRemember, this is just an overview of the ingredients I used and why . For the full recipe please scroll down to the bottom of the post!\nMaking The Muffins & Filling\nWhisk together wet ingredients in a large bowl. I always start by whisking the oil and melted butter, first, just in case the butter is hot. Mixing it with the room temperature oil will help cool it down, bring things to a uniform temperature, and make sure none of your other ingredients are affected by the heat.\nIn a separate bowl whisk together the dry ingredients and then add them to the wet ingredients. Gently fold the ingredients together with a spatula (you never want to over-mix muffins or they’ll be dense, so take care). Once you have the ingredients mostly (but not completely) combined….\nAdd the blueberries and stir until just combined. Be careful not to overdo it!\nOnce your muffin batter is prepared, make your cream cheese filling by stirring together softened cream cheese, granulated sugar, and vanilla extract.\nYou’re almost done, but these muffins wouldn’t be complete without a light sprinkling of crumbly, buttery streusel.\nHow to Make Streusel\nI have a super simple way of making streusel and will be sharing this in its own post soon. While many recipes require you to use a pastry cutter to cut the butter into your mixture, I start with melted butter. It’s so much simpler and yields a more tasty topping!\nTo make it:\nStir flour, sugar and salt together.\nDrizzle melted butter over top and toss everything together with a fork. Don’t stir with a spoon or over-stir or the mixture could become pasty, you want to just toss the butter into the mixture so all of the dry ingredients are moistened and clumpy (clumpy streusel is the best!).\nAssembling The Muffins\nFill 15 muffin cups ⅔ of the way full with the muffin batter.\nUse a spoon the make a crater in the center of each muffin and fill this with 2 teaspoons of cream cheese mixture.\nTop with a heaping spoonful of batter and use a knife to swirl together the cream cheese and muffin batter with a knife. You may not completely cover the cream cheese; that’s OK!\nTop each muffin with a sprinkling of streusel and then bake!\nFrequently Asked Questions\nWhy are my muffins dry or dense?\nThis most likely is a result of the muffin batter being over-mixed. While the ingredients should be completely combined, they should be just combined and you should always mix by hand.\nOver-baking is another culprit, make sure your oven isn’t running hot!\nWhy did my muffins completely deflate or sink in the middle?\nThese muffins are filled with a rich, heavy cream cheese filling. This will naturally weigh down the airy muffins, so while they will appear puffy when they first come out of the oven they will naturally deflate and sink as they cool. Totally normal (think of black bottom cupcakes , same idea!)\nHowever, they shouldn’t be completely deflated or sunken. If they are, they may be under-baked or your baking powder could be old or expired.\nWhy are the bottoms of my muffins soggy?\nThis often happens if you leave your muffins in the muffin tins for too long after they’ve baked. After the muffins have baked and cooled in the tin for 5-10 minutes, remove them from the muffin tin to a cooling rack. The easiest way to do this is to use a knife to gently pry them out of the tin (careful, they’ll still be hot!).\nMore Recipes You Might Like\nLemon Poppy Seed Muffins\nCoffee Cake Muffins\nDouble Chocolate Muffins\nBlueberry Pancakes\nEnjoy!\nLet’s bake together! Make sure to check out the how-to VIDEO in the recipe card!\n4.97 from 163 votes\nBlueberry Cream Cheese Muffins\nIf you like classic blueberry muffins you'll love blueberry cream cheese muffins that are filled with rich cream cheese and sweet streusel on top! Recipe includes a how-to video!\nPrep: 20 minutes mins\nCook: 25 minutes mins\nTotal: 45 minutes mins\nServings: 15 muffins\nSave Recipe Saved Recipe Pin Recipe Comment Print Recipe\nCook Mode Prevent your screen from going dark\nEquipment\nLarge Mixing Bowl\nMuffin tin\nPaper Muffin Liners\nIngredients\nMuffins\n▢ ¼ cup ( 60 ml ) vegetable oil , you may substitute canola oil or other neutral cooking oil\n▢ 4 Tablespoons ( 57 g ) unsalted butter , melted\n▢ 1 cup ( 200 g ) granulated sugar\n▢ 1 large egg + 1 large egg white , room temperature preferred\n▢ ½ cup ( 120 ml ) buttermilk\n▢ 1 ½ teaspoons vanilla extract\n▢ 1 ¾ cup ( 220 g ) all-purpose flour\n▢ 1 Tablespoon cornstarch\n▢ 2 teaspoons baking powder\n▢ ½ teaspoon salt\n▢ 1 ½ cups ( 210 g ) blueberries , (see note)\nFilling\n▢ 8 oz ( 226 g ) cream cheese (brick) , softened\n▢ ⅓ cup ( 67 g ) granulated sugar\n▢ ½ teaspoon vanilla extract\nStreusel Topping\n▢ ¼ cup all-purpose flour\n▢ ¼ cup ( 50 g ) brown sugar , firmly packed\n▢ ⅛ teaspoon salt\n▢ 2 Tablespoons butter , (melted but not too hot)\nInstructions\nMuffins\nPreheat oven to 375F (190C) and line a muffin tin with paper liners.\nIn a large bowl, stir together oil and butter.\n¼ cup ( 60 ml ) vegetable oil, 4 Tablespoons ( 57 g ) unsalted butter\nAdd sugar, egg, and egg white and whisk very well until combined.\n1 cup ( 200 g ) granulated sugar, 1 large egg + 1 large egg white\nAdd buttermilk and vanilla extract and whisk to combine.\n½ cup ( 120 ml ) buttermilk, 1 ½ teaspoons vanilla extract\nIn a separate, medium-sized, bowl whisk together flour, cornstarch, baking powder, and salt.\n1 ¾ cup ( 220 g ) all-purpose flour, 1 Tablespoon cornstarch, 2 teaspoons baking powder, ½ teaspoon salt\nAdd all of the dry ingredients to the wet ingredients and use a spatula to gently fold ingredients together until mostly combined.\nAdd blueberries and stir until batter is just combined and blueberries are well incorporated. Set aside while you prepare the filling and topping.\n1 ½ cups ( 210 g ) blueberries\nFilling\nCombine softened cream cheese, sugar, and vanilla extract and stir until smooth and well-combined. Set aside.\n8 oz ( 226 g ) cream cheese (brick), ⅓ cup ( 67 g ) granulated sugar, ½ teaspoon vanilla extract\nStreusel\nWhisk together flour, brown sugar, and salt.\n¼ cup all-purpose flour, ¼ cup ( 50 g ) brown sugar, ⅛ teaspoon salt\nDrizzle in melted butter and use a fork to toss ingredients together until combined, no flour/sugar remains unmoistened by the butter, and mixture is clumpy. Don’t over-mix or the streusel will become like a paste, you want it to be clumpy.\n2 Tablespoons butter\nAssembly\nDivide batter into 15 muffin cups, filling each liner ⅔ of the way full.\nUse a spoon to make a crater in the center of each muffin and portion about 2 teaspoons of your cream cheese mixture in the center.\nTop with a heaping spoonful of remaining muffin batter and use a knife to gently swirl together the cream cheese mixture and muffin batter.\nSprinkle muffins evenly with streusel.\nTransfer to 375F (190C) oven and bake for 25 minutes or muffins are baked through.\nAllow to cool for 10 minutes or so before digging in (the cream cheese filling will be very hot!). Muffins will puff up in the oven, but due to the cream cheese filling they will deflate and maybe even cave in a bit (like a black bottom) as they cool. This is normal!\nNotes\nBlueberries\nYou can use frozen (do not thaw) blueberries, but often they leave purple streaks through your batter. Nothing wrong with that, just be aware.\nBaking In Two Muffin Tins\nThis recipe makes 15 muffins. Since most muffins tin hold enough batter for only 12 muffins, you can either discard the excess or bake the remaining 3 muffins after the first 12 bake. The second batch will take less time, start checking at 17 minutes. I don’t recommend over-filling the muffin liners, as the batter tends to spread out and flatten on the top, which makes for unattractive muffins.\nStoring\nStore in an airtight container at room temperature for up to 48 hours or in the refrigerator for up to 5 days.\nNutrition\nServing: 1 muffin | Calories: 288 kcal | Carbohydrates: 38 g | Protein: 3 g | Fat: 14 g | Saturated Fat: 9 g | Trans Fat: 1 g | Cholesterol: 43 mg | Sodium: 170 mg | Potassium: 123 mg | Fiber: 1 g | Sugar: 24 g | Vitamin A: 381 IU | Vitamin C: 1 mg | Calcium: 57 mg | Iron: 1 mg\nNutrition information is automatically calculated, so should only be used as an approximation.\nLike this? Leave a comment below!\nLove my recipes?\nAdd Sugar Spun Run to your Google Favorites to find more of my recipes when you search!\nAdd to favorites\nThis recipe was originally published July 21st 2014. I’ve updated the post to slightly alter and improve the recipe (it was already pretty good as is so only small changes!) and have updated the photos and added a step-by-step video as well.\nThe Cookbook is HERE!\nMy very first hardcover cookbook is now available! Order now to secure your copy!\nGet your copy!\nThe Best Banana Muffin Recipe\nBakery Style Chocolate Chip Muffins\nSourdough Blueberry Muffins\nThe Best Blueberry Muffin Recipe\n4.97 from 163 votes ( 54 ratings without comment )\nLeave a comment Cancel reply\n399 Comments\nNo need to keep looking for another recipe. This is absolutely delicious and perfect in every way!!\nThis is a very easy recipe to follow! I made this and shared with my neighbors and husband’s coworkers. They raved about how delicious they are, asking for the recipe! I especially like how I didn’t have to keep scrolling back and forth between the instructions and ingredient measurements.\nReply\nThanks so much for the sweet review, Donna! We’re so happy the muffins were such a hit 💜\nReply\nI can’t wait to make another recipe of yours!\nI hope you love them all! 🙂\nHi the printed recipe says 375 you said 350 can you confirm oven temp\nReply\nHi Penny! 375 is correct 🙂\nReply\noops forgot the stars!!!!!!!!\nReply",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://sugarspunrun.com/blueberry-cream-cheese-muffins/"
+}

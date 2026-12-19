@@ -1,0 +1,133 @@
+{
+  "recipe_id": "3a3d8553a0a6207a",
+  "source_url": "https://www.wellplated.com/crustless-quiche/",
+  "boards": [
+    "Food"
+  ],
+  "pins": [
+    {
+      "board": "Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909840993253/",
+      "pin_title": "This may contain: broccoli and cheese quiche on a plate with the words healthy crustless quiche"
+    }
+  ],
+  "collected_at": "2026-12-19T05:54:16.976014+00:00",
+  "page_title": "Crustless Quiche {Easy and Healthy} – WellPlated.com",
+  "publisher": "Well Plated by Erin Clarke",
+  "canonical_hint": "https://www.wellplated.com/crustless-quiche/",
+  "recipe_data": [
+    {
+      "name": "Crustless Quiche",
+      "description": "This healthy crustless quiche has rich quiche flavor without the fuss of crust! Customize it with broccoli, bacon, spinach— anything you like!",
+      "author": {
+        "@id": "https://www.wellplated.com/erin-clarke/#person"
+      },
+      "recipeIngredient": [
+        "6 large eggs",
+        "2/3 cup whole milk",
+        "¼ cup half-and-half",
+        "½ teaspoon kosher salt",
+        "¼ teaspoon ground black pepper",
+        "1 teaspoon Dijon mustard (optional)",
+        "Pinch ground nutmeg (optional)",
+        "1 1/2 cups mix-ins of choice: See below for suggestions and ingredient notes for a broccoli bacon version",
+        "2/3 cup grated Gruyère cheese (or swap fontina, sharp cheddar, or smoked mozzarella)",
+        "2 tablespoons chopped fresh chives",
+        "Cooked (crumbled bacon)",
+        "Chopped and sautéed broccoli",
+        "Caramelized onions",
+        "Cubed leftover ham",
+        "Roasted vegetables (roughly chopped)"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Place a rack in the center of your oven and preheat the oven to 350 degrees F. Coat a deep 9-inch pie dish with nonstick spray.",
+          "name": "Coat",
+          "url": "https://www.wellplated.com/crustless-quiche/#wprm-recipe-59195-step-0-0"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Prepare any mix-ins (see recipe notes for a broccoli bacon version and the blog post above for more suggestions).",
+          "name": "Prepare",
+          "url": "https://www.wellplated.com/crustless-quiche/#wprm-recipe-59195-step-0-1",
+          "image": "https://www.wellplated.com/wp-content/uploads/2020/11/Crustless-Quiche-Lorraine.jpg"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "In a large mixing bowl, whisk together the eggs, milk, half-and-half, salt, pepper, mustard, and nutmeg.",
+          "name": "Whisk",
+          "url": "https://www.wellplated.com/crustless-quiche/#wprm-recipe-59195-step-0-2",
+          "image": "https://www.wellplated.com/wp-content/uploads/2020/11/Healthy-Crustless-Quiche.jpg"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Scatter the mix-ins evenly across the bottom of the prepared pie dish.",
+          "name": "Scatter",
+          "url": "https://www.wellplated.com/crustless-quiche/#wprm-recipe-59195-step-0-3",
+          "image": "https://www.wellplated.com/wp-content/uploads/2020/11/Healthy-Crustless-Quiche-recipe.jpg"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Sprinkle the cheese on top.",
+          "name": "Sprinkle",
+          "url": "https://www.wellplated.com/crustless-quiche/#wprm-recipe-59195-step-0-4",
+          "image": "https://www.wellplated.com/wp-content/uploads/2020/11/Easy-Crustless-Quiche.jpg"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Carefully pour the egg mixture into the dish. Place the dish on a rimmed baking sheet. Sprinkle the chives over the top.",
+          "name": "Pour",
+          "url": "https://www.wellplated.com/crustless-quiche/#wprm-recipe-59195-step-0-5",
+          "image": "https://www.wellplated.com/wp-content/uploads/2020/11/Quiche-without-Crust.jpg"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Bake the quiche on the baking sheet until the center is set, about 35 minutes. It should look puffed and golden at the edges, and when a thin, sharp knife is inserted in the center, the center should be cooked through without visible liquid. Let cool a few minutes. Cut into big wedges. Enjoy warm.",
+          "name": "Bake",
+          "url": "https://www.wellplated.com/crustless-quiche/#wprm-recipe-59195-step-0-6"
+        }
+      ],
+      "prepTime": "PT15M",
+      "cookTime": "PT35M",
+      "totalTime": "PT50M",
+      "recipeYield": [
+        "4",
+        "4 servings"
+      ],
+      "recipeCategory": [
+        "Breakfast"
+      ],
+      "recipeCuisine": [
+        "French"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "servingSize": "1 (of 4);without mix-ins",
+        "calories": "231 kcal",
+        "carbohydrateContent": "3 g",
+        "proteinContent": "17 g",
+        "fatContent": "17 g",
+        "saturatedFatContent": "8 g",
+        "cholesterolContent": "279 mg",
+        "sugarContent": "2 g"
+      },
+      "image": [
+        "https://www.wellplated.com/wp-content/uploads/2020/11/How-to-Make-Crustless-Quiche.jpg",
+        "https://www.wellplated.com/wp-content/uploads/2020/11/How-to-Make-Crustless-Quiche-500x500.jpg",
+        "https://www.wellplated.com/wp-content/uploads/2020/11/How-to-Make-Crustless-Quiche-500x375.jpg",
+        "https://www.wellplated.com/wp-content/uploads/2020/11/How-to-Make-Crustless-Quiche-480x270.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://www.wellplated.com/wp-content/uploads/2020/11/How-to-Make-Crustless-Quiche.jpg",
+    "https://www.wellplated.com/wp-content/uploads/2020/11/How-to-Make-Crustless-Quiche-500x500.jpg",
+    "https://www.wellplated.com/wp-content/uploads/2020/11/How-to-Make-Crustless-Quiche-500x375.jpg",
+    "https://www.wellplated.com/wp-content/uploads/2020/11/How-to-Make-Crustless-Quiche-480x270.jpg"
+  ],
+  "page_text": "This post contains affiliate links.\nBrunch life. We all want it 8 days a week. But with hectic weekday schedules, and often even weekend obligations for activities, who has time for fussy extras like crust? That’s why I’m here to convince you that this quick, healthy Crustless Quiche recipe is perfect anytime, any day!\nOf course, it’s still an ideal addition to a picturesque weekend brunch. Pair it with the all-star team of Oven Baked Bacon , Healthy Blueberry Muffins , and Oatmeal Pancakes , and now you have a spread fit for royalty.\nBut this quiche is too easy, too good for you, and too versatile to limit it to the occasional weekend feast.\nClassically, quiche filling is made with eggs, heavy cream, cheese, and then whatever meat and/or vegetables you like. Quiche Lorraine, for example, uses bacon and Gruyere. Spinach Quiche and Broccoli Quiche are popular vegetarian options.\nI found that with the right ratio, I could make my crustless quiche without heavy cream, swapping a touch of half-and-half instead. The quiche still tasted luscious and rich, just as any proper quiche (with or without crust) should.\nPlus the notable time (and calories) you save by not adding a crust makes this dish an appealing option for a healthy lunch or light dinner too! Without a crust, the flavor of the filling steals the show.\n(And then for the days you feel emotionally attached to the crust, there’s always this Easy Quiche Recipe or even Mini Quiches !)\nNaturally gluten free and easy to make vegetarian, crustless quiche is a cook’s definition of a flexible meal.\nMake this recipe as a clean-out-your-refrigerator end-of the week winner, and keep it in your back pocket for anytime you are serving guests with different dietary needs.\nWhat is the Difference Between a Quiche and a Frittata?\nWhile both quiche and frittata are made with a mixture of eggs and savory additions like cheese, meat, and vegetables, there are a few differences between the two.\nTraditionally, quiche has a crust and a frittata does not (unless you are making crustless quiche, of course).\nFrittatas are first cooked on the stovetop and finished in the oven, whereas quiches (like this crustless quiche) are baked entirely in the oven.\nQuiche combines milk (or cream) and eggs; frittatas often use only eggs.\nHow to Make Crustless Quiche\nUse the number of eggs and amount of liquid in this recipe as a starting point, then you can create endless variations using whatever ingredients you have in your fridge.\nIn the photos, you’ll see a light twist on crustless quiche Lorraine: bacon and gruyere (the classics), plus onions (for flavor) and broccoli (to make it a complete, healthy meal).\nFor additional crustless quiche filing ideas, see “More Flavor Variations” below.\nThe Ingredients\nEggs . The key ingredient for our crustless quiche. Without a crust, the eggs form both the exterior and the interior of the dish. Eggs are a wonderful source of protein, vitamins, and selenium, making them an eggcellent (I had to) addition to your day.\nWhole Milk + Half-and-Half . Half-and-half adds wonderful richness and flavor to the quiche without the need for heavy cream, and the whole milk handles the rest. You can use a different percentage of milk, though your quiche won’t be as rich.\nDijon Mustard . It’s subtle but makes the other flavors pop.\nNutmeg . A little nutmeg adds wonderful warmth to the quiche.\nMix-Ins . Bacon (hello, Air Fryer Bacon ), broccoli, caramelized onions, ham, or any other ingredients you love. Your options are endless!\nCheese . I used gruyere, which is classic to crustless quiche Lorraine. But you can easily vary it up. Try broccoli cheddar for a classic combo. Sprinkle on goat cheese or feta. Use smoked mozzarella or fontina for Italian flavor. You do you!\nDietary Note\nThis recipe is already a gluten free crustless quiche. You also can easily make this crustless quiche vegetarian by skipping the meat and adding some additional vegetables. Or even make a keto crustless quiche by using keto-friendly vegetables.\nThe Directions\nFor the broccoli bacon version: Cook the bacon.\nCook the broccoli and onions.\nWhisk the eggs, milk, half-and-half, mustard, and spices together.\nAdd the mix-ins to a pie dish.\nTop them with the cheese.\nPour the egg mixture over the cheese, then sprinkle chives on top.\nBake at 350 degrees F for 35 minutes. ENJOY!\nTip!\nSince this recipe bakes the quiche without a crust, you’ll want to coat your baking dish generously with non-stick spray to keep crustless quiche from sticking. Greasing the dish with butter works even better.\nWine Pairing\nFor dinner, serve your quiche with a Riesling, Chardonnay, Sauvignon Blanc, or Malbec. For an elegant pairing, try serving this dish with champagne. At brunch, a mimosa (or even Apple Cider Mimosa ) would be lovely.\nMore Flavor Variations for Crustless Quiche\nThis crustless quiche is ready for all kinds of ingredients you make have in your fridge. It’s a perfect dish to use up what you have on hand.\nAlthough I used bacon, you can use a number of different meats for equally great taste. Or start your day by adding extra vegetables (just like this hit Vegetarian Breakfast Casserole ).\nHere are just a few fantastic options:\nSpinach . Amp up the healthy and the delicious! Try crustless quiche with spinach and sprinkled with feta if you want a Mediterranean flavor.\nTip!\nBe sure to sauté spinach (or any other vegetables or mix-ins you use that have a high water content) thoroughly to cook the water out. If you don’t, you may make your crustless quiche watery.\nMuffins or Minis . Do crustless quiche muffins or crustless quiche minis sound darling and delectable? You bet they do! Divide the filling between muffin cups and bake as directed in my healthy Egg Muffins recipe.\nSouthwest . For a crustless quiche southwest style, try sautéed chorizo with chopped red peppers and pepper jack cheese. (And you’ll definitely want to check out The Well Plated Cookbook , which has a mouthwatering Cheesy Southwest Breakfast Casserole.)\nHam and Potatoes . A true hearty classic. Use leftover holiday ham to make a flavor combination that’s reminiscent of your favorite local diner. (Or check out my delicious Ham and Cheese Quiche or Potato Frittata .)\nArtichoke . Include artichoke with broccoli to make a vegetarian crustless quiche that’s as full of yum as all these other variations.\nStorage Tips\nTo Store . Refrigerate quiche in an airtight storage container for up to 3 days.\nTo Reheat . Rewarm leftovers in a pie dish in the oven at 350 degrees F or gently in the microwave.\nTo Freeze . You can freeze a crustless quiche. Wrap the quiche tightly in plastic wrap and freeze in an airtight, freezer-safe storage container for up to 3 months. Let thaw overnight in the refrigerator before reheating.\nMeal Plan Tip\nPrepare all your mix-ins up to 1 day in advance, and refrigerate them until you’re ready to assemble the quiche.\nYou can also fully assemble the unbaked quiche as directed up to 1 day in advance. Cover it tightly with plastic wrap and refrigerate. Let sit at room temperature for a few minutes, then bake as directed.\nLeftover Ideas\nLeftover quiche is delicious paired with a side salad or bowl of soup for a healthy lunch or light dinner.\nArugula Salad\nRoasted Carrot Soup\nCrockpot Breakfast Potatoes\nRecommended Tools to Make this Recipe\nPie Dish . Perfect for baking a quiche. Plus, it looks beautiful served on the table!\nSkillet . The ideal tool for preparing your chosen mix-ins.\nMixing Bowls . Easy to use, store, and clean.\nSave Saved Review\n103k Pinterest Facebook Email\n103k\nSHARES\nPrint\nCrustless Quiche\n4.76 From 510 reviews . Help us out! Review HERE . Help out & review HERE\nAUTHOR: Erin Clarke\nPrep: 15 minutes mins\nCook: 35 minutes mins\nTotal: 50 minutes mins\nServings: 4 servings\nSave Saved Review\n103k Pinterest Facebook Email\n103k\nSHARES\nPrint\nAdd Well Plated to Google Favorites\nVideo\nThis healthy crustless quiche has rich quiche flavor without the fuss of crust! Customize it with broccoli, bacon, spinach— anything you like!\nEmail Me the Recipe!\nFrom time to time, we’ll send you Well Plated emails. You can unsubscribe anytime. Have an account? Log In .\nIngredients\n1x 2x 3x\nFOR THE QUICHE BASE:\n6 large eggs\n⅔ cup whole milk\n¼ cup half-and-half\n½ teaspoon kosher salt\n¼ teaspoon ground black pepper\n1 teaspoon Dijon mustard optional\nPinch ground nutmeg optional\n1 ½ cups mix-ins of choice: See below for suggestions and ingredient notes for a broccoli bacon version if you are a little under or over 1 1/2 cups, that’s OK\n⅔ cup grated Gruyère cheese or swap fontina, sharp cheddar, or smoked mozzarella\n2 tablespoons chopped fresh chives\nFOR THE MIX-INS*:\nCooked crumbled bacon\nChopped and sautéed broccoli\nCaramelized onions\nCubed leftover ham\nRoasted vegetables roughly chopped\nInstructions\nSHOW IMAGES\nPlace a rack in the center of your oven and preheat the oven to 350 degrees F. Coat a deep 9-inch pie dish with nonstick spray.\nPrepare any mix-ins (see recipe notes for a broccoli bacon version and the blog post above for more suggestions).\nIn a large mixing bowl, whisk together the eggs, milk, half-and-half, salt, pepper, mustard, and nutmeg.\nScatter the mix-ins evenly across the bottom of the prepared pie dish.\nSprinkle the cheese on top.\nCarefully pour the egg mixture into the dish. Place the dish on a rimmed baking sheet. Sprinkle the chives over the top.\nBake the quiche on the baking sheet until the center is set, about 35 minutes. It should look puffed and golden at the edges, and when a thin, sharp knife is inserted in the center, the center should be cooked through without visible liquid. Let cool a few minutes. Cut into big wedges. Enjoy warm.\nNotes\nFor the Broccoli Bacon version shown in this post : Chop 4 slices of thick-cut bacon into bite-sized pieces. Cook in a skillet over medium low heat, until the pieces are crisp and the fat has rendered, about 8 minutes. With a slotted spoon, remove the bacon to a towel-lined plate. Discard all but 1 tablespoon bacon fat from the skillet. Add 2 cups of small-chopped broccoli florets and 1 small, very thinly sliced red or yellow onion. Sauté until the onion is tender, about 10 minutes. Use in the quiche as directed.\nTO STORE : Refrigerate quiche in an airtight storage container for up to 3 days.\nTO REHEAT : Rewarm leftovers in a pie dish in the oven at 350 degrees F.\nTO FREEZE : You can freeze a crustless quiche. Wrap the quiche tightly in plastic wrap and freeze in an airtight freezer-safe storage container for up to 3 months. Let thaw overnight in the refrigerator before reheating.\nNutrition\nServing: 1 (of 4);without mix-ins Calories: 231 kcal Carbohydrates: 3 g Protein: 17 g Fat: 17 g Saturated Fat: 8 g Cholesterol: 279 mg Potassium: 182 mg Sugar: 2 g Vitamin A: 750 IU Vitamin C: 1 mg Calcium: 321 mg Iron: 1 mg\nPesto Quiche\nSweet Potato Quiche\nAir Fryer Chicken Breast\nBaked Salmon\nSlow Cooker Honey Garlic Chicken\nGround Beef and Potatoes\nDid you try this recipe?\nI want to see!\nFollow @wellplated on Instagram, snap a photo, and tag it #wellplated . I love to know what you are making!\nErin Clarke\nHi, I’m Erin Clarke, cookbook author and the home cook behind Well Plated. I’ve helped millions of people cook healthier meals that actually taste amazing and sold over 220,000 books! I’m here to help you save time, dirty fewer dishes, and feel great about what you’re eating, without overthinking it. Welcome!\nLearn more about Erin\nLeave a Comment Cancel reply\nDid you make this recipe?\nDon't forget to leave a review!\nComments\nLeave a comment\nAll Comments (467)\nMost Helpful (32)\nCan you assemble and have in the refrigerator overnight?\nReply\nHi Susan! Yes! We covered this under our “Meal Plan Tip” listed in the blog post! Enjoy!\nReply\nLoad More Comments\nGlad to hear! Thank you Tamara!\n1\nI made mine with green pepper, mushroom, onion, “Mexican cheese”, potatoes and the egg mixture with seasonings you had, but no chives. It was delicious. I had to cook mine extra time (extra 12 minutes) but was very good!!\n1\nHope you enjoy it!\n1\nCan this be made as “mini” quiches using mini muffin tins?\n1\nthis is AMAZING and has become the staple egg bake recipe on our house that we use to further our protein efforts (and artfully use up almost any meats/veggies we have leftover!!)\nwe have wanted to make this for the holidays a few times but I am leery to assume my adjustments for a 9×13 size would turn out well. any recommendations? maybe doubling the mixture – any adjustment to temp you foresee?\n1\nWas delicious!!! Ate half and froze the other half for another day!\n1\nSo glad to hear! Looks great, Silpa!\n1\nHi Shannon! Yes, you can!\n1\nI use chopped ham, cut up steamed asparagus (leave crunchy) and baby swiss –top with carmelized onions — delicious\n1\nI’m so happy that you enjoyed it, Ana! Thank you for sharing this kind review!\n2\nSo happy to hear, thank you Kathy!\n2\nWe absolutely loved it! Our family recently started a flour and sugar-free diet. Also wanted to eat more veggies and we found this recipe and all loved it. We used low sodium bacon and\nFresh spinach. Delicious! Thanks for sharing the recipe.\n2\nI made this for company and used Canadian bacon, sharp cheddar, and green onions. It turned out great. I just made it again this morning for my own enjoyment over the next couple of days. Thank you for the simple, great recipe!\n2\nHi Erin! Great recipe. I made our quiche with broccoli, breakfast sausage and shredded mexican cheese blend. Very light texture and tasted delicious! I didn’t have whole milk so I used skim instead.\n2\nSo glad to hear, Danielle! If doubling it, you’ll likely need to use a 9X13 pan and it should not change the cooking time or temperature.\n2\nGlad you enjoyed the recipe, Peter. If this tips and tricks are not your thing you can also click the “jump to recipe” button at the top of the screen to get you to it faster. Hope this helps!\n3\nThis recipe was a game changer for me with Quiche. I’ve made the classic Quiche Lorraine and have always loved it. Now, in these later stages of life, I have health needs with family members that dictate what/how I make dishes. Namely, diabetes. So, crustless quiche seemed like a no-brainer. I also had to travel with this recipe/ingredients which made it even more challenging. I prepared all the condiments for two quiches (doubled the recipe). One Quiche Lorraine and the other Quiche Lorraine with broccoli and mushrooms. I mixed the “custard” in my 8 cup measuring cup that has a lid the day before we left and stored all in a cooler. The next morning, it was SO easy. Simply assemble and bake. Raving compliments. Didn’t even miss the crust. I did purchase the Staub quiche dishes. They are fabulous. I will continue to make this recipe and “tweak” it for even more varieties. Thank you so much for this fabulous recipe!!\n4\nCooked it at 350 for 35 minutes and the center still wasn’t set. Cooked it for another 20 and again wasn’t set. Turned the oven up to 375 for an additional 15 and finally got to enjoy my supper. What gives?\n4\nLoved your crustless quiche recipe this time I decided to add thinly sliced potatoes to the bottom, then broccoli ham mixture. Will let you know my results\n4\nWhat is the half and half for? What if you don’t have on hand?\n5\nLoad More Comments",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://www.wellplated.com/crustless-quiche/"
+}

@@ -1,0 +1,199 @@
+{
+  "recipe_id": "0ef8e78c94a09ce1",
+  "source_url": "https://www.cook2eatwell.com/bacon-eggs-fried-rice.html",
+  "boards": [
+    "Food"
+  ],
+  "pins": [
+    {
+      "board": "Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909829222331/",
+      "pin_title": "This may contain: bacon and egg fried rice is shown in two separate images with the words bacon and eggs"
+    }
+  ],
+  "collected_at": "2026-12-19T06:02:07.776227+00:00",
+  "page_title": "Bacon Fried Rice - Cook2eatwellFacebookInstagramPinterestTwittermenu iconFacebookInstagramPinterestTwittersearch iconFacebookInstagramPinterestTwitter",
+  "publisher": "Cook2eatwell",
+  "canonical_hint": "https://www.cook2eatwell.com/bacon-eggs-fried-rice/",
+  "recipe_data": [
+    {
+      "name": "Bacon Fried Rice",
+      "description": "Bacon fried rice is an all-time favorite at my house. With crispy bacon and scrambled eggs what’s not to love. This fried rice is quick and easy so it’s perfect for busy weeknights.",
+      "author": {
+        "@id": "https://www.cook2eatwell.com/#/schema/person/edc633edb05db112194ec00ff794ccda"
+      },
+      "recipeIngredient": [
+        "3 cups Water",
+        "1½ cup Long Grain White Rice (about 5 cups cooked rice)",
+        "1 teaspoon Salt (we use kosher salt)",
+        "5 cups Cooked White Rice",
+        "12 ounces Bacon (cut into 1 inch pieces and cooked crispy (3 tablespoons bacon drippings reserved))",
+        "5 Large Eggs (beaten)",
+        "½ teaspoon Salt (we use kosher salt)",
+        "2 Large Garlic Cloves (grated or finely minced)",
+        "½ teaspoon Ginger Powder",
+        "8 ounces Bean Sprouts",
+        "¼ cup Low-Sodium Soy Sauce (plus 1-2 teaspoons if needed)",
+        "3-4 tablespoons Green Onion (sliced (plus extra for garnish if desired))"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToSection",
+          "name": "Cook the white rice (if not using leftover)",
+          "itemListElement": [
+            {
+              "@type": "HowToStep",
+              "text": "Bring the water to a boil over high heat in a medium saucepan. When the water is boiling vigorously, add the rice and 1 teaspoon of salt, stir.",
+              "name": "Bring the water to a boil over high heat in a medium saucepan. When the water is boiling vigorously, add the rice and 1 teaspoon of salt, stir.",
+              "url": "https://www.cook2eatwell.com/bacon-eggs-fried-rice/#wprm-recipe-1800-step-0-0"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Lower the heat to medium and boil, uncovered, until most of the water has cooked out and you can see the rice on the surface, approximately 5-7 minutes.",
+              "name": "Lower the heat to medium and boil, uncovered, until most of the water has cooked out and you can see the rice on the surface, approximately 5-7 minutes.",
+              "url": "https://www.cook2eatwell.com/bacon-eggs-fried-rice/#wprm-recipe-1800-step-0-1"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Stir the rice briefly, lower the heat to low and cover. Cook the rice on low for 20 – 25 minutes until done. Uncover the rice, fluff with a fork and let it cool. Once it has cooled some, refrigerate until cold.",
+              "name": "Stir the rice briefly, lower the heat to low and cover. Cook the rice on low for 20 – 25 minutes until done. Uncover the rice, fluff with a fork and let it cool. Once it has cooled some, refrigerate until cold.",
+              "url": "https://www.cook2eatwell.com/bacon-eggs-fried-rice/#wprm-recipe-1800-step-0-2"
+            }
+          ]
+        },
+        {
+          "@type": "HowToSection",
+          "name": "Cook the bacon",
+          "itemListElement": [
+            {
+              "@type": "HowToStep",
+              "text": "Add the bacon to a large, deep, nonstick skillet or wok. Cook the bacon over medium heat for 15 – 18 minutes or until crispy, stir frequently.",
+              "name": "Add the bacon to a large, deep, nonstick skillet or wok. Cook the bacon over medium heat for 15 – 18 minutes or until crispy, stir frequently.",
+              "url": "https://www.cook2eatwell.com/bacon-eggs-fried-rice/#wprm-recipe-1800-step-1-0"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Remove the skillet from the heat. Use a slotted spoon to transfer the bacon to a paper towel lined plate.",
+              "name": "Remove the skillet from the heat. Use a slotted spoon to transfer the bacon to a paper towel lined plate.",
+              "url": "https://www.cook2eatwell.com/bacon-eggs-fried-rice/#wprm-recipe-1800-step-1-1"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Reserve at least 3 tablespoons of the bacon drippings.",
+              "name": "Reserve at least 3 tablespoons of the bacon drippings.",
+              "url": "https://www.cook2eatwell.com/bacon-eggs-fried-rice/#wprm-recipe-1800-step-1-2"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Wash the wok or skillet (or use a different one) and dry thoroughly.",
+              "name": "Wash the wok or skillet (or use a different one) and dry thoroughly.",
+              "url": "https://www.cook2eatwell.com/bacon-eggs-fried-rice/#wprm-recipe-1800-step-1-3"
+            }
+          ]
+        },
+        {
+          "@type": "HowToSection",
+          "name": "Make the scrambled eggs",
+          "itemListElement": [
+            {
+              "@type": "HowToStep",
+              "text": "Add ½ teaspoon of salt to the eggs and beat until combined.",
+              "name": "Add ½ teaspoon of salt to the eggs and beat until combined.",
+              "url": "https://www.cook2eatwell.com/bacon-eggs-fried-rice/#wprm-recipe-1800-step-2-0"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Heat 1 teaspoon of the reserved bacon drippings in a non-stick skillet over medium heat. Cook the eggs for 3-5 minutes while stirring with a wooden spoon or spatula until cooked through. Remove the skillet from the heat and set aside.",
+              "name": "Heat 1 teaspoon of the reserved bacon drippings in a non-stick skillet over medium heat. Cook the eggs for 3-5 minutes while stirring with a wooden spoon or spatula until cooked through. Remove the skillet from the heat and set aside.",
+              "url": "https://www.cook2eatwell.com/bacon-eggs-fried-rice/#wprm-recipe-1800-step-2-1"
+            }
+          ]
+        },
+        {
+          "@type": "HowToSection",
+          "name": "Make the bacon fried rice",
+          "itemListElement": [
+            {
+              "@type": "HowToStep",
+              "text": "Heat 2-3 tablespoons of the reserved bacon drippings in a large wok or deep, non-stick skillet over medium-low heat. When the oil is hot, but not smoking, add the garlic and ginger powder, cook 15-30 seconds, stirring constantly.",
+              "name": "Heat 2-3 tablespoons of the reserved bacon drippings in a large wok or deep, non-stick skillet over medium-low heat. When the oil is hot, but not smoking, add the garlic and ginger powder, cook 15-30 seconds, stirring constantly.",
+              "url": "https://www.cook2eatwell.com/bacon-eggs-fried-rice/#wprm-recipe-1800-step-3-0"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Raise the heat to medium and immediately add the cooked white rice, eggs and bean sprouts, give everything a good stir. Cook for 5-7 minutes until the mixture starts sizzling and is hot and a little steamy. Stir frequently, almost constantly to fry everything evenly and prevent the bottom from burning.",
+              "name": "Raise the heat to medium and immediately add the cooked white rice, eggs and bean sprouts, give everything a good stir. Cook for 5-7 minutes until the mixture starts sizzling and is hot and a little steamy. Stir frequently, almost constantly to fry everything evenly and prevent the bottom from burning.",
+              "url": "https://www.cook2eatwell.com/bacon-eggs-fried-rice/#wprm-recipe-1800-step-3-1"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Next, add in ¼ cup of soy sauce while stirring constantly to coat the ingredients completely. Cook, while stirring for 1½- 2 minutes.",
+              "name": "Next, add in ¼ cup of soy sauce while stirring constantly to coat the ingredients completely. Cook, while stirring for 1½- 2 minutes.",
+              "url": "https://www.cook2eatwell.com/bacon-eggs-fried-rice/#wprm-recipe-1800-step-3-2"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Lower the heat to medium-low and continue stirring. Check the color and taste the rice, add a little more soy sauce (a teaspoon at a time) if needed. As a reference we did not add extra to ours.",
+              "name": "Lower the heat to medium-low and continue stirring. Check the color and taste the rice, add a little more soy sauce (a teaspoon at a time) if needed. As a reference we did not add extra to ours.",
+              "url": "https://www.cook2eatwell.com/bacon-eggs-fried-rice/#wprm-recipe-1800-step-3-3"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Finally, sprinkle in the reserved bacon and green onions and stir until combined.",
+              "name": "Finally, sprinkle in the reserved bacon and green onions and stir until combined.",
+              "url": "https://www.cook2eatwell.com/bacon-eggs-fried-rice/#wprm-recipe-1800-step-3-4"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Reduce the heat to low, cover and cook for 10 minutes to warm everything and let the flavors come together.",
+              "name": "Reduce the heat to low, cover and cook for 10 minutes to warm everything and let the flavors come together.",
+              "url": "https://www.cook2eatwell.com/bacon-eggs-fried-rice/#wprm-recipe-1800-step-3-5"
+            }
+          ]
+        }
+      ],
+      "prepTime": "PT10M",
+      "cookTime": "PT45M",
+      "totalTime": "PT55M",
+      "recipeYield": [
+        "5"
+      ],
+      "recipeCategory": [
+        "Main Course"
+      ],
+      "recipeCuisine": [
+        "Asian"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "calories": "576 kcal",
+        "carbohydrateContent": "50 g",
+        "proteinContent": "21 g",
+        "fatContent": "32 g",
+        "saturatedFatContent": "11 g",
+        "cholesterolContent": "209 mg",
+        "sodiumContent": "1641 mg",
+        "fiberContent": "2 g",
+        "sugarContent": "2 g",
+        "transFatContent": "1 g",
+        "servingSize": "1 serving"
+      },
+      "image": [
+        "https://www.cook2eatwell.com/wp-content/uploads/2018/05/bacon-fried-rice-image.jpg",
+        "https://www.cook2eatwell.com/wp-content/uploads/2018/05/bacon-fried-rice-image-500x500.jpg",
+        "https://www.cook2eatwell.com/wp-content/uploads/2018/05/bacon-fried-rice-image-500x375.jpg",
+        "https://www.cook2eatwell.com/wp-content/uploads/2018/05/bacon-fried-rice-image-480x270.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://www.cook2eatwell.com/wp-content/uploads/2018/05/bacon-fried-rice-image.jpg",
+    "https://www.cook2eatwell.com/wp-content/uploads/2018/05/bacon-fried-rice-image-500x500.jpg",
+    "https://www.cook2eatwell.com/wp-content/uploads/2018/05/bacon-fried-rice-image-500x375.jpg",
+    "https://www.cook2eatwell.com/wp-content/uploads/2018/05/bacon-fried-rice-image-480x270.jpg"
+  ],
+  "page_text": "Share\nPin It\nPost\nFlip\nThreads\nBacon fried rice is an all-time favorite at my house. With crispy bacon and scrambled eggs what's not to love. This fried rice is quick and easy so it's perfect for busy weeknights.\nForget take-out, this dish is just as good and you probably have most of the ingredients in your fridge and pantry already. Most of the ingredients are also pretty affordable.\nBacon can be a little pricey. To save some cash buy it on sale (BOGO is best) and freeze it. It keeps in the freezer for 4 months. If you have leftover bacon use it in this bacon lentil soup or these bacon wrapped chicken thighs .\nIngredients\n💌 Save this recipe\nWe’ll email it to you so you can find it later!\nBy submitting this form, you agree to receive this recipe plus occasional emails from Cook2eatwell.\nCooked white rice - We use long grain white rice, you can use leftovers or make fresh, then refrigerate. You will need about 5 cups cooked rice. Use cold cooked rice for the best fried rice. For step by step instructions and tips check out this article on how to make white rice .\nSpices - Salt and ginger powder to add a little zing.\nProduce - From the produce aisle you will need garlic, green onions, and bean sprouts (also called mung beans). They are a must at my house but if you prefer, use 8 ounces of mixed vegetables (like carrots and peas) instead.\nBacon - Lots of crispy bacon and the bacon drippings that will be used to cook the eggs and make the fried rice.\nEggs - Use five eggs to make this fried rice. After all what goes better with bacon than eggs, right?\nSoy Sauce - Use low sodium soy sauce because the rest of the ingredients are seasoned. You can add salt at the end, if needed.\nSee the recipe card for quantities and preparation.\nRecipe tips\nUse kitchen shears to cut the bacon and green onions to make quick work of it.\nUse a microplane to grate the garlic cloves, it's quick, plus you can grate it right into a bowl and skip the cutting board.\nThings move quickly when making fried rice and stir fry. Have all of the ingredients prepped and ready to go before you start cooking.\nCook the bacon\nAdd the bacon to a large, deep, nonstick skillet or wok. Cook over medium heat until crispy (about 15-18 minutes).\nThe bacon will take a little time to get going, but once it starts browning it will crisp up quick . Make sure you stick around and stir frequently.\nRemove the skillet from the heat. Use a slotted spoon to transfer the bacon to a paper towel lined plate.\nReserve at least 3 tablespoons of the bacon drippings. Then, wash the skillet/wok and dry thoroughly (or use a different one) .\nWash the pan after cooking the bacon to get rid of the fine crumbs left in the drippings and skillet. A little bit is ok but too much will make the rice look dirty, plus they're such fine particles that they might burn.\nMake the scrambled eggs\nHeat 1 teaspoon of the reserved bacon drippings in a non-stick skillet over medium heat. Cook the eggs for 3-5 minutes while stirring with a wooden spoon or spatula until they're cooked through. Remove the eggs and reserve for later.\nInstructions\nHeat 2-3 tablespoons of the reserved bacon drippings in a large wok or deep, non-stick skillet over medium-low heat.\nWhen the oil is hot, but not smoking, add the garlic and ginger powder, stir well to combine. Cook 15-30 seconds, stirring constantly.\nRaise the heat to medium and immediately add the cooked white rice, eggs and bean sprouts, stir well.\nCook for 5-7 minutes until the mixture starts sizzling and is hot and steamy. Stir frequently, almost constantly to fry everything evenly and prevent the bottom from burning.\nNext, add in ¼ cup of soy sauce while stirring constantly to coat the ingredients completely. Cook, while stirring the fried rice for 1½ - 2 minutes.\nLower the heat to medium-low and continue stirring. Check the color and taste the rice, add more soy sauce (a teaspoon at a time) if needed.\nFinally, sprinkle in the reserved bacon and green onions and continue stirring until everything has come together.\nReduce the heat to low, cover and cook for 10 minutes to warm everything and let the flavors come together.\nTop tip\nIt is best to use cold rice to make fried rice. If you do not have leftovers then make rice, cool it quickly and refrigerate. Place the hot rice a large bowl or a casserole dish. Stir it often to let the steam escape. Once it has cooled down refrigerate until it is cold. And if you find yourself with leftover rice, try these ham fried rice and shrimp and chicken fried rice recipes.\nServing and storing\nThis fried rice is a meal on its own. But serve it with homemade pork egg rolls , pork potstickers , or delicious pork tenderloin to make it a feast!\nGarnish the fried rice with extra green onions, if desired, serve and enjoy.\nStore leftover fried rice in an airtight container, in the refrigerator for up to 3 days. Reheat in a non-stick skillet or the microwave until heated through.\nFor more information on food storage and safety guidelines visit U.S. Department of Agriculture and foodsafety.gov .\nSubscribe\nJoin our Newsletter for the latest recipes and more right in your inbox.\n📖 Recipe\nBacon Fried Rice\nElizabeth Rodriguez\nBacon fried rice is an all-time favorite at my house. With crispy bacon and scrambled eggs what's not to love. This fried rice is quick and easy so it's perfect for busy weeknights.\n5 from 3 votes\nPrint Recipe Pin Recipe\nPrep Time 10 minutes mins\nCook Time 45 minutes mins\nTotal Time 55 minutes mins\nCourse Main Course\nCuisine Asian\nServings 5\nCalories 576 kcal\nIngredients\nIngredients to make white rice\n3 cups Water\n1½ cup Long Grain White Rice about 5 cups cooked rice\n1 teaspoon Salt we use kosher salt\nIngredients bacon fried rice\n5 cups Cooked White Rice\n12 ounces Bacon cut into 1 inch pieces and cooked crispy (3 tablespoons bacon drippings reserved)\n5 Large Eggs beaten\n½ teaspoon Salt we use kosher salt\n2 Large Garlic Cloves grated or finely minced\n½ teaspoon Ginger Powder\n8 ounces Bean Sprouts\n¼ cup Low-Sodium Soy Sauce plus 1-2 teaspoons if needed\n3-4 tablespoons Green Onion sliced (plus extra for garnish if desired)\nInstructions\nCook the white rice (if not using leftover)\nBring the water to a boil over high heat in a medium saucepan. When the water is boiling vigorously, add the rice and 1 teaspoon of salt, stir.\nLower the heat to medium and boil, uncovered, until most of the water has cooked out and you can see the rice on the surface, approximately 5-7 minutes.\nStir the rice briefly, lower the heat to low and cover. Cook the rice on low for 20 - 25 minutes until done. Uncover the rice, fluff with a fork and let it cool. Once it has cooled some, refrigerate until cold.\nCook the bacon\nAdd the bacon to a large, deep, nonstick skillet or wok. Cook the bacon over medium heat for 15 - 18 minutes or until crispy, stir frequently.\nRemove the skillet from the heat. Use a slotted spoon to transfer the bacon to a paper towel lined plate.\nReserve at least 3 tablespoons of the bacon drippings.\nWash the wok or skillet (or use a different one) and dry thoroughly.\nMake the scrambled eggs\nAdd ½ teaspoon of salt to the eggs and beat until combined.\nHeat 1 teaspoon of the reserved bacon drippings in a non-stick skillet over medium heat. Cook the eggs for 3-5 minutes while stirring with a wooden spoon or spatula until cooked through. Remove the skillet from the heat and set aside.\nMake the bacon fried rice\nHeat 2-3 tablespoons of the reserved bacon drippings in a large wok or deep, non-stick skillet over medium-low heat. When the oil is hot, but not smoking, add the garlic and ginger powder, cook 15-30 seconds, stirring constantly.\nRaise the heat to medium and immediately add the cooked white rice, eggs and bean sprouts, give everything a good stir. Cook for 5-7 minutes until the mixture starts sizzling and is hot and a little steamy. Stir frequently, almost constantly to fry everything evenly and prevent the bottom from burning.\nNext, add in ¼ cup of soy sauce while stirring constantly to coat the ingredients completely. Cook, while stirring for 1½- 2 minutes.\nLower the heat to medium-low and continue stirring. Check the color and taste the rice, add a little more soy sauce (a teaspoon at a time) if needed. As a reference we did not add extra to ours.\nFinally, sprinkle in the reserved bacon and green onions and stir until combined.\nReduce the heat to low, cover and cook for 10 minutes to warm everything and let the flavors come together.\nNotes\nThe cooking time does not include cooking and chilling the white rice. Making white rice takes approximately 35 minutes. Chilling it will take at least 1-2 hours.\nFor the best fried rice, refrigerate the rice until completely cold and firm, or use leftover rice.\nWith fried rice and stir fry, it's best to have all of the ingredients prepped and ready to go because things move very quickly.\n💌 Save this recipe\nWe'll email it to you so you can find it later!\nBy submitting this form, you agree to receive this recipe plus occasional emails from Cook2eatwell.\nThe nutritional information above is computer generated and is only an estimate. There is no guarantee that it is accurate. This data is provided as a courtesy for informational purposes only.\nMore Asian Recipes\nGround Beef Bowls\nSesame Ramen Noodle Salad\nGround Beef Stir Fry\nSesame Chicken with Chicken Thighs\nShare\nPin It\nPost\nFlip\nThreads\nReader Interactions\nComments\nI made this for dinner last night, adding cubed chicken, and it was delicious. Will be my go-to fried rice recipe going forward. Want to try it with shrimp!\nReply\nI made this a few weeks ago and I have been thinking about it ever since! I have some leftover rice this week and I am excited to make this again and again! Thank you so much for sharing!\nReply\nHello, I'm happy to hear you enjoyed it. This is a family favorite here! Thank you for stopping by.\nReply\nLeave a Reply Cancel reply\nThis site uses Akismet to reduce spam. Learn how your comment data is processed.",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://www.cook2eatwell.com/bacon-eggs-fried-rice/"
+}

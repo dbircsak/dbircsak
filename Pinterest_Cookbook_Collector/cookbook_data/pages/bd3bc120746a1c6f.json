@@ -1,0 +1,126 @@
+{
+  "recipe_id": "bd3bc120746a1c6f",
+  "source_url": "http://www.thekitchenwhisperer.net/2016/03/11/candied-bacon-wrapped-brussels-sprouts-with-maple-dijon-glaze/",
+  "boards": [
+    "Food"
+  ],
+  "pins": [
+    {
+      "board": "Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909830711478/",
+      "pin_title": "This may contain: bacon wrapped brussel sprouts on a white plate"
+    }
+  ],
+  "collected_at": "2026-12-19T05:55:16.338903+00:00",
+  "page_title": "Candied Bacon Wrapped Brussels Sprouts (5 Ingredients!)",
+  "publisher": "The Kitchen Whisperer",
+  "canonical_hint": "https://www.thekitchenwhisperer.net/2016/03/11/candied-bacon-wrapped-brussels-sprouts-with-maple-dijon-glaze/",
+  "recipe_data": [
+    {
+      "name": "Candied Bacon Wrapped Brussels Sprouts with Maple Dijon Glaze",
+      "description": "This family favorite is a must-make for every holiday. It’s the perfect Brussels Sprouts holiday recipe!",
+      "author": {
+        "@type": "Person",
+        "name": "The Kitchen Whisperer"
+      },
+      "recipeIngredient": [
+        "1 lb Brussels sprouts, stems trimmed",
+        "10-12 slices thick-cut smoked bacon",
+        "1/3 cup light brown sugar",
+        "1 1/2 teaspoons Dijon mustard",
+        "2-3 tablespoons real maple syrup"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Set your oven to 400°F (200°C) with the rack in the middle position. Line a rimmed baking sheet with aluminum foil and place an oven-safe wire cooling rack on top.",
+          "name": "Preheat and prep the pan",
+          "url": "https://www.thekitchenwhisperer.net/2016/03/11/candied-bacon-wrapped-brussels-sprouts-with-maple-dijon-glaze/#instruction-step-1"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Depending on the size of your sprouts, cut each bacon strip into halves or thirds. Press each side of the bacon into the brown sugar to coat thoroughly.",
+          "name": "Prep and candy the bacon",
+          "url": "https://www.thekitchenwhisperer.net/2016/03/11/candied-bacon-wrapped-brussels-sprouts-with-maple-dijon-glaze/#instruction-step-2"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Wrap a strip of sugared bacon snugly around each Brussels sprout, ensuring the ends overlap by about 1/2 inch to stay secure.",
+          "name": "Wrap the sprouts",
+          "url": "https://www.thekitchenwhisperer.net/2016/03/11/candied-bacon-wrapped-brussels-sprouts-with-maple-dijon-glaze/#instruction-step-3"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Place the sprouts seam-side down on the prepared wire rack. Bake for 15 minutes.",
+          "name": "Bake (first round)",
+          "url": "https://www.thekitchenwhisperer.net/2016/03/11/candied-bacon-wrapped-brussels-sprouts-with-maple-dijon-glaze/#instruction-step-4"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Remove the pan from the oven and carefully turn each sprout over, keeping the bacon wrap intact.",
+          "name": "Flip gently",
+          "url": "https://www.thekitchenwhisperer.net/2016/03/11/candied-bacon-wrapped-brussels-sprouts-with-maple-dijon-glaze/#instruction-step-5"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Return the pan to the oven for another 15 minutes, or until the bacon is browned and crisp and a knife inserts easily into the center of the sprouts. (The bacon will continue to crisp up as it cools.)",
+          "name": "Roast until crisp",
+          "url": "https://www.thekitchenwhisperer.net/2016/03/11/candied-bacon-wrapped-brussels-sprouts-with-maple-dijon-glaze/#instruction-step-6"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "While the sprouts rest for 2 to 3 minutes, whisk together the Dijon mustard and maple syrup in a small bowl until smooth.",
+          "name": "Mix the glaze",
+          "url": "https://www.thekitchenwhisperer.net/2016/03/11/candied-bacon-wrapped-brussels-sprouts-with-maple-dijon-glaze/#instruction-step-7"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Transfer the sprouts to a platter, drizzle the maple Dijon glaze over the top, and serve warm.",
+          "name": "Drizzle and serve",
+          "url": "https://www.thekitchenwhisperer.net/2016/03/11/candied-bacon-wrapped-brussels-sprouts-with-maple-dijon-glaze/#instruction-step-8"
+        }
+      ],
+      "prepTime": "PT15M",
+      "cookTime": "PT30M",
+      "totalTime": "PT45M",
+      "recipeYield": [
+        "4",
+        "4 servings"
+      ],
+      "recipeCategory": "Appetizer",
+      "recipeCuisine": "American",
+      "nutrition": {
+        "servingSize": null,
+        "calories": "432 calories",
+        "sugarContent": "25.4 g",
+        "sodiumContent": "546.4 mg",
+        "fatContent": "28.1 g",
+        "saturatedFatContent": "9.4 g",
+        "transFatContent": "0.1 g",
+        "carbohydrateContent": "34.1 g",
+        "fiberContent": "4.3 g",
+        "proteinContent": "12.7 g",
+        "cholesterolContent": "46.2 mg",
+        "@type": "nutritionInformation"
+      },
+      "image": [
+        "https://www.thekitchenwhisperer.net/wp-content/uploads/2023/11/Candied-Bacon-Wrapped-Brussels-Sprouts-Pinterest-1-225x225.png",
+        "https://www.thekitchenwhisperer.net/wp-content/uploads/2023/11/Candied-Bacon-Wrapped-Brussels-Sprouts-Pinterest-1-260x195.png",
+        "https://www.thekitchenwhisperer.net/wp-content/uploads/2023/11/Candied-Bacon-Wrapped-Brussels-Sprouts-Pinterest-1-320x180.png",
+        "https://www.thekitchenwhisperer.net/wp-content/uploads/2023/11/Candied-Bacon-Wrapped-Brussels-Sprouts-Pinterest-1.png"
+      ],
+      "url": "https://www.thekitchenwhisperer.net/2016/03/11/candied-bacon-wrapped-brussels-sprouts-with-maple-dijon-glaze/"
+    }
+  ],
+  "photo_urls": [
+    "https://www.thekitchenwhisperer.net/wp-content/uploads/2023/11/Candied-Bacon-Wrapped-Brussels-Sprouts-Pinterest-1-225x225.png",
+    "https://www.thekitchenwhisperer.net/wp-content/uploads/2023/11/Candied-Bacon-Wrapped-Brussels-Sprouts-Pinterest-1-260x195.png",
+    "https://www.thekitchenwhisperer.net/wp-content/uploads/2023/11/Candied-Bacon-Wrapped-Brussels-Sprouts-Pinterest-1-320x180.png",
+    "https://www.thekitchenwhisperer.net/wp-content/uploads/2023/11/Candied-Bacon-Wrapped-Brussels-Sprouts-Pinterest-1.png",
+    "https://www.thekitchenwhisperer.net/wp-content/uploads/2016/03/candied-brussels-sprouts-featured.png"
+  ],
+  "page_text": "Crispy Candied Bacon Wrapped Brussels Sprouts with Maple Dijon Glaze\nBy\nLori Monte\n·\nProfessional Chef\nUpdated: November 9, 2026\nJump to Recipe · Trust With Google\n5.0 (47) Rated 5.0 out of 5 from 47 reviews\n238 Comments\nAF O PF\nPosts may contain affiliate links that help enable me to continue to provide you with free recipes. As an Amazon Associate, I earn from qualifying purchases. Please see my Privacy Policy for details.\nHands down the best candied bacon-wrapped Brussels sprouts you will ever make! Salty, smoky bacon crisps up into caramelized perfection around tender roasted greens for the ultimate sweet-and-savory bite. This simple 5-ingredient recipe takes classic Brussels sprouts and elevates them with rich brown sugar, thick-cut bacon, and a tangy maple Dijon drizzle.\nThe Secret Behind Sweet and Savory Roasted Brussels Sprouts\nLet’s be honest: most of us grew up thinking Brussels sprouts were something to endure, not enjoy. If your only memory is a pale, mushy boiled vegetable on a holiday plate, I don’t blame you for being skeptical. My goal with this recipe was simple: turn a vegetable people love to dodge into the first plate to get completely wiped clean before dinner is even served.\nThe culinary secret here comes down to how the fat and sugar interact in the oven. As thick-cut bacon roasts, its rendered fat naturally bastes the sprout from the outside in, keeping the center tender without turning it watery. Meanwhile, that brown sugar melts straight into the bacon, curing into a glassy, crackly shell that locks in flavor. Finish with a quick maple Dijon drizzle to cut through the richness with bright acidity, and suddenly you have a five-ingredient side dish that eats like a high-end steakhouse appetizer.\nTKW Family Love\nSo for the last few years we’ve been bringing this dish to Thanksgiving or Christmas dinners and they are always a hit!! Even for those that don’t like brussel sprouts. The sauce is so good you’ll want to lick it clean. We are now required to bring it with us lol. And why wouldn’t you want to make a bunch of candied bacon? Once of my favorite recipes…. thank you so much for sharing!\nTiffany\nThis recipe will transform even the biggest sprouts haters into full-fledged lovers of these things.\nIngredients Needed For Candied Bacon Wrapped Brussels Sprouts\nYou only need five everyday grocery staples to pull this off, so quality matters.\nBrussels Sprouts\nBacon\nDijon Mustard\nMaple Syrup\nBrown Sugar\nThat’s it, just five simple ingredients are needed!\nChef Lori’s ro Tip: The Elevated Cooling Rack Method\nAlways roast your bacon-wrapped sprouts elevated on an oven-safe cooling rack set inside your rimmed baking sheet rather than directly on the pan surface. When you bake candied bacon flat on a sheet pan, it ends up swimming in its own grease, which dissolves that sugary glaze and leaves you with flabby bacon. Lifting the sprouts lets heat circulate completely underneath while rendered grease drops away, locking in an all-around crackly crunch that holds up to the glaze.\nmore Brussels sprouts recipes\nTKW Family Love\nThese are heavenly 🤩\nKimberly Arnesen\nHow to Roast and Glaze These Candied Bacon Wrapped Brussels Sprouts\nPrepare the Baking Pan: Line a rimmed sheet pan with heavy-duty foil so cleanup takes ten seconds, then set a cooling rack right on top.\nCoat and Cut the Bacon: Slice your bacon strips into halves or thirds to match the size of your sprouts, then press both sides directly into the brown sugar so it sticks.\nWrap and Secure: Roll each trimmed sprout snugly in a strip of sugared bacon, making sure the bacon overlaps itself, and place it seam-side down directly on the cooling rack .\nRoast and Flip: Bake until the bacon begins to brown, gently flip each piece over so the bottom crisps up just as nicely, and roast until the bacon is deep golden and a knife slips easily into the sprout.\nWhisk and Drizzle: Stir the Dijon and pure maple syrup together until smooth and glossy, then drizzle it over the piping-hot sprouts right before you bring them to the table.\nReturn the pan to the oven and roast for another 15 minutes, or until the bacon has crisped (it will crisp even more as it rests) and the sprouts pierce easily with a knife.\nWhile the sprouts rest for a minute, whisk together the Dijon mustard and syrup.\nWhy This Sweet and Savory Side Dish Is Always a Winner\nMade with 5 simple ingredients, they are impressive enough for a holiday side dish but perfect for a weeknight dinner!\nSWEET & SAVORY: The caramelized bacon & roasted sprouts hit that irresistible balance of salty, smoky, and sweet.\nTHAT MAPLE-DIJON GLAZE: A simple drizzle takes the flavor to next-level gourmet with minimal effort.\nONLY 5 INGREDIENTS: Big flavor without a long shopping list.\nELEGANT BUT EASY: They appear appetizer-party elegant, but they are super simple to prep and make.\nPERFECT FOR ANY OCCASION: Holiday spreads, game days, potlucks, or a fun weeknight side.\nCARAMELIZED CRISPY EDGES: That slight crunch from the candied bacon paired with the tender roasted sprouts is a chef’s kiss!\nHow to Store and Reheat Leftover Candied Bacon Wrapped Brussels Sprouts\nIf you have leftovers, they keep well in the fridge, but how you reheat them makes all the difference.\nStoring: Let the sprouts cool down completely, then slide them into an airtight container lined with a paper towel to catch any extra moisture. They will stay fresh in the fridge for up to 4 days. Skip the freezer on this one, because frozen cooked sprouts lose their texture once thawed.\nReheating: Heat your oven to 375°F (190°C) or pop them in the air fryer at 350°F (175°C) for a few minutes on a cooling rack , until sizzling. The dry heat wakes that candied bacon right back up. Whatever you do, keep them away from the microwave unless you want rubbery bacon.\nBrussels Sprouts Wrapped in Bacon FAQs\nCan I make these ahead of time or freeze them? You can easily prep and wrap these up to 24 hours in advance. Keep them tightly wrapped on your baking sheet in the fridge, then roast them fresh when you are ready. For cooked leftovers, refrigerate them in an airtight container for up to 4 days and crisp them back up in a 375°F (190°C) oven or 350°F (175°C) air fryer . I don’t recommend freezing them because the moisture inside the sprouts turns the bacon soggy when thawed.\nHow do I ensure the bacon stays wrapped without toothpicks? Toothpicks are completely optional here. The trick is to cut the bacon so it overlaps itself by about a half-inch and set each sprout seam-side down directly on the cooling rack . As the brown sugar melts and marries with the bacon fat during the first 15 minutes of baking, it acts like a sticky culinary glue that fuses the bacon together.\nWhy is my bacon chewy instead of crisp? Chewy bacon usually comes down to two culprits: using thin bacon that shrinks too quickly, or letting the sprouts sit directly in pooled rendered fat on the pan. Stick with thick-cut bacon, use an elevated cooling rack , and let the sprouts sit on the counter for two minutes after pulling them from the oven. Candied bacon needs that brief cooling window to fully set into its crisp snap.\nWhat if my bacon cooks faster than the sprouts? If the bacon browns too quickly, lower the oven temperature to 350°F or tent loosely with foil for the last few minutes.\nHow do I keep them warm for a party? Place them in a low oven (around 200°F) for up to 30 minutes. Add the glaze right before serving.\nWhat should I serve with them? They pair beautifully with holiday mains, nibble boards, roasted chicken, steak, or as a standalone appetizer.\nSo if you want to impress your guests with something that looks Fancy Schmancy but is Easy Peasy to make, then make this for them! With the holidays coming up, this would be awesome as a side dish! Or hey, your doctor tells you to eat more greens… he just never said you weren’t allowed to wrap them in bacon. LOL\nTKW Family Love\nI made this recipe and my Brussel sports hating husband absolutely loved them! WIN!\nChristine Wendell\nDelicious Swaps and Flavor Variations for Candied Bacon Wrapped Brussels Sprouts\nSweeteners: Dark brown sugar gives a deeper molasses finish, or drizzle in hot honey if your crowd loves sweet heat.\nBacon: Peppered thick-cut bacon adds a fantastic bite, while applewood smoked bacon lends a mellow, natural sweetness.\nGlaze Tweaks: Whisk in a tiny pinch of cayenne pepper, a splash of apple cider vinegar, or a pinch of smoked paprika to dial up the savory contrast.\nPLUS, we all know most kids don’t eat/won’t try Brussels sprouts – make this and set it on the table. This is the dish to end all dishes, designed to get someone to fall in love with the sprout!\nAir Fryer Option for Crispy Bacon Wrapped Brussels Sprouts\nWhen your holiday oven is completely packed, your air fryer is the ultimate backup plan. It circulates dry heat so fast that the bacon gets remarkably crisp in almost half the time.\nArrange in Basket: Place your wrapped, sugared sprouts seam-side down in a single layer in the air fryer basket, leaving a little breathing room around each one so the hot air hits every angle.\nCook and Glaze: Air fry at 375°F (190°C) for 15 to 18 minutes, shaking the basket or turning them over halfway through until the bacon crackles, then pull them out and drizzle with the glaze.\nHere’s what I used:\nRecommended Products\nCooling Racks\nUSA Pan Half Sheet Pan\n7″ Santoku Knife\nJohn Boos 24×18″ Reversible Butcher Block\nBrowse More Suggestions\nChef Lori’s Recipe Thoughts\nI still shake my head thinking about the days when boiled Brussels sprouts were the villain of every dinner plate: dull green, waterlogged, and pushed around until we were excused from the table. Growing up, my mom would boil them to death in what felt like a vat of butter until they were practically mush. I hated them with a passion and fed them under the table to my cat, who truly took one for the team. The day home cooks discovered roasting them with dry heat was a revelation for vegetables everywhere, but wrapping them in sugar-cured smoked bacon takes things into an entirely different league.\nThe first time I made these decades ago, the scent of caramelizing brown sugar and smoked bacon had Mr. Fantabulous hovering right by the stove before the timer even went off. The moment I pulled the sizzling pan out of the oven, any thought of etiquette went out the window. The two of us stood at the kitchen counter, burning our mouths while inhaling the entire tray in a single sitting before a single sprout could even make it to a serving plate.\nGood food does not have to be fussy, stressful, or complicated to feel special. While they easily steal the spotlight at Thanksgiving, these are not just for the holidays. They are equally right at home on a Christmas buffet, passed around at a lively dinner party, served for game-day snacking, or simply made for a cozy weekend meal when you want something craveable. Do not hesitate to make the recipe your own, but definitely make a double batch, because they disappear fast!\nTKW Family Love\nThis recipe is the best! I’ve made these and love it!\nErin McKain\nPrint\nCandied Bacon Wrapped Brussels Sprouts with Maple Dijon Glaze\nPrint Recipe\nSave Recipe Recipe Saved\n5 Stars 4 Stars 3 Stars 2 Stars 1 Star\n5 from 47 reviews\nThis family favorite is a must-make for every holiday. It’s the perfect Brussels Sprouts holiday recipe!\nAuthor: Lori Monte\nPrep Time: 15 minutes\nCook Time: 30 minutes\nTotal Time: 45 minutes\nYield: 4 servings\nCategory: Appetizer, Side Dish\nMethod: oven\nCuisine: American\nIngredients\n1 lb Brussels sprouts, stems trimmed\n10 – 12 slices thick-cut smoked bacon\n1/3 cup light brown sugar\n1 1/2 teaspoons Dijon mustard\n2 – 3 tablespoons real maple syrup\nInstructions\nPreheat and prep the pan: Set your oven to 400°F (200°C) with the rack in the middle position. Line a rimmed baking sheet with aluminum foil and place an oven-safe wire cooling rack on top.\nPrep and candy the bacon: Depending on the size of your sprouts, cut each bacon strip into halves or thirds. Press each side of the bacon into the brown sugar to coat thoroughly.\nWrap the sprouts: Wrap a strip of sugared bacon snugly around each Brussels sprout, ensuring the ends overlap by about 1/2 inch to stay secure.\nBake (first round): Place the sprouts seam-side down on the prepared wire rack. Bake for 15 minutes.\nFlip gently: Remove the pan from the oven and carefully turn each sprout over, keeping the bacon wrap intact.\nRoast until crisp: Return the pan to the oven for another 15 minutes, or until the bacon is browned and crisp and a knife inserts easily into the center of the sprouts. (The bacon will continue to crisp up as it cools.)\nMix the glaze: While the sprouts rest for 2 to 3 minutes, whisk together the Dijon mustard and maple syrup in a small bowl until smooth.\nDrizzle and serve: Transfer the sprouts to a platter, drizzle the maple Dijon glaze over the top, and serve warm.\nSave For Later!\nMake it a meal!\nPairs Perfectly With:\nBaked Crispy Parmesan Potato Rounds\nCreamy Corn Casserole\nCherry Chipotle Cola Pork Tenderloin\nLeave a Reply Cancel reply\n238 responses\nKelly\nNovember 28, 2025\nThis looks amazing! Can’t wait to try it!\nReply\nLori\nNovember 28, 2025\nThese are one of my favorite holiday sides!\nBest Kitchen Wishes!\nReply\nTiffany\nNovember 23, 2025\nSo for the last few years we’ve been bringing this dish to Thanksgiving or Christmas dinners and they are always a hit!! Even for those that don’t like brussel sprouts. The sauce is so good you’ll want to lick it clean. We are now required to bring it with us lol. And why wouldn’t you want to make a bunch of candied bacon? Once of my favorite recipes…. thank you so much for sharing!\nReply\nLori\nNovember 23, 2025\nThank you SO MUCH Tiffany! That means so much to me! This is a favorite of ours and I swear I would be boycotted if I didn’t serve these too 🙂\nBest Kitchen Wishes!\nReply\nI’m Lori Monte,\nThe Kitchen Whisperer®!\nI create recipes you can trust, amazing food you’ll want to put on repeat, and plenty of reasons to gather around the table. Pull up a chair and let’s make something delicious together.\nMore about Lori\nLet’s be friends\nFacebook\nInstagram\nPinterest\nX\nTikTok\nYouTube\nLegend\nAF Air Fryer B Base Recipes BBQ BBQ Method FM Freezer Meals IP Instant Pot MP Meal Prep O Oven Method PF Party Foods SC Slow Cooker S Smoker Method\nDeliciousness Delivered.\nSign up to receive delicious recipes, kitchen tips and weekly menus (bacon, pizza, & BBQ oh my!) straight to your inbox.\nClick to Subscribe",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "http://www.thekitchenwhisperer.net/2016/03/11/candied-bacon-wrapped-brussels-sprouts-with-maple-dijon-glaze/"
+}

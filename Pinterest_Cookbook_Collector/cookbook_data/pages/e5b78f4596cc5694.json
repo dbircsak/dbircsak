@@ -1,0 +1,124 @@
+{
+  "recipe_id": "e5b78f4596cc5694",
+  "source_url": "http://www.twopeasandtheirpod.com/asian-quinoa-salad/",
+  "boards": [
+    "Food",
+    "Healthy Food"
+  ],
+  "pins": [
+    {
+      "board": "Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909818903015/",
+      "pin_title": "This may contain: a bowl filled with rice and vegetables on top of a wooden table"
+    },
+    {
+      "board": "Healthy Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909822439055/",
+      "pin_title": "This may contain: a bowl filled with rice and vegetables on top of a wooden table"
+    }
+  ],
+  "collected_at": "2026-12-19T06:03:05.546797+00:00",
+  "page_title": "Asian Quinoa Salad {Kid Friendly}",
+  "publisher": "Two Peas & Their Pod",
+  "canonical_hint": "https://www.twopeasandtheirpod.com/asian-quinoa-salad/",
+  "recipe_data": [
+    {
+      "name": "Asian Quinoa Salad Recipe",
+      "description": "This bright and healthy Asian Quinoa Salad is great for an easy lunch or dinner. It is also great to take to parties! It is always a hit!",
+      "author": {
+        "@id": "https://www.twopeasandtheirpod.com/#/schema/person/6e69dc5468cedba1a1dbba42c05e2501"
+      },
+      "recipeIngredient": [
+        "1 cup quinoa",
+        "2 cups water",
+        "1/4 teaspoon salt",
+        "1 cup chopped red cabbage",
+        "1 cup shelled and cooked edamame",
+        "1 red bell pepper (chopped)",
+        "1/2 cup shredded carrots",
+        "1 cup diced cucumber",
+        "1/4 cup lite soy sauce or tamari sauce (low sodium)",
+        "1 tablespoon sesame oil",
+        "1 tablespoon rice wine vinegar",
+        "2 tablespoons chopped green onion",
+        "1/4 cup chopped cilantro",
+        "1 tablespoon sesame seeds",
+        "1/4 teaspoon grated ginger",
+        "1/8 teaspoon red pepper flakes",
+        "Salt and black pepper (to taste (taste before adding salt, you might not need any))"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Add water, quinoa, and salt to a medium saucepan and bring to a boil over medium heat. Boil for 5 minutes. Turn the heat to low and simmer for about 15 minutes, or until water is absorbed. Remove from heat and fluff with a fork.",
+          "name": "Add water, quinoa, and salt to a medium saucepan and bring to a boil over medium heat. Boil for 5 minutes. Turn the heat to low and simmer for about 15 minutes, or until water is absorbed. Remove from heat and fluff with a fork.",
+          "url": "https://www.twopeasandtheirpod.com/asian-quinoa-salad/#wprm-recipe-39935-step-0-0"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Place the quinoa in a large bowl and add the cabbage, edamame, red pepper, carrots, and cucumber. Set aside.",
+          "name": "Place the quinoa in a large bowl and add the cabbage, edamame, red pepper, carrots, and cucumber. Set aside.",
+          "url": "https://www.twopeasandtheirpod.com/asian-quinoa-salad/#wprm-recipe-39935-step-0-1"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "In a small bowl, whisk together the soy sauce, sesame oil, rice wine vinegar, green onions, cilantro, sesame seeds, ginger, red pepper flakes, salt, and pepper.",
+          "name": "In a small bowl, whisk together the soy sauce, sesame oil, rice wine vinegar, green onions, cilantro, sesame seeds, ginger, red pepper flakes, salt, and pepper.",
+          "url": "https://www.twopeasandtheirpod.com/asian-quinoa-salad/#wprm-recipe-39935-step-0-2"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Pour the dressing over the quinoa salad and stir to combine.",
+          "name": "Pour the dressing over the quinoa salad and stir to combine.",
+          "url": "https://www.twopeasandtheirpod.com/asian-quinoa-salad/#wprm-recipe-39935-step-0-3"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Note-Make sure you use tamari for a gluten-free salad, not all soy sauce is gluten-free. This salad is good served at room temperature or chilled.",
+          "name": "Note-Make sure you use tamari for a gluten-free salad, not all soy sauce is gluten-free. This salad is good served at room temperature or chilled.",
+          "url": "https://www.twopeasandtheirpod.com/asian-quinoa-salad/#wprm-recipe-39935-step-0-4"
+        }
+      ],
+      "prepTime": "PT10M",
+      "cookTime": "PT20M",
+      "totalTime": "PT30M",
+      "recipeYield": [
+        "4"
+      ],
+      "recipeCategory": [
+        "Salad"
+      ],
+      "recipeCuisine": [
+        "Asian"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "calories": "283 kcal",
+        "carbohydrateContent": "38 g",
+        "proteinContent": "13 g",
+        "fatContent": "9 g",
+        "saturatedFatContent": "1 g",
+        "sodiumContent": "987 mg",
+        "fiberContent": "7 g",
+        "sugarContent": "4 g",
+        "servingSize": "1 serving"
+      },
+      "image": [
+        "https://www.twopeasandtheirpod.com/wp-content/uploads/2013/06/Asian-Quinoa-Salad-2.jpg",
+        "https://www.twopeasandtheirpod.com/wp-content/uploads/2013/06/Asian-Quinoa-Salad-2-480x500.jpg",
+        "https://www.twopeasandtheirpod.com/wp-content/uploads/2013/06/Asian-Quinoa-Salad-2-480x375.jpg",
+        "https://www.twopeasandtheirpod.com/wp-content/uploads/2013/06/Asian-Quinoa-Salad-2-480x270.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://www.twopeasandtheirpod.com/wp-content/uploads/2013/06/Asian-Quinoa-Salad-2.jpg",
+    "https://www.twopeasandtheirpod.com/wp-content/uploads/2013/06/Asian-Quinoa-Salad-2-480x500.jpg",
+    "https://www.twopeasandtheirpod.com/wp-content/uploads/2013/06/Asian-Quinoa-Salad-2-480x375.jpg",
+    "https://www.twopeasandtheirpod.com/wp-content/uploads/2013/06/Asian-Quinoa-Salad-2-480x270.jpg"
+  ],
+  "page_text": "Asian Quinoa Salad\nBy Maria Lichty\nUpdated February 23, 2021\nJump to Recipe Pin Recipe 4.63 250\nThis post may contain affiliate links. Read my disclosure policy .\nAdd as a Google Trusted Source\nThis healthy Asian Inspired Quinoa Salad is filled with colorful vegetables and finished with a simple Asian dressing. This easy Quinoa salad is great for lunch or dinner and can be made in advance.\nPin this now to find it later\nPin It\nGood, Yet Good For You\nI’m kind of obsessed with quinoa salads. I can’t get enough. Quinoa is a great source of protein and makes a great hearty, healthy, and delicious salad!\nLast week, I was in the mood for a quinoa salad, but wanted to try something new, so I mixed up an Asian Inspired Quinoa Salad and my oh my it’s amazing! This one tops the charts! You’ve gotta try it!\nQuinoa & Edamame Salad\nI love this salad because it’s tasty and healthy, but I also love it because it’s pretty! I love all of the bright colors. The salad has:\nred cabbage\nedamame\ncarrots\nred pepper\ncucumbers\ncilantro\nEating the rainbow has never been so delicious! And if you need to clean out your vegetable drawer, feel free to throw in other veggies too! This salad is flexible.\nSalad Dressing\nI made a simple ginger soy dressing with sesame oil, rice wine vinegar, green onion, and sesame seeds. This easy dressing gives the salad a ton of flavor and it is easy to whisk up.\nNote, if you need the salad to be gluten-free make sure you use Tamari instead of soy sauce because not all soy sauce is gluten-free.\nQuinoa Salad For All Occasions\nThis salad is fresh, light, and perfect for a simple lunch or dinner. It can be made in advance, which makes it a great meal prep salad. Just don’t dress the salad until you are ready to eat.\nThis salad is great for entertaining because it can be made in advance and it’s gluten-free, vegan, and vegetarian. I love having options for all of guests. And our little pea loved this salad too! Caleb kept picking out edamame and yelling “Ed-mommy!” This salad was a hit with the entire family.\nIf you are looking for a new way to cook up quinoa, try this Quinoa Salad. It is my new favorite and I think you will like it too!\nCheck Out These Other Quinoa Recipes:\nMediterranean Quinoa Salad\nGreek Quinoa Salad\nQuinoa Fruit Salad\nQuinoa Salad with Mango, Avocado, & Tomatoes\nQuinoa Salad with Asparagus, Peas, Avocado, & Lemon Basil Dressing\nVegetarian\nAsian Quinoa Salad Recipe\nThis bright and healthy Asian Quinoa Salad is great for an easy lunch or dinner. It is also great to take to parties! It is always a hit!\n4.63 from 127 votes\nPrint Save Recipe Review\nPrep Time 10 minutes mins\nCook Time 20 minutes mins\nTotal Time 30 minutes mins\nCuisine Asian\nServings 4\nIngredients\n1x 2x 3x\nFor the Salad:\n1 cup quinoa\n2 cups water\n1/4 teaspoon salt\n1 cup chopped red cabbage\n1 cup shelled and cooked edamame\n1 red bell pepper chopped\n1/2 cup shredded carrots\n1 cup diced cucumber\nFor the dressing:\n1/4 cup lite soy sauce or tamari sauce low sodium\n1 tablespoon sesame oil\n1 tablespoon rice wine vinegar\n2 tablespoons chopped green onion\n1/4 cup chopped cilantro\n1 tablespoon sesame seeds\n1/4 teaspoon grated ginger\n1/8 teaspoon red pepper flakes\nSalt and black pepper to taste (taste before adding salt, you might not need any)\nInstructions\nAdd water, quinoa, and salt to a medium saucepan and bring to a boil over medium heat. Boil for 5 minutes. Turn the heat to low and simmer for about 15 minutes, or until water is absorbed. Remove from heat and fluff with a fork.\nPlace the quinoa in a large bowl and add the cabbage, edamame, red pepper, carrots, and cucumber. Set aside.\nIn a small bowl, whisk together the soy sauce, sesame oil, rice wine vinegar, green onions, cilantro, sesame seeds, ginger, red pepper flakes, salt, and pepper.\nPour the dressing over the quinoa salad and stir to combine.\nNote-Make sure you use tamari for a gluten-free salad, not all soy sauce is gluten-free. This salad is good served at room temperature or chilled.\nNutrition\nCalories: 283 kcal , Carbohydrates: 38 g , Protein: 13 g , Fat: 9 g , Saturated Fat: 1 g , Sodium: 987 mg , Potassium: 661 mg , Fiber: 7 g , Sugar: 4 g , Vitamin A: 3995 IU , Vitamin C: 55.9 mg , Calcium: 90 mg , Iron: 3.9 mg\nKeywords quinoa salad\nHave you tried this recipe?\nLeave a comment below and share a photo on Instagram. Tag @twopeasandpod and hashtag it with #twopeasandtheirpod\nHome » Vegetarian\nShare this Post\nShare on Facebook Share on Pinterest\nMaria\nI’m Maria Lichty, creator of Two Peas and Their Pod and two-time cookbook author.\nOn Two Peas & Their Pod, you will find recipes that are family friendly, affordable, approachable, and most importantly DELICIOUS. I share everyday recipes for everyone!\nVegetarian Summer Spring Gluten-Free Main Dishes\n4.63 from 127 votes ( 73 ratings without comment )\nLeave a Reply Cancel reply\nComments\nLeave a comment\nI used tamari and measured everything exactly and it was still very salty tasting. I’m at a lost as has how to cut down the saltiness.\nReply\n1) Reduce amount of low sodium soy sauce AND/ OR add a little pineapple juice to mixture. I added pineapple to the Asian sald -it was great.\nI love this recipe and have made it many times but I agree, the dressing can be salty (and I love salty food!). I usually keep the dressing on the side and add it as I eat it so it doesn’t make the salad soggy. I also add lime juice to the dressing if it’s really salty tasting and I think it makes a nice difference!\nIt’s not too salty for me (using regular soy sauce – it’s what I had) but I always add extra vegetables. Daikon radish and sugar snap peas are my faves.\nFirst time I ever made it, my spouse finished off the entire batch, minus one small tasting bowl for me in under 24 hrs. Great recipe!\nReply\nCan I use rice instead of quinoa?\nReply\nYes!\nThis salad is perfect! But can you tell me what is a serving size?\nReply\nThis was great, all the flavors and whatnot. Only thing is that mine made wayyy too much sauce and I added it all at once blindly, so I’d recommend adding it a little by little. Otherwise you end up with a soupy, but tasty, quinoa dish. I made it as directed except tamari so that it would be gluten free.\nReply\nI see a lot of comments about saltiness. This makes allot of salad. Raw vegetables need the salt to enhance flavor. I found it just right and I used regular soy sauce! Thanks for recipe 🙂\nReply\nWe loved this salad. So fresh and tasty – and healthy! Did not have a cucumber so I added a bit of celery for the crunch. Also mistakenly tossed the cilantro and scallions in with the salad veggies instead of adding them to the dressing. I don’t think it hurt anything.\nThank you for sharing this.\nReply\nYou are welcome!\nCan I use couscous in place of quinoa\nReply\nYes!\nWe loved it as is! Thank you! 5 stars.\nReply\nYay!\nI added a little bit of honey to the sauce and it was SO yummy! I made extra sauce so that I could use it for a poke bowl with smoked salmon and that was delicious as well!\nReply\nPerfect! Thanks for sharing!\nNice! Thanks for sharing!\nLove this salad. It’s a hit every time I make it. I don’t change a thing except maybe add more edamame, cause who doesn’t love edamames 🙂 Thanks for sharing this delicious recipe.\nReply\nIt’s such a good salad.\nThis was delicious and super easy to put together. It paired perfectly with an air fryer hoisin salmon. SO good and healthy! I probably would reduce the amount of soy to 3 tablespoons low sodium soy as well.\nReply\nSee More Comments",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://www.twopeasandtheirpod.com/asian-quinoa-salad/"
+}

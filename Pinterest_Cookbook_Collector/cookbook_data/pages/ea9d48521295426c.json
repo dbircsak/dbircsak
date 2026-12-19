@@ -1,0 +1,17 @@
+{
+  "recipe_id": "ea9d48521295426c",
+  "source_url": "http://forkinit.blogspot.ca/search/label/breakfast",
+  "boards": [
+    "Desserts"
+  ],
+  "pins": [
+    {
+      "board": "Desserts",
+      "pin_url": "https://www.pinterest.com/pin/183169909817241711/",
+      "pin_title": "This may contain: several chocolate chip muffins on a white plate"
+    }
+  ],
+  "collected_at": "2026-12-19T06:44:06.175574+00:00",
+  "status": "fetch_error",
+  "error": "Publisher robots.txt disallows access"
+}

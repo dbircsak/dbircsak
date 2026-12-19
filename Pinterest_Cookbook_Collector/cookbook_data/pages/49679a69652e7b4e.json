@@ -1,0 +1,17 @@
+{
+  "recipe_id": "49679a69652e7b4e",
+  "source_url": "http://foodgawker.com/popular/favorites/page/3/",
+  "boards": [
+    "Food"
+  ],
+  "pins": [
+    {
+      "board": "Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909814961216/",
+      "pin_title": "This may contain: grilled cheese sandwich on toasted bread next to a salad"
+    }
+  ],
+  "collected_at": "2026-12-19T06:21:17.261547+00:00",
+  "status": "fetch_error",
+  "error": "Publisher returned HTTP 404"
+}

@@ -1,0 +1,17 @@
+{
+  "recipe_id": "fffdf5ecbc1f3b79",
+  "source_url": "https://tiphero.com/pretzel-toffee-bark",
+  "boards": [
+    "Desserts"
+  ],
+  "pins": [
+    {
+      "board": "Desserts",
+      "pin_url": "https://www.pinterest.com/pin/183169909837312787/",
+      "pin_title": "Pretzel Toffee Bark"
+    }
+  ],
+  "collected_at": "2026-12-19T06:43:51.591631+00:00",
+  "status": "fetch_error",
+  "error": "Publisher returned HTTP 403"
+}

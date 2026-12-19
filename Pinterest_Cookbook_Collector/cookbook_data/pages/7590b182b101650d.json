@@ -1,0 +1,113 @@
+{
+  "recipe_id": "7590b182b101650d",
+  "source_url": "https://therecipecritic.com/bacon-ranch-potato-salad/",
+  "boards": [
+    "Food"
+  ],
+  "pins": [
+    {
+      "board": "Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909833725102/",
+      "pin_title": "This may contain: a blue bowl filled with potato salad on top of a wooden table"
+    },
+    {
+      "board": "Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909824175870/",
+      "pin_title": "This may contain: two plates filled with potato salad on top of a wooden table"
+    }
+  ],
+  "collected_at": "2026-12-19T05:57:00.264553+00:00",
+  "page_title": "Crack Potato Salad with Bacon and Ranch (Easy Summer Side) | The Recipe Critic",
+  "publisher": "The Recipe Critic",
+  "canonical_hint": "https://therecipecritic.com/bacon-ranch-potato-salad/",
+  "recipe_data": [
+    {
+      "name": "Bacon Ranch Potato Salad",
+      "description": "A creamy and delicious potato salad with amazing ranch flavor and bacon! This is the perfect side to take to a potluck and is sure to be a huge hit!",
+      "author": {
+        "@id": "https://therecipecritic.com/#/schema/person/ae2ed0ce49d93c153919f465a8886b57"
+      },
+      "recipeIngredient": [
+        "2 pounds red potatoes, (cut into 1-inch pieces)",
+        "1 cup sour cream",
+        "1 cup mayonnaise",
+        "1 (1-ounce) package ranch dressing mix",
+        "1 ¼ cups bacon (cooked and crumbled)",
+        "1 ½ cups shredded cheddar cheese",
+        "⅓ cup sliced green onions",
+        "salt and pepper (to taste )"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Fill a large pot with water and add 2 pounds red potatoes. Bring the water and potatoes to a rolling boil over high heat. Reduce the heat to medium-high and continue to boil for 12-15 minutes, or until fork-tender. Drain and rinse the potatoes under cold water.",
+          "name": "boil",
+          "url": "https://therecipecritic.com/bacon-ranch-potato-salad/#wprm-recipe-99143-step-0-0"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "In a small bowl, whisk together 1 cup sour cream, 1 cup mayonnaise, and 1 (1-ounce) package ranch dressing mix until combined.",
+          "name": "whisk",
+          "url": "https://therecipecritic.com/bacon-ranch-potato-salad/#wprm-recipe-99143-step-0-1"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "In a large bowl, add the cooked and drained potato pieces, 1 ¼ cups bacon, 1 ½ cups shredded cheddar cheese, and ⅓ cup sliced green onions.",
+          "name": "combine",
+          "url": "https://therecipecritic.com/bacon-ranch-potato-salad/#wprm-recipe-99143-step-0-2"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Stir in the sour cream mixture until blended and coated well. Refrigerate for 2 hours before serving! Season with salt and pepper to taste before serving and enjoy!",
+          "name": "refrigerate",
+          "url": "https://therecipecritic.com/bacon-ranch-potato-salad/#wprm-recipe-99143-step-0-3"
+        }
+      ],
+      "prepTime": "PT20M",
+      "totalTime": "PT140M",
+      "recipeYield": [
+        "8",
+        "8 Servings"
+      ],
+      "recipeCategory": [
+        "Salad",
+        "Side Dish"
+      ],
+      "recipeCuisine": [
+        "American"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "calories": "569 kcal",
+        "carbohydrateContent": "21 g",
+        "proteinContent": "13 g",
+        "fatContent": "49 g",
+        "saturatedFatContent": "15 g",
+        "transFatContent": "0.1 g",
+        "cholesterolContent": "74 mg",
+        "sodiumContent": "600 mg",
+        "fiberContent": "2 g",
+        "sugarContent": "3 g",
+        "unsaturatedFatContent": "29 g",
+        "servingSize": "1 serving"
+      },
+      "image": [
+        "https://therecipecritic.com/wp-content/uploads/2026/03/bacon-ranch-potato-salad-6.jpg",
+        "https://therecipecritic.com/wp-content/uploads/2026/03/bacon-ranch-potato-salad-6-500x500.jpg",
+        "https://therecipecritic.com/wp-content/uploads/2026/03/bacon-ranch-potato-salad-6-500x375.jpg",
+        "https://therecipecritic.com/wp-content/uploads/2026/03/bacon-ranch-potato-salad-6-480x270.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://therecipecritic.com/wp-content/uploads/2026/03/bacon-ranch-potato-salad-6.jpg",
+    "https://therecipecritic.com/wp-content/uploads/2026/03/bacon-ranch-potato-salad-6-500x500.jpg",
+    "https://therecipecritic.com/wp-content/uploads/2026/03/bacon-ranch-potato-salad-6-500x375.jpg",
+    "https://therecipecritic.com/wp-content/uploads/2026/03/bacon-ranch-potato-salad-6-480x270.jpg",
+    "https://therecipecritic.com/wp-content/uploads/2026/03/bacon-ranch-potato-salad-2-2-1.jpg"
+  ],
+  "page_text": "Add as Google Preferred Source\nThis website may contain affiliate links and advertising so that we can provide recipes to you. Read my disclosure policy .\nYou guys have been asking, so I made the change. This Crack Potato Salad now has mayonnaise in the dressing! It seriously takes the flavors up a notch! I love the combination with the sour cream. I can’t wait for you to try this new version !\nWhy Everyone Asks for This Recipe\nBig Flavor: Crispy bacon, creamy dressing, and bold ranch seasoning create a rich, savory bite that stands out in every forkful.\nPerfectly Balanced Texture: The combination of mayo and sour cream creates a smooth dressing that coats every bite!\nAny Occasion: Pair this with ribs , BBQ chicken , and corn on the cob , making it perfect for cookouts, holidays, or easy weeknight dinners.\nA Reader’s Review\nVery delicious and easy to make. Thank you for sharing this recipe. Everyone loved it at the Potluck.\nToni Lee Duffee\nCrack Potato Salad Ingredients\nPotatoes: I used red potatoes because I love the skins on! Use Yukon Gold or Russet potatoes if you prefer. Keep the potato skin on or off, it’s up to you!\nSalt and Pepper: Season with salt and pepper to taste. The bacon and ranch powder will also add flavor. It’s best to season before serving!\nMayonnaise: I love the combination of mayonnaise with the sour cream! If you prefer my original recipe only using sour cream, feel free to replace the mayo with more sour cream.\nCrack Potato Salad\nIf I’m asked to bring something to the neighborhood summer get together, I’m bringing this crack potato salad or my baked beans . Nothing beats the flavor, and it literally goes with anything!\nCook Potatoes: Fill a large pot with water, then add the potatoes. Bring the water and potatoes to a rolling boil over high heat. Reduce the heat to medium high and continue to boil for 12-15 minutes, or until fork tender. Drain and rinse the potatoes under cold water.\nMix Sauce: In a small bowl , whisk together sour cream, mayonnaise , and 1 package ranch dressing mix until combined.\nCombine: In a large bowl, add the cooked and drained potato pieces, bacon, shredded cheddar cheese, and sliced fresh green onions.\nMix Well: Stir in the sour cream mixture until blended and coated well. Refrigerate for 2 hours before serving! Season the crack potato salad with salt and pepper to taste before serving and enjoy!\nAlyssa’s Pro Tip\nRefrigerate: Don’t skip this part! Refrigerating the potato salad is the key to maximum flavor! The ingredients need time to sit and meld together for the best flavor!\nPin this now to find it later\nPin It\nSave Saved Pin Print\nAdd as Google Preferred Source\nBacon Ranch Potato Salad\n5 from 4 votes\nBy: Alyssa Rivers\nA creamy and delicious potato salad with amazing ranch flavor and bacon! This is the perfect side to take to a potluck and is sure to be a huge hit!\nPrep Time: 20 minutes minutes\nRefrigerate time: 2 hours hours\nTotal Time: 2 hours hours 20 minutes minutes\nServings: 8 Servings\nCook Mode Prevent your screen from going dark\nIngredients\n1x 2x 3x\n▢ 2 pounds red potatoes, cut into 1-inch pieces\n▢ 1 cup sour cream\n▢ 1 cup mayonnaise\n▢ 1 (1-ounce) package ranch dressing mix\n▢ 1 ¼ cups bacon cooked and crumbled\n▢ 1 ½ cups shredded cheddar cheese\n▢ ⅓ cup sliced green onions\n▢ salt and pepper to taste\nInstructions\nFill a large pot with water and add 2 pounds red potatoes, . Bring the water and potatoes to a rolling boil over high heat. Reduce the heat to medium-high and continue to boil for 12-15 minutes, or until fork-tender. Drain and rinse the potatoes under cold water.\nIn a small bowl, whisk together 1 cup sour cream , 1 cup mayonnaise , and 1 (1-ounce) package ranch dressing mix until combined.\nIn a large bowl, add the cooked and drained potato pieces, 1 ¼ cups bacon , 1 ½ cups shredded cheddar cheese , and ⅓ cup sliced green onions .\nStir in the sour cream mixture until blended and coated well. Refrigerate for 2 hours before serving! Season with salt and pepper to taste before serving and enjoy!\nVideo\nNotes\nLeftover Instructions\nFridge: Store leftovers in an airtight container or tightly covered with Saran Wrap. Potato salad keeps for up to 5 days.\nNutrition\nCalories: 569 kcal Carbohydrates: 21 g Protein: 13 g Fat: 49 g Saturated Fat: 15 g Polyunsaturated Fat: 15 g Monounsaturated Fat: 14 g Trans Fat: 0.1 g Cholesterol: 74 mg Sodium: 600 mg Potassium: 659 mg Fiber: 2 g Sugar: 3 g Vitamin A: 473 IU Vitamin C: 11 mg Calcium: 197 mg Iron: 1 mg\nNutrition information is automatically calculated, so should only be used as an approximation.\nAdditional Info\nCourse: Salad, Side Dish\nCuisine: American\nTried this recipe? Mention @alyssa_therecipecritic or tag #therecipecritic !\nSalads\nCalifornia Spaghetti Salad\n3 hours 15 minutes\nSalads\nVery Berry Cheesecake Salad\n15 minutes\nSalads\nSummer Corn Salad\n30 minutes\nDressings, Sauces, and Dips\nDill Pickle Dip\n10 minutes\nLike this recipe? Share it!\nPin Facebook Tweet Yummly Email\nCategorized as:\nAmerican , Bacon , Dinner , Easy , Potato , Recipe Skill Levels , Salads , Side Dishes , Spring , Summer , Vegetables\nAbout Alyssa Rivers\nAlyssa Rivers is the author of 'The Tried and True Cookbook', a professional food photographer, experienced recipe-developer and American Culinary Federation certified. Having a passion for cooking, her tried and true recipes have been featured on Good Morning America, Today Food, Buzzfeed and more.\nRead More About Me\nDinner\nThanksgiving Egg Rolls\n35 minutes\nBread\nBrazilian Cheese Bread (Pão de Queijo)\n42 minutes\nSalads\nWarm Shaved Brussels Sprouts Salad with Bacon\n30 minutes\n5 from 4 votes\nLeave a comment Cancel reply\n33 Comments\nI make this but today the potatoes instead of boiling them. There is no other more requested item I make!\nReply\nCould I use full fat Greek yogurt instead of sour cream? Thank you!\nReply\nAre you half sour cream half mayonnaise The rest the same\nReply\nVery delicious and easy to make. Thank you for sharing this recipe. Everyone loved it at the Potluck.\nReply\nCan you freeze this if I want to make a week ahead ?\nReply\nThis recipe is best served fresh!\nReply\nUse Cacique Crema Mexicana Agria in place of the sour cream. It’s Mexican Sour cream and it’s a much thinner consistency and even better flavor. We replaced sour cream with this stuff in my house years ago\nReply",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://therecipecritic.com/bacon-ranch-potato-salad/"
+}

@@ -1,0 +1,161 @@
+{
+  "recipe_id": "d3068ebd7c806254",
+  "source_url": "https://thewoodenskillet.com/street-corn-chicken-rice-bowl/",
+  "boards": [
+    "Healthy Food"
+  ],
+  "pins": [
+    {
+      "board": "Healthy Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909839332197/",
+      "pin_title": "Street Corn Chicken Rice Bowl"
+    }
+  ],
+  "collected_at": "2026-12-19T05:55:44.581794+00:00",
+  "page_title": "Street Corn Chicken Rice Bowl - The Wooden Skillet",
+  "publisher": "The Wooden Skillet",
+  "canonical_hint": "https://thewoodenskillet.com/street-corn-chicken-rice-bowl/",
+  "recipe_data": [
+    {
+      "name": "Street Corn Chicken Rice Bowl Recipe",
+      "description": "These Street Corn Chicken Rice Bowls combine juicy grilled chicken, creamy street corn, rice, avocado, fresh toppings and an optional street corn sauce for a flavorful and satisfying meal. Perfect for meal prep, easy weeknight dinners, and summer entertaining.",
+      "author": {
+        "@id": "https://thewoodenskillet.com/#/schema/person/31574257a310e18012fed110e7beddba"
+      },
+      "recipeIngredient": [
+        "4 boneless, skinless chicken breasts",
+        "¼ cup soy sauce (or tamari or coconut aminos)",
+        "2 tablespoons extra virgin olive oil (or avocado oil)",
+        "2 teaspoons worcestershire sauce",
+        "2 teaspoons garlic (minced)",
+        "1 teaspoon lemon juice",
+        "2 cups grilled corn (heaping, approx. 4 cobs of corn)",
+        "⅓ cup mayo",
+        "⅓ cup feta cheese (crumbled)",
+        "¼ cup red onion (diced)",
+        "⅓ cup cotija cheese (crumbled)",
+        "¼ cup fresh cilantro (chopped)",
+        "1-2 tablespoons lime juice (approx. 1/2 of a fresh lime, squeezed)",
+        "½ tablespoon garlic (minced)",
+        "½ teaspoon chili powder",
+        "¼ teaspoon paprika",
+        "¼ teaspoon kosher salt",
+        "⅛ teaspoon ground black pepper",
+        "4 cups rice of your choice (cooked)",
+        "1-2 avocado (sliced)",
+        "cherry tomatoes (halved)",
+        "additional fresh cilantro leaves",
+        "jalapeño (slices)",
+        "lime wedges",
+        "sour cream",
+        "black beans"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Marinate Chicken: Combine ¼ cup soy sauce, 2 tablespoons extra virgin olive oil, 2 teaspoons worcestershire sauce, 2 teaspoons garlic and 1 teaspoon lemon juice in a bowl or container big enough to marinade your chicken in; whisk to combine. Place 4 boneless, skinless chicken breasts into the same container and ensure they are fully coated. Cover and refrigerate 15 minutes (or up to an hour). ",
+          "name": "Marinate Chicken: Combine ¼ cup soy sauce, 2 tablespoons extra virgin olive oil, 2 teaspoons worcestershire sauce, 2 teaspoons garlic and 1 teaspoon lemon juice in a bowl or container big enough to marinade your chicken in; whisk to combine. Place 4 boneless, skinless chicken breasts into the same container and ensure they are fully coated. Cover and refrigerate 15 minutes (or up to an hour). ",
+          "url": "https://thewoodenskillet.com/street-corn-chicken-rice-bowl/#wprm-recipe-39547-step-0-0"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Prep Grill: Heat grill to medium heat (approximately 4000-450℉) and ensure grill grates are clean.",
+          "name": "Prep Grill: Heat grill to medium heat (approximately 4000-450℉) and ensure grill grates are clean.",
+          "url": "https://thewoodenskillet.com/street-corn-chicken-rice-bowl/#wprm-recipe-39547-step-0-1"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Sear Chicken: Remove chicken from marinade (let excess drip off) and place chicken on direct heat (direct flame) and cook at medium heat for 4-6 minutes per side.",
+          "name": "Sear Chicken: Remove chicken from marinade (let excess drip off) and place chicken on direct heat (direct flame) and cook at medium heat for 4-6 minutes per side.",
+          "url": "https://thewoodenskillet.com/street-corn-chicken-rice-bowl/#wprm-recipe-39547-step-0-2"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Finish Cooking Chicken: Move chicken away from the direct heat (direct flame) so that it is cooking on indirect heat (maintaining the same grill temp) and cook for an additional 5-7 minutes (you don&#39;t need to flip during this part because the chicken will cook as if it is in an oven) or until the internal temperature of the thickest part of the chicken reads 160℉ on your meat thermometer.",
+          "name": "Finish Cooking Chicken: Move chicken away from the direct heat (direct flame) so that it is cooking on indirect heat (maintaining the same grill temp) and cook for an additional 5-7 minutes (you don&#39;t need to flip during this part because the chicken will cook as if it is in an oven) or until the internal temperature of the thickest part of the chicken reads 160℉ on your meat thermometer.",
+          "url": "https://thewoodenskillet.com/street-corn-chicken-rice-bowl/#wprm-recipe-39547-step-0-3"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Rest Chicken: Remove from grill and let rest at least 5 minutes so the juices can redistribute (the chicken will continue to cook during this time and the internal temp will continue to rise up to 10 additional degrees). Chicken is safe to eat when it reaches an internal temp of 165℉ (at thickest part of the breast). Cut into slices or cubes.",
+          "name": "Rest Chicken: Remove from grill and let rest at least 5 minutes so the juices can redistribute (the chicken will continue to cook during this time and the internal temp will continue to rise up to 10 additional degrees). Chicken is safe to eat when it reaches an internal temp of 165℉ (at thickest part of the breast). Cut into slices or cubes.",
+          "url": "https://thewoodenskillet.com/street-corn-chicken-rice-bowl/#wprm-recipe-39547-step-0-4"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Prep Grill + Corn: Heat grill to 450℉. Place clean, shucked ears of sweet corn on a plate or baking sheet. Very lightly drizzle with olive oil. Use your hands to massage oil into each ear of corn. Sprinkle lightly with salt.",
+          "name": "Prep Grill + Corn: Heat grill to 450℉. Place clean, shucked ears of sweet corn on a plate or baking sheet. Very lightly drizzle with olive oil. Use your hands to massage oil into each ear of corn. Sprinkle lightly with salt.",
+          "url": "https://thewoodenskillet.com/street-corn-chicken-rice-bowl/#wprm-recipe-39547-step-0-5"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Grill Corn: Grill on direct, high heat for a total of 8-10 minutes, turning every 2-3 minutes with grill tongs. Remove when corn is slightly charred. Let cool slightly and then use a sharp knife to cut off the kernels of corn.",
+          "name": "Grill Corn: Grill on direct, high heat for a total of 8-10 minutes, turning every 2-3 minutes with grill tongs. Remove when corn is slightly charred. Let cool slightly and then use a sharp knife to cut off the kernels of corn.",
+          "url": "https://thewoodenskillet.com/street-corn-chicken-rice-bowl/#wprm-recipe-39547-step-0-6"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Combine Salad: Combine 2 cups grilled corn, ⅓ cup mayo, ⅓ cup feta cheese, ¼ cup red onion, ⅓ cup cotija cheese, ¼ cup fresh cilantro, 1-2 tablespoons lime juice, ½ tablespoon garlic, ½ teaspoon chili powder, ¼ teaspoon paprika, ¼ teaspoon kosher salt, and ⅛ teaspoon ground black pepper in a large bowl.  Stir to combine.",
+          "name": "Combine Salad: Combine 2 cups grilled corn, ⅓ cup mayo, ⅓ cup feta cheese, ¼ cup red onion, ⅓ cup cotija cheese, ¼ cup fresh cilantro, 1-2 tablespoons lime juice, ½ tablespoon garlic, ½ teaspoon chili powder, ¼ teaspoon paprika, ¼ teaspoon kosher salt, and ⅛ teaspoon ground black pepper in a large bowl.  Stir to combine.",
+          "url": "https://thewoodenskillet.com/street-corn-chicken-rice-bowl/#wprm-recipe-39547-step-0-7"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Adjust: Taste and add additional lime juice, chili powder, feta or any other ingredient, as desired. AND check out the Notes for an optional street corn sauce (it has a lot of the same ingredients as the salad so it is easy to whip together). Totally optional but feel free to whip that together if you want!",
+          "name": "Adjust: Taste and add additional lime juice, chili powder, feta or any other ingredient, as desired. AND check out the Notes for an optional street corn sauce (it has a lot of the same ingredients as the salad so it is easy to whip together). Totally optional but feel free to whip that together if you want!",
+          "url": "https://thewoodenskillet.com/street-corn-chicken-rice-bowl/#wprm-recipe-39547-step-0-8"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Build Bowls: Between four bowls divide 4 cups rice of your choice, chicken and street corn salad. ",
+          "name": "Build Bowls: Between four bowls divide 4 cups rice of your choice, chicken and street corn salad. ",
+          "url": "https://thewoodenskillet.com/street-corn-chicken-rice-bowl/#wprm-recipe-39547-step-0-9"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Customize: Top with additional fresh cilantro, jalapeño slices and any of the other topping options you want! Enjoy!  ",
+          "name": "Customize: Top with additional fresh cilantro, jalapeño slices and any of the other topping options you want! Enjoy!  ",
+          "url": "https://thewoodenskillet.com/street-corn-chicken-rice-bowl/#wprm-recipe-39547-step-0-10"
+        }
+      ],
+      "prepTime": "PT20M",
+      "cookTime": "PT30M",
+      "totalTime": "PT65M",
+      "recipeYield": [
+        "8",
+        "8 servings"
+      ],
+      "recipeCategory": [
+        "Dinner/Entree"
+      ],
+      "recipeCuisine": [
+        "Mexican-Inspired"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "calories": "528 kcal",
+        "sugarContent": "3 g",
+        "sodiumContent": "754 mg",
+        "fatContent": "10 g",
+        "saturatedFatContent": "3 g",
+        "transFatContent": "0.01 g",
+        "carbohydrateContent": "85 g",
+        "fiberContent": "2 g",
+        "proteinContent": "22 g",
+        "cholesterolContent": "46 mg",
+        "unsaturatedFatContent": "6 g",
+        "servingSize": "1 serving"
+      },
+      "image": [
+        "https://thewoodenskillet.com/wp-content/uploads/2023/08/street-corn-rice-bowl-recipe-1.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://thewoodenskillet.com/wp-content/uploads/2023/08/street-corn-rice-bowl-recipe-1.jpg"
+  ],
+  "page_text": "Published on 08/07/23\nby Erin Jensen\nA Seriously Good Mexican Street Corn Chicken Bowl\nSeveral times a summer our family loves making a big batch of Mexican Street Corn Salad ! It is the perfect summer side dish that goes with just about everything. Those light & refreshing flavors are out of this world. Typically, we make a double batch so that we have plenty of leftovers to make Mexican Street Corn Burgers , Elote Steak Tacos , and … these chicken rice bowls. It’s a great way to make one recipe that can be used in so many different ways. Top them any way you want for the bowl of your dreams. Perfect for enjoying on the backyard patio with a skinny margarita in hand!\nLooking for another rice bowl recipe? You have to try our Chili Lime Shrimp Rice Bowl or our Summer Salmon Rice Bowl !\nKey Ingredients + Substitutions\nBe sure to see the recipe card below for a full listing of ingredients, instructions, and estimated nutritional information.\nboneless, skinless chicken breasts – we love using grilled chicken breasts for this easy recipe, but you could also use grilled boneless chicken thighs , if you prefer. And of course, if you would rather use rotisserie chicken or any other cooked chicken – go for it!\nchicken marinade – feel free to pick-up your favorite store-bought marinade from the grocery store or take 5 minutes and make our easy homemade chicken marinade – so good!\nfresh corn on the cob – this is a summer staple every year! You could also warm up frozen corn or even use drained canned corn in a pinch, but for best results we highly recommend grilled sweet corn .\nmayo – the creaminess that brings the whole Mexican street corn salad together!\nfeta cheese & cotija cheese – a perfect cheese combination, but feel free to use dairy-free feta cheese if that’s more your thing.\ncilantro – a fresh herb that always has a light & refreshing flavor.\nfresh lime juice – a little bit of acidity to really amplify all the flavors. You can use bottled lime juice, but for best results use fresh.\ncooked rice – feel free to use any of your favorite rice varieties, like Instant Pot jasmine rice , basmati rice, brown rice, quinoa, etc. If you are in a pinch feel free to use microwave rice packets!\nHow To Make Street Corn Chicken Rice Bowls\nStep 1: Marinate the chicken breasts in a shallow dish for about 15 minutes (or up to an hour).\nStep 2: Grill over direct heat for 4-6 minutes per side, then finish over indirect heat until the internal temperature reaches 160 degrees F. Let rest and it will continue to rise in temperature to 165 degrees F.\nStep 3: While your chicken cooks feel free to put your corn on the grill at the same time. Rub each ear of corn with olive oil, sprinkle with salt, and then cook directly on the grill for 10-12 minutes, turning occasionally.\nStep 4: The corn will cook a little faster than the chicken and the chicken will need time to rest so then you can whip up your Mexican Street Corn Salad and have it ready.\nStep 5: When all of the rice bowl components are ready, you can assemble them. Place some cooked rice on the bottom and top with chicken, street corn, avocado and any other toppings you want!\nWant it Extra Saucy?!\nHere at The Wooden Skillet we kind of have a motto “you gotta have a sauce” – I feel like a great sauce can seriously take an okay recipe to the next level real quick. So, as a little update to this recipe we are adding an optional sauce if you want to\nStreet Corn Chicken Bowl Sauce: 1/3 cup mayo, 1 tablespoon fresh lime juice, 1 teaspoon minced garlic, 1/2 teaspoon chili powder, 1/4 teaspoon paprika, pinch of salt and then water to thin (we used 1 1/2 tablespoons to reach our desired consistency).\nBest Type of Corn\nMy first recommendation is grilled sweet corn – that is what I would do for best results.\nWe also have smoked corn on the cob and boiled corn on the cob if you want to mix things up.\nFor less fuss you can absolutely use a thawed frozen sweet corn or even drained canned sweet corn .\nMeal Prep + Make Ahead\nPrepare the chicken, rice, and street corn mixture up to 3-4 days in advance. Store each component in separate airtight containers in the refrigerator for the best texture and flavor.\nWhen you’re ready to eat, simply reheat the chicken and rice, then assemble your bowl with the street corn mixture, avocado, and any additional toppings. For the freshest flavor, wait to slice the avocado until just before serving.\nStorage\nStorage : Store leftover chicken, rice, and street corn mixture in separate airtight containers in the refrigerator for up to 3 days. If the street corn mixture seems a little thick after chilling, stir in a small squeeze of fresh lime juice before serving.\nReheating : Reheat the chicken and rice in the microwave until warmed through. The street corn mixture can be served cold or at room temperature, depending on your preference.\nFreezer: The grilled chicken and rice can be frozen separately for up to 3 months. Thaw overnight in the refrigerator before reheating. We do not recommend freezing the street corn mixture, avocado, or fresh toppings, as the texture can change once thawed.\nOther Bowl Recipes You Might Like\nOne Bowl Meals\nDF Dairy-Free GF Gluten-Free 30 30 mins or less\nPaleo\nW30 Whole30 P Paleo DF Dairy-Free GF Gluten-Free 30 30 mins or less\nOne Bowl Meals\nDF Dairy-Free GF Gluten-Free 30 30 mins or less\nOne Bowl Meals\nDF Dairy-Free GF Gluten-Free 30 30 mins or less\nMade this recipe and loved it?!\nWe would love it if you would take a minute and leave a star rating and review – it is also helpful if you made any substitutions or changes to the recipe to share that as well. THANK YOU!\nFollow Us on Social\nJoin on Substack\n4.86 from 14 votes\nStreet Corn Chicken Rice Bowl Recipe\nAuthor: Erin Jensen\nPrep Time: 20 minutes mins\nCook Time: 30 minutes mins\nTotal Time: 1 hour hr 5 minutes mins\nServings: 8 servings\nCourse: Dinner/Entree\nCuisine: Mexican-Inspired\nMethod: Grill\nPrint Pin Recipe Comment\nTrust This Website On Google\nThese Street Corn Chicken Rice Bowls combine juicy grilled chicken, creamy street corn, rice, avocado, fresh toppings and an optional street corn sauce for a flavorful and satisfying meal. Perfect for meal prep, easy weeknight dinners, and summer entertaining.\nVideo\nIngredients\n1x 2x 3x\nMarinade + Grilled Chicken:\n▢ 4 boneless, skinless chicken breasts\n▢ ¼ cup soy sauce , or tamari or coconut aminos\n▢ 2 tablespoons extra virgin olive oil , or avocado oil\n▢ 2 teaspoons worcestershire sauce\n▢ 2 teaspoons garlic , minced\n▢ 1 teaspoon lemon juice\nMexican Street Corn Salad:\n▢ 2 cups grilled corn , heaping, approx. 4 cobs of corn\n▢ ⅓ cup mayo\n▢ ⅓ cup feta cheese , crumbled\n▢ ¼ cup red onion , diced\n▢ ⅓ cup cotija cheese , crumbled\n▢ ¼ cup fresh cilantro , chopped\n▢ 1-2 tablespoons lime juice , approx. 1/2 of a fresh lime, squeezed\n▢ ½ tablespoon garlic , minced\n▢ ½ teaspoon chili powder\n▢ ¼ teaspoon paprika\n▢ ¼ teaspoon kosher salt\n▢ ⅛ teaspoon ground black pepper\nOther Rice Bowl Options + Toppings (build your own):\n▢ 4 cups rice of your choice , cooked\n▢ 1-2 avocado , sliced\n▢ cherry tomatoes , halved\n▢ additional fresh cilantro leaves\n▢ jalapeño , slices\n▢ lime wedges\n▢ sour cream\n▢ black beans\nInstructions\nMarinate Chicken : Combine ¼ cup soy sauce , 2 tablespoons extra virgin olive oil , 2 teaspoons worcestershire sauce , 2 teaspoons garlic and 1 teaspoon lemon juice in a bowl or container big enough to marinade your chicken in; whisk to combine. Place 4 boneless, skinless chicken breasts into the same container and ensure they are fully coated. Cover and refrigerate 15 minutes (or up to an hour).\nPrep Grill : Heat grill to medium heat (approximately 4000-450℉) and ensure grill grates are clean.\nSear Chicken : Remove chicken from marinade (let excess drip off) and place chicken on direct heat (direct flame) and cook at medium heat for 4-6 minutes per side.\nFinish Cooking Chicken : Move chicken away from the direct heat (direct flame) so that it is cooking on indirect heat (maintaining the same grill temp) and cook for an additional 5-7 minutes (you don't need to flip during this part because the chicken will cook as if it is in an oven) or until the internal temperature of the thickest part of the chicken reads 160℉ on your meat thermometer .\nRest Chicken : Remove from grill and let rest at least 5 minutes so the juices can redistribute (the chicken will continue to cook during this time and the internal temp will continue to rise up to 10 additional degrees). Chicken is safe to eat when it reaches an internal temp of 165℉ (at thickest part of the breast). Cut into slices or cubes.\nPrep Grill + Corn : Heat grill to 450℉. Place clean, shucked ears of sweet corn on a plate or baking sheet. Very lightly drizzle with olive oil. Use your hands to massage oil into each ear of corn. Sprinkle lightly with salt.\nGrill Corn : Grill on direct, high heat for a total of 8-10 minutes, turning every 2-3 minutes with grill tongs. Remove when corn is slightly charred. Let cool slightly and then use a sharp knife to cut off the kernels of corn.\nCombine Salad : Combine 2 cups grilled corn , ⅓ cup mayo , ⅓ cup feta cheese , ¼ cup red onion , ⅓ cup cotija cheese , ¼ cup fresh cilantro , 1-2 tablespoons lime juice , ½ tablespoon garlic , ½ teaspoon chili powder , ¼ teaspoon paprika , ¼ teaspoon kosher salt , and ⅛ teaspoon ground black pepper in a large bowl. Stir to combine.\nAdjust : Taste and add additional lime juice, chili powder, feta or any other ingredient, as desired. AND check out the Notes for an optional street corn sauce (it has a lot of the same ingredients as the salad so it is easy to whip together). Totally optional but feel free to whip that together if you want!\nBuild Bowls : Between four bowls divide 4 cups rice of your choice , chicken and street corn salad.\nCustomize : Top with additional fresh cilantro, jalapeño slices and any of the other topping options you want! Enjoy!\nNotes\nCooking Logistics : feel free to cook your corn along with your chicken if you want to OR you can cook your corn first and make your salad while your chicken cooks … totally up to you!\nOptional Street Corn Sauce: 1/3 cup mayo, 1 tablespoon fresh lime juice, 1 teaspoon minced garlic, 1/2 teaspoon chili powder, 1/4 teaspoon paprika, pinch of salt and then water to thin (we used 1 1/2 tablespoons to reach our desired consistency). Mix to combine and add more water as needed to thin out.\nMy Favorite Bowl: I love to serve with rice, street corn salad, grilled chicken and avocado with the optional sauce!\nDairy-Free : you can easily use a dairy-free feta in place of the reg. feta and cotija cheese.\nSalad – warm or cold: I love making the salad the day of as I personally think it tastes best slightly warm/room temp BUT it’s totally fine to serve the street corn salad cold too – especially for leftovers, it is good either way!\nStorage : store leftovers in an airtight container in the refrigerator for up to 3 days.\nCalories 528 kcal\nNutrition\nCalories: 528 kcal | Carbohydrates: 85 g | Protein: 22 g | Fat: 10 g | Saturated Fat: 3 g | Polyunsaturated Fat: 2 g | Monounsaturated Fat: 4 g | Trans Fat: 0.01 g | Cholesterol: 46 mg | Sodium: 754 mg | Potassium: 455 mg | Fiber: 2 g | Sugar: 3 g | Vitamin A: 241 IU | Vitamin C: 5 mg | Calcium: 84 mg | Iron: 2 mg\nDid you make this recipe? Tag @thewoodenskillet on Instagram!\nOther Street Corn Recipes You Might Like\nBlackstone\nGF Gluten-Free 30 30 mins or less\nPasta\nGF Gluten-Free V Vegetarian\nAppetizers\nDF Dairy-Free GF Gluten-Free V Vegetarian\nAppetizers\nGF Gluten-Free V Vegetarian\nThe Wooden Skillet Grilling Club 🔥\nGet 5 days of our most-loved grilling recipes delivered straight to your inbox—from backyard BBQ favorites and fresh summer salads to seafood, chicken dinners, and complete meal ideas!\nJoin our Community!\nSubscribe to The Wooden Skillet Newsletter!\nGet meal plans w/ grocery lists, new recipes, meal prep ideas, cooking classes & more straight to your inbox every week!\nJoin Us Here\nReader Interactions\nComments\nLeave a Rating & Comment Cancel reply\nThis site uses Akismet to reduce spam. Learn how your comment data is processed.\nLeftover street corn salad makes these bowls a total breeze. Juicy grilled chicken, fresh avocado, and a cold margarita create the ultimate summer patio dinner.\nReply\nLove this fresh and delicious dinner!\nReply\nSpeechless. Mic Drop. This was delicious. That is all.\nReply\nThis delicious recipe is now in our regular meal rotation! Such great flavors and textures!\nReply\nSo, so good!\nReply\nAbsolutely LOVE this meal! We have made it so much! It’s super easy and we used canned corn instead of a grill because we don’t have grill since we live in an apartment complex. We also use the marinade for so many other meals as well. HIGHLY recommend!\nReply\nWe love this meal as a family, to the point that we make it weekly! I also make a batch and then take it to work every day for lunch ❤️\nThank you for sharing this amazing and fresh recipe!\nReply\nThis recipe turned out amazing! I prepped everything in the morning, including marinating the chicken, so I would only need to cook the rice and the chicken after work. I did add fresh cilantro and lime to the rice after cooking, but the rest of recipe was yours. This will be a go to meal in the future!\nReply\nThe street corn salad was very good. The chicken just tasted like soy sauce, which didn’t seem to match the rest of the flavors. I did marinate it for a couple hours. Overall, very good.\nReply\n« Older Comments",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://thewoodenskillet.com/street-corn-chicken-rice-bowl/"
+}

@@ -1,0 +1,113 @@
+{
+  "recipe_id": "9591d0c8373972b0",
+  "source_url": "https://cookieandkate.com/fresh-herbed-avocado-salad-recipe/",
+  "boards": [
+    "Healthy Food"
+  ],
+  "pins": [
+    {
+      "board": "Healthy Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909840926998/",
+      "pin_title": "This may contain: a salad with avocado, radishes and other vegetables in a bowl"
+    }
+  ],
+  "page_title": "Fresh Herbed Avocado Salad",
+  "publisher": "Cookie and Kate",
+  "canonical_hint": "https://cookieandkate.com/fresh-herbed-avocado-salad-recipe/",
+  "recipe_data": [
+    {
+      "name": "Fresh Herbed Avocado Salad",
+      "description": "This salad is for avocado lovers! Sliced avocado, tossed in a lime-honey dressing, covered in a super fresh mix of herbs, radishes and toasted pepitas. Recipe yields 4 generous or 6 smaller servings.",
+      "author": {
+        "@type": "Person",
+        "name": "Cookie and Kate",
+        "url": "https://cookieandkate.com/about/"
+      },
+      "recipeIngredient": [
+        "&frac12; cup raw pepitas (green pumpkin seeds)",
+        "&frac14; teaspoon chili powder",
+        "&frac14; teaspoon extra-virgin olive oil",
+        "Pinch of salt",
+        "&frac12; cup chopped radish (about 3 medium)",
+        "&frac12; cup chopped green onion",
+        "&frac12; cup chopped fresh cilantro, parsley, basil, dill or any combination thereof",
+        "1 medium jalapeño, seeds and membranes removed, chopped (omit if sensitive to spice)",
+        "4 large just-ripe avocados",
+        "&frac14; cup lime juice (about 1 to 2 limes)",
+        "2 tablespoons extra-virgin olive oil",
+        "2 teaspoons honey or maple syrup",
+        "&frac12; teaspoon fine sea salt, plus flaky sea salt for finishing (optional)",
+        "Lime zest for garnish, optional"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Since avocados start browning once they&#8217;re cut, we&#8217;re going to prepare everything else first. Toast the pepitas in a large skillet over medium heat, stirring often (don&#8217;t let them burn!), until they&#8217;re starting to turn golden on the edges and make little popping noises, about 3 to 5 minutes. Remove the skillet from the heat and stir in the chili powder, olive oil and pinch of salt. Set aside to cool.",
+          "url": "https://cookieandkate.com/fresh-herbed-avocado-salad-recipe/#instruction-step-1"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Meanwhile, combine the chopped radish, green onion, herbs and jalapeño in a bowl, and set aside.",
+          "url": "https://cookieandkate.com/fresh-herbed-avocado-salad-recipe/#instruction-step-2"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "To prepare the dressing, whisk together the lime juice, olive oil, honey and salt in a small bowl. Set aside.",
+          "url": "https://cookieandkate.com/fresh-herbed-avocado-salad-recipe/#instruction-step-3"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "You can slice or dice the avocados however you&#8217;d like, but for the prettiest slices (like mine), first cut the avocados in half and remove the pits. Then cut the halves in half again to make long quarters. Peel the avocado skin off each quarter and carefully slice it into long strips.",
+          "url": "https://cookieandkate.com/fresh-herbed-avocado-salad-recipe/#instruction-step-4"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "To assemble, place the avocado in a medium serving bowl or platter. Drizzle the dressing all over them. Stir the toasted pepitas into the herb mix, then spoon it over the avocados. Finish the salad with optional flaky salt and/or lime zest.",
+          "url": "https://cookieandkate.com/fresh-herbed-avocado-salad-recipe/#instruction-step-5"
+        }
+      ],
+      "prepTime": "PT25M",
+      "cookTime": "PT5M",
+      "totalTime": "PT30M",
+      "recipeYield": [
+        "4",
+        "4 to 6 servings"
+      ],
+      "recipeCategory": "Salad",
+      "recipeCuisine": "Mexican",
+      "nutrition": {
+        "servingSize": null,
+        "calories": "334 calories",
+        "sugarContent": "4 g",
+        "sodiumContent": "203.6 mg",
+        "fatContent": "29.9 g",
+        "saturatedFatContent": "4.5 g",
+        "transFatContent": "0 g",
+        "carbohydrateContent": "17 g",
+        "fiberContent": "10.4 g",
+        "proteinContent": "6.3 g",
+        "cholesterolContent": "0 mg",
+        "@type": "nutritionInformation"
+      },
+      "image": [
+        "https://cookieandkate.com/images/2018/08/best-avocado-salad-recipe-4-225x225.jpg",
+        "https://cookieandkate.com/images/2018/08/best-avocado-salad-recipe-4-260x195.jpg",
+        "https://cookieandkate.com/images/2018/08/best-avocado-salad-recipe-4-320x180.jpg",
+        "https://cookieandkate.com/images/2018/08/best-avocado-salad-recipe-4.jpg"
+      ],
+      "url": "https://cookieandkate.com/fresh-herbed-avocado-salad-recipe/"
+    }
+  ],
+  "photo_urls": [
+    "https://cookieandkate.com/images/2018/08/best-avocado-salad-recipe-4-225x225.jpg",
+    "https://cookieandkate.com/images/2018/08/best-avocado-salad-recipe-4-260x195.jpg",
+    "https://cookieandkate.com/images/2018/08/best-avocado-salad-recipe-4-320x180.jpg",
+    "https://cookieandkate.com/images/2018/08/best-avocado-salad-recipe-4.jpg"
+  ],
+  "page_text": "",
+  "text_truncated": false,
+  "final_url": "https://cookieandkate.com/fresh-herbed-avocado-salad-recipe/",
+  "collected_at": "2026-12-19T06:35:13.233114+00:00",
+  "status": "collected",
+  "manual_import": true
+}

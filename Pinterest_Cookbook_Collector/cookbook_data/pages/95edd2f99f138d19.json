@@ -1,0 +1,117 @@
+{
+  "recipe_id": "95edd2f99f138d19",
+  "source_url": "https://iamhomesteader.com/maple-bbq-hasselback-kielbasa-bites/",
+  "boards": [
+    "Food"
+  ],
+  "pins": [
+    {
+      "board": "Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909839697346/",
+      "pin_title": "This may contain: the skewered sausages are ready to be served with dipping sauce on the side"
+    }
+  ],
+  "collected_at": "2026-12-19T05:54:33.254118+00:00",
+  "page_title": "Maple BBQ Hasselback Kielbasa Bites - I Am Homesteader",
+  "publisher": "I Am Homesteader",
+  "canonical_hint": "https://iamhomesteader.com/maple-bbq-hasselback-kielbasa-bites/",
+  "recipe_data": [
+    {
+      "name": "Maple BBQ Hasselback Kielbasa Bites",
+      "description": "Maple BBQ Hasselback Bites are a delicious and flavorful appetizer made with bite-sized sections of smoked sausage cut in a Hasselback style, and coated in a sweet and tangy maple barbecue sauce. Then, they are cooked in an air fryer for a slight char, infusing the barbecue sauce into each bite. Seriously, we could not get enough of these! And, oven instructions are also included!",
+      "author": {
+        "@type": "Person",
+        "name": "Amanda Rettke--iamhomesteader.com"
+      },
+      "recipeIngredient": [
+        "2 rings (13.9 ounces each) kielbasa",
+        "1 cup barbecue sauce",
+        "2 tablespoons Dijon mustard",
+        "¼ cup (79 g) maple syrup",
+        "parsley, (chopped for garnish (optional))"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Slice the kielbasa into ¼-inch slices (about ⅔ of the way down), but not all the way through. If needed, place the kielbasa between two chopsticks and skewers. (These will prevent you from cutting through the kielbasa completely.) Using a sharp knife, in a downward motion, stopping at the chopsticks.",
+          "name": "Slice kielbasa hasselback style.",
+          "url": "https://iamhomesteader.com/maple-bbq-hasselback-kielbasa-bites/#wprm-recipe-129137-step-0-0"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Slice the sausage crosswise into 1-inch bite-sized pieces (about 3-4 rings per piece) for a total of about 20 bites per ring, or 40 for both rings. Place into a large bowl.",
+          "name": "Cut into smaller sections.",
+          "url": "https://iamhomesteader.com/maple-bbq-hasselback-kielbasa-bites/#wprm-recipe-129137-step-0-1"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "To a small bowl, add the barbecue sauce, Dijon mustard, and maple syrup. Stir to combine.",
+          "name": "Mix barbecue sauce, mustard, and maple syrup.",
+          "url": "https://iamhomesteader.com/maple-bbq-hasselback-kielbasa-bites/#wprm-recipe-129137-step-0-2"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Pour ½ cup of the sauce mixture over the kielbasa and toss to coat. Reserve the remaining sauce for after cooking.",
+          "name": "Pour sauce over mixture.",
+          "url": "https://iamhomesteader.com/maple-bbq-hasselback-kielbasa-bites/#wprm-recipe-129137-step-0-3"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Arrange the kielbasa bites in a single layer of the basket of your air fryer. Depending on the size of your air fryer, you may have to work in batches.",
+          "name": "Arrange bites in a single layer into basket of air fryer.",
+          "url": "https://iamhomesteader.com/maple-bbq-hasselback-kielbasa-bites/#wprm-recipe-129137-step-0-4"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Air fry* at 400°F for 7-9 minutes, or until browned, shaking the basket of the air fryer halfway through cooking.",
+          "name": "Air fry.",
+          "url": "https://iamhomesteader.com/maple-bbq-hasselback-kielbasa-bites/#wprm-recipe-129137-step-0-5"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Remove the bites from the air fryer and place them onto a large platter or baking sheet. Pour or brush about ¼ cup of the reserved maple barbeque sauce over top, tossing to coat.",
+          "name": "Remove from air fryer. Brush more maple barbecue sauce over the top.",
+          "url": "https://iamhomesteader.com/maple-bbq-hasselback-kielbasa-bites/#wprm-recipe-129137-step-0-6"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Garnish with parsley (optional) and serve warm with the remaining maple barbecue sauce.",
+          "name": "Garnish with parsley.",
+          "url": "https://iamhomesteader.com/maple-bbq-hasselback-kielbasa-bites/#wprm-recipe-129137-step-0-7"
+        }
+      ],
+      "prepTime": "PT10M",
+      "cookTime": "PT8M",
+      "totalTime": "PT18M",
+      "recipeYield": [
+        "40",
+        "40 kielbasa bites"
+      ],
+      "recipeCategory": [
+        "Appetizer"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "servingSize": "1 kielbasa bite",
+        "calories": "66 kcal"
+      },
+      "image": [
+        "https://iamhomesteader.com/wp-content/uploads/2023/10/bbq-kielbasa-bites-6.jpg",
+        "https://iamhomesteader.com/wp-content/uploads/2023/10/bbq-kielbasa-bites-6-500x500.jpg",
+        "https://iamhomesteader.com/wp-content/uploads/2023/10/bbq-kielbasa-bites-6-500x375.jpg",
+        "https://iamhomesteader.com/wp-content/uploads/2023/10/bbq-kielbasa-bites-6-480x270.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://iamhomesteader.com/wp-content/uploads/2023/10/bbq-kielbasa-bites-6.jpg",
+    "https://iamhomesteader.com/wp-content/uploads/2023/10/bbq-kielbasa-bites-6-500x500.jpg",
+    "https://iamhomesteader.com/wp-content/uploads/2023/10/bbq-kielbasa-bites-6-500x375.jpg",
+    "https://iamhomesteader.com/wp-content/uploads/2023/10/bbq-kielbasa-bites-6-480x270.jpg",
+    "https://iamhomesteader.com/wp-content/uploads/2023/10/bbq-kielbasa-bites.jpg"
+  ],
+  "page_text": "Maple BBQ Hasselback Kielbasa Bites are a delicious and flavorful appetizer made with bite-sized sections of smoked sausage cut in a Hasselback style, and coated in a sweet and tangy maple barbecue sauce. Then, they are cooked in an air fryer for a slight char, infusing the maple barbecue sauce into each bite. Seriously, we could not get enough of these! And, oven instructions are also included! As soon as I made and tasted how delicious my Mustard Hasselback Kielbasa Bites were, I knew I had to try them with other flavors! I also have Pinepple Hasselback Kielbasa Bites you will want to try.\nIngredients & Substitutions\nKielbasa: Kielbasa, sometimes referred to as ring sausage, is a savory and lightly smoked sausage that comes pre-cooked, making it a convenient choice for various dishes. If you’re feeling adventurous, you can also explore different sausage options such as Andouille sausage, Mexican Chorizo, or other sausage varieties.\nBarbecue Sauce : You could use your favorite BBQ sauce, but I love the sauce with my homemade Kansas City-style barbecue sauce.\nMustard: Dijon mustard adds a touch of spiciness and a distinct tang to the sauce. If you don’t have Dijon mustard on hand, you could substitute yellow mustard instead. However, that may change the overall flavor profile of the sauce (but it will still be delicious)!\nMaple Syrup: Look for pure maple syrup. It provides a natural sweetness to the sauce as well as brings a touch of caramelization when cooked in the air fryer.\nHow To Serve Maple BBQ Hasselback Kielbasa Bites\nMaple BBQ Hasselback Kielbasa Bites are not only delicious but an amazing presentation as well! Here are a few suggested ways to serve them:\nToothpick Presentation: One of the easiest and most practical ways to serve these kielbasa bites is to skewer them with toothpicks. This makes them easy to pick up and eat, especially for finger food gatherings.\nPlatter or Tray: Arrange the skewered kielbasa bites on a platter or serving tray. Make sure to leave enough space between them for easy access.\nGarnish: Add a garnish for color and freshness. Freshly chopped parsley can provide a nice contrast to the savory and sweet flavors.\nAccompaniments: Serve these bites with complementary sides like coleslaw , pickles, or a fresh green salad to balance out the richness of the kielbasa.\nStoring & Reheating Maple BBQ Hasselback Kielbasa Bites\nIf you have any leftover Kielbasa bites, and that is a big IF, first, let them cool to room temperature. Then, store the bites in an airtight container in the refrigerator. They will last up to 3-4 days. Reheat the bites in the air fryer, in a microwave, or in the oven. The remaining maple barbecue sauce (for dipping) can also be stored in the refrigerator, and covered. Give it a stir when serving it with the bites.\nPork\nSheet Pan Hasselback Kielbasa\nDinner\nJalapeno Peach Hasselback Kielbasa\nKilebasa\nMustard Hasselback Kielbasa Bites\nDinner\nKielbasa and Potatoes Recipe\n5 from 8 votes\nMaple BBQ Hasselback Kielbasa Bites\nPrep Time 10 minutes mins\nCook Time 8 minutes mins\nTotal Time 18 minutes mins\nMaple BBQ Hasselback Bites are a delicious and flavorful appetizer made with bite-sized sections of smoked sausage cut in a Hasselback style, and coated in a sweet and tangy maple barbecue sauce. Then, they are cooked in an air fryer for a slight char, infusing the barbecue sauce into each bite. Seriously, we could not get enough of these! And, oven instructions are also included!\nSave Saved! Print Rate Comment\nIngredients\n▢ 2 rings (13.9 ounces each) kielbasa\n▢ 1 cup barbecue sauce\n▢ 2 tablespoons Dijon mustard\n▢ ¼ cup (79 g) maple syrup\n▢ parsley, chopped for garnish (optional)\nInstructions\nSlice the kielbasa into ¼-inch slices (about ⅔ of the way down), but not all the way through. If needed, place the kielbasa between two chopsticks and skewers. (These will prevent you from cutting through the kielbasa completely.) Using a sharp knife, in a downward motion, stopping at the chopsticks.\nSlice the sausage crosswise into 1-inch bite-sized pieces (about 3-4 rings per piece) for a total of about 20 bites per ring, or 40 for both rings. Place into a large bowl.\nTo a small bowl, add the barbecue sauce, Dijon mustard, and maple syrup. Stir to combine.\nPour ½ cup of the sauce mixture over the kielbasa and toss to coat. Reserve the remaining sauce for after cooking.\nArrange the kielbasa bites in a single layer of the basket of your air fryer. Depending on the size of your air fryer, you may have to work in batches.\nAir fry* at 400°F for 7-9 minutes, or until browned, shaking the basket of the air fryer halfway through cooking.\nRemove the bites from the air fryer and place them onto a large platter or baking sheet. Pour or brush about ¼ cup of the reserved maple barbeque sauce over top, tossing to coat.\nGarnish with parsley (optional) and serve warm with the remaining maple barbecue sauce.\nNotes\n*Oven Instructions:\nPreheat oven to 425°F and line a large sheet pan with parchment paper.\nPrepare the kielbasa as instructed and place them onto the lined baking sheet.\nPour 1/2 cup of the maple barbecue sauce over the tops of the kielbasa bites.\nBake for 18-20 minutes, or until browned.\nRemove from the oven. Toss the bites with 1/4 cup barbecue sauce, reserving the rest for dipping.\nNutrition\nServing: 1 kielbasa bite | Calories: 66 kcal\nCourse: Appetizer\nKeyword: Maple BBQ Hasselback Kielbasa Bites\nServings: 40 kielbasa bites\nCalories: 66\nAuthor: Amanda Rettke–iamhomesteader.com\nDid you make this recipe?\nYou can tag me at @iamhomesteader.\nWhat the Test Kitchen had to say about this recipe:\nThis is a great way to dress up a fun and easy appetizer! The char on the kielbasa bites was perfection!\nElizabeth\nOh my gosh, I love these! I didn't think I could like these more than the mustard kielbasa bites, but it is close! They are a 'wow' in both flavor and presentation!\nRachael\nI love these! The kielbasa gets a nice caramelization on it when cooked in the air fryer and they are SO GOOD!\nAnnabelle\nThese are incredible! They have so much flavor packed into them and they'd make a great starter or meal!\nBella\nAmazing! Savory and sweet. These are so simple but packed with flavor.\nThese are stupid delicious. The caramelization that the kielbasa gets makes you want to keep going back for more!\nShare with your friends!\nFacebook Tweet Pin Email\nCategorized in: Air Fryer , Appetizer , Kilebasa\nKilebasa\nMaple Mustard Hasselback Kielbasa with Butternut Squash and Brussels Sprouts\nSoups\nGreen Chili Cowboy Stew\nSoups\nSlow Cooker Kielbasa Tortellini Soup\nKilebasa\nSkillet Kielbasa and Sauerkraut\nMeet Amanda Rettke\nReader Comments\nHeavenly!! Exactly what I was looking for!!\nReply\nYay! So glad you enjoyed it!\nReply\nI guess I am the only one confused about instruction #1 and #2. Don’t slice all the way through? Then 2 says to slice into 1″ pieces… ???\nReply\nOhhhhh, oops! Never mind. I got it now!! Slice into 1/4″ pieces, not all the way thru. Got it!\nReply\nMade these for a cookout/bonfire on our property during this cold snap Florida is having. I did them in the oven, added a package of little smokies with rhe kielbasa, then transferred to a crock pot to keep warm. Easy to make and they were a hit! I’ll definitely make them again.\nReply\nI made these for our Whiskey Wednesday group that gets together a few times per month. These were not only gone in record time…I ended up pulling this up on my phone and printing off copies of the recipe to send home with everyone. We’ve made A LOT of your recipes over the years, but this might be right at the top.\nReply\nAmazing to hear! Love the you love these as much as we do. Be sure to check out the new one I just posted today, Chipotle Aioli! ❤️\nReply\nDelicious recipe and so easy! My husband’s family is first generation American and traditionally boiled Polska kielbasa for an Easter dinner side. Ick! They were blown away by this. Thanks for a very tasty alternative.\nReply\nMade these today.\nVery good!\nI used the oven method.\nAlso added mayonnaise to the left over sauce. It made a tasty dipping sauce.\nReply\nHas anyone put these in a crockpot after air frying? I am looking for something to take to a football party.\nReply\nYes, that should work fine.\nReply\nThis is a stunning recipe. Easy to make. Visually appealing, It’s cheap. Everybody loved it. Next time I’ll preprint many copies of the recipe to give to all those that will be asking for the recipe.\nReply\nHow could you convert this recipe for a crowd?\nReply\nIt’s a simple recipe to double, triple, quadruple.\nReply\nMade these and we loved them! So delicious!\nReply\nIncredibly delicious! And so easy to make!\nReply\n5 from 8 votes ( 2 ratings without comment )\nLeave a Reply Cancel reply",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://iamhomesteader.com/maple-bbq-hasselback-kielbasa-bites/"
+}

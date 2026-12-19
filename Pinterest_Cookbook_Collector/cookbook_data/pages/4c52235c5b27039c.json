@@ -1,0 +1,135 @@
+{
+  "recipe_id": "4c52235c5b27039c",
+  "source_url": "https://thecozyapron.com/beef-pot-pie/",
+  "boards": [
+    "Food"
+  ],
+  "pins": [
+    {
+      "board": "Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909839694809/",
+      "pin_title": "Beef Pot Pie"
+    }
+  ],
+  "collected_at": "2026-12-19T05:54:33.729361+00:00",
+  "page_title": "Beef Pot Pie | The Cozy Apronmenu iconFacebookInstagramPinterestsearch iconFacebookInstagramPinterest",
+  "publisher": "The Cozy Apron",
+  "canonical_hint": "https://thecozyapron.com/beef-pot-pie/",
+  "recipe_data": [
+    {
+      "name": "Beef Pot Pie",
+      "description": "This beef pot pie features a hearty, slow-simmered beef stew filling topped with a flaky puff pastry crust, making for an extra cozy meal!",
+      "author": {
+        "@type": "Person",
+        "name": "Ingrid Beer"
+      },
+      "recipeIngredient": [
+        "2 1/4 to 2 1/2 pounds organic beef chuck roast, cut into medium-size chunks",
+        "Salt",
+        "Black pepper",
+        "1 1/2 teaspoons paprika",
+        "5 level tablespoons flour, divided use",
+        "Olive oil",
+        "1 onion, diced",
+        "2 carrots, peeled and sliced into medium-large chunks",
+        "2 ribs celery, sliced into medium-large chunks",
+        "1 large parsnip, peeled and sliced into medium-large chunks",
+        "6 cloves garlic, pressed through garlic press",
+        "2 teaspoons Italian seasoning",
+        "2 small bay leaves",
+        "1/2 teaspoon dried thyme",
+        "1/4 teaspoon white pepper",
+        "1 tablespoon tomato paste",
+        "1/2 cup red wine (your favorite drinking wine will work)",
+        "2 cups beef stock",
+        "8 ounces yellow baby potatoes, halved or quartered",
+        "3/4 cup petite frozen peas, thawed",
+        "1 tablespoon chopped parsley",
+        "1 teaspoon fresh thyme leaves",
+        "1 sheet puff pastry (keep frozen until ready to roll out)",
+        "1 egg yolk, whisked, for egg wash"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Begin by gathering and prepping all of your ingredients according to the ingredient list above (except for the puff pastry sheet—keep that frozen) to have ready and organized for use."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "To prepare the beef pot pie filling, add the beef pieces to a large bowl and sprinkle generously with salt and pepper, plus the paprika, and toss to coat. Sprinkle over 2 tablespoons of the flour, and toss once again to coat."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Place a large, deep pot or Dutch oven over medium-high heat and drizzle in about 2 to 3 tablespoons of the olive oil. Once hot, work in batches adding the seasoned beef pieces into the hot pot and allowing them to sear for a few moments until deeply browned. Remove beef from pot with slotted spoon and repeat with any remaining beef. Set the browned beef aside for a moment."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Into the same pot add a drizzle more oil if needed, then add in the onion, carrot, celery and parsnip, and saute for a couple of minutes to slightly soften. Then, add in the garlic, Italian seasoning, bay leaves, thyme and white pepper, and stir to combine for a couple of moments until aromatic."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Next, add in the tomato paste and stir to incorporate, then pour in the red wine and allow it to bubble up and reduce for a couple of minutes. Once mostly reduced, sprinkle in the remaining 3 tablespoons of flour evenly, and stir to incorporate for a moment."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Add in the seared beef, the beef stock and the baby potatoes, and stir to incorporate. Bring the beef stew filling to a vigorous simmer/boil, then reduce the heat and very gently simmer it, uncovered, for about 2 1/2 hours or until the meat is very tender, stirring occasionally. (You can cover the stew the last 15 to 20 minutes if you find that the sauce is evaporating too much.)"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "To finish the beef stew filling, sprinkle in the peas, fresh parsley and thyme, and allow the stew to cool to room temp. (Beef filling can be prepped the day before, or, the chilling process can be expedited by placing the stew into the fridge to cool.)"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Once the stew has mostly cooled, remove the frozen puff pastry sheet from the freezer and allow it to thaw for 30 to 45 minutes (or according to package instructions), depending on how warm your kitchen is."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Preheat your oven to 400°, and prepare a large, deep baking dish (about 2 1/2 quart size, roughly 2 inches deep)."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Pour your beef stew filling into the baking dish."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Roll out your thawed puff pastry sheet to fit your baking dish (it can be slightly bigger to tuck the edges in to the stew for a more substantial crust), then place the puff pastry sheet over the beef stew filling, lightly tucking the edges in around the stew."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Brush the puff pastry lightly with the whisked egg yolk to create an egg wash, then cut 4 slits into the top to allow for venting."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Place the beef pot pie into the oven and bake for 30 to 35 minutes, or until the puff pastry is golden-brown and puffed."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "To serve, sprinkle with thyme leaves or parsley to garnish, and serve hot."
+        }
+      ],
+      "prepTime": "PT30M",
+      "cookTime": "PT3H",
+      "totalTime": "PT3H30M",
+      "recipeYield": [
+        "6",
+        "6 Servings"
+      ],
+      "recipeCategory": "Entree",
+      "recipeCuisine": "American",
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "calories": "741 calories per serving"
+      },
+      "image": [
+        "https://thecozyapron.com/wp-content/uploads/2022/10/beef-pot-pie_thecozyapron_1.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://thecozyapron.com/wp-content/uploads/2022/10/beef-pot-pie_thecozyapron_1.jpg"
+  ],
+  "page_text": "Warm and comforting, my beef pot pie is like a hug for the belly on a chilly evening. Prepared with a rich, hearty, slow-simmered beef stew filling that's brimming with earthy parsnips, carrots, potatoes, celery and peas, my beef pot pie recipe is topped with a simple and flaky puff pastry crust, no homemade pie crust required!\nA Cozy Pot Pie with a Beefy Filling and Flaky Crust\nWhat could be more enticing, comforting and belly-warming on a chilly autumn or winter evening than a hearty, fresh-out-of-the-oven pot pie?\nJust the thought of that makes my mouth water!\nPot pies are the epitome of rustic home cooking, the kind that is filled with simple, earthy ingredients lovingly put together in a way that's meant to bring pleasure to the one partaking, making them feel cozy and loved.\nIn our household, we really enjoy this classic chicken pot pie with biscuits , and this season, I thought I'd tweak things a little bit by creating a beef pot pie recipe, filled with the most comforting ingredients fit for this time of year.\nBecause we love a hearty, rich beef stew, my beef pot pie recipe is prepared with a slow-simmered beef stew filling which boasts slices of carrots and parsnips for a touch of natural sweetness, baby potatoes to create a little extra heartiness, plus celery, onions, peas and fresh thyme for flavor and texture.\nAnd the topping? I'm keeping that simple and easy by using good quality, store-bought puff pastry which results in a tender, flaky and lightly-crisped lid—no homemade pie crust required!\nMy Recipe For Beef Pot Pie\nWhile the preparation for this comforting pot pie recipe is actually quite simple, a little bit of time and patience is required...\nBecause I like rich, beefy flavor in the filling for this beef pot pie, I like to use organic beef chuck roast which I cut into medium-large pieces and allow it to simmer in its sauce for about 2 ½ hours until tender, giving it a stir every so often.\nAnd if you're pressed for time the day day you'd like to serve this pot pie?\nThen here's a terrific tip, one which I use myself: prepare the beef stew filling a day or two before you plan on baking and serving the beef pot pie, to keep things quick and easy the day you serve.\nThis ensures that the beef filling is cool, and then all that is needed is to thaw and lightly roll out the puff pastry sheet, cover the filling with it and egg wash it, then bake—simple!\nOf course, everything can be prepared the day of as well, you'll just need that bit of patience with allowing for the beef stew filling to cook, then cool a little bit before topping with the thawed puff pastry sheet and baking it off.\nHere's a glance at my beef pot pie recipe: (or just jump to the full recipe ...)\nTo get started, I prepare my beef stew filling, then allow the filling to cool to room temperature (the fridge can expedite this). If preparing the filling ahead, then I'll prep it and keep it in a covered container in the fridge.\nNext, I'll spoon the beef filling into a medium-large baking dish, then top with my thawed puff pastry sheet, tucking in or crimping the edges.\nI egg wash the puff pastry sheet, and cut 4 small slits in it to allow for venting during baking.\nThen, I bake the beef pot pie for about 30 to 35 minutes, until the puff pastry crust is golden brown and crisp.\nRecipe\nBeef Pot Pie\nby Ingrid Beer\nPrint Recipe\nThis beef pot pie features a hearty, slow-simmered beef stew filling topped with a flaky puff pastry crust, making for an extra cozy meal!\nCategory: Entree\nCuisine: American\nYield: Serves 6\nNutrition Info: 741 calories per serving\nPrep Time: 30 minutes (does not include cooling time for stew)\nCook time: 3 hours\nTotal time: 3 hours 30 minutes\nIngredients:\n2 ¼ to 2 ½ pounds organic beef chuck roast, cut into medium-size chunks\nSalt\nBlack pepper\n1 ½ teaspoons paprika\n5 level tablespoons flour, divided use\nOlive oil\n1 onion, diced\n2 carrots, peeled and sliced into medium-large chunks\n2 ribs celery, sliced into medium-large chunks\n1 large parsnip, peeled and sliced into medium-large chunks\n6 cloves garlic, pressed through garlic press\n2 teaspoons Italian seasoning\n2 small bay leaves\n½ teaspoon dried thyme\n¼ teaspoon white pepper\n1 tablespoon tomato paste\n½ cup red wine (your favorite drinking wine will work)\n2 cups beef stock\n8 ounces yellow baby potatoes, halved or quartered\n¾ cup petite frozen peas, thawed\n1 tablespoon chopped parsley\n1 teaspoon fresh thyme leaves\n1 sheet puff pastry (keep frozen until ready to roll out)\n1 egg yolk, whisked, for egg wash\nPreparation:\nBegin by gathering and prepping all of your ingredients according to the ingredient list above (except for the puff pastry sheet—keep that frozen) to have ready and organized for use.\nTo prepare the beef pot pie filling, add the beef pieces to a large bowl and sprinkle generously with salt and pepper, plus the paprika, and toss to coat. Sprinkle over 2 tablespoons of the flour, and toss once again to coat.\nPlace a large, deep pot or Dutch oven over medium-high heat and drizzle in about 2 to 3 tablespoons of the olive oil. Once hot, work in batches adding the seasoned beef pieces into the hot pot and allowing them to sear for a few moments until deeply browned. Remove beef from pot with slotted spoon and repeat with any remaining beef. Set the browned beef aside for a moment.\nInto the same pot add a drizzle more oil if needed, then add in the onion, carrot, celery and parsnip, and saute for a couple of minutes to slightly soften. Then, add in the garlic, Italian seasoning, bay leaves, thyme and white pepper, and stir to combine for a couple of moments until aromatic.\nNext, add in the tomato paste and stir to incorporate, then pour in the red wine and allow it to bubble up and reduce for a couple of minutes. Once mostly reduced, sprinkle in the remaining 3 tablespoons of flour evenly, and stir to incorporate for a moment.\nAdd in the seared beef, the beef stock and the baby potatoes, and stir to incorporate. Bring the beef stew filling to a vigorous simmer/boil, then reduce the heat and very gently simmer it, uncovered, for about 2 ½ hours or until the meat is very tender, stirring occasionally. (You can cover the stew the last 15 to 20 minutes if you find that the sauce is evaporating too much.)\nTo finish the beef stew filling, sprinkle in the peas, fresh parsley and thyme, and allow the stew to cool to room temp. (Beef filling can be prepped the day before, or, the chilling process can be expedited by placing the stew into the fridge to cool.)\nOnce the stew has mostly cooled, remove the frozen puff pastry sheet from the freezer and allow it to thaw for 30 to 45 minutes (or according to package instructions), depending on how warm your kitchen is.\nPreheat your oven to 400°, and prepare a large, deep baking dish (about 2 ½ quart size, roughly 2 inches deep).\nPour your beef stew filling into the baking dish.\nRoll out your thawed puff pastry sheet to fit your baking dish (it can be slightly bigger to tuck the edges in to the stew for a more substantial crust), then place the puff pastry sheet over the beef stew filling, lightly tucking the edges in around the stew.\nBrush the puff pastry lightly with the whisked egg yolk to create an egg wash, then cut 4 slits into the top to allow for venting.\nPlace the beef pot pie into the oven and bake for 30 to 35 minutes, or until the puff pastry is golden-brown and puffed.\nTo serve, sprinkle with thyme leaves or parsley to garnish, and serve hot.\nTips & Tidbits for my Beef Pot Pie recipe:\nBeef chuck roast, or beef stew meat: Whenever making beef stew, I typically like to use beef chuck roast and cut it into medium-large chunks myself. I like the fat marbling throughout, which offers richness with nice, beefy flavor. Opt for grass-fed, organic, if possible. You can also use beef stew meat, if you prefer.\nFlavor from the root veggies: The combo of carrots, celery, parsnip and potatoes works really nice in this beef pot pie, with the parsnip and carrots offering a bit of natural sweetness, and the potatoes and celery some texture and earthy flavor. You could also sub rutabaga, sweet potato, or even use butternut squash if you'd like!\nAllow the filling to cool before topping with puff pastry: For the best flaky and puffed results, make sure that your beef filling is cool to at least room temp before rolling out your puff pastry sheet crust and topping the filling. If it is too warm, the puff pastry will become too warm and you will not get as nice a “puff” and flaky result while baking.\nPrep the filling a day ahead for convenience: To expedite things the day I'd like to bake and serve my beef pot pie, I will typically prepare my beef stew filling a day (or even two) ahead. This way, it is already completely cool (you can take it out of the fridge and bring it to room temp), and all that you'll need to do is to thaw and roll out the puff pastry, lay it over the filling in the baking dish, egg wash, and bake.\nCraving more ultra comfy-cozy recipes like this one? Check out this Chicken Pot Pie with Biscuits , these Savory Hand Pies , this Braised Beef with Mushrooms , this Beef Goulash , or this Chicken with Mushroom Sauce !\nMore Entrees\nStuffed Butternut Squash\nChicken Puttanesca\nQuinoa Stuffed Peppers\nBeef Ramen Noodles with Snap Peas\nAbout Ingrid Beer\nIngrid obtained her Culinary Arts degree in 2005 after graduating with honors from the California School of Culinary Arts (Le Cordon Bleu program) in Pasadena, CA.\nShe has had the pleasure and privilege of being the Executive Chef for two substance abuse facilities in Malibu, Ca., as well as a personal chef for private clients.\nMore about Ingrid →\nReader Interactions\nComments\nThis recipe was amazing! It’s rainy and cold where we are and it was the perfect dinner for our family! We did decide to throw in some mushrooms that we had and it was fantastic. So glad we found this, definitely a perfect fall/ winter dinner!\nSo so so good!\nReply\nHi Gabbie, so glad to read that! With the weather being what it is, this recipe is very comforting and warming, and I'm thrilled you and your loved ones made it to taste (the mushrooms sound terrific 😉 ), and had your bellies warmed by it.\nThanks so much for sharing your experience, and happy cooking to you Gabbie!\nReply\nHi Ingrid! Hoping to make this without the wine so my toddler can enjoy it too. Is there any substitution that might work? Thank you!\nReply\nHi Kelly, you can simply leave out the wine, if you prefer. Please know that the actual alcohol in the wine does cook off in those moments that it's bubbling up, leaving only a little bit of flavor; but if you still would rather not use it, then omit it and add a tad more beef stock in that case.\nHappy cooking, hope you all enjoy!\nReply\nI'm making this beautiful stew filling while the snow is coming down, everyone wants it today, but it's for tomorrow's dinner! It smells delicious! Can't wait to put this together. I'm making a double pie crust instead. Thanks for this recipe. Susan from Minnesota\nReply\nSusan, can WE come over for dinner too?! 🙂\nI just loved reading your description of how you were making the cozy filling with the snow falling outside... This really is the perfect warming, cozy meal fit for an occasion such as this, and my hope is that you all enjoy this recipe thoroughly.\nThanks so much for sharing your experience with me, and happy cooking to you!\nReply\nLove all your recipes! Thank you for sharing and inspiring so many with your culinary talents.\nKulinary Kat\nReply\nHi Kathleen, that's music to my ears! Thanks so much. 🙂\nReply\nOMG! Wonderful! I was using a cut up filet mignon tail so I had to cook it a little differently but ingredients were all the same! I roasted vegetables in oven first, browned meat very brief, deglazed pan w/wine, added broth and put everything in dish, topped and baked 30 minutes. Done in about an hour! Flavors were wonderful! Husband kept complementing which is a big plus! Lol I called it beef burgundy pot pie! This is a restaurant worthy dish!\nReply\nMissy, so happy to read the recipe turned out so delicious for you, and what a terrific way to make use of that fantastic piece of filet!\nThanks for sharing your experience, and I hope you find many more recipes on the site to enjoy with your family, and find some comfort in. Happy cooking to you!\nReply\nHi .....I have made this this afternoon...here in Canada for some reason they dont sell chuck roast, they call it blade roast apparently perfect substitution.\nI am sooo disappointed because the meat is tough...\nI have all the parsnips in etc etc looks so good but the meat is not.\nI have two parties coming up and wanted something like this to serve.\nAny thoughts on what might have happened...\nReply\nHi Fran! The blade roast should be a good sub-in for the chuck roast. If you're finding it tough, then that means it has not cooked long enough for the meat to soften and that connective tissue to break down enough. I have not cooked with blade roast, but for chuck roast, 2 1/2 hours has always been sufficient for me to yield really tender, juicy meat. It seems that you may need to add time here, perhaps even another hour, checking the meat for tenderness and allowing it go as long as necessary until you find it tender (in this case, you should cook with the lid on to not lose too much liquid).\nAlso, it is very important to not vigorously simmer/boil this cut of meat. Sometimes folks do that to hasten the process along. It should be low and gentle, a low simmer for the duration of the braising time.\nAnother option would be to do everything stove top (as directed), up until the point you add the meat back to the pot with stock and potatoes, bring to the simmer, then place into a 325° oven, instead. This will ensure low and slow cooking, and start with 2 1/2 hours, and add more time if the meat is still tough. You may just need to go longer for the blade, and it may not be more of an issue than that. 😉\nHope that helps, and I hope you enjoy the end result if you have another try with the blade!\nReply\nMaking this today on the official first full day of fall ( even though it’s 80 degrees) here today!! Thanks for sharing 🇨🇦❤️\nReply\nHello, Teri! May you enjoy this cozy, perfect-for-the-first-day-of-fall recipe...so excited you're preparing it! And I can totally relate to the warm temps...here in LA it's over 90°! Looking forward to the cool weather for sure . 😉\nHappy cooking, Teri!\nReply\nI made this yesterday and it looked fantastic, but it had a extremely bitter taste. Any idea where I went wrong?\nThanks!\nReply\nHi Randy, the only thing that could possibly have made it bitter is the parsnip. Other than that, none of the other ingredients should impart that flavor.\nParsnips are typically quite sweet when fresh, with a very \"root vegetable\" type of flavor, but when they get older (and it can be hard to tell at the market if they're older or not, sometimes) they can take on a somewhat of a bitter note. So I'm guessing it may have been the parsnip.\nIf you prefer not to use one next time, just sub another carrot or another potato, perhaps even a rutabaga. But a parsnip can be quite lovely if fresh. 😉\nReply\nSO GOOD! I substituted the red wine for balsamic vinegar 👌🏻Will definitely be making this again!\nReply\nHi Megan, thanks so much! Very happy to read you enjoyed the recipe, and what a terrific substitution with the balsamic in place of red wine.\nGlad it will be part of your menu options going into the future!\nThanks for sharing your experience, and happy cooking to you!\nReply\nDo you have any tips on how I could turn this into individual pot pies?\nReply\nHi Jeffrey, you could certainly make this recipe into individual little pot pies, by adding the filling mixture into deeper, individual-size, oven-safe ramekins. Then cut the puff pastry sheet (or sheets in this case, if needed) into as many circles as you have ramekins (ever-so slightly larger circumference) using a circular pastry cutter. Proceed by placing the puff pastry circles over top the filling, pinching the pastry over the edge of the ramekin to seal it. Brush with egg wash and bake same amount time, or until the pastry is golden-brown and puffed.\nHope that helps, and happy cooking to you!\nReply\nCould I substitute wine with ale and parsnips with turnips? Thought I’d give it a try (in the oven) this weekend! I’ll have a warm salad along side with braised leeks, and bread for sopping!\nReply\nHi Ramona, why not experiment? If you prefer ale and turnips, go for it! Just note that turnips will be a bit more bitter than the parsnips, as the parsnips have a touch of natural sweetness. But feel free to make your swaps! 😉\nHappy cooking to you, and may you enjoy with all those delicious side dishes you plan on serving!\nReply\nThank you for this wonderful, detailed recipe. I finally cooked a chuck roast that was tender and served in a beautiful presentation! So grateful!\nI used my Le Creuset Dutch oven and after 1 1/2 hours of simmering very gently on the lowest setting of my cooktop, I checked a piece of beef and it was still tough, so I kicked up the heat just a little (from low to #3) for half an hour, tested again and beef was tender and perfect. Finished the last half hour on lowest setting again for a total cook time of 2 1/2 hours. To cool the meat mixture faster, I placed it in a large metal bowl in the freezer and stirred every 15 minutes for 45 minutes. Then let it sit in refrigerator while I preheated oven. It was perfect temp and puff pastry worked nicely.\nReply\nHi Muse, I am just thrilled you had such success with preparing the chuck roast...finally, haha! 😉 How fantastic...\nYes, it truly needs that cook time of 2 1/2 hours, making some adjustments as needed. And your method to cool things more rapidly is terrific, so glad you shared how you did this. It may be helpful to others.\nMay you enjoy the recipe for a long time to come, finding coziness and comfort in it whenever the craving for it comes. Happy cooking to you, Muse!\nReply\nThis was a perfect meal for a lazy holiday weekend! The flavors of the filling were just fantastic after bubbling away for hours. Unfortunately, I accidentally thawed phyllo dough rather than puff pastry, but I made it work by buttering them and scrunching them up on top. Thanks for this new family favorite!\nReply\nWhat a terrific and creative way to use that (accidental 😉 ) phyllo dough as topping! You saved the day! I am so happy you enjoyed the recipe, and found the flavors delicious. May you and your family enjoy this dish for a long time to come!\nHappy cooking to you, and thank you for sharing your experience with me!\nReply\nLeave a Reply Cancel reply\nThis site uses Akismet to reduce spam. Learn how your comment data is processed.",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://thecozyapron.com/beef-pot-pie/"
+}

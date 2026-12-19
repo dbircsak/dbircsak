@@ -1,0 +1,117 @@
+{
+  "recipe_id": "8dfe2ac86742f311",
+  "source_url": "https://thenaturalnurturer.com/2018/10/24/apple-cinnamon-almond-butter-muffins-paleo/",
+  "boards": [
+    "Healthy Food"
+  ],
+  "pins": [
+    {
+      "board": "Healthy Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909832991048/",
+      "pin_title": "This may contain: apple cinnamon almond butter muffins on a cooling rack"
+    }
+  ],
+  "collected_at": "2026-12-19T05:55:52.722265+00:00",
+  "page_title": "Paleo Apple Cinnamon Muffins - The Natural Nurturer",
+  "publisher": "The Natural Nurturer",
+  "canonical_hint": "https://thenaturalnurturer.com/apple-cinnamon-paleo-muffins/",
+  "recipe_data": [
+    {
+      "name": "Paleo Apple Cinnamon Muffins",
+      "description": "These Paleo Apple Cinnamon Muffins are not only delicious, but easy to make! The perfect healthy muffin, these are naturally sweetened, gluten free and dairy-free!",
+      "author": {
+        "@id": "https://thenaturalnurturer.com/#/schema/person/4164d8fe2d57f1d7b072ff746bcbc725"
+      },
+      "recipeIngredient": [
+        "1 cup creamy almond butter",
+        "1/4 cup honey or maple syrup",
+        "3 eggs",
+        "1 teaspoon pure vanilla extract",
+        "1/2 tablespoon cinnamon",
+        "1/2 teaspoon baking soda",
+        "1 cup diced apples, divided"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Preheat your oven to 350℉ and line a muffin tin with 9 liners.",
+          "name": "Preheat your oven to 350℉ and line a muffin tin with 9 liners.",
+          "url": "https://thenaturalnurturer.com/apple-cinnamon-paleo-muffins/#wprm-recipe-16871-step-0-0"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "In a medium bowl, combine almond butter, honey/maple syrup, eggs, vanilla, cinnamon, and baking soda.  Mix with a spoon until well blended the batter is smooth.",
+          "name": "In a medium bowl, combine almond butter, honey/maple syrup, eggs, vanilla, cinnamon, and baking soda.  Mix with a spoon until well blended the batter is smooth.",
+          "url": "https://thenaturalnurturer.com/apple-cinnamon-paleo-muffins/#wprm-recipe-16871-step-0-2"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Add 3/4 cup of apples. Fold in until everything is well incorporated. ",
+          "name": "Add 3/4 cup of apples. Fold in until everything is well incorporated. ",
+          "url": "https://thenaturalnurturer.com/apple-cinnamon-paleo-muffins/#wprm-recipe-16871-step-0-3"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Portion out the batter between the 9 prepared muffin holes. Top the muffins with the remaining apples.",
+          "name": "Portion out the batter between the 9 prepared muffin holes. Top the muffins with the remaining apples.",
+          "url": "https://thenaturalnurturer.com/apple-cinnamon-paleo-muffins/#wprm-recipe-16871-step-0-4"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Bake for 20-25 minutes or until the toothpick inserted into the middle of a muffin comes out clean. ",
+          "name": "Bake for 20-25 minutes or until the toothpick inserted into the middle of a muffin comes out clean. ",
+          "url": "https://thenaturalnurturer.com/apple-cinnamon-paleo-muffins/#wprm-recipe-16871-step-0-5"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Allow muffins to cool 15 minutes before enjoying! Store cooled leftovers in fridge for up to 5 days….not that they will last that long, as they are sure to be gobbled up before then!",
+          "name": "Allow muffins to cool 15 minutes before enjoying! Store cooled leftovers in fridge for up to 5 days….not that they will last that long, as they are sure to be gobbled up before then!",
+          "url": "https://thenaturalnurturer.com/apple-cinnamon-paleo-muffins/#wprm-recipe-16871-step-0-6"
+        }
+      ],
+      "prepTime": "PT5M",
+      "cookTime": "PT25M",
+      "totalTime": "PT30M",
+      "recipeYield": [
+        "9",
+        "9 muffins"
+      ],
+      "recipeCategory": [
+        "Breakfast"
+      ],
+      "recipeCuisine": [
+        "American"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "calories": "230 kcal",
+        "carbohydrateContent": "15 g",
+        "proteinContent": "8 g",
+        "fatContent": "17 g",
+        "saturatedFatContent": "2 g",
+        "transFatContent": "1 g",
+        "cholesterolContent": "55 mg",
+        "sodiumContent": "84 mg",
+        "fiberContent": "3 g",
+        "sugarContent": "11 g",
+        "servingSize": "1 serving"
+      },
+      "image": [
+        "https://thenaturalnurturer.com/wp-content/uploads/2019/05/img_5cd8f51ec65ce.jpg",
+        "https://thenaturalnurturer.com/wp-content/uploads/2019/05/img_5cd8f51ec65ce-500x500.jpg",
+        "https://thenaturalnurturer.com/wp-content/uploads/2019/05/img_5cd8f51ec65ce-500x375.jpg",
+        "https://thenaturalnurturer.com/wp-content/uploads/2019/05/img_5cd8f51ec65ce-480x270.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://thenaturalnurturer.com/wp-content/uploads/2019/05/img_5cd8f51ec65ce.jpg",
+    "https://thenaturalnurturer.com/wp-content/uploads/2019/05/img_5cd8f51ec65ce-500x500.jpg",
+    "https://thenaturalnurturer.com/wp-content/uploads/2019/05/img_5cd8f51ec65ce-500x375.jpg",
+    "https://thenaturalnurturer.com/wp-content/uploads/2019/05/img_5cd8f51ec65ce-480x270.jpg"
+  ],
+  "page_text": "Home » Recipes » Breakfast » Paleo Apple Cinnamon Muffins\nPaleo Apple Cinnamon Muffins\nBy Taesha Butler on Oct 24, 2018 (updated Sep 1, 2026 )\nJump to Recipe\n4.86 from 7 votes\nThese Paleo Apple Cinnamon Muffins are not only delicious, but easy to make! The perfect healthy muffin, these are naturally sweetened, gluten free and dairy-free!\nApple cinnamon muffins\nOne bowl and 7 squeaky clean ingredients is all that stands between you and these easy peasy Apple Cinnamon Almond Butter Muffins. Sweetened by nature and serving up some serious healthy fat and protein, these muffins are the perfect thing to start the day off right or to keep on hand for a healthy snack! Naturally Paleo, gluten free and dairy-free!\nThe muffin queen\nOne thing I never dreamed (in a million years) that I would be called is The Muffin Queen.\nI mean, who would think they would earn that kind of title? Its oddly specific. But it is something many people on the internet refer to me as. The Muffin Queen.\nAnd I kinda get it. I do make many muffins. I do eat many muffins. And I have a special place in my heart for anything that can be cooked in a muffin tin (check out my Veggie-Loaded Mini Meatloaves ). Its just one of those quirky things that I rock with pride. The Muffin Queen.\nAnd here I am, baking in a muffin tin again…but this time with a fall flare – apple cinnamon muffins recipe!\nDoes anything say fall quite like the combination of apples and cinnamon? I think not! Just the smell of them together sends me back to my childhood in Maine, apple picking with my family and munching on fresh apple cider donuts.\nIt’s a heavenly combination that is perfect for fall, but also a year round favorite of many!\nAnd making this warm flavor combo into a delicious and healthy gluten free muffin couldn’t be easier with these Apple Cinnamon Almond Butter Muffins!\nThese muffins are based off my oh-so popular and loved Almond Butter Blueberry Zucchini Muffins …but with a fall twist! Just as magically spongy as the original recipe but with the warm flavors of autumn…you are going to fall head over heels for this ridiculously simple recipe!\nRecipe Notes\nIs almond butter not your jam? Thats cool, you can make these with creamy natural peanut butter too if Paleo isn’t a priorly!\nWant to add a little veggie goodness to these apple cinnamon muffins? Reduce the apples to 3/4 cup and add 1/2 cup of grated carrots to the batter! So yum!\nAdjust the sweetness to your personal preference. Need these a little sweeter? Feel free to bump up the honey/syrup to 1/3 of a cup. Do you want to keep sugar to a minimum? Skip the honey/syrup in this recipe and let the apples do all the sweetening! They will be mildly sweet, have a lovely nutty flavor from the almond butter.\nSuggested adaptations\nIs almond butter not your jam? That’s cool, you can make these with creamy natural peanut butter too if Paleo isn’t a priority!\nWant to add a little veggie goodness to them? Reduce the apples to 3/4 cup and add 1/2 cup of grated carrots to the batter! So yum!\nAdjust the sweetness to your personal preference. Need these a little sweeter? Feel free to bump up the honey/syrup to 1/3 of a cup. Do you want to keep sugar to a minimum? Skip the honey/syrup in this recipe and let the apples do all the sweetening! They will be mildly sweet, have a lovely nutty flavor from the almond butter.\nOther muffin recipes you are going to adore…\nSweet Potato Peanut Butter Muffins\nPaleo Almond Butter Blueberry Zucchini Muffins\nGluten Free Pumpkin Gingerbread Muffins\nPaleo Banana Muffins\nLoving these paleo apple cinnamon muffins and hungry for more?\nSign up so that my newsletter is delivered straight to your inbox. And be sure to follow me on Facebook , Pinterest and Instagram for all kinds of veggie-loaded living ideas!\n4.86 from 7 votes\nPaleo Apple Cinnamon Muffins\nYield: 9 muffins\nPrep Time: 5 minutes mins\nCook Time: 25 minutes mins\nTotal Time: 30 minutes mins\nCuisine: American\nCourse: Breakfast\nAuthor: Taesha Butler\nThese Paleo Apple Cinnamon Muffins are not only delicious, but easy to make! The perfect healthy muffin, these are naturally sweetened, gluten free and dairy-free!\nPrint Recipe Pin Recipe Leave a Review\nAdd to Favorites\nIngredients\n1x 2x 3x\n▢ 1 cup creamy almond butter\n▢ 1/4 cup honey or maple syrup\n▢ 3 eggs\n▢ 1 teaspoon pure vanilla extract\n▢ 1/2 tablespoon cinnamon\n▢ 1/2 teaspoon baking soda\n▢ 1 cup diced apples, divided\nInstructions\nPreheat your oven to 350℉ and line a muffin tin with 9 liners.\nSince this muffin recipe uses less added oil than most traditional muffin recipes, I find that silicone liners or disposable liners with a natural food-grade silicone coating (I like If You Care baking cup liners) work best to prevent sticking. If using traditional paper liners without a coating, lightly spray them with cooking spray before filling so the muffins release more easily after cooling.\nIn a medium bowl, combine almond butter, honey/maple syrup, eggs, vanilla, cinnamon, and baking soda. Mix with a spoon until well blended the batter is smooth.\nAdd 3/4 cup of apples. Fold in until everything is well incorporated.\nPortion out the batter between the 9 prepared muffin holes. Top the muffins with the remaining apples.\nBake for 20-25 minutes or until the toothpick inserted into the middle of a muffin comes out clean.\nAllow muffins to cool 15 minutes before enjoying! Store cooled leftovers in fridge for up to 5 days….not that they will last that long, as they are sure to be gobbled up before then!\nNotes\nIs almond butter not your jam? Thats cool, you can make these with creamy natural peanut butter too if Paleo isn’t a priorly!\nWant to add a little veggie goodness to them? Reduce the apples to 3/4 cup and add 1/2 cup of grated carrots to the batter! So yum!\nAdjust the sweetness to your personal preference. Need these a little sweeter? Feel free to bump up the honey/syrup to 1/3 of a cup. Do you want to keep sugar to a minimum? Skip the honey/syrup in this recipe and let the apples do all the sweetening! They will be mildly sweet, have a lovely nutty flavor from the almond butter.\nCalories: 230 kcal Carbohydrates: 15 g Protein: 8 g Fat: 17 g Saturated Fat: 2 g Trans Fat: 1 g Cholesterol: 55 mg Sodium: 84 mg Potassium: 250 mg Fiber: 3 g Sugar: 11 g Vitamin A: 88 IU Vitamin C: 1 mg Calcium: 111 mg Iron: 1 mg\nNutritional information provided here is only an estimate shared for convenience and as a courtesy. Information will vary based on ingredients + brands used to create the recipe.\nBreakfast Muffins Snacks\noriginally published on Oct 24, 2018 (last updated Sep 1, 2026 )\n26 comments Leave a comment »",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://thenaturalnurturer.com/apple-cinnamon-paleo-muffins/"
+}

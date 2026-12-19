@@ -1,0 +1,157 @@
+{
+  "recipe_id": "45fcb03ee0dcb494",
+  "source_url": "http://www.thirtyhandmadedays.com/2014/04/best-snickerdoodle-cookies-ive-ever/",
+  "boards": [
+    "Desserts"
+  ],
+  "pins": [
+    {
+      "board": "Desserts",
+      "pin_url": "https://www.pinterest.com/pin/183169909828834821/",
+      "pin_title": "This may contain: a stack of cookies sitting on top of a white plate"
+    }
+  ],
+  "collected_at": "2026-12-19T06:04:58.800617+00:00",
+  "page_title": "How to make the Best Snickerdoodle Cookies Recipe | 30 Handmade Days",
+  "publisher": "Thirty Handmade Days",
+  "canonical_hint": "https://www.thirtyhandmadedays.com/best-snickerdoodle-cookies-ive-ever/",
+  "recipe_data": [
+    {
+      "name": "Best Snickerdoodle Cookies",
+      "description": "This recipe for Snickerdoodle Cookies is the best one I've ever had. Hands down.",
+      "author": {
+        "@type": "Person",
+        "name": "Mique Provost"
+      },
+      "recipeIngredient": [
+        "1 c unsalted butter ((2 sticks) softened)",
+        "1 c granulated sugar",
+        "2/3 c brown sugar",
+        "2  eggs",
+        "1 tsp vanilla",
+        "3 c flour",
+        "1/2 tsp salt",
+        "1 tsp baking soda",
+        "1/2 tsp cream of tartar",
+        "8 tbsp granulated sugar ((or 1/2 c))",
+        "4 tsp ground cinnamon"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Preheat oven to 300 degrees.",
+          "name": "Preheat oven to 300 degrees.",
+          "url": "https://www.thirtyhandmadedays.com/best-snickerdoodle-cookies-ive-ever/#wprm-recipe-47259-step-0-0"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "In a bowl, cream softened butter and sugars together.",
+          "name": "In a bowl, cream softened butter and sugars together.",
+          "url": "https://www.thirtyhandmadedays.com/best-snickerdoodle-cookies-ive-ever/#wprm-recipe-47259-step-0-1"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Add eggs and vanilla.",
+          "name": "Add eggs and vanilla.",
+          "url": "https://www.thirtyhandmadedays.com/best-snickerdoodle-cookies-ive-ever/#wprm-recipe-47259-step-0-2"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Beat until smooth.",
+          "name": "Beat until smooth.",
+          "url": "https://www.thirtyhandmadedays.com/best-snickerdoodle-cookies-ive-ever/#wprm-recipe-47259-step-0-3"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "In a separate bowl, combine the rest of the cookie ingredients.",
+          "name": "In a separate bowl, combine the rest of the cookie ingredients.",
+          "url": "https://www.thirtyhandmadedays.com/best-snickerdoodle-cookies-ive-ever/#wprm-recipe-47259-step-0-4"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Slowly pour dry ingredients into wet ingredients and mix well.",
+          "name": "Slowly pour dry ingredients into wet ingredients and mix well.",
+          "url": "https://www.thirtyhandmadedays.com/best-snickerdoodle-cookies-ive-ever/#wprm-recipe-47259-step-0-5"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Chill dough in refrigerator for 30 - 60 minutes.",
+          "name": "Chill dough in refrigerator for 30 - 60 minutes.",
+          "url": "https://www.thirtyhandmadedays.com/best-snickerdoodle-cookies-ive-ever/#wprm-recipe-47259-step-0-6"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Combine topping sugar and cinnamon together.",
+          "name": "Combine topping sugar and cinnamon together.",
+          "url": "https://www.thirtyhandmadedays.com/best-snickerdoodle-cookies-ive-ever/#wprm-recipe-47259-step-0-7"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Roll dough into small balls and in the cinnamon/sugar mix.",
+          "name": "Roll dough into small balls and in the cinnamon/sugar mix.",
+          "url": "https://www.thirtyhandmadedays.com/best-snickerdoodle-cookies-ive-ever/#wprm-recipe-47259-step-0-8"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Place on ungreased cookie sheet.",
+          "name": "Place on ungreased cookie sheet.",
+          "url": "https://www.thirtyhandmadedays.com/best-snickerdoodle-cookies-ive-ever/#wprm-recipe-47259-step-0-9"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Bake for 12-14 minutes depending on your oven.",
+          "name": "Bake for 12-14 minutes depending on your oven.",
+          "url": "https://www.thirtyhandmadedays.com/best-snickerdoodle-cookies-ive-ever/#wprm-recipe-47259-step-0-10"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Do NOT over bake.",
+          "name": "Do NOT over bake.",
+          "url": "https://www.thirtyhandmadedays.com/best-snickerdoodle-cookies-ive-ever/#wprm-recipe-47259-step-0-11"
+        }
+      ],
+      "prepTime": "PT15M",
+      "cookTime": "PT14M",
+      "totalTime": "PT59M",
+      "recipeYield": [
+        "36",
+        "36 cookies"
+      ],
+      "recipeCategory": [
+        "Dessert"
+      ],
+      "recipeCuisine": [
+        "American"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "calories": "135 kcal",
+        "carbohydrateContent": "20 g",
+        "proteinContent": "1 g",
+        "fatContent": "5 g",
+        "saturatedFatContent": "3 g",
+        "cholesterolContent": "22 mg",
+        "sodiumContent": "72 mg",
+        "sugarContent": "12 g",
+        "servingSize": "1 serving"
+      },
+      "image": [
+        "https://www.thirtyhandmadedays.com/wp-content/uploads/2018/04/snickerdoodle-recipe.jpg",
+        "https://www.thirtyhandmadedays.com/wp-content/uploads/2018/04/snickerdoodle-recipe-500x500.jpg",
+        "https://www.thirtyhandmadedays.com/wp-content/uploads/2018/04/snickerdoodle-recipe-500x375.jpg",
+        "https://www.thirtyhandmadedays.com/wp-content/uploads/2018/04/snickerdoodle-recipe-480x270.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://www.thirtyhandmadedays.com/wp-content/uploads/2018/04/snickerdoodle-recipe.jpg",
+    "https://www.thirtyhandmadedays.com/wp-content/uploads/2018/04/snickerdoodle-recipe-500x500.jpg",
+    "https://www.thirtyhandmadedays.com/wp-content/uploads/2018/04/snickerdoodle-recipe-500x375.jpg",
+    "https://www.thirtyhandmadedays.com/wp-content/uploads/2018/04/snickerdoodle-recipe-480x270.jpg",
+    "https://www.thirtyhandmadedays.com/wp-content/uploads/2018/04/snickerdoodlescookiesfb.jpg"
+  ],
+  "page_text": "This post may contain affiliate links. Please read our disclosure policy here .\n175.7K shares\nFacebook\nTwitter\nPinterest\nReddit\nEmail\nI’ve tried a lot of cookies over the years and I’ve made a lot of cookies over the years. This recipe for Snickerdoodle Cookies is the best one I’ve ever had. Hands down.\nSnickerdoodle Cookies\nI am a vanilla and caramel girl. I bake with chocolate a lot because 3 of the other 4 people in my family love it (JJ is with his momma!). Finding a recipe that doesn’t contain chocolate makes me sooo happy. Yes I’ve made Snickerdoodles before several times. But with this recipe I just couldn’t stop eating them. They are magical. They are soft in the middle, a little crispy around the edges if you bake them just right. The cinnamon and sugar combo are to die for. Yum!\nWhat is a Snickerdoodle\nA lot of people think that snickerdoodles are just sugar cookies with some cinnamon on them. While that might seem like the case, there is one important ingredient that sets them apart, besides the cinnamon. It’s cream of tartar. If you’re wondering what on earth cream of tartar does, it makes the cookies chewier and gives it a tang.\nHow to make Snickerdoodles\nNow that we got that cleared up, how do you make these favorite cookies? You will need the following:\nbutter\ngranulated sugar\nbrown sugar\neggs\nvanilla\nflour\nsalt\nbaking soda\ncream of tartar\ncinnamon\nhand mixer or stand mixer\nbaking sheets – these are my favorites\nmeasuring spoons – favorites for dry ingredients!\nspatula\ncookie scoop\nI make these snickerdoodle cookies a lot for friends and family. I’ve had a few kids request them even though they said they hated cinnamon. (I know, kids are weird sometimes aren’t they?)\nBest Snickerdoodle Recipe\nMy notes on this are- use real butter (always) and to not over bake. The key to this and all of my favorite cookie recipes is to not bake them too long. I know ovens vary – some bake things quicker than others. I err on the side of under than over because they continue to cook after you take them out of the oven. Same thing goes for my favorite Chocolate Chip Cookies. I used the palm of my hand to flatten them a bit after adding the balls to the cookie sheet. You don’t have to do that. But they turned out A+ in my book.\nAnother note is that normally when making cinnamon/sugar mix, it’s usually 2 Tbsps of sugar to 1 tsp of cinnamon. I usually end up adding more sugar. But it’s just a personal preference of mine- less cinnamon, more sugar.\nOther Snickerdoodle Recipes\nLove this Snickerdoodle recipe? Then you’re going to love these other recipes too. Please click each link below to find the easy, printable recipe!\nPumpkin Snickerdoodles\nSnickerdoodle Blondies\nWhite Chocolate Snickerdoodle Cookies\nChunky Cinnamon Snickerdoodle Cookies\nSnickerdoodle Cookies Recipe\nIf you love this Snickerdoodle Cookie Recipe as much as I do, please write a five star review, and be sure to help me share on Facebook and Pinterest!\nPrint Recipe\n4.3 from 31 votes\nBest Snickerdoodle Cookies\nThis recipe for Snickerdoodle Cookies is the best one I've ever had. Hands down.\nPrep Time 15 mins\nCook Time 14 mins\nRefrigerate 30 mins\nTotal Time 59 mins\nCourse: Dessert\nCuisine: American\nKeyword: snickerdoodle cookies, snickerdoodle cookies recipe\nServings: 36 cookies\nCalories: 135 kcal\nAuthor: Mique Provost\nIngredients\nCookies\n1 c unsalted butter (2 sticks) softened\n1 c granulated sugar\n2/3 c brown sugar\n2 eggs\n1 tsp vanilla\n3 c flour\n1/2 tsp salt\n1 tsp baking soda\n1/2 tsp cream of tartar\nTopping\n8 tbsp granulated sugar (or 1/2 c)\n4 tsp ground cinnamon\nInstructions\nPreheat oven to 300 degrees.\nIn a bowl, cream softened butter and sugars together.\nAdd eggs and vanilla.\nBeat until smooth.\nIn a separate bowl, combine the rest of the cookie ingredients.\nSlowly pour dry ingredients into wet ingredients and mix well.\nChill dough in refrigerator for 30 - 60 minutes.\nCombine topping sugar and cinnamon together.\nRoll dough into small balls and in the cinnamon/sugar mix.\nPlace on ungreased cookie sheet.\nBake for 12-14 minutes depending on your oven.\nDo NOT over bake.\nVideo\nNutrition\nCalories: 135 kcal | Carbohydrates: 20 g | Protein: 1 g | Fat: 5 g | Saturated Fat: 3 g | Cholesterol: 22 mg | Sodium: 72 mg | Potassium: 29 mg | Fiber: 0 g | Sugar: 12 g | Vitamin A: 170 IU | Calcium: 11 mg | Iron: 0.6 mg\nRecipe adapted from Lovin’ From the Oven .\nSo what do you think? Ready to try the best hands down ever Sugardoodle Cookies?\nReader Interactions\nComments\nI have tried chocolate, banana and oatmeal cookies. This one looks amazing though. I love cinnamon and wait for winters to start adding it in almost everything! I am definitely trying this one.\nI can’t wait to try this recipe! Often, I make chocolate chip cookies for my office using the recipe from your book. I’m sure my co-workers will appreciate a change.\nThat makes me so happy Erica! I hope you love these as much as the chocolate chip. I make these 2 cookies recipes the most. ;)\nThese are my favorite cookie of all time. I have never tried it with brown sugar, but might just try it next time I make them. What truly makes an OUTSTANDING Snickerdoodle cookie is to use 1/2 of a vanilla bean instead of liquid vanilla. You truly cannot get a better flavor than to use a fresh bean!\nI had to come back here and tell you how absolutely right you are! I made these yesterday and they are totally scrumptious! Since it’s just hubby and I at home now, in the future I’ll be halving the recipe. We probably started with just over three dozen cookies and they’ll all be gone by the end of tomorrow. Delicious can obviously lead to gluttony for some of us who seem to have no willpower! This recipe is definitely a keeper! I’m thoroughly enjoying your blog and have saved numerous other recipes to try. Thank you! ?\nLinda! I’m so glad that you loved this recipe. Yuuuum. “Delicious can lead to gluttonly” – isn’t that the truth. Lol. Enjoy!\nI’ve never had snickerdoodles before so I decided to try these out. Not sure what they are suppose to taste like in the end but mine were slightly buttery tasting and crumbly/soft in the middle. Should they be different?\nThese are seriously amazing! How much pumpkin puree and pumpkin pie spice should I add to the recipe to make pumpkin snicker doodles?\nI’m planning to make these today :D I have a question though, do i have to slightly flatten the cookies before baking or will they just spread and get flat while baking? Thanks\nI just took the first batch out of the oven and they are a flop! Literally. The dough was so very soft and sticky before baking, and then they haven’t risen at all. I baked them for the 14 minutes and they are still very flat and doughy. What did I do wrong!!! The only thing I changed was I omitted the salt because I only had salted butter on hand. I did read a comment earlier that someone else had done this and they turned out just fine. They still taste good, just very sweet. Bummed :(\nOkay….second batch I baked about 5 minutes longer with the dough coming straight out of the fridge. They are a little better but still look absolutely nothing like the pictures here. They are as flat as a piece of expensive paper and crispy on the outside and a bit gooey in the middle. They do taste good, but I will keep searching for a good recipe with a little more lift to the cookie.\nWas not liking the stickiness of the dough, finally just mixed the cinna-sugar into the dough and made them that way….really good but prefer my other recipe as the dough is not as messy for me\nI believe these to be the best. Much like the gourmet snickerdoodles sold for fund raising in schools. They are exquisite s tieas are these. Thank you!!!!\nIs this all purpose flour?\nI wanted to surprise my mom because she had been having a very rough few months and I knew that Snickerdoodles were her favorite, I found your recipe on Pinterest and I have to say that these really are the best snickerdoodles I have ever had. Thank you so much for sharing your recipe with everyone!\nI would love to print out the snickerdoodle recipe but the print option just goes to a blank page. Is there any way this could be corrected? thank you!!\nI can’t wait to try making these. I have been looking for a good Snickerdoodle recipe for a long time and most just miss the mark somehow. My biggest question is do these turn out more crunchy or chewy? I’m a fan of chewy cookies personally\nI have to admit the substitutions I was forced to make because mid-cookie-making I realized I’m a terribly unprepared baker.\nInstead of baking soda, I used 4 tsp of baking powder.\nInstead of cream of tartar, I used 1 1/2 tsp of vinegar.\n(Thank you, Google!)\nI’m sure they’re different than yours, but they’re still amazing!! I will definitely be making these again (but I’ll be prepared next time!).\nHow many will this recipe make? I need to have a lot for a party wondering how many times to multiply it.\nThis recipe is a keeper!!! These were absolutely the best snickerdoodle cookies I’ve ever eaten. Everyone LOVED them and they were super easy to make. I followed the recipe exactly and the came out perfect!\nTami\nMade these and doubled the receipe. You are right Best snickerdoodles ever\nSooo addictive and delicious will become one of my favorites of all time Thx!!\nAbout how many cookies does this recipe make?\nI just made these cookies tonight! Found it on pinterest, it was very popular so I thought I’d give it a shot. They are delicious! My oven ended up taking about 23 minutes to get them fully cooked, and the last 5 minutes were at 350 because I was getting impatient, lol. Maybe I made them too big or something.. the size of mine were a little bigger than a cotton ball. I also didn’t flatten them so that could be why. Either way, great cookies, just took a little longer than expected :)\nThese really are the best snickersdoodle cookies ever. No joke, I make them often and everyone wants the recipe. My only change was using dark brown sugar because the first time I made them that’s what I had on hand. LOVE THEM!!!!\nI have a quick suggestion. The directions should be changed so that we don’t preheat the oven first since the dough has to chill for 30 minutes. No reason to have the oven on that long especially on a hot summer day.\nPreheat the oven only means to preheat before putting in. Oven needs to be that temp. when u put in the cookies could be today or tomarrow. It doesn’t mean u have to turn oven on right away lol\nDefinitely not for everyone. I like the addition of the brown sugar but I miss the cream of tartar flavor and the butter is overwhelming. I think it needs to be half butter and half shortening. Cookies were very flat. Needs a little more flour.\nHi! How many would each batch make? Thanks :)\nI got 40 cookies with a standard cookie scoop. ;)\nMade these last week, and yes, best ones I’ve ever made. Tastes as good as the best I’ve eaten. Snickerdoodles are a surprisingly hard recipe to get right, most I’ve tried miss the mark. This is a 10. Loved them!\nHow many cookies does the recipe for the snicker doodles make? Thanks\nThese turned out AMAZING! Thank you so so so much!\nHoly cow! I saw the pin on Pinterest and decided to give it a go. If you are hesitant to try these just stop debating with yourself right now. These are delicious! I guess I have a weird oven because I had to bake these bad boys for 14 minutes.\nI can’t wait to try the snickerdoodles. I made some last week for my daughter’s school and they did not turn out well. They didn’t spread and were just little cookie balls. They tasted fine but looked horrible.\nGreat recipe – made them for the office and people loved them. One person called them “pillows of goodness”\nSubstitutions:\nBecel Buttery margarine for butter (added an extra 2 teaspoons) – I find using margarine makes for a softer, more chewy vs. crumbly cookie\nExtra 1/4 cup of graham cracker crumbs (for a richer flavor)\nExtra tablespoon of dark brown sugar\nExtra 1/2 tsp of vanilla\nThanks Annette! I love that “pillows of goodness.” I’ll take it. :) And I agree! Thanks for the comment.\nThese snickerdoodles look yummy! Thanks for sharing them at The Pin Junkie. Just wanted to let you know they were featured at this week’s party!\nThese look yummy! Tomorrow will be baking day at my house. Thanks for sharing your recipe!\nJust stopped by from the Pin Junkie Friday Link Party.\nVal\nWe all loved the Sinckerdoodles. My grandson 8 and his friend 7 helped make them so they got to help eat them!\nI really like your website and I will try your chessey dinner rolls next!\nOkay, had to try these as I adore snickerdoodles! I didn’t have unsalted butter, so I used regular and simply omitted the additional salt called for in the recipe. OMGosh!!! You were not kidding – these truly are the best snickerdoodles I have ever eaten! Thanks so much for this recipe!!\nThese came out perfect. No need to refrigerate the dough, I also cooked in convection oven at 325 because my oven wouldn’t go any lower. They are tasty, buttery and perfect. I will definitely make again and again!\nThese look amazing! I’m going to make them today for my kiddos! Thanks for sharing!\nI’m so mad at you about these. So, so mad. You do not lie. They are 100% the best. Just don’t tell my grandmother.\nThese look DELISH can’t wait to try them!\nI made these AWSOME cookies yesterday. Holy Cow! My husband couldn’t stop raving about them. This recipe is so easy. I’ve tried many years ago to make snickerdoodle cookies but never had much luck. This is a keeper. Thanks for sharing.\nThe dough is in my fridge for the half hour now! Can’t wait to get them in the oven and try them!\nThese look so good! Cannot wait to try them. I love snickerdoodles and always forget about them.",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://www.thirtyhandmadedays.com/best-snickerdoodle-cookies-ive-ever/"
+}

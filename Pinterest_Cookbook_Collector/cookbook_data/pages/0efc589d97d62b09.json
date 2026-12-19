@@ -1,0 +1,17 @@
+{
+  "recipe_id": "0efc589d97d62b09",
+  "source_url": "http://www.willcookforfriends.com/2012/12/triple-ginger-crinkles-the-ultimate-ginger-cookies.html",
+  "boards": [
+    "Desserts"
+  ],
+  "pins": [
+    {
+      "board": "Desserts",
+      "pin_url": "https://www.pinterest.com/pin/183169909832754739/",
+      "pin_title": "This contains an image of:"
+    }
+  ],
+  "collected_at": "2026-12-19T06:21:30.847248+00:00",
+  "status": "fetch_error",
+  "error": "Publisher returned HTTP 404"
+}

@@ -1,0 +1,182 @@
+{
+  "recipe_id": "33571ddd5d01e0ea",
+  "source_url": "http://www.lordbyronskitchen.com/lemon-cream-cheese-coffee-cake/",
+  "boards": [
+    "Desserts"
+  ],
+  "pins": [
+    {
+      "board": "Desserts",
+      "pin_url": "https://www.pinterest.com/pin/183169909836232827/",
+      "pin_title": "This may contain: a close up of a slice of cake on a plate with a lemon wedge next to it"
+    }
+  ],
+  "collected_at": "2026-12-19T05:56:20.844993+00:00",
+  "page_title": "Lemon Cream Cheese Coffee Cake - Lord Byron's Kitchen",
+  "publisher": "Lord Byron's Kitchen",
+  "canonical_hint": "https://www.lordbyronskitchen.com/lemon-cream-cheese-coffee-cake/",
+  "recipe_data": [
+    {
+      "name": "Lemon Cream Cheese Coffee Cake",
+      "description": "Lemon Cream Cheese Coffee Cake is extra lemony, with a creamy filling and a crumbly topping.  Light, refreshing, and delicious; brew the coffee and invite your friends! That's assuming you'll want to share this cake with anyone after you get your first taste!",
+      "author": {
+        "@type": "Person",
+        "name": "Lord Byron's Kitchen"
+      },
+      "recipeIngredient": [
+        "8 ounces cream cheese, (brick-style, softened)",
+        "1/4 cup sugar",
+        "1 large egg",
+        "1 1/2 teaspoon fresh lemon juice",
+        "1 1/2 cups all purpose flour",
+        "1/2 teaspoon baking powder",
+        "1/4 teaspoon baking soda",
+        "1/4 teaspoon salt",
+        "1/2 cup vegetable oil",
+        "3/4 cup sugar",
+        "1 large egg",
+        "1/2 cup plain Greek yogurt",
+        "2 tablespoons fresh lemon zest, (about one lemon)",
+        "2 tablespoons fresh lemon juice",
+        "1/2 cup all purpose flour",
+        "1/4 cup sugar",
+        "2 tablespoons salted butter"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Preheat oven to 350 degrees. Prepare a 9 x 9 inch baking dish by lining it with parchment paper.",
+          "name": "Preheat oven to 350 degrees. Prepare a 9 x 9 inch baking dish by lining it with parchment paper.",
+          "url": "https://www.lordbyronskitchen.com/lemon-cream-cheese-coffee-cake/#wprm-recipe-10286-step-0-0"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Be sure to leave the parchment paper long enough so that it hangs over the pan a little - enough to grab - this will help ease the removal of the cake from the pan.",
+          "name": "Be sure to leave the parchment paper long enough so that it hangs over the pan a little - enough to grab - this will help ease the removal of the cake from the pan.",
+          "url": "https://www.lordbyronskitchen.com/lemon-cream-cheese-coffee-cake/#wprm-recipe-10286-step-0-1"
+        },
+        {
+          "@type": "HowToSection",
+          "name": "CREAM CHEESE LAYER",
+          "itemListElement": [
+            {
+              "@type": "HowToStep",
+              "text": "In a bowl, use a handheld mixer to blend together the cream cheese, sugar, egg, and lemon juice until well combined and creamy.  Set aside.",
+              "name": "In a bowl, use a handheld mixer to blend together the cream cheese, sugar, egg, and lemon juice until well combined and creamy.  Set aside.",
+              "url": "https://www.lordbyronskitchen.com/lemon-cream-cheese-coffee-cake/#wprm-recipe-10286-step-1-0"
+            }
+          ]
+        },
+        {
+          "@type": "HowToSection",
+          "name": "CAKE LAYER",
+          "itemListElement": [
+            {
+              "@type": "HowToStep",
+              "text": "In bowl, use a whisk to mix together the all purpose flour, baking powder, baking soda, and salt.  Set this aside as well.",
+              "name": "In bowl, use a whisk to mix together the all purpose flour, baking powder, baking soda, and salt.  Set this aside as well.",
+              "url": "https://www.lordbyronskitchen.com/lemon-cream-cheese-coffee-cake/#wprm-recipe-10286-step-2-0"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Next, in a clean bowl, use a handheld mixer to blend the vegetable oil and sugar. Mix well; at least two full minutes.  Then, add the egg and incorporate into the oil and sugar mixture.",
+              "name": "Next, in a clean bowl, use a handheld mixer to blend the vegetable oil and sugar. Mix well; at least two full minutes.  Then, add the egg and incorporate into the oil and sugar mixture.",
+              "url": "https://www.lordbyronskitchen.com/lemon-cream-cheese-coffee-cake/#wprm-recipe-10286-step-2-1"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Add the yogurt, lemon zest and juice. Blend until well mixed - at least 3 full minutes on medium speed.",
+              "name": "Add the yogurt, lemon zest and juice. Blend until well mixed - at least 3 full minutes on medium speed.",
+              "url": "https://www.lordbyronskitchen.com/lemon-cream-cheese-coffee-cake/#wprm-recipe-10286-step-2-2"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "To the sugar and oil mixture, add the flour mixture.  Use the handheld mixture to blend the two together on low speed.  Just mix until combined - do not over mix the batter.",
+              "name": "To the sugar and oil mixture, add the flour mixture.  Use the handheld mixture to blend the two together on low speed.  Just mix until combined - do not over mix the batter.",
+              "url": "https://www.lordbyronskitchen.com/lemon-cream-cheese-coffee-cake/#wprm-recipe-10286-step-2-3"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Pour the batter into the baking dish and smooth it evenly around the dish.  Be sure to get into the corners.",
+              "name": "Pour the batter into the baking dish and smooth it evenly around the dish.  Be sure to get into the corners.",
+              "url": "https://www.lordbyronskitchen.com/lemon-cream-cheese-coffee-cake/#wprm-recipe-10286-step-2-4"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Now, spoon the cream cheese mixture onto the top of the cake batter base.  Carefully spread it - do not mix the cream cheese into the batter.",
+              "name": "Now, spoon the cream cheese mixture onto the top of the cake batter base.  Carefully spread it - do not mix the cream cheese into the batter.",
+              "url": "https://www.lordbyronskitchen.com/lemon-cream-cheese-coffee-cake/#wprm-recipe-10286-step-2-5"
+            }
+          ]
+        },
+        {
+          "@type": "HowToSection",
+          "name": "CRUMB TOPPING LAYER",
+          "itemListElement": [
+            {
+              "@type": "HowToStep",
+              "text": "Add the crumb topping ingredients to a small bowl.  Use a fork to smash the butter into the flour and sugar to form a crumbly paste.",
+              "name": "Add the crumb topping ingredients to a small bowl.  Use a fork to smash the butter into the flour and sugar to form a crumbly paste.",
+              "url": "https://www.lordbyronskitchen.com/lemon-cream-cheese-coffee-cake/#wprm-recipe-10286-step-3-0"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Sprinkle the crumb mixture evenly over the cream cheese layer.",
+              "name": "Sprinkle the crumb mixture evenly over the cream cheese layer.",
+              "url": "https://www.lordbyronskitchen.com/lemon-cream-cheese-coffee-cake/#wprm-recipe-10286-step-3-1"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Bake for 45 minutes.  Remove from oven and allow to cool for five minutes before removing from pan.  Allow to finish cooling on a wire cooling rack.  Cut into 16 squares.",
+              "name": "Bake for 45 minutes.  Remove from oven and allow to cool for five minutes before removing from pan.  Allow to finish cooling on a wire cooling rack.  Cut into 16 squares.",
+              "url": "https://www.lordbyronskitchen.com/lemon-cream-cheese-coffee-cake/#wprm-recipe-10286-step-3-2"
+            }
+          ]
+        }
+      ],
+      "prepTime": "PT15M",
+      "cookTime": "PT45M",
+      "totalTime": "PT60M",
+      "recipeYield": [
+        "16"
+      ],
+      "recipeCategory": [
+        "Dessert"
+      ],
+      "recipeCuisine": [
+        "North American"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "calories": "251 kcal",
+        "carbohydrateContent": "29 g",
+        "proteinContent": "4 g",
+        "fatContent": "14 g",
+        "saturatedFatContent": "9 g",
+        "transFatContent": "1 g",
+        "cholesterolContent": "43 mg",
+        "sodiumContent": "123 mg",
+        "fiberContent": "1 g",
+        "sugarContent": "16 g",
+        "servingSize": "1 serving"
+      },
+      "image": [
+        "https://www.lordbyronskitchen.com/wp-content/uploads/2017/06/1-1.jpg",
+        "https://www.lordbyronskitchen.com/wp-content/uploads/2017/06/1-1-500x500.jpg",
+        "https://www.lordbyronskitchen.com/wp-content/uploads/2017/06/1-1-500x375.jpg",
+        "https://www.lordbyronskitchen.com/wp-content/uploads/2017/06/1-1-480x270.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://www.lordbyronskitchen.com/wp-content/uploads/2017/06/1-1.jpg",
+    "https://www.lordbyronskitchen.com/wp-content/uploads/2017/06/1-1-500x500.jpg",
+    "https://www.lordbyronskitchen.com/wp-content/uploads/2017/06/1-1-500x375.jpg",
+    "https://www.lordbyronskitchen.com/wp-content/uploads/2017/06/1-1-480x270.jpg",
+    "https://www.lordbyronskitchen.com/wp-content/uploads/2017/08/Lemon-Cream-Cheese-Coffee-Cake-1-100.jpg"
+  ],
+  "page_text": "Home » Recipes » Lemon Cream Cheese Coffee Cake\nJump to Recipe Save Recipe Saved!\nLemon Cream Cheese Coffee Cake is extra lemony, with a creamy filling and a crumbly topping. Light, refreshing, and delicious; brew the coffee and invite your friends! That’s assuming you’ll want to share this cake with anyone after you get your first taste!\nTHE MARKETING GENIUS OF YOUR LOCAL GROCERY STORE\nThere’s just something really satisfying about a good coffee cake, especially a Lemon Cream Cheese Coffee Cake! And grocery stores and bakeries alike know this little fact very well. Think about how many times you have unexpected guests or planned guests, and you think about a little sweet treat to serve to them with a cup of coffee.\nEvery grocery store (especially the ones in my neighbourhood) always has a large display of coffee crumb cakes . They know that unexpected guests are a normal part of life and they know how to capitalize on your lack of time. But, with this recipe, I’m helping you put away those store-bought crumb cakes and giving you the answer to all of your unexpected guest woes.\nIn fact, I have other coffee cake recipes that might entice you as well. This currant coffee cake can be made with almost any fruit or berry, which is why I experiment with this one so much. It’s always perfect. My Orange Yogurt Coffee Cake is made with yogurt and is so refreshing and light!\nMake your own online recipe box!\nClick the in the lower right corner of your screen\n& follow the quick and easy instructions!\nA COFFEE CAKE WITHOUT COFFEE\nCake – especially a crumb topping cake – pairs extremely well with coffee. I guess that’s why most of these crumb-topped cakes are called coffee cakes even though there’s no coffee in the list of ingredients.\nI’ve had cakes with coffee in them, and even though they are quite delicious, there’s just something about a lemon coffee cake that makes it so worth the effort and the calories. Add to that a cream cheese filling and I’m in coffee cake heaven!\nLAYERS AND LAYERS\nThat’s something I wanted to talk briefly about; that cream cheese layer. Can you see it in the pictures? I’ve baked with cream cheese layers before, but more often than not, the cream cheese layer ends up collapsing into the base during the baking process.\nThe base layer on this cake is so thick in batter form, that it prevents the cream cheese from sinking. That results in a thick, lemony, creamy filling that puts this particular cake high on my list of go-to recipes.\nAs for the crumb topping, that’s another story. Because of the moisture from the cream cheese layer, the crumb topping will not burn or brown too much during a long forty-five-minute bake time. But, Dear Reader, the crumb topping is crumbly and so delicious.\nFollow me on Social Media\nClick on your most used social media icon below and follow me!\nINGREDIENTS NEEDED TO PREPARE THIS RECIPE\nThe following is a list of the ingredients needed to prepare this recipe. For exact amounts and measurements, refer to the printable recipe card located near the bottom of this post. This cake is comprised of three layers, so I’ve broken down the list of ingredients accordingly.\nCREAM CHEESE LAYER\nCream Cheese – When baking with cream cheese it is always best to use brick style rather than whipped or cream cheese in a tub. The brick style is firmer and more condensed. Cream cheese adds texture and flavour to baked items.\nSugar – Sugar will caramelize when baked, which will help to brown cookies and cakes.\nEggs – Whenever you set out to bake, make sure your eggs are at room temperature too – just like your butter!\nLemon Juice – Use freshly squeezed lemon juice for a better flavour.\nCAKE LAYER\nFlour – No need for anything special. Just use regular all-purpose flour. I have not tried this recipe with any other type of flour.\nBaking Powder – This is used to increase the volume of the batter and to add texture as well.\nBaking Soda – This is a baking ingredient that’s activated by a liquid and helps with leavening or rising.\nSalt\nVegetable Oil\nSugar – This is needed for sweetness and to balance out the tartness of the lemon.\nEggs\nGreek Yogurt – Baking with yogurt is a great way to keep baked goods moist while adding texture and richness.\nLemon Zest and Juice\nCRUMB TOPPING\nFlour – Just use regular all-purpose flour.\nSugar\nButter – Make sure your butter is at room temperature!\nHOW TO MAKE LEMON CREAM CHEESE COFFEE CAKE\nBegin by preheating your oven to 350 degrees F. Prepare a 9 x 9-inch baking dish by lining it with parchment paper. Be sure to leave the parchment paper long enough so that it hangs over the pan a little – enough to grab – this will help ease the removal of the cake from the pan.\nNext, in a bowl, beat together the ingredients for the cream cheese layer. It consists of cream cheese, sugar, egg, and lemon juice. Beat until well combined and very creamy. Set it aside while you work on the next layer.\nDo you have a question or comment?\nWould you like to leave a review?\nScroll down to the comment section and write me a message.\nI will personally respond as soon as possible!\nPREPARING THE CAKE LAYER\nIn a bowl, use a whisk to mix together the all-purpose flour, baking powder, baking soda, and salt. Set this aside. Next, in a separate, clean bowl, use a mixer to bet the vegetable oil and sugar. Mix well; at least two full minutes. Then, add the egg and incorporate it into the oil and sugar mixture. Add the yogurt, lemon zest and juice. Blend until well mixed – at least 3 full minutes on medium speed.\nTo the sugar and oil mixture, add the flour mixture. Use the handheld mixture to blend the two together at low speed. Just mix until combined – do not over-mix the batter. Pour the batter into the baking dish and smooth it evenly around the dish. Be sure to get into the corners.\nNow, spoon the cream cheese mixture onto the top of the cake batter base. Carefully spread it – do not mix the cream cheese into the batter.\nTHE FINAL PIECE!\nAdd the crumb topping ingredients to a small bowl. Use a fork to smash the butter into the flour and sugar to form a crumbly paste. Sprinkle the crumb mixture evenly over the cream cheese layer. Bake for 45 minutes. Remove from oven and allow to cool for five minutes before removing from pan. Allow the cake to finish cooling on a wire cooling rack. Cut into 16 squares.\nSTAYS SUPER MOIST TOO!\nEven though I’m sure this cake won’t last too long in your house – it surely didn’t in ours! – you’ll be happy to know that once the cake has completely cooled, and you’ve cut it into sixteen squares, you can place the squares back into the pan and place the pan in the refrigerator.\nI loved how the cake stayed super moist, and the topping stayed crumbly even when refrigerated. And, the coldness of the lemony cream cheese filling was all the more refreshing as a late summer evening dessert.\nAdd this recipe to your favourite Pinterest board, print it, bookmark it, or whatever it is you need to do to have easy access. Once you make this cake for the first time and sink your teeth into the sweet tartness, you’ll want to have this cake on hand at all times!\nDo You Like This Recipe?\nYou should consider trying these other delicious recipes too!\nBakery Style Vanilla Tea Cake\nThis Bakery Style Vanilla Tea Cake looks superb gussied up with a dusting of confectioner’s sugar and a pile of fresh berries. A delightful treat anytime, this cake is the epitome of a beautiful, yet simple, summertime dessert! Bake, slice, and serve with ice cream or whipped cream!\nCheck Out The Recipe\nButtermilk Pound Cake\nSometimes, something very simple and non-pretentious can be the most beautiful and the most elegant. Take for instance, this impressive Buttermilk Pound Cake that needs nothing more than a dusting of sugar, some fresh fruit, and a little whipped cream – perfection!\nCheck Out The Recipe\nLemon Buttermilk Bundt Cake\nButtermilk is the secret to keeping this bundt a super moist and lemon-fresh cake; add a drizzle of lemon sugar glaze for extra tartness!\nCheck Out The Recipe\n4.03 from 161 votes\nRate Recipe\nLemon Cream Cheese Coffee Cake\nLemon Cream Cheese Coffee Cake is extra lemony, with a creamy filling and a crumbly topping. Light, refreshing, and delicious; brew the coffee and invite your friends! That's assuming you'll want to share this cake with anyone after you get your first taste!\nPin Recipe Save Recipe Saved! Print Recipe\nPrep Time 15 minutes mins\nCook Time 45 minutes mins\nTotal Time 1 hour hr\nServings 16\nCalories 251 kcal\nAuthor Lord Byron’s Kitchen\nIngredients\nCREAM CHEESE LAYER\n8 ounces cream cheese, brick-style, softened\n1/4 cup sugar\n1 large egg\n1 1/2 teaspoon fresh lemon juice\nCAKE LAYER\n1 1/2 cups all purpose flour\n1/2 teaspoon baking powder\n1/4 teaspoon baking soda\n1/4 teaspoon salt\n1/2 cup vegetable oil\n3/4 cup sugar\n1 large egg\n1/2 cup plain Greek yogurt\n2 tablespoons fresh lemon zest, about one lemon\n2 tablespoons fresh lemon juice\nCRUMB TOPPING LAYER\n1/2 cup all purpose flour\n1/4 cup sugar\n2 tablespoons salted butter\nInstructions\nPreheat oven to 350 degrees. Prepare a 9 x 9 inch baking dish by lining it with parchment paper.\nBe sure to leave the parchment paper long enough so that it hangs over the pan a little – enough to grab – this will help ease the removal of the cake from the pan.\nCREAM CHEESE LAYER\nIn a bowl, use a handheld mixer to blend together the cream cheese, sugar, egg, and lemon juice until well combined and creamy. Set aside.\nCAKE LAYER\nIn bowl, use a whisk to mix together the all purpose flour, baking powder, baking soda, and salt. Set this aside as well.\nNext, in a clean bowl, use a handheld mixer to blend the vegetable oil and sugar. Mix well; at least two full minutes. Then, add the egg and incorporate into the oil and sugar mixture.\nAdd the yogurt, lemon zest and juice. Blend until well mixed – at least 3 full minutes on medium speed.\nTo the sugar and oil mixture, add the flour mixture. Use the handheld mixture to blend the two together on low speed. Just mix until combined – do not over mix the batter.\nPour the batter into the baking dish and smooth it evenly around the dish. Be sure to get into the corners.\nNow, spoon the cream cheese mixture onto the top of the cake batter base. Carefully spread it – do not mix the cream cheese into the batter.\nCRUMB TOPPING LAYER\nAdd the crumb topping ingredients to a small bowl. Use a fork to smash the butter into the flour and sugar to form a crumbly paste.\nSprinkle the crumb mixture evenly over the cream cheese layer.\nBake for 45 minutes. Remove from oven and allow to cool for five minutes before removing from pan. Allow to finish cooling on a wire cooling rack. Cut into 16 squares.\nNotes\nAdapted from Lovely Little Kitchen\nNutrition\nCalories: 251 kcal | Carbohydrates: 29 g | Protein: 4 g | Fat: 14 g | Saturated Fat: 9 g | Trans Fat: 1 g | Cholesterol: 43 mg | Sodium: 123 mg | Potassium: 71 mg | Fiber: 1 g | Sugar: 16 g | Vitamin A: 269 IU | Vitamin C: 2 mg | Calcium: 34 mg | Iron: 1 mg\nDid you make this recipe?\nUpload a photo and tag me so that I can see it!\n#lordbyronskitchen\n@lordbyronskitchen\nFollow me on Social Media\nClick on your most used social media icon below and follow me!\nReader Interactions\nComments\nI’m on the way over, put the kettle on!\nI love the way you’ve got this coffee cake keeping all the layers separate … but definitely fit into each bite. Thanks Byron!\nReply\nThe kettle is always on in our home. 🙂 Come on over anytime. 🙂\nReply\nOh yum! I love anything lemon! I would have never thought to make a lemon coffee cake. I will be trying this soon. Thanks for sharing!\nReply\nThank you. 🙂\nReply\nTurned out great, added a handful of blueberries to the cake. Will make again, thanks for the recipe.\nReply\nGod this cake was pure heaven on a plate. Was really easy to make as I’m used to making desserts for my restaurant and always looking for great recipes from which I do variations. Awesome thank you.\nReply\nThank you, Indi. 🙂\nReply\nLooks so good! Thank you for sharing the beautiful dessert!\nReply\nThanks, Mary. 🙂\nReply\nLooks and sounds so good. Thank you. Perfect for any occasion!\nReply\nThank you, Judy. 🙂\nReply\nI just got done making this yummy treat (plus that it smells delightful in the oven too). I had to tweak it with the ingredients I had but it still turned out really good. Thanks for sharing!\nReply\nThanks, Camille. 🙂\nReply\nWill this recipe work with a 9” tube pan? I don’t have a 9×9 pan and want to make it for a prayer breakfast. It sounds wonderful and am anxious to try and share it.\nThanks, Mary\nReply\nHi Mary,\nI have never tried the recipe in a tube pan. You could use a 9×13 Pyrex, but the cake would be a little thinner, which means you will need to cut back the baking time by about 10 minutes. If you do try the tube pan, let me know how it works for you.\nReply\nWorks perfect I need a 9” springform pan. Spray pan and only need to parchment the bottom\nReply\nCould you use sour cream instead of yogurt?\nReply\nYes, but since Greek yogurt is thick, try using a thicker sour cream – no low fat sour cream. 🙂\nReply\nHi Byron! I’m going to make this lovely lemony crumb cake for my husbands birthday cake today. I am so glad I fond your site and this awesome recipe! I’ll let you know how the Birthday Boy liked it! Thank you!\nReply\nThank you, Janeth. Happy Birthday to your husband! I’m sure he’ll love this cake. 🙂\nReply\nLooking forward to sharing this at Easter brunch. Can it be made in a round spring form pan? TIA for a gorgeous recipe!\nReply\nHi Mary, I hope my reply isn’t too late. I’ve never tried baking the cake in a spring-form pan, but I’m sure it will work perfectly.\nReply\nNew to your blog and just wanted to say thank you for the great recipe. I put raspberries in mine and it was wonderful. Going to make it again with blueberries this time. Thanks again!\nReply\nThank you, Christina, and welcome to LBK!\nI love the idea of adding fresh berries to the Lemon Cream Cheese Coffee Cake – sounds wonderful!\nReply\nYummy! I do love anything lemony ….I have never thought to make a lemony coffee cake. I will be trying this soon. Thanks for sharing this amazing recipe!\nReply\nThanks, Kathy. You’re going to love it! 🙂\nReply\nThis cake has a beautiful texture! I haven’t had much luck with a cream cheese topping, but it looks like the stressful topping keeps it moist.\nReply\nLooks like a wonderful recipe! Will try it today and come back to rate it. Is it regular sugar or confectioners sugar?\nReply\nThank you, Peggy. It’s sugar. 🙂\nReply\nI love this cake! It is easy to make and so delicious. I tend to have problems making cakes with a nice crumb texture but this turned out perfect on my first try. It will be my go-to recipe when my husband craves a nice lemony dessert. Tks!\nReply\nThank you, Alice. 🙂\nReply\nOK…coffee cake is a weakness. I can eat it for breakfast. It’s a great addition to the brunch menu. Makes an awesome dessert. The perfect pairing for my afternoon latte. So, I guess I can eat this all day long. Plus…I love lemon everything…so yes this would be a welcome cake in my house. Oh, and coffee cakes are the best when you have to take something to a potluck too.\nReply\nThank you, Gloria!\nReply\nThis looks delish. I tried to post it on facebook, and only got a pic of a gorgeous macroni casserole!\nJust an FYI about a techical oopsie! The casserole looks great, too. I’ll look for it!\nReply\nThis is tasty. Better to eat once sets up. I did not have a square 9” pan so used a 9” springform round pan. Lined only bottom with parchment and sprayed the side. Came out of pan beautiful with same bake time. I found crumb topping not as crumbly as I would like so like so would add another tablespoon of butter. I may add vanilla to either batter or cheese filling next time.\nReply\nAnother wonderful C-cake! Lord B. when I shared onto facebook, the photo of this recipe is one yummy looking PASTA SALAD ! Might want to fix that 🙂\nReply\nThank you, Patti. I saw that too. It’s one of those weird technical things that I can’t seem to correct.\nReply\nWow! Delicious! If you enjoy lemon, you will enjoy this refreshing cake. I did make two lower fat substitutions: reduced fat cream cheese and nonfat Greek yogurt…and it is still delectable! Since I made it for just two of us, I wanted to keep it in the pan in the frig. So, I did not line the pan with parchment paper. I just used some cooking spray and allowed the cake to cool completely in the pan. Thank you for a keeper recipe!\nReply\nThis recipe was so amazing! The lemon flavor was so good and it was so moist. Is one of my new favorite cakes.\nReply\nExcellent I’ll certainly make it again 💃 very yummy\nReply\nThis was the perfect recipe! So easy, delicious and moist. My whole family absolutely adored this recipe, my kids wanted to eat way more then one piece, who can blame them?! I love lemon and cheesecake, so the combination is heaven. Thanks for sharing 🙂\nReply\nYummy! Used sour cream instead of yogurt and Splenda in the cream cheese layer, going to try blueberries next time like someone suggested! It takes a little time to make but So worth it. Thanks!\nReply\nYou love everything that I love! Going to get the stuff to make this today and have it ready when he gets home this afternoon. Thanks for the recipe 😍\nReply\nWith only two of us here, this is a little too much. Can I freeze half for another time? Thank you for this yummy recipe.\nReply\nThis looks lovely. I bake for my Bible Study group and am always looking for something new. Can this be frozen?\nReply\nHi. Would fat free greek yogurt work? This recipe looks so delicious and we all love anything lemony!\nReply\nYes, Nadine, fat free Greek yogurt would certainly work.\nReply\nCan I double this for a 9×13 pan?\nReply\nHi Diane – I have not tried doubling the recipe, but I think it would work just fine.\nReply\nI’m so glad I came across this recipe in time to make for my neighbour’ coffee get together. It was absolutely delicious and is my new favourite. The lemon flavour is just perfect and, as lemon anything is my first choice of dessert, it will be my first choice to make. It was very easy to make and turned out perfectly. I did make it in my 9” springform pan and it made cutting the portions very easy. Thanks for the wonderful dessert.\nReply\n4.03 from 161 votes ( 147 ratings without comment )\nLeave a Reply Cancel reply\nLord Byron’s 24 Cookies of Christmas – Volume 9\nCandy Melt Peppermint Truffles\nCoconut Cranberry Balls\nMargaret’s No-Bake Macaroons",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://www.lordbyronskitchen.com/lemon-cream-cheese-coffee-cake/"
+}

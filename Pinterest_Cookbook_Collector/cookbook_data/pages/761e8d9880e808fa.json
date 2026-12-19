@@ -1,0 +1,120 @@
+{
+  "recipe_id": "761e8d9880e808fa",
+  "source_url": "https://www.theartofdoingstuff.com/maple-cream/",
+  "boards": [
+    "Food"
+  ],
+  "pins": [
+    {
+      "board": "Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909838288047/",
+      "pin_title": "This may contain: a jar filled with cream sitting on top of a white cloth next to a spoon"
+    }
+  ],
+  "collected_at": "2026-12-19T05:54:52.540476+00:00",
+  "page_title": "Traditional Hand Stirred Maple Cream. | The Art of Doing Stuffmenu iconFacebookInstagramPinterestTwittersearch iconFacebookInstagramPinterestTwitter",
+  "publisher": "The Art of Doing Stuff",
+  "canonical_hint": "https://www.theartofdoingstuff.com/maple-cream/",
+  "recipe_data": [
+    {
+      "name": "Traditional Maple Cream",
+      "description": "A spreadable version of maple syrup.",
+      "author": {
+        "@type": "Person",
+        "name": "Karen"
+      },
+      "recipeIngredient": [
+        "3 cups Maple Syrup, Light - Medium"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Bring the Maple Syrup to a boil in a pot over medium/low heat. Boil until it reaches 235 degrees F. without stirring then remove from heat immediately.  This will take around 15 minutes.",
+          "position": 1,
+          "name": "Bring the Maple Syrup to a boil in...",
+          "url": "https://www.theartofdoingstuff.com/maple-cream/#mv_create_292_1"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "While the syrup is boiling get an ice bath ready with a pot set in a bowl of ice.",
+          "position": 2,
+          "name": "While the syrup is boiling get an ice...",
+          "url": "https://www.theartofdoingstuff.com/maple-cream/#mv_create_292_2"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "",
+          "position": 3,
+          "name": "",
+          "url": "https://www.theartofdoingstuff.com/maple-cream/#mv_create_292_3"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "As soon as it has reached 235 degrees F, pour the boiled syrup into the pot set in the ice bath.  Leave it until it the syrup drops in temperature to 100 degrees F.    Don't disturb it at all while it rests.",
+          "position": 4,
+          "name": "As soon as it has reached 235 degrees...",
+          "url": "https://www.theartofdoingstuff.com/maple-cream/#mv_create_292_4"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Once at 100 degrees F. remove the pot from the ice bath and start stirring.  Don't stir vigorously ... you don't want to beat air into the syrup ... just stir it.",
+          "position": 5,
+          "name": "Once at 100 degrees F. remove the pot...",
+          "url": "https://www.theartofdoingstuff.com/maple-cream/#mv_create_292_5"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Keep stirring. The syrup will start to lighten.  Keep stirring. After about 30 minutes of stirring the syrup will be very light and resemble tahini but still be glossy with the consistency of cream.  KEEP STIRRING.",
+          "position": 6,
+          "name": "Keep stirring. The syrup will start to lighten. ...",
+          "url": "https://www.theartofdoingstuff.com/maple-cream/#mv_create_292_6"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "The syrup will now finish crystallizing, set up and be come duller. Once your spoon starts to leave paths in the syrup you can stop stirring.",
+          "position": 7,
+          "name": "The syrup will now finish crystallizing, set up...",
+          "url": "https://www.theartofdoingstuff.com/maple-cream/#mv_create_292_7"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Pour the Maple Cream into your jars right away before it becomes to difficult to pour.",
+          "position": 8,
+          "name": "Pour the Maple Cream into your jars right...",
+          "url": "https://www.theartofdoingstuff.com/maple-cream/#mv_create_292_8"
+        }
+      ],
+      "cookTime": "PT20M",
+      "totalTime": "PT50M",
+      "recipeYield": 40,
+      "recipeCategory": "condiment",
+      "recipeCuisine": "Indigenous",
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "calories": "65 calories",
+        "carbohydrateContent": "16 grams carbohydrates",
+        "servingSize": "1 tablespoon",
+        "sodiumContent": "2 milligrams sodium",
+        "sugarContent": "14 grams sugar",
+        "unsaturatedFatContent": "0 grams unsaturated fat"
+      },
+      "image": [
+        "https://www.theartofdoingstuff.com/wp-content/uploads/2018/03/maple-cream-spooned-out-e1564591302355-480x480.jpg",
+        "https://www.theartofdoingstuff.com/wp-content/uploads/2018/03/maple-cream-spooned-out-e1564591302355-480x360.jpg",
+        "https://www.theartofdoingstuff.com/wp-content/uploads/2018/03/maple-cream-spooned-out-e1564591302355.jpg",
+        "https://www.theartofdoingstuff.com/wp-content/uploads/2018/03/maple-cream-spooned-out-e1564591302355-480x270.jpg"
+      ],
+      "url": "https://www.theartofdoingstuff.com/maple-cream/"
+    }
+  ],
+  "photo_urls": [
+    "https://www.theartofdoingstuff.com/wp-content/uploads/2018/03/maple-cream-spooned-out-e1564591302355-480x480.jpg",
+    "https://www.theartofdoingstuff.com/wp-content/uploads/2018/03/maple-cream-spooned-out-e1564591302355-480x360.jpg",
+    "https://www.theartofdoingstuff.com/wp-content/uploads/2018/03/maple-cream-spooned-out-e1564591302355.jpg",
+    "https://www.theartofdoingstuff.com/wp-content/uploads/2018/03/maple-cream-spooned-out-e1564591302355-480x270.jpg"
+  ],
+  "page_text": "Pin 2K\nShare\nEmail\n2K Shares\nSKIP TO RECIPE\nMaple cream, maple spread, maple butter, whatever you want to call it, now that you know it exists you're doomed. IT'S deadly DELICIOUS and it only takes one ingredient. Maple syrup.\nSkip right to the recipe.\nIf you've never had maple cream I need you to stand at attention and listen for once. You need to make it right now. There is only one ingredient - maple syrup. Maple cream is solid, creamy, spreadable maple syrup.\nHOW EASY IS IT TO MAKE?\nLike all delicious things it's kind of complicated. Here's what you need to do.\nPay close attention to the following instructions:\nBOIL MAPLE SYRUP ... THEN STIR IT. Yup. That's all there is to it.\nPeople overuse the word miracle all the time because they have no respect for the true meaning of it. If they can fit in their pants after Christmas they say it's a miracle. That's not a miracle, that's Spandex.\nMaple cream however, is a maple miracle.\nI make my own maple syrup by tapping my own maple tree and trees in my neighbourhood. So I've been trying to figure out a few different ways to use it beyond hiding behind a curtain and chugging it straight out of the bottle.\nEnter Maple Cream.\nWhat's maple cream aka maple butter?\nIt's maple syrup that's been (miraculously) transformed into a creamy, spreadable, butter-like consistency through a process of crystallization.\nIt's meant to be spread on English muffins, or toast or even ... on a grilled cheese with bacon and green apples.\nI prefer to eat the maple butter by taping the jar to my head and licking my way to the bottom like an anteater.\nSo you want to make some?\nLet's do this.\nHow to Make Maple Cream\nWhat You Need\nWooden spoon\nIcecubes\nMaple Syrup\nBowl\n2 pots\nThermometer\nPour 3 cups of light to medium maple syrup into a pot.\nDo it with flair.\n2. Boil over medium/low heat WITHOUT STIRRING until the syrup reaches 235 F.\nWould you like to save this stuff?\nWe'll email you this post, so you can refer to it later.\n3. Immediately pour syrup into a pot set in an ice bath. Let stand WITHOUT STIRRING until the syrup cools to 100 F. (this will take around 10 minutes)\nPlease enjoy this Little House on the Prairie moment ... I didn't have enough ice for an ice bath so I went outside and pulled some frozen sap out of my sap buckets to use as ice.\n4. Once the syrup has lowered in temperature to 100 F., remove the pot from the ice bath and start stirring.\nDon't stir like a crazy person, you don't want to beat air into it. You just want to stir it. You will be stirring for a long time. Like, half an hour. I focused on watching television to get my mind off of my sore arm.\nEventually the syrup will start to lighten (after about 15 minutes of stirring) and then you have to keep stirring. Once it gets to be this very light colour, you don't have long to go.\n5. Continue to stir the syrup until it goes from shiny to dull and holds its shape as you run the spoon through it. This means it's set up, the crystallization process is complete and you can STOP STIRRING!\n6. Immediately pour it into your containers before it sets up too much to pour.\nYou now have maple cream which you stirred by hand which makes you a badass.\nIt's now that I let you know you can also use a stand mixer to do this. But then you won't be a badass with maple cream you'll just be some schmo with maple cream. The choice is yours.\nTo do it with a stand mixer, instead of stirring it by hand use the stand mixer set to \"stir\", or \"low\" with the paddle attachment. Whichever your stand mixer has as the lowest setting. Don't forget to scrape down the sides.\nMaple butter will last for 6 months in the refrigerator. Which is a handy little tip in case you take a blow to the head and forget you own delicious Maple butter. (There would be no other explanation for not eating it all in a week.)\nThe difference in these two forms of maple syrup is amazing. It is the exact same thing, just the structure of it has changed through the heating and then stirring of it to achieve crystallization.\nThe crystals are so small your tongue can't detect them.\n`\nEvery person I've had taste this has had the same reaction. Their eyes roll into the back of their heads.\nContinue to Content\nIngredients\nToggle ingredient group\n3 cups Maple Syrup, Light - Medium\nInstructions\nBring the Maple Syrup to a boil in a pot over medium/low heat. Boil until it reaches 235 degrees F. without stirring then remove from heat immediately. This will take around 15 minutes.\nWhile the syrup is boiling get an ice bath ready with a pot set in a bowl of ice.\nAs soon as it has reached 235 degrees F, pour the boiled syrup into the pot set in the ice bath. Leave it until it the syrup drops in temperature to 100 degrees F. Don't disturb it at all while it rests.\nOnce at 100 degrees F. remove the pot from the ice bath and start stirring. Don't stir vigorously ... you don't want to beat air into the syrup ... just stir it.\nKeep stirring. The syrup will start to lighten. Keep stirring. After about 30 minutes of stirring the syrup will be very light and resemble tahini but still be glossy with the consistency of cream. KEEP STIRRING.\nThe syrup will now finish crystallizing, set up and be come duller. Once your spoon starts to leave paths in the syrup you can stop stirring.\nPour the Maple Cream into your jars right away before it becomes to difficult to pour.\nNotes\nRemember to use only light to medium, Grade A maple syrup.\nDo NOT stir while heating or cooling the syrup. Stirring will cause premature large crystals to form and your cream will be grainy not smooth and creamy.\nI even go so far as to leave the thermometer in my syrup as it's cooling so I don't have to stick it in and pull it out for temperature checking.\nMaple Cream will last 6 months in the refrigerator.\nNutrition Information Yield 40 Serving Size 1 tablespoon\nAmount Per Serving Calories 65 Unsaturated Fat 0g Sodium 2mg Carbohydrates 16g Sugar 14g\nIf you're wondering about that whole grilled cheese thing I mentioned at the beginning, this is the sandwich I'm thinking of trying it on. I realize maple syrup on a grilled cheese sandwich might sound gross, but it's not. It's a miracle.\n→Follow me on Instagram where I often make a fool of myself←\nMore Canning\nHow to Can Dried Beans\nHow to Can Peaches: A Starter Guide\nRecipe for Canning Chili Sauce (Sweet, Tangy & Spicy)\nClassic Bread & Butter Pickle Recipe\nReader Interactions\nComments\nLeave a Reply Cancel reply\nWell, that was an adventure. I bought the Kirkland organic maple syrup from Costco and dumped the whole thing in. Used a thermometer I use for smoking--it connects to my phone so that I can monitor the temperature while being in another room.\nBut then it stopped increasing at 200 degrees. So I tried an instant read and it got up to 220, but wouldn't go higher. Seems both my electronic thermometers max out at those temps. I had no others in the house (I later found an analog button thermometer in a drawer, but it also maxes at 220). So I thought, good enough? Hopefully it reached 235? So I poured it into a mixing bowl sitting on ice. Got it down to 100 and set the bowl on the stand mixer and away it went. Half and hour later, I checked, aaaaand nothing. Looked the same. Fail.\nSo I went out and bought a candy thermometer. Goes up to 400 degrees and has markings along the scale for different types of candy. Cool, got the right thermometer if I decide to take up candy-making.\nI tried again, but the pot was too small. It was threatening to bubble over while the thermometer showed it struggling to get above 230. I feverishly fought the froth with a spoon (being careful not to dip it into the liquid) until the thermometer reported 232 degrees and I decided that's good enough. Back in the ice-cooled mixing bowl, back on the mixer when it dropped to 100.\nThat time it worked. But wow did it take a loooong time. I think it was close to two hours when I decided it was good enough. Good thing I didn't set out to hand-mix that! It was pale, but not firm enough to hold its shape when I dipped a spoon through it. I left it in the bowl while I had dinner, and when I came back it had formed a thin fragile crust on top. I mixed that back in when I poured the maple butter into jars. I'll see how firm it is when it's cooled in the fridge.\nSo why did it take so long? Was it the size of the batch (an entire 1-litre Kirkland bottle), or the fact that I heated it up twice? Suggestions for next time?\nReply\nYou’re right. Maple cream is seriously amazing. Thanks for teaching us how to make it.\nThe question now is how in the world do you stop yourself from gradually eating that whole jar in one day?!?!\nReply\nHah! The very first time I met you was jam jar tags like these! Thanks for everything!\nReply\nOh, you're kidding! That's fun. I always like hearing how people arrived here. ~ karen!\nReply\nThanks for the tip and even more so for the laughs.\nReply\nThank YOU. Every time someone leaves a comment on this post I take a drink of maple syrup. ~ karen!\nReply\n1. This is amazing. I can't wait to make it!\n2. How much does I yield? Does the volume increase or just change structure?\n3. Most importantly, there is not a single food anywhere that maple syrup doesn't make better. I promise you. My husband and I made up a game when we were dating and driving 8 hours to visit my family. The game was simple: name a food that isn't better with maple syrup. It's been 15 years. Our kids are now involved in this game turned debate. We STILL have not found a food that isn't better with maple syrup.\nReply\nI made this a couple of years ago, for my neighbours, whom I give a Christmas card, a wee crocheted Christmas 'ornament' (crocheted star, or sweater or mitts - whatever my choice of the year) and I include something festive that they can eat & enjoy. That year, it was maple cream a la your recipe - they ABSOLUTELY LOVED IT! They are lovely, they are mid 80's but as mobile & sprite as 50 yr olds! But the lady is losing her sight and cannot cook now, as can't determine whether things are done (ready) or not. She can't determine whether pastry is brown - or burning. So I thought this year's treat would be maple cream again, with a few pizzelles on the side, to spread it on! The other lady, a German lady, insisted I give her your recipe!\nYour recipe fits every bill, though I will be using my mixer, schmo that I am, as I will be making pizzelle at the same time... Christmas, with family coming for Christmas, fitting in chemo treatments, wrapping presents, bringing pond fish indoors for the winter... time is at a premium! I did it by hand last time, and yes - maple cream was to die for! But I had more time that year. This year... not so much!\nHaving been brought up in Nova Scotia, maple trees & maple syrup were a huge 'thing' in my life. Now in Scotland, no one knows about this amazing creation! Imagine that! But I am teaching them, one neighbour at a time... LOL Thank you for helping me spread the word. ;-)\nReply\nGah! I can't imagine a world that doesn't revolve around the flavour of maple. Thanks for coming back and letting me know. Now I feel a batch coming on myself. ;) ~ karen!\nReply\nI'm still stirring!!!!!! Here's hoping it stiffens up soon lol. I'll use my kitchenaid next time tho....can't wait!!!\nReply\nLOL. And? ~ karen\nReply\nIt’s the best thing that has ever passed anyone’s lips in the history of everywhere. Bit I’m actually not kidding I’ve done myself a soft tissue injury in my shoulder 😂\nNoooo. O.K. Maybe I'll go the motorized route this time. It looks absolutely perfect though! ~ karen\nIt's not that I'm lazy, it's that I'm energy frugal to the point of inertia. A quick Amazon scan showed a Quebec based company called 'Biodelices' fobbing their maple butter spread? It is $18USD for 200g of the stuff. Any opinions on this store-bought substitute for home-made.?\nReply\nWell I have no idea! I've never tried the store bought. I'm guessing home stirred is better, but with your frugal energy condition, I'm sure store bought would be fine. Around the 3rd year of inertia your tastebuds start to fall off in an attempt to make food taste less overwhelming, so I think you're good. ;) ~ karen!\nReply\nWhat do you do if you stirred too long and now it’s stiff 😳 my hands are sore 🤪 it tastes amazing but it’s definitely not spreadable. Please tell me I can fix it!\nRoxy\nReply\nUh oh! It sounds like you made maple sugar. Which is fine! Grind it so it's nice and powdery and use it like sugar. Orrrr (and I have no idea if this will work) but you could try to melt it again by putting it in a bowl and then setting that bowl in hot water. ~ karen!\nReply\nIt wasn’t that hard 🤣\nIt was more like a firm fudge. I did add some more syrup and heat it slowly and stirred until it was a better consistency. We shall see how that holds up. Thank you for responding.\nReply\nAre there any considerations to be made for high altitude? It lightened in color as I stirred but went \"solid\" all of a sudden. It was never really creamy. It was pretty stiff even at 100 degrees. I would appreciate any suggestions! Rated on success only!\nReply\nWell, I FINALLY made this after having it bookmarked for almost 2 years. It is delicious! But man oh man were my arms tired. I stirred for an hour. It didn't start to lighten up until then. I finished it with a single beater on my hand mixer for another 10 minutes. It hasn't been in the frig yet. I'm interested in how firm it will get. It does tasty creamy and dreamy\nReply\nThank you for this recipe. I am excited to try it. My question is can you “can” or somehow preserve it for it to last longer or sit on a shelf. I wanted to make it for Christmas gifts.\nReply\nHello thank you for sharing this recipe. I should have read the comments first. I just finished pouring it into jars but it is not the texture like you show for the end results. After 60 minutes of stirring, and yes I was a schmo and used the electric mixer, it just didn't advance. We used a thermometer to gage the temperature, we did not stir while boiling and cooling. And we used our home made maple syrup.\nAny suggestions or advise would be appreciated as I'm sure I will try again.\nReply\nKaren, this looks delish and I’m trusting you when you say that it’s easy to make! I would love to make maple cream to give at Christmas so…how much maple cream does 3 cups maple syrup make?\nReply\nI’d like to know too. I hope it is more than that little jar she has in the picture. Maple butter is divine!\nReply\n\"The crystals are so small your tongue can't detect them.\"\nAs the next picture downloaded slowly onto the page, I just knew it would be a picture of your tongue.\nIt wasn't. I'm a little disappointed. Lol.\nAlso, MAPLE CREAM HOT BUTTERED RUM!!!!!!\nw / cinnamon!!!\nNeed I say more? 😁\nReply\nHello, I found your blog looking for a way to cream maple syrup .\nI raise honey bees and make creamed honey, which people love!\nMy question is what happens if you run the mixer on higher speed?\nI know it will introduce air and that is okay, I want to make a lighter\nmore fluffy if you will product.\nIF I goof and do not achieve the results I want, can I simply re-melt the syrup and try again?\nThank you for your time,\nReply\nHi Larry! You can try it and just see what happens! I'm all for experimenting. Although you may end up with a very grainy product instead of something incredibly smooth. ~ karen!\nReply\nOk..well I can tell you what happens when you beat too high. You basically get maple fudge. Not a bad thing but it’s definitely no cream. It’s solid and has the crystals like fudge. Gonna try again and leave it on stir. I had ready another recipe that called for medium speed. NOPE! Lol\nMaple Cream and Maple Butter are two different products. It should not say they are the same thing. They are far from the same.\nReply\nSo…….what is the difference?\nReply\nMaple Cream is made from maple syrup only.\nMaple Butter is made with maple syrup and butter.\nBoth are great.\nYou forgot the warning: \"Will cause Maple Orgasms\". I love this stuff. My family has a small maple syrup business in western NY. Nothing like eating maple cream. Truly a miracle !\nReply\nIt really is! And yes, a maple orgasm is like no other, lol ~ karen!\nReply\nI reserved some maple syrup this year just for maple cream. I was gifted a jar some years ago and loved it. I’ve bought a few jars as a special treat to myself but this year I’m making my own. It’s a miracle I found your recipe as I was ready to try another. It has absolutely vanished from the 150 tabs I have open. 😉 so I searched. “Traditional” piqued my interest. Not only did your recipe make logical sense, knowing the characteristics of Maple Syrup from boiling it from sap, you have punctuated it with candid humour that had me LingOL and reading it to anyone who’d listen. I was quite intimidated by the process as some have tried and ended up with rock hard “cream” but now I’m ready with my grandmother’s wooden spoon, icecubes I just happen to make two days ago, and my own maple premium syrup. I’m sending this message before I make it because you’ll probably never hear from me again. I don’t expect this to fail as you have been exhaustively thorough so I won’t be writing to tell you how good it is. You know what I’ll be doing!!\nReply\nSo easy! And OMG delicious! I’ll definitely be making this often!!!\nReply\nIsn't it ridiculously delicious?! And so smooth you can barely feel it in your mouth. ~ karen!\nReply\n« Older Comments",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://www.theartofdoingstuff.com/maple-cream/"
+}

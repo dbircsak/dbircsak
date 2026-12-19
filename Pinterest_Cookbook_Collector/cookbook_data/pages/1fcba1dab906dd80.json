@@ -1,0 +1,119 @@
+{
+  "recipe_id": "1fcba1dab906dd80",
+  "source_url": "http://www.gimmesomeoven.com/chewy-ginger-molasses-cookies/",
+  "boards": [
+    "Desserts"
+  ],
+  "pins": [
+    {
+      "board": "Desserts",
+      "pin_url": "https://www.pinterest.com/pin/183169909822106036/",
+      "pin_title": "Chewy Ginger Molasses Cookies"
+    }
+  ],
+  "collected_at": "2026-12-19T06:06:10.605569+00:00",
+  "page_title": "Chewy Ginger Molasses Cookies - Gimme Some Oven",
+  "publisher": "Gimme Some Oven",
+  "canonical_hint": "https://www.gimmesomeoven.com/chewy-ginger-molasses-cookies/",
+  "recipe_data": [
+    {
+      "name": "Chewy Ginger Molasses Cookies",
+      "description": "These Chewy Ginger Molasses Cookies are easy to make, super-soft and chewy, and irresistibly delicious. **Please note: I’ve halved the original recipe to make a smaller batch. For the original larger batch, simply click the “2x” button below to double the ingredients.**",
+      "author": {
+        "@id": "https://www.gimmesomeoven.com/#/schema/person/f2ec3b8956be0c3431af79ad7e71d6b5"
+      },
+      "recipeIngredient": [
+        "3/4 cups (170g) unsalted butter (softened to room temperature)",
+        "1/2 cup (100g) granulated white sugar",
+        "1/2 cup (106g) packed brown sugar",
+        "1/4 cup (85g) unsulphured molasses",
+        "1 large egg",
+        "2 1/4 cups (320 grams) all-purpose flour ((see note below))",
+        "2 teaspoons baking soda",
+        "1/2 tablespoon ground ginger",
+        "1 teaspoon ground cinnamon",
+        "1/2 teaspoon ground cloves",
+        "1/2 teaspoon fine sea salt"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "**Quick note from Ali** Hi everyone! Please note that we’ve halved the original recipe to make a smaller batch. For the original larger batch, simply click the “2x” button below to double the ingredients. Thank you! (Edit made December 2026.)",
+          "name": "**Quick note from Ali** Hi everyone! Please note that we’ve halved the original recipe to make a smaller batch. For the original larger batch, simply click the “2x” button below to double the ingredients. Thank you! (Edit made December 2026.)",
+          "url": "https://www.gimmesomeoven.com/chewy-ginger-molasses-cookies/#wprm-recipe-59998-step-0-0"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Combine the dry ingredients. In a medium bowl, whisk together the flour, baking soda, ginger, cinnamon, cloves and salt.",
+          "name": "Combine the dry ingredients. In a medium bowl, whisk together the flour, baking soda, ginger, cinnamon, cloves and salt.",
+          "url": "https://www.gimmesomeoven.com/chewy-ginger-molasses-cookies/#wprm-recipe-59998-step-0-1"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Mix the dough. Using a stand mixer or hand mixer, cream the butter and sugars on medium-high speed for about 2 minutes, until light, fluffy and pale yellow, scraping down the sides of the bowl as needed. Reduce the speed to medium-low and mix in the egg, followed by the molasses, until combined. Gradually add the dry ingredients and beat until evenly incorporated.",
+          "name": "Mix the dough. Using a stand mixer or hand mixer, cream the butter and sugars on medium-high speed for about 2 minutes, until light, fluffy and pale yellow, scraping down the sides of the bowl as needed. Reduce the speed to medium-low and mix in the egg, followed by the molasses, until combined. Gradually add the dry ingredients and beat until evenly incorporated.",
+          "url": "https://www.gimmesomeoven.com/chewy-ginger-molasses-cookies/#wprm-recipe-59998-step-0-2"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Chill the dough. Transfer the dough to an airtight container and refrigerate for at least 2 hours, or until completely chilled.",
+          "name": "Chill the dough. Transfer the dough to an airtight container and refrigerate for at least 2 hours, or until completely chilled.",
+          "url": "https://www.gimmesomeoven.com/chewy-ginger-molasses-cookies/#wprm-recipe-59998-step-0-3"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Prep the oven and baking sheet. Heat the oven to 350°F. Line a sheet pan with parchment paper.",
+          "name": "Prep the oven and baking sheet. Heat the oven to 350°F. Line a sheet pan with parchment paper.",
+          "url": "https://www.gimmesomeoven.com/chewy-ginger-molasses-cookies/#wprm-recipe-59998-step-0-4"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Roll the dough. Roll the dough into 1.5-tablespoon balls. Fill a small bowl with extra sugar and roll each dough ball in the sugar until completely coated. Place on the prepared baking sheet.",
+          "name": "Roll the dough. Roll the dough into 1.5-tablespoon balls. Fill a small bowl with extra sugar and roll each dough ball in the sugar until completely coated. Place on the prepared baking sheet.",
+          "url": "https://www.gimmesomeoven.com/chewy-ginger-molasses-cookies/#wprm-recipe-59998-step-0-5"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Bake. Bake for 10 to 12 minutes, until the cookies begin to crack slightly on top. They’ll crack slightly more as they cool. Let the cookies cool on the baking sheet for 4 to 5 minutes, then transfer to a wire rack to cool completely.",
+          "name": "Bake. Bake for 10 to 12 minutes, until the cookies begin to crack slightly on top. They’ll crack slightly more as they cool. Let the cookies cool on the baking sheet for 4 to 5 minutes, then transfer to a wire rack to cool completely.",
+          "url": "https://www.gimmesomeoven.com/chewy-ginger-molasses-cookies/#wprm-recipe-59998-step-0-6"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Serve or store. Enjoy warm, or store in a sealed container for up to 4 days. Freeze for up to 3 months.",
+          "name": "Serve or store. Enjoy warm, or store in a sealed container for up to 4 days. Freeze for up to 3 months.",
+          "url": "https://www.gimmesomeoven.com/chewy-ginger-molasses-cookies/#wprm-recipe-59998-step-0-7"
+        }
+      ],
+      "prepTime": "PT15M",
+      "cookTime": "PT10M",
+      "totalTime": "PT25M",
+      "recipeYield": [
+        "36",
+        "36 cookies"
+      ],
+      "recipeCategory": [
+        "Dessert"
+      ],
+      "recipeCuisine": [
+        "American"
+      ],
+      "image": [
+        "https://www.gimmesomeoven.com/wp-content/uploads/2014/11/Chewy-Ginger-Molasses-Cookies-Recipe-1-1.jpg",
+        "https://www.gimmesomeoven.com/wp-content/uploads/2014/11/Chewy-Ginger-Molasses-Cookies-Recipe-1-1-500x500.jpg",
+        "https://www.gimmesomeoven.com/wp-content/uploads/2014/11/Chewy-Ginger-Molasses-Cookies-Recipe-1-1-500x375.jpg",
+        "https://www.gimmesomeoven.com/wp-content/uploads/2014/11/Chewy-Ginger-Molasses-Cookies-Recipe-1-1-480x270.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://www.gimmesomeoven.com/wp-content/uploads/2014/11/Chewy-Ginger-Molasses-Cookies-Recipe-1-1.jpg",
+    "https://www.gimmesomeoven.com/wp-content/uploads/2014/11/Chewy-Ginger-Molasses-Cookies-Recipe-1-1-500x500.jpg",
+    "https://www.gimmesomeoven.com/wp-content/uploads/2014/11/Chewy-Ginger-Molasses-Cookies-Recipe-1-1-500x375.jpg",
+    "https://www.gimmesomeoven.com/wp-content/uploads/2014/11/Chewy-Ginger-Molasses-Cookies-Recipe-1-1-480x270.jpg"
+  ],
+  "page_text": "These Chewy Ginger Molasses Cookies are easy to make, super-soft and chewy, and irresistibly delicious.\nThe Best Chewy Ginger Molasses Cookies\nThese chewy ginger molasses cookies have been my all-time favorites ever since I was a kid. ♡\nThey’re wonderfully soft and chewy, full of ginger, cinnamon and cloves, and rolled in sugar for that classic sweet, crackly coating. I’ve made more batches of them over the years than I can count. And they’re always still the first cookies I turn to when holiday baking season rolls around.\nI first shared this recipe here back in 2009, and over the years, it has become our most popular cookie recipe on the site! It means so much to see this longtime family favorite become a favorite in your kitchens too.\nSo whether you’ve been baking these cookies for years or you’re just discovering the recipe today, I hope you’ll enjoy every last bite. And if you bake up a batch, I’d love to hear how they go!\nChewy Ginger Molasses Cookies Ingredients\nHere’s what you’ll need to make this chewy ginger molasses cookies recipe:\nButter: Softened completely to room temperature so it creams properly with the sugars.\nSugars: A mix of granulated (white) sugar and brown sugar, plus extra granulated sugar for rolling.\nMolasses: Be sure to purchase unsulphured molasses , rather than blackstrap molasses (which would be too bitter).\nEggs and baking soda: Help give these cookies their soft, chewy texture.\nFlour: I use all-purpose flour, but white whole wheat flour can work too. I highly recommend weighing the flour to ensure that you get the right amount to make those pretty crackles!\nSpices: Ground ginger, cinnamon and cloves give these cookies their warm, spiced flavor. Feel free to adjust the proportions to taste.\nFine sea salt: To bring all of those flavors together.\nHow To Make Molasses Cookies\nTo make these homemade molasses cookies, simply:\nWhisk together dry ingredients. Flour, baking soda, ground ginger, cinnamon, cloves, and salt.\nCream together butter and sugars. Using a separate mixing bowl, either with a stand mixer or a hand mixer , cream together the softened butter and sugars on medium-high speed until the mixture is light and fluffy and a pale yellow color, about 2 minutes, scraping down the sides occasionally as needed.\nMix in the remaining wet and dry ingredients. Mix in the eggs (one at a time) and molasses, and beat on medium-low speed until each is combined. Gradually add in the dry ingredient mixture and beat until it is evenly incorporated.\nChill the dough. Transfer the dough to an airtight container and refrigerate for at least 2 hours, or until the dough is chilled.\nPreheat oven. Heat oven to 350°F. Line a baking sheet with parchment paper or a silicone baking mat, and set aside.\nRoll the dough balls. Once the dough is chilled and firm, roll the dough into 1.5 tablespoon balls. Fill a separate small bowl with sugar, and roll each ball in the sugar until it is completely coated. Place dough balls on the prepared baking sheet.\nBake. Bake for about 8-10 minutes, until the cookies begin to slightly crack on top. (They will crack more while cooling.) Remove from the oven and let cool for 4-5 minutes. Then transfer the cookies to wire racks to cool completely.\nServe. Serve warm and enjoy, or store in a sealed container for up to 4 days. Or freeze for up to 3 months.\nPossible Variations\nHere are a few delicious ways to change things up:\nAdd crystallized ginger: I love adding chopped crystallized ginger for extra ginger flavor and a bit of crunch.\nAdd a glaze or frosting: A light glaze is delicious on these cookies, or you can spread on some cream cheese frosting.\nDip in white chocolate: Dip half of each cooled cookie in melted white chocolate and let it set.\nAdd orange zest: Mix finely grated orange zest into the dough for a little citrus flavor alongside the ginger and molasses.\nMore Favorite Cookie Recipes\nLooking for more delicious cookie inspiration? Feel free to check out our full collection of cookie recipes , or any of these other favorite classic cookies:\nChocolate Chip Cookies\nChocolate Chocolate Chip Cookies\nChocolate Crinkle Cookies\nPeanut Butter Cookies\nGingerbread Cookies\nNo-Bake Cookies\nBrown Sugar Cookies\nChewy Ginger Molasses Cookies\n4.81 from 802 votes\nPrep Time: 15 minutes minutes\nCook Time: 10 minutes minutes\nTotal Time: 25 minutes minutes\nMakes: 36 cookies\nAuthor: Ali\nReview Pin Print\nADD AS A GOOGLE TRUSTED SOURCE\nThese Chewy Ginger Molasses Cookies are easy to make, super-soft and chewy, and irresistibly delicious. **Please note: I’ve halved the original recipe to make a smaller batch. For the original larger batch, simply click the “2x” button below to double the ingredients.**\nVideo\nEquipment\n▢\nHand Mixer\n▢\nMolasses\n▢\nSheet Pan\n▢\nCooling Rack\n▢\nParchment Paper\nIngredients\n0.5x 1x 2x 3x Custom\n3/4 cups ( 170 g) unsalted butter , softened to room temperature\n1/2 cup ( 100 g) granulated white sugar\n1/2 cup ( 106 g) packed brown sugar\n1/4 cup ( 85 g) unsulphured molasses\n1 large egg\n2 1/4 cups ( 320 grams) all-purpose flour , (see note below)\n2 teaspoons baking soda\n1/2 tablespoon ground ginger\n1 teaspoon ground cinnamon\n1/2 teaspoon ground cloves\n1/2 teaspoon fine sea salt\nInstructions\n▢\n**Quick note from Ali** Hi everyone! Please note that we’ve halved the original recipe to make a smaller batch. For the original larger batch, simply click the “2x” button below to double the ingredients. Thank you! (Edit made December 2026.)\n▢\nCombine the dry ingredients. In a medium bowl, whisk together the flour, baking soda, ginger, cinnamon, cloves and salt.\n▢\nMix the dough. Using a stand mixer or hand mixer, cream the butter and sugars on medium-high speed for about 2 minutes, until light, fluffy and pale yellow, scraping down the sides of the bowl as needed. Reduce the speed to medium-low and mix in the egg, followed by the molasses, until combined. Gradually add the dry ingredients and beat until evenly incorporated.\n▢\nChill the dough. Transfer the dough to an airtight container and refrigerate for at least 2 hours, or until completely chilled.\n▢\nPrep the oven and baking sheet. Heat the oven to 350°F. Line a sheet pan with parchment paper.\n▢\nRoll the dough. Roll the dough into 1.5-tablespoon balls. Fill a small bowl with extra sugar and roll each dough ball in the sugar until completely coated. Place on the prepared baking sheet.\n▢\nBake. Bake for 10 to 12 minutes, until the cookies begin to crack slightly on top. They’ll crack slightly more as they cool. Let the cookies cool on the baking sheet for 4 to 5 minutes, then transfer to a wire rack to cool completely.\n▢\nServe or store. Enjoy warm, or store in a sealed container for up to 4 days. Freeze for up to 3 months.\nNotes\nFlour amount: Please note that different sites across the internet use a wide range of weights for 1 cup of flour. I use 142g for this recipe, so 2.25 cups = 320g.\nBaking soda amount: Because this question comes up occasionally in the comment section — yes, this amount is correct. The recipe needs 2 teaspoons of baking soda to rise properly.\nAdditional Info\nCourse: Dessert\nCuisine: American\nDid you make this? Let me know how it turned out in the comments below!\nShare This Post\nFacebook Tweet Pin Email\nPosted By Ali Martin\nUpdated Dec 14, 2026\nCategorized As:\nBudget-Friendly Recipes Cookies Dessert Recipes\n1849 Comments\nAbout Ali Martin\nHi, I'm Ali Martin! I created this site in 2009 to celebrate good food and gathering around the table. I live in San Diego with my husband and two young boys and love creating simple, reliable, delicious recipes that anyone can make!\nMore About Me\nLoaded Mashed Potato Casserole\nFalafel\nBlackened Tilapia\nOne-Pan Pesto Orzo with Sausage and Tomatoes\n4.81 from 802 votes ( 3 ratings without comment )\nLeave a comment Cancel reply\n1,849 Comments\nHas anyone made these with gluten-free flour?\nReply\nMegan,\nI have the same question! My husband is gluten free I am going to try it. I have regular batch in frig now🤞🏻\nYes! I make these for our teachers every year using 1:1 GF flour and they turn out great!\nI’ve tried this recipe several times and the cookies are delicious.\nOn the second time I made these, I added 2 tsp. of ground cardamon. I think it made the cookies even better. I’ve added more ginger a time or two, also. I like it. But some of my family members thought they were too spicy.\nReply",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://www.gimmesomeoven.com/chewy-ginger-molasses-cookies/"
+}

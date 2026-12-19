@@ -1,0 +1,144 @@
+{
+  "recipe_id": "d91e82be62080098",
+  "source_url": "https://www.savorynothings.com/recipe-for-blueberry-muffins/",
+  "boards": [
+    "Desserts"
+  ],
+  "pins": [
+    {
+      "board": "Desserts",
+      "pin_url": "https://www.pinterest.com/pin/183169909837952655/",
+      "pin_title": "This may contain: blueberry muffins stacked on top of each other"
+    }
+  ],
+  "collected_at": "2026-12-19T05:56:49.534267+00:00",
+  "page_title": "The Best Recipe for Blueberry Muffins - Savory Nothingsmenu iconsubscribesearch icon",
+  "publisher": "Savory Nothings",
+  "canonical_hint": "https://www.savorynothings.com/recipe-for-blueberry-muffins/",
+  "recipe_data": [
+    {
+      "name": "Blueberry Muffins",
+      "description": "Rich and soft blueberry muffins with a hint of lemon, plump berries and a delicious crumb topping. This truly is the only recipe for blueberry muffins you&#039;ll ever need!",
+      "author": {
+        "@id": "https://www.savorynothings.com/#/schema/person/1e27b79ca7587384c2aa5b1a9ae13c9e"
+      },
+      "recipeIngredient": [
+        "½ cup all-purpose flour",
+        "½ cup granulated sugar",
+        "¼ teaspoon ground cinnamon",
+        "¼ cup cold butter (cubed)",
+        "⅓ cup oil (OR melted butter)",
+        "2 large eggs",
+        "½ cup buttermilk",
+        "½ cup plain yogurt",
+        "1 teaspoon vanilla extract",
+        "½ cup granulated sugar",
+        "2 ¼ cups all-purpose flour",
+        "1 teaspoon lemon zest",
+        "1 teaspoon baking powder",
+        "½ teaspoon baking soda",
+        "¼ teaspoon salt",
+        "1 ½ cups fresh blueberries (tossed in one tablespoon flour)"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToSection",
+          "name": "Make the streusel topping",
+          "itemListElement": [
+            {
+              "@type": "HowToStep",
+              "text": "Place flour, sugar and ground cinnamon in a medium bowl and stir to combine. Add cold butter and and cut into flour mixture until crumbs form. Refrigerate.",
+              "name": "Place flour, sugar and ground cinnamon in a medium bowl and stir to combine. Add cold butter and and cut into flour mixture until crumbs form. Refrigerate.",
+              "url": "https://www.savorynothings.com/recipe-for-blueberry-muffins/#wprm-recipe-10845-step-0-0"
+            }
+          ]
+        },
+        {
+          "@type": "HowToSection",
+          "name": "Make the muffins",
+          "itemListElement": [
+            {
+              "@type": "HowToStep",
+              "text": "Line a 12 cup muffin tin with paper liners. Preheat oven to 425°F (220°C).",
+              "name": "Line a 12 cup muffin tin with paper liners. Preheat oven to 425°F (220°C).",
+              "url": "https://www.savorynothings.com/recipe-for-blueberry-muffins/#wprm-recipe-10845-step-1-0"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Combine dry ingredients in a large mixing bowl. Whisk the wet ingredients in a separate large measuring jug or medium bow until smooth.",
+              "name": "Combine dry ingredients in a large mixing bowl. Whisk the wet ingredients in a separate large measuring jug or medium bow until smooth.",
+              "url": "https://www.savorynothings.com/recipe-for-blueberry-muffins/#wprm-recipe-10845-step-1-1"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Fold the wet ingredients into the dry ingredients until just combined - lumps are fine. Do not overmix! Fold the blueberries into the batter.",
+              "name": "Fold the wet ingredients into the dry ingredients until just combined - lumps are fine. Do not overmix! Fold the blueberries into the batter.",
+              "url": "https://www.savorynothings.com/recipe-for-blueberry-muffins/#wprm-recipe-10845-step-1-2"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Evenly divide batter between prepared muffin cups (I use a cookie/ice cream scoop for less mess and super easy scooping). Evenly top muffins with chilled streusel.",
+              "name": "Evenly divide batter between prepared muffin cups (I use a cookie/ice cream scoop for less mess and super easy scooping). Evenly top muffins with chilled streusel.",
+              "url": "https://www.savorynothings.com/recipe-for-blueberry-muffins/#wprm-recipe-10845-step-1-3"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Reduce oven temperature to 400°F (200°C). Place muffin pan on a lined baking sheet (in case any dripping occurs) and bake muffins for 10 minutes. Without opening oven, reduce temperature to 360°F (180°C) and finish baking for around 15 minutes, or until a toothpick comes out clean.",
+              "name": "Reduce oven temperature to 400°F (200°C). Place muffin pan on a lined baking sheet (in case any dripping occurs) and bake muffins for 10 minutes. Without opening oven, reduce temperature to 360°F (180°C) and finish baking for around 15 minutes, or until a toothpick comes out clean.",
+              "url": "https://www.savorynothings.com/recipe-for-blueberry-muffins/#wprm-recipe-10845-step-1-4"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Cool in pan for 5 minutes, then remove to a wire rack to cool completely.",
+              "name": "Cool in pan for 5 minutes, then remove to a wire rack to cool completely.",
+              "url": "https://www.savorynothings.com/recipe-for-blueberry-muffins/#wprm-recipe-10845-step-1-5"
+            }
+          ]
+        }
+      ],
+      "prepTime": "PT20M",
+      "cookTime": "PT25M",
+      "totalTime": "PT45M",
+      "recipeYield": [
+        "12",
+        "12 muffins"
+      ],
+      "recipeCategory": [
+        "Breakfast"
+      ],
+      "recipeCuisine": [
+        "American"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "servingSize": "1 muffin",
+        "calories": "293 kcal",
+        "carbohydrateContent": "42 g",
+        "proteinContent": "5 g",
+        "fatContent": "12 g",
+        "saturatedFatContent": "4 g",
+        "transFatContent": "1 g",
+        "cholesterolContent": "40 mg",
+        "sodiumContent": "155 mg",
+        "fiberContent": "1 g",
+        "sugarContent": "20 g"
+      },
+      "image": [
+        "https://www.savorynothings.com/wp-content/uploads/2017/07/blueberry-muffins-image-sq.jpg",
+        "https://www.savorynothings.com/wp-content/uploads/2017/07/blueberry-muffins-image-sq-500x500.jpg",
+        "https://www.savorynothings.com/wp-content/uploads/2017/07/blueberry-muffins-image-sq-500x375.jpg",
+        "https://www.savorynothings.com/wp-content/uploads/2017/07/blueberry-muffins-image-sq-480x270.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://www.savorynothings.com/wp-content/uploads/2017/07/blueberry-muffins-image-sq.jpg",
+    "https://www.savorynothings.com/wp-content/uploads/2017/07/blueberry-muffins-image-sq-500x500.jpg",
+    "https://www.savorynothings.com/wp-content/uploads/2017/07/blueberry-muffins-image-sq-500x375.jpg",
+    "https://www.savorynothings.com/wp-content/uploads/2017/07/blueberry-muffins-image-sq-480x270.jpg"
+  ],
+  "page_text": "If you’re looking for the best recipe for blueberry muffins – look no further. These come out fluffy, flavorful with a hint of lemon and have the best streusel topping!\nLet’s be honest: Who doesn’t love a good blueberry muffin?! Even my child who is decidedly not into cake enjoys these, if only because of the crumb topping… And this is definitely a muffin for the “cake-like” category (as opposed to my Blueberry Oatmeal Muffins ).\nI very much enjoy baking these with my kids because they are so simple to whip up, come out delicious and are loved by all. They easily keep for a couple of days, too – although ours rarely last this long!\nIngredients you’ll need\nHere is a visual overview of the ingredients in the recipe. Scroll down to the printable recipe card at the bottom of this post for quantities!\nIngredients for Blueberry Muffins: Butter, yogurt, flour, sugar, eggs, lemon zest, blueberries, buttermilk, oil, cinnamon, vanilla extract, baking power, baking powder and salt.\nIngredient notes\nYogurt: I use plain yogurt for these, not Greek Yogurt. If all you have is Greek Yogurt, please thin it out with a little more buttermilk. Otherwise, the batter will be too thick.\nOil: Feel free to use melted butter in the muffin batter in place of the oil.\nButter: Please use cold butter for the crumb topping. This is essential for it to work! Unfortunately, regular margarine or buttery spread cannot be used as a substitute. If you have to use margarine for any kind of reason, please use stick margarine for best results.\nLemon zest: I first shared this recipe in 2017 with the addition of lavender instead of lemon. I have re-tested and changed the recipe to use lemon in 2021, because it’s just so much more accessible. If you want to use the original lavender, use 1 teaspoon dried food-grade lavender, finely chopped up. Rub it into the sugar with your fingers before using the sugar in the muffin batter.\nButtermilk: If you don’t have any buttermilk on hand, use regular milk with 1 tablespoon white vinegar stirred in. Let it sit on the counter for 10 minutes before using in the recipe. I will say that the muffins turn out best with actual buttermilk, but I’ve used this easy substitute plenty of times with great results.\nBlueberries: I prefer using fresh blueberries over frozen, because the fresh don’t color the batter. If using frozen, make sure to use them straight from frozen, toss them very well in flour and then add to the batter with just 3-4x folding. Otherwise, you’ll have grey muffins.\nHow to make Blueberry Muffins\n1. Start by making the streusel topping: Combine the flour, sugar and cinnamon. Then, cut in the cold, diced butter until crumbs form.\nThis will take a couple of minutes, be patient – if you don’t work the butter into the flour enough, you’ll end up with a tasteless, powdery topping!\n2. Next, combine the dry ingredients for the muffin batter in a mixing bowl and the wet ingredients for the muffin batter in a large measuring jug. I always do the dry ingredients first so I can use the same measuring cups and whisk without washing/drying them in between!\n3. Now pour the wet into the dry ingredients and fold together just until combined. Use a rubber spatula or wooden spoon to avoid overmixing the batter.\nThe batter will be thick, this is to support the weight of the blueberries and to offset the juices released from the berries during baking.\n4. Now toss the blueberries in flour and fold them into the batter. Try to get them folded in by stirring 2-3 times. Do not stir much more at this point, or you’ll end up with dense and gummy muffins.\n5. Finally, scoop the batter into lined muffin cups, top with streusel and bake!\nRecipe tips\nTossing the berries in flour will result in the most beautiful interior, not tossing them will allow more blueberry juice to flow into the muffin and create almost custard-like pockets. This comes down to personal preference! I personally usually do toss them in flour to keep all of the berries from sinking to the bottom.\nI cannot stress this enough, but do not melt the butter for the crumb topping! Please. I’m begging you. Cold butter, worked into the sugar and flour quickly (as you would with pie crust ), then refrigerated until you’re ready to bake will result in the best outcome.\nThe batter is quite thick and sturdy. That way it can support the weight of the berries and carry some of the moisture they release during baking.\nHow to get a nice dome on your muffins\nIt is, actually, not too hard to achieve a nicely rounded top that doesn’t overflow. You’ll set your oven to a temperature seemingly way too hot for something as small as a muffin.\nYou will fill your muffin cups up so high you’ll curse me in advance for ruining your oven (though it’s wise to place your muffin tin on a lined baking sheet, just in case).\nThen you’ll drop your oven temperature to 400°F, give the muffins a handful of minutes in the heat, drop the temperature to 360° and watch them grow into the most beautiful hills of soft and crumbly goodness, marbled with the purple juices of the plump berries.\nStorage tips\nOn the counter\nTo store the fully cooled muffins for 1-2 days, either place them in an airtight container, large zip-top bag or wrap them in plastic wrap. Keep on the counter for 1-2 days.\nIn the fridge\nIf you need your muffins to stay fresh for 3-4 days, let them cool completely and then place them in an airtight container or in a zip-top bag and keep in the fridge for up to 4 days. The topping does soften in this method, but it’s the best way to keep the muffins from drying out too much for this time frame.\nIn the freezer\nThese muffins are also great for the freezer! Allow them to cool completely, wrap each in plastic wrap and then pack in freezer-friendly bags or containers. Label with the name and use-by date (freeze for up to 3 months), then place in the freezer.\nTo defrost, remove as many muffins as you need from the freezer. Allow them to sit on the counter for 15-30 minutes, until you can easily remove the plastic wrap. Place the muffins on a cooling rack for a few hours to fully defrost.\nPS If you try this recipe, please leave a review in the comment section and add a star rating in the recipe card – I appreciate your feedback! Follow along on Pinterest , Facebook or Instagram .\nPrintable Recipe Card\nSave Recipe Saved!\nBlueberry Muffins\nRich and soft blueberry muffins with a hint of lemon, plump berries and a delicious crumb topping. This truly is the only recipe for blueberry muffins you'll ever need!\nRecipe by Nora from Savory Nothings\nmade it? tap the stars to add your rating!\n4.89 from 36 votes\nPrint Add Review\nRecipe details\nPrep 20 minutes mins\nCook 25 minutes mins\nTotal 45 minutes mins\nServings 12 muffins\nDifficulty Easy\nIngredients\n1x 2x 3x\nFor the streusel topping\n▢ ½ cup all-purpose flour\n▢ ½ cup granulated sugar\n▢ ¼ teaspoon ground cinnamon\n▢ ¼ cup cold butter cubed\nFor the muffins\nWet ingredients\n▢ ⅓ cup oil OR melted butter\n▢ 2 large eggs\n▢ ½ cup buttermilk\n▢ ½ cup plain yogurt\n▢ 1 teaspoon vanilla extract\nDry ingredients\n▢ ½ cup granulated sugar\n▢ 2 ¼ cups all-purpose flour\n▢ 1 teaspoon lemon zest\n▢ 1 teaspoon baking powder\n▢ ½ teaspoon baking soda\n▢ ¼ teaspoon salt\nOther\n▢ 1 ½ cups fresh blueberries tossed in one tablespoon flour\nUS Customary Metric\nInstructions\nMake the streusel topping\nPlace flour, sugar and ground cinnamon in a medium bowl and stir to combine. Add cold butter and and cut into flour mixture until crumbs form. Refrigerate.\nMake the muffins\nLine a 12 cup muffin tin with paper liners. Preheat oven to 425°F (220°C).\nCombine dry ingredients in a large mixing bowl. Whisk the wet ingredients in a separate large measuring jug or medium bow until smooth.\nFold the wet ingredients into the dry ingredients until just combined – lumps are fine. Do not overmix! Fold the blueberries into the batter.\nEvenly divide batter between prepared muffin cups (I use a cookie/ice cream scoop for less mess and super easy scooping). Evenly top muffins with chilled streusel.\nReduce oven temperature to 400°F (200°C). Place muffin pan on a lined baking sheet (in case any dripping occurs) and bake muffins for 10 minutes. Without opening oven, reduce temperature to 360°F (180°C) and finish baking for around 15 minutes, or until a toothpick comes out clean.\nCool in pan for 5 minutes, then remove to a wire rack to cool completely.\nNotes\nIngredient notes\nYogurt: I use plain yogurt for these, not Greek Yogurt. If all you have is Greek Yogurt, please thin it out with a little more buttermilk. Otherwise, the batter will be too thick.\nOil: Feel free to use melted butter in the muffin batter in place of the oil.\nButter: Please use cold butter for the crumb topping. This is essential for it to work! Unfortunately, regular margarine or buttery spread cannot be used as a substitute. If you have to use margarine for any kind of reason, please use stick margarine for best results.\nLemon zest: I first shared this recipe in 2017 with the addition of lavender instead of lemon. I have re-tested and changed the recipe to use lemon in 2021, because it’s just so much more accessible. If you want to use the original lavender, use 1 teaspoon dried food-grade lavender, finely chopped up. Rub it into the sugar with your fingers before using the sugar in the muffin batter.\nButtermilk: If you don’t have any buttermilk on hand, use regular milk with 1 tablespoon white vinegar stirred in. Let it sit on the counter for 10 minutes before using in the recipe. I will say that the muffins turn out best with actual buttermilk, but I’ve used this easy substitute plenty of times with great results.\nBlueberries: I prefer using fresh blueberries over frozen, because the fresh don’t color the batter. If using frozen, make sure to use them straight from frozen, toss them very well in flour and then add to the batter with just 3-4x folding. Otherwise, you’ll have grey muffins.\nRecipe tips\nTossing the berries in flour will result in the most beautiful interior, not tossing them will allow more blueberry juice to flow into the muffin and create almost custard-like pockets. This comes down to personal preference! I personally usually do toss them in flour to keep all of the berries from sinking to the bottom.\nI cannot stress this enough, but do not melt the butter for the crumb topping! Please. I’m begging you. Cold butter, worked into the sugar and flour quickly (as you would with pie crust ), then refrigerated until you’re ready to bake will result in the best outcome.\nThe batter is quite thick and sturdy. That way it can support the weight of the berries and carry some of the moisture they release during baking.\nStorage tips\nOn the counter\nTo store the fully cooled muffins for 1-2 days, either place them in an airtight container, large zip-top bag or wrap them in plastic wrap. Keep on the counter for 1-2 days.\nIn the fridge\nIf you need your muffins to stay fresh for 3-4 days, let them cool completely and then place them in an airtight container or in a zip-top bag and keep in the fridge for up to 4 days. The topping does soften in this method, but it’s the best way to keep the muffins from drying out too much for this time frame.\nIn the freezer\nThese muffins are also great for the freezer! Allow them to cool completely, wrap each in plastic wrap and then pack in freezer-friendly bags or containers. Label with the name and use-by date (freeze for up to 3 months), then place in the freezer.\nTo defrost, remove as many muffins as you need from the freezer. Allow them to sit on the counter for 15-30 minutes, until you can easily remove the plastic wrap. Place the muffins on a cooling rack for a few hours to fully defrost.\nNutrition\nServing: 1 muffin Calories: 293 kcal Carbohydrates: 42 g Protein: 5 g Fat: 12 g Saturated Fat: 4 g Trans Fat: 1 g Cholesterol: 40 mg Sodium: 155 mg Potassium: 120 mg Fiber: 1 g Sugar: 20 g Vitamin A: 195 IU Vitamin C: 2 mg Calcium: 50 mg Iron: 2 mg\nNutrition is an estimate.\nMore recipe information\nCourse: Breakfast\nCuisine: American\nRecipe first published on 07/07/2017. Updated with new photos, text and slight recipe changes (added vanilla extract, changed lavender to lemon zest) on 03/14/2021.\nMore muffin recipes\nStrawberry Oatmeal Muffins\nHealthier Double Chocolate Banana Muffins\nChocolate Chip Zucchini Muffins\nBanana Crumb Muffins\nMore blueberry recipes\nEasy Blueberry Cobbler\nButtermilk Blueberry Scones\nLemon Blueberry Bread\nLemon Blueberry Sour Cream Coffee Cake\nAbout Nora\nI married a chef and learned to cook for both comfort and quality. Now I share our favorite family recipes – simple, reliable, and a little bit special.\nReader Interactions\n< Previous Post\nNext Post >\n4.89 from 36 votes ( 27 ratings without comment )\nAdd a Review or Ask a Question Cancel reply\nComments\nJust took them out of the oven. They look wonderful. Everybody is asking if they can have a muffin, but they have to wait a bit.\nJust shared one. Very, very good.\nReply\nLooks like the muffins are drizzled with something. Correct?\nReply\nYes, Maggie! Correct. I usually put it in the notes as a tip/addition, but I’m very annoyed with myself for apparently forgetting to include it in this particular recipe. I just mix 1 cup icing sugar with 1-2 tablespoons of lemon juice and a drop of lemon extract. The drizzle over the cooled muffins. It’s not needed, but it makes them extra special!\nReply\nThis blueberry muffin recipe is the best ever. I highly recommend the recipe.\nReply\nI’m so glad, Debbie!\nReply\nHow big are the muffin tins in this recipe?\nReply\nIt’s just a standard one with about 1/2 cup capacity per muffin. Hope this helps!\nReply\nThank you for this recipe! I made them this morning. They rose beautifully and I love the light texture! I followed the recipe but they tasted a little bland and I’m not sure why. I’ll bake them again.?\nReply\nCarla, maybe add a touch more salt, some cinnamon and a few extra tablespoons sugar if they tasted bland to you – usually helps 🙂\nReply\nThis was a very good recipe. I couldn’t find plain yogurt so I\nUsed vanilla yogurt.still very good. Thank you for sharing.\nReply\nOh my goodness! This is the second time I have made these and they were absolutely amazing both times. I was concerned when the batter was very stiff, but tell your readers to persevere for perfection. Thank you for this awesome recipe!\nReply\nI made these tonight for my sister in law who just had her third baby and we plan on taking them to her in the morning for breakfast! They turned out so lovely! I Ended up doing parchment paper for a liner and sprinkled white gourmet sugar on top of the streusel for a bakery muffin look! Perfection.\nReply\nThat’s such a wonderful thing to do for a new mom!\nReply\nWow, really good – everyone raved. We added a bit of fine sea salt and turbinado sugar to the crumb and a bit more buttermilk and blueberries. For some reason are mixture was almost too dry but they turned out amazing\nThank you for your delightful recipe.\nReply\nI don’t have lavender, can I still make them?\nReply\nI just took a batch out of the oven. I must say, the soft texture with a burst of blue blueberres. was amazing. I am a sharer and have been cooking for two sets of parents; daughter; grandbabies,some treats during all of this. I may hide these…lol! Hey, I made them all homemade ice creams and sorbets.\nThank you for sharing your recipes and skills! Stay safe everyone!\nReply\nThese were so good! My mom is teaching me how to cook, and these were very easy to make. My siblings loved them too. have a good day!\nReply\nThe crumble is amazing! The muffins were moist and scrumptious..\nReply\nI’m so glad to hear this, Georgina!\nReply\nWOW the lavender is such a secret recipe in these muffins! Loving the idea of coconut oil to add even more flavor and of course, you can’t go wrong with streusel 🙂\nReply\nThanks Medha!\nReply",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://www.savorynothings.com/recipe-for-blueberry-muffins/"
+}

@@ -1,0 +1,125 @@
+{
+  "recipe_id": "feb50c61f5c5cfae",
+  "source_url": "http://gourmandeinthekitchen.com/2013/chewy-ginger-molasses-cookie-recipe/",
+  "boards": [
+    "Healthy Food"
+  ],
+  "pins": [
+    {
+      "board": "Healthy Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909823311048/",
+      "pin_title": "Chewy Paleo Ginger Cookies |"
+    }
+  ],
+  "collected_at": "2026-12-19T06:03:58.268278+00:00",
+  "page_title": "Chewy Paleo Ginger Cookies |menu iconFacebookInstagramPinterestsubscribesearch iconFacebookInstagramPinterest",
+  "publisher": "Gourmande in the Kitchen",
+  "canonical_hint": "https://gourmandeinthekitchen.com/chewy-ginger-molasses-cookie-recipe/",
+  "recipe_data": [
+    {
+      "name": "Chewy Paleo Ginger Cookies",
+      "description": "Made with spicy ginger, cinnamon and molasses, these chewy paleo ginger molasses cookies will be a cookie jar favorite.",
+      "author": {
+        "@type": "Person",
+        "name": "Sylvie Shirazi"
+      },
+      "recipeIngredient": [
+        "1 cup/256g almond butter (roasted unsalted)",
+        "3 Tablespoons/45g unsulphured molasses ",
+        "2 large eggs, room temperature \r",
+        "2 teaspoons freshly grated ginger root\r",
+        "3/4 cup/144g coconut sugar ",
+        "¼ cup/30g coconut flour ",
+        "1 teaspoon baking soda ",
+        "1/2 teaspoon ground ginger",
+        "3/4 teaspoon ground cinnamon ",
+        "1/4 teaspoon ground allspice ",
+        "1/2 teaspoon sea salt \r",
+        "A pinch of freshly ground pepper \r"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Line two baking sheets  with parchment paper . Preheat oven to 350 degrees.",
+          "position": 1,
+          "name": "Line two baking sheets with parchment paper ....",
+          "url": "https://gourmandeinthekitchen.com/chewy-ginger-molasses-cookie-recipe/#mv_create_109_1"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "In the bowl of a stand mixer  with a paddle attachment or by hand, beat together the almond butter, molasses, eggs and freshly grated ginger until smooth.",
+          "position": 2,
+          "name": "In the bowl of a stand mixer with...",
+          "url": "https://gourmandeinthekitchen.com/chewy-ginger-molasses-cookie-recipe/#mv_create_109_2"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Into a medium bowl, sift together coconut sugar, coconut flour, baking soda, ginger, cinnamon, allspice, salt and pepper.",
+          "position": 3,
+          "name": "Into a medium bowl, sift together coconut sugar,...",
+          "url": "https://gourmandeinthekitchen.com/chewy-ginger-molasses-cookie-recipe/#mv_create_109_3"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Slowly add the sugar and spice mixture to the almond butter mixture while mixing on low until just combined.",
+          "position": 4,
+          "name": "Slowly add the sugar and spice mixture to...",
+          "url": "https://gourmandeinthekitchen.com/chewy-ginger-molasses-cookie-recipe/#mv_create_109_4"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Drop the dough by the rounded teaspoonfuls about 2 inches apart on the prepared baking sheets.",
+          "position": 5,
+          "name": "Drop the dough by the rounded teaspoonfuls about...",
+          "url": "https://gourmandeinthekitchen.com/chewy-ginger-molasses-cookie-recipe/#mv_create_109_5"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Bake cookies, rotating baking sheets halfway through, until firm around the edges and starting to crack in the center (the cookies will looked slightly puffed but will flatten and crackle more as they cool), about 8 minutes. Cool 2 minutes on the baking sheets out of the oven then transfer the parchment paper with the cookies to wire racks to cool completely.",
+          "position": 6,
+          "name": "Bake cookies, rotating baking sheets halfway through, until...",
+          "url": "https://gourmandeinthekitchen.com/chewy-ginger-molasses-cookie-recipe/#mv_create_109_6"
+        }
+      ],
+      "prepTime": "PT15M",
+      "cookTime": "PT8M",
+      "totalTime": "PT23M",
+      "recipeYield": 2,
+      "recipeCategory": "Desserts",
+      "recipeCuisine": "American",
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "calories": "94 calories",
+        "carbohydrateContent": "10 grams carbohydrates",
+        "cholesterolContent": "12 milligrams cholesterol",
+        "fatContent": "5 grams fat",
+        "fiberContent": "1 grams fiber",
+        "proteinContent": "2 grams protein",
+        "saturatedFatContent": "1 grams saturated fat",
+        "servingSize": "1",
+        "sodiumContent": "85 milligrams sodium",
+        "sugarContent": "9 grams sugar",
+        "transFatContent": "0 grams trans fat",
+        "unsaturatedFatContent": "4 grams unsaturated fat"
+      },
+      "image": [
+        "https://gourmandeinthekitchen.com/wp-content/uploads/2021/04/Ginger-Molasses-Cookies-from-gourmandeinthekitchen.com-glutenfree-paleo-480x480.jpg",
+        "https://gourmandeinthekitchen.com/wp-content/uploads/2021/04/Ginger-Molasses-Cookies-from-gourmandeinthekitchen.com-glutenfree-paleo-480x360.jpg",
+        "https://gourmandeinthekitchen.com/wp-content/uploads/2021/04/Ginger-Molasses-Cookies-from-gourmandeinthekitchen.com-glutenfree-paleo.jpg",
+        "https://gourmandeinthekitchen.com/wp-content/uploads/2021/04/Ginger-Molasses-Cookies-from-gourmandeinthekitchen.com-glutenfree-paleo-480x270.jpg"
+      ],
+      "url": "https://gourmandeinthekitchen.com/chewy-ginger-molasses-cookie-recipe/"
+    }
+  ],
+  "photo_urls": [
+    "https://gourmandeinthekitchen.com/wp-content/uploads/2021/04/Ginger-Molasses-Cookies-from-gourmandeinthekitchen.com-glutenfree-paleo-480x480.jpg",
+    "https://gourmandeinthekitchen.com/wp-content/uploads/2021/04/Ginger-Molasses-Cookies-from-gourmandeinthekitchen.com-glutenfree-paleo-480x360.jpg",
+    "https://gourmandeinthekitchen.com/wp-content/uploads/2021/04/Ginger-Molasses-Cookies-from-gourmandeinthekitchen.com-glutenfree-paleo.jpg",
+    "https://gourmandeinthekitchen.com/wp-content/uploads/2021/04/Ginger-Molasses-Cookies-from-gourmandeinthekitchen.com-glutenfree-paleo-480x270.jpg",
+    "https://gourmandeinthekitchen.com/wp-content/uploads/2013/10/Ginger-Molasses-Cookies-from-gourmandeinthekitchen.com-glutenfree-paleo.jpg"
+  ],
+  "page_text": "Gluten-Free Grain-Free Vegetarian Dairy-Free Paleo\nJump to Recipe\nThese zippy ginger molasses crinkle cookies are gluten-free, paleo friendly and filled with holiday spice.\nI love the smell of the holidays. We’ve got a few weeks yet to go before the season really gets under way, but I couldn’t resist getting a head start on the festivities with a batch of spicy ginger molasses cookies.\nNothing speaks of holiday cheer like fresh homemade cookies and the sweet, inviting smell that envelopes your home as they come out of the oven. The act of baking is so intimately tied to moments of celebration and joy; the scent of spice, warm and rich, soothes the senses and instantly puts everyone in a cheerful mood. Cookies are certainly the perfume of the holiday season.\nWith their crackly tops and spicy complex flavor these paleo ginger cookies are high on my list of cold weather favorites.\nSoft and chewy thanks to the hint of molasses, they invigorate your palate with a zippy combination of both fresh and dried ginger for a well-rounded, deep spiciness. Pleasantly spicy without being hot, the two layers of ginger create a deeper dimension of heat each building upon the other, quietly supported by the gentle warmth of cinnamon and allspice.\nThankfully they come together in a matter of minutes and are as easy as can be. Just a few minutes of measuring, grating and whisking results in a soft dark dough that’s then scooped by the spoonful onto awaiting baking sheets; puffing up and out as they bake, creating the hallmark cracks of a traditional crinkle cookie but without any gluten or grains.\nTime to get baking, the season is nearly here!\nMore gluten-free holiday cookies:\nChocolate Coconut Macaroons\nCrispy Paleo Coconut Cookies\nGluten-Free Cookie Brittle\nContinue to Content\nPrep Time: 15 minutes\nCook Time: 8 minutes\nTotal Time: 23 minutes\nMade with spicy ginger, cinnamon and molasses, these chewy paleo ginger molasses cookies will be a cookie jar favorite.\nIngredients\n1 cup/256g almond butter (roasted unsalted)\n3 Tablespoons/45g unsulphured molasses\n2 large eggs, room temperature\n2 teaspoons freshly grated ginger root\n¾ cup/144g coconut sugar\n¼ cup/30g coconut flour\n1 teaspoon baking soda\n½ teaspoon ground ginger\n¾ teaspoon ground cinnamon\n¼ teaspoon ground allspice\n½ teaspoon sea salt\nA pinch of freshly ground pepper\nInstructions\nLine two baking sheets with parchment paper . Preheat oven to 350 degrees.\nIn the bowl of a stand mixer with a paddle attachment or by hand, beat together the almond butter, molasses, eggs and freshly grated ginger until smooth.\nInto a medium bowl, sift together coconut sugar, coconut flour, baking soda, ginger, cinnamon, allspice, salt and pepper.\nSlowly add the sugar and spice mixture to the almond butter mixture while mixing on low until just combined.\nDrop the dough by the rounded teaspoonfuls about 2 inches apart on the prepared baking sheets.\nBake cookies, rotating baking sheets halfway through, until firm around the edges and starting to crack in the center (the cookies will looked slightly puffed but will flatten and crackle more as they cool), about 8 minutes. Cool 2 minutes on the baking sheets out of the oven then transfer the parchment paper with the cookies to wire racks to cool completely.\nNotes\nGluten-Free, Grain-Free, Paleo Friendly\nRecommended Products\nAs an Amazon Associate and member of other affiliate programs, I earn from qualifying purchases.\nArrowhead Mills Organic Coconut Flour, Gluten Free, 16 Ounce Bag\nWholesome Sweetners, Coconut Sugar, 1 lb\nWholesome Sweeteners - Organic Molasses Unsulphured - 32 oz.\nNutrition Information:\nYield:\n30\nServing Size:\n1\nAmount Per Serving: Calories: 94 Total Fat: 5g Saturated Fat: 1g Trans Fat: 0g Unsaturated Fat: 4g Cholesterol: 12mg Sodium: 85mg Carbohydrates: 10g Fiber: 1g Sugar: 9g Protein: 2g\nNutritional information for recipes contained on this website, such as calories, fat, carbs, etc. are only estimates and are not guaranteed to be accurate.\nDid you make this recipe?\nPlease rate it, leave a comment below, or Pin it for later.\nSylvie\nSylvie Shirazi is the recipe developer and food photographer behind Gourmande in the Kitchen. For the last 10 years she's been making eating more healthfully easy and accessible with gluten-free, grain-free, paleo and vegan recipes that are free from processed ingredients.\nMore Desserts\nRoasted Apples with Cinnamon\nRoasted Plums\nWatermelon Granita\nChocolate Yogurt\nReader Interactions\nComments\nThese chewy ginger molasses cookie are healthy and absolutely scrumptious!\nReply\nCan you use almond flour in place of the coconut flour?thank you the recipe looks wonderful.\nReply\nNo, unfortunately coconut flour has different properties than almond flour and won't work as a substitute here.\nReply\n« Older Comments\nLeave a Reply Cancel reply",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://gourmandeinthekitchen.com/chewy-ginger-molasses-cookie-recipe/"
+}

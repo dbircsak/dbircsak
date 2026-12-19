@@ -1,0 +1,17 @@
+{
+  "recipe_id": "d3a510fbd8c701c0",
+  "source_url": "https://thermalandoaks.com/blog/2020/3/28/paleo-carrot-cake-muffins?rq=",
+  "boards": [
+    "Healthy Food"
+  ],
+  "pins": [
+    {
+      "board": "Healthy Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909833894910/",
+      "pin_title": "Homepage - Thermaland Oaks"
+    }
+  ],
+  "collected_at": "2026-12-19T06:44:06.549662+00:00",
+  "status": "fetch_error",
+  "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'thermalandoaks.com'. (_ssl.c:1032)>"
+}

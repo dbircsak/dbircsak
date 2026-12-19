@@ -1,0 +1,110 @@
+{
+  "recipe_id": "17d67c71f7509f53",
+  "source_url": "https://www.budgetbytes.com/wilted-spinach-salad/",
+  "boards": [
+    "Healthy Food"
+  ],
+  "pins": [
+    {
+      "board": "Healthy Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909838289188/",
+      "pin_title": "Wilted Spinach Salad"
+    }
+  ],
+  "collected_at": "2026-12-19T05:57:00.025390+00:00",
+  "page_title": "Wilted Spinach Salad - Budget Bytes",
+  "publisher": "Budget Bytes",
+  "canonical_hint": "https://www.budgetbytes.com/wilted-spinach-salad/",
+  "recipe_data": [
+    {
+      "name": "Wilted Spinach Salad",
+      "description": "Wilted spinach salad with bacon, white beans, and a tangy Dijon vinaigrette is a quick, easy, and light summer meal.",
+      "author": {
+        "@id": "https://www.budgetbytes.com/#/schema/person/de533a4dad507aefcf8ea04e131701f9"
+      },
+      "recipeIngredient": [
+        "6 oz. bacon ($2.06)",
+        "2 cloves garlic, minced ($0.16)",
+        "2 15oz. cans cannellini beans, rinsed and drained ($1.78)",
+        "3 Tbsp apple cider vinegar ($0.18)",
+        "2 tsp Dijon mustard ($0.12)",
+        "1 tsp sugar ($0.01)",
+        "1/4 tsp freshly cracked black pepper ($0.02)",
+        "1/8 tsp salt ($0.01)",
+        "8 oz. fresh spinach ($1.99)"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Cook the bacon in a skillet over medium heat until it is brown and crispy. Transfer the cooked bacon to a paper towel-lined plate, leaving the bacon grease in the skillet.",
+          "name": "Cook the bacon in a skillet over medium heat until it is brown and crispy. Transfer the cooked bacon to a paper towel-lined plate, leaving the bacon grease in the skillet.",
+          "url": "https://www.budgetbytes.com/wilted-spinach-salad/#wprm-recipe-66027-step-0-0"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Add the minced garlic to the skillet and sauté over medium heat for about one minute.",
+          "name": "Add the minced garlic to the skillet and sauté over medium heat for about one minute.",
+          "url": "https://www.budgetbytes.com/wilted-spinach-salad/#wprm-recipe-66027-step-0-1"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Add the rinsed and drained beans, vinegar, Dijon, sugar, pepper, and salt to the skillet. Continue to cook and stir over medium heat until the beans are heated through and a sauce has formed.",
+          "name": "Add the rinsed and drained beans, vinegar, Dijon, sugar, pepper, and salt to the skillet. Continue to cook and stir over medium heat until the beans are heated through and a sauce has formed.",
+          "url": "https://www.budgetbytes.com/wilted-spinach-salad/#wprm-recipe-66027-step-0-2"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Add the fresh spinach to the skillet, carefully stirring it into the hot beans until it is partially wilted. Remove the skillet from the heat.",
+          "name": "Add the fresh spinach to the skillet, carefully stirring it into the hot beans until it is partially wilted. Remove the skillet from the heat.",
+          "url": "https://www.budgetbytes.com/wilted-spinach-salad/#wprm-recipe-66027-step-0-3"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Crumble the bacon over top and fold to combine. Taste and add salt or pepper to your liking. Serve warm!",
+          "name": "Crumble the bacon over top and fold to combine. Taste and add salt or pepper to your liking. Serve warm!",
+          "url": "https://www.budgetbytes.com/wilted-spinach-salad/#wprm-recipe-66027-step-0-4"
+        }
+      ],
+      "prepTime": "PT5M",
+      "cookTime": "PT15M",
+      "totalTime": "PT20M",
+      "recipeYield": [
+        "4"
+      ],
+      "recipeCategory": [
+        "Dinner",
+        "Lunch",
+        "Side Dish"
+      ],
+      "recipeCuisine": [
+        "American"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "servingSize": "1 serving",
+        "calories": "443 kcal",
+        "carbohydrateContent": "49 g",
+        "proteinContent": "23 g",
+        "fatContent": "18 g",
+        "sodiumContent": "438 mg",
+        "fiberContent": "12 g"
+      },
+      "image": [
+        "https://www.budgetbytes.com/wp-content/uploads/2022/05/Wilted-Spinach-Salad-bowl.jpg",
+        "https://www.budgetbytes.com/wp-content/uploads/2022/05/Wilted-Spinach-Salad-bowl-500x500.jpg",
+        "https://www.budgetbytes.com/wp-content/uploads/2022/05/Wilted-Spinach-Salad-bowl-500x375.jpg",
+        "https://www.budgetbytes.com/wp-content/uploads/2022/05/Wilted-Spinach-Salad-bowl-480x270.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://www.budgetbytes.com/wp-content/uploads/2022/05/Wilted-Spinach-Salad-bowl.jpg",
+    "https://www.budgetbytes.com/wp-content/uploads/2022/05/Wilted-Spinach-Salad-bowl-500x500.jpg",
+    "https://www.budgetbytes.com/wp-content/uploads/2022/05/Wilted-Spinach-Salad-bowl-500x375.jpg",
+    "https://www.budgetbytes.com/wp-content/uploads/2022/05/Wilted-Spinach-Salad-bowl-480x270.jpg"
+  ],
+  "page_text": "If you’re looking for a quick, filling, and light summer meal, I’ve got you! This Wilted Spinach Salad can be a light main dish or a side to go with your summer grilling. And, as always, this classic salad has plenty of things you can add in or sub to make it your own. Pair it with a crisp glass of white wine and you’ll have the perfect meal for enjoying outdoors on a balmy summer day!\nPin this recipe for later!\nPin It\nAll recipes are rigorously tested in our Nashville Test Kitchen to ensure they are easy, affordable, and delicious.\nWhat’s in a Wilted Spinach Salad?\nThe classic wilted spinach salad is made by cooking bacon, then using the bacon fat to make a warm vinaigrette which is then poured over fresh spinach to slightly wilt the spinach. Hard boiled eggs and red onions are also often added to the salad.\nMy version of a wilted spinach salad is a little bit different. I’ve really been digging the convenience of canned beans lately, so I swapped the usual hard boiled egg for some cannellini beans. I also used a bit of garlic instead of fresh red onion, and I made my vinaigrette right in the skillet instead of trying to pour off the bacon grease into another container. The result is a quick, super filling yet light, and delicious meal.\nWhat Else Can I Add?\nYou probably already know by now that I love recipes where you can add all sorts of ingredients and make your own customized creation. This salad definitely fits that category! Here are a few other ingredients you can add to the salad below:\nHard boiled eggs\nRed onion\nCrispy fried onions\nBlue cheese\nGoat cheese\nBoiled baby potatoes (this would almost be like a mix between German potato salad and spinach salad)\nApples (instead of white beans)\nWalnuts (instead of white beans)\nThinly sliced radish\nChicken\nHow Are the Leftovers?\nThis salad is definitely best when made fresh, as you want the spinach to be just lightly wilted. If you reheat the salad, the spinach will wilt further and become quite flat. It will likely still taste great, but the texture will not be as good as the first day.\nShare this recipe\nFacebook WhatsApp Email Pin\nWilted Spinach Salad\nCost $6.33 recipe / $1.58 serving\n5 from 3 votes\nWilted spinach salad with bacon, white beans, and a tangy Dijon vinaigrette is a quick, easy, and light summer meal.\nAuthor: Beth Moncel\nServings 4\nPrep 5 minutes mins\nCook 15 minutes mins\nTotal 20 minutes mins\nSave Recipe Print Recipe Rate the Recipe Read the reviews\nIngredients\n▢ 6 oz. bacon ($2.06)\n▢ 2 cloves garlic, minced ($0.16)\n▢ 2 15oz. cans cannellini beans, rinsed and drained ($1.78)\n▢ 3 Tbsp apple cider vinegar ($0.18)\n▢ 2 tsp Dijon mustard ($0.12)\n▢ 1 tsp sugar ($0.01)\n▢ 1/4 tsp freshly cracked black pepper ($0.02)\n▢ 1/8 tsp salt ($0.01)\n▢ 8 oz. fresh spinach ($1.99)\nAdd to Google favorites\nInstructions\nCook the bacon in a skillet over medium heat until it is brown and crispy. Transfer the cooked bacon to a paper towel-lined plate, leaving the bacon grease in the skillet.\nAdd the minced garlic to the skillet and sauté over medium heat for about one minute.\nAdd the rinsed and drained beans, vinegar, Dijon, sugar, pepper, and salt to the skillet. Continue to cook and stir over medium heat until the beans are heated through and a sauce has formed.\nAdd the fresh spinach to the skillet, carefully stirring it into the hot beans until it is partially wilted. Remove the skillet from the heat.\nCrumble the bacon over top and fold to combine. Taste and add salt or pepper to your liking. Serve warm!\nSee how we calculate recipe costs here .\nNutrition Information\nServing: 1 serving Calories: 443 kcal (22%) Carbohydrates: 49 g (16%) Protein: 23 g (46%) Fat: 18 g (28%) Sodium: 438 mg (19%) Fiber: 12 g (50%)\nThe nutrition data is automatically calculated using all ingredients listed on the recipe card, including any listed as optional. Percentages are of daily value.\nBudget recipes you can count on\nMake Budget Bytes your go-to on Google\nAdd Budget Bytes as a preferred source, and you’ll see more of these recipes when you search on Google.\nAdd to Favorites\n1700+ affordable & delicious recipes on Budget Bytes\n7 million at-home cooks in the Budget Bytes community\nHow to Make Wilted Spinach Salad – Step by Step Photos\nCook 6oz. bacon in a skillet over medium heat until brown and crispy. Remove the cooked bacon to a paper towel-lined plate and leave the bacon grease in the skillet.\nAdd two minced cloves of garlic to the skillet and sauté in the bacon fat for about one minute.\nAdd two rinsed and drained 15oz. cans of cannellini beans to the skillet along with 3 Tbsp apple cider vinegar, 2 tsp Dijon mustard, 1 tsp sugar, ¼ tsp pepper, and ⅛ tsp salt.\nHeat and stir the ingredients until everything is heated through and the vinaigrette ingredients have combined.\nAdd 8oz. fresh spinach and carefully stir until the heat partially wilts the spinach. Remove the skillet from the heat.\nCrumble the cooked bacon over the skillet and fold to combine. Taste the salad and add salt and pepper to your liking. Serve warm!\nTry These Other Spinach Salad Recipes:\nTomato Mozzarella Pasta Salad\nRoasted Vegetable Salad Meal Prep\nSpinach and Orzo Salad\nChicken and Mandarin Salad\nShare this recipe\nFacebook WhatsApp Email Pin\nPosted in: Bean Recipes , Dairy Free Recipes , Egg Free Recipes , Gluten free Recipes , Pork Recipes , Quick Recipes , Recipes , Recipes under $10 , Salad Recipes , Side Dish Recipes , Soy Free Recipes , Spring Recipes , Summer Recipes , Under $3 per serving\nBeth Moncel I’m a food lover, number cruncher, and meticulous budgeter. I love science and art, and the way they come together when I cook. I love to create, problem solve, and learn new things. Making great food is my passion, my purpose, and my favorite thing to share with others. More About Beth\nEat More. Spend Less.\nSign up for our newsletter and new recipes sent to your inbox every week!\n5 from 3 votes\nThis site uses Akismet to reduce spam. Learn how your comment data is processed.\n12 Comments\nNewest\nOldest Most Voted\nFirn Sadler\n09.23.26 12:48 pm\nLOVED this! Such a great way to use up spinach with pantry staples. I added a semi-soft-boiled egg to each plate and it was a super filling, high-protein meal!\n0\nReply\nAnna\n08.30.23 2:27 pm\nDo you think this would work with turkey bacon? Or would there not be enough grease?\n0\nReply\nBeth Moncel\n08.31.23 9:01 am\nReply to Anna\nDefinitely not enough fat, unfortunately! 😅\n0\nReply\nKimberly\n03.22.23 1:59 pm\nI fixed this and it was DELICIOUS!!!\nThis is a perfect meal for someone like me who cooks for one person. I am always looking for quick, cheap recipes, and this is it!!\n0\nReply\nLeeAnn\n12.04.22 4:24 pm\nI made this for one person – so I ended up with more beans and I absolutely loved it.\n0\nReply\nSparky\n06.09.22 11:34 pm\nThank you, I have just made this for lunch and it hit the spot perfectly. I am was happy to learn a new bean recipe with a different flavour profile.\n0\nReply\nAJ\n06.06.22 5:42 pm\nLove recipes like this; Thankyou! I can see this over some thick sliced toasted rustic bread. Yum\n0\nReply\nLeanore\n06.06.22 3:02 pm\nI wonder if you add in sun dried tomatoes I’m super excited to try with and without.\n0\nReply\nClaudia Haviland\n06.03.22 7:27 pm\nI made this tonight and it is now in my permanent rotation. I like the flexibility of the ingredients and that I was able to use ingredients that I had on hand. As suggested, I added some leftover French-fried onions. We opened a nice bottle of white wine.\n0\nReply\nDidina Gnagnide Angorinie\n05.30.22 1:26 pm\nSounds yum. A vegetarian/vegan version would be swapping olive oil for the bacon fat and in place of the bacon pieces, sundried tomatoes in olive oil. I think I’d like it better in the coming summer.\n0\nReply\nErin\n06.06.22 11:07 am\nReply to Didina Gnagnide Angorinie\nOoh, great suggestions!! I was thinking of adding a quick-pickled red onion and goat cheese as well.\n0\nReply\nBrooke\n04.27.24 1:36 pm\nReply to Didina Gnagnide Angorinie\nRecipe is easily halved to feed 2 – I even got a “better than I expected” from my picky husband. Could see this being a hit as a side for a small dinner party.\n0\nReply",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://www.budgetbytes.com/wilted-spinach-salad/"
+}

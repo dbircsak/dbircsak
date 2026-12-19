@@ -1,0 +1,17 @@
+{
+  "recipe_id": "9472c83d946982cf",
+  "source_url": "http://bridgford.com/consumers/recipes.asp?recipeid=bfdsgb04",
+  "boards": [
+    "Food"
+  ],
+  "pins": [
+    {
+      "board": "Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909816179923/",
+      "pin_title": "Bridgford Foods Corporation"
+    }
+  ],
+  "collected_at": "2026-12-19T06:21:12.650564+00:00",
+  "status": "fetch_error",
+  "error": "Publisher returned HTTP 404"
+}

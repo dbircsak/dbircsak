@@ -1,0 +1,109 @@
+{
+  "page_title": "Oatmeal, Cranberry and Chocolate Chunk Cookies",
+  "publisher": "Food Network",
+  "canonical_hint": "https://www.foodnetwork.com/recipes/giada-de-laurentiis/oatmeal-cranberry-and-chocolate-chunk-cookies-recipe-2014522",
+  "recipe_data": [
+    {
+      "name": "Oatmeal, Cranberry and Chocolate Chunk Cookies",
+      "description": "This Oatmeal, Cranberry and Chocolate Chunk Cookies recipe is the perfect homemade sweet treat for any occasion. Easy to follow and guaranteed to impress.",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "Giada De Laurentiis",
+          "url": "https://www.foodnetwork.com/profiles/talent/giada-de-laurentiis"
+        }
+      ],
+      "recipeIngredient": [
+        "1 cup all-purpose flour",
+        "3/4 teaspoon ground cinnamon",
+        "1/2 teaspoon baking powder",
+        "1/2 teaspoon baking soda",
+        "1/2 teaspoon fine sea salt",
+        "1 stick unsalted butter, at room temperature",
+        "1/2 cup light brown sugar",
+        "1/2 cup sugar",
+        "1 large egg, at room temperature",
+        "1/2 teaspoon pure vanilla extract",
+        "2 cups old fashioned oats",
+        "1 cup dried cranberries",
+        "1 (4-ounce) 60 percent cacao bittersweet chocolate bar (recommended: Ghirardelli), chopped into 1/4-inch chunks"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Put an oven rack in the center of the oven. Preheat the oven to 350 degrees F. Line 2 baking sheets with parchment paper. Set aside."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "In a medium bowl, whisk together the flour, cinnamon, baking powder, baking soda, and salt. In a stand mixer fitted with a paddle attachment, beat the butter and sugars together until light and fluffy, about 1 minute. Add the egg and vanilla and beat until smooth. With the machine running, gradually add the flour mixture. Add the oats, cranberries and chocolate chunks. Mix until just incorporated (dough will be stiff). Using a 4-ounce cookie scoop, scoop slightly rounded mounds of the dough into 12 (2-inch-diameter) balls. Arrange 6 balls of dough, spaced evenly apart, on each baking sheet. Using the back of a spoon, flatten the tops slightly and bake until the cookies are slightly golden on the edges, about 13 to 15 minutes. Allow the cookies to cool on the baking sheet for 20 minutes before serving."
+        }
+      ],
+      "prepTime": "P0Y0M0DT0H12M0.000S",
+      "cookTime": "P0Y0M0DT0H14M0.000S",
+      "totalTime": "P0Y0M0DT0H46M0.000S",
+      "recipeYield": "12 cookies",
+      "recipeCategory": "dessert",
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "servingSize": "1 of 12 servings",
+        "calories": "294",
+        "fatContent": "12g",
+        "saturatedFatContent": "7g",
+        "carbohydrateContent": "46g",
+        "fiberContent": "3g",
+        "sugarContent": "26g",
+        "proteinContent": "4g",
+        "cholesterolContent": "36mg",
+        "sodiumContent": "167mg"
+      },
+      "image": [
+        {
+          "@type": "ImageObject",
+          "url": "https://food.fnr.sndimg.com/content/dam/images/food/fullset/2011/2/2/0/GH0232H_oatmeal-cranberry-and-chocolate-chunk-cookies_s4x3.jpg.rend.hgtvcom.1280.1280.suffix/1594768300844.webp",
+          "height": "1280",
+          "width": "1280",
+          "description": "Giada De Laurentiis’ Oatmeal, Cranberry and Chocolate Chunk Cookies."
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://food.fnr.sndimg.com/content/dam/images/food/fullset/2011/2/2/0/GH0232H_oatmeal-cranberry-and-chocolate-chunk-cookies_s4x3.jpg.rend.hgtvcom.1280.960.suffix/1594768300844.webp",
+          "height": "960",
+          "width": "1280",
+          "description": "Giada De Laurentiis’ Oatmeal, Cranberry and Chocolate Chunk Cookies."
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://food.fnr.sndimg.com/content/dam/images/food/fullset/2011/2/2/0/GH0232H_oatmeal-cranberry-and-chocolate-chunk-cookies_s4x3.jpg.rend.hgtvcom.1280.720.suffix/1594768300844.webp",
+          "height": "720",
+          "width": "1280",
+          "description": "Giada De Laurentiis’ Oatmeal, Cranberry and Chocolate Chunk Cookies."
+        }
+      ],
+      "url": "https://www.foodnetwork.com/recipes/giada-de-laurentiis/oatmeal-cranberry-and-chocolate-chunk-cookies-recipe-2014522"
+    }
+  ],
+  "photo_urls": [
+    "https://food.fnr.sndimg.com/content/dam/images/food/fullset/2011/2/2/0/GH0232H_oatmeal-cranberry-and-chocolate-chunk-cookies_s4x3.jpg.rend.hgtvcom.1280.1280.suffix/1594768300844.webp",
+    "https://food.fnr.sndimg.com/content/dam/images/food/fullset/2011/2/2/0/GH0232H_oatmeal-cranberry-and-chocolate-chunk-cookies_s4x3.jpg.rend.hgtvcom.1280.960.suffix/1594768300844.webp",
+    "https://food.fnr.sndimg.com/content/dam/images/food/fullset/2011/2/2/0/GH0232H_oatmeal-cranberry-and-chocolate-chunk-cookies_s4x3.jpg.rend.hgtvcom.1280.720.suffix/1594768300844.webp",
+    "https://food.fnr.sndimg.com/content/dam/images/food/fullset/2011/2/2/0/GH0232H_oatmeal-cranberry-and-chocolate-chunk-cookies_s4x3.jpg.rend.hgtvcom.616.493.suffix/1594768300844.webp"
+  ],
+  "page_text": "",
+  "text_truncated": false,
+  "recipe_id": "278034e1490ef711",
+  "source_url": "https://www.foodnetwork.com/recipes/giada-de-laurentiis/oatmeal-cranberry-and-chocolate-chunk-cookies-recipe-2014522?soc=sharepin",
+  "boards": [
+    "Desserts"
+  ],
+  "pins": [
+    {
+      "board": "Desserts",
+      "pin_url": "https://www.pinterest.com/pin/183169909834446058/",
+      "pin_title": "This may contain: three oatmeal cookies on a white plate"
+    }
+  ],
+  "final_url": "https://www.foodnetwork.com/recipes/giada-de-laurentiis/oatmeal-cranberry-and-chocolate-chunk-cookies-recipe-2014522",
+  "status": "collected",
+  "manual_import": true,
+  "collected_at": "2026-12-19T06:39:18.361529+00:00"
+}

@@ -1,0 +1,135 @@
+{
+  "recipe_id": "5baf35baec077a9f",
+  "source_url": "http://www.greatgrubdelicioustreats.com/soft-chewy-molasses-cookies/",
+  "boards": [
+    "Desserts"
+  ],
+  "pins": [
+    {
+      "board": "Desserts",
+      "pin_url": "https://www.pinterest.com/pin/183169909828716263/",
+      "pin_title": "This may contain: a stack of cookies sitting on top of a white plate"
+    }
+  ],
+  "collected_at": "2026-12-19T06:05:08.415619+00:00",
+  "page_title": "Soft Chewy Molasses Cookies - Great Grub, Delicious Treatsmenu iconsearch iconFacebookInstagramPinterestTumblrTwitter",
+  "publisher": "Great Grub, Delicious Treats",
+  "canonical_hint": "https://www.greatgrubdelicioustreats.com/soft-chewy-molasses-cookies/",
+  "recipe_data": [
+    {
+      "name": "Soft Chewy Molasses Cookies",
+      "description": "",
+      "author": {
+        "@id": "https://www.greatgrubdelicioustreats.com/#/schema/person/06f7bf1184791587d908f496938b4d01"
+      },
+      "recipeIngredient": [
+        "1 cup organic sugar",
+        "3/4 cup butter (softened)",
+        "1/4 cup molasses",
+        "1  egg (cage free)",
+        "2 1/4 cup unbleached all purpose flour",
+        "2 tsp baking soda",
+        "1 tsp cinnamon",
+        "1/2 tsp salt",
+        "1/2 tsp ginger",
+        "1/2 tsp cloves",
+        "1/4 tsp nutmeg",
+        "Sugar for coating (optional)"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Preheat oven to 375°.",
+          "name": "Preheat oven to 375°.",
+          "url": "https://www.greatgrubdelicioustreats.com/soft-chewy-molasses-cookies/#wprm-recipe-12721-step-0-0"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "In a large mixing bowl, beat sugar, butter and molasses together.",
+          "name": "In a large mixing bowl, beat sugar, butter and molasses together.",
+          "url": "https://www.greatgrubdelicioustreats.com/soft-chewy-molasses-cookies/#wprm-recipe-12721-step-0-1"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Beat in egg until light and fluffy.",
+          "name": "Beat in egg until light and fluffy.",
+          "url": "https://www.greatgrubdelicioustreats.com/soft-chewy-molasses-cookies/#wprm-recipe-12721-step-0-2"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Mix in flour, baking soda, cinnamon, salt, ginger, cloves and nutmeg together until well combined.",
+          "name": "Mix in flour, baking soda, cinnamon, salt, ginger, cloves and nutmeg together until well combined.",
+          "url": "https://www.greatgrubdelicioustreats.com/soft-chewy-molasses-cookies/#wprm-recipe-12721-step-0-3"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Cover dough and refrigerate for about an hour. This makes handling the dough much easier.",
+          "name": "Cover dough and refrigerate for about an hour. This makes handling the dough much easier.",
+          "url": "https://www.greatgrubdelicioustreats.com/soft-chewy-molasses-cookies/#wprm-recipe-12721-step-0-4"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Roll dough into 1 - 1 1/2 in balls.",
+          "name": "Roll dough into 1 - 1 1/2 in balls.",
+          "url": "https://www.greatgrubdelicioustreats.com/soft-chewy-molasses-cookies/#wprm-recipe-12721-step-0-5"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Roll each ball in sugar to coat.",
+          "name": "Roll each ball in sugar to coat.",
+          "url": "https://www.greatgrubdelicioustreats.com/soft-chewy-molasses-cookies/#wprm-recipe-12721-step-0-6"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Place on ungreased cookie sheet, 2 inches apart.",
+          "name": "Place on ungreased cookie sheet, 2 inches apart.",
+          "url": "https://www.greatgrubdelicioustreats.com/soft-chewy-molasses-cookies/#wprm-recipe-12721-step-0-7"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Bake for 10-12 minutes.",
+          "name": "Bake for 10-12 minutes.",
+          "url": "https://www.greatgrubdelicioustreats.com/soft-chewy-molasses-cookies/#wprm-recipe-12721-step-0-8"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Remove from oven and let sit for 1 minute before removing cookies and placing on wire rack to cool.",
+          "name": "Remove from oven and let sit for 1 minute before removing cookies and placing on wire rack to cool.",
+          "url": "https://www.greatgrubdelicioustreats.com/soft-chewy-molasses-cookies/#wprm-recipe-12721-step-0-9"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Makes about 3 dozen cookies.",
+          "name": "Makes about 3 dozen cookies.",
+          "url": "https://www.greatgrubdelicioustreats.com/soft-chewy-molasses-cookies/#wprm-recipe-12721-step-0-10"
+        }
+      ],
+      "prepTime": "PT20M",
+      "recipeYield": [
+        "3",
+        "3 Dozen"
+      ],
+      "recipeCategory": [
+        "Cookies",
+        "Desserts"
+      ],
+      "image": [
+        "https://www.greatgrubdelicioustreats.com/wp-content/uploads/2016/01/IMG_7500-1.jpg",
+        "https://www.greatgrubdelicioustreats.com/wp-content/uploads/2016/01/IMG_7500-1-500x500.jpg",
+        "https://www.greatgrubdelicioustreats.com/wp-content/uploads/2016/01/IMG_7500-1-500x375.jpg",
+        "https://www.greatgrubdelicioustreats.com/wp-content/uploads/2016/01/IMG_7500-1-480x270.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://www.greatgrubdelicioustreats.com/wp-content/uploads/2016/01/IMG_7500-1.jpg",
+    "https://www.greatgrubdelicioustreats.com/wp-content/uploads/2016/01/IMG_7500-1-500x500.jpg",
+    "https://www.greatgrubdelicioustreats.com/wp-content/uploads/2016/01/IMG_7500-1-500x375.jpg",
+    "https://www.greatgrubdelicioustreats.com/wp-content/uploads/2016/01/IMG_7500-1-480x270.jpg",
+    "https://www.greatgrubdelicioustreats.com/wp-content/uploads/2016/01/IMG_7498.jpg"
+  ],
+  "page_text": "Jump to Recipe\nWhen is the last time you had some soft chewy molasses cookies? These cookies are just that… soft, chewy and delicious! I have had some molasses sitting in my cupboard for a while now and just haven’t gotten around to using it until now. Oh man, these molasses cookies are so soft, and when they come right out of the oven, amazing !! These are D.E.L.I.C.I.O.U.S !\nI remember as a kid, and as an adult, getting the iced molasses cookies in a package of like 12 cookies. They were one of my favorite cookies. Well, these are so much better and are homemade! The smell that permeates from the oven as these soft chewy molasses cookies are baking is amazing. You can smell the different spices as they bake. YUM!\nThese soft chewy molasses cookies are great to make for cookie exchanges, potlucks, or for your kids school parties. I was seriously surprised that two of my picky eating grand kids LOVED these cookies! I had my 5 year old grandson, Braden, helping me roll the dough into balls and then into the sugar. He’s so cute, he says, “Look Grandma, it looks like a little potato.” Well, his “little potato” did end up being the biggest cookie we made. ;)\nSo if you are wanting a great tasting, delicious cookie, these soft chewy molasses cookies are just the one for you. So soft, so chewy, and so delicious!\nTry these Soft Chewy Molasses cookies today\nSoft Chewy Molasses Cookies\nTerri Weir\n4.45 from 201 votes\nPrint Recipe Pin Recipe\nPrep Time 20 minutes mins\nCourse Cookies, Desserts\nServings 3 Dozen\nCalories\nIngredients\n1x 2x 3x\n1 cup organic sugar\n¾ cup butter softened\n¼ cup molasses\n1 egg cage free\n2 ¼ cup unbleached all purpose flour\n2 tsp baking soda\n1 tsp cinnamon\n½ tsp salt\n½ tsp ginger\n½ tsp cloves\n¼ tsp nutmeg\nSugar for coating optional\nCook Mode Prevent your screen from going dark\nInstructions\nPreheat oven to 375°.\nIn a large mixing bowl, beat sugar, butter and molasses together.\nBeat in egg until light and fluffy.\nMix in flour, baking soda, cinnamon, salt, ginger, cloves and nutmeg together until well combined.\nCover dough and refrigerate for about an hour. This makes handling the dough much easier.\nRoll dough into 1 - 1 ½ in balls.\nRoll each ball in sugar to coat.\nPlace on ungreased cookie sheet, 2 inches apart.\nBake for 10-12 minutes.\nRemove from oven and let sit for 1 minute before removing cookies and placing on wire rack to cool.\nMakes about 3 dozen cookies.\nNotes\nRecipe adapted from Pillsbury\nTried this recipe? Let us know how it was!\nHere are a couple pics that are the perfect size for pinning to Pinterest!\nEnjoy, Terri\nCopyright © Great Grub, Delicious Treats . All content and images are copyright protected. Do not use any images without prior permission. If you want to republish this recipe, make sure to re-write the recipe in your own words and only list ingredients making sure to link back to this post for the original recipe and directions.\nShare 5.8K\nPin 227.4K\nPost\nEmail\nPrint\n233.2K Shares\nMore Cookies\nNutmeg Logs\nDark Chocolate York Peppermint Cookies\nPumpkin Spice Snickerdoodles\nBreast Cancer Sugar Cookies\nReader Interactions\nComments\nThese cookies are chewy and delicious! This will be my go-to recipe every Christmas.\nHi Ann,\nThank you so much for sharing! I’m so glad you enjoyed this recipe and will be making them over and over again. They are definitely one of my favorite Christmas cookies. Thanks for the 5-star rating too! :)\nThese are my favorite molasses cookies. The only add I have is, freeze for about 10 minutes after making the balls. This makes them a little bit thicker. Thanks so much for this recipe.\nDo you leave them in a ball or flatten them\nLeave them in a ball Sandra. They will flatten out while baking. :)\ncan this dough be frozen – would like to roll into a log and wrap – to gift\nHi!\nI’m on this insane ginger/spice cookie kick. When you say sugar, do you mean white Caster sugar or soft brown sugar? Thanks!\nHi Elissa, I used white sugar. I know what you mean about ginger/spice cookies! LOVE them! :)\nCan I substitute stevia for the sugar?\nHi Trish, I haven’t done that but let me know how it turns out if you do substitute stevia for sugar.\nThanks for this recipe, they came out perfectly. They had a crunchy crust, but soft inside. They tasted just like my grandma’s.\nHi Mary, I’m glad you enjoyed them and happier that they tasted just like your grandma’s cookies! :) Thank you for sharing!\nI made these today and followed the recipe exactly. They came out good but were thin and chewy, not thick like in the picture. I’ve had the same thing happen with other cookie recipes. Any idea why?\nHi Pam, I’m not sure why they didn’t turn out like mine. Did you flattened them out or leave them in balls when put into the oven? I’m glad they were still good and chewy. :)\nMine turned out the same way, Pam! having seen this comment, i even tried doing half 2/3 butter, 1/3 crisco, as using crisco normally helps my chocolate chip cookies not do this.\nThese got huge and puffed while in the oven, and then immediately deflated when i pulled them out.\nLeft them in balls when going into the oven..\nI’m not sure why yours were flat Andromediav. Mine always turn out perfectly fine. Did you let the dough sit in the fridge for an hour prior to rolling into balls?\nTrackbacks\n[…] at Christmas time! Family traditions run deep during the holiday season! One of our favorites is my Soft Chewy Molasses Cookies, they are DELICIOUS, along with my Christmas Sugar Cookies!!! Check them out, I know you will love […]\n4.45 from 201 votes ( 199 ratings without comment )",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://www.greatgrubdelicioustreats.com/soft-chewy-molasses-cookies/"
+}

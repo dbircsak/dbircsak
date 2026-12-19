@@ -1,0 +1,154 @@
+{
+  "recipe_id": "0c7b85c810e05062",
+  "source_url": "http://www.bhg.com/blogs/delish-dish/2015/01/29/chicken-and-wild-rice-casserole/",
+  "boards": [
+    "Food"
+  ],
+  "pins": [
+    {
+      "board": "Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909831523304/",
+      "pin_title": "This may contain: a casserole dish with chicken, broccoli and other toppings in it"
+    }
+  ],
+  "collected_at": "2026-12-19T06:01:32.642838+00:00",
+  "page_title": "Chicken and Wild Rice Casserole Recipe",
+  "publisher": "Better Homes & Gardens",
+  "canonical_hint": "https://www.bhg.com/recipe/chicken/chicken-and-wild-rice-casserole/",
+  "recipe_data": [
+    {
+      "name": "Chicken and Wild Rice Casserole",
+      "description": "Here&#39;s how to make chicken and wild rice casserole that everyone will love. This easy chicken recipe is rich and creamy and takes only 30 minutes to prep. We&#39;ll also show you how to freeze family-style portions and individual casseroles so you can easily create make ahead chicken and wild rice casserole.",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "Sheryl Geerts",
+          "url": "https://www.bhg.com/author/sheryl-geerts/"
+        }
+      ],
+      "recipeIngredient": [
+        "1 6 ounce package long grain and wild rice mix",
+        "1 medium onion, chopped (1/2 cup)",
+        "1 stalk celery, chopped (1/2 cup)",
+        "2 tablespoon butter",
+        "1 10.5-10.75 ounce can condensed chicken with white and wild rice soup or cream of chicken soup",
+        "0.5 cup sour cream",
+        "0.333 cup dry white wine or chicken broth",
+        "2 tablespoon snipped fresh basil or 1/2 teaspoon dried basil, crushed",
+        "2 cup shredded cooked chicken or turkey",
+        "0.333 cup finely shredded Parmesan cheese"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "image": [
+            {
+              "@type": "ImageObject",
+              "url": "https://www.bhg.com/thmb/-rCHTxP7jsQyJ7PivxSDIx8SzDg=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/BHG-recipe-chicken-and-wild-rice-casserole-step-01-C-V2-67c52633293743db82134d09ed52ebb0.jpg",
+              "contentUrl": "https://www.bhg.com/thmb/-rCHTxP7jsQyJ7PivxSDIx8SzDg=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/BHG-recipe-chicken-and-wild-rice-casserole-step-01-C-V2-67c52633293743db82134d09ed52ebb0.jpg",
+              "creditText": "BHG / Michelle Parkin"
+            }
+          ],
+          "text": "Start by preparing the rice mix according to package directions. Meanwhile, preheat the oven to 350°F."
+        },
+        {
+          "@type": "HowToStep",
+          "image": [
+            {
+              "@type": "ImageObject",
+              "url": "https://www.bhg.com/thmb/s_TvFJga6a7MW51P1BwuGyUBvA8=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/BHG-recipe-chicken-and-wild-rice-casserole-step-02-B-V2-4fd6b9a845cd44c6af9bca954068d742.jpg",
+              "contentUrl": "https://www.bhg.com/thmb/s_TvFJga6a7MW51P1BwuGyUBvA8=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/BHG-recipe-chicken-and-wild-rice-casserole-step-02-B-V2-4fd6b9a845cd44c6af9bca954068d742.jpg",
+              "creditText": "BHG / Michelle Parkin"
+            }
+          ],
+          "text": "Using a large skillet, cook onion and celery in hot butter over medium heat until tender."
+        },
+        {
+          "@type": "HowToStep",
+          "image": [
+            {
+              "@type": "ImageObject",
+              "url": "https://www.bhg.com/thmb/e47CS-wwzwv0YbiniO7z6_dQEz0=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/BHG-recipe-chicken-and-wild-rice-casserole-step-03-B-V2-9c8171faf7044d0d932799b6a7c944f3.jpg",
+              "contentUrl": "https://www.bhg.com/thmb/e47CS-wwzwv0YbiniO7z6_dQEz0=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/BHG-recipe-chicken-and-wild-rice-casserole-step-03-B-V2-9c8171faf7044d0d932799b6a7c944f3.jpg",
+              "creditText": "BHG / Michelle Parkin"
+            }
+          ],
+          "text": "Next, stir in soup, sour cream, chicken broth, and basil."
+        },
+        {
+          "@type": "HowToStep",
+          "image": [
+            {
+              "@type": "ImageObject",
+              "url": "https://www.bhg.com/thmb/gmXiDcHqeAVpW3ru8tbdz718mrU=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/BHG-recipe-chicken-and-wild-rice-casserole-step-04-A-V2-a2dde79bc9644353a95746662ff52c00.jpg",
+              "contentUrl": "https://www.bhg.com/thmb/gmXiDcHqeAVpW3ru8tbdz718mrU=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/BHG-recipe-chicken-and-wild-rice-casserole-step-04-A-V2-a2dde79bc9644353a95746662ff52c00.jpg",
+              "creditText": "BHG / Michelle Parkin"
+            }
+          ],
+          "text": "Stir in cooked rice and chicken. Then transfer mixture into an ungreased 2-qt. baking dish."
+        },
+        {
+          "@type": "HowToStep",
+          "image": [
+            {
+              "@type": "ImageObject",
+              "url": "https://www.bhg.com/thmb/4kqVQBpLkDNP8oNY9dPAdIeSuN0=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/BHG-recipe-chicken-and-wild-rice-casserole-step-05-B-V2-3a10dd42435b4823b8fbfa9dca495b15.jpg",
+              "contentUrl": "https://www.bhg.com/thmb/4kqVQBpLkDNP8oNY9dPAdIeSuN0=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/BHG-recipe-chicken-and-wild-rice-casserole-step-05-B-V2-3a10dd42435b4823b8fbfa9dca495b15.jpg",
+              "creditText": "BHG / Michelle Parkin"
+            }
+          ],
+          "text": "Sprinkle the dish with cheese."
+        },
+        {
+          "@type": "HowToStep",
+          "image": [
+            {
+              "@type": "ImageObject",
+              "url": "https://www.bhg.com/thmb/pyBPqPmI53qFqt3HZVuPVmZHGow=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/BHG-chicken-wild-rice-casserole-3x2-1520f942b8064b4eb2c89a841b73f074.jpg",
+              "contentUrl": "https://www.bhg.com/thmb/pyBPqPmI53qFqt3HZVuPVmZHGow=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/BHG-chicken-wild-rice-casserole-3x2-1520f942b8064b4eb2c89a841b73f074.jpg",
+              "creditText": "Jake Sternquist / Food Styling: Lauren McAnelly"
+            }
+          ],
+          "text": "Bake, uncovered, for about 35 minutes or until heated through. Makes 4 servings."
+        }
+      ],
+      "prepTime": "PT30M",
+      "totalTime": "PT65M",
+      "recipeYield": "4",
+      "recipeCategory": [
+        "Entree"
+      ],
+      "recipeCuisine": [
+        "American"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "calories": "468 kcal",
+        "carbohydrateContent": "43 g",
+        "cholesterolContent": "98 mg",
+        "proteinContent": "29 g",
+        "saturatedFatContent": "9 g",
+        "sodiumContent": "1339 mg",
+        "sugarContent": "3 g",
+        "fatContent": "19 g",
+        "unsaturatedFatContent": "7 g"
+      },
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://www.bhg.com/thmb/18K6ce2lOH0K0VgvNz5GnCg54rA=/4000x0/filters:no_upscale():strip_icc()/BHG-recipe-chicken-and-wild-rice-casserole-step-01-C-V2-67c52633293743db82134d09ed52ebb0.jpg",
+        "contentUrl": "https://www.bhg.com/thmb/18K6ce2lOH0K0VgvNz5GnCg54rA=/4000x0/filters:no_upscale():strip_icc()/BHG-recipe-chicken-and-wild-rice-casserole-step-01-C-V2-67c52633293743db82134d09ed52ebb0.jpg",
+        "creditText": "BHG / Michelle Parkin",
+        "height": 2700,
+        "width": 4000
+      }
+    }
+  ],
+  "photo_urls": [
+    "https://www.bhg.com/thmb/18K6ce2lOH0K0VgvNz5GnCg54rA=/4000x0/filters:no_upscale():strip_icc()/BHG-recipe-chicken-and-wild-rice-casserole-step-01-C-V2-67c52633293743db82134d09ed52ebb0.jpg",
+    "https://www.bhg.com/thmb/lbCBDWg1pHduF_uyWn-voLFS4Kc=/2667x0/filters:no_upscale():max_bytes(150000):strip_icc()/BHG-chicken-wild-rice-casserole-2x3-0bc402ea78e2437682cdf229ace12cba.jpg"
+  ],
+  "page_text": "Chicken and Wild Rice Casserole\n4.0\n(231)\n26 Reviews\nYou'll impress even the pickiest eaters.\nBy\nSheryl Geerts\nSheryl Geerts\nSheryl Geerts is an editor and author who has nearly three decades of writing and editing experience. She enjoys writing about garden, food, and home topics. Her bylines have appeared in Better Homes and Gardens, Allrecipes, Martha Stewart Living, and several other publications.\nLearn about BHG's Editorial Process\nUpdated on June 29, 2026\nSave\nRate\nShare\nChicken and Wild Rice Casserole\n0:50\nPrep Time:\n30 mins\nBake Time:\n35 mins\nTotal Time:\n1 hr 5 mins\nServings:\n4\nJump to Nutrition Facts\nJump to recipe\nSave your favorite Better Homes & Gardens recipes in one place using MyRecipes . Just click the save icon (with a heart!).\nThis classic casserole is one of our top-pinned recipes that can be prepped in only 30 minutes. It features wild rice, chicken, and vegetables in a creamy, buttery sauce. Packaged ingredients such as rice mix, canned soup, and chicken broth make this recipe quick and easy to prepare. Whether you serve it family style or in small casseroles, this one-pot chicken meal will be requested repeatedly.\nMake-Ahead Tips for Chicken and Wild Rice Casserole\nLike most casseroles, this chicken and wild rice casserole is a freezer-friendly dish. Just follow the easy steps below to learn how to assemble a casserole for the freezer.\nPan Prep: Line a baking dish that is both oven-and freezer-safe with foil or parchment paper.\nTest Kitchen Tip: To line a pan with foil, tear off a piece of foil that is longer than the pan (allow for overhang on either end) and shape over the outside of the pan bottom, folding foil at corners. Then, gently lift the shaped foil off the pan and turn pan over. Fit shaped foil into inside of the pan, leaving the overhang to use as “handles” to lift the recipe out of the pan.\nPut It Together: Assemble the casserole in the prepped dish, but don’t bake. Cover with foil; freeze overnight. Once frozen, lift casserole and foil lining out of dish; place in a freezer bag. Freeze up to 3 months.\nShowtime: Remember that thawing takes at least 24 hours (if not longer). To thaw, remove foil lining from casserole; place in original baking dish. Cover; thaw in the fridge up to 2 days, bake as directed. Or cover and bake the frozen casserole at 325°F for twice its normal baking time or until 160°F in the middle of the casserole.\n9 Chicken Casseroles for a Crowd That Will Satisfy Every Palate\nWhat to Serve with Chicken and Wild Rice Casserole\nYou've got the easy make-ahead casserole on the menu, but what do you serve along with it? A classic salad is always a go-to, but you can also try one of these easy sides in order to complete your meal:\nAir-Fried Balsamic Glazed Carrots\nBlistered Green Beans with Bacon\nBroccolini with Peas and Seared Lemons\nGarlic-Roasted Asparagus\nSkillet-Roasted Vegetables\nKeep Screen Awake\nIngredients\n1 (6-oz.) package long grain and wild rice mix\n1 medium onion, chopped ( 1/2 cup )\n1 stalk celery, chopped ( 1/2 cup )\n2 Tbsp. butter\n1 (10.5 to 10.75 oz.) can condensed cream of chicken soup\n½ cup sour cream\n⅓ cup chicken broth\n2 Tbsp. snipped fresh basil\n2 cups shredded cooked chicken\n⅓ cup finely-shredded Parmesan cheese\nDirections\nBHG / Michelle Parkin\nStart by preparing the rice mix according to package directions. Meanwhile, preheat the oven to 350°F.\nBHG / Michelle Parkin\nUsing a large skillet, cook onion and celery in hot butter over medium heat until tender.\nBHG / Michelle Parkin\nNext, stir in soup, sour cream, chicken broth, and basil.\nBHG / Michelle Parkin\nStir in cooked rice and chicken.\nThen transfer mixture into an ungreased 2-qt. baking dish.\nTest Kitchen Tip: This recipe calls for a baking dish, which means a dish made out of glass or ceramic (baking pans are made of metal). In contrast, a casserole dish refers to a dish that is round and deep.\nBHG / Michelle Parkin\nSprinkle the dish with cheese.\nJake Sternquist / Food Styling: Lauren McAnelly\nBake, uncovered, for about 35 minutes or until heated through. Makes 4 servings.\nHow to Make Individual Chicken Casseroles\nIf desired, then you can spoon the mixture into six 10-oz. small casserole dishes or ramekins. Bake for 25 to 30 minutes or until heated through. Alternatively, you can wrap, label, and freeze for up to 3 months. Thaw overnight in the refrigerator and bake as directed.\nCook this recipe and more in the MyRecipes app. Get the App\nSave\nRate\nNutrition Facts (per serving)\n468 Calories\n19g Fat\n43g Carbs\n29g Protein\nShow Full Nutrition Label Hide Full Nutrition Label\nNutrition Facts\nServings Per Recipe 4\nCalories 468\n% Daily Value *\nTotal Carbohydrate 43g 16%\nTotal Sugars 3g\nProtein 29g 58%\nTotal Fat 19g 24%\nSaturated Fat 9g 45%\nCholesterol 98mg 33%\nVitamin C 7mg 7%\nFolate 24mcg 6%\nSodium 1339mg 58%\nCalcium 152mg 12%\nIron 2mg 9%\nPotassium 453mg 10%\nVitamin B12 0mcg 17%\n*The % Daily Value (DV) tells you how much a nutrient in a food serving contributes to a daily diet. 2,000 calories a day is used for general nutrition advice.\nLoading shell for RecipesUgcThreaded1 Vue component in Globe.\nExplore more:\nRecipes & Cooking\nDinner & Meal Ideas\nCasseroles\nChicken Casseroles\nRelated Articles\nChicken Alfredo and Rice Casserole\n1 hr 15 mins\nHot and Cheesy Chicken Casserole Is a Savory, Melty Weeknight Meal\n45 mins\nThe Next Time It’s Taco Night, Try This Easy Chicken Taco Casserole Instead\n1 hr\nMillion Dollar Chicken Casserole\n1 hr 5 mins\nThis Creamy Chicken Alfredo Cauliflower Rice Bake Is So Good\n55 mins\n9 Healthy Chicken Casserole Recipes: 400 Calories or Less\nUltimate Chicken and Noodle Casserole\n1 hr 5 mins\nSmoky Cheesy Chicken-Potato Casserole\n1 hr\nThis Chicken Bacon Ranch Casserole Is the Dinner Your Entire Family Will Love\n50 mins\nDump and Bake Chicken Cobbler\n1 hr 25 mins\n9 Chicken Casseroles for a Crowd That Will Satisfy Every Palate\nQuick Chicken Tortilla Bake\n1 hr\nHot Chicken Salad Skillet Casserole\n40 mins\nChicken Enchiladas\n1 hr 10 mins\nVegetable-Pesto Risotto Casserole\n1 hr 10 mins\nClassic Eight-Layer Casserole\n1 hr 35 mins",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://www.bhg.com/recipe/chicken/chicken-and-wild-rice-casserole/"
+}

@@ -1,0 +1,120 @@
+{
+  "recipe_id": "d0817111c99f426a",
+  "source_url": "http://juliasalbum.com/2017/11/creamy-chicken-asparagus-and-bacon-tortellini/",
+  "boards": [
+    "Food"
+  ],
+  "pins": [
+    {
+      "board": "Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909830826798/",
+      "pin_title": "This may contain: two pans filled with different types of food"
+    }
+  ],
+  "collected_at": "2026-12-19T06:01:42.619007+00:00",
+  "page_title": "Creamy Chicken, Asparagus, and Bacon Tortellini - Julia's Albummenu iconFacebookInstagramPinterestsubscribesearch iconFacebookInstagramPinterest",
+  "publisher": "Julia's Album",
+  "canonical_hint": "https://juliasalbum.com/creamy-chicken-asparagus-and-bacon-tortellini/",
+  "recipe_data": [
+    {
+      "name": "Creamy Chicken and Tortellini with Asparagus and Bacon (30-Minute Meal)",
+      "description": "Creamy Chicken, Asparagus, and Bacon Tortellini - delicious Italian-style dinner you can make at home!&nbsp;",
+      "author": {
+        "@id": "https://juliasalbum.com/#/schema/person/fc71aa90e6cd8f959a39df193fcd9b3c"
+      },
+      "recipeIngredient": [
+        "2 cups tortellini (, uncooked)",
+        "1/2 pound asparagus",
+        "1 tablespoon olive oil",
+        "1 lb chicken breast (, chopped)",
+        "1/4 teaspoon Italian seasoning",
+        "1/4 teaspoon salt",
+        "8 slices bacon (, cooked and chopped)",
+        "1 cup heavy cream",
+        "1/4 cup Parmesan cheese (, shredded)"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Cook tortellini according to the package instructions, and then drain.",
+          "name": "Cook tortellini according to the package instructions, and then drain.",
+          "url": "https://juliasalbum.com/creamy-chicken-asparagus-and-bacon-tortellini/#wprm-recipe-9708-step-0-0"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "While the tortellini is cooking, cook the asparagus as you prefer: steam it or boil it in hot water.  I boiled it quickly in hot water to the desired crispiness.  Drain.",
+          "name": "While the tortellini is cooking, cook the asparagus as you prefer: steam it or boil it in hot water.  I boiled it quickly in hot water to the desired crispiness.  Drain.",
+          "url": "https://juliasalbum.com/creamy-chicken-asparagus-and-bacon-tortellini/#wprm-recipe-9708-step-0-1"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Heat olive oil in a large skillet.  Add chopped chicken breast, sprinkle it generously with salt and Italian seasoning and cook the chicken, occasionally stirring, until it is completely cooked through.",
+          "name": "Heat olive oil in a large skillet.  Add chopped chicken breast, sprinkle it generously with salt and Italian seasoning and cook the chicken, occasionally stirring, until it is completely cooked through.",
+          "url": "https://juliasalbum.com/creamy-chicken-asparagus-and-bacon-tortellini/#wprm-recipe-9708-step-0-2"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "In the skillet where you just cooked chicken, combine cooked tortellini, cooked asparagus, cooked chicken, and 2/3 of the amount of chopped cooked bacon (reserving the rest of the bacon for later).",
+          "name": "In the skillet where you just cooked chicken, combine cooked tortellini, cooked asparagus, cooked chicken, and 2/3 of the amount of chopped cooked bacon (reserving the rest of the bacon for later).",
+          "url": "https://juliasalbum.com/creamy-chicken-asparagus-and-bacon-tortellini/#wprm-recipe-9708-step-0-3"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Add heavy cream.  Bring to boil and boil for 1-2 minutes, occasionally stirring.  Sauce should thicken.  Add shredded Parmesan cheese, if desired, and stir it in, while the sauce is boiling.   Remove from heat.",
+          "name": "Add heavy cream.  Bring to boil and boil for 1-2 minutes, occasionally stirring.  Sauce should thicken.  Add shredded Parmesan cheese, if desired, and stir it in, while the sauce is boiling.   Remove from heat.",
+          "url": "https://juliasalbum.com/creamy-chicken-asparagus-and-bacon-tortellini/#wprm-recipe-9708-step-0-4"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Top with the remaining chopped cooked bacon and serve.",
+          "name": "Top with the remaining chopped cooked bacon and serve.",
+          "url": "https://juliasalbum.com/creamy-chicken-asparagus-and-bacon-tortellini/#wprm-recipe-9708-step-0-5"
+        }
+      ],
+      "prepTime": "PT10M",
+      "cookTime": "PT20M",
+      "totalTime": "PT30M",
+      "recipeYield": [
+        "4",
+        "4 servings"
+      ],
+      "recipeCategory": [
+        "Main Course"
+      ],
+      "recipeCuisine": [
+        "American"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "calories": "638 kcal",
+        "carbohydrateContent": "27 g",
+        "proteinContent": "43 g",
+        "fatContent": "40 g",
+        "saturatedFatContent": "19 g",
+        "cholesterolContent": "180 mg",
+        "sodiumContent": "893 mg",
+        "fiberContent": "3 g",
+        "sugarContent": "4 g",
+        "transFatContent": "0.04 g",
+        "unsaturatedFatContent": "15 g",
+        "servingSize": "1 serving"
+      },
+      "image": [
+        "https://juliasalbum.com/wp-content/uploads/2017/11/chicken-asparagus-tortellini.jpg",
+        "https://juliasalbum.com/wp-content/uploads/2017/11/chicken-asparagus-tortellini-500x500.jpg",
+        "https://juliasalbum.com/wp-content/uploads/2017/11/chicken-asparagus-tortellini-500x375.jpg",
+        "https://juliasalbum.com/wp-content/uploads/2017/11/chicken-asparagus-tortellini-480x270.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://juliasalbum.com/wp-content/uploads/2017/11/chicken-asparagus-tortellini.jpg",
+    "https://juliasalbum.com/wp-content/uploads/2017/11/chicken-asparagus-tortellini-500x500.jpg",
+    "https://juliasalbum.com/wp-content/uploads/2017/11/chicken-asparagus-tortellini-500x375.jpg",
+    "https://juliasalbum.com/wp-content/uploads/2017/11/chicken-asparagus-tortellini-480x270.jpg"
+  ],
+  "page_text": "46.9K shares\nPinterest 45.5K\nFacebook 1.4K\nJump to Recipe Print Save Saved!\nCreamy Chicken, Asparagus, and Bacon Tortellini - a delicious and quick way to cook tortellini at home!\nYou just can't go wrong with the combination of cream, tortellini, bacon, and chicken (cooked in olive oil and Italian seasoning). Add asparagus to that, and you have a really great looking and delicious dinner!\nNext time you see the package of tortellini at your local grocery store, you know what to make!\nFirst, cook the tortellini according to the package instructions, and while tortellini are cooking, steam or boil asparagus to the desired crispiness.\nThen, cook the chicken in olive oil and Italian seasoning, then combine all the ingredients (including chopped cooked bacon) in a large skillet:\nNext, add heavy cream and boil for a couple of minutes until the sauce thickens. You can also add shredded Parmesan cheese (optional) if you desire.\nStore-bought tortellini is a great way to have a quick, Italian-style pasta at home without much effort!\nEnjoy!\n4.84 from 55 votes\nCreamy Chicken and Tortellini with Asparagus and Bacon (30-Minute Meal)\nCreamy Chicken, Asparagus, and Bacon Tortellini - delicious Italian-style dinner you can make at home!\nPrint Recipe Pin Recipe Save Recipe Saved!\nPrep Time 10 minutes mins\nCook Time 20 minutes mins\nTotal Time 30 minutes mins\nCourse Main Course\nCuisine American\nServings 4 servings\nCalories per serving 638 kcal\nAuthor: Julia\nIngredients\n2 cups tortellini , uncooked\n½ pound asparagus\n1 tablespoon olive oil\n1 lb chicken breast , chopped\n¼ teaspoon Italian seasoning\n¼ teaspoon salt\n8 slices bacon , cooked and chopped\n1 cup heavy cream\n¼ cup Parmesan cheese , shredded\nUS Customary - Metric\nCook Mode Prevent your screen from going dark\nInstructions\nCook tortellini according to the package instructions, and then drain.\nWhile the tortellini is cooking, cook the asparagus as you prefer: steam it or boil it in hot water. I boiled it quickly in hot water to the desired crispiness. Drain.\nHeat olive oil in a large skillet. Add chopped chicken breast, sprinkle it generously with salt and Italian seasoning and cook the chicken, occasionally stirring, until it is completely cooked through.\nIn the skillet where you just cooked chicken, combine cooked tortellini, cooked asparagus, cooked chicken, and ⅔ of the amount of chopped cooked bacon (reserving the rest of the bacon for later).\nAdd heavy cream. Bring to boil and boil for 1-2 minutes, occasionally stirring. Sauce should thicken. Add shredded Parmesan cheese, if desired, and stir it in, while the sauce is boiling. Remove from heat.\nTop with the remaining chopped cooked bacon and serve.\nNutrition\nNutrition Information\nCreamy Chicken and Tortellini with Asparagus and Bacon (30-Minute Meal)\nAmount per Serving\nCalories\n638\n% Daily Value*\nFat\n40\ng\n62\n%\nSaturated Fat\n19\ng\n119\n%\nTrans Fat\n0.04\ng\nPolyunsaturated Fat\n3\ng\nMonounsaturated Fat\n12\ng\nCholesterol\n180\nmg\n60\n%\nSodium\n893\nmg\n39\n%\nPotassium\n678\nmg\n19\n%\nCarbohydrates\n27\ng\n9\n%\nFiber\n3\ng\n13\n%\nSugar\n4\ng\n4\n%\nProtein\n43\ng\n86\n%\nVitamin A\n1394\nIU\n28\n%\nVitamin C\n5\nmg\n6\n%\nCalcium\n211\nmg\n21\n%\nIron\n3\nmg\n17\n%\n* Percent Daily Values are based on a 2000 calorie diet.\nNutrition Disclaimer:\nThe nutritional information on this website is only an estimate and is provided for convenience and as a courtesy only. The accuracy of the nutritional information for any recipe on this site is not guaranteed. It should not be used as a substitute for a professional nutritionist’s advice.\n« Creamy Peas with Bacon and Pecans\nCreamy Broccoli, Cauliflower, Corn, Bacon Salad »\n46.9K shares\nPinterest 45.5K\nFacebook 1.4K\nReader Interactions\nComments\nSubmit your question or provide a review of the recipe + star rating RIGHT HERE. Cancel reply\nExcellent meal. I upped the parmigiana a little bit to thicken the sauce, but otherwise followed the recipe. We loved it and will definitely make again.\nReply\nThank you, Donna! So happy to hear this recipe was a hit! 🙂\nReply\nMade this using spinach instead of asparagus and was really really good. This goes in the save file for sure!\nReply\nHi, Debi. I love asparagus but I love spinach too! When you substitute spinach for the asparagus, do you just chop it up? And when do you add it to the skillet?\nThank you!\nReply\nThis was so easy to make and it was absolutely delicious. Made it for Valentines dinner and my husband wants me to it again.\nReply\nAbout how many people does this serve?! My boyfriend and i loved this recipe and want to make it for about 6 people...would I need to use more than listed?\nReply\nThis dish was awesome!!! My son loved it and I would def make again. I made a slight alteration. I added mushrooms and used regular cream! Thanks for sharing this wonderful dish!!!\nReply\nYou are very welcome! So glad you enjoyed this recipe! The addition of mushrooms sounds delicious!\nReply\nMy family's new favorite dish. Thank you!!!\nReply\nI am so pleased to hear that! Thank you for your kind words!\nReply\nMy family of 4 LOVED this meal! Made exactly as instructed...Thank you!\nReply\nI am so happy to hear you enjoyed this recipe! 🙂\nReply\nWe don't use the cream, switched in green beans for the asparagus, and serve with alfredo or marinara. The picky eaters are happier.\nReply\nSo happy to hear you liked this dish! You've made some wonderful substitutions!\nReply\nCould you use fat free half and half in place of the heavy cream to make it a little healthier?\nReply\nYes, you can. Just add the half-and-half gradually, start by adding half the amount, bring to boil, mix with the cheese on simmer. Then gradually add more half-and-half.\nReply\nCould you substitute kielbasa of some sort for the chicken? I love chicken but we’ve had a lot of it lately 🙂 thanks!\nReply\nI think kielbasa will be delicious in this recipe!\nReply\nI love making this recipe on Sunday and portioning it out to take for lunches all week long. It's easy and delicious and it's a great way to get my husband to eat some veggies 🙂\nReply\nEmily, I am so glad you enjoy this recipe! What a great idea to use tortellini for lunch!\nReply\nDo you make anything to go with this? I am planning on using this recipe for my parent's first visit to my new home! I wanted side ideas if you have any thoughts? Delicious!!\nReply\nThank you! I think the best side dish to go with this would be a big salad with lots of greens, such as a spinach salad or an arugula salad.\nReply\nHow much is one serving? A cup?\nReply\nAs soon as I saw this recipe, I knew my family would love it. Sure enough, the pot was licked clean and I will be making this recipe on a regular basis.\nReply\nThank you, Krista! I am glad your family enjoyed this recipe! 🙂\nReply\nI found this recipe on Pinterest and I am so glad I did. It is seriously so good and super easy to make! The only thing I did differently is with the preparation of the asparagus. I oven roasted it but only because I like the flavor more. Otherwise I followed the recipe. Will definitely make again!\nReply\nI am so glad you tried this recipe and liked it! Thank you so much for taking the time to leave such a kind comment!\nReply",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://juliasalbum.com/creamy-chicken-asparagus-and-bacon-tortellini/"
+}

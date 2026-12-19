@@ -1,0 +1,158 @@
+{
+  "source_url": "https://www.kingarthurflour.com/blog/2012/02/10/hot-buttered-soft-pretzels-twisted-bliss",
+  "recipe_id": "6173a0812e9dfecc",
+  "boards": [
+    "Food"
+  ],
+  "pins": [
+    {
+      "board": "Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909833445439/",
+      "pin_title": "Hot Buttered Soft Pretzels"
+    }
+  ],
+  "collected_at": "2026-12-19T06:13:28.728642+00:00",
+  "page_title": "Hot Buttered Soft Pretzels Recipe | King Arthur Baking",
+  "publisher": "King Arthur Baking",
+  "canonical_hint": "https://www.kingarthurbaking.com/recipes/hot-buttered-soft-pretzels-recipe",
+  "recipe_data": [
+    {
+      "name": "Hot Buttered Soft Pretzels",
+      "description": "Pretzels are available crisp and hard from your grocery or, if you're lucky and in the right place, soft and chewy from street vendors. Our recipe is for the soft kind, made nicely chewy thanks to the use of King Arthur Unbleached Bread Flour. Melted butter brushed over the crust is a bonus street vendors don't offer!\n\nWant to make smaller, appetizer-size pretzels? See our instructions for pretzel bites in \"tips,\" below.",
+      "author": {
+        "@type": "Person",
+        "name": "PJ Hamel",
+        "url": "https://www.kingarthurbaking.com/author/pj-hamel"
+      },
+      "recipeIngredient": [
+        "2 1/2 cups (300g) King Arthur Unbleached Bread Flour",
+        "1 teaspoon (6g) table salt",
+        "1 teaspoon granulated sugar",
+        "2 1/4 teaspoons (7g) instant yeast",
+        "7/8 to 1 cup (198g to 227g) water, warm*",
+        "1 cup (227g) water, boiling",
+        "2 tablespoons (28g) baking soda",
+        "coarse, kosher or pretzel salt, optional",
+        "3 tablespoons (43g) unsalted butter, melted"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "Step 1",
+          "text": "To make dough by hand or with a mixer: Weigh your flour; or measure it by gently spooning it into a cup, then sweeping off any excess. Place all of the dough ingredients into a bowl and beat until well-combined. Knead the dough, by hand or machine, for 5 to 8 minutes, until it's soft, smooth, and elastic, then proceed to step 4."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Step 2",
+          "text": "To make dough with a bread machine : Place all of the dough ingredients into the pan of your bread machine, program the machine for dough or manual, and press Start. Allow the dough to go through its kneading cycle, then proceed to step 4."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "Step 3",
+          "text": "To make dough with a food processor: Place the flour, salt, sugar, and yeast in the work bowl of a food processor equipped with the steel blade. Process for 5 seconds. Add the water and process for 7 to 10 seconds, until the dough starts to clear the sides of the bowl. Process a further 45 seconds, then proceed to step 4."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 4,
+          "name": "Step 4",
+          "text": "Transfer the dough to a lightly greased bowl, cover, and let it rise for 30 minutes."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 5,
+          "name": "Step 5",
+          "text": "To make the topping: While the dough is rising, prepare the topping. Combine the boiling water and baking soda, stirring until the soda is totally (or almost totally) dissolved. Set the mixture aside to cool to lukewarm (or cooler)."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 6,
+          "name": "Step 6",
+          "text": "Preheat your oven to 475°F. Prepare a baking sheet by spraying it with vegetable oil spray, or lining it with parchment paper."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 7,
+          "name": "Step 7",
+          "text": "Transfer the dough to a lightly greased work surface, and divide it into eight equal pieces (about 70g each)."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 8,
+          "name": "Step 8",
+          "text": "Allow the pieces to rest, uncovered, for 5 minutes. Pour the baking soda/water into a 9\" square pan ."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 9,
+          "name": "Step 9",
+          "text": "Roll each piece of dough into a long, thin rope (about 28\" to 30\" long), and twist each rope into a pretzel shape. Working with four pretzels at a time, place them in the pan with the baking soda/water, spooning the water over their tops; leave them in the water for 2 minutes before placing them on the baking sheet. This baking soda bath will give the pretzels lovely golden-brown color."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 10,
+          "name": "Step 10",
+          "text": "Transfer the pretzels to the prepared baking sheet. Sprinkle them lightly with coarse, kosher, or pretzel salt. Allow them to rest, uncovered, for 10 minutes."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 11,
+          "name": "Step 11",
+          "text": "Bake the pretzels for 8 to 9 minutes, or until they're golden brown."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 12,
+          "name": "Step 12",
+          "text": "Remove the pretzels from the oven, and brush them thoroughly with the melted butter. Keep brushing the butter on until you've used it all up; it may seem like a lot, but that's what gives these pretzels their ethereal taste. Eat the pretzels warm, or reheat them in an oven or microwave."
+        },
+        {
+          "@type": "HowToTip",
+          "text": "To make sweet pretzel bites: Roll the eight pieces of dough into 10\" ropes. Cut each rope crosswise into 6 to 10 equal pieces. Dip the pieces into the baking soda solution, place on a greased or parchment-lined baking sheet, and top with pearl sugar , if desired. Bake in a 400°F oven for 12 to 15 minutes, until golden brown. Remove them from the oven; if they haven't been topped with pearl sugar, roll the bites in melted butter (about 6 tablespoons should do it). Then shake in a paper bag with 6 tablespoons cinnamon-sugar ."
+        },
+        {
+          "@type": "HowToTip",
+          "text": "To make savory pretzel bites: Roll the eight pieces of dough into 10\" ropes. Cut each rope crosswise into 6 to 10 equal pieces. Dip the pieces into the baking soda solution, place on a greased or parchment-lined baking sheet, and top with pretzel salt or sea salt. Bake in a 400°F oven for 12 to 15 minutes, until golden brown. Remove from the oven, and roll the bites in melted butter; about 6 tablespoons should do it."
+        },
+        {
+          "@type": "HowToTip",
+          "text": "The maximum temperature rating for most parchment paper is below 500°F, and at temperatures between 450°F and 500°F parchment’s exposed edges begin to char. To be safe, keep a close eye on anything being cooked at temperatures above 450°F (especially anything on an upper rack). Burned edges can also be minimized by trimming away excess parchment before baking."
+        }
+      ],
+      "prepTime": "PT20M",
+      "cookTime": "PT9M",
+      "totalTime": "PT1H10M",
+      "recipeYield": [
+        "8",
+        "8 large pretzels"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "servingSize": "1 pretzel (75g)",
+        "calories": "180 calories",
+        "carbohydrateContent": "30g",
+        "cholesterolContent": "10mg",
+        "fiberContent": "1g",
+        "proteinContent": "5g",
+        "sodiumContent": "290mg",
+        "sugarContent": "1g",
+        "fatContent": "5g",
+        "saturatedFatContent": "3g",
+        "transFatContent": "0g"
+      },
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://www.kingarthurbaking.com/sites/default/files/recipe_legacy/4055-3-large.jpg"
+      }
+    }
+  ],
+  "photo_urls": [
+    "https://www.kingarthurbaking.com/sites/default/files/recipe_legacy/4055-3-large.jpg"
+  ],
+  "page_text": "Hot Buttered Soft Pretzels\nUpdated on June 11, 2025\n4.8 out of 5 stars 536 Reviews\nRecipe by\nPJ Hamel\nEmployee-owner from 1990-2019*\nPretzels are available crisp and hard from your grocery or, if you're lucky and in the right place, soft and chewy from street vendors. Our recipe is for the soft kind, made nicely chewy thanks to the use of King Arthur Unbleached Bread Flour . Melted butter brushed over the crust is a bonus street vendors don't offer!\nWant to make smaller, appetizer-size pretzels? See our instructions for pretzel bites in \"tips,\" below.\nFeatured In:\nEveryday Bread\nInstructions\nHide images\nBake Mode\nOff On\nKeep screen from going dark\nTo make dough by hand or with a mixer: Weigh your flour; or measure it by gently spooning it into a cup, then sweeping off any excess. Place all of the dough ingredients into a bowl and beat until well-combined. Knead the dough, by hand or machine, for 5 to 8 minutes, until it's soft, smooth, and elastic, then proceed to step 4.\nTo make dough with a bread machine : Place all of the dough ingredients into the pan of your bread machine, program the machine for dough or manual, and press Start. Allow the dough to go through its kneading cycle, then proceed to step 4.\nTo make dough with a food processor: Place the flour, salt, sugar, and yeast in the work bowl of a food processor equipped with the steel blade. Process for 5 seconds. Add the water and process for 7 to 10 seconds, until the dough starts to clear the sides of the bowl. Process a further 45 seconds, then proceed to step 4.\nTransfer the dough to a lightly greased bowl, cover, and let it rise for 30 minutes.\nTo make the topping: While the dough is rising, prepare the topping. Combine the boiling water and baking soda, stirring until the soda is totally (or almost totally) dissolved. Set the mixture aside to cool to lukewarm (or cooler).\nPreheat your oven to 475°F. Prepare a baking sheet by spraying it with vegetable oil spray, or lining it with parchment paper.\nTransfer the dough to a lightly greased work surface, and divide it into eight equal pieces (about 70g each).\nAllow the pieces to rest, uncovered, for 5 minutes. Pour the baking soda/water into a 9\" square pan .\nRoll each piece of dough into a long, thin rope (about 28\" to 30\" long), and twist each rope into a pretzel shape. Working with four pretzels at a time, place them in the pan with the baking soda/water, spooning the water over their tops; leave them in the water for 2 minutes before placing them on the baking sheet. This baking soda bath will give the pretzels lovely golden-brown color.\nTransfer the pretzels to the prepared baking sheet. Sprinkle them lightly with coarse, kosher, or pretzel salt. Allow them to rest, uncovered, for 10 minutes.\nBake the pretzels for 8 to 9 minutes, or until they're golden brown.\nRemove the pretzels from the oven, and brush them thoroughly with the melted butter. Keep brushing the butter on until you've used it all up; it may seem like a lot, but that's what gives these pretzels their ethereal taste. Eat the pretzels warm, or reheat them in an oven or microwave.\nTips from our Bakers\nTo make sweet pretzel bites: Roll the eight pieces of dough into 10\" ropes. Cut each rope crosswise into 6 to 10 equal pieces. Dip the pieces into the baking soda solution, place on a greased or parchment-lined baking sheet, and top with pearl sugar , if desired. Bake in a 400°F oven for 12 to 15 minutes, until golden brown. Remove them from the oven; if they haven't been topped with pearl sugar, roll the bites in melted butter (about 6 tablespoons should do it). Then shake in a paper bag with 6 tablespoons cinnamon-sugar .\nTo make savory pretzel bites: Roll the eight pieces of dough into 10\" ropes. Cut each rope crosswise into 6 to 10 equal pieces. Dip the pieces into the baking soda solution, place on a greased or parchment-lined baking sheet, and top with pretzel salt or sea salt. Bake in a 400°F oven for 12 to 15 minutes, until golden brown. Remove from the oven, and roll the bites in melted butter; about 6 tablespoons should do it.\nThe maximum temperature rating for most parchment paper is below 500°F, and at temperatures between 450°F and 500°F parchment’s exposed edges begin to char. To be safe, keep a close eye on anything being cooked at temperatures above 450°F (especially anything on an upper rack). Burned edges can also be minimized by trimming away excess parchment before baking.\nBaker’s Resources\nRecipe success guide\nBaking guides\nHigh-altitude baking\nBaker’s yeast\nIngredient weight chart\nTools & pans\nHow to measure flour\nSafe handling instructions\nShop\nRecommended for you\n4.9 out of 5 stars out of 5 stars 913 Reviews Reviews\nBread Flour\n$6.95\n4.9 out of 5 stars out of 5 stars 3176 Reviews Reviews\nSAF Red Instant Yeast\n$9.95\n4.9 out of 5 stars out of 5 stars 3582 Reviews Reviews\nAll-Purpose Flour\n$6.95\n4.9 out of 5 stars out of 5 stars 6415 Reviews Reviews\nHalf-Sheet Baking Parchment Paper - 50 pack\n$19.95\nFor more recipes like this subscribe to our newsletter\nView our privacy policy\nRecipes\nRecommended Recipes\nPretzels\nEverything Pretzels\nPretzels\nCinnamon-Sugar Pretzel Bites\nPretzels\nClassic Pretzels\nMix Tips\nPretzels\nSoft & Chewy Pretzel Bites",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://www.kingarthurbaking.com/recipes/hot-buttered-soft-pretzels-recipe"
+}

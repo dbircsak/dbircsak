@@ -1,0 +1,101 @@
+{
+  "recipe_id": "d6c3c761fbe651e3",
+  "source_url": "https://www.twopeasandtheirpod.com/homemade-croutons/",
+  "boards": [
+    "Food"
+  ],
+  "pins": [
+    {
+      "board": "Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909839667499/",
+      "pin_title": "This may contain: a baking pan filled with bread pieces on top of a white tablecloth covered counter"
+    }
+  ],
+  "collected_at": "2026-12-19T05:56:47.747505+00:00",
+  "page_title": "Croutons Recipe - Two Peas & Their Pod",
+  "publisher": "Two Peas & Their Pod",
+  "canonical_hint": "https://www.twopeasandtheirpod.com/homemade-croutons/",
+  "recipe_data": [
+    {
+      "name": "Homemade Croutons",
+      "description": "Learn how to make homemade croutons that are crunchy on the outside, chewy on the inside, and SO much better than store bought croutons. Use in salads, soups, stuffing, and more!",
+      "author": {
+        "@id": "https://www.twopeasandtheirpod.com/#/schema/person/6e69dc5468cedba1a1dbba42c05e2501"
+      },
+      "recipeIngredient": [
+        "1 loaf crusty French, Italian, or Sourdough bread",
+        "3 tablespoons olive oil",
+        "2 tablespoons melted butter",
+        "1 teaspoon garlic powder",
+        "1 teaspoon Italian seasoning",
+        "1/2 teaspoon kosher salt",
+        "1/4 teaspoon freshly ground black pepper"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Preheat oven to 375 degrees F. Line a large baking sheet with parchment paper and set aside.",
+          "name": "Preheat oven to 375 degrees F. Line a large baking sheet with parchment paper and set aside.",
+          "url": "https://www.twopeasandtheirpod.com/homemade-croutons/#wprm-recipe-43020-step-0-0"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Cut the loaf of bread into 3/4-inch cubes and place in a large bowl. Drizzle the bread cubes with olive oil and melted butter. Sprinkle the garlic powder, Italian seasoning, salt, and black pepper over the bread. Toss until all of the bread cubes are well coated.",
+          "name": "Cut the loaf of bread into 3/4-inch cubes and place in a large bowl. Drizzle the bread cubes with olive oil and melted butter. Sprinkle the garlic powder, Italian seasoning, salt, and black pepper over the bread. Toss until all of the bread cubes are well coated.",
+          "url": "https://www.twopeasandtheirpod.com/homemade-croutons/#wprm-recipe-43020-step-0-1"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Spread the bread cubes onto the prepared baking sheet, making sure the bread cubes are in an even layer and not touching.",
+          "name": "Spread the bread cubes onto the prepared baking sheet, making sure the bread cubes are in an even layer and not touching.",
+          "url": "https://www.twopeasandtheirpod.com/homemade-croutons/#wprm-recipe-43020-step-0-2"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Bake for 12 to 20 minutes, tossing halfway through, or until the croutons are golden brown. Check early to make sure you don&#039;t burn them. Time will depend on the thickness of your bread and your oven. Remove from the oven and let cool completely. Store in an airtight container for up to 1 week.",
+          "name": "Bake for 12 to 20 minutes, tossing halfway through, or until the croutons are golden brown. Check early to make sure you don&#039;t burn them. Time will depend on the thickness of your bread and your oven. Remove from the oven and let cool completely. Store in an airtight container for up to 1 week.",
+          "url": "https://www.twopeasandtheirpod.com/homemade-croutons/#wprm-recipe-43020-step-0-3"
+        }
+      ],
+      "prepTime": "PT10M",
+      "cookTime": "PT15M",
+      "totalTime": "PT25M",
+      "recipeYield": [
+        "20"
+      ],
+      "recipeCategory": [
+        "Salad"
+      ],
+      "recipeCuisine": [
+        "American"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "calories": "187 kcal",
+        "carbohydrateContent": "15 g",
+        "proteinContent": "2 g",
+        "fatContent": "13 g",
+        "saturatedFatContent": "6 g",
+        "fiberContent": "1 g",
+        "servingSize": "1 serving"
+      },
+      "image": [
+        "https://www.twopeasandtheirpod.com/wp-content/uploads/2019/05/Croutons-4.jpg",
+        "https://www.twopeasandtheirpod.com/wp-content/uploads/2019/05/Croutons-4-500x500.jpg",
+        "https://www.twopeasandtheirpod.com/wp-content/uploads/2019/05/Croutons-4-500x375.jpg",
+        "https://www.twopeasandtheirpod.com/wp-content/uploads/2019/05/Croutons-4-480x270.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://www.twopeasandtheirpod.com/wp-content/uploads/2019/05/Croutons-4.jpg",
+    "https://www.twopeasandtheirpod.com/wp-content/uploads/2019/05/Croutons-4-500x500.jpg",
+    "https://www.twopeasandtheirpod.com/wp-content/uploads/2019/05/Croutons-4-500x375.jpg",
+    "https://www.twopeasandtheirpod.com/wp-content/uploads/2019/05/Croutons-4-480x270.jpg",
+    "https://www.twopeasandtheirpod.com/wp-content/uploads/2019/05/Croutons-3.jpg"
+  ],
+  "page_text": "Homemade Croutons\nBy Maria Lichty\nPublished on March 24, 2023\nJump to Recipe Pin Recipe 4.66 76\nThis post may contain affiliate links. Read my disclosure policy .\nAdd as a Google Trusted Source\nQuick Summary\nCroutons- Learn how to make homemade croutons that are crunchy on the outside, slightly chewy on the inside, and SO much better than store bought croutons. Use in salads, soups, stuffing, and more!\nPin this now to find it later\nPin It\nI love a good salad , especially when croutons are involved, but not any old croutons will do. I don’t care for store bought croutons, but I LOVE homemade croutons . They are SO much better and SO easy to make, I promise.\nToday, I am going to teach you how to make the best croutons in under 30 minutes. You can use them in salads , as a garnish for soup , chowder , chili , in your favorite stuffing , grind them up in a food processor to make breadcrumbs, and so much more!\nYou will never buy croutons again…and you will want to use them in anything and everything because they are so good! Promise me you will make this Caesar Tortellini Salad . It’s our favorite!\nTable of Contents\nEasy Ingredients\nHow to Make Croutons\nHow to Store\nMore Homemade Recipes\nHomemade Croutons Recipe\nEasy Ingredients\nBread -To make good croutons, you need to start with good bread. Use a crusty loaf of bread, like French, Italian, or Sourdough. Don’t use a regular loaf of sandwich bread. It is also best to use bread that is stale, that is at least a day or two old. So if you have stale bread sitting on the counter, don’t throw it out, make croutons! You can also use flavored breads to jazz up your croutons. Rosemary & olive oil, asiago cheese, or garlic are all great options. Don’t cut off the crust, the crust is what makes the croutons hearty and so delicious!\nOlive oil AND Butter -I use olive oil and butter. You need to toss the bread cubes in olive oil so they will crisp up in the oven. I like to add melted butter too for added flavor. If you need the croutons to be vegan, you can use just olive oil.\nGarlic Powder -I normally like to use fresh garlic, but with croutons, I like to use garlic powder so the garlic doesn’t burn in the oven and so all of the bread pieces are evenly coated with garlic.\nItalian Seasoning -Italian seasoning adds great flavor to the croutons and we always have a jar in our pantry.\nSalt and Black Pepper -Finish with salt and pepper for necessary flavor.\nHow to Make Croutons\nYou can make croutons in about 30 minutes and most of the time is oven time. The prep is easy and the results are SO delicious!\nPreheat oven to 375 degrees F. Line a large baking sheet with parchment paper and set aside.\nCut the loaf of bread into 3/4-inch cubes and place in a large bowl. Make sure the bread cubes are all the same size so the croutons cook evenly. You can also tear your bread if you want rustic bread cubes. I usually like to cut the bread with a bread knife to make sure they are the same size, but either way works!\nDrizzle the bread cubes with olive oil and melted butter. Sprinkle the garlic powder, Italian seasoning, salt, and black pepper over the bread. Toss until all of the bread cubes are well coated.\nSpread the bread cubes onto the prepared baking sheet, making sure the bread cubes are in an even layer and not touching. If they are too close and overlapping, they won’t cook evenly and won’t crisp up.\nBake for 12 to 20 minutes, tossing halfway through, or until the croutons are golden brown. Check early to make sure you don’t burn them. Time will depend on how thick your bread pieces are and how your oven cooks.\nRemove from the oven and let cool completely. Warning, it is hard to walk by the pan and not grab a crouton or two…or a handful:)\nHow to Store\nStore cooled croutons in an airtight container on the counter for up to 5 days. You can also freeze croutons in a freezer bag or container for up to 6 weeks.\nMore Homemade Recipes\nHomemade Pita Chips\nHomemade Tortilla Chips\nHomemade Pretzel Bites\nHomemade Flour Tortillas\nHomemade Granola Bars\nSalads\nHomemade Croutons\nLearn how to make homemade croutons that are crunchy on the outside, chewy on the inside, and SO much better than store bought croutons. Use in salads, soups, stuffing, and more!\n4.66 from 76 votes\nPrint Save Recipe Review\nPrep Time 10 minutes mins\nCook Time 15 minutes mins\nTotal Time 25 minutes mins\nCuisine American\nServings 20\nIngredients\n1x 2x 3x\n1 loaf crusty French, Italian, or Sourdough bread\n3 tablespoons olive oil\n2 tablespoons melted butter\n1 teaspoon garlic powder\n1 teaspoon Italian seasoning\n1/2 teaspoon kosher salt\n1/4 teaspoon freshly ground black pepper\nInstructions\nPreheat oven to 375 degrees F. Line a large baking sheet with parchment paper and set aside.\nCut the loaf of bread into 3/4-inch cubes and place in a large bowl. Drizzle the bread cubes with olive oil and melted butter. Sprinkle the garlic powder, Italian seasoning, salt, and black pepper over the bread. Toss until all of the bread cubes are well coated.\nSpread the bread cubes onto the prepared baking sheet, making sure the bread cubes are in an even layer and not touching.\nBake for 12 to 20 minutes, tossing halfway through, or until the croutons are golden brown. Check early to make sure you don't burn them. Time will depend on the thickness of your bread and your oven. Remove from the oven and let cool completely. Store in an airtight container for up to 1 week.\nNotes\nStore in an airtight container on the counter for up to 5 days.\nNutrition\nCalories: 187 kcal , Carbohydrates: 15 g , Protein: 2 g , Fat: 13 g , Saturated Fat: 6 g , Fiber: 1 g\nKeywords croutons, homemade\nHave you tried this recipe?\nLeave a comment below and share a photo on Instagram. Tag @twopeasandpod and hashtag it with #twopeasandtheirpod\nHome » Recipes » Salads\nShare this Post\nShare on Facebook Share on Pinterest\nMaria\nI’m Maria Lichty, creator of Two Peas and Their Pod and two-time cookbook author.\nOn Two Peas & Their Pod, you will find recipes that are family friendly, affordable, approachable, and most importantly DELICIOUS. I share everyday recipes for everyone!\nVegetarian Summer Fall Winter Spring\n4.66 from 76 votes ( 44 ratings without comment )\nLeave a Reply Cancel reply\nComments\nLeave a comment\nLove salad\nReply\nSoooo good and so easy to make! I’m glad I have a new use for the bread I have in the freezer that needs to get used up! Thanks for another fantastic recipe!\nReply\nEasy and so much better than store bought!\nThis is by far the best homemade croutons I have ever made..5 stars..\nReply\nYahoo!\nDelicious with my leftover sourdough bread!\nReply\nYum!\nThank you for the help in the kitchen Maria & Josh!!\nReply\nYou are welcome!\nQuick and easy! Needed a little crunch on our scalloped potatoes with ham. These were delish. Granddaughter cleaned up the leftovers. We’ll remember this recipe. Thanks\nReply\nYou are welcome!\nLove this recipe! Best croutons ever!\nReply\nI think so too:)\nI USED A WHOLE GARLIC CLOVE ROASTED WITH A DRZZLE OF OLIVE OIL PEELS LEFT ON, THE PEELS FALL RIGHT OFF, THEN MASH THE ENTIRE CLOVE/BULB AND ADD IT TO THE STICK OF MELTED SWEET BUTTER AND THEN USE IT ON BREAD CUBES. SO MUCH TASTIER THAN GARLIC POWDER AND PUT THE REMAINING MIXTURE IN THE FRIDGE FOR FUTURE USES LIKE GARLIC BREAD AND MAIN DINNER RECIPES ITS SOOOO GOOD!!!\nReply\nThis is my go to recipe for croutons. The combination of butter & olive oil makes all the difference. My family loves highly flavored croutons so I add extra garlic powder, onion powder & whatever else calls to me from the spice rack.\nReply\nSo easy too!\nSee More Comments",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://www.twopeasandtheirpod.com/homemade-croutons/"
+}

@@ -1,0 +1,100 @@
+{
+  "recipe_id": "ea905701497b5c35",
+  "source_url": "http://www.twopeasandtheirpod.com/almond-cranberry-oatmeal-cookies/",
+  "boards": [
+    "Healthy Food",
+    "Desserts"
+  ],
+  "pins": [
+    {
+      "board": "Healthy Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909822439060/",
+      "pin_title": "This may contain: healthy almond cranberry oatmeal cookies two peas and their pod"
+    },
+    {
+      "board": "Desserts",
+      "pin_url": "https://www.pinterest.com/pin/183169909818903001/",
+      "pin_title": "This may contain: healthy almond cranberry oatmeal cookies two peas and their pod"
+    }
+  ],
+  "collected_at": "2026-12-19T06:06:03.679953+00:00",
+  "page_title": "Healthy Almond Cranberry Oatmeal Cookies | Vegan Cookies",
+  "publisher": "Two Peas & Their Pod",
+  "canonical_hint": "https://www.twopeasandtheirpod.com/almond-cranberry-oatmeal-cookies/",
+  "recipe_data": [
+    {
+      "name": "Almond Cranberry Oatmeal Cookies {Vegan}",
+      "description": "Craving cookies? You can enjoy a healthy Almond Cranberry Oatmeal Cookie without feeling guilty! We love these cookies!",
+      "author": {
+        "@id": "https://www.twopeasandtheirpod.com/#/schema/person/6e69dc5468cedba1a1dbba42c05e2501"
+      },
+      "recipeIngredient": [
+        "1 cup white whole wheat flour",
+        "1 teaspoon baking soda",
+        "1/2 teaspoon salt",
+        "1/4 teaspoon ground cinnamon",
+        "1 cup almond butter",
+        "1/2 cup brown sugar",
+        "1/2 cup Almond Breeze almond milk",
+        "1 teaspoon vanilla extract",
+        "1 cup old fashioned oats",
+        "1/2 cup dried cranberries",
+        "1/2 cup vegan chocolate chips (or regular chocolate chips)"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Preheat oven to 350 degrees F. Line a large baking sheet with a Silpat baking mat or parchment paper and set aside.",
+          "name": "Preheat oven to 350 degrees F. Line a large baking sheet with a Silpat baking mat or parchment paper and set aside.",
+          "url": "https://www.twopeasandtheirpod.com/almond-cranberry-oatmeal-cookies/#wprm-recipe-41392-step-0-0"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "In a medium bowl, whisk together flour, baking soda, salt, and cinnamon. Set aside.",
+          "name": "In a medium bowl, whisk together flour, baking soda, salt, and cinnamon. Set aside.",
+          "url": "https://www.twopeasandtheirpod.com/almond-cranberry-oatmeal-cookies/#wprm-recipe-41392-step-0-1"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "With an electric or stand mixer fitted with a paddle attachment, combine the almond butter and brown sugar. Mix until light and fluffy, about 2-3 minutes. Mix in the almond milk and vanilla extract, scraping down the sides if necessary.",
+          "name": "With an electric or stand mixer fitted with a paddle attachment, combine the almond butter and brown sugar. Mix until light and fluffy, about 2-3 minutes. Mix in the almond milk and vanilla extract, scraping down the sides if necessary.",
+          "url": "https://www.twopeasandtheirpod.com/almond-cranberry-oatmeal-cookies/#wprm-recipe-41392-step-0-2"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Turn the mixer to low and add the dry ingredients. Mix until just combined. Stir in the oats, dried cranberries, and chocolate chips.",
+          "name": "Turn the mixer to low and add the dry ingredients. Mix until just combined. Stir in the oats, dried cranberries, and chocolate chips.",
+          "url": "https://www.twopeasandtheirpod.com/almond-cranberry-oatmeal-cookies/#wprm-recipe-41392-step-0-3"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Roll cookie dough into tablespoon balls and place on prepared baking sheet, about 2 inches apart. Gently flatten the dough balls with the palm of your hand. Bake cookies for 10 minutes or until they are set and golden brown around the edges. Let the cookies cool on the baking sheet for 2 minutes. Transfer to a wire cooling rack and cool completely.",
+          "name": "Roll cookie dough into tablespoon balls and place on prepared baking sheet, about 2 inches apart. Gently flatten the dough balls with the palm of your hand. Bake cookies for 10 minutes or until they are set and golden brown around the edges. Let the cookies cool on the baking sheet for 2 minutes. Transfer to a wire cooling rack and cool completely.",
+          "url": "https://www.twopeasandtheirpod.com/almond-cranberry-oatmeal-cookies/#wprm-recipe-41392-step-0-4"
+        }
+      ],
+      "prepTime": "PT10M",
+      "cookTime": "PT10M",
+      "recipeYield": [
+        "24",
+        "24 cookies"
+      ],
+      "image": [
+        "https://www.twopeasandtheirpod.com/wp-content/uploads/2013/10/Almond-Cranberry-Oatmeal-Cookies-4.jpg",
+        "https://www.twopeasandtheirpod.com/wp-content/uploads/2013/10/Almond-Cranberry-Oatmeal-Cookies-4-480x500.jpg",
+        "https://www.twopeasandtheirpod.com/wp-content/uploads/2013/10/Almond-Cranberry-Oatmeal-Cookies-4-480x375.jpg",
+        "https://www.twopeasandtheirpod.com/wp-content/uploads/2013/10/Almond-Cranberry-Oatmeal-Cookies-4-480x270.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://www.twopeasandtheirpod.com/wp-content/uploads/2013/10/Almond-Cranberry-Oatmeal-Cookies-4.jpg",
+    "https://www.twopeasandtheirpod.com/wp-content/uploads/2013/10/Almond-Cranberry-Oatmeal-Cookies-4-480x500.jpg",
+    "https://www.twopeasandtheirpod.com/wp-content/uploads/2013/10/Almond-Cranberry-Oatmeal-Cookies-4-480x375.jpg",
+    "https://www.twopeasandtheirpod.com/wp-content/uploads/2013/10/Almond-Cranberry-Oatmeal-Cookies-4-480x270.jpg"
+  ],
+  "page_text": "Almond Cranberry Oatmeal Cookies {Vegan}\nBy Maria Lichty\nUpdated October 06, 2020\nJump to Recipe Pin Recipe 5 90\nThis post may contain affiliate links. Read my disclosure policy .\nAdd as a Google Trusted Source\nHealthy Almond Cranberry Oatmeal Cookies-thick and chewy almond butter cookies with oats, dried cranberries, and chocolate chips!\nCaleb loves dried cranberries. He calls them treats. Every day he walks up to our pantry door and yells, “Mommy, treat!” Before I give him a few dried cranberries, he has to give me a big kiss. It’s the secret password:) I don’t mind spoiling him with dried fruit, especially since I am getting kisses! I hope he will continue this little game until he is 18:)\nThe other day I got out the dried cranberries for Caleb and decided to make my favorite treat, cookies ! I made Almond Cranberry Oatmeal Cookies.\nCaleb wasn’t excited to share his dried cranberries at first, but after I told him we were baking cookies, he was more than happy to share! Caleb likes to help me bake cookies. He loves watching the mixer work it’s magic!\nI wanted to create a healthy cookie so I used almond butter, Almond Breeze almond milk, white whole wheat flour, and oats. I didn’t use any butter or eggs. These cookies are dairy free and vegan! Just make sure you use vegan chocolate chips if you need the cookies to be vegan.\nThe almond butter and almond milk keep the cookies nice and moist. The oats give the cookies texture and the dried cranberries and chocolate chips add the perfect amount of sweetness!\nThese cookies have it all! I could easily eat that entire stack of cookies…and maybe I did. I will never tell:)\nIf you are looking for a new cookie recipe to bake up, try these healthy Almond Cranberry Oatmeal Cookies. I loved them and so did Caleb. I think these cookies are his new favorite treat. If he starts begging for Almond Cranberry Oatmeal Cookies every day, I might just give in…as long as he gives me kisses and lets me eat cookies with him!\nVegetarian\nAlmond Cranberry Oatmeal Cookies {Vegan}\nCraving cookies? You can enjoy a healthy Almond Cranberry Oatmeal Cookie without feeling guilty! We love these cookies!\n5 from 6 votes\nPrint Save Recipe Review\nPrep Time 10 minutes mins\nCook Time 10 minutes mins\nServings 24 cookies\nIngredients\n1x 2x 3x\n1 cup white whole wheat flour\n1 teaspoon baking soda\n1/2 teaspoon salt\n1/4 teaspoon ground cinnamon\n1 cup almond butter\n1/2 cup brown sugar\n1/2 cup Almond Breeze almond milk\n1 teaspoon vanilla extract\n1 cup old fashioned oats\n1/2 cup dried cranberries\n1/2 cup vegan chocolate chips or regular chocolate chips\nInstructions\nPreheat oven to 350 degrees F. Line a large baking sheet with a Silpat baking mat or parchment paper and set aside.\nIn a medium bowl, whisk together flour, baking soda, salt, and cinnamon. Set aside.\nWith an electric or stand mixer fitted with a paddle attachment, combine the almond butter and brown sugar. Mix until light and fluffy, about 2-3 minutes. Mix in the almond milk and vanilla extract, scraping down the sides if necessary.\nTurn the mixer to low and add the dry ingredients. Mix until just combined. Stir in the oats, dried cranberries, and chocolate chips.\nRoll cookie dough into tablespoon balls and place on prepared baking sheet, about 2 inches apart. Gently flatten the dough balls with the palm of your hand. Bake cookies for 10 minutes or until they are set and golden brown around the edges. Let the cookies cool on the baking sheet for 2 minutes. Transfer to a wire cooling rack and cool completely.\nHave you tried this recipe?\nLeave a comment below and share a photo on Instagram. Tag @twopeasandpod and hashtag it with #twopeasandtheirpod\nDisclosure: this post is sponsored by Almond Breeze , but our opinions are our own .\nHome » Recipes » Cookies\nShare this Post\nShare on Facebook Share on Pinterest\nMaria\nI’m Maria Lichty, creator of Two Peas and Their Pod and two-time cookbook author.\nOn Two Peas & Their Pod, you will find recipes that are family friendly, affordable, approachable, and most importantly DELICIOUS. I share everyday recipes for everyone!\nVegetarian Cookies Vegan\n5 from 6 votes ( 2 ratings without comment )\nLeave a Reply Cancel reply\nComments\nLeave a comment\nThese are SO easy to make and super delicious! I substituted rice milk for almond milk (vegan beware of too much almond), sucanat sugar for brown sugar (brown sugar is a refined sugary), and raisins for dried cranberries (dried cranberries often contain refined sugar and oil).\nThe cookies are quickly disappearing! Skeptic family members are silenced with the first bite! Thanks for the great recipe idea and the wonderful pics!\nReply\nGlad you liked the cookies!\nMade these just now! Warmed up my house and provided a lovely snack! Thanks!\nReply\nI tried this recipe and posted the results on my blog at http://www.rawinthemiddle.com/vegan-almond-cranberry-oatmeal-cookies/\nReply\nLove these cookies! My kids have egg and milk allergies, so these are perfect. I have made them multiple times and the kids love them. Easy to substitute ingredients as well, like raisins, white chocolate chips, etc. Getting ready to make another batch…\nReply\nThese are sooooo good! Thank you!\nReply\nI just finished making these cookies. My husband said they are “amazing!” They were super easy to make and are so delicious. I just feel good eating them! Thanks for the great recipe!\nReply\nThese sound supper yummy! Perfect to try for my 16 year old avoiding dairy.\nReply\nMade these today!!!! Used white chocolate instead, but other than that I followed the recipe to a T. SOO GOOD! These rock because I can eat the “dough” without worry of salmonella and the end result of these cookies are actually healthier for you than others. Thanks so much!\nReply\nI made these last week for treats at small group- we have a new couple that is vegan. Everyone LOVED them, even the non-vegans 🙂 Thanks for a great recipe!!\nReply\nHi Tried this cookie. But mine spread out and became flat and was uncooked even after the sides were browned.. I substituted almond butter and milk with regular butter and milk. Is that the reason? would love your comments on how i can get cooikies that look like yours. Thanks\nReply\nThese turned out well – much better than I expected. They were very messy to get on the cookie sheet (so sticky) and the dough seemed too thick but they turned out well and were quite tasty. I will definitely add these to my normal rotation of cookies and may try some variations with peanut butter, too.\nReply\nGlad you liked the cookies!\nLove how these cookies look! ESPECIALLY with the cranberries – which is my major love! Thanks for sharing this! I stumbled upon this from searching for cookie recipes, right after I posted my wife’s recipe on my own blog (come visit! :)). I must say, yours look fabulous!\nCaleb made the right choice in sharing the cranberries 😉\nReply\nI was so excited to see this recipe on Pinterest, but I just want to caution about using the word healthy here. When I put the recipe into caloriecount’s recipe analyzer it said they have about the same amount of calories per cookie as a recipe with butter and regular milk- about 154 per cookie for these vs 147 for traditional. Granted these cookies are lower in cholesterol, but I wouldn’t consider them healthy- they’re still a once-in-a-while treat.\nReply\nThese cookies are amazing for having no butter or eggs–great flavor! I used white chocolate chips instead of milk chocolate and they were very pretty!\nReply\nYay! Glad you liked them!\nThese look fabulous – will try over the weekend. Thanks!\nReply\nWould it be possible to use whole wheat flour for these cookies? I can’t seem to find white whole wheat flour anywhere!\nReply\nWhat’s the nutrition facts of these cookies? ( almond cranberry oatmeal cookies )\nThey sound very healthy, but it would be nice to have the facts. Thanks.\nReply\nHello! I don’t have any almond butter so I’m planning to just use butter. How much of that would I need?\nReply\nI baked double recipe of this for an event that got postponed until for next week. Can I freeze baked cookies for a week later consumption?\nReply\nMany thanks for this amazing recipe. I call these WOH cookies. Whatever’s On Hand. I have made them three times now. All three times there was some change or another. Almond butter vs. peanut butter. With chocolate chips, without. With almonds or with walnuts. Three versions, three different kinds of wonderful. What I love though is that even with variation these cookies end up super yummy and super healthy. I also love that they are not super sweet. Anyways, I could just go on and on but I really just wanted to say thank you. (Yay for Vegan!!)\nReply\nSo glad you liked the cookies!\nHow would it effect the product if I used whole wheat flour (not white whole wheat)?\nThank you!\nReply\nThe color will be different and the texture will be slightly heavier, but still good!\nI don’t have paddle attachments, can I just stir to combine\nReply\nYes!\nJust made these for the first time today and they were absolutely amazing! Definitely recommend making these if you have even a small amount of time!\nReply\nGlad you liked the cookies!\nCould you freeze the cookie balls and then unfreeze and cook as you want them?\nReply\nyes!\nThank you\nCan I use rice milk instead of almond milk?\nReply\nYes!\nCan I use coconut milk and peanut butter instead of almond milk and almond butter?\nReply\nThat should be fine. Let me know if you try it!\nI used coconut milk and butter that I had available and they were delicious! Not too sweet too! I think they spread more because of it and the texture was very chewy 🙂\nReply\nHii can i use regular butter instead of almond butter to this??\nReply\nLove love love this recipe. What’s fun is you can change up the ad ins! I add dried cherries and I think it makes for a better product!\nReply\nDried cherries are tasty too! Glad you like the cookies!\nCan you substitute the brown sugar for anything like maple syrup or honey?\nReply\nSure, I think honey or maple syrup will work, the texture will be a little different. Coconut sugar is another option.\nAwesome! Simply amazing!!!\nReply\nI am glad you loved the cookies.\nSee More Comments",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://www.twopeasandtheirpod.com/almond-cranberry-oatmeal-cookies/"
+}

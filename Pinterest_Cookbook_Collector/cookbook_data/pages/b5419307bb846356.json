@@ -1,0 +1,17 @@
+{
+  "recipe_id": "b5419307bb846356",
+  "source_url": "http://sallysbakingaddiction.com/2016/02/22/peanut-chicken-zucchini-noodles/print/",
+  "boards": [
+    "Healthy Food"
+  ],
+  "pins": [
+    {
+      "board": "Healthy Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909828906567/",
+      "pin_title": "This may contain: this is an image of peanut chicken zucchini noodle salad on a plate"
+    }
+  ],
+  "collected_at": "2026-12-19T06:21:54.864840+00:00",
+  "status": "fetch_error",
+  "error": "Publisher returned HTTP 404"
+}

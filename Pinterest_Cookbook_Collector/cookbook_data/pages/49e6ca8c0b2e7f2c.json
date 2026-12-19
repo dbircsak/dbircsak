@@ -1,0 +1,141 @@
+{
+  "recipe_id": "49e6ca8c0b2e7f2c",
+  "source_url": "https://www.thechunkychef.com/cut-out-sugar-cookies/",
+  "boards": [
+    "Desserts"
+  ],
+  "pins": [
+    {
+      "board": "Desserts",
+      "pin_url": "https://www.pinterest.com/pin/183169909834511415/",
+      "pin_title": "Cut-Out Sugar Cookies"
+    }
+  ],
+  "collected_at": "2026-12-19T05:56:29.194958+00:00",
+  "page_title": "Cut-Out Sugar Cookies (hold their shape - no chill option) - The Chunky Chef",
+  "publisher": "The Chunky Chef",
+  "canonical_hint": "https://www.thechunkychef.com/cut-out-sugar-cookies/",
+  "recipe_data": [
+    {
+      "name": "Cut-Out Sugar Cookies",
+      "description": "The most amazing sugar cookies that truly hold their shape!",
+      "author": {
+        "@id": "https://www.thechunkychef.com/#/schema/person/f035b2e4119e88a9b7167960b705023f"
+      },
+      "recipeIngredient": [
+        "1 cup unsalted butter (cold)",
+        "1 cup granulated sugar",
+        "2 large eggs",
+        "2 tsp vanilla bean paste (vanilla extract can be substituted)",
+        "3 - 4 cups all-purpose flour ((this will vary from kitchen to kitchen))",
+        "1/2 cup cornstarch (make sure NOT to use corn meal, as this will result in dry, hard cookies)",
+        "1/2 tsp kosher salt"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Line baking sheets with parchment paper and set aside.",
+          "name": "Line baking sheets with parchment paper and set aside.",
+          "url": "https://www.thechunkychef.com/cut-out-sugar-cookies/#wprm-recipe-15842-step-0-0"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "To the bowl of a stand mixer, add butter and sugar and beat on MED speed until smooth and well combined.  Mix in the eggs, one at a time, until combined.  Add vanilla and mix.",
+          "name": "To the bowl of a stand mixer, add butter and sugar and beat on MED speed until smooth and well combined.  Mix in the eggs, one at a time, until combined.  Add vanilla and mix.",
+          "url": "https://www.thechunkychef.com/cut-out-sugar-cookies/#wprm-recipe-15842-step-0-1"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "To a mixing bowl, add dry ingredients (flour, cornstarch and salt), and whisk to combine.  Add the flour mixture, starting with 3 cups, and mix on MED LOW speed.",
+          "name": "To a mixing bowl, add dry ingredients (flour, cornstarch and salt), and whisk to combine.  Add the flour mixture, starting with 3 cups, and mix on MED LOW speed.",
+          "url": "https://www.thechunkychef.com/cut-out-sugar-cookies/#wprm-recipe-15842-step-0-2"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Let mix for 3-5 minutes, and you&#x27;ll see the dough go from a crumbly mess to pulling itself into a ball that pulls away from the sides of the mixer bowl.",
+          "name": "Let mix for 3-5 minutes, and you&#x27;ll see the dough go from a crumbly mess to pulling itself into a ball that pulls away from the sides of the mixer bowl.",
+          "url": "https://www.thechunkychef.com/cut-out-sugar-cookies/#wprm-recipe-15842-step-0-3"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Turn out the dough onto work surface and roll dough to a thickness of about 1/4 inch.  Flouring the work surface and rolling pin is helpful, as is rolling dough out between 2 pieces of wax or parchment paper.",
+          "name": "Turn out the dough onto work surface and roll dough to a thickness of about 1/4 inch.  Flouring the work surface and rolling pin is helpful, as is rolling dough out between 2 pieces of wax or parchment paper.",
+          "url": "https://www.thechunkychef.com/cut-out-sugar-cookies/#wprm-recipe-15842-step-0-4"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Cut into shapes and place cut out dough pieces on prepared baking sheets.  Refrigerate for 15 minutes.",
+          "name": "Cut into shapes and place cut out dough pieces on prepared baking sheets.  Refrigerate for 15 minutes.",
+          "url": "https://www.thechunkychef.com/cut-out-sugar-cookies/#wprm-recipe-15842-step-0-5"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "While dough is chilling, preheat oven to 375 F degrees.",
+          "name": "While dough is chilling, preheat oven to 375 F degrees.",
+          "url": "https://www.thechunkychef.com/cut-out-sugar-cookies/#wprm-recipe-15842-step-0-6"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Bake cookies for 9-11 minutes, or until edges appear set.  Cookies won&#x27;t be golden on the top.",
+          "name": "Bake cookies for 9-11 minutes, or until edges appear set.  Cookies won&#x27;t be golden on the top.",
+          "url": "https://www.thechunkychef.com/cut-out-sugar-cookies/#wprm-recipe-15842-step-0-7"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Remove from oven and let cookies sit on baking sheet for 2-3 minutes, then transfer to a wire cooling rack and cool completely.",
+          "name": "Remove from oven and let cookies sit on baking sheet for 2-3 minutes, then transfer to a wire cooling rack and cool completely.",
+          "url": "https://www.thechunkychef.com/cut-out-sugar-cookies/#wprm-recipe-15842-step-0-8"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Decorate if desired.",
+          "name": "Decorate if desired.",
+          "url": "https://www.thechunkychef.com/cut-out-sugar-cookies/#wprm-recipe-15842-step-0-9"
+        }
+      ],
+      "prepTime": "PT20M",
+      "cookTime": "PT15M",
+      "totalTime": "PT35M",
+      "recipeYield": [
+        "24",
+        "24 cookies (depending on size and shape of cookie cutter)"
+      ],
+      "recipeCategory": [
+        "Dessert"
+      ],
+      "recipeCuisine": [
+        "American"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "calories": "251 kcal",
+        "carbohydrateContent": "39 g",
+        "proteinContent": "4 g",
+        "fatContent": "8 g",
+        "saturatedFatContent": "5 g",
+        "cholesterolContent": "38 mg",
+        "sodiumContent": "57 mg",
+        "fiberContent": "1 g",
+        "sugarContent": "9 g",
+        "servingSize": "1 serving"
+      },
+      "image": [
+        "https://www.thechunkychef.com/wp-content/uploads/2019/11/Cut-Out-Sugar-Cookies-decorated.jpg",
+        "https://www.thechunkychef.com/wp-content/uploads/2019/11/Cut-Out-Sugar-Cookies-decorated-500x500.jpg",
+        "https://www.thechunkychef.com/wp-content/uploads/2019/11/Cut-Out-Sugar-Cookies-decorated-500x375.jpg",
+        "https://www.thechunkychef.com/wp-content/uploads/2019/11/Cut-Out-Sugar-Cookies-decorated-480x270.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://www.thechunkychef.com/wp-content/uploads/2019/11/Cut-Out-Sugar-Cookies-decorated.jpg",
+    "https://www.thechunkychef.com/wp-content/uploads/2019/11/Cut-Out-Sugar-Cookies-decorated-500x500.jpg",
+    "https://www.thechunkychef.com/wp-content/uploads/2019/11/Cut-Out-Sugar-Cookies-decorated-500x375.jpg",
+    "https://www.thechunkychef.com/wp-content/uploads/2019/11/Cut-Out-Sugar-Cookies-decorated-480x270.jpg",
+    "https://www.thechunkychef.com/wp-content/uploads/2019/11/Cut-Out-Sugar-Cookies-feat.jpg"
+  ],
+  "page_text": "Home / Holidays and Events / Christmas / Desserts\nHow to make the most amazing sugar cookies that truly hold their shape! Soft and tender cookies that taste like a cross between a sugar cookie and shortbread, with perfectly defined and slightly crisp edges!\nPerfect for any holiday cookie tray, and so easy to make! With several different prep options, you’ll find one that fits your baking timeline, and your tastes. We love holiday sweets like my Crockpot Candy and this is one of my Desserts you’ll definitely want in your dinner rotation!\nSUGAR COOKIE RECIPE\nCut-out sugar cookies are the quintessential holiday cookie. You’ll find them on all most all dessert trays and in every cookie exchange… not to mention, Santa enjoys them as well!\nI don’t know about you, but in the past I’ve tried numerous sugar cookie recipes and none of them were perfect. They never held their shape and the edges were soft and sloppy. If you’re going to all the trouble of rolling out dough and cutting it into shapes, you want them to actually look like the cookie cutter shape right?\nThat all changed a few years back when I found this recipe from Allie over at Baking a Moment . She makes some fantastic desserts, and her sugar cookie recipe is phenomenal!\nOver the years I’ve made a few minor tweaks based on my preferences, which is what I’m sharing with you today… but I wanted to give major props to Allie, as the base is her amazing recipe.\nHOW TO MAKE\nMix up the dough – a stand mixer is very helpful here\nRoll out the dough into a thin disc\nCut out desired shapes – can re-roll scraps to get more cookies if desired\nChill for a few minutes – not required, see recipe notes section at the end of this post\nBake and cool\nDecorate as desired\nCOOKING TIPS\nUse cold butter – this severely cuts down the chilling time from several hours, down to about 15 minutes. Alternately, you can omit the chilling all together, although it’s not my preferred method.\nCornstarch instead of baking powder – this is Allie’s secret, and it’s genius! Baking powder is a leavening agent that helps food rise and spread, which is great for biscuits, but not so much for sugar cookies. Omitting the baking powder can leave cookies tough and crumbly, but with the addition of the cornstarch, you don’t have to worry about that! Cookies stay soft and buttery.\nCookies may not look “done” – cut out sugar cookies won’t be golden brown like other cookie varieties, they’ll just be set on the edges and are verrrrry lightly golden on the bottom. Don’t worry, they’ll keep cooking as the rest on the cookie sheet.\nVARIATIONS\nAlmond – not a vanilla fan? Almond flavoring tends to be pretty strong, so omit the vanilla and replace with 1 tsp almond extract or paste.\nAlmond/Vanilla – why not have both? Try 1 tsp each of vanilla and almond.\nOrange – Try adding a bit of orange zest to your cookie dough for a fun twist.\nMAKING SUGAR COOKIES AHEAD OF TIME\nThe great thing about cut-out sugar cookies is that they’re great to make ahead of time and they store really well.\nTo save time, I like to bake my sugar cookies, cool them completely, then store on the counter in an airtight container.\nThat way I can decorate them another day.\nSTORAGE\nDecorated and undecorated cookies can be kept in an airtight container at room temperature for up to 2-3 weeks.\nUndecorated baked cookies can be frozen for up to 3 months.\nUnbaked cookie dough shapes can be frozen for 1-2 months.\nSPECIAL EQUIPMENT USED IN THIS RECIPE\nStand Mixer – not required, but recommended for this recipe as the dough is very stiff.\nRolling Pin with Rings – this adjustable rolling pin takes all the guesswork out of how thick the dough is.\nBaking Sheets – I love the large size and how sturdy these pans are.\nParchment Paper – no cutting required, these sheets fit perfectly in the baking sheets above.\nBE SURE TO SCROLL DOWN TO CHECK OUT OTHER READERS’ COMMENTS!\nAND DON’T FORGET, IF YOU’VE MADE THIS RECIPE, LEAVE A COMMENT AND PLEASE GIVE IT A STAR RATING!\nDid you make this? Be sure to leave a review below and tag me @the_chunky_chef on Facebook and Instagram!\nCut-Out Sugar Cookies\n4.93 from 94 votes\nAuthor: The Chunky Chef\nPrep Time: 20 minutes minutes\nCook Time: 15 minutes minutes\nTotal Time: 35 minutes minutes\nCalories: 251\nServings: 24 cookies (depending on size and shape of cookie cutter)\n(hover over # to adjust)\nPrint Rate Pin\nThe most amazing sugar cookies that truly hold their shape!\nIngredients\n▢ 1 cup unsalted butter cold\n▢ 1 cup granulated sugar\n▢ 2 large eggs\n▢ 2 tsp vanilla bean paste vanilla extract can be substituted\n▢ 3 - 4 cups all-purpose flour (this will vary from kitchen to kitchen)\n▢ 1/2 cup cornstarch make sure NOT to use corn meal, as this will result in dry, hard cookies\n▢ 1/2 tsp kosher salt\nInstructions\nLine baking sheets with parchment paper and set aside.\nTo the bowl of a stand mixer, add butter and sugar and beat on MED speed until smooth and well combined. Mix in the eggs, one at a time, until combined. Add vanilla and mix.\nTo a mixing bowl, add dry ingredients (flour, cornstarch and salt), and whisk to combine. Add the flour mixture, starting with 3 cups, and mix on MED LOW speed.\nLet mix for 3-5 minutes, and you'll see the dough go from a crumbly mess to pulling itself into a ball that pulls away from the sides of the mixer bowl.\nTurn out the dough onto work surface and roll dough to a thickness of about 1/4 inch. Flouring the work surface and rolling pin is helpful, as is rolling dough out between 2 pieces of wax or parchment paper.\nCut into shapes and place cut out dough pieces on prepared baking sheets. Refrigerate for 15 minutes.\nWhile dough is chilling, preheat oven to 375 F degrees.\nBake cookies for 9-11 minutes, or until edges appear set. Cookies won't be golden on the top.\nRemove from oven and let cookies sit on baking sheet for 2-3 minutes, then transfer to a wire cooling rack and cool completely.\nDecorate if desired.\nWant to save this recipe for later? Click the heart in the bottom right corner to save to your own recipe box!\nChef Tips\nPlease take care to check that you're using cornstarch (here in the US, this is what I'm referring to https://www.meijer.com/shopping/product/argo-corn-starch-100-pure-16-oz-/76172007104.html), not corn flour or corn meal. Those won't work in this recipe at all.\nFor a great Royal Icing recipe, check out this detailed post .\nFlour amount varies due to humidity. Start with 3 cups and add flour mixture 1/4 cup at a time, until you see the dough ball up and pull away from the sides of the mixer bowl.\nFor reference, I normally use 3 1/2 cups of the flour mixture.\nNO CHILLING OPTION\nI find I get the best results when combining the cold butter with the short 15 minute chill time, but if you prefer to not chill at all, you can do that.\nMake sure the butter you're using is extremely cold, and work quickly so it doesn't soften on you.\nIf possible, chill your rolling pin, so it'll keep the dough cold as you're rolling it.\nVideo\nNutrition Disclaimer\nThe Chunky Chef is not a dietician or nutritionist, and any nutritional information shared is an estimate. If calorie count and other nutritional values are important to you, we recommend running the ingredients through whichever online nutritional calculator you prefer. Calories can vary quite a bit depending on which brands were used.\nDid You Make This? Tag @the_chunky_chef on Instagram and hashtag it #thechunkychef so I can see what you made!\nTag on Insta! Leave a Rating Save for Later Saved!\nYou May Also Like...\nEggnog Snickerdoodle Cookies\nEspresso Shortbread Sandwich Cookies\nCheesecake Stuffed Strawberries\nPeppermint Sugar Cookie Cake\nPrevious Post\nNext Post\nMeet The Chunky Chef\nHey there! I'm Amanda. Wife, mother, photography nerd, and bacon lover! I believe that delicious meals should be easy to make. Now that you’re here, stay a bit, browse a few recipes, and let’s get cookin’!\nLearn More\nReader Interactions\n4.93 from 94 votes\nLeave a Comment Cancel reply\nI’ve used this recipe multiple times and it always turns out great!\nReply\nBaking now! I have used cold butter and cold flour from the freezer for years but trying cornstarch idea. I moved from sea level to 8000 feet and hoping this will soften my cutouts! Recipe is the same as the one I’ve used for years except for cornstarch and baking powder swap.\nReply\nFABULOUS RECIPE at 8000 feet in the Rocky Mountains! Swapping baking powder for corn starch is a WINNER! Thank you!\nReply\nI have been using this recipe for over a year and every time I make these cookies I always get a ton of compliments!\nReply\nCan i use arrowroot powder instead of cornstarch?\nReply\nI’ve only tested the recipe as written, so I can’t say. If you experiment, I’d love to know how it goes 🙂\nReply\nBest Christmas cookies I ever made! Thank you for sharing\nReply\nThis is an excellent recipe. The dough is so smooth and cutting cookies is so easy. Will be my new go-to recipe. Thank you\nReply\nThese are the easiest and tastiest cut out cookies. The corn starch makes all the difference. Thank you\nReply\nI found this recipe several years ago while trolling for a recipe to make with my grandchildren. I settled on this one, and SUCCESS! They kids loved decorating them, and were so proud to give their teachers cookies that they had made themselves! We’ve made them every year since!\nReply\nDo you bake these cookies on parchment paper?\nReply\nYes, as step 1 indicates to line the baking sheet with parchment paper.\nReply\nI have a question, has any one tried making these with non dairy butter, like Melt?\nReply\nI just made these and they very well might be my new favorite. So good in every way. Soft, kept their shape and tasted amazing!\nReply\nSeems like a great recipe. I really like to use cornstarch so would love to try. One question, do I have to chill or can I just roll and go? Thanks\nReply\nI’ve noticed they don’t keep their edges as sharp if you don’t chill, but if that doesn’t bother you, you can just bake them (as long as you used cold butter).\nReply\nHow do you get the butter to mix with the sugar if it’s very cold?\nReply\nThe mixer does the hard work for you, but if you’re not having good luck with it, you could use room temperature butter, but you’ll have to chill the dough for hours, or overnight.\nReply\nCan I refrigerate my dough overnight?\nReply\nYes that shouldn’t be an issue\nReply\nI have a recipe that I love that requires chilling so opted to give this a try today. I was skeptical.\nI followed the recipe using all organic ingredients and nixed the vanilla and added half a teaspoon of almond emulsion. They seem undone at 10 minutes but I went with it and they turned out perfect. I fit 15 on a standard baking sheet because they don’t spread out so it made things so much faster as well. My husband loved the texture and I have to agree. Thank you for sharing this! I will use this recipe ongoing for anything requiring piping or painting, the edges are perfect.\nReply\nThese turn out perfect and the shapes stay so nicely.\nReply\nOlder Comments",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://www.thechunkychef.com/cut-out-sugar-cookies/"
+}

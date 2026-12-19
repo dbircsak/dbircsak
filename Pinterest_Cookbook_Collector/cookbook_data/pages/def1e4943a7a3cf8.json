@@ -1,0 +1,163 @@
+{
+  "recipe_id": "def1e4943a7a3cf8",
+  "source_url": "https://therecipecritic.com/marry-me-chicken-pasta/",
+  "boards": [
+    "Food"
+  ],
+  "pins": [
+    {
+      "board": "Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909838949321/",
+      "pin_title": "This may contain: a white bowl filled with pasta and spinach"
+    }
+  ],
+  "collected_at": "2026-12-19T05:56:47.225967+00:00",
+  "page_title": "Marry Me Chicken Pasta Recipe | The Recipe Critic",
+  "publisher": "The Recipe Critic",
+  "canonical_hint": "https://therecipecritic.com/marry-me-chicken-pasta/",
+  "recipe_data": [
+    {
+      "name": "Marry Me Chicken Pasta",
+      "description": "Reader-favorite ‘Marry Me Chicken’ made even better with tender penne pasta! The noodles hold the cheesy, sun-dried tomato sauce inside for a burst of flavor in each bite! It’s sure to win over anyone that tries it.",
+      "author": {
+        "@id": "https://therecipecritic.com/#/schema/person/ae2ed0ce49d93c153919f465a8886b57"
+      },
+      "recipeIngredient": [
+        "1 ½ pounds boneless skinless chicken, (cut into 1-inch pieces)",
+        "10 ounces penne pasta",
+        "½ teaspoon salt",
+        "¼ teaspoon pepper",
+        "1 tablespoon olive oil",
+        "3 tablespoons butter",
+        "2 teaspoons garlic, (minced)",
+        "3 tablespoons flour",
+        "2 cups chicken broth",
+        "1 cup heavy cream",
+        "1 cup parmesan cheese (grated)",
+        "1 cup sun-dried tomatoes, (drained)",
+        "1 teaspoon paprika",
+        "2 teaspoons dried Italian seasoning",
+        "fresh basil (for garnish)"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToSection",
+          "name": "Chicken Pasta",
+          "itemListElement": [
+            {
+              "@type": "HowToStep",
+              "text": "Cook the 10 ounces penne pasta according to package instructions. Drain the pasta and set aside while you prepare the chicken and sauce.",
+              "name": "Pasta",
+              "url": "https://therecipecritic.com/marry-me-chicken-pasta/#wprm-recipe-243254-step-0-0"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Cut 1 ½ pounds boneless skinless chicken into 1-inch bite-sized pieces and season with ½ teaspoon salt and ¼ teaspoon pepper.",
+              "name": "Cut",
+              "url": "https://therecipecritic.com/marry-me-chicken-pasta/#wprm-recipe-243254-step-0-1"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "In a large skillet, heat 1 tablespoon olive oil over medium-high heat. Add the chicken and cook for 6-8 minutes until the chicken is no longer pink and cooked through.",
+              "name": "Cook",
+              "url": "https://therecipecritic.com/marry-me-chicken-pasta/#wprm-recipe-243254-step-0-2"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Transfer the cooked chicken to a plate and set it aside while you make the sauce.",
+              "name": "Transfer",
+              "url": "https://therecipecritic.com/marry-me-chicken-pasta/#wprm-recipe-243254-step-0-3"
+            }
+          ]
+        },
+        {
+          "@type": "HowToSection",
+          "name": "Sauce",
+          "itemListElement": [
+            {
+              "@type": "HowToStep",
+              "text": "Return to the same skillet, then add 3 tablespoons butter. Once it is melted, sauté the minced 2 teaspoons garlic for 30 seconds until it&#39;s fragrant. Add in 3 tablespoons flour and stir to make a paste.",
+              "name": "Sauté",
+              "url": "https://therecipecritic.com/marry-me-chicken-pasta/#wprm-recipe-243254-step-1-0"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Whisk in 2 cups chicken broth, 1 cup heavy cream, and 1 cup parmesan cheese.",
+              "name": "Whisk",
+              "url": "https://therecipecritic.com/marry-me-chicken-pasta/#wprm-recipe-243254-step-1-1"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Stir in the drained 1 cup sun-dried tomatoes, 1 teaspoon paprika, and 2 teaspoons dried Italian seasoning. Season with more salt and pepper if needed.",
+              "name": "Stir",
+              "url": "https://therecipecritic.com/marry-me-chicken-pasta/#wprm-recipe-243254-step-1-2"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Simmer the sauce for a few minutes for it to thicken.",
+              "name": "Simmer",
+              "url": "https://therecipecritic.com/marry-me-chicken-pasta/#wprm-recipe-243254-step-1-3"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Return the chicken to the skillet along with the cooked pasta. Stir to coat the chicken and pasta in the sauce.",
+              "name": "Coat",
+              "url": "https://therecipecritic.com/marry-me-chicken-pasta/#wprm-recipe-243254-step-1-4"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Garnish with chopped fresh basil leaves and additional parmesan cheese.",
+              "name": "Garnish",
+              "url": "https://therecipecritic.com/marry-me-chicken-pasta/#wprm-recipe-243254-step-1-5"
+            }
+          ]
+        }
+      ],
+      "prepTime": "PT10M",
+      "cookTime": "PT20M",
+      "totalTime": "PT30M",
+      "recipeYield": [
+        "6",
+        "6 people"
+      ],
+      "recipeCategory": [
+        "Dinner"
+      ],
+      "recipeCuisine": [
+        "Italian American",
+        "tuscan"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "calories": "646 kcal",
+        "carbohydrateContent": "51 g",
+        "proteinContent": "41 g",
+        "fatContent": "31 g",
+        "saturatedFatContent": "17 g",
+        "transFatContent": "0.2 g",
+        "cholesterolContent": "145 mg",
+        "sodiumContent": "962 mg",
+        "fiberContent": "4 g",
+        "sugarContent": "10 g",
+        "unsaturatedFatContent": "11 g",
+        "servingSize": "1 serving"
+      },
+      "image": [
+        "https://therecipecritic.com/wp-content/uploads/2024/01/marry_me_pasta-2.jpg",
+        "https://therecipecritic.com/wp-content/uploads/2024/01/marry_me_pasta-2-500x500.jpg",
+        "https://therecipecritic.com/wp-content/uploads/2024/01/marry_me_pasta-2-500x375.jpg",
+        "https://therecipecritic.com/wp-content/uploads/2024/01/marry_me_pasta-2-480x270.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://therecipecritic.com/wp-content/uploads/2024/01/marry_me_pasta-2.jpg",
+    "https://therecipecritic.com/wp-content/uploads/2024/01/marry_me_pasta-2-500x500.jpg",
+    "https://therecipecritic.com/wp-content/uploads/2024/01/marry_me_pasta-2-500x375.jpg",
+    "https://therecipecritic.com/wp-content/uploads/2024/01/marry_me_pasta-2-480x270.jpg"
+  ],
+  "page_text": "Add as Google Preferred Source\nThis website may contain affiliate links and advertising so that we can provide recipes to you. Read my disclosure policy .\nReader-favorite ‘Marry Me Chicken’ made even better with tender penne pasta! The noodles hold the cheesy, sun-dried tomato sauce inside for a burst of flavor in each bite! It’s sure to win over anyone that tries it.\nBesides this amazing marry me chicken pasta, if you’re looking for more skillet pasta dishes to add to the dinner rotation, try these! One-pot creamy chicken mushroom florentine , ground beef stroganoff , and Cajun chicken alfredo pasta !\nMarry Me Chicken Pasta Recipe\nThis marry me chicken pasta is one of my favorite recipes. Perfect for weeknight dinners or special occasions, and ready in 30 minutes! Marry me chicken on its own is absolutely to die for, but even better when you add those tender penne noodles to soak up all the sauce!\nThe sauce in this recipe is a mouthwatering combination of sun-dried tomatoes, parmesan cheese, cream, garlic, and delicious seasonings. It’s rich and creamy, but has an addictive tang because of the sun-dried tomatoes added. You’ll love it! For another creamy chicken dinner with sun-dried tomatoes, try my Crockpot Tuscan Chicken next.\nEverything You’ll Need\nThese simple ingredients come together to create a restaurant-quality dish that everyone will love! Marry me chicken pasta is creamy, tangy, savory, and so satisfying!\nChicken Breasts : Skinless, boneless chicken breasts cut into bite-sized pieces so they cook evenly.\nPenne Pasta : Traps the creamy sauce perfectly.\nSalt and Pepper : Basic seasonings give the marry me chicken pasta its first layer of flavor!\nOlive Oil : Used to sear the chicken in.\nFor the Creamy Sun-Dried Tomato Sauce:\nButter: Creates a rich base for the sauce and adds creaminess.\nGarlic: Fresh minced garlic is best!\nFlour: To thicken up the sauce with.\nChicken Broth: Adjusts the consistency of the sauce and also adds savory flavor.\nHeavy Cream: Creates a luxurious, creamy texture. You can also use half and half as a lighter option.\nParmesan Cheese: Grated parmesan adds sharp, cheesy flavor and richness.\nSun-Dried Tomatoes: Tangy and delicious, for that classic ‘Marry Me’ flavor!\nPaprika: Adds a bit of smoky warmth.\nItalian Seasoning : Blend of herbs like oregano, basil, and thyme.\nFresh Basil: Aromatic garnish that adds a pop of freshness!\nHow to Make Marry Me Chicken Pasta\nHow to make this knockout dinner in just 30 minutes! My family loves marry me chicken pasta so much, it’s always in the dinner rotation. Make some Rosemary Focaccia bread on the side for a perfect pairing!\nCook Penne : Cook the pasta according to package instructions. Drain the pasta and then set aside while you prepare the chicken and sauce.\nCut Chicken: Cut the chicken into 1-inch bite-sized pieces and season with salt and pepper.\nSear Chicken: In a large skillet, heat the olive oil over medium-high heat. Add the chicken and cook for 6-8 minutes until the chicken is no longer pink and cooked through.\nSet Aside : Transfer the cooked chicken to a plate, and set it aside while you make the sauce.\nSauce\nSauté Garlic, Make Roux : Return to the same skillet, then add the butter. Once it is melted, sauté the garlic for 30 seconds until it’s fragrant. Then add in the flour and stir to make a paste.\nAdd Liquid Ingredients and Cheese : Whisk in the chicken broth, heavy cream, and parmesan cheese.\nStir in Remaining Ingredients : Stir in the drained sun-dried tomatoes, paprika, and Italian seasoning. Season with more salt and pepper if needed.\nSimmer : Simmer the sauce for a few minutes so it can thicken.\nCombine : Return the chicken to the skillet along with the cooked pasta. Then stir to coat the chicken and pasta in the sauce.\nGarnish and Serve : Garnish with chopped basil leaves and additional parmesan cheese.\nTips for Success\nMarry me chicken pasta is really straightforward and simple to make, but here are a few extra tips to ensure you end up with perfection. If you like this recipe, try my Marry Me Tortellini next!\nCheck the Temperature of Your Chicken: The best way to check if your chicken is done and keep it from overcooking is by using a meat thermometer. It should read 165 degrees Fahrenheit. (74 degrees celcius)\nAdd a Little Heat: Bring more warmth to the dish by sprinkling in red pepper flakes to taste!\nUse Freshly-Grated Cheese : I know it’s not quite as convenient, but if possible, use freshly grated Parmesan! It has better flavor and will melt more evenly into the sauce.\nHow to Store Marry Me Pasta\nEveryone will love this marry me pasta so much that I doubt you will have leftovers. But in case you do, save and heat up your leftovers for a quick and satisfying lunch!\nIn the Refrigerator: Keep leftovers tightly covered in an airtight container for up to 4 days.\nTo Reheat: Reheat gently in the microwave or stovetop over medium-low heat, and you’re ready to go! Add a splash of cream if needed for moisture.\nSide Dishes\nEasy Homemade Garlic Knots\n35 minutes\nBread\nCopycat Olive Garden Breadsticks\n2 hours 5 minutes\nRolls\n1-Hour Rolls\n1 hour 3 minutes\nRolls\nHomemade Breadtwists\n1 hour 45 minutes\nPin this now to find it later\nPin It\nSave Saved Pin Print\nAdd as Google Preferred Source\nMarry Me Chicken Pasta\n4.82 from 76 votes\nBy: Alyssa Rivers\nReader-favorite ‘Marry Me Chicken’ made even better with tender penne pasta! The noodles hold the cheesy, sun-dried tomato sauce inside for a burst of flavor in each bite! It’s sure to win over anyone that tries it.\nPrep Time: 10 minutes minutes\nCook Time: 20 minutes minutes\nTotal Time: 30 minutes minutes\nServings: 6 people\nCook Mode Prevent your screen from going dark\nIngredients\n1x 2x 3x\nChicken Pasta\n▢ 1 ½ pounds boneless skinless chicken, cut into 1-inch pieces\n▢ 10 ounces penne pasta\n▢ ½ teaspoon salt\n▢ ¼ teaspoon pepper\n▢ 1 tablespoon olive oil\nSauce\n▢ 3 tablespoons butter\n▢ 2 teaspoons garlic, minced\n▢ 3 tablespoons flour\n▢ 2 cups chicken broth\n▢ 1 cup heavy cream\n▢ 1 cup parmesan cheese grated\n▢ 1 cup sun-dried tomatoes, drained\n▢ 1 teaspoon paprika\n▢ 2 teaspoons dried Italian seasoning\n▢ fresh basil for garnish\nInstructions\nChicken Pasta\nCook the 10 ounces penne pasta according to package instructions. Drain the pasta and set aside while you prepare the chicken and sauce.\nCut 1 ½ pounds boneless skinless chicken, into 1-inch bite-sized pieces and season with ½ teaspoon salt and ¼ teaspoon pepper .\nIn a large skillet, heat 1 tablespoon olive oil over medium-high heat. Add the chicken and cook for 6-8 minutes until the chicken is no longer pink and cooked through.\nTransfer the cooked chicken to a plate and set it aside while you make the sauce.\nSauce\nReturn to the same skillet, then add 3 tablespoons butter . Once it is melted, sauté the minced 2 teaspoons garlic, for 30 seconds until it's fragrant. Add in 3 tablespoons flour and stir to make a paste.\nWhisk in 2 cups chicken broth , 1 cup heavy cream , and 1 cup parmesan cheese .\nStir in the drained 1 cup sun-dried tomatoes, 1 teaspoon paprika , and 2 teaspoons dried Italian seasoning . Season with more salt and pepper if needed.\nSimmer the sauce for a few minutes for it to thicken.\nReturn the chicken to the skillet along with the cooked pasta. Stir to coat the chicken and pasta in the sauce.\nGarnish with chopped fresh basil leaves and additional parmesan cheese.\nVideo\nNutrition\nCalories: 646 kcal Carbohydrates: 51 g Protein: 41 g Fat: 31 g Saturated Fat: 17 g Polyunsaturated Fat: 2 g Monounsaturated Fat: 9 g Trans Fat: 0.2 g Cholesterol: 145 mg Sodium: 962 mg Potassium: 1248 mg Fiber: 4 g Sugar: 10 g Vitamin A: 1260 IU Vitamin C: 9 mg Calcium: 278 mg Iron: 3 mg\nNutrition information is automatically calculated, so should only be used as an approximation.\nAdditional Info\nCourse: Dinner\nCuisine: Italian American, tuscan\nTried this recipe? Mention @alyssa_therecipecritic or tag #therecipecritic !\nLike this recipe? Share it!\nPin Facebook Tweet Yummly Email\nCategorized as:\n30-Minute Meals , Dinner , Easy , Italian , Pasta , Recipe Skill Levels\nAbout Alyssa Rivers\nAlyssa Rivers is the author of 'The Tried and True Cookbook', a professional food photographer, experienced recipe-developer and American Culinary Federation certified. Having a passion for cooking, her tried and true recipes have been featured on Good Morning America, Today Food, Buzzfeed and more.\nRead More About Me\nChristmas\nChristmas Dinner Menu for Under $60 (Yes, It Feeds 6–8!)\nDinner\nClassic Honey Glazed Ham\n2 hours 20 minutes\nDinner\n6-Ingredient Chicken Enchilada Casserole\n40 minutes\n4.82 from 76 votes\nLeave a comment Cancel reply\n146 Comments\nIf I were going to use shredded rotisserie, how much would you recommend for this recipe?\nReply\nHi Angela! Rotisserie chicken is a great shortcut for this recipe! I would use about 3 cups of shredded chicken. Skip the step of cooking the chicken and stir it into the finished sauce along with the cooked pasta. Let everything warm through, and you’re good to go! Let me know how it turns out!\nReply\nThank you! It was delicious. My family loved it 😊\nFor those complaining about it being too bland or watery. I recommend trying again with some slight tweaks. In the sauce mixture try adding a sprinkle of chicken bouillon powder. I also highly recommend adding red pepper flakes to this recipe if you like a little spice.\nIf your sauce isn’t thickening to the level you want, add a bit of corn starch! That’s what I’ve been doing and it comes out perfect. My girlfriend and I have been loving this recipe.\nAlso remember people. Salt and pepper to taste, best time is after you add the chicken but before you add the noodles. Have a taste of it and if it’s not where you want it add a bit more salt and pepper or even some more bouillon. Cheers!\nReply\nToo watery. Chickens bland. Edible. I didn’t hate it but I wouldn’t make it again.\nReply\nI’m sorry this missed the mark for you. If you decide to make it again, try increasing the seasoning on the chicken to 1 teaspoon salt and 1/2 teaspoon pepper, and be sure to drain and shake the pasta really well before adding it to the sauce. Sometimes penne pasta can trap water inside the noodles, which ends up thinning out the sauce.\nReply\nway too oily and lack of flavor\nReply\nI’m sorry to hear this one wasn’t a hit for you! I appreciate you giving it a try and taking the time to share your feedback!\nReply\noily? how is this oily? rich and fatty, sure, but oily doesn’t make a Lick of sense boy.\nReply",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://therecipecritic.com/marry-me-chicken-pasta/"
+}

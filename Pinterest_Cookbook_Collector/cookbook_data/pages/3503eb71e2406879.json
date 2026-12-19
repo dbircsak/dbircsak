@@ -1,0 +1,135 @@
+{
+  "recipe_id": "3503eb71e2406879",
+  "source_url": "http://www.chelseasmessyapron.com/one-pan-healthy-italian-sausage-veggies/",
+  "boards": [
+    "Healthy Food"
+  ],
+  "pins": [
+    {
+      "board": "Healthy Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909828880601/",
+      "pin_title": "This may contain: one pan italian sausage and veggies with healthy meal preps on the side"
+    }
+  ],
+  "collected_at": "2026-12-19T06:03:35.131834+00:00",
+  "page_title": "One Pan Italian Sausage and Veggies - Chelsea's Messy Apron",
+  "publisher": "Chelsea's Messy Apron",
+  "canonical_hint": "https://www.chelseasmessyapron.com/one-pan-healthy-italian-sausage-veggies/",
+  "recipe_data": [
+    {
+      "name": "One Pan Italian Sausage and Veggies",
+      "description": "One-Pan Italian Sausage and Veggies is a flavorful, wholesome meal loaded with roasted sausage, colorful veggies, and a zesty Italian seasoning blend. Finish with Parmesan and fresh herbs for an simple, satisfying dinner!",
+      "author": {
+        "@id": "https://www.chelseasmessyapron.com/#/schema/person/ec919d8e15758a1359e31f8cff68039c"
+      },
+      "recipeIngredient": [
+        "2 large carrots (1 and 1/2 cups)",
+        "2 cups red potato (2 small potatoes)",
+        "1 small to medium zucchini (2 cups)",
+        "2 cups red pepper (2 red peppers)",
+        "1 head broccoli (1 and 1/2 cups)",
+        "13 ounces smoked Italian turkey (or chicken sausage)",
+        "1/2 tablespoon dried basil",
+        "1/2 tablespoon dried oregano",
+        "1/2 tablespoon dried parsley",
+        "1/2 tablespoon garlic powder",
+        "1/2 teaspoon onion powder",
+        "1/2 teaspoon dried thyme",
+        "1/8 teaspoon red pepper flakes (optional)",
+        "1/2 teaspoon salt",
+        "1/8 teaspoon pepper",
+        "1/3 cup Parmesan cheese (freshly grated)",
+        "4-1/2 tablespoons olive oil",
+        "Fresh parsley (optional)",
+        "Cooked rice (or quinoa or cauliflower rice, optional, for serving)"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Preheat oven to 400°F. Line a very large sheet pan (I use this 15×21 inch pan; or use 2 smaller sheet pans) with parchment paper or foil and set aside.",
+          "name": "Prepare",
+          "url": "https://www.chelseasmessyapron.com/one-pan-healthy-italian-sausage-veggies/#wprm-recipe-19538-step-0-0"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "It is important to prep the veggies according to directions to ensure they all cook at the same rate. Peel and thinly slice the carrots (1/8 inch thick). Wash and chop red potatoes (leave peel on). You want the pieces quite small here. (I halve the potatoes and dice each half. This yields 10–12 pieces per potato.)",
+          "name": "Prep Carrots and Potatoes",
+          "url": "https://www.chelseasmessyapron.com/one-pan-healthy-italian-sausage-veggies/#wprm-recipe-19538-step-0-1"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Halve the zucchini lengthwise and cut thick half-moons about 1/2 inch thick. Coarsely chop broccoli into florets. Remove stems and seeds from the peppers and chop into 1-inch pieces. Chop sausage into thick (1/2-inch) coins.",
+          "name": "Prep Remaining Veggies",
+          "url": "https://www.chelseasmessyapron.com/one-pan-healthy-italian-sausage-veggies/#wprm-recipe-19538-step-0-2"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Place all veggies and sausage on the prepared sheet pan. Drizzle the olive oil over everything. Add the seasonings: basil, oregano, parsley, garlic powder, onion powder, thyme, and optional red pepper flakes. Season with salt and pepper. With your hands, toss to coat all the veggies and sausage in the seasoning/oil mixture. Once well coated, quickly space veggies/sausage so none overlap and everything has plenty of space to roast. If everything is overlapping, cook time will be longer and veggies will steam not roast.",
+          "name": "Season",
+          "url": "https://www.chelseasmessyapron.com/one-pan-healthy-italian-sausage-veggies/#wprm-recipe-19538-step-0-3"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Place sheet pan in the oven and roast for 15 minutes. Remove and toss/flip the veggies and sausage. Return to oven for another 10–20 minutes or until veggies are crisp-tender.",
+          "name": "Bake",
+          "url": "https://www.chelseasmessyapron.com/one-pan-healthy-italian-sausage-veggies/#wprm-recipe-19538-step-0-4"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Remove pan from oven and top, if desired, with freshly grated Parmesan and fresh chopped parsley.",
+          "name": "Top with Parmesan and Parsley",
+          "url": "https://www.chelseasmessyapron.com/one-pan-healthy-italian-sausage-veggies/#wprm-recipe-19538-step-0-5"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Serve as is out of the oven or on top of rice, quinoa, or cooked cauliflower rice.",
+          "name": "Serve",
+          "url": "https://www.chelseasmessyapron.com/one-pan-healthy-italian-sausage-veggies/#wprm-recipe-19538-step-0-6"
+        }
+      ],
+      "prepTime": "PT25M",
+      "cookTime": "PT30M",
+      "totalTime": "PT55M",
+      "recipeYield": [
+        "6",
+        "6 when served with rice or quinoa; 4 servings without the rice/quinoa"
+      ],
+      "recipeCategory": [
+        "Dinner"
+      ],
+      "recipeCuisine": [
+        "Healthy",
+        "Italian"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "servingSize": "1 serving",
+        "calories": "411 kcal",
+        "carbohydrateContent": "24 g",
+        "proteinContent": "14 g",
+        "fatContent": "29 g",
+        "saturatedFatContent": "8 g",
+        "cholesterolContent": "47 mg",
+        "sodiumContent": "675 mg",
+        "fiberContent": "5 g",
+        "sugarContent": "5 g"
+      },
+      "image": [
+        "https://www.chelseasmessyapron.com/wp-content/uploads/2017/01/One-Pan-Healthy-Italian-Sausage-Veggies-1.jpg",
+        "https://www.chelseasmessyapron.com/wp-content/uploads/2017/01/One-Pan-Healthy-Italian-Sausage-Veggies-1-500x500.jpg",
+        "https://www.chelseasmessyapron.com/wp-content/uploads/2017/01/One-Pan-Healthy-Italian-Sausage-Veggies-1-500x375.jpg",
+        "https://www.chelseasmessyapron.com/wp-content/uploads/2017/01/One-Pan-Healthy-Italian-Sausage-Veggies-1-480x270.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://www.chelseasmessyapron.com/wp-content/uploads/2017/01/One-Pan-Healthy-Italian-Sausage-Veggies-1.jpg",
+    "https://www.chelseasmessyapron.com/wp-content/uploads/2017/01/One-Pan-Healthy-Italian-Sausage-Veggies-1-500x500.jpg",
+    "https://www.chelseasmessyapron.com/wp-content/uploads/2017/01/One-Pan-Healthy-Italian-Sausage-Veggies-1-500x375.jpg",
+    "https://www.chelseasmessyapron.com/wp-content/uploads/2017/01/One-Pan-Healthy-Italian-Sausage-Veggies-1-480x270.jpg"
+  ],
+  "page_text": "One – Pan Italian Sausage and Veggies is loaded with nutritious and good-for-you ingredients. Smoked sausage with zucchini, carrots, red peppers, potatoes, broccoli and an Italian-inspired seasoning blend. Top with some Parmesan cheese and herbs for a filling, simple, nutritious meal.\nPair this hearty dinner with fruit salad recipe , Olive Garden salad , or easy panzanella salad .\nOne-Pan Italian Sausage and Veggies\nSay hello to our go-to easy weeknight dinner! After sharing this one pan sausage & veggies meal with you all, I knew an Italian-inspired version was in order! So here it is in all its glory. And to say we’re obsessed would be an understatement!\nThis dish is quick and easy to make, nutritious, loaded with good ingredients, and super tasty. The whole family loves it.\nIt’s also highly customizable — more on this below!\nVariation ideas\nThis dish is very forgiving and can easily be customized to fit your personal preferences or needs. Below are some variation options:\nSausage : We love smoked turkey sausage best in this One-Pan Italian Sausage and Veggies meal. We’ve also used Italian-flavored chicken sausage and thoroughly enjoy that. Smoked beef sausage also works great in this meal.\nVeggies : Use whatever veggies you like best, but keep in mind that root veggies typically take longer to bake. Because of that, you’ll want to cut them especially small so they’ll cook at the same rate as the other veggies. Some other options that would work great in One-Pan Italian Sausage and Veggies are cauliflower, brussels sprouts, green bell pepper, summer squash and cherry tomatoes.\nSwap potatoes : We love baby red potatoes, but baby gold (Yukon) potatoes are another favorite and work well in this meal.\nAdd some heat : If you like a hit of spice, increase the amount of red pepper flakes or sprinkle red pepper flakes on individual plates.\nAdd a sauce : While we love this dish as is, if you’d like some sort of sauce, I’d recommend a good basil pesto, creamy cilantro sauce (like the one on these shrimp tacos ) or a homemade chimichurri .\nQuick Tip\nIf you are on the Whole 30 meal plan, there are several types of sausage that fit into the guidelines. To read about what, why and how of Whole 30 and sausages, read this article! Also if you’re doing Whole 30, skip the dairy options.\nOne-Pan Italian Sausage and Veggies tips\nUse a LARGE sheet pan. The more space the vegetables have (aka the less crowded they are) the better they roast . When vegetables are overlapping or crowded onto a sheet pan, they end up steaming instead of roasting. This greatly affects the end taste/texture. We use this 15×21 inch sheet pan and I can’t recommend it enough. You’ll get perfectly caramelized roasted veggies every time!\nAdd some Parmesan cheese on top for the perfect finishing touch . I recommend grating the Parmesan with a microplane, which gives it a great texture and melts beautifully into the veggies and sausage. Pecorino Romano is a hard, salty Italian cheese and makes for another great finishing touch.\nCut vegetables into indicated sizes . It might not seem like it would work to cook root veggies like carrots and potatoes alongside more delicate veggies like zucchini and broccoli. However, when cut to the indicated sizes, it works! The potatoes need to be cut into small pieces and carrots are very thinly coined. The broccoli remains in larger florets and the zucchini is cut into thick half-moons. Cut veggies evenly to further ensure even cooking.\nAdd fresh herbs . To add brightness to the dish, I recommend adding on some finely chopped flat-leaf Italian parsley along with the Parmesan cheese.\nQuick Tip\nIf you aren’t using an extra-large sheet pan, you’ll need to increase the cooking time more than the recipe indicates. When the veggies and sausage have plenty of room to roast, they’ll develop beautiful, caramelized edges and cook faster. Use two sheet pans if needed!\nServing suggestions\nAs is. We love this meal straight from the oven as is! Served this way, it makes a great keto/low carb dish.\nOver a grain . We also like to serve One Pan Italian Sausage and Veggies over a cooked and seasoned grain such as white rice, brown rice or quinoa. This meal can also be served over cauliflower rice to keep it low carb.\nAs a taco . I’ve had a few readers try this in taco form! Char some corn or flour tortillas and load this veggie filling into the taco shell with some sour cream or herb-y sauce (The one on this healthy tacos recipe would be delish!)\nMore Easy One-Pan Dinners\nEasy, one-pot Chicken Burrito Bowls\nOne-Pan Jambalaya with rice, veggies, shrimp and sausage all cooked on one pan\nOne-Pan Lemon Parmesan Chicken with asparagus\nOne-Pot Sausage, Cabbage, and Potatoes Dinner with a simple Dijonnaise\nOne-Pan Potatoes and Sausage with baby carrots\nTap stars to rate!\n4.92 from 129 votes\nSave Saved Pin Print\nAdd as Google Trusted Source\nOne Pan Italian Sausage and Veggies\nBy Chelsea Lords\nOne-Pan Italian Sausage and Veggies is a flavorful, wholesome meal loaded with roasted sausage, colorful veggies, and a zesty Italian seasoning blend. Finish with Parmesan and fresh herbs for an simple, satisfying dinner!\nPrep Time: 25 minutes minutes\nCook Time: 30 minutes minutes\nTotal Time: 55 minutes minutes\nServings: 6 when served with rice or quinoa; 4 servings without the rice/quinoa\nVideo\nEquipment\nLarge sheet pan (15\" x 21\") or 2 smaller sheet pans\nParchment paper or aluminum foil\nIngredients\n1x 2x 3x\nUS Metric\n▢ 2 large carrots 1 and 1/2 cups\n▢ 2 cups red potato 2 small potatoes\n▢ 1 small to medium zucchini 2 cups\n▢ 2 cups red pepper 2 red peppers\n▢ 1 head broccoli 1 and 1/2 cups\n▢ 13 ounces smoked Italian turkey or chicken sausage\nSeasonings\n▢ 1/2 tablespoon dried basil\n▢ 1/2 tablespoon dried oregano\n▢ 1/2 tablespoon dried parsley\n▢ 1/2 tablespoon garlic powder\n▢ 1/2 teaspoon onion powder\n▢ 1/2 teaspoon dried thyme\n▢ 1/8 teaspoon red pepper flakes optional\n▢ 1/2 teaspoon salt\n▢ 1/8 teaspoon pepper\n▢ 1/3 cup Parmesan cheese freshly grated\n▢ 4-1/2 tablespoons olive oil\n▢ Fresh parsley optional\n▢ Cooked rice or quinoa or cauliflower rice, optional, for serving\nInstructions\nPreheat oven to 400°F. Line a very large sheet pan (I use this 15×21 inch pan; or use 2 smaller sheet pans) with parchment paper or foil and set aside.\nIt is important to prep the veggies according to directions to ensure they all cook at the same rate. Peel and thinly slice the carrots (1/8 inch thick). Wash and chop red potatoes (leave peel on). You want the pieces quite small here. (I halve the potatoes and dice each half. This yields 10–12 pieces per potato.)\nHalve the zucchini lengthwise and cut thick half-moons about 1/2 inch thick. Coarsely chop broccoli into florets. Remove stems and seeds from the peppers and chop into 1-inch pieces. Chop sausage into thick (1/2-inch) coins.\nPlace all veggies and sausage on the prepared sheet pan. Drizzle the olive oil over everything. Add the seasonings: basil, oregano, parsley, garlic powder, onion powder, thyme, and optional red pepper flakes. Season with salt and pepper. With your hands, toss to coat all the veggies and sausage in the seasoning/oil mixture. Once well coated, quickly space veggies/sausage so none overlap and everything has plenty of space to roast. If everything is overlapping, cook time will be longer and veggies will steam not roast.\nPlace sheet pan in the oven and roast for 15 minutes. Remove and toss/flip the veggies and sausage. Return to oven for another 10–20 minutes or until veggies are crisp-tender.\nRemove pan from oven and top, if desired, with freshly grated Parmesan and fresh chopped parsley.\nServe as is out of the oven or on top of rice, quinoa, or cooked cauliflower rice.\nFinal step! Please let us know how it was by leaving a review.\nRecipe Notes\nStorage : Leftovers keep well for 3–4 days; reheat in the microwave or in a skillet over medium heat. This dish doesn’t freeze and thaw well.\nNutrition\nServing: 1 serving | Calories: 411 kcal | Carbohydrates: 24 g | Protein: 14 g | Fat: 29 g | Saturated Fat: 8 g | Cholesterol: 47 mg | Sodium: 675 mg | Potassium: 920 mg | Fiber: 5 g | Sugar: 5 g | Vitamin A: 5938 IU | Vitamin C: 149 mg | Calcium: 136 mg | Iron: 2 mg\nNutrition information is automatically calculated, so should only be used as an approximation.\nLike this? Leave a comment below!\nLike this recipe? Share it with friends!\nPin Facebook Tweet Email\nMeet Chelsea\nChelsea Lords is a Le Cordon Bleu graduate, recipe developer, food photographer, and founder of Chelsea’s Messy Apron. With 13+ years of recipe development experience and 7 years in a professional restaurant kitchen, she creates thoroughly tested recipes that make home cooking easier.\nRead more about Chelsea\nDinner\nCurry Chicken Thighs\nDinner\nRotisserie Chicken Recipes\nSalads\nApple Celery Salad\nSoups And Stews\nAcorn Squash Soup Recipe\n4.92 from 129 votes ( 25 ratings without comment )\nLeave a comment Cancel reply\n317 Comments\nI made this tonight and it will NOW be on our regular rotation! I changed just a couple of things- I used regular Italian sausage that I cooked 1/2 way before the oven stage and I added diced onion amd whole garlic cloves! My goodness…it was OUTSTANDING! Thanks for a great recipe! Can’t wait until next week!\nReply\nYay! I’m so happy to hear this! Thanks Margaret!\nReply\nDo you think it would work okay with mild Italian sausage?\nReply\nDo you mean raw mild Italian sausage? This recipe calls for fully cooked smoked sausage, so if yours is raw, I’d cook it first before slicing and adding it to the sheet pan. If it’s a fully cooked mild Italian sausage, that should work great!\nReply\nLove a good sheet pan recipe! Make them at least once or twice a week! Thanks for another great one 🙂\nReply\nThanks so much Nadia!\nReply\nI swear by this seasoning blend and have even gifted it to family. You learn how to chop your items the more you make it. We typically do bell pepper, Brussels, broccoli, baby reds, smoked sausage, sweet potato, carrot, zuke. I’ve added tomato, asparagus, chicken, steak, even chunks of apple. We always top with an eye-balled mixture of Greek yogurt, dollop of mayo, hot sauce, splash of lemon juice. It’s one of our family staples, great way of using up what’s in the fridge.\nReply\nYay! I’m so thrilled to hear this! Thanks so much Emily!\nReply\nCould this be served with Spaghetti? Maybe minus the potatoes?\nReply\nAbsolutely! I think that sounds delicious!\nReply\nSo delicious! I needed to sub cauliflower for broccoli because it’s what I had on hand, sweet potato for red potato , yellow squash for the peppers because of nightshade sensitivity . Served it with quinoa and it was so satisfying! Thank you for this!\nReply\nI’m so happy to hear you were able to make it work for you! Thanks Kim!\nReply\nI made this last night, using red potatoes, zucchini, yellow squash, & kielbasa. And, mushrooms (but i sauteed those in a pan sprinkled with the spice mix). It was pretty good. Served with wild rice. The sausage “coins”\nwere a bit overcooked, so next time I’ll probably cook them separately on the stove. The spice mix adds a lot of flavor!\nReply\nSo thrilled you enjoyed the spice mix and enjoyed the dish! Thanks Kathy!\nReply",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://www.chelseasmessyapron.com/one-pan-healthy-italian-sausage-veggies/"
+}

@@ -1,0 +1,17 @@
+{
+  "recipe_id": "e78c219f318ca13e",
+  "source_url": "http://apumpkinandaprincess.com/2013/11/double-chocolate-peppermint-cookies.html?crlt.pid=camp.rpB4fNCsyoIz",
+  "boards": [
+    "Desserts"
+  ],
+  "pins": [
+    {
+      "board": "Desserts",
+      "pin_url": "https://www.pinterest.com/pin/183169909828705850/",
+      "pin_title": "This may contain: chocolate cookies and candy canes on a red plate"
+    }
+  ],
+  "collected_at": "2026-12-19T06:21:40.117578+00:00",
+  "status": "fetch_error",
+  "error": "Publisher returned HTTP 404"
+}

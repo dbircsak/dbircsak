@@ -1,0 +1,150 @@
+{
+  "recipe_id": "68b65791e52650fc",
+  "source_url": "https://butternutbakeryblog.com/pumpkin-bread-with-maple-glaze/",
+  "boards": [
+    "Desserts"
+  ],
+  "pins": [
+    {
+      "board": "Desserts",
+      "pin_url": "https://www.pinterest.com/pin/183169909838218751/",
+      "pin_title": "BEST EVER Pumpkin Bread"
+    }
+  ],
+  "collected_at": "2026-12-19T05:56:07.651102+00:00",
+  "page_title": "MOIST Pumpkin Bread with Streusel Topping and Maple GlazeMOIST Pumpkin Bread with Streusel Topping and Maple Glazeclockcutleryflagfolderinstagrampinterestfacebookprintsquaresheartheart solid",
+  "publisher": "Butternut Bakery",
+  "canonical_hint": "https://butternutbakeryblog.com/pumpkin-bread-with-maple-glaze/",
+  "recipe_data": [
+    {
+      "name": "Pumpkin Bread with Maple Glaze",
+      "description": "Moist pumpkin bread with a crunchy pumpkin spice streusel topping and maple glaze. It's seriously the BEST pumpkin bread recipe!",
+      "author": {
+        "@type": "Person",
+        "name": "Jenna Barnard",
+        "url": "https://butternutbakeryblog.com/about/"
+      },
+      "recipeIngredient": [
+        "1/4 cup (55g) unsalted butter, melted",
+        "1/2 cup (65g) all-purpose flour",
+        "1/4 cup (50g) light brown sugar, packed",
+        "2 tbsp granulated sugar",
+        "1/2 tsp pumpkin pie spice",
+        "1 15oz can pure pumpkin puree *SEE NOTES",
+        "1 cup (200g) granulated sugar",
+        "1/2 cup (100g) light brown sugar, packed",
+        "1/2 cup (100ml) vegetable oil",
+        "2 large eggs",
+        "1/2 tsp vanilla extract",
+        "1/2 cup (110ml) milk",
+        "1 3/4 cups (230g) all-purpose flour",
+        "1 tsp baking soda",
+        "1 tsp cinnamon",
+        "3/4 tsp pumpkin pie spice",
+        "1/2 tsp kosher salt",
+        "1/2 cup (60g) powdered sugar",
+        "1/4 cup (85g) pure maple syrup"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToSection",
+          "name": "Pumpkin Spice Streusel",
+          "itemListElement": [
+            {
+              "@type": "HowToStep",
+              "text": "In a small bowl, mix together all of the ingredients and place in the fridge while you make the pumpkin bread.",
+              "url": "https://butternutbakeryblog.com/pumpkin-bread-with-maple-glaze/#instruction-step-1"
+            }
+          ]
+        },
+        {
+          "@type": "HowToSection",
+          "name": "Pumpkin Bread",
+          "itemListElement": [
+            {
+              "@type": "HowToStep",
+              "text": "Preheat the oven to 325F**SEE NOTES, grease the inside of a 9&#215;5 loaf pan, and line with parchment paper. Make sure the paper comes up and over the two longest sides of the pan so it&#8217;s easy to lift out.",
+              "url": "https://butternutbakeryblog.com/pumpkin-bread-with-maple-glaze/#instruction-step-2"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "In a bowl, whisk together the dry ingredients (flour, baking soda, cinnamon, pumpkin pie spice, salt) and set aside.",
+              "url": "https://butternutbakeryblog.com/pumpkin-bread-with-maple-glaze/#instruction-step-3"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Using an electric mixer or a whisk, mix together the sugars, pumpkin, and oil until fully combined. Then mix in the eggs and vanilla.",
+              "url": "https://butternutbakeryblog.com/pumpkin-bread-with-maple-glaze/#instruction-step-4"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Mix in half of the dry ingredients, then the milk, and then the rest of the dry ingredients until you get a smooth batter.",
+              "url": "https://butternutbakeryblog.com/pumpkin-bread-with-maple-glaze/#instruction-step-5"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Pour it into the prepared pan and spread it even. ",
+              "url": "https://butternutbakeryblog.com/pumpkin-bread-with-maple-glaze/#instruction-step-6"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Take the streusel out of the fridge and break it up using a knife or fork to create uniform crumps.",
+              "url": "https://butternutbakeryblog.com/pumpkin-bread-with-maple-glaze/#instruction-step-7"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Completely cover the top of the batter in streusel and bake for 1 hr and 20 minutes or until a toothpick in the middle comes out clean. If it needs more time, keep adding 5 minutes until it&#8217;s ready. ",
+              "url": "https://butternutbakeryblog.com/pumpkin-bread-with-maple-glaze/#instruction-step-8"
+            }
+          ]
+        },
+        {
+          "@type": "HowToSection",
+          "name": "Maple Glaze",
+          "itemListElement": [
+            {
+              "@type": "HowToStep",
+              "text": "While the bread bakes, mix together the powdered sugar and maple syrup. ",
+              "url": "https://butternutbakeryblog.com/pumpkin-bread-with-maple-glaze/#instruction-step-9"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "With the bread fresh from the oven, pour the glaze on top of the hot loaf. ",
+              "url": "https://butternutbakeryblog.com/pumpkin-bread-with-maple-glaze/#instruction-step-10"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Let the pumpkin bread cool for about 20 minutes then remove from the pan and slice. Serve warm or store in an air tight container in the fridge. Enjoy!",
+              "url": "https://butternutbakeryblog.com/pumpkin-bread-with-maple-glaze/#instruction-step-11"
+            }
+          ]
+        }
+      ],
+      "prepTime": "PT1H",
+      "cookTime": "PT1H20M",
+      "totalTime": "PT2H20M",
+      "recipeYield": [
+        "1",
+        "1 loaf"
+      ],
+      "image": [
+        "https://butternutbakeryblog.com/wp-content/uploads/2018/09/Pumpkin-Bread-Texture-225x225.jpg",
+        "https://butternutbakeryblog.com/wp-content/uploads/2018/09/Pumpkin-Bread-Texture-260x195.jpg",
+        "https://butternutbakeryblog.com/wp-content/uploads/2018/09/Pumpkin-Bread-Texture-320x180.jpg",
+        "https://butternutbakeryblog.com/wp-content/uploads/2018/09/Pumpkin-Bread-Texture.jpg"
+      ],
+      "url": "https://butternutbakeryblog.com/pumpkin-bread-with-maple-glaze/"
+    }
+  ],
+  "photo_urls": [
+    "https://butternutbakeryblog.com/wp-content/uploads/2018/09/Pumpkin-Bread-Texture-225x225.jpg",
+    "https://butternutbakeryblog.com/wp-content/uploads/2018/09/Pumpkin-Bread-Texture-260x195.jpg",
+    "https://butternutbakeryblog.com/wp-content/uploads/2018/09/Pumpkin-Bread-Texture-320x180.jpg",
+    "https://butternutbakeryblog.com/wp-content/uploads/2018/09/Pumpkin-Bread-Texture.jpg",
+    "https://butternutbakeryblog.com/wp-content/uploads/2018/09/Pumpkin-Bread-Stack.jpg"
+  ],
+  "page_text": "Published: September 30, 2025\nPumpkin Bread with Maple Glaze\nBy Jenna Barnard\nPrep 30 min 30 minutes\nCooling Time 30 min 30 minutes\nCook 1 h 20 min 1 hour 20 minutes\nTotal 2 h 20 min 2 hours 20 minutes\nMoist pumpkin bread with a crunchy pumpkin spice streusel topping and maple glaze. It's seriously the BEST pumpkin bread recipe!\nJump To Recipe Rate & Review\nThis post may include affiliate links, please see our privacy policy for details.\nThis is seriously the best pumpkin bread recipe EVER. Not only is it incredibly moist, but it also has a crunchy pumpkin spice streusel topping and a sticky maple glaze. It’s also SO easy to make and you don’t even need a mixer! So grab a bowl and a whisk because you’re about to make some life-changing pumpkin bread.\nHOW TO MAKE PUMPKIN BREAD\nI first created this recipe before I even started Butternut Bakery. At that time, I honestly wasn’t too impressed with how it turned out. The streusel topping was too dry, the edges baked too fast, and it didn’t have that spongy and moist texture that good pumpkin bread should have.\nFlash forward a couple years and here we are with the best pumpkin bread I’ve ever had! I know I keep saying that but it’s no joke. It’s just perfect in every way.\nNot only that, but it’s SO easy to make and the ingredients are very simple. For the batter, you will just need:\n15 oz can of pure pumpkin puree (NOT pumpkin pie filling. The only ingredient should be pumpkin.)\nGranulated sugar\nBrown sugar\nVegetable oil\nEggs\nVanilla extract\nMilk (regular or any dairy free version)\nAll purpose flour\nBaking soda\nCinnamon\nPumpkin pie spice\nSalt\nFirst, whisk together all of the dry ingredients in a small bowl. These are all in the lower half of the ingredients list starting with the flour.\nIn a larger bowl, whisk together the pumpkin, sugar, brown sugar, and vegetable oil. Mix until smooth then whisk in the eggs and vanilla.\nDump in half of the dry ingredients and mix to combine. If it gets too thick, switch to a rubber spatula. Once that’s almost mixed in, pour in the milk. Any milk will work here. I’ve used whole milk, almond milk, and coconut milk and they’ve all worked the same.\nOnce smooth, mix in the last half of the dry ingredients until completely combined. If it as a few small lumps, that’s totally fine.\nPour it into a 9×5 bread loaf pan and spread even. Before popping it in the oven, this is where we sprinkle on the streusel topping.\nBut before we get there, let’s talk about what makes this pumpkin bread so moist. First and foremost, the pumpkin. That’s one of the major changes I made to create a super moist pumpkin bread. Adding a bit more pumpkin enhanced the flavor and texture without leaving it too soft or mushy.\nAnother change was the sugar. Since pumpkin is pretty bland on it’s own, I added just a little bit more sugar to help balance out the extra pumpkin.\nOil also plays a huge role in the texture of this bread. When I can, I love baking with oil because it keeps cakes moist for such a long time. Since there’s a ton of other flavors going on in this pumpkin bread recipe, it masks the oil flavor. That’s why it isn’t commonly used in vanilla cakes because without extra flavors, it would just taste like an oil cake.\nBut not to worry! The oil does all the heavy lifting in making this pumpkin bread extra moist while the other ingredients bring in tons of delicious pumpkin bread flavor.\nPUMPKIN BREAD WITH STREUSEL TOPPING\nWe can’t forget about the delicious streusel topping on this pumpkin bread! It’s crunchy, sweet, and sneaks in just a bit more of that warm pumpkin flavor.\nMaking the streusel is the very first step in this recipe because it needs just a few minutes to chill in the fridge. As I mentioned earlier, the first round of this recipe left me with a dry and crumbly topping. This time around, I added a bit more butter to help soften the texture.\nBecause of this, the streusel mixture is too wet when first mixed together. Once you’ve mixed together the butter, sugars, flour, and spices, pop the bowl in the fridge while you make the pumpkin bread batter. By the time that’s done, the streusel should be at the perfect consistency.\nWhen it’s fresh from the fridge, there will be varying sizes of large and small clumps. Use a knife or fork to break it up into somewhat uniform pieces (see picture above). This uniformity will allow the bread to rise evenly.\nCompletely cover the batter in streusel to where you can hardly even see it underneath. I find the best way to do this is by scooping some up in a spoon and then push the streusel off of the spoon and onto the batter with your finger. You have more control this way.\nOnce baked, it’s time for the maple glaze on top! This is the glue that holds the streusel together so it doesn’t all crumble off. Plus, it’s so easy to make because all you need are two ingredients; powdered sugar and maple syrup.\nMake sure to use REAL maple syrup here. It’s a thinner consistency so it mixes and pours much easier, getting into every crevice of the streusel topping. Regular maple syrup will also work, but I definitely recommend the real deal stuff for both flavor and consistency.\nHOW TO BAKE MOIST PUMPKIN BREAD\nIt is so satisfying to watch this pumpkin bread rise in the oven. It comes out with a perfect dome top and looks so pretty!\nThe baking process plays a major role in nailing that moist texture. The old version of this recipe was baked at 350F for about 45 minutes, creating a moist center but edges that were just too over baked.\nThis new and improved recipe is baked low and slow at 325F for 1 hour and 15 minutes. I’ve baked this pumpkin bread so many times and in a couple different ovens but it’s always perfectly baked right at 1 hour and 15 minutes. Never more. Never less.\nHOW DO YOU KNOW WHEN PUMPKIN BREAD IS DONE?\nAlthough I would still keep an eye on it. When there’s about 10 minutes left, test the center with a toothpick. Keep baking if it comes out with wet batter. You’ll know it’s done when it’s risen to a dome shape and a toothpick in the center comes out with a few moist crumbs.\nThe streusel around the edges should also be a nice golden brown color. The edges will bake faster than the center, so the streusel will look a little lighter in the middle.\nTHE BEST BAKING PAN FOR PUMPKIN BREAD\nFor the best results, bake in a light-colored aluminum loaf pan . Not only are they the best for breads and loaves, but it’s also a good rule of thumb for just about any other dessert. This type of aluminum conducts heat very well as it heats up and cools down fast without getting too hot.\nIf you don’t have this type of loaf pan, I highly recommend cake strips . Dampen with cold water and wrap around the loaf pan before baking. It cools down the edges so that they don’t get too hot or heat too quickly, allowing the entire loaf to bake at the same rate.\nHOW TO STORE PUMPKIN BREAD\nTo store it, there are two main options. You can keep the bread in the pan untouched and wrap it in aluminum foil OR, if it’s already been sliced into, store in an air-tight container.\nEither way, keep the bread in the fridge for up to 10 days. When you want a slice, just pop it in the microwave for about 15 seconds and it’s good as new!\nBecause this is an oil-based cake, it stays moist for all 10 days. Honestly, it won’t even last that long because it’ll be gobbled up by then! But if you have any questions about baking or storing you pumpkin bread, feel free to leave a comment below.\nFor more fall dessert recipes, check out my:\nPumpkin Cinnamon Rolls\nPumpkin Cheesecake Cookies\nPecan Crusted Cinnamon Pie\nVegan and Gluten Free Apple Crisp\nMaple Snickerdoodles\nCream Cheese Frosted Pumpkin Bread\nPumpkin Cheesecake\nChewy Spice Cookies\nMake sure to tag me @butternutbakery on Instagram and comment below if you make this Pumpkin Bread recipe. To pin this recipe and save it for later, you can use the button on the recipe card, the buttons above or below this post, or on any of the photos above. Happy baking!\nWatch how to make this pumpkin bread:\nGet my Top 10 Recipes ebook, free!\nJoin the newsletter and I’ll send it straight to your inbox.\nPrint\nIngredients\nPumpkin Spice Streusel\n1/4 cup (55g) unsalted butter, melted\n1/2 cup (65g) all-purpose flour\n1/4 cup (50g) light brown sugar, packed\n2 tbsp granulated sugar\n1/2 tsp pumpkin pie spice\nPumpkin Bread\n1 15oz can pure pumpkin puree *SEE NOTES\n1 cup (200g) granulated sugar\n1/2 cup (100g) light brown sugar, packed\n1/2 cup (100ml) vegetable oil\n2 large eggs\n1/2 tsp vanilla extract\n1/2 cup (110ml) milk\n1 3/4 cups (230g) all-purpose flour\n1 tsp baking soda\n1 tsp cinnamon\n3/4 tsp pumpkin pie spice\n1/2 tsp kosher salt\nMaple Glaze\n1/2 cup (60g) powdered sugar\n1/4 cup (85g) pure maple syrup\nCook Mode Prevent your screen from going dark\nInstructions\nPumpkin Spice Streusel\nIn a small bowl, mix together all of the ingredients and place in the fridge while you make the pumpkin bread.\nPumpkin Bread\nPreheat the oven to 325F**SEE NOTES, grease the inside of a 9×5 loaf pan, and line with parchment paper. Make sure the paper comes up and over the two longest sides of the pan so it’s easy to lift out.\nIn a bowl, whisk together the dry ingredients (flour, baking soda, cinnamon, pumpkin pie spice, salt) and set aside.\nUsing an electric mixer or a whisk, mix together the sugars, pumpkin, and oil until fully combined. Then mix in the eggs and vanilla.\nMix in half of the dry ingredients, then the milk, and then the rest of the dry ingredients until you get a smooth batter.\nPour it into the prepared pan and spread it even.\nTake the streusel out of the fridge and break it up using a knife or fork to create uniform crumps.\nCompletely cover the top of the batter in streusel and bake for 1 hr and 20 minutes or until a toothpick in the middle comes out clean. If it needs more time, keep adding 5 minutes until it’s ready.\nMaple Glaze\nWhile the bread bakes, mix together the powdered sugar and maple syrup.\nWith the bread fresh from the oven, pour the glaze on top of the hot loaf.\nLet the pumpkin bread cool for about 20 minutes then remove from the pan and slice. Serve warm or store in an air tight container in the fridge. Enjoy!\nEquipment\nLoaf Cake Container\nBuy Now\nMixing Bowls\nBuy Now\nNotes\nPUMPKIN PUREE – Make sure to use pumpkin PUREE and not pumpkin pie filling. I also recommend using Libby’s pumpkin as some other canned pumpkin puree brands are mislabeled and are actually made with a blend of different squashes. So different brands of canned pumpkin can contain different levels of moisture. For consistency, I always use Libby’s (not sponsored).\nBAKING TEMPERATURE – First, make sure you are using a 9×5 loaf pan and not a 1 pound loaf pan as there is a slight size difference that can affect how the bread bakes. I’ve also had some readers say that they struggled with the bake and their pumpkin bread turned out underdone. After some investigation, this is likely due to the oven temperature. Some ovens just run cooler than the preheated temperature (whether by fault or by brand), so if you ever feel like you have to add even more time on to your bakes, I suggest baking this bread at 350F instead.\nCooling Time: 30 minutes\nRecipe Card powered by\nRate & Review Cancel reply\nMai\n3.12.26\ni made this twice and it is so good and so moist, i loved it! 🙂\none recommendation i have is adding ¼ tsp kosher salt to the streusel; it enhanced the flavor sooo much!\nsome other changes i made that came out nicely (in case others are thinking the same):\n-reduced granulated sugar in loaf batter by 50g\n-browned 142g butter instead of using oil\n-used 1 tsp kosher salt in the loaf batter instead of ½ tsp\nalso don’t use greek yogurt thinking it will make the bread more moist; it is already super moist due to the pumpkin, and doing so will just cause the loaf to sink and become very dense (at least in my experience)\nthank you for the recipe! your loafs never fail me <3\nReply\nYou May Also Like\nBars and Brownies Gluten Free Pumpkin Bars These gluten free pumpkin bars are super moist and smothered in a rich maple cream cheese frosting. They're the perfect dessert to… See Recipe\nPies, Tarts, and Crisps No Bake Pumpkin Cookie Pie This no bake pumpkin pie is made extra special with layers of gingersnap cookies all throughout! With alternating layers of filling and… See Recipe\nNo Bake Toasted Marshmallow Pumpkin Ice Cream This no churn toasted marshmallow pumpkin ice cream is unbelievably creamy, packed with warm pumpkin spice, and swirled with ribbons of gooey… See Recipe\nCake Recipes Pumpkin Coffee Cake This pumpkin coffee cake has a ridiculously moist, tender pumpkin cake layer that’s more reminiscent of a soft pumpkin bar than a… See Recipe",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://butternutbakeryblog.com/pumpkin-bread-with-maple-glaze/"
+}

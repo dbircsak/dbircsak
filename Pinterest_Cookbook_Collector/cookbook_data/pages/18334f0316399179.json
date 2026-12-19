@@ -1,0 +1,127 @@
+{
+  "recipe_id": "18334f0316399179",
+  "source_url": "http://www.thecountrycook.net/crock-pot-mississippi-pot-roast/",
+  "boards": [
+    "Food"
+  ],
+  "pins": [
+    {
+      "board": "Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909830711377/",
+      "pin_title": "This may contain: the food is cooked and ready to be eaten in the crock pot for dinner"
+    }
+  ],
+  "collected_at": "2026-12-19T06:02:03.325994+00:00",
+  "page_title": "Mississippi Pot Roast - The Country CookFacebookPinterestInstagramRSSTikTokSearchToggle MenuSearchFacebookInstagramPinterestYouTubeTikTokToggle Menu CloseSearch",
+  "publisher": "The Country Cook",
+  "canonical_hint": "https://www.thecountrycook.net/crock-pot-mississippi-pot-roast/",
+  "recipe_data": [
+    {
+      "name": "Mississippi Pot Roast (+ Video)",
+      "description": "Crock Pot Mississippi Pot Roast is slow cooker goodness! Chuck roast combined with ranch dressing mix, onion soup mix, butter and peperoncini.",
+      "author": {
+        "@type": "Person",
+        "name": "Brandie Skibinski",
+        "url": "https://www.thecountrycook.net/author/"
+      },
+      "recipeIngredient": [
+        "2 Tablespoons olive oil ((or vegetable oil))",
+        "2-3 pound chuck roast",
+        "salt and pepper ((to taste))",
+        "1 packet ranch dressing mix",
+        "1 packet dry onion soup mix ((or au jus gravy mix))",
+        "1/2 cup (1 stick) salted butter",
+        "8 peperoncini peppers"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Heat up a large skillet on high. Add 2 Tablespoons olive oil to hot skillet. You want it really hot here to brown or &quot;sear&quot; the beef quickly. This can also be done in your slow cooker if you have the sear or saute option.",
+          "name": "Heat up a large skillet on high. Add 2 Tablespoons olive oil to hot skillet. You want it really hot here to brown or &quot;sear&quot; the beef quickly. This can also be done in your slow cooker if you have the sear or saute option.",
+          "url": "https://www.thecountrycook.net/crock-pot-mississippi-pot-roast/#wprm-recipe-20880-step-0-0",
+          "image": "https://www.thecountrycook.net/wp-content/uploads/2022/03/IMG_3171-scaled.jpg",
+          "video": {
+            "@id": "#wprm-recipe-20880-step-0-0"
+          }
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Take a paper towel and make sure you dry both sides of the 2-3 pound chuck roast. Season with a little bit of salt and pepper. Once the skillet is nice and hot, add the roast. Using tongs, flip the meat over and sear the other side of the roast for another 2-3 minutes.",
+          "name": "Take a paper towel and make sure you dry both sides of the 2-3 pound chuck roast. Season with a little bit of salt and pepper. Once the skillet is nice and hot, add the roast. Using tongs, flip the meat over and sear the other side of the roast for another 2-3 minutes.",
+          "url": "https://www.thecountrycook.net/crock-pot-mississippi-pot-roast/#wprm-recipe-20880-step-0-1",
+          "image": "https://www.thecountrycook.net/wp-content/uploads/2022/03/browning-chuck-roast-in-a-crock-pot-scaled.jpg",
+          "video": {
+            "@id": "#wprm-recipe-20880-step-0-1"
+          }
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Transfer meat to slow cooker. Sprinkle 1 packet ranch dressing mix and 1 packet dry onion soup mix over pot roast. Top with 1/2 cup (1 stick) salted butter then place 8 peperoncini peppers on and around the roast.",
+          "name": "Transfer meat to slow cooker. Sprinkle 1 packet ranch dressing mix and 1 packet dry onion soup mix over pot roast. Top with 1/2 cup (1 stick) salted butter then place 8 peperoncini peppers on and around the roast.",
+          "url": "https://www.thecountrycook.net/crock-pot-mississippi-pot-roast/#wprm-recipe-20880-step-0-2",
+          "image": "https://www.thecountrycook.net/wp-content/uploads/2022/03/mississippi-pot-roast-scaled.jpg",
+          "video": {
+            "@id": "#wprm-recipe-20880-step-0-2"
+          }
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Cover and cook on low for 8 hours. DO NOT open the lid. It’s tempting but leave it alone unless you want tough meat.",
+          "name": "Cover and cook on low for 8 hours. DO NOT open the lid. It’s tempting but leave it alone unless you want tough meat.",
+          "url": "https://www.thecountrycook.net/crock-pot-mississippi-pot-roast/#wprm-recipe-20880-step-0-3",
+          "video": {
+            "@id": "#wprm-recipe-20880-step-0-3"
+          }
+        },
+        {
+          "@type": "HowToStep",
+          "text": "After it has cooked, take two forks and start shredding the meat. Discard any big fatty pieces. Then serve.",
+          "name": "After it has cooked, take two forks and start shredding the meat. Discard any big fatty pieces. Then serve.",
+          "url": "https://www.thecountrycook.net/crock-pot-mississippi-pot-roast/#wprm-recipe-20880-step-0-4",
+          "image": "https://www.thecountrycook.net/wp-content/uploads/2015/04/Mississippi-Pot-Roast-1.jpg",
+          "video": {
+            "@id": "#wprm-recipe-20880-step-0-4"
+          }
+        }
+      ],
+      "prepTime": "PT10M",
+      "cookTime": "PT480M",
+      "totalTime": "PT490M",
+      "recipeYield": [
+        "6"
+      ],
+      "recipeCategory": [
+        "Main Course"
+      ],
+      "recipeCuisine": [
+        "American"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "calories": "214 kcal",
+        "carbohydrateContent": "7 g",
+        "fatContent": "20 g",
+        "saturatedFatContent": "10 g",
+        "cholesterolContent": "40 mg",
+        "sodiumContent": "1054 mg",
+        "servingSize": "1 serving"
+      },
+      "image": [
+        "https://www.thecountrycook.net/wp-content/uploads/2020/09/Crock-Pot-Mississippi-Pot-Roast.jpg",
+        "https://www.thecountrycook.net/wp-content/uploads/2020/09/Crock-Pot-Mississippi-Pot-Roast-500x500.jpg",
+        "https://www.thecountrycook.net/wp-content/uploads/2020/09/Crock-Pot-Mississippi-Pot-Roast-500x375.jpg",
+        "https://www.thecountrycook.net/wp-content/uploads/2020/09/Crock-Pot-Mississippi-Pot-Roast-480x270.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://www.thecountrycook.net/wp-content/uploads/2020/09/Crock-Pot-Mississippi-Pot-Roast.jpg",
+    "https://www.thecountrycook.net/wp-content/uploads/2020/09/Crock-Pot-Mississippi-Pot-Roast-500x500.jpg",
+    "https://www.thecountrycook.net/wp-content/uploads/2020/09/Crock-Pot-Mississippi-Pot-Roast-500x375.jpg",
+    "https://www.thecountrycook.net/wp-content/uploads/2020/09/Crock-Pot-Mississippi-Pot-Roast-480x270.jpg"
+  ],
+  "page_text": "PIN RECIPE RECIPE CARD EMAIL RECIPE\nMississippi pot roast is a classic slow cooker recipe that is made with beef chuck roast, ranch dressing mix, onion soup mix, butter, and peperoncini peppers.\nAn Easy, Flavorful Pot Roast Recipe\nThis Mississippi pot roast recipe might be the best pot roast recipe you ever try! If you haven’t made this yet, you absolutely must give it a chance. The meat comes out so tender and incredibly flavorful! Over the years, it has become my family’s go-to pot roast recipe! If you are looking for a serious comfort meal, then this Mississippi Pot Roast is for you!\nI have been making this recipe for years, thank you for providing such an easy, delicious recipe! It is a staple in our household!\n– Monica\nFrequently Asked Questions\nCan you cook Mississippi Pot Roast on high?\nNo. The meat comes out so tender and buttery by cooking it low and slow in the crock pot. Cooking it too quickly will result in a tough cut of meat that does not shred easily. Also, keep the lid on while cooking. Don’t keep lifting it and messing with the meat. This will result in tough meat that is hard to shred.\nDo I have to use packet seasonings?\nOf course not! Try making your own Homemade Ranch Seasoning and your own Homemade Dry Onion Soup Mix . You’ll need about 2 Tablespoons of the ranch seasoning and about 3 Tablespoons of the onion soup mix for this recipe. This will also help you control the amount of sodium in the recipe as well.\nCan I use margarine instead of real butter?\nIt’s not recommended. The butter adds a lot of flavor to this. Margarine is basically oil. Use the real stuff here.\nWhat can I serve with Mississippi pot roast?\nMississippi pot roast is delicious served with Crock Pot Mashed Potatoes , rice, pasta, or vegetables like carrots, green beans, or broccoli. You can also serve it with a side of crusty bread, Butter Swim Biscuits or rolls to sop up the flavorful cooking juices.\nCan I use another cut of meat?\nA sirloin tip or rump roast will work. You want a cut of meat that will shred after it is finished cooking.\nDo I have to use the pepperoncini peppers?\nThey really add a lot of flavor to this dish so I wouldn’t skip them. It doesn’t add spiciness like you think it would. If you absolutely insist on substituting you can try using some dill pickles and a bit of pickle juice.\nDo I need to add additional liquid?\nNo. Do not add additional liquids. The meat itself along with peperoncini and the melted butter will produce enough juices.\nCan you add potatoes and carrots?\nYes, you can add them in at the start of cooking.\nWhy is my Mississippi Pot Roast tough?\nIt hasn’t cooked long enough or you opened the lid while cooking. Refer to my answer above about cooking this low and slow. Trust me, you just cannot rush this or you’ll be severely disappointed. And do not open the lid while cooking as this also disrupts the cooking process.\nCan this be frozen?\nLeftovers can be frozen. Just place in a freezer safe bag and remove all of the air. It will keep frozen for up to 2 months.\nIngredients Needed: (See Recipe Card Below For The Full Recipe)\nchuck roast – the chuck roast needs to be fresh and not frozen. So if yours is frozen, you will need to defrost it first.\nsalt and pepper – I will leave this up to your tastebuds. I lightly season both sides but if you don’t like the additional salt then leave it out.\nranch dressing mix – if you are sensitive to salt or have dietary concerns about sodium, use a lower sodium option. If you really want to have full control over the salt levels, try making the Homemade Ranch Dressing Mix .\nonion soup mix (or au jus gravy mix) – the same applies for this mix. Go for a lower sodium option if necessary. You can also make Homemade Onion Soup Mix so you can control the amount of salt.\nsalted butter – unsalted butter can be used. If you can find the Kerrygold garlic and herb butter, give that it try, it adds even more flavor. Do not use margarine – it has to be real butter.\npeperoncini peppers – these do not add spice, just flavor. If you want a bit of a kick of heat, try adding a bit of the juice from the peppers.\nHow To Make Mississippi Pot Roast\nPreheat a skillet\nHeat up a large skillet on high. Add oil to hot skillet. You want it really hot here to brown or “sear” the beef quickly. Note: I have one of the Ninja slow cookers that has a “stovetop” option, which means I can brown the meat all right in my crock pot and not dirty up any other dishes. However, if you are in a rush, just skip the browning step altogether.\nBrown the pot roast\nTake a paper towel and make sure you dry both sides of the pot roast (drying the meat helps it brown easier.) Then season with a little bit of salt and pepper. Once the skillet is nice and hot, add the roast. Allow the roast to cook for about 2-3 minutes until it is golden brown. The browning of the outside of the meat just adds flavor. Using tongs, flip the meat over and sear the other side of the roast for another 2-3 minutes.\nAdd butter and seasoning mixes\nTransfer meat to slow cooker. Sprinkle packets of dry ranch dressing and onion soup mixes over pot roast. Top with a stick of butter. Then place peppers on and around roast. Note: This butter is a Kerrygold garlic & herb butter. The sticks were on sale at Kroger so I had picked up a bunch. But a regular stick of salted butter (not margarine) will still work perfectly in this.\nCover and cook (do not uncover while cooking)\nCover and cook on low for 8 hours. You don’t add any other liquid to this. The meat will create it’s own juices at it cooks. DO NOT remove the lid while cooking.\nShred meat then serve\nNow all you need to do is take two forks and start shredding the meat. Discard any big fatty pieces. If you want, you can cut up the peppers and stir those into the meat mixture. I ate mine with the peppers but didn’t cut them up into the meat to serve. Serve on mashed potatoes, rice or on a roll with a slice of provolone or mozzarella cheese.\nCraving More Recipes?\nCrock Pot Mississippi Meatloaf\nCrock Pot Mississippi Pork Roast\nCrock Pot Mississippi Turkey Breast\nCrock Pot Mississippi Whole Roast Chicken\nCrock Pot Mississippi Country Style Ribs\nCrock Pot Mississippi Chicken\nCrock Pot Mississippi Pork Chops\nCrock Pot Mississippi Meatballs\nCrock Pot Mississippi Lit’l Smokies\nCrock Pot Mississippi Kielbasa\nMississippi Pot Roast (+ Video)\nCrock Pot Mississippi Pot Roast is slow cooker goodness! Chuck roast combined with ranch dressing mix, onion soup mix, butter and peperoncini.\n606 Reviews\nPrint Pin Rate\nPrep Time: 10 minutes minutes\nCook Time: 8 hours hours\nTotal Time: 8 hours hours 10 minutes minutes\nServings: 6\nAuthor: Brandie Skibinski\nCook Mode Prevent your screen from going dark\nIngredients\n▢ 2 Tablespoons olive oil (or vegetable oil)\n▢ 2-3 pound chuck roast\n▢ salt and pepper (to taste)\n▢ 1 packet ranch dressing mix\n▢ 1 packet dry onion soup mix (or au jus gravy mix)\n▢ ½ cup (1 stick) salted butter\n▢ 8 peperoncini peppers\nInstructions\nHeat up a large skillet on high. Add 2 Tablespoons olive oil to hot skillet. You want it really hot here to brown or \"sear\" the beef quickly. This can also be done in your slow cooker if you have the sear or saute option.\nTake a paper towel and make sure you dry both sides of the 2-3 pound chuck roast . Season with a little bit of salt and pepper . Once the skillet is nice and hot, add the roast. Using tongs, flip the meat over and sear the other side of the roast for another 2-3 minutes.\nTransfer meat to slow cooker. Sprinkle 1 packet ranch dressing mix and 1 packet dry onion soup mix over pot roast. Top with 1/2 cup (1 stick) salted butter then place 8 peperoncini peppers on and around the roast.\nCover and cook on low for 8 hours. DO NOT open the lid. It’s tempting but leave it alone unless you want tough meat.\nAfter it has cooked, take two forks and start shredding the meat. Discard any big fatty pieces. Then serve.\nVideo\nNotes\nPlease refer to my FAQ’s (Frequently Asked Questions) and ingredient list above for other substitutions or for the answers to the most common questions.\nDo not rush this recipe. Do not cook on high. This will only work when cooked slowly on low. And definitely do not open the lid (trust me, this makes a difference!)\nCourse: Main Course\nCuisine: American\nNutrition\nCalories: 214 kcal | Carbohydrates: 7 g | Fat: 20 g | Sodium: 1054 mg\nNutritional Disclaimer\n“The Country Cook” is not a dietician or nutritionist, and any nutritional information shared is an estimate. If calorie count and other nutritional values are important to you, we recommend running the ingredients through whichever online nutritional calculator you prefer. Calories and other nutritional values can vary quite a bit depending on which brands were used.\nDid you make this recipe? Share it on Instagram @thecountrycook and mention us #thecountrycook !\nOriginally published: April 2015\nUpdated photos & republished: May 2025\nRelated Posts:\n75 Fall Crock Pot Dinners\nCrock Pot Mississippi Meatloaf\nCrock Pot Mississippi Meatballs\nSlow Cooker French Onion Soup\nLeave a Reply Cancel reply\n712 Comments\nI didn’t realize until I started it this morning that I bought sliced peperoncinis. Too early to head to the store- I’m going to give it a shot. How do you think it will turn out?\nReply\nHad made the Mississippi Pot Roast last night. It was a hit, so flavorful and tender. I used a 6.5 pound roast and slow cooked on low for 6 hours, then turned to high for another two hours. I also used two sticks of butter due to the size of the roast. It made a lot of juice. Even my finnicky grandson loved it and went back for seconds! Thank you Country Cook!\nReply\nThis is a fantastic recipe ! Bring on the mashed potatoes and roasted veggie sides and you have awesome Sunday dinner !\nReply\nFirst time making and is definitely going in the rotation. So easy and flavorful. Added carrots and served over mashed potatoes!\nReply\nDid you cook the carrots the whole time? If not, when did you add them?\nReply\nThe recipe was so easy and so delicious! Thank for sharing!\nReply\nSo happy to hear that Julie! Thank you so much for taking the time to come back and comment!\nReply\nI have made this recipe several times over the past 2 years and I love the flavor and it turns out great every time.\nReply\nFantastic! Did not have the herb butter so I added a tablespoon of Herbs from Provence on top of the butter. Total home run recipe! Thanks for sharing.\nReply",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://www.thecountrycook.net/crock-pot-mississippi-pot-roast/"
+}

@@ -1,0 +1,165 @@
+{
+  "recipe_id": "9b6101e04bd1806f",
+  "source_url": "https://krystelscooking.com/sheet-pan-lemon-herb-chicken-and-vegetables/",
+  "boards": [
+    "Healthy Food"
+  ],
+  "pins": [
+    {
+      "board": "Healthy Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909840865024/",
+      "pin_title": "Sheet Pan Lemon Herb Chicken and Vegetables"
+    }
+  ],
+  "collected_at": "2026-12-19T05:55:30.155602+00:00",
+  "page_title": "Sheet Pan Lemon Herb Chicken and Vegetables - Krystel's Cooking",
+  "publisher": "Krystel's Cooking",
+  "canonical_hint": "https://krystelscooking.com/sheet-pan-lemon-herb-chicken-and-vegetables/",
+  "recipe_data": [
+    {
+      "name": "Sheet Pan Lemon Herb Chicken and Vegetables",
+      "author": {
+        "@id": "http://ufj.ipd.mybluehost.me/#/schema/person/3071c5c98bd0a2d8d3690036af853dfa"
+      },
+      "recipeIngredient": [
+        "1 lb chicken breast (boneless and skinless cut into 1 ½ inch pieces)",
+        "1 tablespoon dried parsley",
+        "2 teaspoons Italian seasoning",
+        "1 teaspoon minced garlic",
+        "1/2 teaspoon onion powder",
+        "1 teaspoon paprika",
+        "1/2 teaspoon seasoned salt",
+        "1/4 teaspoon pepper",
+        "2 lemons",
+        "5 tablespoons olive oil divided",
+        "1 cup baby carrots (cut in halves)",
+        "1-1/2 cups baby golden potatoes (halved)",
+        "1 cup broccoli florets",
+        "1/2 tablespoon minced garlic (for broccoli)"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Pat the chicken breasts dry with a paper towel, then cut into 1 ½-inch chunks and transfer to a large mixing bowl.",
+          "name": "Pat the chicken breasts dry with a paper towel, then cut into 1 ½-inch chunks and transfer to a large mixing bowl.",
+          "url": "https://krystelscooking.com/sheet-pan-lemon-herb-chicken-and-vegetables/#wprm-recipe-5839-step-0-0"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "In a small bowl, mix together parsley, Italian seasoning, onion powder, paprika, seasoned salt, and black pepper.",
+          "name": "In a small bowl, mix together parsley, Italian seasoning, onion powder, paprika, seasoned salt, and black pepper.",
+          "url": "https://krystelscooking.com/sheet-pan-lemon-herb-chicken-and-vegetables/#wprm-recipe-5839-step-0-1"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Add half of this blend to the chicken, along with 2 tablespoons of olive oil, minced garlic, lemon zest, and lemon juice.",
+          "name": "Add half of this blend to the chicken, along with 2 tablespoons of olive oil, minced garlic, lemon zest, and lemon juice.",
+          "url": "https://krystelscooking.com/sheet-pan-lemon-herb-chicken-and-vegetables/#wprm-recipe-5839-step-0-2"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Stir everything well to coat the chicken evenly. Cover the bowl and refrigerate for 30 minutes to marinate.",
+          "name": "Stir everything well to coat the chicken evenly. Cover the bowl and refrigerate for 30 minutes to marinate.",
+          "url": "https://krystelscooking.com/sheet-pan-lemon-herb-chicken-and-vegetables/#wprm-recipe-5839-step-0-3"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Preheat your oven to 425°F and line a large baking sheet with parchment paper for easier cleanup. Slice the baby carrots in half lengthwise and cut the baby Yukon gold potatoes in half (or quarters if they’re large).",
+          "name": "Preheat your oven to 425°F and line a large baking sheet with parchment paper for easier cleanup. Slice the baby carrots in half lengthwise and cut the baby Yukon gold potatoes in half (or quarters if they’re large).",
+          "url": "https://krystelscooking.com/sheet-pan-lemon-herb-chicken-and-vegetables/#wprm-recipe-5839-step-0-4"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Add the carrots and potatoes to the baking sheet along with 2 more tablespoons of olive oil and most of the remaining seasoning mix (save about 1 teaspoon). Toss until the vegetables are well coated, then roast in the oven for 20 minutes.",
+          "name": "Add the carrots and potatoes to the baking sheet along with 2 more tablespoons of olive oil and most of the remaining seasoning mix (save about 1 teaspoon). Toss until the vegetables are well coated, then roast in the oven for 20 minutes.",
+          "url": "https://krystelscooking.com/sheet-pan-lemon-herb-chicken-and-vegetables/#wprm-recipe-5839-step-0-5"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "While that’s baking, chop the broccoli into bite-sized florets.",
+          "name": "While that’s baking, chop the broccoli into bite-sized florets.",
+          "url": "https://krystelscooking.com/sheet-pan-lemon-herb-chicken-and-vegetables/#wprm-recipe-5839-step-0-6"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Once the 20 minutes are up, remove the baking sheet from the oven.",
+          "name": "Once the 20 minutes are up, remove the baking sheet from the oven.",
+          "url": "https://krystelscooking.com/sheet-pan-lemon-herb-chicken-and-vegetables/#wprm-recipe-5839-step-0-7"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Give the carrots and potatoes a quick stir and move them to one side of the pan. On the other side, add the broccoli and a bit more minced garlic.",
+          "name": "Give the carrots and potatoes a quick stir and move them to one side of the pan. On the other side, add the broccoli and a bit more minced garlic.",
+          "url": "https://krystelscooking.com/sheet-pan-lemon-herb-chicken-and-vegetables/#wprm-recipe-5839-step-0-8"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Drizzle with the last tablespoon of olive oil and sprinkle with the remaining seasoning. Toss to coat and mix the broccoli in with the other vegetables if desired.",
+          "name": "Drizzle with the last tablespoon of olive oil and sprinkle with the remaining seasoning. Toss to coat and mix the broccoli in with the other vegetables if desired.",
+          "url": "https://krystelscooking.com/sheet-pan-lemon-herb-chicken-and-vegetables/#wprm-recipe-5839-step-0-9"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Take the marinated chicken out of the fridge and discard any excess marinade. Spread the chicken pieces across the pan, making sure they aren’t overlapping so they cook evenly.",
+          "name": "Take the marinated chicken out of the fridge and discard any excess marinade. Spread the chicken pieces across the pan, making sure they aren’t overlapping so they cook evenly.",
+          "url": "https://krystelscooking.com/sheet-pan-lemon-herb-chicken-and-vegetables/#wprm-recipe-5839-step-0-10"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Return the pan to the oven and roast for another 15-20 minutes, or until the chicken reaches an internal temperature of 165°F and the veggies are tender. For extra color and slight charring, switch the oven to broil on high for the last 1-2 minutes, keeping a close eye to prevent burning.",
+          "name": "Return the pan to the oven and roast for another 15-20 minutes, or until the chicken reaches an internal temperature of 165°F and the veggies are tender. For extra color and slight charring, switch the oven to broil on high for the last 1-2 minutes, keeping a close eye to prevent burning.",
+          "url": "https://krystelscooking.com/sheet-pan-lemon-herb-chicken-and-vegetables/#wprm-recipe-5839-step-0-11"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Remove from the oven and serve hot. Enjoy!",
+          "name": "Remove from the oven and serve hot. Enjoy!",
+          "url": "https://krystelscooking.com/sheet-pan-lemon-herb-chicken-and-vegetables/#wprm-recipe-5839-step-0-12"
+        }
+      ],
+      "prepTime": "PT20M",
+      "cookTime": "PT40M",
+      "totalTime": "PT60M",
+      "recipeYield": [
+        "4"
+      ],
+      "recipeCategory": [
+        "dinner"
+      ],
+      "recipeCuisine": [
+        "American"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "servingSize": "1 cup",
+        "calories": "351 kcal",
+        "carbohydrateContent": "16 g",
+        "proteinContent": "27 g",
+        "fatContent": "21 g",
+        "saturatedFatContent": "3 g",
+        "transFatContent": "0.01 g",
+        "cholesterolContent": "73 mg",
+        "sodiumContent": "461 mg",
+        "fiberContent": "5 g",
+        "sugarContent": "4 g",
+        "unsaturatedFatContent": "16 g"
+      },
+      "image": [
+        "https://krystelscooking.com/wp-content/uploads/2025/04/lemonherbchicken1.png",
+        "https://krystelscooking.com/wp-content/uploads/2025/04/lemonherbchicken1-500x500.png",
+        "https://krystelscooking.com/wp-content/uploads/2025/04/lemonherbchicken1-500x375.png",
+        "https://krystelscooking.com/wp-content/uploads/2025/04/lemonherbchicken1-480x270.png"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://krystelscooking.com/wp-content/uploads/2025/04/lemonherbchicken1.png",
+    "https://krystelscooking.com/wp-content/uploads/2025/04/lemonherbchicken1-500x500.png",
+    "https://krystelscooking.com/wp-content/uploads/2025/04/lemonherbchicken1-500x375.png",
+    "https://krystelscooking.com/wp-content/uploads/2025/04/lemonherbchicken1-480x270.png"
+  ],
+  "page_text": "Home » Recipes » Dinner » Sheet Pan Lemon Herb Chicken and Vegetables\nSheet Pan Lemon Herb Chicken and Vegetables\nby Krystel on April 25, 2025\nJump to Recipe\n5 Community Comments\nLemon Herb Sheet Pan Chicken: a Zesty Dinner Delight\nSheet Pan Lemon Herb Chicken and Vegetables\nHey there! I’m diving into the world of sheet pan meals today, and let me tell you, the lemon herb sheet pan chicken and vegetables is a game-changer. Imagine juicy chicken and vibrant veggies all cooked together on one pan – it’s the epitome of easy cooking merged with the zestful flavors of lemon, olive oil, and an array of fresh herbs. This isn’t just another weeknight dinner; it’s a zesty delight that promises to satisfy the whole family.\nThe beauty of sheet pan recipes lies in their simplicity and the magic of turning basic ingredients like boneless chicken breasts, baby carrots, and fresh parsley into a tender, flavorful feast. And let’s not forget the allure of using parchment paper for the easiest cleanup ever. Whether you’re pressed for time on a busy weeknight or looking to meal prep for the days ahead, this lemon chicken adventure is your ticket to an unfussy yet utterly scrumptious meal.\nKey Takeaways:\nSheet pan meals bring together ease and flavor, especially with lemon herb chicken and vegetables.\nFresh ingredients like lemon juice, olive oil, and herbs transform simple chicken into a juicy, zesty dinner.\nEfficiency and simplicity reign supreme with parchment-lined baking for quick prep and cleanup.\nIngredients Breakdown\nGathering all the right ingredients is like setting the stage for a flavor-packed show that is our lemon herb sheet pan chicken and vegetables. It’s all about keeping things simple yet utterly delicious. For this easy dinner delight, you’ll need boneless chicken breasts , cut into pieces perfect for soaking up our tantalizing marinade of fresh herbs , lemon zest , and fresh lemon juice , creating that irresistible lemon chicken everyone craves. I always lean towards olive oil for its health benefits and smooth taste, making it a staple in this recipe.\nNow, let’s talk veggies – baby carrots and baby golden potatoes add a colorful and nutritious contrast, but don’t hesitate to swap them with green beans or sweet potatoes b based on your preference or what you’ve got in the pantry. And, of course, a sprinkle of black pepper and a teaspoon of salt to bring out all those flavors. Imagine arranging this beautiful mix in a large bowl , then spreading it out on a parchment paper -lined baking pan for a cook that’s as easy as it is tasty. Perfect for meal prep or to dazzle the whole family on busy weeknights , it’s an easy sheet pan chicken dinner that’s versatile and loaded with zesty, herbal goodness.\nMarinating the Chicken\nImagine me in my cozy kitchen, surrounded by the vibrant colors of fresh herbs and the zesty scent of lemon zest filling the air. Marinating the chicken is like sending it on a flavor-packed vacation before it hits the baking pan. Here’s how I do it, and trust me, it makes all the difference. I take my tender chicken pieces, those boneless chicken breasts cut into bite-sized loveliness, and introduce them to a mix that’s all about bringing joy to your taste buds.\nIn a large bowl, vibrant fresh parsley meets the zesty kick of fresh lemon juice and lemon zest, alongside a chorus of my favorite herbs: aromatic Italian seasoning, a dash of black pepper, and just the right teaspoon of salt to wake everything up. I pour in that generous glug of olive oil, ensuring each chicken piece is coated in this herby, zesty pool of flavor. Next, we let time do its work. As those chicken pieces sit there, soaking up all that goodness, imagine the lemon slices gently imparting their citrusy essence, whispering secrets of zesty delight into the chicken.\nWhy rush? Let’s give it a good 30 minutes, or even longer if you’ve got time on your hands. This isn’t just marinating; it’s an infusion of flavors that promises tender chicken, bursting with the notes of lemon chicken whispered through every bite. The magic of those fresh herbs and the tang of lemon coming together in your dish will turn any weeknight dinner into a special occasion. This, my friends, is how simple ingredients like olive oil, lemon, and herbs transform easy cooking into an art form.\nTools For This Recipe\nBaking Sheet\nBuy Now →\ncutting board\nBuy Now →\nChef’s Knife\nBuy Now →\nmeasuring spoons\nBuy Now →\nPreparing Your Vegetables\nThe magic really happens with the veggies. I love tossing in bell peppers and brussels sprouts for their vibrant colors and incredible flavors. And who can resist the chance to create a rainbow on your baking pan with a variety of vegetables? Not me, that’s for sure. Each vegetable is like a paint stroke on our culinary canvas, bringing not just aesthetic appeal but a host of nutritional benefits. Now, the key to getting them perfectly roasted is all in the cut – keeping them uniform in size ensures they cook evenly, boasting that tender yet slightly crisp texture we all crave. Trust me, a little prep work here goes a long way in making our sheet pan dinner not just easy but downright delicious.\nLayering on the Baking Pan\nAfter marinating our tender chicken in a mix of fresh lemon juice, zest, and our favorite herbs, it’s time to bring it all together on our trusty baking pan. Now, this is where the magic happens. I always line my baking pan with parchment paper. Trust me, it’s a lifesaver for cleanup. Next, we’re going to arrange our lemon chicken and vegetables. But here’s the trick: You have to spread them out in a single layer . This isn’t just to make them look pretty; it’s crucial for ensuring everything cooks evenly.\nDrizzle a bit more olive oil over the top and maybe an extra squeeze of fresh lemon juice for good measure. That zesty lemon aroma mixed with olive oil and fresh herbs will fill your kitchen, making it hard to wait for dinner! And remember, keeping everything in a single layer means those chicken pieces reach the perfect internal temperature, making every bite juicy and safe to enjoy. Cooking should be easy, especially on busy weeknights, and this easy sheet pan chicken dinner is just that.\nRoasting to Perfection\nThe key is all in the details. Set your oven’s temperature to a cozy 425°F, ready to envelop our lemon herb chicken and vegetables in a warm hug. You’ll want to keep an eye on the clock, allowing them about 25-30 minutes of roasting time. This isn’t just about getting those veggies tender and the chicken pieces juicy; it’s about ensuring every bite is safe to savor. Grab that meat thermometer – our goal is an internal temperature of 165°F for our tender chicken. If it sings back with these numbers, congratulations! You’ve just nailed the perfect roast. This careful attention not only promises a deliciously easy dinner but guarantees that the whole family can enjoy this easy sheet pan chicken dinner worry-free.\nServing Suggestions\nSheet Pan Lemon Herb Chicken and Vegetables\nOnce you’ve got your lemon herb sheet pan chicken and vegetables all golden and fragrant out of the oven, you’re face-to-face with the delightful decision on how to serve it up. I love drizzling a bit more olive oil over the top right before serving; it adds an extra layer of richness that makes this easy dinner just a bit more special. And don’t even get me started on the zest! A light squeeze of fresh lemon juice over the entire pan can really elevate the flavors, making every bite burst with that zesty lemon chicken goodness.\nThinking about sides , I usually lean towards something like brown rice or quinoa. They’re perfect for soaking up all that juicy chicken and herb-infused goodness.\nFor a fresh twist , sprinkling some feta cheese or a handful of fresh parsley right before dishing it out can add a lovely pop of flavor and color.\nThe beauty of this meal is not just in its tender chicken and flavorful veggies, but in how it brings the whole family together over a meal that’s both nourishing and satisfying. It’s truly an easy sheet pan dinner that turns any busy weeknight into a delightful dinner experience.\nSheet Pan Suppers: Simplifying Your Weeknight Dinners\nAs we wrap up our lemony culinary adventure, let me leave you with this thought – sheet pan suppers are more than just meals; they’re a lifestyle solution tailor-made for the hustle and bustle of our lives. Coming home after a long day, the last thing any of us wants is to juggle multiple pots and pans or face a mountain of dishes. That’s where the brilliance of sheet pan recipes truly shines. Easy sheet pan chicken dinner like our lemon herb chicken not only promises a juicy chicken with vibrant vegetables but also easy cooking and even easier cleanup.\nImagine laying out all your favorite fresh herbs , succulent boneless chicken breasts , and a rainbow of veggies on a single baking pan , all coming together in perfect harmony. By mastering these sheet pan meals , you’re not just preparing delicious dinners; you’re reclaiming your evenings. As the oven does its magic, you’ll find extra moments to unwind or catch up with your whole family . And the best part? You’re only washing a parchment paper -lined large bowl and baking pan . So here’s to embracing the simplicity, flavor, and joy that easy sheet pan chicken dinner brings into our kitchens and lives, making every busy weeknight a bit more manageable and a lot more delicious.\n5 from 5 reviews\nSheet Pan Lemon Herb Chicken and Vegetables\nServings: 4\nPrep Time: 20 minutes mins\nCook Time: 40 minutes mins\nTotal Time: 1 hour hr\nAuthor: Krystel\nPrint Pin Rate\nIngredients\n½x 1x 2x\n▢ 1 lb chicken breast , boneless and skinless cut into 1 ½ inch pieces\n▢ 1 tablespoon dried parsley\n▢ 2 teaspoons Italian seasoning\n▢ 1 teaspoon minced garlic\n▢ 1/2 teaspoon onion powder\n▢ 1 teaspoon paprika\n▢ 1/2 teaspoon seasoned salt\n▢ 1/4 teaspoon pepper\n▢ 2 lemons\n▢ 5 tablespoons olive oil divided\n▢ 1 cup baby carrots , cut in halves\n▢ 1-1/2 cups baby golden potatoes , halved\n▢ 1 cup broccoli florets\n▢ 1/2 tablespoon minced garlic , for broccoli\nCook Mode Prevent your screen from going dark\nInstructions\nPat the chicken breasts dry with a paper towel, then cut into 1 ½-inch chunks and transfer to a large mixing bowl .\nIn a small bowl, mix together parsley, Italian seasoning, onion powder, paprika, seasoned salt, and black pepper.\nAdd half of this blend to the chicken, along with 2 tablespoons of olive oil, minced garlic, lemon zest, and lemon juice.\nStir everything well to coat the chicken evenly. Cover the bowl and refrigerate for 30 minutes to marinate.\nPreheat your oven to 425°F and line a large baking sheet with parchment paper for easier cleanup. Slice the baby carrots in half lengthwise and cut the baby Yukon gold potatoes in half (or quarters if they’re large).\nAdd the carrots and potatoes to the baking sheet along with 2 more tablespoons of olive oil and most of the remaining seasoning mix (save about 1 teaspoon). Toss until the vegetables are well coated, then roast in the oven for 20 minutes.\nWhile that’s baking, chop the broccoli into bite-sized florets.\nOnce the 20 minutes are up, remove the baking sheet from the oven.\nGive the carrots and potatoes a quick stir and move them to one side of the pan. On the other side, add the broccoli and a bit more minced garlic.\nDrizzle with the last tablespoon of olive oil and sprinkle with the remaining seasoning. Toss to coat and mix the broccoli in with the other vegetables if desired.\nTake the marinated chicken out of the fridge and discard any excess marinade. Spread the chicken pieces across the pan, making sure they aren’t overlapping so they cook evenly.\nReturn the pan to the oven and roast for another 15-20 minutes, or until the chicken reaches an internal temperature of 165°F and the veggies are tender. For extra color and slight charring, switch the oven to broil on high for the last 1-2 minutes, keeping a close eye to prevent burning.\nRemove from the oven and serve hot. Enjoy!\nServing: 1 cup , Calories: 351 kcal , Carbohydrates: 16 g , Protein: 27 g , Fat: 21 g , Saturated Fat: 3 g , Polyunsaturated Fat: 2 g , Monounsaturated Fat: 14 g , Trans Fat: 0.01 g , Cholesterol: 73 mg , Sodium: 461 mg , Potassium: 815 mg , Fiber: 5 g , Sugar: 4 g , Vitamin A: 4875 IU , Vitamin C: 58 mg , Calcium: 72 mg , Iron: 2 mg\nDid you make this recipe? Please leave a star rating and review below!\nAmerican Chicken Dinner Kid Friendly Vegetables\nby Krystel on April 25, 2025\n5 community comments Leave a comment »",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://krystelscooking.com/sheet-pan-lemon-herb-chicken-and-vegetables/"
+}

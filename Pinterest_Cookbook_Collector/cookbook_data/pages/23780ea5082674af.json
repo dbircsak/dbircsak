@@ -1,0 +1,126 @@
+{
+  "recipe_id": "23780ea5082674af",
+  "source_url": "https://www.twopeasandtheirpod.com/baked-ziti/",
+  "boards": [
+    "Food"
+  ],
+  "pins": [
+    {
+      "board": "Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909835226780/",
+      "pin_title": "This may contain: a casserole dish with cheese and spinach in it on a gray background"
+    }
+  ],
+  "collected_at": "2026-12-19T05:57:00.498665+00:00",
+  "page_title": "Baked Ziti with Sausage and Ricotta",
+  "publisher": "Two Peas & Their Pod",
+  "canonical_hint": "https://www.twopeasandtheirpod.com/baked-ziti/",
+  "recipe_data": [
+    {
+      "name": "Baked Ziti",
+      "description": "This easy Baked Ziti is made with ziti pasta, Italian sausage, marinara sauce, ricotta, mozzarella, and Parmesan cheese. It makes a big 9×13-inch pan and is perfect for family dinner, feeding a crowd, or making ahead.",
+      "author": {
+        "@id": "https://www.twopeasandtheirpod.com/#/schema/person/6e69dc5468cedba1a1dbba42c05e2501"
+      },
+      "recipeIngredient": [
+        "16 oz ziti or penne pasta",
+        "1 tablespoon olive oil, (plus more for drizzling over pasta)",
+        "1 pound Italian sausage",
+        "32 oz marinara sauce",
+        "15 oz ricotta cheese",
+        "1 large egg",
+        "2 cups mozzarella cheese, (divided)",
+        "3/4 cups shredded Parmesan cheese, (divided)",
+        "2 tablespoons chopped fresh basil",
+        "1 teaspoon Italian seasoning",
+        "Dash of crushed red pepper flakes, (optional)",
+        "Kosher salt and black pepper, (to taste)",
+        "For garnish: chopped basil, (if desired)"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Preheat oven to 375°F. Spray a 9x13-baking dish with cooking spray and set aside.",
+          "name": "Preheat oven to 375°F. Spray a 9x13-baking dish with cooking spray and set aside.",
+          "url": "https://www.twopeasandtheirpod.com/baked-ziti/#wprm-recipe-49020-step-0-0"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Bring a large pot of salted water to a boil. Cook pasta until al dente. Use a colander to drain well. Drizzle pasta with a little olive oil and stir so it doesn’t stick together. Pour the pasta into a large bowl and set aside.",
+          "name": "Bring a large pot of salted water to a boil. Cook pasta until al dente. Use a colander to drain well. Drizzle pasta with a little olive oil and stir so it doesn’t stick together. Pour the pasta into a large bowl and set aside.",
+          "url": "https://www.twopeasandtheirpod.com/baked-ziti/#wprm-recipe-49020-step-0-1"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Meanwhile, in a large sauté pan, heat the oil over moderate heat. Add the Italian sausage and cook, breaking up the meat with a wooden spoon, until it is no longer pink, about 5 to 7 minutes. Discard the excess fat and set aside.",
+          "name": "Meanwhile, in a large sauté pan, heat the oil over moderate heat. Add the Italian sausage and cook, breaking up the meat with a wooden spoon, until it is no longer pink, about 5 to 7 minutes. Discard the excess fat and set aside.",
+          "url": "https://www.twopeasandtheirpod.com/baked-ziti/#wprm-recipe-49020-step-0-2"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "In a medium bowl, mix together the ricotta, egg, 1 cup mozzarella cheese, 1/2 cup Parmesan cheese, basil, Italian seasoning, and crushed red pepper flakes, if using. Season with salt and pepper.",
+          "name": "In a medium bowl, mix together the ricotta, egg, 1 cup mozzarella cheese, 1/2 cup Parmesan cheese, basil, Italian seasoning, and crushed red pepper flakes, if using. Season with salt and pepper.",
+          "url": "https://www.twopeasandtheirpod.com/baked-ziti/#wprm-recipe-49020-step-0-3"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Add the ricotta mixture to the pasta. Add the marinara sauce, cooked sausage, and stir until combined, stirring gently to not break up the pasta noodles.",
+          "name": "Add the ricotta mixture to the pasta. Add the marinara sauce, cooked sausage, and stir until combined, stirring gently to not break up the pasta noodles.",
+          "url": "https://www.twopeasandtheirpod.com/baked-ziti/#wprm-recipe-49020-step-0-4"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Pour the pasta into the prepared pan and top with the remaining 1 cup mozzarella cheese and 1/4 cup Parmesan cheese.",
+          "name": "Pour the pasta into the prepared pan and top with the remaining 1 cup mozzarella cheese and 1/4 cup Parmesan cheese.",
+          "url": "https://www.twopeasandtheirpod.com/baked-ziti/#wprm-recipe-49020-step-0-5"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Bake for 25 to 30 minutes or until cheese is golden brown and the pasta is bubbly. Remove from the oven and let sit for 5 minutes. Garnish with fresh basil, if desired, and serve warm.",
+          "name": "Bake for 25 to 30 minutes or until cheese is golden brown and the pasta is bubbly. Remove from the oven and let sit for 5 minutes. Garnish with fresh basil, if desired, and serve warm.",
+          "url": "https://www.twopeasandtheirpod.com/baked-ziti/#wprm-recipe-49020-step-0-6"
+        }
+      ],
+      "prepTime": "PT10M",
+      "cookTime": "PT45M",
+      "totalTime": "PT55M",
+      "recipeYield": [
+        "10"
+      ],
+      "recipeCategory": [
+        "Main Course"
+      ],
+      "recipeCuisine": [
+        "Italian"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "calories": "528 kcal",
+        "carbohydrateContent": "42 g",
+        "proteinContent": "27 g",
+        "fatContent": "28 g",
+        "saturatedFatContent": "13 g",
+        "fiberContent": "3 g",
+        "sugarContent": "6 g",
+        "servingSize": "1 serving"
+      },
+      "image": [
+        "https://www.twopeasandtheirpod.com/wp-content/uploads/2020/02/Baked-Ziti-1.jpg",
+        "https://www.twopeasandtheirpod.com/wp-content/uploads/2020/02/Baked-Ziti-1-500x500.jpg",
+        "https://www.twopeasandtheirpod.com/wp-content/uploads/2020/02/Baked-Ziti-1-500x375.jpg",
+        "https://www.twopeasandtheirpod.com/wp-content/uploads/2020/02/Baked-Ziti-1-480x270.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://www.twopeasandtheirpod.com/wp-content/uploads/2020/02/Baked-Ziti-1.jpg",
+    "https://www.twopeasandtheirpod.com/wp-content/uploads/2020/02/Baked-Ziti-1-500x500.jpg",
+    "https://www.twopeasandtheirpod.com/wp-content/uploads/2020/02/Baked-Ziti-1-500x375.jpg",
+    "https://www.twopeasandtheirpod.com/wp-content/uploads/2020/02/Baked-Ziti-1-480x270.jpg",
+    "https://www.twopeasandtheirpod.com/wp-content/uploads/2025/02/Baked-Ziti-11.jpg"
+  ],
+  "page_text": "Baked Ziti\nBy Maria Lichty\nUpdated October 01, 2026\nJump to Recipe Pin Recipe 4.45 102\nThis post may contain affiliate links. Read my disclosure policy .\nAdd as a Google Trusted Source\nQuick Summary\nBaked Ziti is the kind of dinner everyone gets excited about. Ziti pasta is tossed with marinara sauce, Italian sausage, creamy ricotta, mozzarella, and Parmesan, then baked until hot, bubbly, and golden on top. This easy pasta bake makes a big 9×13-inch pan, so it’s perfect for family dinner, feeding a crowd, or making ahead for an easy meal later.\nPin this now to find it later\nPin It\nEasy Baked Ziti with Sausage and Ricotta\nBaked pasta is always a favorite at our house, and this easy Baked Ziti is one of the recipes I turn to when I want a hearty dinner that everyone will enjoy. It has all of the flavors of classic lasagna —savory Italian sausage, rich marinara sauce , creamy ricotta, mozzarella, and Parmesan—but it comes together with much less layering and fuss.\nThe pasta is tossed with the sausage, marinara, and a creamy ricotta cheese mixture, then everything goes into a 9×13-inch baking dish and gets topped with more mozzarella and Parmesan. After a short time in the oven, the cheese is melted and bubbly and the edges get deliciously golden.\nThis baked ziti is a great weeknight dinner, but it is also perfect for Sunday dinner, feeding a crowd, taking to a friend, or making ahead for a busy day. Serve it with garlic bread and a simple salad and you have a dinner everyone will love.\nTable of Contents\nEasy Baked Ziti with Sausage and Ricotta\nIngredients (with Helpful Notes)\nTips for Making Baked Ziti\nHow to Make Baked Ziti\nHow to Store and Reheat Baked Ziti\nBaked Ziti Recipe\nBaked Ziti Variations\nWhat to Serve with Baked Ziti\nMore Pasta Recipes\nIngredients (with Helpful Notes)\nYou’ll find the full list of ingredients in the recipe card below, but here are a few notes to keep in mind before you get started.\nZiti or penne: Ziti is traditional, but penne works just as well. Cook the pasta just until al dente since it will continue cooking in the oven. You can also use gluten-free pasta if needed.\nOlive oil: You’ll use a little for cooking the sausage and a little to keep the cooked pasta from sticking together.\nItalian sausage: Italian sausage gives the baked ziti lots of savory flavor. I usually use mild Italian sausage, but hot Italian sausage works if you like a little heat.\nMarinara sauce: Use your favorite marinara sauce. My homemade Easy Marinara Sauce is my favorite, but a good store-bought marinara works too.\nRicotta cheese: Ricotta makes the baked ziti creamy and adds those delicious pockets of cheesy goodness throughout the pasta. I recommend whole-milk ricotta for the creamiest texture.\nEgg: The egg helps bind the ricotta mixture so it holds together nicely as the ziti bakes.\nMozzarella cheese: Mozzarella gives you that classic melty, cheesy topping. Freshly shredded mozzarella melts especially well.\nParmesan cheese: Parmesan adds a salty, nutty flavor and helps create a golden top.\nFresh basil: Fresh basil adds a pop of freshness and is the perfect finishing touch.\nItalian seasoning: A little dried Italian seasoning adds extra herb flavor to the cheese mixture.\nCrushed red pepper flakes: Optional, but I like adding a pinch for a little heat.\nTips for Making Baked Ziti\nDon’t overcook the pasta. Cook the ziti just until al dente. It will continue cooking in the oven, so you don’t want soft pasta going into the baking dish.\nUse plenty of sauce. The marinara helps keep the baked ziti saucy while it bakes. Make sure the pasta is well coated before it goes into the pan.\nUse whole-milk ricotta. Whole-milk ricotta makes the cheese mixture extra creamy. If your ricotta looks particularly watery, you can drain off some of the excess liquid before using it.\nShred your own cheese if you can. Freshly shredded mozzarella melts beautifully and freshly grated Parmesan has much better flavor than the pre-shredded varieties.\nStir gently. Once you add the ricotta mixture, marinara, and sausage to the pasta, gently stir everything together so you don’t break up the pasta.\nLet it rest before serving. Give the baked ziti about 5 minutes to rest after it comes out of the oven. This makes it easier to scoop and gives the cheese a chance to settle.\nHow to Make Baked Ziti\nCook the pasta . Cook the ziti in a large pot of salted water until just al dente. Don’t overcook it because the pasta will continue cooking in the oven. Drain well and toss with a little olive oil to keep it from sticking.\nBrown the sausage. While the pasta is cooking, brown the Italian sausage in a large skillet, breaking it up into small pieces as it cooks. Once it’s cooked through, drain any excess grease.\nMake the ricotta mixture. In a bowl, stir together the ricotta, egg, mozzarella, Parmesan, basil, Italian seasoning, and crushed red pepper flakes. Season with salt and black pepper.\nBring everything together. Add the sausage, marinara sauce, and ricotta mixture to the cooked pasta. Gently stir until everything is coated and combined.\nAssemble the baked ziti. Transfer the pasta to a greased 9×13-inch baking dish and spread it into an even layer. Sprinkle the remaining mozzarella and Parmesan over the top.\nBake until bubbly. Bake at 375°F for 25 to 30 minutes, or until the cheese is melted, bubbly, and lightly golden. Let the baked ziti rest for about 5 minutes before serving. Garnish with basil and serve!\nHow to Store and Reheat Baked Ziti\nMake ahead: You can assemble the baked ziti up to 2 days ahead of time. Cover the unbaked ziti tightly and refrigerate until you’re ready to bake. When you’re ready to bake, remove it from the refrigerator and bake as directed, adding a few extra minutes to the baking time since the pasta will be cold.\nIn the refrigerator: Store leftover baked ziti in an airtight container in the refrigerator for up to 5 days.\nIn the freezer: Baked ziti freezes really well. Let it cool completely, then transfer it to an airtight freezer-safe container or wrap the baking dish tightly. Freeze for up to 3 months. Thaw overnight in the refrigerator before reheating.\nTo reheat: Reheat individual portions in the microwave until hot. You can also cover the baking dish with foil and reheat in a 350°F oven until warmed through.\nPasta\nBaked Ziti\nThis easy Baked Ziti is made with ziti pasta, Italian sausage, marinara sauce, ricotta, mozzarella, and Parmesan cheese. It makes a big 9×13-inch pan and is perfect for family dinner, feeding a crowd, or making ahead.\n4.45 from 287 votes\nPrint Save Recipe Review\nPrep Time 10 minutes mins\nCook Time 45 minutes mins\nTotal Time 55 minutes mins\nCuisine Italian\nServings 10\nEquipment\n9 x 13 Baking Dish\nLarge Pot\nLarge Skillet\nIngredients\n1x 2x 3x\n16 oz ziti or penne pasta\n1 tablespoon olive oil, plus more for drizzling over pasta\n1 pound Italian sausage\n32 oz marinara sauce\n15 oz ricotta cheese\n1 large egg\n2 cups mozzarella cheese, divided\n3/4 cups shredded Parmesan cheese, divided\n2 tablespoons chopped fresh basil\n1 teaspoon Italian seasoning\nDash of crushed red pepper flakes, optional\nKosher salt and black pepper, to taste\nFor garnish: chopped basil, if desired\nInstructions\nPreheat oven to 375°F. Spray a 9×13-baking dish with cooking spray and set aside.\nBring a large pot of salted water to a boil. Cook pasta until al dente. Use a colander to drain well. Drizzle pasta with a little olive oil and stir so it doesn’t stick together. Pour the pasta into a large bowl and set aside.\nMeanwhile, in a large sauté pan, heat the oil over moderate heat. Add the Italian sausage and cook, breaking up the meat with a wooden spoon, until it is no longer pink, about 5 to 7 minutes. Discard the excess fat and set aside.\nIn a medium bowl, mix together the ricotta, egg, 1 cup mozzarella cheese, ½ cup Parmesan cheese, basil, Italian seasoning, and crushed red pepper flakes, if using. Season with salt and pepper.\nAdd the ricotta mixture to the pasta. Add the marinara sauce, cooked sausage, and stir until combined, stirring gently to not break up the pasta noodles.\nPour the pasta into the prepared pan and top with the remaining 1 cup mozzarella cheese and ¼ cup Parmesan cheese.\nBake for 25 to 30 minutes or until cheese is golden brown and the pasta is bubbly. Remove from the oven and let sit for 5 minutes. Garnish with fresh basil, if desired, and serve warm.\nNotes\nPasta: You can use ziti or penne for this recipe. Cook the pasta just until al dente since it will continue cooking in the oven.\nSausage: I use mild Italian sausage, but hot Italian sausage can be used if you like a little heat.\nMake ahead: Assemble the baked ziti up to 2 days ahead, cover tightly, and refrigerate. Bake as directed, adding a few extra minutes to the baking time.\nFreezing: Baked ziti can be frozen for up to 3 months. Thaw overnight in the refrigerator before reheating.\nStorage: Store leftover baked ziti in an airtight container in the refrigerator for up to 5 days.\nNutrition\nCalories: 528 kcal , Carbohydrates: 42 g , Protein: 27 g , Fat: 28 g , Saturated Fat: 13 g , Fiber: 3 g , Sugar: 6 g , Calcium: 388 mg , Iron: 3 mg\nKeywords baked pasta, baked ziti, pasta, sausage\nHave you tried this recipe?\nLeave a comment below and share a photo on Instagram. Tag @twopeasandpod and hashtag it with #twopeasandtheirpod\nBaked Ziti Variations\nThis recipe is easy to customize depending on what you have on hand.\nMake it vegetarian: Leave out the sausage and add sautéed mushrooms, spinach, zucchini, or bell peppers.\nMake it spicy: Use hot Italian sausage and add extra crushed red pepper flakes.\nUse ground beef: Substitute lean ground beef for the Italian sausage.\nUse ground turkey: Ground turkey works well if you prefer a lighter meat option.\nChange the pasta: Penne, rigatoni, or another short pasta can be used in place of ziti.\nMake it extra cheesy: Add a little extra mozzarella to the top before baking.\nWhat to Serve with Baked Ziti\nBaked ziti is a hearty meal on its own, but I love serving it with a few simple sides.\nGarlic Bread\nSimple Arugula Salad\nEasy Green Salad\nSimple Kale Salad\nCaesar Salad\nCaprese Salad\nRoasted Broccoli\nSimple Skillet Green Beans\nBruschetta\nAnd don’t forget dessert! A batch of cookies or brownies makes the perfect finish to an Italian dinner.\nMore Pasta Recipes\nIf you love easy, comforting pasta dinners, here are a few more recipes to try:\nBaked Spaghetti\nLasagna\nStuffed Shells\nPasta Primavera\nButternut Squash Baked Ziti\nRavioli Lasagna\nHome » Recipes » Pasta\nShare this Post\nShare on Facebook Share on Pinterest\nMaria\nI’m Maria Lichty, creator of Two Peas and Their Pod and two-time cookbook author.\nOn Two Peas & Their Pod, you will find recipes that are family friendly, affordable, approachable, and most importantly DELICIOUS. I share everyday recipes for everyone!\nKid Friendly Christmas Main Dishes Valentine's Day Josh's Favorites\n4.45 from 287 votes ( 256 ratings without comment )\nLeave a Reply Cancel reply\nComments\nLeave a comment\nMrs. Maria Thank you very much for this absolutely delicious recipe ! Quit honestly it is one of, if not the most delightful pasta dishes I have ever had. I am thinking to use it for stuffed shells or Manicotti. I omitted the sausage and used gluten free pasta, no red pepper either, will add next time. After I put it in the oven I started to wonder that since there is no garlic and only a teaspoon of seasoning it might be rather tasteless but after the 5 minute cooling and basil garnish such was not the case, just fabulous ! Four stars because I omitted the sausage otherwise 5 stars.\nReply\nGlad you enjoyed the recipe!\nCan you assemble this recipe a day ahead and bake it the next day?\nReply\nYes!\nCan you make this 24 hours in advance and leave in the fridge until ready to bake?\nPs I love all your recipes!!!\nReply\nYes and thank you!\nHi Maria…\nI’m making your baked Ziti for our Sunday dinner! I’m absolutely sure my family will love it! It looks delicious!! Thank you for sharing!!\nReply\nYou are welcome!\nWe loved this, but recommend adding extra marinara. We like ours to be a little more saucy.\nReply\nMmzHrrdb\nReply\nI want to divide this recipe, freezing half for later and bake the other half. Would the baking instructions be the same or should I bake the half portions for a shorter amount of time?\nReply\nYou can divide it up in 2 pans. It will take a little less time!\nThis is cheesy and delicious. We like this just as well as lasagne. It is easy to make. I use a 48 ounce jar of sauce, no meat, and some extra cheese on top.\nReply\nPerfect!\nMade this today and it was a hit everyone loved it. Next time I will add red pepper flakes but I did the recipe as instructed.\nReply\nYay!\nMy new favorite ziti recipe. Made it exactly as written and it was\nDid divide it between 2 8” square pans and froze one. It goes a long way!\nReply\nSo smart to save some for later. I am so glad you loved the recipe!\nHello! I am making this to split into 2 – 8×8 pans to freeze – noted to thaw in the fridge the night before cooking but when ready to cook to eat, would you cook covered or uncovered and still for 25 minutes at 375? Thanks!\nReply\nIt might take a little longer if the dish is cold. You can cover for the first 25 minutes and then remove and bake until the cheese is a little golden and the ziti is bubbly.\nDelish! My whole family loved it and the only time I’ve ever seen my husband eat Ricotta cheese! First time a dish has made it onto the weekly rotation in a while.\nReply\nI am so happy your family loved this one!\nHello Maria,\nThank you for your recipe. I have already cooked this baked ziti recipe several times and it is delicious every time!\nGod bless you!\nReply\nI am glad you love this recipe. It’s a winner!\nIf I do not use the sausage, do I need to add something else to give it more flavor? We do not eat meat or mix meat with cheese\nAny suggestions?\nThanks\nReply\nYou can add in your favorite veggies.\nWe make this quite often and it’s delicious! I don’t use any meat and add a teaspoon of garlic powder. Definitely a quick and easy dish that is in our rotation at least once a month!!\nReply\nI am glad you love it! It’s a staple at our house too!\nDo you think cottage cheese could be substituted for the ricotta?\nReply\nYes!\nThis looks delicious! I want to make it this weekend. In the mixture with the ricotta and egg, can you give me an estimate of how much salt and pepper you use. Thank You!\nReply\n1/2 teaspoon kosher salt and 1/4 teaspoon black pepper\nSee More Comments",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://www.twopeasandtheirpod.com/baked-ziti/"
+}

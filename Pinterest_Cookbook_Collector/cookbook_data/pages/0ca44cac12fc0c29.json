@@ -1,0 +1,17 @@
+{
+  "recipe_id": "0ca44cac12fc0c29",
+  "source_url": "http://ittybittykitchen.com/desserts-sweets/lemon-melting-moments/",
+  "boards": [
+    "Desserts"
+  ],
+  "pins": [
+    {
+      "board": "Desserts",
+      "pin_url": "https://www.pinterest.com/pin/183169909818903047/",
+      "pin_title": "HugeDomains.com"
+    }
+  ],
+  "collected_at": "2026-12-19T06:44:02.485259+00:00",
+  "status": "fetch_error",
+  "error": "Publisher returned HTTP 403"
+}

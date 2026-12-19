@@ -1,0 +1,100 @@
+{
+  "recipe_id": "82307eb719402536",
+  "source_url": "https://www.twopeasandtheirpod.com/butter-lettuce-salad/",
+  "boards": [
+    "Food"
+  ],
+  "pins": [
+    {
+      "board": "Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909839667501/",
+      "pin_title": "This may contain: a bowl filled with lettuce, radishes and cheese"
+    }
+  ],
+  "collected_at": "2026-12-19T05:54:36.124558+00:00",
+  "page_title": "Butter Lettuce Salad with Lemon Vinaigrette",
+  "publisher": "Two Peas & Their Pod",
+  "canonical_hint": "https://www.twopeasandtheirpod.com/butter-lettuce-salad/",
+  "recipe_data": [
+    {
+      "name": "Butter Lettuce Salad",
+      "description": "This simple salad is made with soft and tender butter lettuce leaves, cucumber, radish slices, creamy avocado, salty Parmesan, and a light lemon vinaigrette. Serve along side any meal!",
+      "author": {
+        "@id": "https://www.twopeasandtheirpod.com/#/schema/person/6e69dc5468cedba1a1dbba42c05e2501"
+      },
+      "recipeIngredient": [
+        "1/3 cup olive oil",
+        "2 tablespoons lemon juice",
+        "2 tablespoons golden balsamic vinegar or champagne vinegar",
+        "1 to 2 teaspoons honey",
+        "1 clove garlic, (minced)",
+        "1 teaspoon Dijon mustard",
+        "Kosher salt and black pepper, (to taste)",
+        "2 heads butter lettuce, (roughly chopped)",
+        "6 radishes, (thinly sliced)",
+        "2 Persian cucumbers, (sliced)",
+        "1 large avocado, (sliced)",
+        "1/3 cup freshly grated Parmesan cheese",
+        "2 tablespoons chopped fresh chives"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "In a small bowl or jar, whisk together the olive oil, lemon juice, vinegar, honey, garlic, and Dijon. Season with salt and pepper, to taste.",
+          "name": "In a small bowl or jar, whisk together the olive oil, lemon juice, vinegar, honey, garlic, and Dijon. Season with salt and pepper, to taste.",
+          "url": "https://www.twopeasandtheirpod.com/butter-lettuce-salad/#wprm-recipe-76211-step-0-0",
+          "image": "https://www.twopeasandtheirpod.com/wp-content/uploads/2023/03/Butter-Lettuce-Salad-2-scaled.jpg"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "In a large bowl, combine the lettuce, radishes, cucumbers, avocado, Parmesan cheese, and chives. Drizzle dressing over the salad and toss. Serve immediately.",
+          "name": "In a large bowl, combine the lettuce, radishes, cucumbers, avocado, Parmesan cheese, and chives. Drizzle dressing over the salad and toss. Serve immediately.",
+          "url": "https://www.twopeasandtheirpod.com/butter-lettuce-salad/#wprm-recipe-76211-step-0-1",
+          "image": "https://www.twopeasandtheirpod.com/wp-content/uploads/2023/03/Butter-Lettuce-Salad-6.jpg"
+        }
+      ],
+      "prepTime": "PT17M",
+      "totalTime": "PT8M",
+      "recipeYield": [
+        "6"
+      ],
+      "recipeCategory": [
+        "Salad"
+      ],
+      "recipeCuisine": [
+        "American"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "calories": "204 kcal",
+        "carbohydrateContent": "8 g",
+        "proteinContent": "3 g",
+        "fatContent": "19 g",
+        "saturatedFatContent": "3 g",
+        "cholesterolContent": "5 mg",
+        "sodiumContent": "115 mg",
+        "fiberContent": "3 g",
+        "sugarContent": "3 g",
+        "unsaturatedFatContent": "14 g",
+        "servingSize": "1 serving"
+      },
+      "image": [
+        "https://www.twopeasandtheirpod.com/wp-content/uploads/2023/03/Butter-Lettuce-Salad-10.jpg",
+        "https://www.twopeasandtheirpod.com/wp-content/uploads/2023/03/Butter-Lettuce-Salad-10-500x500.jpg",
+        "https://www.twopeasandtheirpod.com/wp-content/uploads/2023/03/Butter-Lettuce-Salad-10-500x375.jpg",
+        "https://www.twopeasandtheirpod.com/wp-content/uploads/2023/03/Butter-Lettuce-Salad-10-480x270.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://www.twopeasandtheirpod.com/wp-content/uploads/2023/03/Butter-Lettuce-Salad-10.jpg",
+    "https://www.twopeasandtheirpod.com/wp-content/uploads/2023/03/Butter-Lettuce-Salad-10-500x500.jpg",
+    "https://www.twopeasandtheirpod.com/wp-content/uploads/2023/03/Butter-Lettuce-Salad-10-500x375.jpg",
+    "https://www.twopeasandtheirpod.com/wp-content/uploads/2023/03/Butter-Lettuce-Salad-10-480x270.jpg",
+    "https://www.twopeasandtheirpod.com/wp-content/uploads/2023/03/Butter-Lettuce-Salad-6.jpg"
+  ],
+  "page_text": "Butter Lettuce Salad\nBy Maria Lichty\nUpdated April 16, 2026\nJump to Recipe Pin Recipe 4.61 19\nThis post may contain affiliate links. Read my disclosure policy .\nAdd as a Google Trusted Source\nQuick Summary\nThis butter lettuce salad is light, fresh, and elegant, made with tender greens, crisp vegetables, creamy avocado, and a simple lemon vinaigrette. An easy side dish for any meal.\nPin this now to find it later\nPin It\nTable of Contents\nA Simple, Fresh Butter Lettuce Salad for Any Meal\nWhy This Butter Lettuce Salad Works\nIngredients (with Helpful Notes)\nHow to Make Butter Lettuce Salad\nTips for the Best Butter Lettuce Salad\nStoring Tips\nButter Lettuce Salad Recipe\nVariations\nServing Suggestions\nTry These Salad Recipes Next\nA Simple, Fresh Butter Lettuce Salad for Any Meal\nThis butter lettuce salad is one of my go-to recipes when I want something fresh, light, and effortless. It’s made with tender butter lettuce, crisp vegetables, creamy avocado, and a bright lemon vinaigrette that ties everything together.\nI like to think of this as my everyday house salad—the kind you can serve with just about anything. It comes together in minutes, but still feels special enough for guests, which is why I make it so often.\nSometimes I’ll even add homemade croutons for a little extra crunch. It’s simple, beautiful, and full of fresh flavor.\nThis salad works as a side dish for almost any meal, but it’s also light enough to enjoy on its own for lunch, especially in the spring and summer when you want something crisp and refreshing.\nWhy This Butter Lettuce Salad Works\nButter lettuce is naturally soft and delicate, which makes it the perfect base for a light vinaigrette. Crisp cucumbers and radishes add freshness and crunch, while creamy avocado brings balance and richness.\nThe lemon dressing keeps everything bright and clean without overpowering the greens. It’s a simple formula, but that’s exactly what makes it work so well, you get texture, freshness, and flavor in every bite.\nThis is the kind of salad that fits into almost any meal: grilled chicken, fish, pasta, or an easy weeknight dinner.\nIngredients (with Helpful Notes)\nFor the Salad :\nButter lettuce – wash and dry the lettuce before using. You can plate the large lettuce leaves or give them a rough chop.\nRadishes – thinly sliced.\nCucumbers – I like Persian cucumbers for this salad, but English or regular cucumbers will work too.\nAvocado – Avocado slices are pretty, but you can chop the avocado into pieces.\nParmesan cheese – buy a nice wedge of Parmesan cheese and freshly grate it over the salad.\nChives – finely chopped.\nFor the Dressing :\nOlive oil – avocado oil also works well.\nLemon juice – always use fresh lemons!\nVinegar – golden balsamic vinegar or champagne vinegar are my favorite. If you can’t find them, apple cider or red wine vinegar will work.\nHoney – to balance out the vinegar and lemon juice. Pure maple syrup will also work.\nGarlic – I love adding garlic to dressings.\nDijon mustard – the mustard acts as an emulsifying agent and helps the oil and vinegar stay together.\nHow to Make Butter Lettuce Salad\nGently wash and dry the butter lettuce, then tear or leave the leaves whole depending on your preference. Add them to a large serving bowl along with cucumber, radish, avocado, and any other fresh vegetables.\nIn a small bowl or jar, whisk together the lemon vinaigrette until well combined. Drizzle the dressing over the salad and gently toss so the delicate leaves stay intact.\nServe immediately for the best texture and flavor.\nTips for the Best Butter Lettuce Salad\nTreat butter lettuce gently—it’s delicate. I like to toss it with my hands instead of tongs so the leaves stay beautiful and intact.\nDry your lettuce really well. This is one of those small steps that makes a big difference. If it’s too wet, the dressing just slides off instead of clinging to every bite.\nAdd the avocado right before serving. It keeps everything creamy and fresh instead of getting soft or browned.\nGo easy on the dressing. This salad is meant to feel light and fresh—not weighed down. Start with less, then add more if you need it.\nChill your greens if you have time. Cold, crisp lettuce makes this salad taste even more refreshing—almost like it came from a restaurant.\nTaste as you go. A squeeze of lemon or pinch of salt at the end can completely wake everything up.\nStoring Tips\nIf the salad is already dressed and tossed, I recommend eating it the same day for best results.\nButter lettuce is highly perishable so make sure you use it as soon as possible after purchasing it from the grocery store.\nYou can keep the dressing in a jar or airtight container in the refrigerator for up to one week.\nSalads\nButter Lettuce Salad\nThis simple salad is made with soft and tender butter lettuce leaves, cucumber, radish slices, creamy avocado, salty Parmesan, and a light lemon vinaigrette. Serve along side any meal!\n4.61 from 58 votes\nPrint Save Recipe Review\nPrep Time 17 minutes mins\nTotal Time 8 minutes mins\nCuisine American\nServings 6\nIngredients\n1x 2x 3x\nFor the dressing:\n1/3 cup olive oil\n2 tablespoons lemon juice\n2 tablespoons golden balsamic vinegar or champagne vinegar\n1 to 2 teaspoons honey\n1 clove garlic, minced\n1 teaspoon Dijon mustard\nKosher salt and black pepper, to taste\nFor the salad:\n2 heads butter lettuce, roughly chopped\n6 radishes, thinly sliced\n2 Persian cucumbers, sliced\n1 large avocado, sliced\n1/3 cup freshly grated Parmesan cheese\n2 tablespoons chopped fresh chives\nInstructions\nIn a small bowl or jar, whisk together the olive oil, lemon juice, vinegar, honey, garlic, and Dijon. Season with salt and pepper, to taste.\nIn a large bowl, combine the lettuce, radishes, cucumbers, avocado, Parmesan cheese, and chives. Drizzle dressing over the salad and toss. Serve immediately.\nNutrition\nCalories: 204 kcal , Carbohydrates: 8 g , Protein: 3 g , Fat: 19 g , Saturated Fat: 3 g , Polyunsaturated Fat: 2 g , Monounsaturated Fat: 12 g , Cholesterol: 5 mg , Sodium: 115 mg , Potassium: 357 mg , Fiber: 3 g , Sugar: 3 g , Vitamin A: 1961 IU , Vitamin C: 9 mg , Calcium: 80 mg , Iron: 1 mg\nKeywords lettuce, salad\nHave you tried this recipe?\nLeave a comment below and share a photo on Instagram. Tag @twopeasandpod and hashtag it with #twopeasandtheirpod\nVariations\nAdd grilled chicken or salmon for a full meal\nTop with toasted nuts or seeds for crunch\nAdd fresh herbs like dill, chives, or basil\nSwap lemon vinaigrette for a light balsamic or creamy dressing\nAdd shaved Parmesan for extra flavor\nServing Suggestions\nLemon Butter Chicken\nSpaghetti Carbonara\nEasy Skillet Chicken Thighs\nPasta Primavera\nBest Grilled Cheese\nWhat is butter lettuce?\nButter lettuce is a soft, tender lettuce with a mild flavor and delicate texture, often used in fresh salads and lettuce wraps.\nCan I make butter lettuce salad ahead of time?\nYes, but store ingredients separately and add dressing and avocado just before serving.\nHow do you keep butter lettuce fresh?\nWrap it in paper towels and store it in a sealed container in the fridge to prevent excess moisture.\nWhat dressing is best for butter lettuce?\nLight vinaigrettes like lemon, balsamic , or simple olive oil-based dressings work best.\nTry These Salad Recipes Next\nSimple Kale Salad\nSimple Arugula Salad\nEasy Green Salad\nEasy Spinach Salad\nSesame Cabbage Salad\nCobb Salad\nStrawberry Spinach Salad with Strawberry Dressing\nCheck out all of my delicious and fresh SALAD RECIPES !\nHome » Recipes » Salads\nShare this Post\nShare on Facebook Share on Pinterest\nMaria\nI’m Maria Lichty, creator of Two Peas and Their Pod and two-time cookbook author.\nOn Two Peas & Their Pod, you will find recipes that are family friendly, affordable, approachable, and most importantly DELICIOUS. I share everyday recipes for everyone!\nVegetarian Summer Fall Winter Spring\n4.61 from 58 votes ( 52 ratings without comment )\nLeave a Reply Cancel reply\nComments\nLeave a comment\nA beautiful fresh salad to eat alone as a light summer meal or pair with soup and a baguette for a heartier dinner. Clean and wonderful flavors. Thank you Maria and Josh!\nReply\nYou are welcome! One of our go to salads!\nReally tasty. Complex harmonious flavors. Sometimes I add some cilantro too.\nReply\nOooh, nice!\nGreat salad. Made exactly as described and the combination of flavors, crunch, and cheese was delicious. I’m not one for radishes but they really complimented this salad!\nReply\nI am so glad you loved it. So fresh!\nThis salad was so light and delicious. The dressing is perfect. A wonderful addition to our Easter meal. I had couple cooked slices of bacon and I chopped those and it made a perfect salad topping. Thank you for your creative and healthy recipes!\nReply\nYou are welcome!\nMy new favorite salad. Thank you for sharing this delicious recipe (which made me a fan of radishes)!\nReply\nYou are welcome!\nThis was wonderful! We used Little Gem lettuce as that’s what we are growing in the garden, it worked perfectly. Thank you!\nReply\nI am glad you love the salad!\nI loved this salad, particularly the dressing so much that I made it twice to eat for lunch this week! Very versatile. Thanks for getting me to eat my greens!\nReply\nOne of my favorite salads!\nI always use a recipe as a jumping-off point. Here, I substituted sliced red onion for radish; white win vinegar because it’s lighter than red wine and this is a light salad; doubled the lemon juice and garlic. I think this may be the best salad I’ve ever had. Certainly the lightest.\nReply\nOh nice! Thanks for sharing!\nWonderful recipe I had these ingredients from my farm box. I only substituted shallots for the garlic and received many compliments on this salad. Make it many times.\nReply\nOh nice!! I am so glad you love this one!\nThanks for all the wonderful recipes, love reading though them! I hope to be free one of these days❣️\nReply",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://www.twopeasandtheirpod.com/butter-lettuce-salad/"
+}

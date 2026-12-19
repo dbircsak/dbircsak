@@ -1,0 +1,142 @@
+{
+  "recipe_id": "7dec5db2cb58d497",
+  "source_url": "http://www.skinnytaste.com/2011/04/chicken-rollatini-with-spinach-alla.html",
+  "boards": [
+    "Food"
+  ],
+  "pins": [
+    {
+      "board": "Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909818903048/",
+      "pin_title": "Chicken Rollatini with Spinach alla Parmigiana"
+    }
+  ],
+  "collected_at": "2026-12-19T06:02:53.367020+00:00",
+  "page_title": "Chicken Rollatini Parmesan - SkinnytasteGoogle",
+  "publisher": "Skinnytaste",
+  "canonical_hint": "https://www.skinnytaste.com/chicken-rollatini-with-spinach-alla/",
+  "recipe_data": [
+    {
+      "name": "Chicken Rollatini with Spinach alla Parmigiana",
+      "description": "Chicken Rollatini with Spinach alla Parmigiana is Italian comfort food at it&#x27;s finest! Made with breaded chicken breasts filled and rolled with spinach and cheese topped with sauce and melted mozzarella.",
+      "author": {
+        "@id": "https://www.skinnytaste.com/#/schema/person/d30ee2b4f0b2b8cff8d010fbf4228b72"
+      },
+      "recipeIngredient": [
+        "8 thin chicken cutlets (3 oz each)",
+        "1/2 cup whole wheat Italian seasoned breadcrumbs",
+        "1/4 cup grated parmesan cheese (divided)",
+        "6 tablespoons egg whites or egg beaters",
+        "5 oz frozen spinach (squeezed dry of any liquid)",
+        "6 tbsp part skim ricotta cheese",
+        "6 oz part skim mozzarella (I used Polly-O)",
+        "olive oil non-stick spray",
+        "1 cup pomodoro sauce or your favorite marinara sauce",
+        "salt and pepper to taste"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Wash and dry cutlets, season with salt and pepper.",
+          "name": "Wash and dry cutlets, season with salt and pepper.",
+          "url": "https://www.skinnytaste.com/chicken-rollatini-with-spinach-alla/#wprm-recipe-47914-step-0-0"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Preheat oven to 450°. Lightly spray a baking dish with non-stick spray.",
+          "name": "Preheat oven to 450°. Lightly spray a baking dish with non-stick spray.",
+          "url": "https://www.skinnytaste.com/chicken-rollatini-with-spinach-alla/#wprm-recipe-47914-step-0-1"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Combine breadcrumbs and 2 tbsp grated cheese in one bowl and 1/4 cup egg beaters or egg whites in another.",
+          "name": "Combine breadcrumbs and 2 tbsp grated cheese in one bowl and 1/4 cup egg beaters or egg whites in another.",
+          "url": "https://www.skinnytaste.com/chicken-rollatini-with-spinach-alla/#wprm-recipe-47914-step-0-2"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Shred or finely chop 1.5 oz of mozzarella cheese and combine with remaining grated cheese, spinach (make sure you squeeze it dry), 2 tbsp egg beaters, and ricotta cheese.",
+          "name": "Shred or finely chop 1.5 oz of mozzarella cheese and combine with remaining grated cheese, spinach (make sure you squeeze it dry), 2 tbsp egg beaters, and ricotta cheese.",
+          "url": "https://www.skinnytaste.com/chicken-rollatini-with-spinach-alla/#wprm-recipe-47914-step-0-3"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Lay chicken cutlets down on a working surface and spread 2 tbsp of spinach-cheese mixture on each cutlet. Loosely roll each one and keep seam side down.",
+          "name": "Lay chicken cutlets down on a working surface and spread 2 tbsp of spinach-cheese mixture on each cutlet. Loosely roll each one and keep seam side down.",
+          "url": "https://www.skinnytaste.com/chicken-rollatini-with-spinach-alla/#wprm-recipe-47914-step-0-4"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Dip chicken in egg mixture, then in breadcrumbs and place seam side down in a baking dish (no toothpicks needed).",
+          "name": "Dip chicken in egg mixture, then in breadcrumbs and place seam side down in a baking dish (no toothpicks needed).",
+          "url": "https://www.skinnytaste.com/chicken-rollatini-with-spinach-alla/#wprm-recipe-47914-step-0-5"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Repeat with the remaining chicken. When finished, lightly spray with olive oil. Bake 25 minutes.",
+          "name": "Repeat with the remaining chicken. When finished, lightly spray with olive oil. Bake 25 minutes.",
+          "url": "https://www.skinnytaste.com/chicken-rollatini-with-spinach-alla/#wprm-recipe-47914-step-0-6"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Remove from oven, top with sauce then cheese.",
+          "name": "Remove from oven, top with sauce then cheese.",
+          "url": "https://www.skinnytaste.com/chicken-rollatini-with-spinach-alla/#wprm-recipe-47914-step-0-7"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Bake until cheese is melted and bubbling, about 3 more minutes.",
+          "name": "Bake until cheese is melted and bubbling, about 3 more minutes.",
+          "url": "https://www.skinnytaste.com/chicken-rollatini-with-spinach-alla/#wprm-recipe-47914-step-0-8"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Serve with additional sauce on the side and grated cheese.",
+          "name": "Serve with additional sauce on the side and grated cheese.",
+          "url": "https://www.skinnytaste.com/chicken-rollatini-with-spinach-alla/#wprm-recipe-47914-step-0-9"
+        }
+      ],
+      "prepTime": "PT20M",
+      "cookTime": "PT25M",
+      "totalTime": "PT45M",
+      "recipeYield": [
+        "8",
+        "8 servings"
+      ],
+      "recipeCategory": [
+        "Dinner"
+      ],
+      "recipeCuisine": [
+        "Italian"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "servingSize": "1 piece",
+        "calories": "195 kcal",
+        "carbohydrateContent": "7 g",
+        "proteinContent": "24 g",
+        "fatContent": "7 g",
+        "fiberContent": "1.5 g",
+        "saturatedFatContent": "3.5 g",
+        "cholesterolContent": "55 mg",
+        "sodiumContent": "295 mg"
+      },
+      "image": [
+        "https://www.skinnytaste.com/wp-content/uploads/2011/04/chicken-rollatini-1.jpg",
+        "https://www.skinnytaste.com/wp-content/uploads/2011/04/chicken-rollatini-1-500x500.jpg",
+        "https://www.skinnytaste.com/wp-content/uploads/2011/04/chicken-rollatini-1-500x375.jpg",
+        "https://www.skinnytaste.com/wp-content/uploads/2011/04/chicken-rollatini-1-480x270.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://www.skinnytaste.com/wp-content/uploads/2011/04/chicken-rollatini-1.jpg",
+    "https://www.skinnytaste.com/wp-content/uploads/2011/04/chicken-rollatini-1-500x500.jpg",
+    "https://www.skinnytaste.com/wp-content/uploads/2011/04/chicken-rollatini-1-500x375.jpg",
+    "https://www.skinnytaste.com/wp-content/uploads/2011/04/chicken-rollatini-1-480x270.jpg"
+  ],
+  "page_text": "37724 shares\nAdd Us as a Google Trusted Source\nThis post may contain affiliate links. Read my disclosure policy .\nChicken Rollatini Parmesan is Italian comfort food at it’s finest! Breaded chicken breasts stuffed with spinach and cheese topped with tomato sauce and mozzarella.\nChicken Rollatini Parmesan\nIf your family loves Chicken Parmesan , they will love these stuffed chicken breasts! They are perfect for a large crowd if you’re entertaining, or to feed a hungry family for any weeknight. More popular chicken breast recipes we love, try Marry Me Chicken or Spinach and Feta Stuffed Chicken Breasts .\nSince making chicken rollatini stuffed with prosciutto and cheese a few weeks back my husband has been craving chicken rollatini the way he grew up eating it, stuffed with cheese and topped with sauce and more cheese. I added some spinach and it turned out delicious. It’s a cross between my Chicken Parmesan and Spinach Lasagna Rolls .\nTo serve this chicken rollatini, I like to make a big chopped green salad on the side.\nTo freeze the leftovers, transfer to freezer safe containers and freeze for up to 3 months.\nHow To Make Chicken Rollatini\nMore Stuffed Chicken Breast Recipes\nSundried Tomato Stuffed Chicken\nChicken Rollatini with Proscuitto and Cheese\nBaked Chicken Cordon Bleu\nBroccoli and Cheese Stuffed Chicken\nZucchini and Mozzarella Stuffed Chicken\nChicken Rollatini with Spinach alla Parmigiana\n5\nCals: 195\nProtein: 24\nCarbs: 7\nFat: 7\nFiber: 1.5\nChicken Rollatini with Spinach alla Parmigiana is Italian comfort food at it's finest! Made with breaded chicken breasts filled and rolled with spinach and cheese topped with sauce and melted mozzarella.\nCourse: Dinner\nCuisine: Italian\nPrep: 20 minutes mins\nCook: 25 minutes mins\nTotal: 45 minutes mins\nPrint Pin Save Saved! WW Points\nYield: 8 servings\nServing Size: 1 piece\n1x 2x 3x\nCook Mode\nIngredients\n▢ 8 thin chicken cutlets , 3 oz each\n▢ 1/2 cup whole wheat Italian seasoned breadcrumbs\n▢ 1/4 cup grated parmesan cheese , divided\n▢ 6 tablespoons egg whites or egg beaters\n▢ 5 oz frozen spinach , squeezed dry of any liquid\n▢ 6 tbsp part skim ricotta cheese\n▢ 6 oz part skim mozzarella , I used Polly-O\n▢ olive oil non-stick spray\n▢ 1 cup pomodoro sauce or your favorite marinara sauce\n▢ salt and pepper to taste\nInstructions\nWash and dry cutlets, season with salt and pepper.\nPreheat oven to 450°. Lightly spray a baking dish with non-stick spray.\nCombine breadcrumbs and 2 tbsp grated cheese in one bowl and 1/4 cup egg beaters or egg whites in another.\nShred or finely chop 1.5 oz of mozzarella cheese and combine with remaining grated cheese, spinach (make sure you squeeze it dry), 2 tbsp egg beaters, and ricotta cheese.\nLay chicken cutlets down on a working surface and spread 2 tbsp of spinach-cheese mixture on each cutlet. Loosely roll each one and keep seam side down.\nDip chicken in egg mixture, then in breadcrumbs and place seam side down in a baking dish (no toothpicks needed).\nRepeat with the remaining chicken. When finished, lightly spray with olive oil. Bake 25 minutes.\nRemove from oven, top with sauce then cheese.\nBake until cheese is melted and bubbling, about 3 more minutes.\nServe with additional sauce on the side and grated cheese.\nLast Step:\nPlease leave a rating and comment letting us know how you liked this recipe! This helps our business to thrive and continue providing free, high-quality recipes for you.\nVideo\nNutrition\nServing: 1 piece , Calories: 195 kcal , Carbohydrates: 7 g , Protein: 24 g , Fat: 7 g , Saturated Fat: 3.5 g , Cholesterol: 55 mg , Sodium: 295 mg , Fiber: 1.5 g\nDid You Make This Recipe?\nPost a pic and mention @skinnytaste or tag #skinnytaste !\nShare This Follow Us Pin This\nCategories:\nCasseroles\nChicken Recipes\nDinner Ideas\nFreezer Meals\nGluten Free\nItalian Inspired Recipes\nKid Friendly\nLow Carb\nRecipes\nSpinach Recipes\nWeight Watchers – WW Recipes",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://www.skinnytaste.com/chicken-rollatini-with-spinach-alla/"
+}

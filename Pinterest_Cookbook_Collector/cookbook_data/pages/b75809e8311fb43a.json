@@ -1,0 +1,112 @@
+{
+  "recipe_id": "b75809e8311fb43a",
+  "source_url": "http://cookeatpaleo.com/gluten-free-cranberry-orange-scones/",
+  "boards": [
+    "Healthy Food"
+  ],
+  "pins": [
+    {
+      "board": "Healthy Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909822930063/",
+      "pin_title": "Cranberry Orange Scones"
+    }
+  ],
+  "collected_at": "2026-12-19T06:04:02.226635+00:00",
+  "page_title": "Cranberry Orange Sconesmenu iconFacebookInstagramPinterestsearch iconFacebookInstagramPinterest",
+  "publisher": "Cook Eat Well",
+  "canonical_hint": "https://cookeatpaleo.com/gluten-free-cranberry-orange-scones/",
+  "recipe_data": [
+    {
+      "name": "Cranberry Orange Scones",
+      "description": "A perfect not-too-sweet treat for breakfast or an afternoon snack.",
+      "author": {
+        "@id": "https://cookeatpaleo.com/#/schema/person/8f24a1e8cd82dfac43bf02ddd60dcb6f"
+      },
+      "recipeIngredient": [
+        "315 grams almond flour (about 3 cups)",
+        "1 teaspoon baking soda",
+        "⅛ teaspoon fine sea salt",
+        "1 teaspoon orange zest",
+        "½ cup dried cranberries (apple juice sweetened)",
+        "2 eggs",
+        "2 tablespoons honey",
+        "⅛ teaspoon orange extract",
+        "1 tablespoon fresh lemon juice (or fresh-squeezed orange juice)"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Preheat oven to 325 degrees.",
+          "name": "Preheat oven to 325 degrees.",
+          "url": "https://cookeatpaleo.com/gluten-free-cranberry-orange-scones/#wprm-recipe-14377-step-0-0"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Add the almond flour, baking soda, salt, orange zest and cranberries to a large bowl and stir to combine.",
+          "name": "Add the almond flour, baking soda, salt, orange zest and cranberries to a large bowl and stir to combine.",
+          "url": "https://cookeatpaleo.com/gluten-free-cranberry-orange-scones/#wprm-recipe-14377-step-0-1"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Make a well in the center of the flour mixture and add the remaining ingredients. Starting in the center, stir the dough until well combined.",
+          "name": "Make a well in the center of the flour mixture and add the remaining ingredients. Starting in the center, stir the dough until well combined.",
+          "url": "https://cookeatpaleo.com/gluten-free-cranberry-orange-scones/#wprm-recipe-14377-step-0-2"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Using a large cookie or ice cream scoop, drop the scones onto a baking sheet lined with parchment paper. Lightly wet hands and gently flatten the tops of the scones. They should be about 1 inch thick.",
+          "name": "Using a large cookie or ice cream scoop, drop the scones onto a baking sheet lined with parchment paper. Lightly wet hands and gently flatten the tops of the scones. They should be about 1 inch thick.",
+          "url": "https://cookeatpaleo.com/gluten-free-cranberry-orange-scones/#wprm-recipe-14377-step-0-3"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Bake 18-20 minutes, until the tops are golden brown. Cool on wire rack.",
+          "name": "Bake 18-20 minutes, until the tops are golden brown. Cool on wire rack.",
+          "url": "https://cookeatpaleo.com/gluten-free-cranberry-orange-scones/#wprm-recipe-14377-step-0-4"
+        }
+      ],
+      "prepTime": "PT10M",
+      "cookTime": "PT20M",
+      "totalTime": "PT30M",
+      "recipeYield": [
+        "9",
+        "9 scones"
+      ],
+      "recipeCategory": [
+        "Bread"
+      ],
+      "recipeCuisine": [
+        "British"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "calories": "247 kcal",
+        "carbohydrateContent": "17 g",
+        "proteinContent": "9 g",
+        "fatContent": "18 g",
+        "saturatedFatContent": "2 g",
+        "cholesterolContent": "36 mg",
+        "sodiumContent": "168 mg",
+        "fiberContent": "4 g",
+        "sugarContent": "10 g",
+        "servingSize": "1 serving"
+      },
+      "image": [
+        "https://cookeatpaleo.com/wp-content/uploads/2013/01/cranberry-orange-scones-cook-eat-paleo-680x680.jpg",
+        "https://cookeatpaleo.com/wp-content/uploads/2013/01/cranberry-orange-scones-cook-eat-paleo-680x680-500x500.jpg",
+        "https://cookeatpaleo.com/wp-content/uploads/2013/01/cranberry-orange-scones-cook-eat-paleo-680x680-500x375.jpg",
+        "https://cookeatpaleo.com/wp-content/uploads/2013/01/cranberry-orange-scones-cook-eat-paleo-680x680-480x270.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://cookeatpaleo.com/wp-content/uploads/2013/01/cranberry-orange-scones-cook-eat-paleo-680x680.jpg",
+    "https://cookeatpaleo.com/wp-content/uploads/2013/01/cranberry-orange-scones-cook-eat-paleo-680x680-500x500.jpg",
+    "https://cookeatpaleo.com/wp-content/uploads/2013/01/cranberry-orange-scones-cook-eat-paleo-680x680-500x375.jpg",
+    "https://cookeatpaleo.com/wp-content/uploads/2013/01/cranberry-orange-scones-cook-eat-paleo-680x680-480x270.jpg"
+  ],
+  "page_text": "This easy cranberry orange scones recipe is made without the traditional flour, butter or heavy cream. For a perfect paleo, gluten-free and dairy-free treat, pair them with your pumpkin spice latte for breakfast or with a cup of tea for an afternoon snack.\nWant to Save This Recipe?\nEnter your email & I'll send it to your inbox. Plus, get great new recipes from me every week!\nI love scones. They're a great not-too-sweet treat for breakfast or with a hot mug of tea in the afternoon. You can make many different versions using this basic gluten-free, grain-free, paleo scone recipe. The flavor inspiration usually comes from the season, or from what's in the pantry .\nFor this recipe, I had just enough dried cranberries left to make a batch of these cranberry orange scones. I added a little orange zest and orange extract and the resulting scones had the bright, tangy flavor of cranberries with just a hint of orange.\nThis post includes some affiliate links for your convenience. For more info, read my full disclosure policy here .\nHow to make cranberry orange scones\nThis scone recipe is super simple and can be made in one bowl. And to get them in the oven quickly, I skip the rolling out and just drop them on the baking sheet. They're ready to bake in less than 10 minutes.\nStart by measuring the almond flour ( here's how ). Note, this recipe is for almond flour ( I use this one )---do not substitute coconut flour or any other type of gluten-free flour.\nWhisk the dry ingredients together in a large bowl, then make a well in the center of the almond flour mixture and add the wet ingredients.\nWhen you first start stirring the batter together, it will seem like you don't have enough liquid. Just keep stirring and the dough will come together in a few minutes. Then use a large cookie scoop to drop the scones on a baking sheet and flatten the tops (they will not spread during baking).\nCan I freeze gluten-free cranberry orange scones?\nThese scones freeze beautifully. To serve, defrost and reheat them in the oven. Just put as many scones as you need on a sheet of parchment paper in a cold oven. Turn the oven on to 300 degrees and the scones should be thawed and warmed through in 15-20 minutes.\nThe cranberry orange scones were perfect with my dairy-free cappuccino this morning. And the rest went into the freezer for another day.\nMore paleo and gluten free scones\nBlueberry Lemon Scones\nGingerbread Spice Scones\nChocolate Chip Brownie Scones\nCranberry Orange Scones\nA perfect not-too-sweet treat for breakfast or an afternoon snack.\n5 from 4 votes\nPrint Pin This\nPrep Time: 10 minutes mins\nCook Time: 20 minutes mins\nTotal Time: 30 minutes mins\nServings: 9 scones\nCourse: Bread\nCuisine: British\nDiet: Dairy Free, Gluten Free, Paleo, Vegetarian\nAuthor: Lisa Wells\nIngredients\n▢ 315 grams almond flour about 3 cups\n▢ 1 teaspoon baking soda\n▢ ⅛ teaspoon fine sea salt\n▢ 1 teaspoon orange zest\n▢ ½ cup dried cranberries apple juice sweetened\n▢ 2 eggs\n▢ 2 tablespoons honey\n▢ ⅛ teaspoon orange extract\n▢ 1 tablespoon fresh lemon juice or fresh-squeezed orange juice\nInstructions\nPreheat oven to 325 degrees.\nAdd the almond flour, baking soda, salt, orange zest and cranberries to a large bowl and stir to combine.\nMake a well in the center of the flour mixture and add the remaining ingredients. Starting in the center, stir the dough until well combined.\nUsing a large cookie or ice cream scoop, drop the scones onto a baking sheet lined with parchment paper. Lightly wet hands and gently flatten the tops of the scones. They should be about 1 inch thick.\nBake 18-20 minutes, until the tops are golden brown. Cool on wire rack.\nNutrition\nCalories: 247 kcal Carbohydrates: 17 g Protein: 9 g Fat: 18 g Saturated Fat: 2 g Cholesterol: 36 mg Sodium: 168 mg Potassium: 13 mg Fiber: 4 g Sugar: 10 g Vitamin A: 53 IU Vitamin C: 1 mg Calcium: 79 mg Iron: 2 mg\nKeyword: Cranberries, Holiday\nDid you make this recipe? I'd love to hear how it turned out! Leave a star rating and let me know in the comments.\nMore Breakfast\nRed, White and Blue Berries and Cream (Easy No Bake 4th of July Dessert)\nEasy Father's Day Brunch (10 Recipes for Dad)\n25 Easy Almond Flour Recipes For Your Favorite Baked Goods\n17 Easy Christmas Breakfast Ideas\n4.9K shares\nPinterest\nFacebook\nFlipboard\nComments\nI’m really liking this recipe as it cuts way down the carbs and sugar. I actually made it with fresh cranberries that were starting to get a bit old and shriveled. The scones have just a small amount of sweetness but you could always put a bit of sugar on top before baking or make a thin orange powder sugar icing that could be drizzled on top. I’m liking that they aren’t very sweet. First time for me to weigh ingredients! If everyone would follow your specific directions, they would turn out fine. Thanks!\nReply\nsorry but they did not turn out well. they smell like baking soda and did not taste good at all 🙁\nReply\nI’ve been making these for a few months now, and I absolutely love them. They are my go to for breakfast now. So easy to make, and so good!\nReply\nCan I use fresh cranberries, I don’t have dried ?\nThank you\nReply\nHi Colette, dried cranberries are better for this recipe as they won't add extra moisture.\nReply\nI have been eating low carb and tried these to replace my recipe for cranberry orange scones that I have made for years. These are delicious, I like them better!! Thank you for the recipe. Do you have a nutritional breakdown?\nReply\nhow much apple juice is needed?\nReply\nHi Alexa, just look for dried cranberries that are sweetened with apple juice instead of sugar. No need to add apple juice. 🙂\nReply\ni made these today and they're awesome! the texture is very much like a scone!\ni plan to make these and some variations too - dried cherry/almond, pumpkin spice/pecan, strawberry. thank you for an awesome recipe!\nReply\nYay! So glad you loved them, Jody!\nReply\nThese are so yummy. I love that they can be frozen, but I am not sure that I will ever have extra to freeze.\nReply\nWe cannot use almond flour in our house (my son is allergic), do you have any recommendations for a substitute?\nReply\nI have not tested it, but I have read that ground sunflower seeds can be substituted for almond flour. Here's a link about it: http://www.thekitchn.com/glutenfree-sunflower-seed-flour-187105 . If you try the sunflower seed flour let me know how it turns out!\nReply\nI don't have almond flour, but I do have brown rice flour. Would that work with this recipe?\nReply\nThese were the best scones my husband and I have ever had! And even in my bleary-eyed state early this morning, they were simple and quick to throw together. Thank you so much for this recipe! 🙂\nReply\nThank you! This is one of my favorite recipes. I'm so glad you liked them!\nReply\nCan these be made with coconut flour as well?\nReply\nAlmond flour and coconut flour behave very differently in recipes and can't be substituted for each other. This recipe would not work with coconut flour.\nReply\nThat explains the mess I got when I made them then! I used coconut flour because I didn’t have almond 🙁\nReply\nYes, almond flour and coconut flour are very different!\nReply\nI made these scones for breakfast this morning and I loved them. So did my husband who can be picky when it comes to grain-free baking. Thanks for the great recipe!\nReply\nThanks Carolyn! Glad you enjoyed them!\nReply\nBaking soda?\nReply\nThe baking soda reacts with the lemon juice in this recipe and replaces baking powder. I avoid baking powder as it generally contains corn, wheat or potato starch.\nReply\nIs the gram to cup ratio right? I just made these and they are very flour-y tasting. I also had to add some almond milk as the dough wasn't wet enough. Maybe I had too much flour? 🙁\nReply\nGreat question – I did a post on this https://cookeatpaleo.com/how-to-measure-almond-flour/ . Depending on how you measure, you can get anywhere from 80 to 120 grams of almond flour in a cup. I use about 100 grams per cup for the recipe conversions, but I ALWAYS measure by weight when I bake. Also, I only use finely ground blanched almond flour from Honeyville or JK Gourmet. I haven’t tested the recipes with any other brand.\nReply\nAh, that explins it. I didn't weigh and the store was out of almond flour so I bought regular GF flour. I am new to GF cooking (3 weeks) and I'm still learning all the differences in some of the baking stuff 🙂 I will try again with almond flour!!\nReply\nHow many does this make?\nReply\nI use an ice cream scoop and usually get 8-10 scones. I'll add the servings to the recipe. Thanks for the comment!\nReply\n5 from 4 votes ( 1 rating without comment )\nLeave a Reply Cancel reply",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://cookeatpaleo.com/gluten-free-cranberry-orange-scones/"
+}

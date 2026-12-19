@@ -1,0 +1,23 @@
+{
+  "recipe_id": "3cacda7983d7dd21",
+  "source_url": "http://coastalgrilling.com/2010/02/coastal-cuisine%E2%84%A2-dry-rub/",
+  "boards": [
+    "Food",
+    "Healthy Food"
+  ],
+  "pins": [
+    {
+      "board": "Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909821434702/",
+      "pin_title": "Coastal Cuisine® Dry Rub"
+    },
+    {
+      "board": "Healthy Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909822439064/",
+      "pin_title": "Coastal Cuisine® Dry Rub"
+    }
+  ],
+  "collected_at": "2026-12-19T06:21:08.142417+00:00",
+  "status": "fetch_error",
+  "error": "Publisher returned HTTP 404"
+}

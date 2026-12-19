@@ -1,0 +1,110 @@
+{
+  "recipe_id": "f7f483b0f5a0a3b6",
+  "source_url": "https://realsimplegood.com/the-best-15-minute-blackened-mahi-mahi/",
+  "boards": [
+    "Healthy Food"
+  ],
+  "pins": [
+    {
+      "board": "Healthy Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909838136147/",
+      "pin_title": "Blackened Mahi Mahi (Easy 15-Minute Recipe)"
+    }
+  ],
+  "collected_at": "2026-12-19T05:56:57.642002+00:00",
+  "page_title": "Blackened Mahi Mahi (Simple 15-Minute Recipe)",
+  "publisher": "Real Simple Good",
+  "canonical_hint": "https://realsimplegood.com/the-best-15-minute-blackened-mahi-mahi/",
+  "recipe_data": [
+    {
+      "name": "Blackened Mahi Mahi (Easy 15-Minute Recipe)",
+      "description": "A homemade cajun-style rub goes onto mahi mahi fillets, then they cook in a hot skillet until a dark, blackened crust forms on each side. The fish stays moist inside and dinner is on the table in about 15 minutes. Serve it over rice, alongside vegetables, or flaked into fish tacos.",
+      "author": {
+        "@id": "https://realsimplegood.com/#/schema/person/5c3eb6fce209d27b1914bb4915dd0190"
+      },
+      "recipeIngredient": [
+        "4 mahi mahi fillets",
+        "2 tbsp avocado oil ((or butter or ghee))",
+        "1 lemon, cut into wedges",
+        "1 tsp garlic powder",
+        "1 tsp smoked paprika",
+        "1/2 tsp dried oregano",
+        "1/2 tsp onion powder",
+        "1/2 tsp dried thyme",
+        "1/4 tsp sea salt",
+        "1/4 tsp ground pepper",
+        "Cayenne, to taste ((optional))"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Combine all of the cajun seasoning mix ingredients in a small bowl and set aside.",
+          "name": "Combine all of the cajun seasoning mix ingredients in a small bowl and set aside.",
+          "url": "https://realsimplegood.com/the-best-15-minute-blackened-mahi-mahi/#wprm-recipe-45704-step-0-0"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Pat fish dry with a paper towel. Season filets liberally with the seasoning mixture, patting it in to the fish.",
+          "name": "Pat fish dry with a paper towel. Season filets liberally with the seasoning mixture, patting it in to the fish.",
+          "url": "https://realsimplegood.com/the-best-15-minute-blackened-mahi-mahi/#wprm-recipe-45704-step-0-1"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Heat a large skillet over medium-high heat and add oil to the pan. Once hot, add fish to pan and let cook undisturbed for 3-4 minutes until a crust forms on the underside.",
+          "name": "Heat a large skillet over medium-high heat and add oil to the pan. Once hot, add fish to pan and let cook undisturbed for 3-4 minutes until a crust forms on the underside.",
+          "url": "https://realsimplegood.com/the-best-15-minute-blackened-mahi-mahi/#wprm-recipe-45704-step-0-2"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Flip and continue to cook undisturbed until fish is opaque and cooked through (another 2-5 minutes, depending on the size of fillets).",
+          "name": "Flip and continue to cook undisturbed until fish is opaque and cooked through (another 2-5 minutes, depending on the size of fillets).",
+          "url": "https://realsimplegood.com/the-best-15-minute-blackened-mahi-mahi/#wprm-recipe-45704-step-0-3"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Remove from heat and serve. Squeeze fresh lemon juice over fish.",
+          "name": "Remove from heat and serve. Squeeze fresh lemon juice over fish.",
+          "url": "https://realsimplegood.com/the-best-15-minute-blackened-mahi-mahi/#wprm-recipe-45704-step-0-4"
+        }
+      ],
+      "prepTime": "PT5M",
+      "cookTime": "PT10M",
+      "totalTime": "PT15M",
+      "recipeYield": [
+        "4"
+      ],
+      "recipeCategory": [
+        "Main Course"
+      ],
+      "recipeCuisine": [
+        "Cajun"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "calories": "212 kcal",
+        "carbohydrateContent": "1 g",
+        "proteinContent": "32 g",
+        "fatContent": "8 g",
+        "saturatedFatContent": "1 g",
+        "fiberContent": "0.5 g",
+        "servingSize": "1 serving"
+      },
+      "image": [
+        "https://realsimplegood.com/wp-content/uploads/The-best-15-minute-blackened-mahi-mahi-6.jpg",
+        "https://realsimplegood.com/wp-content/uploads/The-best-15-minute-blackened-mahi-mahi-6-500x500.jpg",
+        "https://realsimplegood.com/wp-content/uploads/The-best-15-minute-blackened-mahi-mahi-6-500x375.jpg",
+        "https://realsimplegood.com/wp-content/uploads/The-best-15-minute-blackened-mahi-mahi-6-480x270.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://realsimplegood.com/wp-content/uploads/The-best-15-minute-blackened-mahi-mahi-6.jpg",
+    "https://realsimplegood.com/wp-content/uploads/The-best-15-minute-blackened-mahi-mahi-6-500x500.jpg",
+    "https://realsimplegood.com/wp-content/uploads/The-best-15-minute-blackened-mahi-mahi-6-500x375.jpg",
+    "https://realsimplegood.com/wp-content/uploads/The-best-15-minute-blackened-mahi-mahi-6-480x270.jpg"
+  ],
+  "page_text": "The crust is the best part, and it only forms if you leave the fish alone in the pan to sear. Press the seasoning in, set the fillets in a hot pan, and do not touch them for about four minutes before flipping. You can bake it in the oven too, but the stovetop is what makes that dark, smoky crust.\nWhat our readers are saying about this recipe\nThis recipe is so delicious! I baked it for dinner and my husband loved it! Thank you for such an easy recipe!\nIvette\nRead more comments >>\nthis recipe\nWhat makes this blackened mahi mahi work\nThe seasoning does it all. We mix our own cajun-style blend: garlic powder, smoked paprika, onion powder, oregano, and thyme.\nMahi mahi also holds together better than a softer white fish like cod. It takes a good sear and flips in one piece instead of breaking apart in the pan. Between that and the short cook time, this has become an easy fish dinner recipe for our family.\nWe left the cayenne optional, so you can choose your own spice level. Leave it in our out, or you could sprinkle some on at the table.\nWhat we learned recipe testing\nPat the fish dry: Wet fillets splatter and you lose the seasonings in the pan instead of forming a crust on the fish. Pat the fish dry before seasoning.\nOven option: We prefer pan-seared, but you can do it in the oven. Season the fillets and bake at 400°F for 14 to 16 minutes. You give up some of the crust, but it still comes out well.\nKnowing when it is done: When the fish turns opaque and flakes with a fork, which is usually 2-5 minutes after the flip depending on thickness.\nA squeeze of lemon: Optional, but a fresh squeeze of lemon at the end balances out the smoky flavor really well.\nWhat to serve with it\nWe spoon it over rice or cauliflower rice , then add a crisp coleslaw , which doubles as the topping if you use the leftovers in tacos. A pan of garlicky sautéed mushrooms and asparagus is a good side to add with some starch as well.\nSimilar flavor, different meal\nIf the cajun, blackened flavor is what you are after, we have a few other seafood dinners in our library. Our blackened shrimp puts the same kind of rub on a faster-cooking protein, our one-pan cajun shrimp turns it into a full skillet meal, and our air fryer fish tacos give you another cooking option for taco night.\n5 from 23 ratings\nGet the Recipe:\nBlackened Mahi Mahi (Easy 15-Minute Recipe)\nPrep: 5 minutes mins\nCook: 10 minutes mins\nTotal: 15 minutes mins\nServings: 4\nA homemade cajun-style rub goes onto mahi mahi fillets, then they cook in a hot skillet until a dark, blackened crust forms on each side. The fish stays moist inside and dinner is on the table in about 15 minutes. Serve it over rice, alongside vegetables, or flaked into fish tacos.\nPrint Recipe Pin Recipe Leave a Review\nIngredients\n½ 1x 2x 3x\n4 mahi mahi fillets\n2 tbsp avocado oil , (or butter or ghee)\n1 lemon, cut into wedges\nFor the cajun seasoning mix:\n1 tsp garlic powder\n1 tsp smoked paprika\n1/2 tsp dried oregano\n1/2 tsp onion powder\n1/2 tsp dried thyme\n1/4 tsp sea salt\n1/4 tsp ground pepper\nCayenne, to taste , (optional)\nInstructions\nCombine all of the cajun seasoning mix ingredients in a small bowl and set aside.\n1 tsp garlic powder, 1 tsp smoked paprika, 1/2 tsp dried oregano, 1/2 tsp onion powder, 1/2 tsp dried thyme, 1/4 tsp sea salt, 1/4 tsp ground pepper, Cayenne, to taste\nPat fish dry with a paper towel. Season filets liberally with the seasoning mixture, patting it in to the fish.\n4 mahi mahi fillets\nHeat a large skillet over medium-high heat and add oil to the pan. Once hot, add fish to pan and let cook undisturbed for 3-4 minutes until a crust forms on the underside.\n2 tbsp avocado oil\nFlip and continue to cook undisturbed until fish is opaque and cooked through (another 2-5 minutes, depending on the size of fillets).\nRemove from heat and serve. Squeeze fresh lemon juice over fish.\n1 lemon, cut into wedges\nLast Step:\nPlease leave a star rating and comment to let us know how you liked this recipe! Your ratings and reviews help our business grow, thank you!\nNotes\nNutrition estimates are per serving and an estimate provided for reader benefit. See our full nutrition information disclosure here .\nCalories: 212 kcal , Carbohydrates: 1 g , Protein: 32 g , Fat: 8 g , Fiber: 0.5 g\nCourse: Main Course\nAuthor: Erica Winn\nCuisine: Cajun\nDid you make this recipe? Tag @realsimplegood with hashtag #realsimplegood on Instagram. We love to see what you make!\nPin 17.7K\nShare\n17.7K Shares\nEntrées Quick + Easy Seafood\nposted by Erica Winn on August 21, 2022 (last updated Sep 16, 2026)\n24 comments Leave a comment »",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://realsimplegood.com/the-best-15-minute-blackened-mahi-mahi/"
+}

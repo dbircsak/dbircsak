@@ -1,0 +1,17 @@
+{
+  "recipe_id": "c8834ab50caeae92",
+  "source_url": "https://thermalandoaks.com/blog/2019/6/24/garden-fresh-pesto?rq=pesto",
+  "boards": [
+    "Food"
+  ],
+  "pins": [
+    {
+      "board": "Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909833894856/",
+      "pin_title": "Homepage - Thermaland Oaks"
+    }
+  ],
+  "collected_at": "2026-12-19T06:43:41.928582+00:00",
+  "status": "fetch_error",
+  "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'thermalandoaks.com'. (_ssl.c:1032)>"
+}

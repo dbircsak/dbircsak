@@ -1,0 +1,154 @@
+{
+  "recipe_id": "e759b6612445eff9",
+  "source_url": "https://www.joyousapron.com/hawaiian-chicken-with-coconut-rice/",
+  "boards": [
+    "Food"
+  ],
+  "pins": [
+    {
+      "board": "Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909835256544/",
+      "pin_title": "Hawaiian Chicken, Pineapple and Coconut Rice"
+    }
+  ],
+  "collected_at": "2026-12-19T05:56:48.472750+00:00",
+  "page_title": "Hawaiian Chicken with Coconut Rice - Joyous ApronExpandExpandFacebookPinterestInstagramXSearchToggle MenuSearchFacebookPinterestInstagramXExpandExpandFacebookPinterestInstagramXToggle Menu CloseSearch",
+  "publisher": "Joyous Apron",
+  "canonical_hint": "https://www.joyousapron.com/hawaiian-chicken-with-coconut-rice/",
+  "recipe_data": [
+    {
+      "name": "Hawaiian Chicken with Coconut Rice",
+      "description": "A yummy, easy and super flavorful dinner meal! Grilled Hawaiian Chicken recipe bursting with salty, sweet, tangy flavors serve with grilled pineapple on a bed of coconut rice. Save well as leftovers and perfect for meal prep as well!",
+      "author": {
+        "@id": "https://www.joyousapron.com/#/schema/person/cf7f97818f2aafd6280470472ca7ae12"
+      },
+      "recipeIngredient": [
+        "~1 1/2 lbs chicken tenderloins (7-8 pieces)",
+        "1/2 fresh ripe pineapple",
+        "1/4 cup pineapple juice",
+        "1/4 cup soy sauce",
+        "3 tbsp ketchup",
+        "2 tbsp brown sugar",
+        "5-6 cloves fresh garlic",
+        "2 tbsp canola oil",
+        "2 tbsp honey",
+        "1 cup basmati or jasmine rice",
+        "3/4 cup coconut milk",
+        "3/4 cup water",
+        "1 tbsp Fresh parsley (chopped)"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToSection",
+          "name": "Hawaiian Chicken",
+          "itemListElement": [
+            {
+              "@type": "HowToStep",
+              "text": "In a food processor or blender, blend pineapple juice, soy sauce, ketchup, brown sugar, fresh garlic and canola oil to create the marinade for the chicken.",
+              "name": "In a food processor or blender, blend pineapple juice, soy sauce, ketchup, brown sugar, fresh garlic and canola oil to create the marinade for the chicken.",
+              "url": "https://www.joyousapron.com/hawaiian-chicken-with-coconut-rice/#wprm-recipe-1467-step-0-0"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Add chicken and marinade into a zip lock bag, mix well to ensure all chicken tenderloins are covered with marinate. Marinate for 1 hour, or up to 24 hours (the longer the better!). ",
+              "name": "Add chicken and marinade into a zip lock bag, mix well to ensure all chicken tenderloins are covered with marinate. Marinate for 1 hour, or up to 24 hours (the longer the better!). ",
+              "url": "https://www.joyousapron.com/hawaiian-chicken-with-coconut-rice/#wprm-recipe-1467-step-0-1"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Grease a grill pan, cast iron grill, charcoal grill, electric grill or non-stick skillet.&nbsp;",
+              "name": "Grease a grill pan, cast iron grill, charcoal grill, electric grill or non-stick skillet.&nbsp;",
+              "url": "https://www.joyousapron.com/hawaiian-chicken-with-coconut-rice/#wprm-recipe-1467-step-0-2"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Cook chicken until it reaches 165℉. Flip halfway through. Once chicken is done, brush honey on both sides of the tenderloins and remove.",
+              "name": "Cook chicken until it reaches 165℉. Flip halfway through. Once chicken is done, brush honey on both sides of the tenderloins and remove.",
+              "url": "https://www.joyousapron.com/hawaiian-chicken-with-coconut-rice/#wprm-recipe-1467-step-0-3"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Slice pineapple into 1/2-1 inch thick slices and grill on both sides.",
+              "name": "Slice pineapple into 1/2-1 inch thick slices and grill on both sides.",
+              "url": "https://www.joyousapron.com/hawaiian-chicken-with-coconut-rice/#wprm-recipe-1467-step-0-4"
+            }
+          ]
+        },
+        {
+          "@type": "HowToSection",
+          "name": "Coconut Rice",
+          "itemListElement": [
+            {
+              "@type": "HowToStep",
+              "text": "On the stovetop, in a pot, bring to boil rice, water and coconut milk. Once boiled, bring to medium low heat and cook covered (cover with a tight lid and do not open) for ~17-20 minutes (See Note 1). Remove from heat.",
+              "name": "On the stovetop, in a pot, bring to boil rice, water and coconut milk. Once boiled, bring to medium low heat and cook covered (cover with a tight lid and do not open) for ~17-20 minutes (See Note 1). Remove from heat.",
+              "url": "https://www.joyousapron.com/hawaiian-chicken-with-coconut-rice/#wprm-recipe-1467-step-1-0"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "If using a rice cooker, follow rice cooker instruction. Use 1:1 ratio of coconut milk to water to substitute for the amount of water needed to cook the rice.",
+              "name": "If using a rice cooker, follow rice cooker instruction. Use 1:1 ratio of coconut milk to water to substitute for the amount of water needed to cook the rice.",
+              "url": "https://www.joyousapron.com/hawaiian-chicken-with-coconut-rice/#wprm-recipe-1467-step-1-1"
+            }
+          ]
+        },
+        {
+          "@type": "HowToSection",
+          "name": "Combine",
+          "itemListElement": [
+            {
+              "@type": "HowToStep",
+              "text": "Serve chicken and pineapple on a bed of coconut rice, and sprinkle with fresh parsley. Enjoy!",
+              "name": "Serve chicken and pineapple on a bed of coconut rice, and sprinkle with fresh parsley. Enjoy!",
+              "url": "https://www.joyousapron.com/hawaiian-chicken-with-coconut-rice/#wprm-recipe-1467-step-2-0"
+            }
+          ]
+        }
+      ],
+      "prepTime": "PT20M",
+      "cookTime": "PT30M",
+      "totalTime": "PT35M",
+      "recipeYield": [
+        "3",
+        "3 people"
+      ],
+      "recipeCategory": [
+        "Main Course"
+      ],
+      "recipeCuisine": [
+        "American",
+        "asian",
+        "Polynesian"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "carbohydrateContent": "100 g",
+        "proteinContent": "57 g",
+        "fatContent": "28 g",
+        "saturatedFatContent": "13 g",
+        "cholesterolContent": "145 mg",
+        "sodiumContent": "1517 mg",
+        "fiberContent": "3 g",
+        "sugarContent": "40 g",
+        "calories": "879 kcal",
+        "servingSize": "1 serving"
+      },
+      "image": [
+        "https://www.joyousapron.com/wp-content/uploads/2018/03/Hawaiian-Chicken-1.jpg",
+        "https://www.joyousapron.com/wp-content/uploads/2018/03/Hawaiian-Chicken-1-500x500.jpg",
+        "https://www.joyousapron.com/wp-content/uploads/2018/03/Hawaiian-Chicken-1-500x375.jpg",
+        "https://www.joyousapron.com/wp-content/uploads/2018/03/Hawaiian-Chicken-1-480x270.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://www.joyousapron.com/wp-content/uploads/2018/03/Hawaiian-Chicken-1.jpg",
+    "https://www.joyousapron.com/wp-content/uploads/2018/03/Hawaiian-Chicken-1-500x500.jpg",
+    "https://www.joyousapron.com/wp-content/uploads/2018/03/Hawaiian-Chicken-1-500x375.jpg",
+    "https://www.joyousapron.com/wp-content/uploads/2018/03/Hawaiian-Chicken-1-480x270.jpg"
+  ],
+  "page_text": "This Hawaiian Chicken recipe is a tropical-inspired meal that is simple, delicious, and makes me feel like I’m on a tropical vacation! The chicken is marinated in a flavorful soy and pineapple juice sauce, and can be grilled or pan-fried.\nServed with sweet grilled pineapples and coconut rice, this Hawaiian Chicken dish is loaded with flavors of sweet, tangy and savory…a real treat especially for those who complex flavors.\nThis lovely flavor combination is that truly spectacular and will make your tastebuds dance the happy dance.\nEasy Hawaiian Chicken Recipe\nOne of my favorite things about Hawaiian chicken is that one bite into it, especially with that grilled pineapple and coconut rice, I truly feel like I am whisked away to some tropical island and living that carefree island life.\nIsland life. That sipping-fruity-alcoholic-drink, live-in-your-bathing-suit, sand-between-your-toes, go-to-sleep-listening-to-the-ocean-breeze, eating-fresh-seafood-and-tropical-fruits-all-the-time kinda life. A girl can dream!\nThe key to this Hawaiian chicken recipe is that lovely Hawaiian chicken soy marinade that is sweet, savory, tangy, inspired by Polynesian flavors.\nHawaiian chicken is truly not complete without grilled pineapples. Sweet grilled pineapples pairs perfectly with the chicken, giving a nice sweet and savory flavor balance.\nJust like any marinade, the longer you can marinade Hawaiian chicken the better, as you want to let the flavors sip into the chicken bringing flavor to the insides and not just the surface.\nOne of the many reasons I love this Hawaiian chicken recipe is because it always, always reminds me of the flavors and smells of the food we enjoyed in French Polynesia, where we honeymooned.\nOn our honeymoon in French Polynesia. Legit island life livin ‘\nTOO DREAMY FOR WORDS.\nAnd since island life isn’t happening anytime soon, I’m BRINGING IT TO ME. In the form of this glorious Hawaiian chicken dish.\nA girl’s gotta go what a girl’s gotta do. 🙂\nTable of Contents\nIngredients Notes\nThis Hawaiian chicken recipe calls for a simple marinade that consist of the following ingredients. My goal is to keep the ingredient list short and simple, yet producing maximum flavors.\nchicken tenderloins – you can use chicken breast or chicken thighs as well\npineapple juice – for ease I get canned pineapple juice.\nsoy sauce – if you prefer you can use low sodium soy sauce\nketchup – this brings the tangy flavors to the Hawaiian chicken.\nbrown sugar – this brings sweetness to the Hawaiian chicken, and also the reason for the slight charring if you make this on the grill.\nfresh garlic – avoid substituting with garlic powder – it’s just not the same!\ncanola oil – other types of neutral oil works too, e.g. vegetable oil, olive oil, avocado oil etc.\nhoney – this is technically not part of the marinade but it is brushed onto the chicken at the end to give it that glossy look, while bringing lots of amazing sweet and tangy flavors. I prefer to brush this one at the end to avoid burning the chicken.\nHow to make Hawaiian Chicken\nThis Hawaiian Chicken is a marinate-and-grill (on a grill pan or outside grill) kind of recipe. EASY PEASY.\nIf you do not have a grill or do not want to mess with it, it will work pan fried as well. The only thing missing will be grill marks. I do love me some grill marks, because they sure are pretty, but not necessary.\nIf you use an outdoor grill, you do get a bit of a smoky flavor which is always a plus. But honestly, the marinade is so good it will work just fine indoor (not to mention easier clean up) on a grill pan or a regular pan.\nThe marinade for the Hawaiian Chicken has a variety of flavors – sweet, salty, tangy, tropical, and citrusy consisting of pineapple juice, soy sauce, garlic, ketchup, vegetable oil, and brown sugar.\nIt is a gorgeous, gorgeous marinade. This Hawaiian Chicken recipe calls for marinating it for an hour, but if you are planning ahead you can let it sit for up to 24 hours.\nIn fact, the longer the chicken sits in the marinade, the more flavorful the chicken is.\nWhen the chicken is fully cooked, brush honey generously on both sides of the chicken.\nHoney, combined with all the flavors in the marinade, create this sticky, complex concoction of flavors that is just out-of-this-world delicious. YUM.\nWhat to serve with Hawaiian Chicken\nThe best way to serve Hawaiian Chicken is with grilled pineapples and coconut rice.\nGrilled Pineapples\nThere’s something magical about putting fresh ripe pineapple on grill (or pan). It caramelizes the pineapple and brings out so much sweetness\nCoconut Rice\nIn my humble opinion, there’s only one way to make this Hawaiian Chicken dish complete. And that is to serve it with coconut rice.\nThe idea of serving this with coconut rice was inspired by one of my favorite Malaysian dishes, Nasi Lemak, which is a rice dish cooked with coconut milk.\nFragrant coconut rice, combined with the salty, sweet, tangy, citrusy chicken, and the sweet and warm pineapple, will tantalize your tastebuds, and take you on a a fun culinary adventure.\nHere are the ingredients you will need for the coconut rice:\nbasmati or jasmine rice – I like these better than long-grain rice, they are more fragrant and pairs better with the Hawaiian Chicken and grilled pineapples\ncoconut milk – unsweetened coconut milk that typically comes in a can.\nYou will be basically cooking rice per usual, but adding coconut milk to it as well instead of just water to give it that fragrant coconut flavors. YUM!\nAppliances Used\nHere are a few appliances that will make making Hawaiian chicken much easier!\nOutdoor grill – gas or charcoal\nCast Iron Grill Pan (This is the one I have for many years and love!) – if you want to grill Hawaiian chicken indoors, this is a good option\nFood Processor – used to blend all the marinade ingredients together. Blender works as well, or you can also whisk everything together (make sure to mince garlic if doing it this way).\nMeat Thermometer – use to make sure chicken is fully cooked. Once the thickest part of chicken reaches 165℉ it is fully cooked.\nFrequently Asked Questions\nCan I pan fry or bake chicken instead of grilling?\nIf you don’t have or want to grill, I recommend pan frying but not baking. When chicken is baked, we are not able to seal as much flavor to the surface of the chicken and thus making it less flavorful.\nMy chicken isn’t as flavorful as I like it to be – what can I do differently?\nMarinade chicken for longer. The longer you marinade the chicken the tastier it will be. I suggested a minimum time of 1 hour but I like to marinate for longer if I can to make it more flavorful.\nCan I use dark meat chicken or bone-in chicken instead of tenderloins?\nYes! You can use any type of chicken as long as you marinade it well and cook it until it reaches 165℉.\nWhat else can I serve with Hawaiian Chicken besides coconut rice?\nVeggie sides go really well with this dish. Check out some of my favorites such as Asian Style Green Beans , Roasted Lemon Garlic Broccoli , and Easy Garlic Parmesan Asparagus .\nENJOYED THIS RECIPE? Tell us what you think by leaving a rating and review below! 🤍\nOther Chicken recipes!\nSpicy Baked Chicken Tenders (with instructions to make it non spicy!)\nLemon Balsamic Grilled (or Pan-Fried) Chicken\nCajun Chicken\nSlow Cooker Chicken in Tomato and Herb Sauce\nAsian Peanut Chicken Salad\nSweet and Sour Chicken\nJamaican Jerk Chicken (by Chili Pepper Madness !)\nEquipment\nGrill pan\nFood Processor\nMeat thermometer\nServings: 3 people\n1x 2x 3x\nIngredients\nHawaiian Chicken\n▢ ~1 1/2 lbs chicken tenderloins 7-8 pieces\n▢ 1/2 fresh ripe pineapple\n▢ 1/4 cup pineapple juice\n▢ 1/4 cup soy sauce\n▢ 3 tbsp ketchup\n▢ 2 tbsp brown sugar\n▢ 5-6 cloves fresh garlic\n▢ 2 tbsp canola oil\n▢ 2 tbsp honey\nCoconut Rice\n▢ 1 cup basmati or jasmine rice\n▢ 3/4 cup coconut milk\n▢ 3/4 cup water\n▢ 1 tbsp Fresh parsley chopped\nInstructions\nHawaiian Chicken\nIn a food processor or blender, blend pineapple juice, soy sauce, ketchup, brown sugar, fresh garlic and canola oil to create the marinade for the chicken.\nAdd chicken and marinade into a zip lock bag, mix well to ensure all chicken tenderloins are covered with marinate. Marinate for 1 hour, or up to 24 hours (the longer the better!).\nGrease a grill pan, cast iron grill, charcoal grill, electric grill or non-stick skillet.\nCook chicken until it reaches 165℉. Flip halfway through. Once chicken is done, brush honey on both sides of the tenderloins and remove.\nSlice pineapple into 1/2-1 inch thick slices and grill on both sides.\nCoconut Rice\nOn the stovetop, in a pot, bring to boil rice, water and coconut milk. Once boiled, bring to medium low heat and cook covered (cover with a tight lid and do not open) for ~17-20 minutes (See Note 1). Remove from heat.\nIf using a rice cooker, follow rice cooker instruction. Use 1:1 ratio of coconut milk to water to substitute for the amount of water needed to cook the rice.\nCombine\nServe chicken and pineapple on a bed of coconut rice, and sprinkle with fresh parsley. Enjoy!\nRecipe Notes\nNote 1: Different stoves and pots heat up at different rate, cook time may vary.\nAlso note that cup measurements for the rice is based on a U.S. cup measurement, not the measuring cup that typically comes with the rice cooker.\nNutrition Information\nCalories: 879 kcal (44%) , Carbohydrates: 100 g (33%) , Protein: 57 g (114%) , Fat: 28 g (43%) , Saturated Fat: 13 g (81%) , Cholesterol: 145 mg (48%) , Sodium: 1517 mg (66%) , Potassium: 1339 mg (38%) , Fiber: 3 g (13%) , Sugar: 40 g (44%) , Vitamin A: 355 IU (7%) , Vitamin C: 81 mg (98%) , Calcium: 78 mg (8%) , Iron: 4 mg (22%)\nMore Recipes You Might Like\n4.81 from 96 votes ( 63 ratings without comment )\nLeave a Comment Cancel reply\nReader Comments & Reviews\n113 Comments\nIs there a way to use some of the marinade to drizzle over the chicken and rice before serving? We like to dunk our meats.\nReply\nYes! You’ll want to cook it first (Bring marinade to a pot, bring it to boil for a few minutes) but you absolutely can do that!\nI made this for dinner tonight. We loved it! We aren’t big coconut fans but the flavour was very subtle and we enjoyed it. It’s definitely going into the regular rotation.\nReply\nThank you and I’m so happy to hear that you all loved it.\nThank you for sharing this recipe! If I could I would definitely give this recipe way more than 5 stars. My family and I loved it & I will definitely be making this dish a lot!\nReply\nThat’s great, Drew! Very happy to hear that! Thank you!\nJust a note: you left the honey out of the instructions. I assume it goes in with the marinade, but wanted to let you know in case you’d like to revise 🙂\nReply\nHey Tara! You’ll want to brush honey on the chicken (it’s on step 4) 🙂 You can add it to the marinade but honey on chicken on the grill the whole time can burn the chicken pretty quickly.\nI can’t believe I’ve never commented about this recipe. It has been a favorite in our house for many years. I make it once every week and have never gotten sick of it! Even when it’s snowing, I fire up the grill for this one. Half my family doesn’t live the coconut rice but that just means there’s more for us on the other half. I add quite a bit more sugar to the rice but other than that this is just perfection.\nReply\nThanks Liz! It’s so cool you’ve been making this for many years. Thank you so much for sharing 🙂\nThe marinade is really good!! Was a huge hit with both of my kids and few things are. So I will be making this again.\nIt is worth noting that you do not want to marinade the chicken for more than 30 minutes. With the citrus in this your chicken will begin to break down after that.\nReply\nI’m so glad you liked the recipe!\nHey. Is 879 the calories for one plate? I wasn’t sure what the serving size was\nReply\nYes! That is for one serving. The total serving size for this recipe is 3. I would say it could potentially serve 4 as well if the servings are slightly smaller.\nThis is a fire house favorite! The guys get very excited when I break out the marinade ingredients, it’s definitely a regular on our rotation\nReply\nThat’s so awesome! Thank you for sharing!\nDoes the 2 Tbsp honey go in the marinade?\nReply\nIt does not. It’s for brushing onto the cooked chicken at the end!\nCan you use olive oil as an alternative substitute for canola oil? Also has anyone ever baked/broiled this as I don’t have a grill, but love the flavor combos?\nReply\nYes! You can sub olive oil for canola oil. And it works great in the oven too! Just make sure chicken is not sitting in the liquid when it is baked. You want to shake off access marinade before placing chicken on the baking pan.\nLoved this! Did two marinades and marinated zucchini, onions, and bell peppers and put on skewers Used the leftover marinade while grilling and heated with some honey and red bell pepper flakes. So good on the coconut rice!\nReply\nGreat idea to marinate the veggies too! YUM! So glad you enjoyed the recipe and thanks for sharing <3\nOne of my family’s go-to’s!\nReply\nGreat to hear!!\nI am not sure why but my chicken was overly tenderized and mushy. I only deviated from the recipe using fresh pineapple juice that I puréed from the whole pineapple . The chix thighs marinated for 6 hours. I was so hopeful! The coconut rice turned out beautifully!\nReply\nHi Bernice, I am sorry it didn’t turn out the way you hoped! I suspect that there’s a higher citrus content in the marinade using fresh pineapple juice. Chicken marinated in high citrus content for too long can make the meat mushy, so I suggest marinating for a shorter period of time (2-3 hours) if using fresh pineapple juice. Hope that helps! Let me know if you try it again!",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://www.joyousapron.com/hawaiian-chicken-with-coconut-rice/"
+}

@@ -1,0 +1,95 @@
+{
+  "recipe_id": "b1ab06c8f50c02a4",
+  "source_url": "https://www.eatwell101.com/pork-tenderloin-roast-recipe",
+  "boards": [
+    "Food"
+  ],
+  "pins": [
+    {
+      "board": "Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909838779713/",
+      "pin_title": "This may contain: sliced pork roast in a pan with rosemary sprigs"
+    }
+  ],
+  "page_title": "Juicy and Tender Pork Tenderloin Roast",
+  "publisher": "www.eatwell101.com",
+  "canonical_hint": "https://www.eatwell101.com/pork-tenderloin-roast-recipe",
+  "recipe_data": [
+    {
+      "name": "Juicy and Tender Pork Tenderloin Roast",
+      "description": "This roasted pork tenderloin has a little bit of everything: a savory herb crust, juicy meat, and a sticky honey garlic glaze with just the right amount of heat. It's easy enough for a weeknight dinner, but you'll want to make it again when friends and family come over!. The best baked pork tenderloin recipe ever!",
+      "author": {
+        "@type": "Person",
+        "name": "Christina Cherrier",
+        "description": "Christina Cherrier is a recipe developer and editor for Eatwell101 since 2011. She specializes in savory recipes, quick dinner options, and holiday menus. She is a professionally trained cook and worked as a consultant in the hospitality industry."
+      },
+      "recipeIngredient": [
+        "2 pork tenderloins",
+        "2 tablespoons  olive oil, divided",
+        "1 teaspoon sweet paprika",
+        "1 teaspoon garlic powder",
+        "1/2 teaspoon onion powder",
+        "1/2 teaspoon dried thyme",
+        "1/2 teaspoon dried rosemary",
+        "Salt and fresh ground pepper, to taste",
+        "4 cloves garlic, minced",
+        "1/4 cup honey (omit if keto)",
+        "1 tablespoon Sriracha (or any hot sauce you like)",
+        "3 tablespoons low-sodium soy sauce (or coconut amino for paleo)",
+        "1 tablespoon dijon mustard"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "name": "Step 1",
+          "text": "How to make this baked pork tenderloin recipe: Preheat your oven to 375˚F (190ºC). Line a baking dish with aluminum foil or parchment paper and set it aside. Pat dry the pork tenderloins with paper towels."
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Step 2",
+          "text": "In a small mixing bowl combine paprika, garlic powder, onion powder, thyme, rosemary, salt, and pepper. Rub this spice mix all over the pork tenderloins."
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Step 3",
+          "text": "In a skillet, heat 1 tablespoon olive oil over medium heat and sear the pork tenderloins until browned on all sides; about 3 to 5 minutes per side. Transfer the pork tenderloins to the prepared baking dish."
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Step 4",
+          "text": "In a bowl, combine garlic, honey, soy sauce, mustard, Sriracha, and oil; whisk until well combined. Brush this mixture over the pork tenderloins. Keep some of the mixture for serving. Roast the pork tenderloins for 15 minutes then remove them from the oven."
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Step 5",
+          "text": "Tent a piece of foil over the pork tenderloins so the top doesn’t burn, but the inside continues to cook. Put back in the oven and continue to cook for 15 more minutes, or until the internal temperature of the pork loin reaches 145˚F (62ºC). Use an Instant Read Thermometer to check for doneness."
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Step 6",
+          "text": "Remove the baking dish from the oven and loosely cover the meat with foil; allow to rest for 10 minutes. Slice the roasted pork tenderloins and serve, garnished with rosemary, orange slices, and the reserved glaze on the side. Enjoy!"
+        }
+      ],
+      "prepTime": "PT10M",
+      "cookTime": "PT40M",
+      "recipeYield": "6 servings",
+      "recipeCategory": "Christmas recipes, Cook, Cooking &amp; Meals, main dishes, Quick Pork Recipes, ",
+      "recipeCuisine": "American",
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "calories": "289 calories"
+      },
+      "image": "https://www.eatwell101.com/wp-content/uploads/2020/11/Juicy-and-Tender-Pork-Tenderloin-Roast-2.jpg",
+      "url": "https://www.eatwell101.com/pork-tenderloin-roast-recipe"
+    }
+  ],
+  "photo_urls": [
+    "https://www.eatwell101.com/wp-content/uploads/2020/11/Juicy-and-Tender-Pork-Tenderloin-Roast-2.jpg"
+  ],
+  "page_text": "",
+  "text_truncated": false,
+  "final_url": "https://www.eatwell101.com/pork-tenderloin-roast-recipe",
+  "collected_at": "2026-12-19T06:26:49.748735+00:00",
+  "status": "collected",
+  "manual_import": true
+}

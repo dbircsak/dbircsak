@@ -1,0 +1,22 @@
+{
+  "recipe_id": "fee9788a441693ec",
+  "source_url": "http://www.karisann.com/2013/03/super-spinach-salad-trader-joes.html",
+  "boards": [
+    "Healthy Food"
+  ],
+  "pins": [
+    {
+      "board": "Healthy Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909824248014/",
+      "pin_title": "Karis Ann's Love Blog - Get Love Tips, Why You Need Love, Love is"
+    },
+    {
+      "board": "Healthy Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909822439683/",
+      "pin_title": "Karis Ann's Love Blog - Get Love Tips, Why You Need Love, Love is"
+    }
+  ],
+  "collected_at": "2026-12-19T06:21:22.923647+00:00",
+  "status": "fetch_error",
+  "error": "Publisher returned HTTP 404"
+}

@@ -1,0 +1,108 @@
+{
+  "recipe_id": "bff5bcefb0c7ee21",
+  "source_url": "http://thesuburbansoapbox.com/2015/11/06/italian-sausage-soup-with-white-beans-and-spinach/",
+  "boards": [
+    "Food"
+  ],
+  "pins": [
+    {
+      "board": "Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909832447012/",
+      "pin_title": "This may contain: two bowls filled with pasta and spinach soup on top of a wooden cutting board"
+    }
+  ],
+  "collected_at": "2026-12-19T06:01:24.108631+00:00",
+  "page_title": "Italian Sausage Soup Recipe (Easy 30-Minute Dinner)",
+  "publisher": "The Suburban Soapbox",
+  "canonical_hint": "https://thesuburbansoapbox.com/italian-sausage-soup-with-white-beans-and-spinach/",
+  "recipe_data": [
+    {
+      "name": "Italian Sausage Soup Recipe",
+      "description": "On the table in 30 minutes, Italian Sausage Soup is made easy with simple pantry ingredients.",
+      "author": {
+        "@id": "https://thesuburbansoapbox.com/#/schema/person/4ec053d887656e77e9d3bf67474b4466"
+      },
+      "recipeIngredient": [
+        "1 pound mild Italian sausage (casing removed)",
+        "1 large vidalia onion (diced)",
+        "2 garlic cloves (minced)",
+        "1 tablespoon Italian Seasoning Blend (I use Spice Islands)",
+        "5 cups chicken stock",
+        "1 14.5 ounce can diced tomatoes",
+        "1 15.5 ounce can cannellini beans (rinsed and drained)",
+        "1/2 cup small cut pasta (I use DeLallo Ditallini)",
+        "2 cups baby spinach",
+        "Grated parmesan cheese (for serving)"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Place a large Dutch oven or soup pot over medium-high heat. Add the Italian sausage and cook, breaking it into small pieces as it browns, until fully cooked and no longer pink. Transfer to a bowl with a slotted spoon, leaving about 1 tablespoon of fat in the pot.",
+          "name": "Place a large Dutch oven or soup pot over medium-high heat. Add the Italian sausage and cook, breaking it into small pieces as it browns, until fully cooked and no longer pink. Transfer to a bowl with a slotted spoon, leaving about 1 tablespoon of fat in the pot.",
+          "url": "https://thesuburbansoapbox.com/italian-sausage-soup-with-white-beans-and-spinach/#wprm-recipe-16778-step-0-0"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Add the diced onion to the pot and cook for 4–5 minutes, until softened and translucent. Stir in the garlic and cook for 1 minute, until fragrant.",
+          "name": "Add the diced onion to the pot and cook for 4–5 minutes, until softened and translucent. Stir in the garlic and cook for 1 minute, until fragrant.",
+          "url": "https://thesuburbansoapbox.com/italian-sausage-soup-with-white-beans-and-spinach/#wprm-recipe-16778-step-0-1"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Stir in the Italian seasoning and 1/4 cup of chicken stock. Scrape the bottom of the pot with a wooden spoon to loosen any browned bits.",
+          "name": "Stir in the Italian seasoning and 1/4 cup of chicken stock. Scrape the bottom of the pot with a wooden spoon to loosen any browned bits.",
+          "url": "https://thesuburbansoapbox.com/italian-sausage-soup-with-white-beans-and-spinach/#wprm-recipe-16778-step-0-2"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Add the diced tomatoes with their juices, drained cannellini beans, cooked sausage, remaining chicken stock, and uncooked pasta. Bring to a boil, then reduce to a simmer. Cook for approximately 6–7 minutes, or until the pasta is al dente, stirring occasionally.",
+          "name": "Add the diced tomatoes with their juices, drained cannellini beans, cooked sausage, remaining chicken stock, and uncooked pasta. Bring to a boil, then reduce to a simmer. Cook for approximately 6–7 minutes, or until the pasta is al dente, stirring occasionally.",
+          "url": "https://thesuburbansoapbox.com/italian-sausage-soup-with-white-beans-and-spinach/#wprm-recipe-16778-step-0-3"
+        }
+      ],
+      "prepTime": "PT5M",
+      "cookTime": "PT25M",
+      "totalTime": "PT30M",
+      "recipeYield": [
+        "8"
+      ],
+      "recipeCategory": [
+        "Dinner",
+        "lunch",
+        "Soup"
+      ],
+      "recipeCuisine": [
+        "Italian"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "servingSize": "1 cup",
+        "calories": "485 kcal",
+        "carbohydrateContent": "49 g",
+        "proteinContent": "27 g",
+        "fatContent": "20 g",
+        "saturatedFatContent": "7 g",
+        "cholesterolContent": "47 mg",
+        "sodiumContent": "726 mg",
+        "fiberContent": "10 g",
+        "sugarContent": "7 g"
+      },
+      "image": [
+        "https://thesuburbansoapbox.com/wp-content/uploads/2015/11/Italian-Sausage-Soup-2-1.jpg",
+        "https://thesuburbansoapbox.com/wp-content/uploads/2015/11/Italian-Sausage-Soup-2-1-500x500.jpg",
+        "https://thesuburbansoapbox.com/wp-content/uploads/2015/11/Italian-Sausage-Soup-2-1-500x375.jpg",
+        "https://thesuburbansoapbox.com/wp-content/uploads/2015/11/Italian-Sausage-Soup-2-1-480x270.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://thesuburbansoapbox.com/wp-content/uploads/2015/11/Italian-Sausage-Soup-2-1.jpg",
+    "https://thesuburbansoapbox.com/wp-content/uploads/2015/11/Italian-Sausage-Soup-2-1-500x500.jpg",
+    "https://thesuburbansoapbox.com/wp-content/uploads/2015/11/Italian-Sausage-Soup-2-1-500x375.jpg",
+    "https://thesuburbansoapbox.com/wp-content/uploads/2015/11/Italian-Sausage-Soup-2-1-480x270.jpg"
+  ],
+  "page_text": "This post may contain affiliate links. Please read our disclosure policy.\nThis easy Italian Sausage Soup Recipe is loaded with savory Italian sausage, creamy white beans, tender pasta, and fresh spinach in a flavorful tomato broth. It’s hearty, cozy, and on the table in less than 30 minutes with simple pantry staples. One pot, minimal cleanup, and a dinner everyone looks forward to? That’s my kind of recipe!\nTable of Contents\nKellie’s Note Soup-er Dinner In Minutes\nWhy You’ll love My Italian Sausage Soup\nIngredients for Italian Sausage Soup\nHow to Make Italian Sausage Soup\nKellie’s Tips for the Best Italian sausage Soup\nWhat’s the Best Italian Sausage for Soup?\nWhat Are the Best White Beans for Sausage Soup?\nEasy Variations and Substitutions\nHow to Store, Freeze, and Reheat Italian Sausage Soup\nWhat to Serve With Italian Sausage Soup\nMore Easy Soup Recipes\nItalian Sausage Soup Recipe\nKellie’s Note\nSoup-er Dinner In Minutes\nLong before food blogs were a thing, I loved spending a quiet afternoon flipping through cooking magazines with a glass of wine. I’d dog-ear the pages of recipes I wanted to try, and this Italian sausage soup was one of the keepers.\nThe original recipe came from Cooking Light, and after making it on repeat for years, I started putting my own spin on it. The sausage, tomatoes, and chicken stock stayed, but I added creamy cannellini beans and fresh spinach to make it even more satisfying.\nNow it’s one of those dinners I can pull together when the refrigerator is looking a little bare and I don’t feel like making another trip to the grocery store.\nThe best part? It tastes like it’s been simmering away all afternoon, but it’s ready in a fraction of the time. Italian sausage does most of the heavy lifting when it comes to flavor, which is a win on busy weeknights.\nWhy You’ll love My Italian Sausage Soup\nEasy one-pot dinner. Everything cooks in one pot, which means less time cleaning up after dinner.\nReady in less than 30 minutes. You get all the cozy, slow-simmered flavor without spending hours in the kitchen.\nHearty and satisfying. Italian sausage, white beans, and pasta make this soup a complete meal.\nMade with pantry staples. Canned tomatoes, beans, chicken stock, and pasta are ingredients I almost always have on hand.\nEasy to make your own. Switch the sausage, add extra veggies, or change the pasta depending on what you have available.\nIngredients for Italian Sausage Soup\nYou don’t need anything fancy to make this easy Italian sausage and white bean soup. Just a few simple ingredients that come together for a whole lot of flavor. The full measurements are in the recipe card below.\nMild Italian Sausage: My favorite for this soup because it adds tons of flavor without too much heat. Remove the casings if you’re using sausage links.\nVidalia Onion: I love the subtle sweetness, but a regular yellow onion works, too.\nGarlic: Fresh garlic adds a savory base to the broth.\nItalian Seasoning: An easy shortcut that adds flavor without reaching for a dozen spice jars.\nChicken Stock: Use a good-quality chicken stock since it’s the base of the soup. Low-sodium stock is a great option so you can adjust the seasoning yourself.\nDiced Tomatoes: Add the tomatoes and their juices for a rich, flavorful broth.\nCannellini Beans: These creamy white beans make the soup hearty and filling. Great Northern or navy beans also work.\nSmall Pasta: Ditalini is my favorite because the little pieces fit perfectly on a spoon. Orzo, tiny shells, or small elbows are good substitutes.\nBaby Spinach: Fresh spinach wilts right into the hot broth without adding much cooking time.\nParmesan Cheese: A sprinkle of freshly grated Parmesan gives the soup the perfect finishing touch.\nHow to Make Italian Sausage Soup\nThis easy sausage white bean soup comes together in one pot with just a few simple steps. Scroll down to the recipe card for the full instructions.\nBrown the sausage. Cook the Italian sausage in a large Dutch oven over medium-high heat, breaking it into small pieces as it browns. Transfer to a bowl, leaving about a tablespoon of fat in the pot.\nCook the onion and garlic. Add the onion and cook until softened, about 4–5 minutes. Stir in the garlic and cook for another minute.\nBuild the flavor. Add the Italian seasoning and 1/4 cup of chicken stock, scraping up the browned bits from the bottom of the pot.\nSimmer the soup. Stir in the diced tomatoes, cannellini beans, cooked sausage, remaining chicken stock, and pasta. Bring to a boil and cook for about 6–7 minutes, or until the pasta is al dente.\nFinish and serve. Stir in the spinach until wilted. Ladle into bowls and top with freshly grated Parmesan cheese.\nThat’s it! A cozy, hearty dinner without a sink full of dishes.\nKellie’s Tips for the Best Italian sausage Soup\nBrown the sausage really well. Don’t just cook it until it’s no longer pink. Let it develop some color because those browned bits add a ton of flavor to the soup.\nDon’t skip deglazing the pot. Scraping up the browned bits with chicken stock adds richness to the broth. A wooden spoon or spatula works perfectly.\nWatch the pasta closely. Small pasta cooks quickly, and different shapes need different cooking times. Stop cooking when it’s al dente so it doesn’t become mushy.\nUse good chicken stock. Since this is a broth-based soup, the stock makes a difference. Homemade chicken stock is fantastic, but a good store-bought version works, too.\nSave the Parmesan rind. If you have one, add it to the broth while the soup cooks for an extra savory boost. Just remember to remove it before serving.\nPlan ahead for leftovers. Pasta absorbs broth as it sits. If you know you’ll have leftovers, cook the pasta separately and add it to individual bowls when serving.\nWhat’s the Best Italian Sausage for Soup?\nI prefer mild Italian pork sausage for this recipe because it adds plenty of flavor without making the soup spicy. If you like a little heat, hot Italian sausage works just as well.\nYou can use bulk ground Italian sausage or sausage links with the casings removed. Ground turkey or chicken Italian sausage is another option if you want something a little lighter. Since those are leaner, you may need a splash of olive oil to cook the onions.\nWhat Are the Best White Beans for Sausage Soup?\nCannellini beans are my favorite for this sausage and white bean soup. They’re tender and creamy but hold their shape nicely in the broth.\nGreat Northern beans and navy beans are easy substitutes. You can also use chickpeas if that’s what you have in the pantry, although they’ll have a firmer texture.\nIf you’re using canned beans, drain and rinse them before adding them to the soup.\nEasy Variations and Substitutions\nOne of my favorite things about this Italian sausage soup recipe is how easy it is to change depending on what’s in the refrigerator.\nMake it spicy. Use hot Italian sausage or add a pinch of crushed red pepper flakes.\nSwap the greens. Kale or Swiss chard work well instead of spinach. Add them a little earlier so they have time to soften.\nAdd more vegetables. Diced carrots and celery can cook with the onions. Zucchini or frozen green beans are great additions, too.\nMake it creamy. Stir in a splash of heavy cream at the end of cooking for a richer broth.\nTry a different sausage. Turkey or chicken Italian sausage works well. Add a little olive oil if needed since they’re usually leaner than pork sausage.\nChange the pasta. Small shells, orzo, or elbow macaroni are all good alternatives to ditalini. Adjust the cooking time according to the pasta you’re using.\nSkip the pasta. Add extra white beans or vegetables for a hearty soup without noodles.\nHow to Store, Freeze, and Reheat Italian Sausage Soup\nThis Italian sausage and white bean soup is great for leftovers, but there’s one little trick to keeping the pasta from getting mushy.\nStoring Leftovers – Allow the soup to cool slightly, then transfer it to an airtight container and refrigerate promptly for up to 3–4 days. The pasta will continue absorbing the broth as it sits, so don’t be surprised if your soup looks a little thicker the next day.\nFreezing Italian Sausage Soup – This soup freezes well, but I recommend leaving out the pasta if you’re planning to freeze it. Pasta can become soft and mushy after thawing. Freeze the cooled soup in airtight, freezer-safe containers for up to 3 months. Leave a little room at the top for expansion. Thaw overnight in the refrigerator, reheat, and add freshly cooked pasta before serving.\nReheating Leftovers – Warm the soup in a saucepan over medium-low heat, stirring occasionally until heated through. Add a splash of chicken stock if the broth has thickened. You can also reheat individual portions in the microwave, stirring halfway through.\nMaking Italian Sausage Soup Ahead – If you’re making this soup for later, prepare the soup without the pasta. Refrigerate the broth, sausage, beans, and vegetables, then cook the pasta separately when you’re ready to serve. This keeps the pasta tender instead of overly soft and makes the soup perfect for meal prep.\nWhat to Serve With Italian Sausage Soup\nHomemade Garlic Bread\nEverything Sourdough Crackers\nHomemade Croutons\nArtichoke Salad\nEasy Brioche Rolls\nGarlic Rosemary Focaccia\nMore Easy Soup Recipes\nIf you love this Italian sausage soup, here are a few more cozy dinners that are always a hit at my house.\nSausage Tortellini Soup – A hearty soup packed with Italian sausage and cheesy tortellini.\nPasta e Fagioli Soup – A comforting Italian favorite with pasta, beans, and a savory broth.\nItalian Wedding Soup – Tender meatballs and pasta in a flavorful broth.\nEasy Minestrone Soup – A vegetable-packed classic that’s easy enough for any night of the week.\nCreamy Sausage Potato Soup – A rich, cozy dinner for nights when you want something extra comforting.\nAnd if you’re looking for even more easy dinner ideas , check out all my homemade soup recipes !\nFor more easy soup recipes, follow us on Instagram and Facebook !\nIf you make this Italian Sausage Soup Recipe, I’d love to know what you think! Leave a comment and star rating below, and tell me if you changed anything up. Did you add extra veggies, use a different pasta, or give it a spicy kick? I love hearing how you make my recipes your own!\nItalian Sausage Soup Recipe\n5 from 33 votes\nBy Kellie\nPrep: 5 minutes mins\nCook: 25 minutes mins\nTotal: 30 minutes mins\nServings: 8\nSave Saved Pin Print\nOn the table in 30 minutes, Italian Sausage Soup is made easy with simple pantry ingredients.\nEquipment\n1 dutch oven or soup pot\nmeasuring cup\nmeasuring spoon\nspatula\nIngredients\n1x 2x 3x\n▢ 1 pound mild Italian sausage , casing removed\n▢ 1 large vidalia onion , diced\n▢ 2 garlic cloves , minced\n▢ 1 tablespoon Italian Seasoning Blend , I use Spice Islands\n▢ 5 cups chicken stock\n▢ 1 14.5 ounce can diced tomatoes\n▢ 1 15.5 ounce can cannellini beans , rinsed and drained\n▢ 1/2 cup small cut pasta , I use DeLallo Ditallini\n▢ 2 cups baby spinach\n▢ Grated parmesan cheese , for serving\nCook Mode Prevent your screen from going dark\nInstructions\nPlace a large Dutch oven or soup pot over medium-high heat. Add the Italian sausage and cook, breaking it into small pieces as it browns, until fully cooked and no longer pink. Transfer to a bowl with a slotted spoon, leaving about 1 tablespoon of fat in the pot.\nAdd the diced onion to the pot and cook for 4–5 minutes, until softened and translucent. Stir in the garlic and cook for 1 minute, until fragrant.\nStir in the Italian seasoning and 1/4 cup of chicken stock. Scrape the bottom of the pot with a wooden spoon to loosen any browned bits.\nAdd the diced tomatoes with their juices, drained cannellini beans, cooked sausage, remaining chicken stock, and uncooked pasta. Bring to a boil, then reduce to a simmer. Cook for approximately 6–7 minutes, or until the pasta is al dente, stirring occasionally.\nNotes\nSausage: Mild Italian sausage is my favorite, but hot Italian sausage works if you prefer a little heat. Remove the casings if using links.\nBeans: Great Northern beans or navy beans can replace the cannellini beans.\nPasta: Ditalini, orzo, small shells, or elbow macaroni work well. Cooking time will vary with the pasta shape.\nMake ahead: Cook the pasta separately and add it when serving so it doesn’t become mushy.\nStorage: Refrigerate leftovers in an airtight container for up to 3–4 days.\nReheating: Warm in a saucepan over medium-low heat, adding extra chicken stock as needed.\nFreezing: For the best texture, freeze the soup without the pasta for up to 3 months. Thaw overnight in the refrigerator and add freshly cooked pasta when reheating.\nParmesan: Top with freshly grated Parmesan cheese before serving.\nRecipe adapted from Cooking Light Magazine.\nNutrition\nServing: 1 cup , Calories: 485 kcal , Carbohydrates: 49 g , Protein: 27 g , Fat: 20 g , Saturated Fat: 7 g , Cholesterol: 47 mg , Sodium: 726 mg , Potassium: 1561 mg , Fiber: 10 g , Sugar: 7 g , Vitamin A: 780 IU , Vitamin C: 10.9 mg , Calcium: 199 mg , Iron: 8.2 mg\nNutrition information is automatically calculated, so should only be used as an approximation.\nLike this recipe? Leave a comment below!\nSoups & Stews\nCreamy Shrimp Bisque\nSoups & Stews\nCreamy Beer Cheese Soup\nSoups & Stews\nCreamy Chicken Taco Soup\nChicken\nSlow Cooker Chicken and Noodles\nFree email guide\nLeave a comment Cancel reply\nThis site uses Akismet to reduce spam. Learn how your comment data is processed.\n79 Comments\nWhen do you add the spinach?\nReply\nAt the end and stir in until it’s wilted.\nReply\nOne of my favorites! Ps, don’t forget to add the spinach after you cook the pasta.\nReply\nThank you, Jen! I’ll be updating the recipe with that instruction since it seems to be omitted.\nReply\nThe best soup ever!!\nReply\nAwww, thank you so much, Diane!\nReply\nI didn’t think my husband was ever going to get up from the table! This soup is so easy and so good!\nReply\nWOW, The first recipe I’ve made from your site, Kelli! Thanks so much, Winner Winner Sausage Soup Dinner!\nReply\nYou’re very welcome! I’m so glad you liked it!\nReply",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://thesuburbansoapbox.com/italian-sausage-soup-with-white-beans-and-spinach/"
+}

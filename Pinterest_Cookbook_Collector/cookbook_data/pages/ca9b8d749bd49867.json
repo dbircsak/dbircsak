@@ -1,0 +1,129 @@
+{
+  "recipe_id": "ca9b8d749bd49867",
+  "source_url": "https://www.heathershomemadekitchen.com/oven-roasted-bbq-chicken/",
+  "boards": [
+    "Healthy Food"
+  ],
+  "pins": [
+    {
+      "board": "Healthy Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909840558390/",
+      "pin_title": "This contains an image of:"
+    },
+    {
+      "board": "Healthy Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909837015867/",
+      "pin_title": "Oven Roasted BBQ Chicken"
+    }
+  ],
+  "collected_at": "2026-12-19T05:55:32.439958+00:00",
+  "page_title": "Oven Roasted BBQ Chicken -menu iconFacebookInstagramPinterestYouTubesearch iconFacebookInstagramPinterestYouTube",
+  "publisher": "",
+  "canonical_hint": "https://www.heathershomemadekitchen.com/oven-roasted-bbq-chicken/",
+  "recipe_data": [
+    {
+      "name": "Oven Roasted BBQ Chicken",
+      "description": "This Oven Roasted BBQ Chicken is an easy way to enjoy sticky, finger licking chicken that turns out tender and juicy every time. Seasoned chicken breasts are roasted, then smothered in BBQ sauce, and baked to perfection. This will be a family favorite recipe, guaranteed!",
+      "author": {
+        "@id": "https://www.heathershomemadekitchen.com/#/schema/person/14e18113c0b6f69aab3628d43764957d"
+      },
+      "recipeIngredient": [
+        "2 pounds chicken breasts, boneless and skinless (about 1 inch thick)",
+        "1 cup BBQ sauce",
+        "2 tablespoons olive oil",
+        "1/2 teaspoon paprika",
+        "1/2 teaspoon garlic powder",
+        "1/2 teaspoon onion powder",
+        "1 teaspoon salt",
+        "1/2 teaspoon black pepper"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Preheat oven to 400°F and line a large rimmed baking sheet with parchment paper.",
+          "name": "Preheat oven to 400°F and line a large rimmed baking sheet with parchment paper.",
+          "url": "https://www.heathershomemadekitchen.com/oven-roasted-bbq-chicken/#wprm-recipe-4263-step-0-0"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "In a small bowl combine paprika, garlic powder, onion powder, salt and black pepper.",
+          "name": "In a small bowl combine paprika, garlic powder, onion powder, salt and black pepper.",
+          "url": "https://www.heathershomemadekitchen.com/oven-roasted-bbq-chicken/#wprm-recipe-4263-step-0-1"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Rub the olive oil on both sides of the chicken and then sprinkle with spice blend and rub that into the chicken.",
+          "name": "Rub the olive oil on both sides of the chicken and then sprinkle with spice blend and rub that into the chicken.",
+          "url": "https://www.heathershomemadekitchen.com/oven-roasted-bbq-chicken/#wprm-recipe-4263-step-0-2"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Place chicken on prepared sheet pan and bake for 20 minutes.",
+          "name": "Place chicken on prepared sheet pan and bake for 20 minutes.",
+          "url": "https://www.heathershomemadekitchen.com/oven-roasted-bbq-chicken/#wprm-recipe-4263-step-0-3"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Using a pastry brush, brush half of the BBQ sauce on both sides of the chicken and bake for another 10 minutes.",
+          "name": "Using a pastry brush, brush half of the BBQ sauce on both sides of the chicken and bake for another 10 minutes.",
+          "url": "https://www.heathershomemadekitchen.com/oven-roasted-bbq-chicken/#wprm-recipe-4263-step-0-4"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Brush tops of chicken with remaining BBQ sauce and bake for 10-15 minutes or until internal temperature reaches 160°F.",
+          "name": "Brush tops of chicken with remaining BBQ sauce and bake for 10-15 minutes or until internal temperature reaches 160°F.",
+          "url": "https://www.heathershomemadekitchen.com/oven-roasted-bbq-chicken/#wprm-recipe-4263-step-0-5"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Let chicken rest for 5-10 minutes.",
+          "name": "Let chicken rest for 5-10 minutes.",
+          "url": "https://www.heathershomemadekitchen.com/oven-roasted-bbq-chicken/#wprm-recipe-4263-step-0-6"
+        }
+      ],
+      "prepTime": "PT5M",
+      "cookTime": "PT40M",
+      "recipeYield": [
+        "6"
+      ],
+      "recipeCategory": [
+        "Main Course"
+      ],
+      "recipeCuisine": [
+        "American"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "servingSize": "5 ounces",
+        "calories": "298 kcal",
+        "carbohydrateContent": "20 g",
+        "proteinContent": "33 g",
+        "fatContent": "9 g",
+        "saturatedFatContent": "2 g",
+        "transFatContent": "0.02 g",
+        "cholesterolContent": "97 mg",
+        "sodiumContent": "1054 mg",
+        "fiberContent": "1 g",
+        "sugarContent": "16 g",
+        "unsaturatedFatContent": "6 g"
+      },
+      "image": [
+        "https://www.heathershomemadekitchen.com/wp-content/uploads/2022/07/Oven-Roasted-BBQ-Chicken-UPDATED-6.jpg",
+        "https://www.heathershomemadekitchen.com/wp-content/uploads/2022/07/Oven-Roasted-BBQ-Chicken-UPDATED-6-500x500.jpg",
+        "https://www.heathershomemadekitchen.com/wp-content/uploads/2022/07/Oven-Roasted-BBQ-Chicken-UPDATED-6-500x375.jpg",
+        "https://www.heathershomemadekitchen.com/wp-content/uploads/2022/07/Oven-Roasted-BBQ-Chicken-UPDATED-6-480x270.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://www.heathershomemadekitchen.com/wp-content/uploads/2022/07/Oven-Roasted-BBQ-Chicken-UPDATED-6.jpg",
+    "https://www.heathershomemadekitchen.com/wp-content/uploads/2022/07/Oven-Roasted-BBQ-Chicken-UPDATED-6-500x500.jpg",
+    "https://www.heathershomemadekitchen.com/wp-content/uploads/2022/07/Oven-Roasted-BBQ-Chicken-UPDATED-6-500x375.jpg",
+    "https://www.heathershomemadekitchen.com/wp-content/uploads/2022/07/Oven-Roasted-BBQ-Chicken-UPDATED-6-480x270.jpg",
+    "https://www.heathershomemadekitchen.com/wp-content/uploads/2022/07/Oven-Roasted-BBQ-Chicken-UPDATED-1200x1200-1.jpg"
+  ],
+  "page_text": "JUMP TO RECIPE RATE RECIPE\nThis Oven Roasted BBQ Chicken is an easy way to enjoy sticky, finger licking chicken that turns out tender and juicy every time. Seasoned chicken breasts are roasted, then smothered in BBQ sauce , and baked to perfection. This will be a family favorite recipe, guaranteed!\nThis post was originally posted on 8/3/2020 and updated on 7/29/2022.\nThis post may contain affiliate links. As an Amazon Associate I earn from qualifying purchases at no extra cost to you. Click HERE to read my policies.\nWhy We Love These Oven Baked BBQ Chicken Breasts\nIt's ridiculously easy to make. The oven does most of the work!\nRequires simple ingredients that you most likely already have in your kitchen.\nYou can use your favorite bottled BBQ sauce or homemade sauce.\nFamily friendly dinner that the kids just love!\nThe BBQ sauce turns into a sticky, caramelized glaze that is so delicious!\nThe chicken breasts turn out tender and juicy.\nSo incredibly delicious!\nOven Roasted BBQ Chicken Ingredients\nChicken Breasts\nFavorite BBQ Sauce\nOlive Oil\nPaprika\nGarlic Powder\nOnion Powder\nSalt\nBlack Pepper\nSubstitution Suggestions:\nChicken Breasts: I mostly use boneless, skinless chicken breasts or thighs for this recipe. You can use bone-in with skin if you prefer. As well as legs or leg quarters. The cooking time will just need to be adjusted a bit. Bone-in chicken breasts will take a little longer to cook through.\nBBQ Sauce : You can use your favorite BBQ sauce , homemade or bottled. I recommend using a thick BBQ sauce so it can adhere to the chicken better. You don't want a runny sauce or it won't coat the chicken well. It will run off and you'll be left with a pan of burnt sauce.\nOlive Oil : Any neutral oil can be used. Canola, vegetable, or avocado are all good options.\nSeasonings: You can season your chicken with your favorite blend of spices. I like garlic, onion, and paprika with BBQ sauce . It's a delicious combination.\nHow to Make the Juiciest Oven Baked BBQ Chicken\nThis recipe is really simple and only has a few steps.\nHeat oven to 400°F and line a large baking sheet with parchment paper.\nIn a small bowl , combine the paprika , garlic powder , onion powder , salt and black pepper . Coat both sides of the chicken with the olive oil and then sprinkle or rub both sides with the spices.\nThen place chicken on prepared baking sheet and roast for 20 minutes.\nNext, slather half of the BBQ sauce on both sides of the chicken using a pastry brush. Place back in oven and bake another 10 minutes.\nBrush the remaining BBQ sauce on the top side of the chicken and bake another 10-15 minutes or until the internal temperature of the chicken reaches 160°F.\nLastly, let the chicken rest for 5-10 minutes, then slice it and serve it!\nWhat to Serve with Oven Roasted BBQ Chicken\nHere are some of our favorite recipes we like to have with BBQ chicken.\nRoasted Ranch Potatoes\nCole Slaw\nGrilled Potatoes in Foil\nClassic Potato Salad\nCrispy Oven Fries\nRoasted Potatoes and Green Beans\nOven Roasted Corn on the Cob\nGarlic Cheese Biscuits\nCheesy Corn Muffins\nStoring Roasted BBQ Chicken\nStore any leftover BBQ chicken in an airtight container in the fridge. The chicken will last up to 4 days.\nThe chicken can be reheated in the microwave or in a low heat oven covered with foil until warmed through.\nTips for the BEST Oven Roasted BBQ Chicken\nFor even cooking, make sure the chicken breasts are the same thickness throughout. You may need to pound some of the breasts to create an even thickness. The breasts should be around 1 inch thick.\nUse the parchment paper. It's a lot easier to clean up than scrubbing caramelized BBQ sauce off the sheet pan .\nBe careful with cross contamination from the chicken. Once you brush the chicken with the BBQ sauce the pastry brush is contaminated. If you put that brush back in the bowl of sauce, the sauce is now contaminated and can not be eaten unless it is cooked.\nUse an instant read thermometer so you don't overcook your chicken. Cook chicken until the thickest part reaches 160°F and then let it rest for 5-10 minutes.\nIf you are using thinner chicken pieces or chicken cutlets, reduce the cook time so it doesn't get overcooked, and then check it with thermometer.\nOther Delicious Chicken Recipes:\nBaked Cumin Chicken\nBaked Chicken Parmesan\nPerfect Roasted Whole Chicken\nChicken Meatballs\nBest Crock Pot Chicken\nOven Fried Chicken Legs\nHerb Roasted Spatchcock Chicken\nInstant Pot Teriyaki Chicken\nChicken Bacon Ranch Foil Packets\nCrispy Corn Flake Chicken\nPrint Recipe Pin Recipe\n3.96 from 198 votes\nOven Roasted BBQ Chicken\nThis Oven Roasted BBQ Chicken is an easy way to enjoy sticky, finger licking chicken that turns out tender and juicy every time. Seasoned chicken breasts are roasted, then smothered in BBQ sauce , and baked to perfection. This will be a family favorite recipe, guaranteed!\nCourse: Main Course\nCuisine: American\nPrep Time: 5 minutes minutes\nCook Time: 40 minutes minutes\nServings: 6\nAuthor: Heather\nCook Mode Prevent your screen from going dark\nIngredients\n2 pounds chicken breasts, boneless and skinless , about 1 inch thick\n1 cup BBQ sauce\n2 tablespoons olive oil\n½ teaspoon paprika\n½ teaspoon garlic powder\n½ teaspoon onion powder\n1 teaspoon salt\n½ teaspoon black pepper\nInstructions\nPreheat oven to 400°F and line a large rimmed baking sheet with parchment paper.\nIn a small bowl combine paprika , garlic powder , onion powder , salt and black pepper .\nRub the olive oil on both sides of the chicken and then sprinkle with spice blend and rub that into the chicken.\nPlace chicken on prepared sheet pan and bake for 20 minutes.\nUsing a pastry brush, brush half of the BBQ sauce on both sides of the chicken and bake for another 10 minutes.\nBrush tops of chicken with remaining BBQ sauce and bake for 10-15 minutes or until internal temperature reaches 160°F.\nLet chicken rest for 5-10 minutes.\nNutrition\nServing: 5 ounces | Calories: 298 kcal | Carbohydrates: 20 g | Protein: 33 g | Fat: 9 g | Saturated Fat: 2 g | Polyunsaturated Fat: 1 g | Monounsaturated Fat: 5 g | Trans Fat: 0.02 g | Cholesterol: 97 mg | Sodium: 1054 mg | Potassium: 678 mg | Fiber: 1 g | Sugar : 16 g | Vitamin A: 166 IU | Vitamin C: 3 mg | Calcium: 25 mg | Iron: 1 mg\nTried this recipe? Please rate the recipe, leave a comment and tell me how much you loved it!\nShare the Recipe! Please share it and tag @heathershomemadekitchen and use #heathershomemadekitchen !\nMore Chicken Recipes\nBuffalo Chicken Salad\nInstant Pot Buffalo Chicken Mac and Cheese\nGarlic Butter Chicken Bites\nCrock Pot Chicken and Stuffing\nComments\n3.96 from 198 votes ( 185 ratings without comment )\nLeave a comment Cancel reply\nI have used this recipe several times and it’s always good. Very tender and moist.\nReply\nThank you! I'm so glad you enjoy it!\nReply\nMade this with air fried asparagus and diced potatoes it was great! Simple but delicious everyone loved it.\nReply\nYes! So glad everyone enjoyed it!!! Thank you!\nReply\nEasy easy and delicious. Made this today for dinner. I love how glazed the chicken is when it's done but also has the yummy spices under the sauce. Will make again!\nReply\nI'm so happy you liked it! Thank you!\nReply\nEasy and very yummy!\nReply\nThe chicken was very tender and moist. We really liked this recipe and I will cook this again. Thanks for sharing!\nReply\nThank you for the kind words!\nReply\nIt was raining tonight, so plans to BBQ chicken were nixed. Had to improvise and use the oven. This recipe is very easy and took minimal time. It was very moist and delicious. Husband absolutely loved it. Will make again! Thank for sharing.\nReply\nI'm so glad you loved it!! Thank you so much for sharing! 🙂\nReply\nMade this for the first time tonight. It was juicy and amazing! Thanks for sharing!\nReply\nThank you!!! I'm so glad you liked it!\nReply\nAbsolutely delicious! Followed your recipe exactly. I have made this twice in 2 weeks, chicken turned out tender and juicy. Love it!\nReply\nI'm so glad you love it! Thanks for sharing!\nReply\nTurned out perfect I actually had to add one more 10 minutes on the timer.\nReply\nThis recipe is delicious but I agree that the chicken only needs to cook on 400 for a total of 20 minutes. I left mine in there for an additional 4 minutes and it was a little dry and I had used full size chicken breasts\nReply\nI am wanting to make this for a large crowd of maybe 40+ people with probably chicken thighs either boneless & skinless or bone and skin on. I was thinking about making it the day before, putting it in the fridge and then warming it up in the crockpot before serving the next day.\nDo you think this would work?\nReply\nIt should be fine. I would use the chicken thighs because they are more forgivable and won't get dried out as fast as a chicken breast would. Good Luck! Let me know how it turns out.\nReply\nMine came out super overcooked and dry!! used a giant chicken breast too, cooked for 20 mins on 400, then bbq sauce and in for 10 more mins, then MORE bbq sauce and in for 10 more mins. I did leave it uncovered bc it was my first time baking chicken and i didnt even think about it.\nReply\nMine was delicious super moist. Ty for the recipe\nReply\nSorry that happened. I would check your oven temperature and make sure that the chicken breasts are at least an inch thick next time. Also, an instant read thermometer is your best friend in the kitchen that way you can pull the chicken out as soon as its at 160°F. I don't cover it either. The bbq sauce needs to get thick and glaze like and that won't happen if its covered because of the steam.\nReply\nTried it first time tonight, followed recipe as is other than used chicken tenderloins-delicious!!\nReply\nThis was delicious, I loved cooking it in the oven instead of the stove! I used chicken breasts cut in half lengthwise and baked for 20 minutes! Perfect!\nReply\nWow! You were so right - this chicken recipe is delicious! I made it tonight and wasn't sure about covering it for fear that it would get dried out; so I did about half and half - I baked it first without a cover and when I put the BBQ sauce on I put a piece of foil over the dish. But when I added more sauce - I left it uncovered and it came out perfect! Very moist and tender too! Thank you for sharing this recipe!\nWe will be have this again soon.\nReply\nThank you! I'm so glad you liked it!\nReply\nTrying your recipe!\nDoes the chicken get covered with foil in the oven?\nReply",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://www.heathershomemadekitchen.com/oven-roasted-bbq-chicken/"
+}

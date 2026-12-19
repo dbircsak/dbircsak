@@ -1,0 +1,147 @@
+{
+  "recipe_id": "832c75550b7c027c",
+  "source_url": "https://eatlittlebird.com/honey-madeleines/",
+  "boards": [
+    "Desserts"
+  ],
+  "pins": [
+    {
+      "board": "Desserts",
+      "pin_url": "https://www.pinterest.com/pin/183169909834758468/",
+      "pin_title": "French Madeleine Recipe with step-by-step photos | Eat, Little Bird"
+    }
+  ],
+  "collected_at": "2026-12-19T05:56:28.933429+00:00",
+  "page_title": "French Madeleine Recipe with step-by-step photos | Eat, Little Bird",
+  "publisher": "Eat, Little Bird",
+  "canonical_hint": "https://eatlittlebird.com/honey-madeleines/",
+  "recipe_data": [
+    {
+      "name": "French Madeleines",
+      "description": "These classic French madeleines are dainty little sponge cakes baked in a scallop-shaped mould. This madeleine recipe includes tips on how to make the perfect madeleines with step-by-step photos.",
+      "author": {
+        "@id": "https://eatlittlebird.com/#/schema/person/317490a154b174db43a9536e4c9b0909"
+      },
+      "recipeIngredient": [
+        "3 eggs",
+        "150 g caster sugar ((superfine sugar))",
+        "150 g plain flour ((all-purpose flour))",
+        "1 pinch fine salt",
+        "5 g baking powder",
+        "1 lemon (zested)",
+        "150 g unsalted butter (melted and cooled slightly)"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "In a large bowl, or the bowl of an electric stand mixer, whisk together the eggs and sugar until the mixture is thick and pale yellow. This step should take 1-2 minutes using an electric stand-mixer, or a bit longer if you are whisking by hand.",
+          "name": "In a large bowl, or the bowl of an electric stand mixer, whisk together the eggs and sugar until the mixture is thick and pale yellow. This step should take 1-2 minutes using an electric stand-mixer, or a bit longer if you are whisking by hand.",
+          "url": "https://eatlittlebird.com/honey-madeleines/#wprm-recipe-22263-step-0-0"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Add the flour, salt and baking powder. Mix until everything is thoroughly combined.",
+          "name": "Add the flour, salt and baking powder. Mix until everything is thoroughly combined.",
+          "url": "https://eatlittlebird.com/honey-madeleines/#wprm-recipe-22263-step-0-1"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Next add the lemon zest (or see variations below in Kitchen Notes) and melted butter.",
+          "name": "Next add the lemon zest (or see variations below in Kitchen Notes) and melted butter.",
+          "url": "https://eatlittlebird.com/honey-madeleines/#wprm-recipe-22263-step-0-2"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Continue whisking until you have a thick and smooth batter.",
+          "name": "Continue whisking until you have a thick and smooth batter.",
+          "url": "https://eatlittlebird.com/honey-madeleines/#wprm-recipe-22263-step-0-3"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Leave the batter to rest in the fridge for at least 1 hour.",
+          "name": "Leave the batter to rest in the fridge for at least 1 hour.",
+          "url": "https://eatlittlebird.com/honey-madeleines/#wprm-recipe-22263-step-0-4"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Preheat the oven to 270°C/518°F (without fan).",
+          "name": "Preheat the oven to 270°C/518°F (without fan).",
+          "url": "https://eatlittlebird.com/honey-madeleines/#wprm-recipe-22263-step-0-5"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Generously grease the madeleine mould with butter and flour, even if it is non-stick. Another option is to use a non-stick baking spray.",
+          "name": "Generously grease the madeleine mould with butter and flour, even if it is non-stick. Another option is to use a non-stick baking spray.",
+          "url": "https://eatlittlebird.com/honey-madeleines/#wprm-recipe-22263-step-0-6"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Fill each madeleine mould until about 3/4 full, either with a spoon or with a piping bag filled with the batter.",
+          "name": "Fill each madeleine mould until about 3/4 full, either with a spoon or with a piping bag filled with the batter.",
+          "url": "https://eatlittlebird.com/honey-madeleines/#wprm-recipe-22263-step-0-7"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Place the madeleine pan in the oven, and immediately turn down the temperature to 210°C/410°F.",
+          "name": "Place the madeleine pan in the oven, and immediately turn down the temperature to 210°C/410°F.",
+          "url": "https://eatlittlebird.com/honey-madeleines/#wprm-recipe-22263-step-0-8"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Bake until the madeleine cakes have risen and are lightly golden on top. For large madeleine moulds similar to that pictured, this should take about 7-10 minutes, depending on your oven.",
+          "name": "Bake until the madeleine cakes have risen and are lightly golden on top. For large madeleine moulds similar to that pictured, this should take about 7-10 minutes, depending on your oven.",
+          "url": "https://eatlittlebird.com/honey-madeleines/#wprm-recipe-22263-step-0-9"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Remove the madeleine pan from the oven, and wait a few minutes before carefully removing the cakes from the moulds.",
+          "name": "Remove the madeleine pan from the oven, and wait a few minutes before carefully removing the cakes from the moulds.",
+          "url": "https://eatlittlebird.com/honey-madeleines/#wprm-recipe-22263-step-0-10"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Leave the cakes to cool on a wire rack (the ridge-side facing down), and serve them warm or cold.",
+          "name": "Leave the cakes to cool on a wire rack (the ridge-side facing down), and serve them warm or cold.",
+          "url": "https://eatlittlebird.com/honey-madeleines/#wprm-recipe-22263-step-0-11"
+        }
+      ],
+      "prepTime": "PT15M",
+      "cookTime": "PT10M",
+      "totalTime": "PT85M",
+      "recipeYield": [
+        "12",
+        "12 or more cakes"
+      ],
+      "recipeCategory": [
+        "Cakes",
+        "Dessert"
+      ],
+      "recipeCuisine": [
+        "French"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "servingSize": "1 g",
+        "calories": "155 kcal",
+        "sugarContent": "10.5 g",
+        "sodiumContent": "15 mg",
+        "fatContent": "8.6 g",
+        "carbohydrateContent": "17.8 g",
+        "fiberContent": "0.3 g",
+        "proteinContent": "2.2 g",
+        "cholesterolContent": "55 mg"
+      },
+      "image": [
+        "https://eatlittlebird.com/wp-content/uploads/2019/10/french-madeleines-4.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://eatlittlebird.com/wp-content/uploads/2019/10/french-madeleines-4.jpg",
+    "https://eatlittlebird.com/wp-content/uploads/2019/10/french-madeleines-3.jpg"
+  ],
+  "page_text": "What is a Madeleine?\nA madeleine (or madeleine cake) is a dainty sponge cake which is baked in individual scallop-shaped or shell-shaped moulds.\nMadeleines are thought to have originated in the town of Commercy in France.\nAs the legend goes, a servant first baked them in real scallop shells which, at the time, were a traditional emblem for pilgrims passing through Commercy on their way to Spain. The servant’s master was so fond of these cakes that he named them after the servant, who, as it so happens, was called Madeleine.\nClassic French Madeleines\nSomething which my children and I associate with our visits to France are homemade madeleines .\nI have loved eating madeleines since I was a child, and even though I bake them quite regularly at home, my son associates madeleines with his 94 year old great-great-aunt, someone he sees only once or twice a year.\nBut when he does see her, she is always spoiling him with her homemade madeleines and sablé cookies , even inviting him to help her make these treats, so it is no wonder that he has such nice memories when he thinks of madeleine cakes 🙂\nMadeleines baked by our children’s great-great-aunt\nWhy This Recipe Works\nThis madeleine recipe takes only about 5-10 minutes to prepare !\nTo produce light and fluffy madeleines, the batter should be left to rest in the fridge for at least 1 hour .\nYou can make this madeleine recipe up to several days in advance by simply keeping the batter in the fridge.\nThis is an easy and classic recipe for French madeleines. You can easily replace the lemon zest in the recipe with other flavourings, such as with vanilla, honey or chocolate chips. Please see the Kitchen Notes below.\nHow to Make Madeleines\nThere are many recipes for madeleines, and the madeleine recipe below is one which I have been faithful to for many years because, well, it produces the best madeleines .\nStep 1\nWhisk together the eggs and sugar until the mixture is thick and pale yellow in colour.\nThis step takes about 1-2 minutes using an electric stand-mixer, or longer if you are whisking by hand.\nStep 2\nAdd the dry ingredients – flour, salt and baking powder . Mix until thoroughly combined.\nThen add the wet ingredients , namely the lemon zest and butter. Mix again until you have a smooth and thick batter. (For variations to this base recipe, please see the Kitchen Notes below in the recipe card.)\nLeave the batter to rest for at least 1 hour in the fridge, and up to 2 days .\nStep 3\nPrepare the madeleine pan by greasing it with butter or non-stick baking spray .\nSprinkle the moulds with flour and tap away any excess flour over the kitchen sink.\nI grease and flour the madeleine pans even if they are non-stick, just to make sure that the cakes slip out of the moulds easily.\nStep 4\nFill each madeleine mould with some batter. For this step, you can either use a large spoon or fill a piping bag with the batter.\nBake the madeleines in a very hot oven at 270°C ( 518°F ) (without fan), and immediately turn the temperature down to 210°C ( 410°C ).\nThe shock of the hot oven, together with the coldness of the madeleine batter, helps to create the rounded bumps on the madeleines as they bake.\nIn my husband’s family, the success of a batch of madeleines depends mostly on how large the bumps are!\nWhat are Madeleine Pans?\nMadeleines are baked in scallop-shaped moulds. These days, they are sold as trays with multiple moulds (usually 6 to 12). However, if you are lucky, you may also be able to find individual vintage madeleine moulds.\nI have one large aluminium madeleine pan which produces 12 large madeleines, plus an assortment of vintage moulds with a similar capacity.\nI also have a non-stick mini madeleine pan but, despite it being non-stick, I find I still have to grease and flour it like I would for my aluminium mould. That said, it is much easier to remove the cakes from a non-stick mould than an aluminium mould.\nI recently purchased a silicone madeleine mould as I was curious to see if they were easier and better to use than aluminium. Whilst they were certainly easier to clean and the cakes popped out of the moulds very easily, I found the colouring on the cakes to be uneven. Moreover, the madeleine cakes didn’t have the same caramelisation that you can achieve with a metal mould.\nTips For Making Madeleines\nWhisk the eggs and sugar until they the mixture is pale yellow and thick. This step helps to aerate the mixture to produce light and fluffy madeleine cakes .\nI like to use an electric stand-mixer when making madeleines, but you could simply use a bowl and whisk, with a bit of upper-arm energy!\nMadeleines are best when the batter is left to rest in the fridge for at least 1 hour and up to several days . This resting period allows the gluten in the flour to develop, which helps to make light and fluffy madeleine cakes.\nThe batter needs to be fridge-cold before you fill the madeleine moulds and bake them, because it is the combination of cold batter and the shock of the hot oven which helps the madeleines to achieve their characteristic bumps.\nI recommend using either non-stick or aluminium madeleine pans which conduct heat better to produce a nicer crust on the madeleine cakes.\nIf you don’t have a madeleine pan, you can also use a muffin pan and adjust the baking time accordingly.\n5 stars ( 23 reviews)\nFrench Madeleines\nThanh | Eat, Little Bird\nPrep 15 minutes mins\nCook 10 minutes mins\nRest Chilling Time 1 hour hr\nTotal 1 hour hr 25 minutes mins\nServes: 12 or more cakes\nThese classic French madeleines are dainty little sponge cakes baked in a scallop-shaped mould. This madeleine recipe includes tips on how to make the perfect madeleines with step-by-step photos.\nPrint Recipe Pin Recipe Leave a Review\nIngredients\n3 eggs\n150 g ( ½ cup plus 3 tablespoons ) caster sugar , (superfine sugar)\n150 g ( 1 cup ) plain flour , (all-purpose flour)\n1 pinch fine salt\n5 g ( 1 teaspoon ) baking powder\n1 lemon , zested\n150 g ( 1 ½ stick ) unsalted butter , melted and cooled slightly\nInstructions\nIn a large bowl, or the bowl of an electric stand mixer, whisk together the eggs and sugar until the mixture is thick and pale yellow . This step should take 1-2 minutes using an electric stand-mixer, or a bit longer if you are whisking by hand.\nAdd the flour, salt and baking powder. Mix until everything is thoroughly combined.\nNext add the lemon zest (or see variations below in Kitchen Notes) and melted butter.\nContinue whisking until you have a thick and smooth batter.\nLeave the batter to rest in the fridge for at least 1 hour .\nPreheat the oven to 270°C / 518°F (without fan).\nGenerously grease the madeleine mould with butter and flour, even if it is non-stick. Another option is to use a non-stick baking spray.\nFill each madeleine mould until about 3/4 full, either with a spoon or with a piping bag filled with the batter.\nPlace the madeleine pan in the oven, and immediately turn down the temperature to 210°C / 410°F.\nBake until the madeleine cakes have risen and are lightly golden on top. For large madeleine moulds similar to that pictured, this should take about 7-10 minutes, depending on your oven.\nRemove the madeleine pan from the oven, and wait a few minutes before carefully removing the cakes from the moulds.\nLeave the cakes to cool on a wire rack (the ridge-side facing down), and serve them warm or cold.\nKitchen Notes\nVARIATIONS\nSubstitute the lemon zest with:\n* 1 teaspoon vanilla extract\n* 1 tablespoon honey and/or 1 tablespoon orange blossom water\n* 1 cup chocolate chips\nMAKE-AHEAD TIPS\nThe batter can be made several days ahead of time and left in the fridge to rest. I have kept batter in the fridge for up to 5 days with no problems.\nSTORAGE TIPS\nThe madeleines are best eaten on the same day they are baked, and preferably when they are still warm.\nOVEN TEMPERATURES\nAll recipes on this website state temperatures for a regular oven (i.e. a conventional oven without fan ). If you have a convection oven with a fan, please consult the manufacturer’s handbook on how to adjust the temperature and baking time accordingly.\nCONVERSIONS\nTo convert from cups to grams, and vice-versa, please see this handy Conversion Chart for Basic Ingredients .\nServing: 1 g , Calories: 155 kcal , Carbohydrates: 17.8 g , Protein: 2.2 g , Fat: 8.6 g , Cholesterol: 55 mg , Sodium: 15 mg , Fiber: 0.3 g , Sugar: 10.5 g\nDid you make this recipe?\nPlease leave a comment below and share your photos by tagging @eatlittlebird on social media and using #eatlittlebird\nUpdate\nThis recipe was first published on 26 July 2016, and has been updated with new photos and more comprehensive recipe notes.\nMore Madeleine Recipes\nChocolate Madeleines\nMadeleines with Lemon Curd\nLamington Madeleines\nAfternoon Tea Cakes Desserts French Travel\noriginally published on Oct 28, 2019 (last updated Nov 7, 2025 )\n85 comments Leave a comment »",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://eatlittlebird.com/honey-madeleines/"
+}

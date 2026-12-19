@@ -1,0 +1,119 @@
+{
+  "recipe_id": "ae23ff1f3a794f7d",
+  "source_url": "https://www.loveandlemons.com/burrito-bowl/",
+  "boards": [
+    "Food"
+  ],
+  "pins": [
+    {
+      "board": "Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909839644023/",
+      "pin_title": "Burrito Bowl - Love and Lemons"
+    }
+  ],
+  "collected_at": "2026-12-19T05:54:37.779021+00:00",
+  "page_title": "Burrito Bowl Recipe - Love and Lemons",
+  "publisher": "Love and Lemons",
+  "canonical_hint": "https://www.loveandlemons.com/burrito-bowl/",
+  "recipe_data": [
+    {
+      "name": "Burrito Bowl",
+      "description": "Loaded with bright, fresh ingredients, these homemade burrito bowls are even better than Chipotle! Tip: this recipe is perfect for meal prep. Prepare the components ahead of time and store them in separate containers in the fridge so that you can quickly assemble a bowl for a healthy lunch or dinner.",
+      "author": [
+        {
+          "@type": "Person",
+          "@id": "https://www.loveandlemons.com/jeanine-donofrio/#person",
+          "name": "Jeanine Donofrio",
+          "description": "Jeanine Donofrio is a New York Times bestselling cookbook author, recipe developer, and the creator of Love & Lemons. She shares trusted and tested vegetarian recipes for cooks of all levels. Jeanine's work has been featured in Bon Appetit, The Washington Post, Good Morning America, People, and more.",
+          "sameAs": [
+            "https://www.loveandlemons.com/jeanine-donofrio/",
+            "https://www.instagram.com/loveandlemons/",
+            "https://www.facebook.com/lovelemonsfood",
+            "https://www.pinterest.com/loveandlemons/"
+          ],
+          "image": [
+            "https://cdn.loveandlemons.com/wp-content/themes/loveandlemons6/images/jeanine720x720.jpg",
+            "https://cdn.loveandlemons.com/wp-content/themes/loveandlemons6/images/jeanine720x540.jpg",
+            "https://cdn.loveandlemons.com/wp-content/themes/loveandlemons6/images/jeanine720x404.jpg"
+          ],
+          "url": "https://www.loveandlemons.com/jeanine-donofrio/"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://www.loveandlemons.com/phoebe-moore/#person",
+          "name": "Phoebe Moore",
+          "description": "Phoebe Moore is the Love & Lemons managing editor and recipe developer. Since joining Love & Lemons in 2018, she has collaborated on three Love & Lemons cookbooks, including Simple Feel Good Food, a New York Times bestseller. She has developed, tested, and edited hundreds of trusted vegetarian recipes for Love & Lemons and has been featured in US News and World Report and New York Magazine.",
+          "sameAs": [
+            "https://www.loveandlemons.com/phoebe-moore/"
+          ],
+          "image": [
+            "https://cdn.loveandlemons.com/wp-content/themes/loveandlemons6/images/phoebe720x720.jpg",
+            "https://cdn.loveandlemons.com/wp-content/themes/loveandlemons6/images/phoebe720x540.jpg",
+            "https://cdn.loveandlemons.com/wp-content/themes/loveandlemons6/images/phoebe720x404.jpg"
+          ],
+          "url": "https://www.loveandlemons.com/phoebe-moore/"
+        }
+      ],
+      "recipeIngredient": [
+        "3 cups Cilantro Lime Rice",
+        "2 cups cooked black beans  (or pinto beans)",
+        "1 recipe Tofu Sofritas",
+        "1 recipe  Fajita Veggies (or fresh veggies like romaine lettuce, cherry tomatoes, and corn)",
+        "Pico de Gallo",
+        "Guacamole",
+        "Sea salt and freshly ground black pepper",
+        "Lime wedges (for serving)",
+        "Pickled Red Onions",
+        "Pickled Jalapeños",
+        "Sour cream (or Vegan Sour Cream)",
+        "Cotija, feta, or shredded cheddar cheese",
+        "Fresh cilantro leaves"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Divide the rice among four bowls. Top with the beans, sofritas, fajita veggies, and scoops of salsa and guacamole.",
+          "name": "Divide the rice among four bowls. Top with the beans, sofritas, fajita veggies, and scoops of salsa and guacamole.",
+          "url": "https://www.loveandlemons.com/burrito-bowl/#wprm-recipe-69564-step-0-0"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Garnish with desired toppings and season to taste with salt and pepper. Serve with lime wedges for squeezing.",
+          "name": "Garnish with desired toppings and season to taste with salt and pepper. Serve with lime wedges for squeezing.",
+          "url": "https://www.loveandlemons.com/burrito-bowl/#wprm-recipe-69564-step-0-1"
+        }
+      ],
+      "prepTime": "PT30M",
+      "cookTime": "PT60M",
+      "totalTime": "PT90M",
+      "recipeYield": [
+        "4"
+      ],
+      "recipeCategory": [
+        "Main dish"
+      ],
+      "recipeCuisine": [
+        "American",
+        "Mexican",
+        "Tex Mex"
+      ],
+      "image": [
+        "https://cdn.loveandlemons.com/wp-content/uploads/2023/03/burrito-bowl-500x500.jpg",
+        "https://cdn.loveandlemons.com/wp-content/uploads/2023/03/burrito-bowl-500x375.jpg",
+        "https://cdn.loveandlemons.com/wp-content/uploads/2023/03/burrito-bowl-480x270.jpg",
+        "https://cdn.loveandlemons.com/wp-content/uploads/2023/03/burrito-bowl.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://cdn.loveandlemons.com/wp-content/uploads/2023/03/burrito-bowl-500x500.jpg",
+    "https://cdn.loveandlemons.com/wp-content/uploads/2023/03/burrito-bowl-500x375.jpg",
+    "https://cdn.loveandlemons.com/wp-content/uploads/2023/03/burrito-bowl-480x270.jpg",
+    "https://cdn.loveandlemons.com/wp-content/uploads/2023/03/burrito-bowl.jpg",
+    "https://cdn.loveandlemons.com/wp-content/uploads/opengraph/2023/03/burrito-bowl-recipe.jpg"
+  ],
+  "page_text": "Chipotle isn't the only place to get a great burrito bowl—you can make one yourself at home! Learn how with this fresh, easy, and delicious recipe.\nJump to Recipe\nJeanine\nDonofrio\nPhoebe\nMoore\nUpdated: Oct 9, 2024\nI’ve been on a BIG burrito bowl kick for the last few months…but I haven’t been getting them from Chipotle. Nope—I’ve been turning out delicious DIY burrito bowls at home!\nI started making them after I developed these copycat Chipotle sofritas in the fall, and I realized that there was no component of my typical Chipotle order that I couldn’t make myself. Cilantro lime rice? Check. Black beans? Check. Fajita veggies, corn salsa, and guac? Check, check, and check. I’m not looking back! These homemade bowls are fresh, flavorful, perfect for meal prep, and super cost-effective. If you’re a burrito bowl fan, you have to try one.\nYou’ll find my go-to burrito bowl recipe below. I hope you have fun making it your own!\nBurrito Bowl Recipe Ingredients\nIf you ask me, the best part of a burrito bowl is that you can make it exactly how you like it . So, instead of thinking of this burrito bowl recipe as a strict set of instructions, consider it a template. Fill your bowl with one (or more! You do you!) item from each of these categories:\nA grain : Rice is the obvious choice, and both brown rice and white rice are great. Cilantro lime rice will add some zing to your bowl, while cauliflower rice or broccoli rice will give it an extra veggie punch. Not feeling rice? Quinoa would be delicious here too!\nA protein : My pick is always sofritas . You could also skip this category and add extra…\nBeans : Black beans and pintos are both fantastic. For the best flavor, I recommend cooking them from scratch using one of these recipes:\nStovetop Black Beans\nInstant Pot Black Beans\nStovetop Pinto Beans\nInstant Pot Pinto Beans\nVeggies : I make my own fajita veggies by cooking peppers and onions with garlic, cumin, and chili powder. For a simpler alternative, use fresh fixings like cherry tomatoes, chopped romaine lettuce, and corn.\nSalsa : Pico de gallo , tomatillo salsa verde , fresh tomato salsa , and corn salsa are all delicious. For a shortcut, use your favorite store-bought salsa!\nGuacamole : It gets its own category. 🙂 Sliced avocados are good too.\nAnd optional toppings : Garnish your bowl with cilantro, pickled red onions , pickled jalapeños , sour cream or vegan sour cream , and/or a sprinkle of feta or shredded cheddar cheese. You also can’t go wrong with a drizzle of cilantro lime dressing !\nBefore digging in, top it all off with a big squeeze of fresh lime juice!\nFind the complete recipe with measurements below.\nBurrito Bowl Serving Suggestions\nYou have a few options for how to serve this burrito bowl recipe:\nEat your bowl right away. It’s a delicious weeknight dinner!\nMeal prep it. Prepare the components on the weekend and store them in separate containers in the fridge. You’ll be able to quickly assemble bowls for lunches throughout the week!\nOr make a burrito bowl bar. Like a taco bar , but for burrito bowls. Set out lots of fixings, and let everyone build their own bowl. Such a fun option for entertaining!\nWant something on the side? Round out the meal with tortilla chips and salsa .\nMore Favorite Grain Bowl Recipes\nIf you love this burrito bowl recipe, try one of these healthy grain bowls next:\nSushi Bowl\nVeggie Power Bowl\nMango Ginger Rice Bowl\nRoasted Veggie Grain Bowl\nAdzuki Bean Bowl\nBest Buddha Bowl\nOr any of these 15 Best Rice Bowl Recipes !\nBurrito Bowl\nrate this recipe:\n5 from 20 votes\nPrep Time: 30 minutes mins\nCook Time: 1 hour hr\nTotal Time: 1 hour hr 30 minutes mins\nServes 4\nSave Recipe Print Recipe\nLoaded with bright, fresh ingredients, these homemade burrito bowls are even better than Chipotle! Tip: this recipe is perfect for meal prep. Prepare the components ahead of time and store them in separate containers in the fridge so that you can quickly assemble a bowl for a healthy lunch or dinner.\nIngredients\n▢ 3 cups Cilantro Lime Rice , or cooked white or brown rice\n▢ 2 cups cooked black beans , or pinto beans\n▢ 1 recipe Tofu Sofritas\n▢ 1 recipe Fajita Veggies , or fresh veggies like romaine lettuce, cherry tomatoes, and corn\n▢ Pico de Gallo , or Tomatillo Salsa , Homemade Salsa , or Corn Salsa\n▢ Guacamole\n▢ Sea salt and freshly ground black pepper\n▢ Lime wedges , for serving\nOptional Toppings\n▢ Pickled Red Onions\n▢ Pickled Jalapeños\n▢ Sour cream , or Vegan Sour Cream\n▢ Cotija, feta, or shredded cheddar cheese\n▢ Fresh cilantro leaves\nCook Mode Prevent your screen from going dark\nInstructions\nDivide the rice among four bowls. Top with the beans, sofritas, fajita veggies, and scoops of salsa and guacamole.\nGarnish with desired toppings and season to taste with salt and pepper. Serve with lime wedges for squeezing.\nreally good\nReply ↓\nThis looks like an amazing recipe can’t wait to try it out\nReply ↓\nI hope you enjoy, Floyd!\nReply ↓\nGreat recipe to make ahead for lunches! I prepped enough for my husband and me to have for all our lunches this week, and the only thing I swapped was that I replaced the tofu with the Tyson grilled Fajita chicken strips and omitted the guac (we’re not big fans of either). It’s fresh, my fajita seasoning I use on the veggies adds a little kick! This will probably become a lunch staple for sure!\nReply ↓\nI’m glad you loved it!\nReply ↓\nAre there macros for this recipe? Specially how many calories it is\nReply ↓\nHow do you make this though?\nReply ↓\nHi CC, we’ve linked to different sub-recipes in the recipe card at the bottom of the post. You can choose whichever ones sound best to you, then assemble according to the instructions!\nReply ↓\n🌯 Burrito Bowl Review: 9/10. Delicious, honestly. The balance of flavors was spot-on—bright, fresh, and super filling without weighing me down. The sofritas had real depth, and the lime brought everything together beautifully. Definitely adding this to the weekday rotation. 😁\nReply ↓\nSo glad you enjoyed it, Allison!\nReply ↓\nMY GUEST AND I ENJOYED EVERY BITE. DEFINITELY A HOME RUN. THANKS FOR SHARING. WILL BE MAKING IT AGAIN. GLENN\nReply ↓\nThank you so much for this post.\nI love ‘bowls’ but needed your imagination to start making my own. Thanks heaps. Love your website.\nReply ↓\nHi Mavis, aww thanks for your comment! I’m so glad you love the site.\nReply ↓\nThis is fantastic! It is only my second time having tofu and I was very skeptical, but so pleasantly surprised!\nReply ↓\nI’m so glad you loved it!\nReply ↓",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://www.loveandlemons.com/burrito-bowl/"
+}

@@ -1,0 +1,121 @@
+{
+  "recipe_id": "7ba2234ba5c64d7d",
+  "source_url": "https://spicysouthernkitchen.com/chicken-cranberry-pinwheels/",
+  "boards": [
+    "Food"
+  ],
+  "pins": [
+    {
+      "board": "Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909840573219/",
+      "pin_title": "This may contain: some food is on a white plate with green garnishes and spinach"
+    }
+  ],
+  "collected_at": "2026-12-19T05:54:21.051468+00:00",
+  "page_title": "Chicken Cranberry Pinwheels - Spicy Southern Kitchen",
+  "publisher": "Spicy Southern Kitchen",
+  "canonical_hint": "https://spicysouthernkitchen.com/chicken-cranberry-pinwheels/",
+  "recipe_data": [
+    {
+      "name": "Chicken Cranberry Pinwheels",
+      "description": "Chicken Cranberry Pinwheels have a creamy and delicious filling made from chopped chicken, cream cheese, toasted pecans, celery, green onion, dried cranberries and feta cheese. They make a great appetizer, lunch, or brunch addition.",
+      "author": {
+        "@id": "https://spicysouthernkitchen.com/#/schema/person/4cb96cd5e44e7b2c540a0029912eac39"
+      },
+      "recipeIngredient": [
+        "4 ounces cream cheese (softened)",
+        "1/3 cup mayonnaise",
+        "1 teaspoon Dijon mustard",
+        "3 cups shredded cooked chicken",
+        "1/4 cup finely chopped celery",
+        "2 green onions (sliced)",
+        "2/3 cup dried cranberries (Craisins)",
+        "1/2 cup chopped toasted pecans",
+        "1/3 cup crumbled feta cheese",
+        "salt and pepper",
+        "4 large flour tortillas"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "In a large bowl, use a wooden spoon to stir together cream cheese, mayonnaise, and Dijon mustard until smooth.",
+          "name": "In a large bowl, use a wooden spoon to stir together cream cheese, mayonnaise, and Dijon mustard until smooth.",
+          "url": "https://spicysouthernkitchen.com/chicken-cranberry-pinwheels/#wprm-recipe-23957-step-0-0"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Stir in the chicken, celery, green onion, dried cranberries, pecans, and feta cheese.",
+          "name": "Stir in the chicken, celery, green onion, dried cranberries, pecans, and feta cheese.",
+          "url": "https://spicysouthernkitchen.com/chicken-cranberry-pinwheels/#wprm-recipe-23957-step-0-1"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Season to taste with salt and pepper.",
+          "name": "Season to taste with salt and pepper.",
+          "url": "https://spicysouthernkitchen.com/chicken-cranberry-pinwheels/#wprm-recipe-23957-step-0-2"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Place flour tortillas on a microwave-safe plate. Cover with a damp paper towel and microwave on HIGH for 20 seconds.",
+          "name": "Place flour tortillas on a microwave-safe plate. Cover with a damp paper towel and microwave on HIGH for 20 seconds.",
+          "url": "https://spicysouthernkitchen.com/chicken-cranberry-pinwheels/#wprm-recipe-23957-step-0-3"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Spread 1/4 of the cream cheese mixture on each tortilla. Roll them up tightly and wrap in plastic wrap. Refrigerate for at least 1 hour.",
+          "name": "Spread 1/4 of the cream cheese mixture on each tortilla. Roll them up tightly and wrap in plastic wrap. Refrigerate for at least 1 hour.",
+          "url": "https://spicysouthernkitchen.com/chicken-cranberry-pinwheels/#wprm-recipe-23957-step-0-4"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Slice into 1-inch slices.",
+          "name": "Slice into 1-inch slices.",
+          "url": "https://spicysouthernkitchen.com/chicken-cranberry-pinwheels/#wprm-recipe-23957-step-0-5"
+        }
+      ],
+      "prepTime": "PT20M",
+      "totalTime": "PT80M",
+      "recipeYield": [
+        "8"
+      ],
+      "recipeCategory": [
+        "Appetizer",
+        "Lunch"
+      ],
+      "recipeCuisine": [
+        "American"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "calories": "339 kcal",
+        "carbohydrateContent": "18 g",
+        "proteinContent": "17 g",
+        "fatContent": "22 g",
+        "saturatedFatContent": "7 g",
+        "transFatContent": "0.02 g",
+        "cholesterolContent": "63 mg",
+        "sodiumContent": "335 mg",
+        "fiberContent": "2 g",
+        "sugarContent": "9 g",
+        "unsaturatedFatContent": "14 g",
+        "servingSize": "1 serving"
+      },
+      "image": [
+        "https://spicysouthernkitchen.com/wp-content/uploads/Chicken-Cranberrry-Pinwheels-a.jpg",
+        "https://spicysouthernkitchen.com/wp-content/uploads/Chicken-Cranberrry-Pinwheels-a-500x500.jpg",
+        "https://spicysouthernkitchen.com/wp-content/uploads/Chicken-Cranberrry-Pinwheels-a-500x375.jpg",
+        "https://spicysouthernkitchen.com/wp-content/uploads/Chicken-Cranberrry-Pinwheels-a-480x270.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://spicysouthernkitchen.com/wp-content/uploads/Chicken-Cranberrry-Pinwheels-a.jpg",
+    "https://spicysouthernkitchen.com/wp-content/uploads/Chicken-Cranberrry-Pinwheels-a-500x500.jpg",
+    "https://spicysouthernkitchen.com/wp-content/uploads/Chicken-Cranberrry-Pinwheels-a-500x375.jpg",
+    "https://spicysouthernkitchen.com/wp-content/uploads/Chicken-Cranberrry-Pinwheels-a-480x270.jpg"
+  ],
+  "page_text": "Chicken Cranberry Pinwheels have a creamy and delicious filling made from chopped chicken, cream cheese, toasted pecans, celery, green onion, dried cranberries and feta cheese. They make a great appetizer, lunch, or brunch addition.\nThe dried cranberries add a wonderful sweetness to these tortilla roll-ups. I absolutely love them in chicken salad. These Chicken Cranberry Pinwheels are so scrumptious, you’ll lose track of how many you eat.\nHow To Make\n(More detailed instructions and video in recipe card below.)\nMix together cream cheese, mayonnaise and Dijon mustard.\nStir in chicken, celery, green onion, dried cranberries, pecans, and feta cheese.\nSeason with salt and pepper.\nMicrowave tortillas to soften.\nSpread 1/4 of the chicken mixture on each tortilla. Roll up, wrap in plastic wrap and refrigerate.\nCut into slices and serve.\nTips For Making Chicken Cranberry Pinwheels\nFor best results, briefly heat the tortillas in a microwave with a damp paper towel placed on top of them. This makes them more pliable and they are less likely to rip when you roll them up.\nI like the crunch that celery adds, but if you don’t like celery, leave it out.\nIf you want to add some more color and nutrition, place a layer of baby spinach leaves on the tortillas before you roll them up.\nIf you are making these for a holiday party, try using spinach tortillas for a festive look.\nUse any kind of cooked chicken. I typically use rotisserie chicken, but grilled or baked chicken works too. You could even use leftover turkey.\nThese pinwheels can be made up to 3 days in advance . Keep them wrapped tightly and wait until just before serving to cut into slices. Once they are sliced, it is more difficult to keep them wrapped tightly and they will start to dry out.\nPin this now to find it later\nPin It\nMore Chicken Salad Recipes\nBacon Cheddar Ranch Chicken Salad\nGreek Chicken Salad\nTropical Chicken Salad\nJalapeno Popper Chicken Salad\nGolden Chicken Salad\nChicken Cranberry Pinwheels\n4.98 from 35 votes\nPrep: 20 minutes mins\nCook: 0 minutes mins\nTotal: 1 hour hr 20 minutes mins\nServings: 8\nSave Saved Pin Print\nChicken Cranberry Pinwheels have a creamy and delicious filling made from chopped chicken, cream cheese, toasted pecans, celery, green onion, dried cranberries and feta cheese. They make a great appetizer, lunch, or brunch addition.\nIngredients\n▢ 4 ounces cream cheese , softened\n▢ 1/3 cup mayonnaise\n▢ 1 teaspoon Dijon mustard\n▢ 3 cups shredded cooked chicken\n▢ 1/4 cup finely chopped celery\n▢ 2 green onions , sliced\n▢ 2/3 cup dried cranberries (Craisins)\n▢ 1/2 cup chopped toasted pecans\n▢ 1/3 cup crumbled feta cheese\n▢ salt and pepper\n▢ 4 large flour tortillas\nInstructions\nIn a large bowl, use a wooden spoon to stir together cream cheese, mayonnaise, and Dijon mustard until smooth.\nStir in the chicken, celery, green onion, dried cranberries, pecans, and feta cheese.\nSeason to taste with salt and pepper.\nPlace flour tortillas on a microwave-safe plate. Cover with a damp paper towel and microwave on HIGH for 20 seconds.\nSpread 1/4 of the cream cheese mixture on each tortilla. Roll them up tightly and wrap in plastic wrap. Refrigerate for at least 1 hour.\nSlice into 1-inch slices.\nVideo\nNotes\nIf you make these pinwheels ahead of time, it is best to wait and slice them shortly before serving. Can be made up to 48 hours in advance,\nNutrition\nCalories: 339 kcal | Carbohydrates: 18 g | Protein: 17 g | Fat: 22 g | Saturated Fat: 7 g | Polyunsaturated Fat: 7 g | Monounsaturated Fat: 7 g | Trans Fat: 0.02 g | Cholesterol: 63 mg | Sodium: 335 mg | Potassium: 211 mg | Fiber: 2 g | Sugar: 9 g | Vitamin A: 292 IU | Vitamin C: 1 mg | Calcium: 83 mg | Iron: 2 mg\nNutrition information is automatically calculated, so should only be used as an approximation.\nDid you make this? Leave a comment below and tag us @spicysouthernkitchen on social media!\nOriginally posted July 17, 2019.\nDisclosure: This post contains affiliate links.\nLike this recipe? Share it with friends!\nPin Facebook Tweet Yummly Email\nAppetizers\nCrab Rangoon Dip\nAppetizers\nCranberry and Bacon Swiss Cheese Dip\nAppetizers\nBuffalo Chicken Meatballs\nAppetizers\nSlow Cooker Buffalo Chicken Dip\nLeave a comment Cancel reply\n56 Comments\nPerfect for grab and go at parties. Great flavors and lots of good comments! Will definatly make again!\nReply\nThese were light and delicious!\nReply\nI made 100 of these for our daughter’s wedding reception and EVERYONE loved them!!! I have shared this recipe over and over again!! 1,000% recommend!!\nReply\nCan you use walnuts (chopped) instead of the pecans due to allergies?\nI’ve made it before with no nuts.\nLove it!\nReply\nCould you then hear them in a skillet to make a warmer version of this pinwheel?\nReply\nAbsolutely amazing!!! I added my own little flairs\nAbout a tsp dried dill, 1/2 tsp basil marinade, 1/2tsp McCormick signature seasoning blend and I substituted plain dejon mustard for creamy\nDejon with wine and whole mustard seeds.\nLovely to look at and even better to eat\nReply\nWas a big hit at club meeting. Very good flavor,added celery for extra crunch,but really good without it also.Yummy!\nReply\nI just made these for a snack to pack for work and they are delicious. Easy to make, the perfect amount of sauce, and delicious!\nReply",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://spicysouthernkitchen.com/chicken-cranberry-pinwheels/"
+}

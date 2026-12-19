@@ -1,0 +1,131 @@
+{
+  "recipe_id": "acbd4f0eb7615d8d",
+  "source_url": "https://ifoodreal.com/healthy-zucchini-brownies/",
+  "boards": [
+    "Healthy Food"
+  ],
+  "pins": [
+    {
+      "board": "Healthy Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909837031716/",
+      "pin_title": "This may contain: chocolate brownies stacked on top of each other"
+    }
+  ],
+  "collected_at": "2026-12-19T05:55:50.482442+00:00",
+  "page_title": "Healthy Zucchini Brownies (2026 Update - Fudgy & Easy) - iFoodReal.com",
+  "publisher": "iFoodReal.com",
+  "canonical_hint": "https://ifoodreal.com/healthy-zucchini-brownies/",
+  "recipe_data": [
+    {
+      "name": "Best Ever Healthy Zucchini Brownies",
+      "description": "Rich and delicious Healthy Zucchini Brownies made with shredded zucchini, whole wheat flour, and no refined sugar. Super moist and fudgy!",
+      "author": {
+        "@id": "https://ifoodreal.com/#/schema/person/7aedb80c60fccfd62214f5d5354288b2"
+      },
+      "recipeIngredient": [
+        "2 cups zucchini (medium size hole shredded (not tightly packed))",
+        "1 large egg",
+        "1/2 cup coconut oil (melted)",
+        "1/2 cup maple syrup, honey or any liquid sweetener",
+        "1 teaspoon pure vanilla extract",
+        "1/2 cup cacao or cocoa powder",
+        "1/2 teaspoon baking soda",
+        "1/4 teaspoon salt",
+        "1 cup whole wheat or spelt flour"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Place zucchini in a colander while you are getting other ingredients ready.",
+          "name": "Place zucchini in a colander while you are getting other ingredients ready.",
+          "url": "https://ifoodreal.com/healthy-zucchini-brownies/#wprm-recipe-36492-step-0-0"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Preheat oven to 375 degrees F and line 8 x 8 glass baking dish with unbleached parchment paper. Set aside.",
+          "name": "Preheat oven to 375 degrees F and line 8 x 8 glass baking dish with unbleached parchment paper. Set aside.",
+          "url": "https://ifoodreal.com/healthy-zucchini-brownies/#wprm-recipe-36492-step-0-1"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "In a large bowl, add egg, oil, maple syrup and pure vanilla extract; whisk to combine.",
+          "name": "In a large bowl, add egg, oil, maple syrup and pure vanilla extract; whisk to combine.",
+          "url": "https://ifoodreal.com/healthy-zucchini-brownies/#wprm-recipe-36492-step-0-2"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Add cacao powder, baking soda and salt; whisk until well mixed.",
+          "name": "Add cacao powder, baking soda and salt; whisk until well mixed.",
+          "url": "https://ifoodreal.com/healthy-zucchini-brownies/#wprm-recipe-36492-step-0-3"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Give zucchini a gentle squeeze but do not ring out completely, add to a bowl and stir.",
+          "name": "Give zucchini a gentle squeeze but do not ring out completely, add to a bowl and stir.",
+          "url": "https://ifoodreal.com/healthy-zucchini-brownies/#wprm-recipe-36492-step-0-4"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Add flour and mix gently until combined.",
+          "name": "Add flour and mix gently until combined.",
+          "url": "https://ifoodreal.com/healthy-zucchini-brownies/#wprm-recipe-36492-step-0-5"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Transfer batter into prepared baking dish and level with spatula. Bake for 25-28 minutes or until the centre is barely jiggly. Do not over bake as brownies will have more of a cake consistency. A toothpick inserted has to come out somewhat not clean. If centre is too jiggly bake a bit more - ovens vary.",
+          "name": "Transfer batter into prepared baking dish and level with spatula. Bake for 25-28 minutes or until the centre is barely jiggly. Do not over bake as brownies will have more of a cake consistency. A toothpick inserted has to come out somewhat not clean. If centre is too jiggly bake a bit more - ovens vary.",
+          "url": "https://ifoodreal.com/healthy-zucchini-brownies/#wprm-recipe-36492-step-0-6"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Remove from the oven and let cool for about an hour. Lift by the parchment paper flaps and transfer to a cooling rack to cool off completely. Then cut into 16 squares and enjoy!",
+          "name": "Remove from the oven and let cool for about an hour. Lift by the parchment paper flaps and transfer to a cooling rack to cool off completely. Then cut into 16 squares and enjoy!",
+          "url": "https://ifoodreal.com/healthy-zucchini-brownies/#wprm-recipe-36492-step-0-7"
+        }
+      ],
+      "prepTime": "PT10M",
+      "cookTime": "PT28M",
+      "totalTime": "PT38M",
+      "recipeYield": [
+        "16",
+        "16 brownies"
+      ],
+      "recipeCategory": [
+        "Dessert"
+      ],
+      "recipeCuisine": [
+        "North American"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "servingSize": "1 brownie",
+        "calories": "125 kcal",
+        "sugarContent": "7 g",
+        "sodiumContent": "77 mg",
+        "fatContent": "8 g",
+        "saturatedFatContent": "6 g",
+        "transFatContent": "1 g",
+        "carbohydrateContent": "14 g",
+        "fiberContent": "2 g",
+        "proteinContent": "2 g",
+        "cholesterolContent": "10 mg"
+      },
+      "image": [
+        "https://ifoodreal.com/wp-content/uploads/2021/06/fg-healthy-zucchini-brownies-recipe.jpg",
+        "https://ifoodreal.com/wp-content/uploads/2021/06/fg-healthy-zucchini-brownies-recipe-500x500.jpg",
+        "https://ifoodreal.com/wp-content/uploads/2021/06/fg-healthy-zucchini-brownies-recipe-500x375.jpg",
+        "https://ifoodreal.com/wp-content/uploads/2021/06/fg-healthy-zucchini-brownies-recipe-480x270.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://ifoodreal.com/wp-content/uploads/2021/06/fg-healthy-zucchini-brownies-recipe.jpg",
+    "https://ifoodreal.com/wp-content/uploads/2021/06/fg-healthy-zucchini-brownies-recipe-500x500.jpg",
+    "https://ifoodreal.com/wp-content/uploads/2021/06/fg-healthy-zucchini-brownies-recipe-500x375.jpg",
+    "https://ifoodreal.com/wp-content/uploads/2021/06/fg-healthy-zucchini-brownies-recipe-480x270.jpg"
+  ],
+  "page_text": "Fudgy and chocolatey Healthy Zucchini Brownies made with shredded zucchini, whole wheat flour, and no refined sugar. No one ever realizes that there is 2 cups of zucchini packed into these zucchini brownies!\nWe love healthy zucchini recipes around here! While these brownies are the ultimate chocolate treat, if you’re looking for something more “breakfast-friendly,” you have to try my healthy chocolate zucchini bread or healthy zucchini bread .\nWhy You’ll Love This Recipe\nThese healthy zucchini brownies are pure delight – fudgy, healthy, and easy. They taste like “real” decadent brownies but are made with whole foods! It’s the ultimate way to get kids (and husbands) to eat their greens without a single complaint.\nBecause zucchini is seasonal but the love for brownies is year-round, I usually bake these all summer. When the garden slows down, I switch to my black bean brownies or sweet potato brownies , but this zucchini brownie recipe remains the gold standard for texture.\n2025 re-tested and perfected: I re-tested this recipe twice in August 2025 to find the perfect balance of sweetness. I discovered that using 3/4 cup maple syrup (instead of 1/2 cup) creates an even fudgier, more indulgent texture.\nBetter-for-you ingredients: We use whole wheat or spelt flour and natural sweeteners. No refined sugar or butter required!\nNo high maintenance prep: No wringing out your shredded zucchini for hours, just a quick squeeze and into ONE bowl they go.\nFudgier with time: These zucchini brownies actually taste better the next day once the coconut oil has settled.\nIf you prefer a sweeter, denser brownie, go with the 3/4 cup maple syrup variation mentioned in the recipe card’s notes!\nReader’s Review\nThis is the 3rd or 4th time I’ve made these. They are beyond delicious. I appreciate that they are not very sweet but they are very chocolaty!\nAlyssa\n514 more comments\nIngredients for Healthy Zucchini Brownies\nZucchini is the perfect vegetable to sneak into desserts because of both its mild taste and high water ratio that keeps your brownies moist without ever fear of being dry.\nZucchini: We will be adding a full 2 cups of shredded zucchini, not squeezed. I recommend a medium shred (using a box grater ) so it melts into the batter perfectly.\nEgg: For holding these brownies together.\nWhole wheat or spelt flour: You can use only whole wheat or spelt flour. Any gluten-free flour will not work because this zucchini brownie recipe relies on gluten in dough to rise. All-purpose flour acts differently too.\nPure maple syrup: I love to use this natural sweetener because its flavor is mild without overpowering. My August 2025 re-test proved that 3/4 cup makes them extra fudgy, while 1/2 cup keeps them “lightly sweet”.\nCoconut oil: I find coconut oil best to use because it is solid. Zucchini brownies will be a tad more fudgy as they cool and oil becomes solid again after baking. Plus, that means these are dairy-free!\nCacao powder: A superfood full of antioxidants and nutrients. Can use unsweetened cocoa powder too.\nVanilla extract: Always use pure vanilla extract for the best depth of flavor. It rounds out the richness of the cacao and masks any “earthy” notes from the zucchini.\nSalt: A pinch of sea salt or kosher salt is essential! It doesn’t make the brownies salty; instead, it acts as a flavor enhancer that makes the chocolate taste even more intense.\nVariations\nBaking is a science, but there is some room for customization! Here is what worked (and what didn’t) in my kitchen tests:\nThe “fudge factor” (2025 update): I have re-tested recipe in August 2025 – see photo above. I used more maple syrup and brownies turned out more fudgy and sweet, which I and my oldest son like. My husband likes the original version more – less sweet. So, maybe try both ways.\nLiquid sweeteners: You can use any other liquid sweetener like honey, agave, brown rice syrup. Do not use granulated sugar, as it will make the batter too dry.\nOther oils: You can use any mild tasting oil like avocado oil, however best results are with coconut oil! Melted butter is an option, but the texture will be slightly more “cake-like”.\nAdd-ins: For an extra treat, sprinkle a handful of dark chocolate chips or sugar-free Lily’s chocolate chips on top before baking. Or stir in a handful of chopped walnuts or pecans in to the batter for a crunch in every bite.\nEgg substitute: I tested these with applesauce instead of an egg, and they turned out very cakey. For that fudgy texture, the egg is essential!\nFlour: I don’t recommend swapping the flour here. This recipe relies on the protein in whole wheat or spelt to rise against the moisture of the zucchini.\nHow to Make Healthy Zucchini Brownies\nThis recipe comes together in one bowl. While the process is simple, pay close attention to the zucchini prep – it’s the secret to that perfect fudgy texture.\nImportant Baking Dish Tip\nI find that zucchini brownies turn out more fudgy baked in a glass baking dish . Metal baking pan distributes heat evenly, resulting in more cakey brownies. Ceramic dish falls somewhere in-between. Also, I highly recommend to line glass baking dish with parchment paper for easy removal.\nPrep the zucchini: Shred your zucchini using the medium-sized holes of a box grater . Place it in a colander to drain naturally while you prep the other ingredients.\nWhisk the liquids: In a large bowl, whisk together the egg, melted coconut oil, maple syrup, and vanilla extract. 2026 tip: Ensure your coconut oil isn’t boiling hot so it doesn’t accidentally scramble the egg!\nAdd dry ingredients: Add the cacao powder, baking soda, and salt to the wet ingredients. Whisk until the mixture is smooth and looks like a thick chocolate sauce.\nThe gentle squeeze: Take your shredded zucchini and give it one firm, gentle squeeze with your hands to remove excess liquid (about 1-2 tablespoons), then stir it into the chocolate mixture.\nFold in flour: Add your whole wheat or spelt flour. Stir gently with a spatula until just combined. Do not overmix, or the brownies will become tough. Pour batter into prepared pan.\nBake: Bake for 25-28 minutes in 375 degrees F preheated oven. Top should be soft and glossy and the centre not too jiggly.\nCool properly: Let brownies cool in the pan for about 1 hour. Then transfer to a cooling rack to cool off completely. If you have patience, brownies become fudgier next day.\nBaking Time Tip\nDo not overbake brownies! Also ovens vary! They might seem slightly undercooked when you test them. Pull the brownies out when the center is no longer jiggly and a toothpick comes out with a few damp, chocolatey crumbs attached. They will continue to firm up as they cool.\nZucchini Tips for Best Brownies\nThe “gentle squeeze” rule: Don’t wring the zucchini bone-dry! One gentle squeeze in a colander is enough. You only want to remove about 1-2 tablespoons of liquid to keep the brownies fudgy, not soggy.\nDon’t peel: The skin is where the nutrients live! It’s so thin that it completely disappears during baking, so there’s no need for the extra prep work.\nHandle giant zucchini right: If using a massive garden zucchini, slice it in half and scoop out the large, woody seeds before grating. Large seeds can add a bitter taste and a weird texture to your smooth brownie batter.\nUse the right hole size: Use the medium-sized holes on your box grater . Fine grating makes the zucchini too mushy, while the largest holes might leave visible “green strands” that picky eaters will spot.\nHow to Store\nOvernight: Zucchini brownies taste even better the next day as they settle and cool off. That’s when brownies become really fudgy as coconut oil solidifies and settles.\nAt first brownies might look like cake. I leave them on a plate covered with kitchen towel on the counter overnight.\nPast 24 hours mark: For longer storage, keep in an airtight container, in a cool dry place for up to 4 days. If it’s hot outside, keep in refrigerator for up to 1 week.\nFreezing: Freeze brownies in a freezer-safe container for up to 3 – 4 months. I would be surprised if you have any left to freeze.:)\nCrust Tip\nCrust? There is no such obvious crust on healthy brownies as with their butter and sugar counterpart. However, if you cut and place brownies on a plate, their sides and edges will dry up a bit overnight.\nWhy Are My Zucchini Brownies Cakey?\nIf your brownies turned out more like chocolate cake than fudgy brownies, it usually comes down to one of these four factors I identified during my 2025 kitchen testing :\nToo much flour: This is the #1 culprit. If you scoop your measuring cup directly into the flour bag, you pack it down and end up with too much. Always use the “spoon and level” method or a kitchen scale.\nOver-squeezing the zucchini: While we give the zucchini a “gentle squeeze,” if you wring it out completely dry, you lose the moisture needed to create that fudgy, dense texture.\nOver-baking: Since these are made with whole wheat flour and maple syrup, they can go from fudgy to cakey in just 2 extra minutes. Remember: pull them out when the toothpick has a few moist crumbs – not when it comes out perfectly clean!\nNot using coconut oil: In my re-tests, using liquid oils like avocado oil resulted in a slightly lighter, fluffier crumb. For the ultimate dense fudge, coconut oil is king because it solidifies as it cools.\nIf you find you actually prefer a lighter, more “snack-cake” style treat, you might enjoy my healthy chocolate cake or these healthy brownies which have a naturally fluffier crumb.\nFAQs\nCan I taste the zucchini in zucchini brownies?\nNo, not at all! The zucchini melts into the batter, providing moisture and texture without any vegetable flavor. It’s the ultimate “hidden veggies” dessert.\nWhy do my zucchini brownies need to sit overnight?\nBecause we use coconut oil and natural sweeteners, the structure needs time to set. As the brownies cool completely (or chill in the fridge), the healthy fats solidify, turning the texture from “cake-like” to “fudgy.”\nCan I make these gluten-free?\nThis specific recipe is optimized for whole wheat or spelt flour. If you need a gluten-free version, I recommend trying my oat flour brownies or almond flour brownies instead, as swapping for GF all-purpose flour here can make them too gummy.\nMore Healthy Zucchini Recipes\nChocolate zucchini muffins\nChocolate veggie muffins\nHealthy chocolate zucchini cake\nHealthy zucchini muffins\nHealthy zucchini cake\nHealthy zucchini cookies\nMore Brownies Recipes to Try\nBanana brownies\nCottage cheese brownies\nProtein brownies\n4.96 from 332 votes\nBest Ever Healthy Zucchini Brownies\nBy: Olena Osipov\nRich and delicious Healthy Zucchini Brownies made with shredded zucchini, whole wheat flour, and no refined sugar. Super moist and fudgy!\nPrep: 10 minutes mins\nCook: 28 minutes mins\nTotal: 38 minutes mins\nServings: 16 brownies\nSave Saved Pin Rate Print\nAdd as Google preferred source\nEquipment\nBox grater\nGlass square baking dish\nParchment paper sheets\nVideo\nIngredients\n1/2x 1x 2x\n▢ 2 cups zucchini , medium size hole shredded (not tightly packed)\n▢ 1 large egg\n▢ 1/2 cup coconut oil , melted\n▢ 1/2 cup maple syrup, honey or any liquid sweetener\n▢ 1 teaspoon pure vanilla extract\n▢ 1/2 cup cacao or cocoa powder\n▢ 1/2 teaspoon baking soda\n▢ 1/4 teaspoon salt\n▢ 1 cup whole wheat or spelt flour\nUS Customary – Metric\nCook Mode Prevent your screen from going dark\nInstructions\nPlace zucchini in a colander while you are getting other ingredients ready.\nPreheat oven to 375 degrees F and line 8 x 8 glass baking dish with unbleached parchment paper. Set aside.\nIn a large bowl, add egg, oil, maple syrup and pure vanilla extract; whisk to combine.\nAdd cacao powder, baking soda and salt; whisk until well mixed.\nGive zucchini a gentle squeeze but do not ring out completely, add to a bowl and stir.\nAdd flour and mix gently until combined.\nTransfer batter into prepared baking dish and level with spatula. Bake for 25-28 minutes or until the centre is barely jiggly. Do not over bake as brownies will have more of a cake consistency. A toothpick inserted has to come out somewhat not clean. If centre is too jiggly bake a bit more – ovens vary.\nRemove from the oven and let cool for about an hour. Lift by the parchment paper flaps and transfer to a cooling rack to cool off completely. Then cut into 16 squares and enjoy!\n🎉 Last step! If you made this recipe, please leave a review and let us know what you think!\nNotes\nRe-test Aug 2025: I re-tested recipe with 3/4 cup maple syrup and found brownies more fudgy and sweet, I like it more but many readers like recipe as is. You can also add chocolate chips for sweeter brownies.\nGlass baking dish: Brownies turn out more fudgy. Metal pan works but results in more cakey texture.\nStore 1st day: Brownies become fudgier the next day, especially if stored cut up and separated or refrigerated. I leave them on a plate covered with kitchen towel on a counter overnight.\nStore past 24 hrs: In a glass airtight container in a cool dry place for up to 4 days. If it’s hot outside, refrigerate for up to a week.\nFreeze: In airtight container for up to 3 – 4 months.\nFlour: You can use only whole wheat or spelt flour. Any gluten free flour will not work because it doesn’t have gluten in it. All purpose flour acts differently than whole wheat flour, too.\nMaple syrup: You can replace only with liquid sweetener like honey, agave, or brown rice syrup.\nCoconut oil: You can use any mild tasting oil like avocado oil or your favorite. One thing though. Because coconut oil is solid, zucchini brownies will be a tad more fudgy as it cools down and becomes solid again after baking.\nCacao powder: More common cocoa powder is OK to use.\nNutrition\nServing: 1 brownie , Calories: 125 kcal , Carbohydrates: 14 g , Protein: 2 g , Fat: 8 g , Saturated Fat: 6 g , Trans Fat: 1 g , Cholesterol: 10 mg , Sodium: 77 mg , Fiber: 2 g , Sugar: 7 g\nNutrition information is automatically calculated, so should only be used as an approximation.\nDid you make this recipe? Mention @ifoodreal or tag #ifoodreal !\nLike this post? Share it with friends!\nPin Facebook Tweet Email\nCategories:\n4th of July-Memorial Day-Labor Day , Bars and Balls , Cookies and Brownies , Dessert Recipes , Diet , Vegetarian Recipes , Video\nWatch Olena Cooking on Youtube\n5 new videos every week\nWatch me now\nGF Gluten Free Recipes VG Vegetarian Recipes\nHealthy Brownies\nGF Gluten Free Recipes VG Vegetarian Recipes V Vegan Recipes\nSugar Free Oatmeal Cookies\nVG Vegetarian Recipes\nHealthy Oatmeal Cookies\nGF Gluten Free Recipes VG Vegetarian Recipes\nBlack Bean Brownies\nAbout Olena\nWelcome! I grew up in Ukraine watching my grandma cook with simple ingredients. I have spent the last 14 years making it my mission to help you cook quick and easy meals for your family!\nMore about Olena\nComments\nWhat size pan should you use? A 9×13 seems so big.\nReply\n8 by 8. There is full recipe card in the post.\nReply\nThese were delicious. Is there a way to substitute spinach for zucchini? If so what amount would be recomended?\nReply\nSo glad you enjoyed them! I don’t think there is a way without re-testing the recipe.\nReply\n4.96 from 332 votes ( 75 ratings without comment )\nLeave a Reply Cancel reply\nThis site uses Akismet to reduce spam. Learn how your comment data is processed.",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://ifoodreal.com/healthy-zucchini-brownies/"
+}

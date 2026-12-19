@@ -1,0 +1,17 @@
+{
+  "recipe_id": "038dfed032f962a1",
+  "source_url": "http://www.supergluemom.com/paleo-chili-recipe-all-meat-veggie/",
+  "boards": [
+    "Healthy Food"
+  ],
+  "pins": [
+    {
+      "board": "Healthy Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909822823080/",
+      "pin_title": "This may contain: a large skillet filled with meat and vegetables next to a small bowl of soup"
+    }
+  ],
+  "collected_at": "2026-12-19T06:43:51.209756+00:00",
+  "status": "fetch_error",
+  "error": "<urlopen error [WinError 10060] A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond>"
+}

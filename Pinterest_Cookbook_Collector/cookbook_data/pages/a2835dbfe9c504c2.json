@@ -1,0 +1,105 @@
+{
+  "recipe_id": "a2835dbfe9c504c2",
+  "source_url": "http://iowagirleats.com/2015/09/23/mongolian-beef-noodle-bowls/",
+  "boards": [
+    "Food"
+  ],
+  "pins": [
+    {
+      "board": "Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909830712564/",
+      "pin_title": "Mongolian Beef Noodle Bowls"
+    }
+  ],
+  "collected_at": "2026-12-19T06:01:50.358726+00:00",
+  "page_title": "Mongolian Beef Noodle Bowls - Iowa Girl Eats",
+  "publisher": "Iowa Girl Eats",
+  "canonical_hint": "https://iowagirleats.com/mongolian-beef-noodle-bowls/",
+  "recipe_data": [
+    {
+      "name": "Gluten-Free Mongolian Beef Noodle Bowls",
+      "description": "Gluten-Free Mongolian Beef Noodle Bowls taste just like the popular take out dish but swap rice for chewy rice noodles instead!",
+      "author": {
+        "@id": "https://iowagirleats.com/#/schema/person/d365cb0c6eeee9821bc4266635b553b7"
+      },
+      "recipeIngredient": [
+        "8 oz gluten free rice noodles",
+        "1/2 cup gluten free reduced-sodium Tamari (or soy sauce if not GF)",
+        "1/3 cup brown sugar",
+        "1/4 cup water",
+        "1/4 teaspoon red chili pepper flakes (or more or less)",
+        "2 Tablespoons grapeseed or vegetable oil (divided)",
+        "1 lb flank steak (sliced very thin against the grain)",
+        "salt and pepper",
+        "5 green onions (green parts chopped into 2\" pieces, white and light green parts into 1/2\" pieces)",
+        "3 cups coleslaw mix",
+        "1/2 teaspoon freshly grated ginger (from 1\" piece of ginger)",
+        "3 garlic cloves (minced)"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Pre-soak rice noodles according to package directions then drain and set aside. Meanwhile, in a small bowl whisk together tamari or soy sauce, brown sugar, water, and red chili pepper flakes then set aside.",
+          "name": "Soak pasta",
+          "url": "https://iowagirleats.com/mongolian-beef-noodle-bowls/#wprm-recipe-146453-step-0-0"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Heat 1/2 Tablespoon oil in a wok or large nonstick skillet over heat that's just a touch below high. Make sure oil is very hot before adding 1/3 of the beef in an even layer in the bottom of the wok. (If oil is not hot enough or you overcrowd the wok, the beef will steam vs sear.) Season lightly with salt and pepper then allow beef to form a crust on the bottom before flipping and stir frying until just barely cooked through. Remove beef to a plate then repeat with remaining beef, using 1/2 Tablespoon oil to stir fry each batch, and then set the plate aside.",
+          "name": "Saute",
+          "url": "https://iowagirleats.com/mongolian-beef-noodle-bowls/#wprm-recipe-146453-step-0-1"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Heat remaining 1/2 Tablespoon oil in the wok then add green onions and coleslaw mix, season lightly with salt, and then stir fry until coleslaw begins to wilt, 1-2 minutes. Add ginger and garlic then stir fry for another 30 seconds.",
+          "name": "Wilt",
+          "url": "https://iowagirleats.com/mongolian-beef-noodle-bowls/#wprm-recipe-146453-step-0-2"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Add drained noodles and sauce to wok then stir fry until noodles are tender, 3-4 minutes. Remove wok from heat then add beef and toss until warmed through, and then serve.",
+          "name": "Combine",
+          "url": "https://iowagirleats.com/mongolian-beef-noodle-bowls/#wprm-recipe-146453-step-0-3"
+        }
+      ],
+      "prepTime": "PT15M",
+      "cookTime": "PT15M",
+      "totalTime": "PT30M",
+      "recipeYield": [
+        "4"
+      ],
+      "recipeCategory": [
+        "Main Course"
+      ],
+      "recipeCuisine": [
+        "Asian"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "calories": "532 kcal",
+        "carbohydrateContent": "72 g",
+        "proteinContent": "30 g",
+        "fatContent": "13 g",
+        "saturatedFatContent": "4 g",
+        "transFatContent": "0.04 g",
+        "cholesterolContent": "68 mg",
+        "sodiumContent": "1331 mg",
+        "fiberContent": "3 g",
+        "sugarContent": "20 g",
+        "unsaturatedFatContent": "8 g",
+        "servingSize": "1 serving"
+      },
+      "image": [
+        "https://iowagirleats.com/wp-content/uploads/2015/12/Mongolian-Beef-Noodle-Bowls-iowagirleats-594.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://iowagirleats.com/wp-content/uploads/2015/12/Mongolian-Beef-Noodle-Bowls-iowagirleats-594.jpg",
+    "https://iowagirleats.com/wp-content/uploads/2015/09/Mongolian-Beef-Noodle-Bowls-iowagirleats-011.jpg"
+  ],
+  "page_text": "Gluten-Free Mongolian Beef Noodle Bowls taste just like the popular take out dish but swap rice for chewy rice noodles instead!\nThank you times a MILLION for your supportive and excited comments, posts, and emails regarding my new eBook ! It’s always nerve-wracking putting such a large and important part of yourself out there, especially on the internet but, while I didn’t think it was possible, I’m even more excited to help those of you who want or need to go gluten-free actually do it. I even had a couple people say they want to give the ebook as a gift. Yes, please! By all means, spread the GFL (gluten-free love, of course.)\nIn the meantime, we slurp Mongolian Beef Noodle Bowls, aka my most favorite take-out fake-out dish of. all. time!\nSince developing my Asian Noodle Bowl recipe a couple months ago I’ve made them at least a half dozen times which is…a lot of Asian Noodle Bowls. Especially for Ben who isn’t a huge fan of repeating recipes all that often. The noodle bowls are something I truly crave on the regular but to give poor Ben a break I decided to give them a spin to match the flavors of one of our all time favorite take-out dishes – Mongolian Beef…and then proceed to make it like five nights in a row. My bad!\nAs much as I love the Asian Noodle Bowls, this dish is K-I-L-L-I-N-G it in the delicious department. Whisper-thin slices of beef are stir fried with green onions and store-bought coleslaw mix then tossed with chewy rice noodles and an irresistible Mongolian sauce. You know the one – perfectly balanced between salty and sweet.\nBonus, you can control the amount of green onions in the noodle bowls. Don’t you hate ordering Mongolian Beef at a restaurant then receiving a side of beef with your salad of green onions? Not happening here! I can’t wait for you to try this recipe so I’m cutting the chit chat short. Onward!\nWatch How to Make Them\nHow to Make this Recipe\nStart by soaking then draining 8oz gluten-free rice noodles according to package directions. The rice noodles will still be a little bit hard after soaking but that’s ok, they’re supposed to be that way. They’ll finish cooking and get nice and chewy in the sauce.\nNext, thiiiinly slice 1lb flank steak. My grocery store used to sell pre-sliced stir fry beef but recently stopped for whatever reason. I was a bit miffed before realizing I can slice the beef even thinner at home, which is key for a good stir fry!\nUse a very sharp knife to slice the steak against the grain, as thin as you can get it. This will allow the beef to stir fry really quickly and get a luscious golden brown crust.\nLast step before we stir fry is to mix up the sauce. All you need is 1/2 cup LOW-SODIUM gluten-free tamari or soy sauce (dish will not be GF if using soy sauce,) 1/3 cup brown sugar, 1/4 cup water, and 1/4 teaspoon (or more or less) red chili pepper flakes.\nTime to cook. Heat 1/2 Tablespoon high heat cooking oil in a wok or very large skillet over heat that’s just a touch below high. Make sure the oil is very hot before adding 1/3 of the beef in an even layer in the bottom or else it will steam instead of sizzle.\nSeason the beef lightly with salt and pepper then let sear until a crust has formed on the bottom. Flip then sear until the beef is just barely cooked through, and then remove to a plate. Repeat heating 1/2 Tablespoon oil in the wok, then seasoning and searing another third of the beef until it’s all cooked, and then set the plate aside.\nHeat one last 1/2 Tablespoon oil then add 3 cups coleslaw mix and 5 green onions to the wok. Season lightly with salt then stir fry until the coleslaw begins to wilt, just a minute or two, then add 1/2 teaspoon freshly grated ginger plus 3 minced garlic cloves and stir fry for another 30 seconds.\nLast step is to add the sauce and drained rice noodles.\nStir fry until the noodles are tender, 3-4 minutes, then add the beef back into the wok and toss to combine. If it’s a touch too salty at this point, you can add splashes of water to balance everything out.\nDivy the noodles up between bowls then grab your chopsticks and dive in!\nHonestly, just stop what you’re doing and go get the ingredients to make these noodle bowls tonight. It might be tempting to say to heck with it and stop at the Chinese food counter at the grocery store instead, but these noodles taste FAR better than anything that’s been sitting in a warming tray for the past hour. I hope you love these Mongolian Beef Noodle Bowls as much as I do!\nGluten-Free Mongolian Beef Noodle Bowls\n4.7 from 19 votes\nby Kristin Porter\nPrep: 15 minutes mins\nCook: 15 minutes mins\nTotal: 30 minutes mins\nServings: 4\nGF Gluten Free DF Dairy Free EF Egg Free\nSave Saved Pin Print\nGluten-Free Mongolian Beef Noodle Bowls taste just like the popular take out dish but swap rice for chewy rice noodles instead!\nEquipment\nLarge wok\nIngredients\n8 oz gluten free rice noodles\n1/2 cup gluten free reduced-sodium Tamari , or soy sauce if not GF\n1/3 cup brown sugar\n1/4 cup water\n1/4 teaspoon red chili pepper flakes , or more or less\n2 Tablespoons grapeseed or vegetable oil , divided\n1 lb flank steak , sliced very thin against the grain\nsalt and pepper\n5 green onions , green parts chopped into 2\" pieces, white and light green parts into 1/2\" pieces\n3 cups coleslaw mix\n1/2 teaspoon freshly grated ginger , from 1\" piece of ginger\n3 garlic cloves , minced\nDirections\nPre-soak rice noodles according to package directions then drain and set aside. Meanwhile, in a small bowl whisk together tamari or soy sauce, brown sugar, water, and red chili pepper flakes then set aside.\nHeat 1/2 Tablespoon oil in a wok or large nonstick skillet over heat that's just a touch below high. Make sure oil is very hot before adding 1/3 of the beef in an even layer in the bottom of the wok. (If oil is not hot enough or you overcrowd the wok, the beef will steam vs sear.) Season lightly with salt and pepper then allow beef to form a crust on the bottom before flipping and stir frying until just barely cooked through. Remove beef to a plate then repeat with remaining beef, using 1/2 Tablespoon oil to stir fry each batch, and then set the plate aside.\nHeat remaining 1/2 Tablespoon oil in the wok then add green onions and coleslaw mix, season lightly with salt, and then stir fry until coleslaw begins to wilt, 1-2 minutes. Add ginger and garlic then stir fry for another 30 seconds.\nAdd drained noodles and sauce to wok then stir fry until noodles are tender, 3-4 minutes. Remove wok from heat then add beef and toss until warmed through, and then serve.\nNutrition\nCalories: 532 kcal , Carbohydrates: 72 g , Protein: 30 g , Fat: 13 g , Saturated Fat: 4 g , Polyunsaturated Fat: 4 g , Monounsaturated Fat: 4 g , Trans Fat: 0.04 g , Cholesterol: 68 mg , Sodium: 1331 mg , Potassium: 683 mg , Fiber: 3 g , Sugar: 20 g , Vitamin A: 238 IU , Vitamin C: 23 mg , Calcium: 96 mg , Iron: 3 mg\nNutritional values are estimates only. Please read our full nutrition information disclaimer .\nLike this recipe? Leave a star rating below!\nLike this recipe? Share it with friends!\nPasta\nEasy Pesto Pasta\nSide Dish\nCreamy Parmesan-Garlic Orzo\nPasta\nEasy Ground Beef Stroganoff\nPasta\nCreamy Ham Peas and Pasta\nLeave a Comment Cancel reply\n175 Comments\nAbsolutely loved this recipe! Super easy and delicious! I added a bit of sriracha and sesame oil to the sauce and i love the tiny kick it gave it!\nReply\nOoo, I love the sounds of that, Shelby! Thank you so much for your feedback and recipe rating!\nReply\ncan you freeze this?\nReply\nI personally wouldn’t freeze cooked rice noodles, as they might fall apart once thawed/reheated.\nReply\nYour page is really beautiful. Not so much prelude, right to the point. All pictures and words delivered in such neat, nice and easy to follow. Thank you. Vielen Dank!\nReply\nDelicious! Just like my fave Mongolian Beef but with yummy chewy noodles.\nReply\nI’m so glad you loved it, Sara!! Thank you so much for your feedback and recipe rating!\nReply\nYour Mongolian Beef Noodle Bowl recipe looks wonderful, but the associated video was so plagued by annoying 30-second ads I couldn’t bare to watch it and went searching for another recipe. I know you have to make money, but …\nReply\nI’m so sorry to hear that, Dennis! Were you watching the video in the recipe card? That would should play all the way through uninterrupted after a short ad at the beginning.\nReply",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://iowagirleats.com/mongolian-beef-noodle-bowls/"
+}

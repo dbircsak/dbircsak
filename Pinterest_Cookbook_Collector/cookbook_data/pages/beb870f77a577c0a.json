@@ -1,0 +1,133 @@
+{
+  "recipe_id": "beb870f77a577c0a",
+  "source_url": "https://thesaltedsweets.com/lemon-texas-sheet-cake/",
+  "boards": [
+    "Desserts"
+  ],
+  "pins": [
+    {
+      "board": "Desserts",
+      "pin_url": "https://www.pinterest.com/pin/183169909840214222/",
+      "pin_title": "Lemon Texas Sheet Cake - The Salted Sweets"
+    }
+  ],
+  "collected_at": "2026-12-19T05:56:01.924370+00:00",
+  "page_title": "Lemon Texas Sheet Cake - The Salted Sweetsmenu iconFacebookInstagramPinterestsubscribesearch iconFacebookInstagramPinterest",
+  "publisher": "The Salted Sweets",
+  "canonical_hint": "https://thesaltedsweets.com/lemon-texas-sheet-cake/",
+  "recipe_data": [
+    {
+      "name": "Lemon Texas Sheet Cake",
+      "description": "This lemon texas sheet cake is a moist, thin lemon cake topped with a sweet lemon glaze. You make this cake on a cookie sheet, so it&#39;s perfect for feeding a crowd.",
+      "author": {
+        "@id": "https://thesaltedsweets.com/#/schema/person/ab82dec0e300d82805b78019b15bedc6"
+      },
+      "recipeIngredient": [
+        "1 cup salted butter",
+        "¾ cup water",
+        "2 cups granulated sugar",
+        "1 tablespoon lemon zest (one large lemon)",
+        "2 cups all-purpose flour",
+        "1 teaspoon baking soda",
+        "½ teaspoon salt",
+        "2 large eggs (room temperature)",
+        "½ cup sour cream (room temperature)",
+        "¼ cup lemon juice",
+        "1 teaspoon vanilla extract",
+        "½ teaspoon lemon extract (optional, but adds more lemon flavor)",
+        "½ cup salted butter",
+        "3 tablespoons milk",
+        "1 tablespoon lemon zest (one large lemon)",
+        "3 tablespoons lemon juice",
+        "4 cups powdered sugar"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Preheat oven to 350 F and grease a cookie sheet pan (13×18&#39;&#39;). Set aside.",
+          "name": "oven.",
+          "url": "https://thesaltedsweets.com/lemon-texas-sheet-cake/#wprm-recipe-10029-step-0-0"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "In a medium bowl add the sugar and lemon zest, rubbing together with your fingers to help the zest become more fragrant. Add in the flour, baking soda and salt and whisk all together.",
+          "name": "dry ingredients",
+          "url": "https://thesaltedsweets.com/lemon-texas-sheet-cake/#wprm-recipe-10029-step-0-1"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Add in the eggs, sour cream, lemon juice and extracts and whisk together.",
+          "name": "wet ingredients",
+          "url": "https://thesaltedsweets.com/lemon-texas-sheet-cake/#wprm-recipe-10029-step-0-2"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Add butter and water to a medium saucepan over medium heat. Bring mixture to a boil, then remove from heat and add to cake mixture.",
+          "name": "butter and oil",
+          "url": "https://thesaltedsweets.com/lemon-texas-sheet-cake/#wprm-recipe-10029-step-0-3"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Pour batter into prepared pan. Bake for 18-22 minutes, or until light golden brown around the edges and top of the cake. When there is about 10 minutes left before the cake is done baking, start the lemon glaze.",
+          "name": "bake",
+          "url": "https://thesaltedsweets.com/lemon-texas-sheet-cake/#wprm-recipe-10029-step-0-4"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Add butter and milk to the same medium saucepan and bring to a boil over medium heat. Remove from heat and add in lemon zest, juice and powdered sugar. I like to mix with electric beaters to make sure it&#39;s smooth.",
+          "name": "glaze",
+          "url": "https://thesaltedsweets.com/lemon-texas-sheet-cake/#wprm-recipe-10029-step-0-5"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Pour glaze over cake once you remove it from the oven, and use a spatula to spread evenly over the cake. Allow to cool before cutting.",
+          "name": "glaze cake",
+          "url": "https://thesaltedsweets.com/lemon-texas-sheet-cake/#wprm-recipe-10029-step-0-6"
+        }
+      ],
+      "prepTime": "PT15M",
+      "cookTime": "PT20M",
+      "totalTime": "PT35M",
+      "recipeYield": [
+        "24"
+      ],
+      "recipeCategory": [
+        "Dessert"
+      ],
+      "recipeCuisine": [
+        "American"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "calories": "300 kcal",
+        "carbohydrateContent": "45 g",
+        "proteinContent": "2 g",
+        "fatContent": "13 g",
+        "saturatedFatContent": "8 g",
+        "transFatContent": "0.5 g",
+        "cholesterolContent": "49 mg",
+        "sodiumContent": "195 mg",
+        "fiberContent": "0.3 g",
+        "sugarContent": "37 g",
+        "unsaturatedFatContent": "4 g",
+        "servingSize": "1 serving"
+      },
+      "image": [
+        "https://thesaltedsweets.com/wp-content/uploads/2024/03/Lemon-Texas-Sheetcake-Square.jpg",
+        "https://thesaltedsweets.com/wp-content/uploads/2024/03/Lemon-Texas-Sheetcake-Square-500x500.jpg",
+        "https://thesaltedsweets.com/wp-content/uploads/2024/03/Lemon-Texas-Sheetcake-Square-500x375.jpg",
+        "https://thesaltedsweets.com/wp-content/uploads/2024/03/Lemon-Texas-Sheetcake-Square-480x270.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://thesaltedsweets.com/wp-content/uploads/2024/03/Lemon-Texas-Sheetcake-Square.jpg",
+    "https://thesaltedsweets.com/wp-content/uploads/2024/03/Lemon-Texas-Sheetcake-Square-500x500.jpg",
+    "https://thesaltedsweets.com/wp-content/uploads/2024/03/Lemon-Texas-Sheetcake-Square-500x375.jpg",
+    "https://thesaltedsweets.com/wp-content/uploads/2024/03/Lemon-Texas-Sheetcake-Square-480x270.jpg"
+  ],
+  "page_text": "↓ Jump to Recipe\nThis lemon texas sheet cake is a moist, thin lemon cake topped with a sweet lemon glaze. You make this cake on a cookie sheet, so it's perfect for feeding a crowd.\nI love all things lemon, but this lemon texas sheet cake might be my favorite yet! There is the perfect amount of lemon flavor and sweetness without it being over powering, it's one of those cakes you just keep wanting to go back for a little more.\nIf you're a lemon lover like I am you must try my l emon coconut white chocolate cookies , or my lemon bars with a graham cracker crust .\nJump to:\nWhy You Will Love This Cake\nIngredient Notes\nStep by Step Instructions\nExpert Baking Tips\nFAQ\nStoring & Freezing\nOther Popular Recipes to Try\nLemon Texas Sheet Cake\nWhy You Will Love This Cake\nSo Much Flavor: This cake has some much lemon flavor from using both the zest and the juice.\nSheet Cake: I love a simple sheet cake that is easy to make and cut for serving a crowd.\nMoist: This cake is so moist with the butter, lemon juice and sour cream, it melts in your mouth.\nIngredient Notes\nFull ingredient measurements and instructions can be found in the recipe card below.\nButter: I like to use salted butter, but unsalted is great too.\nLemons: You will need both the zest and the juice from 2-3 lemons.\nSugar: You will be rubbing together the sugar and lemon zest to help bring out the lemon flavor like I also do in my lemon snack cake .\nSour Cream: Ideally use full fat to help the cake stay extra moist. You can also use greek yogurt if you prefer.\nLemon Extract: While this isn't necessary, it helps add a little extra lemon flavor.\nStep by Step Instructions\nSTEP 1: In a medium bowl add the sugar and lemon zest, rubbing together with your fingers to help the zest become more fragrant. Add in the flour, baking soda and salt and whisk all together.\nSTEP 2: Add in the eggs, sour cream, lemon juice and extracts and whisk together.\nSTEP 3: Add butter and water to a medium saucepan over medium heat. Bring mixture to a boil, then remove from heat and add to cake mixture.\nSTEP 4: Pour batter into prepared pan. Bake for 18-22 minutes, or until light golden brown around the edges and top of the cake. When there is about 10 minutes left before the cake is done baking, start the lemon glaze.\nSTEP 5: Add butter and milk to the same medium saucepan and bring to a boil over medium heat. Remove from heat and add in lemon zest, juice and powdered sugar. I like to mix with electric beaters to make sure it's smooth.\nSTEP 6: Pour glaze over cake once you remove it from the oven, and use a spatula to spread evenly over the cake. Allow to cool before cutting.\nExpert Baking Tips\nMAKE AHEAD: This is such a great cake to prep the day before. Just cover it and leave at room temperature until ready to serve.\nCakes will have the best results if made with room temperature ingredients. I like to pull my eggs, sour cream, and butter out of the fridge an hour or two before I start baking.\nI have given both cups and grams as measurements. Grams will be more precise, especially when measuring flour. If you don’t have a kitchen scale, no problem! Just lightly spoon flour into your measuring cup to insure its not packed in there. Light and fluffy is the key.\nFAQ\nCan I make this cake smaller?\nYes, you can half this recipe (click .5 version) and bake it in a 9x13 pan.\nCan I make this using lime juice and zest?\nYes, this would make a great lime cake subbing in lime wherever lemon is called for.\nCan this cake be made gluten free?\nYes, just sub in a 1:1 gluten free flour where all-purpose is called for.\nStoring & Freezing\nThis lemon texas sheet cake can be stored at room temperature in an airtight container for 3-4 days while remaining fresh. You can also store it in the fridge if you prefer to serve it cold.\nThis cake freezes well for up to 3 months. Cut into slices and store in a tupperware. When ready to serve, thaw and allow to come to room temperature again.\nOther Popular Recipes to Try\nPeppermint Chocolate Chip Cookie Bars\nBrown Butter Snickerdoodle Cookies\nBanana Coffee Cake Bread\nBrown Butter Toffee Chocolate Chip Cookies\nFor more yummy treats follow me on instagram @thesaltedsweets . And be sure to tag me and comment if you make them and love them as much as I do!\nLemon Texas Sheet Cake\nBrooke Homec\nThis lemon texas sheet cake is a moist, thin lemon cake topped with a sweet lemon glaze. You make this cake on a cookie sheet, so it's perfect for feeding a crowd.\n5 from 61 votes\nPrint Recipe Pin Recipe\nPrep Time 15 minutes mins\nCook Time 20 minutes mins\nTotal Time 35 minutes mins\nCourse Dessert\nCuisine American\nServings 24\nCalories 300 kcal\nBake Mode Prevent your screen from going dark\nIngredients\n.5x 1x 2x\nCake\n▢ 1 cup ( 227 g ) salted butter\n▢ ¾ cup ( 177.44 ml ) water\n▢ 2 cups ( 400 g ) granulated sugar\n▢ 1 tablespoon ( 1 tablespoon ) lemon zest one large lemon\n▢ 2 cups ( 280 g ) all-purpose flour\n▢ 1 teaspoon baking soda\n▢ ½ teaspoon ( 0.5 teaspoon ) salt\n▢ 2 large eggs room temperature\n▢ ½ cup ( 115 g ) sour cream room temperature\n▢ ¼ cup ( 59.15 ml ) lemon juice\n▢ 1 teaspoon vanilla extract\n▢ ½ teaspoon ( 0.5 teaspoon ) lemon extract optional, but adds more lemon flavor\nGlaze\n▢ ½ cup ( 113.5 g ) salted butter\n▢ 3 tablespoons milk\n▢ 1 tablespoon ( 1 tablespoon ) lemon zest one large lemon\n▢ 3 tablespoons lemon juice\n▢ 4 cups ( 480 g ) powdered sugar\nInstructions\nPreheat oven to 350 F and grease a cookie sheet pan (13×18''). Set aside.\nIn a medium bowl add the sugar and lemon zest, rubbing together with your fingers to help the zest become more fragrant. Add in the flour, baking soda and salt and whisk all together.\nAdd in the eggs, sour cream, lemon juice and extracts and whisk together.\nAdd butter and water to a medium saucepan over medium heat. Bring mixture to a boil, then remove from heat and add to cake mixture.\nPour batter into prepared pan. Bake for 18-22 minutes, or until light golden brown around the edges and top of the cake. When there is about 10 minutes left before the cake is done baking, start the lemon glaze.\nAdd butter and milk to the same medium saucepan and bring to a boil over medium heat. Remove from heat and add in lemon zest, juice and powdered sugar. I like to mix with electric beaters to make sure it's smooth.\nPour glaze over cake once you remove it from the oven, and use a spatula to spread evenly over the cake. Allow to cool before cutting.\nNotes\nServe with berries for a perfect spring or summer dessert.\nCakes will have the best results if made with room temperature ingredients. I like to pull my eggs, sour cream, and butter out of the fridge an hour or two before I start baking.\nI have given both cups and grams as measurements. Grams will be more precise, especially when measuring flour. If you don’t have a kitchen scale, no problem! Just lightly spoon flour into your measuring cup to insure its not packed in there. Light and fluffy is the key.\nNutrition\nCalories: 300 kcal Carbohydrates: 45 g Protein: 2 g Fat: 13 g Saturated Fat: 8 g Polyunsaturated Fat: 1 g Monounsaturated Fat: 3 g Trans Fat: 0.5 g Cholesterol: 49 mg Sodium: 195 mg Potassium: 35 mg Fiber: 0.3 g Sugar: 37 g Vitamin A: 410 IU Vitamin C: 2 mg Calcium: 16 mg Iron: 1 mg\nTried this recipe? Let us know how it was!\nMore Cakes & Cupcakes\nPeaches and Cream Cake\nMarble Bundt Cake\nStrawberry Snack Cake\nLemon Blueberry Sour Cream Cake\nReader Interactions\nComments\nAmazing flavor and texture! True to the Texas sheet cake vibe; it's moist and perfectly thin. If it's a Salted Sweets recipe, you will never go wrong!\nReply\nThank you so much Joni! Glad you enjoyed it as much as we do!\nReply\nAwesome cake! The frosting was perfect.\nReply\nDid you add any zymthum(?) gum\nReply\nNo\nReply\nI love sheet cakes! The lemon in this is perfection, and that thin layer of glaze is chef’s kiss 🤌🏼 I’m glad I didn’t half the recipe- there’s enough for me and my fam, and I’ve shared it with friends and neighbors. Salted Sweets never steers us wrong!\nReply\nSo good! I made this with gf flour and got rave reviews! Perfect lemon dessert!\nReply\nSandy- could you share a good gf flour to use when baking? I’m new to gf life:)\nReply\nCup 4 cup or King Arthur's Measure for measure are our favorites!\nReply\nThank you! Making tomorrow…very helpful:)\nReply\nAmazing !\nReply\nYay! Thank you so much!\nReply\nQuite literally the best. I have never had so many people request a recipe. So easy and fed a crowd. Every recipe from Salted Sweets is a hit.\nReply\nWOOHOO!! Thank you Rachel! I'm so happy everyone loved it!\nReply\nThis cake was such a hit at work and at a family party. Everyone went back for seconds. It is so flavorful and moist and definitely gives spring vibes.\nReply\nMade this today! It was a huge hit with everyone. Lots of lemon flavor. Delicious!\nReply\nThis is my new favorite lemon dessert. It’s so flavorful and I could eat the glaze with a spoon! It’s the most delicious glaze I have ever had.\nReply\nThank you so much!! So glad you enjoyed it as much as I did!\nReply\nI made this for Easter and it was the biggest hit!! So many people asked for the recipe! Amazing!\nReply\nHi! Can you sub Greek yogurt for the sour cream?\nReply\nyes, that should work great!\nReply\nYes. I did.\nReply\nPlanning on making this for Easter! I've never made a sheet cake before, so I'll need to purchase a pan. Is the pan for this recipe a full sheet (18x24 inches)? Thanks!\nReply\nyou will need a 13x18, half sheet size pan.\nReply\nThis is the most delectable cake I’ve ever made. Oh my word, it may be my new go-to for family get-togethers. It’s bright, and sweet, and just down right delicious.\nReply\nmaking this cake tomorrow for Mothers Day. Was wondering if I could divide into 3 pans and make layer cake?? If so how long to cook?? Thanks!\nShelly\nReply\nHi Shelly! This cake is meant more to be a thin layer sheet cake. If you're looking for a layered lemon cake I would suggest using my lemon blackberry cake recipe, you can always leave out the blackberries. Or I also have a lemon snack cake that you could double.\nReply\nCould you substitute stevia for sugar?\nReply\nI haven't tried, so I'm not sure.\nReply\nCan you sub gluten free flour?\nReply\nYep, that works great as well!\nReply\nMade it for my mom for Mother’s Day. She loved it! Great twist on a Texas sheet cake\nReply\nOne of the best cakes I've ever made/eaten!! I've made this 3x now since discovering the recipe a few months ago and I can't help but keep making it because it's just SO good!! Everyone asks me for the recipe. Everyone raves about how great it is! It's a crowd pleaser. Feeds a lot of people. Such moist and tender crumb. And it's so easy!! Ughhhh!! It's perfection.\nReply\nAny chance you’ve used Gf flour with this and less sugar? Ty!\nReply\nI have done this with gf flour, but not with less sugar!\nReply\nI made this dessert for my office today and forgot to get a picture before everyone was eating them! This recipe is so good, perfect amount of lemon, sugar and to powerful like some lemon recipes. It’s light , you’ll want to eat 2!\nReply\nThis is one of the best sheet cakes I’ve ever made. The glaze is to die for. 🥰 Thanks so much for sharing.\nReply\nSo good! I made this when I had a bunch of lemon’s hanging around that I needed to use! I substituted Greek yogurt because that’s what I had and it was delicious! Definitely will be making again!\nReply\nSoooo good. Made twice. Everyone loves. 1/2 recipe in a 9X9 if you want less. Made with Greek yogurt the second time as didn’t have sour cream. Like taking the cake out. Then making the quick glaze and pouring it in. Gives cake about 5 mins to cool a bit and set up the glaze (vs. soak in)\nReply\nThis cake is INSANE! Perfect lemon flavor.\nReply\nThis is delicious!!! I subbed Greek yogurt for the sour cream because I was out of regular sour cream and it was amazing even with the substitution. Added a raspberry to each cut bar and it made a beautiful dessert on a white plate. I cut my bars smaller and got a lot more than 24 out of the pan. Will definitely make this for a future community group dessert. Thank you for a great recipe!!!\nReply\nI can't wait to make this. Can I use cake/pastry flour in it?\nReply\nYes, that will work!\nReply\nCan I use a 9x13 covered cake pan instead of 13x18 half sheet pan? I want to make this a day ahead and I’m afraid if I cover it with foil overnight it will stick to the glaze when I take the foil off?\nReply\nI haven't tried making the full recipe in a 9x13 so I'm not sure how it would work baking as a thicker cake. I'm sure it would be fine, but I can't say for sure. I have halved the recipe before in a 9x13 and know that that works great though if you don't need as large of a cake.\nReply\nWonderful recipe! My only tip for making the glaze.. is not to add the lemon juice and zest to the warm milk and butter. It curdled the mixture and I had to start over. I slowly added the lemon zest and juice after the glaze was already mixed well with hand mixer.\nReply\nI made this tonight for Easter tomorrow and smells amazing! I am wondering what consistency the glaze should be? I followed directions and somehow mine turned out thicker than I felt it should be. It was more like a frosting ish and maybe I should have added more milk to it to thin but didnt want to screw up the ratios. I think will still taste good but looking for insight/ tips.\nReply\nSooo good and had fun making it too! Everyone loved it!\nReply\nI made this in a 9 x 13 glass pan and it turned out delicious! So so good! Very moist. Rave reviews from everyone. Thank you!\nReply\nOh my! My answer to a springtime Texas sheetcake! Your directions are spot on and although it’s still cooling, I know it’s going to be perfect! Thought the icing was going to be too thick and too much, but again, followed your exact directions to put on hot cake- and becomes a beautiful glaze (offset spatula helps here!) Heaven!\nReply\nAbsolutely scrumptious! Perfect amount of lemon flavor and sooo moist. I want to eat the whole thing right now. Made half the recipe in a 9x9 metal baking pan and baked for 20 minutes. Definitely making again for company.\nReply\nThis cake was sublime. And so easy! Took it for a family dinner and made a second one to take to work. Everyone wanted the recipe. A sure fire winner!!! 🙂\nReply\nhi I was wondering if I could make this the day before and if I did would it still be fresh the next day. I was planning on cutting it into 2 1/2 inch rounds and making mini cakes. Thanks\nReply\nYes, this is a great one to make the day ahead!\nReply\nAbsolutely delicious!!!!!!!!\nReply\nI made this for a family gathering and have gotten so many requests since then! Made it again today as it was requested for my DIL’s birthday.\nReply\nHi Brooke, we love this sheet cake!! It's so good! Could you make this recipe into cupcakes? Or would you recommend using your lemon and blackberry cake recipe for cupcakes instead?\nReply\nThanks Sarah! I would use the lemon and blackberry for cupcakes and just omit the berries if you want. And then glaze them or do the lemon cream cheese frosting, whichever you prefer.\nReply\nSo excited to try. Can I make the night before? Should I refrigerate if making the night before?\nReply\nYou don't need to, but you can. I love it chilled out of the fridge!\nReply\nWondering how you think I could alter this for a wedding sheet cake. Thought about doubling and popping the layers on top of each other. Would you put the icing in between and on top? Or do you have a suggestion for a filling that could go in between?\nThanks! Can’t wait to make!\nReply\nPERFECT for our July 4th BBQ - this cake was the crowd favorite (more than the triple chocolate brownies!)\nReply\nI bake a lot and this is my daughter in law’s favorite recipe I make. All of your recipes I’ve tried are so good!! You give the best step by step directions. I have definitely learned a lot of tips and tricks from your recipes.\nThank you for this fantastic favorite recipe! Everyone should try it.\nReply\n5 from 61 votes ( 31 ratings without comment )\nLeave a Reply Cancel reply",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://thesaltedsweets.com/lemon-texas-sheet-cake/"
+}

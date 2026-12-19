@@ -1,0 +1,99 @@
+{
+  "recipe_id": "f5a71117189e369a",
+  "source_url": "http://www.daringgourmet.com/2013/02/02/peanut-butter-sandwich-cookies-with-nutella-marshmallow-cream-cheese-filling/",
+  "boards": [
+    "Desserts"
+  ],
+  "pins": [
+    {
+      "board": "Desserts",
+      "pin_url": "https://www.pinterest.com/pin/183169909818903051/",
+      "pin_title": "Peanut Butter Sandwich Cookies With Nutella Marshmallow Cream"
+    }
+  ],
+  "collected_at": "2026-12-19T06:05:32.976488+00:00",
+  "page_title": "Peanut Butter Sandwich Cookies With Nutella Marshmallow CreamFacebookInstagramPinterestXYouTubeExpandExpandSearchSearchToggle MenuHoursHoursCommentsScroll to topScroll to topExpandExpandToggle Menu CloseSearch",
+  "publisher": "The Daring Gourmet",
+  "canonical_hint": "https://www.daringgourmet.com/peanut-butter-sandwich-cookies-with-nutella-marshmallow-cream-cheese-filling/",
+  "recipe_data": [
+    {
+      "name": "Peanut Butter Sandwich Cookies with Nutella Marshmallow Cream",
+      "description": "Phenomenally delicious chewy peanut butter sandwich cookies with a Nutella marshmallow cream cheese filling.  That&#039;s heaven right there.",
+      "author": {
+        "@id": "https://www.daringgourmet.com/#/schema/person/c70659949ef702685a6dfd260dae11ac"
+      },
+      "recipeIngredient": [
+        "1 cup unsalted butter (, room temperature)",
+        "1 cup brown sugar",
+        "1 cup white granulated sugar",
+        "1 cup creamy peanut butter",
+        "2 large eggs",
+        "1 teaspoon pure vanilla extract",
+        "2 1/2 cups all-purpose flour",
+        "1 1/2 teaspoons baking soda",
+        "1 teaspoon baking powder",
+        "1/2 teaspoon salt",
+        "For the Filling:",
+        "1/2 cup cream cheese",
+        "1/2 cup marshmallow cream",
+        "1/2 cup Nutella"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Preheat the oven to 350 F.Place the butter and sugars in a large bowl and beat for several minutes until fluffy and pale in color. Add the peanut butter and beat for a few more seconds until combined. Add the eggs and vanilla and beat another few seconds until combined.In a separate bowl, sift the flour, baking soda, baking powder and salt. Add the flour mixture to the wet mixture and, using a rubber spatula, gently fold to combine. Be careful not to over-stir.Form the dough into 1-inch balls and place them on a non-stick cookie sheet, pressing a grid pattern into them with a fork. Bake for 8-9 minutes.Let the cookies cool on the cookie sheet for 3 minutes before transferring to a wire rack to cool completely.",
+          "name": "Preheat the oven to 350 F.Place the butter and sugars in a large bowl and beat for several minutes until fluffy and pale in color. Add the peanut butter and beat for a few more seconds until combined. Add the eggs and vanilla and beat another few seconds until combined.In a separate bowl, sift the flour, baking soda, baking powder and salt. Add the flour mixture to the wet mixture and, using a rubber spatula, gently fold to combine. Be careful not to over-stir.Form the dough into 1-inch balls and place them on a non-stick cookie sheet, pressing a grid pattern into them with a fork. Bake for 8-9 minutes.Let the cookies cool on the cookie sheet for 3 minutes before transferring to a wire rack to cool completely.",
+          "url": "https://www.daringgourmet.com/peanut-butter-sandwich-cookies-with-nutella-marshmallow-cream-cheese-filling/#wprm-recipe-85981-step-0-0"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "For the filling:  Place the cream cheese, marshmallow cream and Nutella in a bowl and beat until combined.Using a butter knife, spread the filling on the bottom side of one cookie and place another cookie on top.Makes about 32 sandwich cookies.",
+          "name": "For the filling:  Place the cream cheese, marshmallow cream and Nutella in a bowl and beat until combined.Using a butter knife, spread the filling on the bottom side of one cookie and place another cookie on top.Makes about 32 sandwich cookies.",
+          "url": "https://www.daringgourmet.com/peanut-butter-sandwich-cookies-with-nutella-marshmallow-cream-cheese-filling/#wprm-recipe-85981-step-0-1"
+        }
+      ],
+      "prepTime": "PT15M",
+      "cookTime": "PT10M",
+      "totalTime": "PT25M",
+      "recipeYield": [
+        "32"
+      ],
+      "recipeCategory": [
+        "Dessert"
+      ],
+      "recipeCuisine": [
+        "American"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "calories": "233 kcal",
+        "carbohydrateContent": "27 g",
+        "proteinContent": "4 g",
+        "fatContent": "13 g",
+        "saturatedFatContent": "7 g",
+        "cholesterolContent": "29 mg",
+        "sodiumContent": "142 mg",
+        "fiberContent": "1 g",
+        "sugarContent": "18 g",
+        "unsaturatedFatContent": "5 g",
+        "servingSize": "1 serving"
+      },
+      "image": [
+        "https://www.daringgourmet.com/wp-content/uploads/2025/02/Peanut-Butter-Sandwich-Cookies-Recipe-1.jpg",
+        "https://www.daringgourmet.com/wp-content/uploads/2025/02/Peanut-Butter-Sandwich-Cookies-Recipe-1-500x500.jpg",
+        "https://www.daringgourmet.com/wp-content/uploads/2025/02/Peanut-Butter-Sandwich-Cookies-Recipe-1-500x375.jpg",
+        "https://www.daringgourmet.com/wp-content/uploads/2025/02/Peanut-Butter-Sandwich-Cookies-Recipe-1-480x270.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://www.daringgourmet.com/wp-content/uploads/2025/02/Peanut-Butter-Sandwich-Cookies-Recipe-1.jpg",
+    "https://www.daringgourmet.com/wp-content/uploads/2025/02/Peanut-Butter-Sandwich-Cookies-Recipe-1-500x500.jpg",
+    "https://www.daringgourmet.com/wp-content/uploads/2025/02/Peanut-Butter-Sandwich-Cookies-Recipe-1-500x375.jpg",
+    "https://www.daringgourmet.com/wp-content/uploads/2025/02/Peanut-Butter-Sandwich-Cookies-Recipe-1-480x270.jpg"
+  ],
+  "page_text": "Jump to Recipe\nThis post may contain affiliate links. See my disclosure policy .\nA phenomenally delicious chewy peanut butter sandwich cookies recipe featuring a Nutella marshmallow cream cheese filling. That’s heaven right there!\nOh yes I did! And I’m sorry. Really very, very sorry. Because in creating and sharing these Daring Gourmet originals I will have turned every one of you into addicts. But at least you will have lost your self-control over something oh so worth it! I enjoy peanut butter and jelly sandwiches like most most people. But I particularly enjoyed peanut butter Nutella sandwiches, especially when both are spread on thickly .\nSo it occurred to me, why not revitalize those same old peanut butter sandwich cookies with peanut butter filling that you find everywhere? But it had to be something more than simply spreading the cookie halves with Nutella, or mixing them with powdered sugar and butter. No, it had to be special. It deserved something better. One of my ultimate weaknesses: Cream cheese frosting. What could be better than Nutella cream cheese frosting? And better yet, how about Nutella cream cheese marshmallow frosting? Eureka!!\nAnd don’t forget to check out this sandwich cookie’s twin sister, my Peanut Butter and Jelly Sandwich Cookies !\nPeanut Butter Sandwich Cookies Recipe\nNote: I made half the quantity for these pictures, so don’t get thrown off when you only see one stick of butter and one egg, etc. Refer to the recipe for actual quantities.\nCombine the butter, white and brown sugars in a mixing bowl.\nMix them with a beater on high speed until pale in color and fluffy in texture. This step is crucial, do not skip it. Beating the butter and sugar to the right consistency will help ensure a well-risen and tender finished cookie.\nAdd the peanut butter and beat until combined.\nAdd the eggs and vanilla extract and beat until smooth.\nIn a separate bowl, sift the flour, baking soda and baking powder.\nUsing a rubber spatula, gently fold the flour mixture into the peanut butter mixture. Stir just until combined.\nThe dough will be fairly stiff.\nRoll the dough into 1-inch balls and place on a non-stick cookie sheet, spacing them about 2 inches apart.\nUsing a fork, press gently down to create a criss-cross pattern in each dough ball.\nPreheat the oven to 350 F and bake for 8-9 minutes. Let the cookies cool on the cookie sheet for 4 minutes before transferring them to a wire rack to cool completely.\nTo make the filling, combine the Nutella, marshmallow cream, and cream cheese in a mixing bowl and beat until combined. If it’s too runny let it chill in the fridge for a while.\nSpread some filling on the bottom of half of the cookies and place another cookie on top to form a sandwich.\nEnjoy!\nFor more yummy cookie recipes try my:\nSunflower Seed Cookies\nCornish Fairings\nTurtle Cookies\nWhole Grain Molasses Cookies\nWhite Chocolate Cranberry Pistachio Cookies\nEaster Biscuits\nANZAC Biscuits\nWhite Chocolate Cherry Macadamia Nut Cookies\nHealthy Peanut Butter Cookies\nPeanut Butter and Jelly Sandwich Cookies\nWhole Wheat Oatmeal Chocolate Chip Cookies\nGluten Free Chocolate Chip Cookies\nKourabiedes\nSave This Recipe\nEnter your email address and we’ll send it straight to your inbox!\nPeanut Butter Sandwich Cookies with Nutella Marshmallow Cream\nBy Kimberly Killebrew\nPhenomenally delicious chewy peanut butter sandwich cookies with a Nutella marshmallow cream cheese filling. That's heaven right there.\n5 from 7 votes\nPrint Pin Rate Save Saved!\nPrep Time 15 minutes mins\nCook Time 10 minutes mins\nTotal Time 25 minutes mins\nServings 32\nIngredients\nUS Customary Metric\n1x 2x 3x\n1 cup unsalted butter , room temperature\n1 cup brown sugar\n1 cup white granulated sugar\n1 cup creamy peanut butter\n2 large eggs\n1 teaspoon pure vanilla extract\n2 1/2 cups all-purpose flour\n1 1/2 teaspoons baking soda\n1 teaspoon baking powder\n1/2 teaspoon salt\nFor the Filling:\n1/2 cup cream cheese\n1/2 cup marshmallow cream\n1/2 cup Nutella\nInstructions\nPreheat the oven to 350 F.\nPlace the butter and sugars in a large bowl and beat for several minutes until fluffy and pale in color. Add the peanut butter and beat for a few more seconds until combined. Add the eggs and vanilla and beat another few seconds until combined.\nIn a separate bowl, sift the flour, baking soda, baking powder and salt. Add the flour mixture to the wet mixture and, using a rubber spatula, gently fold to combine. Be careful not to over-stir.\nForm the dough into 1-inch balls and place them on a non-stick cookie sheet, pressing a grid pattern into them with a fork. Bake for 8-9 minutes.\nLet the cookies cool on the cookie sheet for 3 minutes before transferring to a wire rack to cool completely.\nFor the filling: Place the cream cheese, marshmallow cream and Nutella in a bowl and beat until combined.\nUsing a butter knife, spread the filling on the bottom side of one cookie and place another cookie on top.\nMakes about 32 sandwich cookies.\nNutrition\nCalories: 233 kcal Carbohydrates: 27 g Protein: 4 g Fat: 13 g Saturated Fat: 7 g Polyunsaturated Fat: 1 g Monounsaturated Fat: 4 g Cholesterol: 29 mg Sodium: 142 mg Potassium: 107 mg Fiber: 1 g Sugar: 18 g Vitamin A: 240 IU Calcium: 28 mg Iron: 1 mg\nCourse Dessert\nCuisine American\nTried this recipe? Let us know how it was!\nOriginally published on The Daring Gourmet February 2, 2013\nHi, I’m Kimberly Killebrew and welcome to Daring Gourmet where you'll find delicious originals, revitalized classics, and simply downright good eats from around the world! Originally from Germany, later raised in England, world-traveled, and now living in the U.S., from my globally-influenced kitchen I invite you to tour the world through your taste buds!\nRead more about me...\n247 shares\nLeave a Reply Cancel reply\n5 from 7 votes ( 6 ratings without comment )\n25 Comments\nHi, I live in a country where I can’t find marshmallow cream, is it possible to switch this ingredient or to just not add it?\nReply\nHi Jo, you can also make your own marshmallow cream substitute quite easily. Just look up online “how to make marshmallow cream” and you’ll find several versions.\nReply\nCan you freeze these?\nReply\nThe cookies for sure, I haven’t tried freezing them with the filling so I’m unsure about the texture once they thaw.\nReply\nMade these tonight for a church pot luck tomorrow. My husband asked me if we were taking them all to church.I had to assure him I wasn’t! He loves them!\nReply\nHaha, that’s great! So happy to hear they’re a hit, Jayne, and I really appreciate that feedback – enjoy the church potluck tomorrow!\nReply\nMade them.. Yummy. I did run out of filling b4 all cookies were filled. I’d double the filling part to make enough and b/c I don’t like having 1/2 jar marshmellow creme left. They were a hit with my family.\nReply\nFabulous! I’m so glad they were a hit and thank you for your feedback!\nReply\nWow! This looks amazing, I need to try this ASAP!\nReply\nThank you, Hussein! They are excellent. The other version (strawberry marshmallow cream cheese filling) is fantastic, too, and I’m honestly not sure which one I prefer. And that’s okay because it just gives me an excuse to make both :)\nReply",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://www.daringgourmet.com/peanut-butter-sandwich-cookies-with-nutella-marshmallow-cream-cheese-filling/"
+}

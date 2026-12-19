@@ -1,0 +1,195 @@
+{
+  "recipe_id": "45fd39a18769d57a",
+  "source_url": "https://joyfoodsunshine.com/gingerbread-man-recipe/",
+  "boards": [
+    "Desserts"
+  ],
+  "pins": [
+    {
+      "board": "Desserts",
+      "pin_url": "https://www.pinterest.com/pin/183169909839821631/",
+      "pin_title": "This may contain: gingerbread cookies in front of a bottle of milk with the words, best gingerbread cookies"
+    }
+  ],
+  "collected_at": "2026-12-19T05:57:08.500091+00:00",
+  "page_title": "Gingerbread Cookies (Gingerbread Men) - JoyFoodSunshine",
+  "publisher": "JoyFoodSunshine",
+  "canonical_hint": "https://joyfoodsunshine.com/gingerbread-man-recipe/",
+  "recipe_data": [
+    {
+      "name": "Gingerbread Cookies (Gingerbread Man Recipe)",
+      "description": "This gingerbread cookie recipe makes soft &amp; chewy, perfectly spiced, molasses-sweetened holiday cookies that are everyone's favorite. This gingerbread man recipe rolls well into shapes and the glaze hardens with a beautiful shine so they can be packaged and given as gifts.",
+      "author": {
+        "@id": "https://joyfoodsunshine.com/#/schema/person/26aa1eec196fcfdeab13ab7a9999d220"
+      },
+      "recipeIngredient": [
+        "2 ½ cups all-purpose flour",
+        "½ teaspoon baking soda",
+        "¼ teaspoon baking powder",
+        "2 teaspoons ground cinnamon",
+        "1 ½ teaspoons ground ginger",
+        "¼ teaspoon ground cloves",
+        "¼ teaspoon ground nutmeg",
+        "½ tsp sea salt",
+        "½ cup salted butter (softened)",
+        "½ cup light brown sugar (packed)",
+        "½ cup molasses",
+        "1 large egg (room temperature)",
+        "2 tsp pure vanilla extract",
+        "1 ½ cups powdered sugar",
+        "½ teaspoon vanilla extract",
+        "2 tablespoons whole milk"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "In a small bowl, mix together flour, baking soda, baking powder cinnamon, ginger, cloves nutmeg and sea salt.  Set aside.",
+          "name": "In a small bowl, mix together flour, baking soda, baking powder cinnamon, ginger, cloves nutmeg and sea salt.  Set aside.",
+          "url": "https://joyfoodsunshine.com/gingerbread-man-recipe/#wprm-recipe-39563-step-0-0"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "In the bowl of a standing mixer fitted with the paddle attachment, or in a large bowl with a handheld mixer, cream together the butter and brown sugar for 1 minute, until the mixture is light and fluffy.",
+          "name": "In the bowl of a standing mixer fitted with the paddle attachment, or in a large bowl with a handheld mixer, cream together the butter and brown sugar for 1 minute, until the mixture is light and fluffy.",
+          "url": "https://joyfoodsunshine.com/gingerbread-man-recipe/#wprm-recipe-39563-step-0-1"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Add molasses, egg and vanilla and beat for 60-90 seconds or until the mixture is smooth and light-brown.",
+          "name": "Add molasses, egg and vanilla and beat for 60-90 seconds or until the mixture is smooth and light-brown.",
+          "url": "https://joyfoodsunshine.com/gingerbread-man-recipe/#wprm-recipe-39563-step-0-2"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Add dry ingredients and beat on low speed until combined.",
+          "name": "Add dry ingredients and beat on low speed until combined.",
+          "url": "https://joyfoodsunshine.com/gingerbread-man-recipe/#wprm-recipe-39563-step-0-3"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Lay out a rectangle of plastic wrap, put the dough on top and form it into a thick, flat disc. Wrap it tightly with the plastic wrap. Chill for at least 4 hours, or overnight.",
+          "name": "Lay out a rectangle of plastic wrap, put the dough on top and form it into a thick, flat disc. Wrap it tightly with the plastic wrap. Chill for at least 4 hours, or overnight.",
+          "url": "https://joyfoodsunshine.com/gingerbread-man-recipe/#wprm-recipe-39563-step-0-4"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "After the dough has chilled, preheat oven to 350 degrees F.",
+          "name": "After the dough has chilled, preheat oven to 350 degrees F.",
+          "url": "https://joyfoodsunshine.com/gingerbread-man-recipe/#wprm-recipe-39563-step-0-5"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Line 3 large baking sheets with parchment paper, set aside.",
+          "name": "Line 3 large baking sheets with parchment paper, set aside.",
+          "url": "https://joyfoodsunshine.com/gingerbread-man-recipe/#wprm-recipe-39563-step-0-6"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "On a floured work surface, roll out dough until it’s ½ inch thick (you want them to be thick so they stay soft). Use a gingerbread man cookie cutter and cut the dough into men shapes (or whatever shape you’d prefer: stars, stockings, etc.)",
+          "name": "On a floured work surface, roll out dough until it’s ½ inch thick (you want them to be thick so they stay soft). Use a gingerbread man cookie cutter and cut the dough into men shapes (or whatever shape you’d prefer: stars, stockings, etc.)",
+          "url": "https://joyfoodsunshine.com/gingerbread-man-recipe/#wprm-recipe-39563-step-0-7"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Place them on the prepared cookie sheet 1” apart.",
+          "name": "Place them on the prepared cookie sheet 1” apart.",
+          "url": "https://joyfoodsunshine.com/gingerbread-man-recipe/#wprm-recipe-39563-step-0-8"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Re-form the dough scraps into a ball, roll it out and repeat.",
+          "name": "Re-form the dough scraps into a ball, roll it out and repeat.",
+          "url": "https://joyfoodsunshine.com/gingerbread-man-recipe/#wprm-recipe-39563-step-0-9"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Bake for 7-8 minutes in preheated oven until tops look just set (I bake for 7 minutes – be very careful not to overbake).",
+          "name": "Bake for 7-8 minutes in preheated oven until tops look just set (I bake for 7 minutes – be very careful not to overbake).",
+          "url": "https://joyfoodsunshine.com/gingerbread-man-recipe/#wprm-recipe-39563-step-0-10"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Let the gingerbread cookies sit on the cookie sheet for 5 minutes, then transfer to a wire rack to cool completely.",
+          "name": "Let the gingerbread cookies sit on the cookie sheet for 5 minutes, then transfer to a wire rack to cool completely.",
+          "url": "https://joyfoodsunshine.com/gingerbread-man-recipe/#wprm-recipe-39563-step-0-11"
+        },
+        {
+          "@type": "HowToSection",
+          "name": "Make the Glaze",
+          "itemListElement": [
+            {
+              "@type": "HowToStep",
+              "text": "In small bowl, combine glaze ingredients. Stir until smooth.",
+              "name": "In small bowl, combine glaze ingredients. Stir until smooth.",
+              "url": "https://joyfoodsunshine.com/gingerbread-man-recipe/#wprm-recipe-39563-step-1-0"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Transfer to a piping bag.",
+              "name": "Transfer to a piping bag.",
+              "url": "https://joyfoodsunshine.com/gingerbread-man-recipe/#wprm-recipe-39563-step-1-1"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Decorate the cooled cookies as desired.",
+              "name": "Decorate the cooled cookies as desired.",
+              "url": "https://joyfoodsunshine.com/gingerbread-man-recipe/#wprm-recipe-39563-step-1-2"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Let sit at room temperature until glaze is hardened.",
+              "name": "Let sit at room temperature until glaze is hardened.",
+              "url": "https://joyfoodsunshine.com/gingerbread-man-recipe/#wprm-recipe-39563-step-1-3"
+            }
+          ]
+        }
+      ],
+      "prepTime": "PT10M",
+      "cookTime": "PT7M",
+      "totalTime": "PT260M",
+      "recipeYield": [
+        "30",
+        "30 3\" Gingerbread Men"
+      ],
+      "recipeCategory": [
+        "cookies",
+        "Dessert"
+      ],
+      "recipeCuisine": [
+        "American"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "servingSize": "1 cookie",
+        "calories": "123 kcal",
+        "carbohydrateContent": "22 g",
+        "proteinContent": "1 g",
+        "fatContent": "3 g",
+        "saturatedFatContent": "2 g",
+        "transFatContent": "1 g",
+        "cholesterolContent": "14 mg",
+        "sodiumContent": "90 mg",
+        "fiberContent": "1 g",
+        "sugarContent": "14 g",
+        "unsaturatedFatContent": "2 g"
+      },
+      "image": [
+        "https://joyfoodsunshine.com/wp-content/uploads/2021/12/gingerbread-man-recipe-1.jpg",
+        "https://joyfoodsunshine.com/wp-content/uploads/2021/12/gingerbread-man-recipe-1-500x500.jpg",
+        "https://joyfoodsunshine.com/wp-content/uploads/2021/12/gingerbread-man-recipe-1-500x375.jpg",
+        "https://joyfoodsunshine.com/wp-content/uploads/2021/12/gingerbread-man-recipe-1-480x270.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://joyfoodsunshine.com/wp-content/uploads/2021/12/gingerbread-man-recipe-1.jpg",
+    "https://joyfoodsunshine.com/wp-content/uploads/2021/12/gingerbread-man-recipe-1-500x500.jpg",
+    "https://joyfoodsunshine.com/wp-content/uploads/2021/12/gingerbread-man-recipe-1-500x375.jpg",
+    "https://joyfoodsunshine.com/wp-content/uploads/2021/12/gingerbread-man-recipe-1-480x270.jpg",
+    "https://joyfoodsunshine.com/wp-content/uploads/2021/11/gingerbread-man-cookie-recipe-16x9-2.jpg"
+  ],
+  "page_text": "Gingerbread Cookies (Gingerbread Men)\nBy Laura Sandford\nUpdated Oct 03, 2026\n5 from 12 votes\n11 Comments\nJump to Recipe\nPin Recipe Share Save to Favorites\nThis post may contain affiliate links. Please read our disclosure policy .\nThis gingerbread cookie recipe makes soft & chewy, perfectly spiced, molasses-sweetened holiday cookies that are everyone’s favorite. This gingerbread man recipe rolls well into shapes and the glaze hardens with a beautiful shine so they can be packaged and given as gifts.\nI can’t think of a cookie that encompasses all that is wonderful about the holidays more than gingerbread cookies. The warm spices and rich molasses flavor of these festive cookies makes them irresistible.\nI adapted my favorite soft gingerbread cookie recipe (that irresistible, by the way), to create this perfect gingerbread man recipe.\nThese gingerbread men are soft in the center and crispy on the outside. They roll beautifully into any shape, and are fun to decorate with an easy glaze that hardens with a beautiful shine. Also, try my classic gingerbread recipe (more like a gingerbread cake)!\nGingerbread Cookies: Ingredients & Substitutions\nLet’s discuss the ingredients in this gingerbread cookie recipe, as well as possible substitutions.\nSalted Butter. Unsalted butter and vegan butter work well in this recipe.\nLight brown sugar. dark brown sugar will add to the molasses flavor.\nMolasses. use unsulphured or light molasses – not blackstrap molasses.\nVanilla extract. Please only use pure vanilla extract (not imitation) for the best taste!\nAll-purpose flour. I bake with unbleached, purpose flour. You can use an all-purpose gluten-free flour blend to make these cookies gluten-free.\nSpices (ginger, cinnamon & cloves). The quality and freshness of the spices you use will matter in the final outcome of these soft gingerbread cookies. I believe I have worked out the perfect ratio of sweet and spicy, but you can adjust them to your liking if necessary.\nSea Salt. If you are using iodized salt I recommend decreasing the amount of salt by half.\nWhole milk. For the glaze you can use 2% milk, half and half or heavy cream instead of whole milk.\nHow to Make Gingerbread Men Cookies\nFollow along with me as I discuss how to make gingerbread cookies step-by-step, and don’t forget to watch the video!\nBegin this recipe by making the gingerbread cookie dough. First, combine the dry ingredients in a medium-sized bowl, and set them aside to use later.\nIn the bowl of a standing mixer fitted with the paddle attachment, or in a large bowl with a handheld mixer, cream together the butter and brown sugar for 1 minute, until the mixture is light and fluffy.\nNext, add the molasses, egg and vanilla and beat for 60-90 seconds or until the mixture is smooth and light-brown.\nThen, add the dry ingredients to the wet ingredients and beat on low speed until combined.\nChill the Dough\nThe dough will be soft, but should not be too sticky. It has to be chilled in order to be rolled into shapes. It will firm up as it chills.\nTo do this, lay out a rectangle of plastic wrap, put the dough on top and form it into a thick, flat disc. Wrap it tightly with the plastic wrap and chill in the refrigerator for at least 4 hours, or overnight. I usually make the dough the day before I’d like to bake and decorate the gingerbread cookies so it has plenty of time to chill.\nRoll Dough & Cut Out Shapes\nAfter the dough has chilled, preheat oven to 350 degrees F and line 3 large baking sheets with parchment paper, then set them aside.\nOn a floured work surface, roll out dough until it’s ½ inch thick (you want them to be thick so they stay soft).\nUse a gingerbread man cookie cutter and cut into men shape (or whatever shape you’d prefer: stars, stockings, etc.).\nRe-form the dough scraps into a ball, roll it out and repeat.\nBake & Cool\nPlace the cut-out gingerbread cookies on the prepared cookie sheets 1” apart.\nBake for 7-8 minutes in preheated oven until tops look just set (I bake for 7 minutes – be very careful not to over bake or they will be crispy and not soft).\nLet the gingerbread cookies sit on the cookie sheet for 5 minutes, then transfer to a wire rack to cool completely.\nMake the Glaze & Decorate\nTo make the glaze, whisk the ingredients together in a small bowl. Then transfer it to a piping bag and decorate the cooled gingerbread cookies however you’d like. Or you can make my sugar cookie icing which hardens with a beautiful shine!\nLet the glaze harden at room temperature for about 1 hour. You can put the gingerbread man cookies in the fridge or outside on a cold day to make the glaze harden faster.\nStore /Freeze Gingerbread Cookies\nStore these gingerbread cookies in an airtight container at room temperature for up to 5 days, or in the freezer for up to 2 months. I recommend putting a sheet of wax paper between the layers of cookies.\nHow to Freeze Gingerbread Cookie Dough\nYou can make the dough for these gingerbread cookies and freeze it to bake later, here’s how:\nLine a baking sheet with waxed paper.\nRoll out the dough and cut it into your desired shapes.\nPlace the unbaked shapes onto the prepared baking sheet and freeze.\nOnce frozen, transfer the gingerbread cookie dough to an airtight container (glass Tupperware or ziplock bag) until you’d like to bake it.\nTo bake: remove frozen cookie dough balls and set them on a baking sheet lined with parchment paper. Let thaw at room temperature, and bake according to the recipe instructions once the cookie dough is no longer frozen.\nGingerbread Man Recipe FAQs\nShould gingerbread cookies be hard or soft?\nThese gingerbread cookies are soft and chewy. If you’d prefer harder cookies (to use as ornaments or decorations) bake for 10 minutes instead of 7.\nWhat kind of molasses do you use for gingerbread cookies?\nUse unsulphured or light molasses – not blackstrap molasses.\nHow long do gingerbread cookies last?\nThese gingerbread man cookies last for 5 days at room temperature, 1 week in the refrigerator, and up to 2 months in the freezer (baked), if stored properly in an airtight container or plastic bag.\nCan I double this recipe?\nYes, you can easily double this recipe to make more cookies.\nIf you make and love my recipes, it would mean so much to me if you would leave a comment and rating! And don’t forget to follow along on Instagram , Pinterest , Facebook , TikTok and Youtube – be sure to tag @joyfoodsunshine and use the hashtag #joyfoodsunshine so I can see your creations!\nSave Saved Pin Print\nGingerbread Cookies (Gingerbread Man Recipe)\nLaura Sandford\nThis gingerbread cookie recipe makes soft & chewy, perfectly spiced, molasses-sweetened holiday cookies that are everyone’s favorite. This gingerbread man recipe rolls well into shapes and the glaze hardens with a beautiful shine so they can be packaged and given as gifts.\n5 from 12 votes\nAdd as Google preferred source\nCourse cookies, Dessert\nCuisine American\nServings 30 3″ Gingerbread Men\nCalories 123\nPrep Time 10 minutes minutes\nCook Time 7 minutes minutes\nChilling 4 hours hours\nTotal Time 4 hours hours 20 minutes minutes\nVideo\nEquipment\nKitchenAid Mixer\nhand mixer\nmeasuring spoons\nmeasuring cups\nspatula\nbaking sheet\nParchment Paper\nsilicone baking mat\nIngredients\nUS Customary Metric\n1x 2x 3x\nGingerbread Cookies:\n▢ 2 ½ cups all-purpose flour\n▢ ½ teaspoon baking soda\n▢ ¼ teaspoon baking powder\n▢ 2 teaspoons ground cinnamon\n▢ 1 ½ teaspoons ground ginger\n▢ ¼ teaspoon ground cloves\n▢ ¼ teaspoon ground nutmeg\n▢ ½ tsp sea salt\n▢ ½ cup salted butter softened\n▢ ½ cup light brown sugar packed\n▢ ½ cup molasses\n▢ 1 large egg room temperature\n▢ 2 tsp pure vanilla extract\nPowdered sugar glaze:\n▢ 1 ½ cups powdered sugar\n▢ ½ teaspoon vanilla extract\n▢ 2 tablespoons whole milk\nInstructions\nIn a small bowl, mix together flour, baking soda, baking powder cinnamon, ginger, cloves nutmeg and sea salt. Set aside.\nIn the bowl of a standing mixer fitted with the paddle attachment, or in a large bowl with a handheld mixer, cream together the butter and brown sugar for 1 minute, until the mixture is light and fluffy.\nAdd molasses, egg and vanilla and beat for 60-90 seconds or until the mixture is smooth and light-brown.\nAdd dry ingredients and beat on low speed until combined.\nLay out a rectangle of plastic wrap, put the dough on top and form it into a thick, flat disc. Wrap it tightly with the plastic wrap. Chill for at least 4 hours, or overnight.\nAfter the dough has chilled, preheat oven to 350 degrees F.\nLine 3 large baking sheets with parchment paper, set aside.\nOn a floured work surface, roll out dough until it’s ½ inch thick (you want them to be thick so they stay soft). Use a gingerbread man cookie cutter and cut the dough into men shapes (or whatever shape you’d prefer: stars, stockings, etc.)\nPlace them on the prepared cookie sheet 1” apart.\nRe-form the dough scraps into a ball, roll it out and repeat.\nBake for 7-8 minutes in preheated oven until tops look just set (I bake for 7 minutes – be very careful not to overbake).\nLet the gingerbread cookies sit on the cookie sheet for 5 minutes, then transfer to a wire rack to cool completely.\nMake the Glaze\nIn small bowl, combine glaze ingredients. Stir until smooth.\nTransfer to a piping bag.\nDecorate the cooled cookies as desired.\nLet sit at room temperature until glaze is hardened.\nNotes\nIngredient Substitutions\nSalted Butter. Unsalted butter and vegan butter work well in this recipe too.\nEgg. Make sure the egg is room temperature! I have not made this recipe with an egg substitute, so if you do let me know in the comments below.\nLight brown sugar. If you want to add to the molasses taste then you can use dark brown sugar.\nMolasses. Use unsulphured or light molasses – not blackstrap molasses.\nVanilla extract. Please only use pure vanilla extract (not imitation) for the best taste!\nAll-purpose flour. I bake with unbleached, purpose flour. You can use an all-purpose gluten-free flour blend to make these cookies gluten-free.\nSpices (ginger, cinnamon & cloves). The quality and freshness of the spices you use will matter in the final outcome of these soft gingerbread cookies. I believe I have worked out the perfect ratio of sweet and spicy, but you can adjust them to your liking if necessary.\nSea Salt. I only ever bake with pure, fine sea salt. If you are using iodized salt I recommend decreasing the amount of salt by half.\nWhole milk. For the glaze you can use 2% milk, half and half or heavy cream instead of whole milk.\nStore/Freeze Baked Cookies\nStore these gingerbread cookies in an airtight container at room temperature for up to 5 days, or in the freezer for up to 2 months. I recommend putting a sheet of wax paper between the layers of cookies.\nHow to Freeze Dough\nLine a baking sheet with waxed paper.\nRoll out the dough and cut it into your desired shapes.\nPlace the unbaked shapes onto the prepared baking sheet and freeze.\nOnce frozen, transfer the gingerbread cookie dough to an airtight container (glass Tupperware or ziplock bag) until you’d like to bake it.\nTo bake: remove frozen cookie dough balls and set them on a baking sheet lined with parchment paper. Let thaw at room temperature, and bake according to the recipe instructions once the cookie dough is no longer frozen.\nNutrition\nServing: 1 cookie | Calories: 123 kcal | Carbohydrates: 22 g | Protein: 1 g | Fat: 3 g | Saturated Fat: 2 g | Polyunsaturated Fat: 1 g | Monounsaturated Fat: 1 g | Trans Fat: 1 g | Cholesterol: 14 mg | Sodium: 90 mg | Potassium: 109 mg | Fiber: 1 g | Sugar: 14 g | Vitamin A: 105 IU | Vitamin C: 1 mg | Calcium: 22 mg | Iron: 1 mg\nNutrition information is automatically calculated, so should only be used as an approximation.\nDid you enjoy this recipe? Have a question? Leave a comment below!\nBest Soft Gingerbread Cookies Ever\nBest Cut Out Sugar Cookies Recipe (Soft & No Spread)\nBest Peanut Butter Blossoms\nEasy Thumbprint Cookies\nWhite Chocolate Cranberry Cookies\nGingerbread Recipe\nMini Chocolate Chip Cookies\nCookie Dough Bites\nCinnamon Sugar Cookies\nHot Cocoa Cookies\n5 from 12 votes ( 5 ratings without comment )\nPost a Comment or Ask a Question! Cancel reply\n11 Comments\nThese are the best gingerbread men! Soft not crunchy, perfectly spiced, and not overly sweet\nReply\nThank you Mia!\nReply\nBest recipe and the only one I’ll use from now on. My dad and uncles are gingerbread fanatics and absolutely loved these because they were soft enough but had perfect texture. Thank you for this great recipe!\nReply\nI’m SO happy your family loves this recipe, Liz!\nReply\nHi, is 1/2 cup of molasses correct? Thank you\nReply\nFantastic gingerbread recipe! I substituted treacle for molasses and added a tiny bit more ginger at hubby’s request. Set the dough in the fridge for around 6 hours before rolling out.\nDefinitely a winner!\nReply\nHi Laura, the taste is great but mine have small cracks on them and even after chilling the mixture all night- they were still very soft and it was difficult to cut the shapes without bits getting stuck despite liberal use of flour.\nIt’s summer here so I’m thinking that might be the issue?.. Any advice most appreciated:)\nReply\nThese gingerbread cookies are the best cookies! Easy to follow instructions as well. Thanks for sharing 😋\nReply\nThank you Brenda! I’m so glad you enjoy this recipe as much as we do!\nReply\nHi Laura, thank you for such a lovely recipe😋\nHerma\nReply\nTHE best gingerbread man cookies! ALL of my kids like these… soft, chewey and not overpowering flavor, the perfect recipe!\nReply",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://joyfoodsunshine.com/gingerbread-man-recipe/"
+}

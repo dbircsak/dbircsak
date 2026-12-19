@@ -1,0 +1,169 @@
+{
+  "recipe_id": "7a84db52901e0a5d",
+  "source_url": "https://www.theslowroasteditalian.com/2021/10/churro-toffee-disney-recipe.html",
+  "boards": [
+    "Desserts"
+  ],
+  "pins": [
+    {
+      "board": "Desserts",
+      "pin_url": "https://www.pinterest.com/pin/183169909835935483/",
+      "pin_title": "This may contain: a stack of food sitting on top of a wooden table"
+    }
+  ],
+  "collected_at": "2026-12-19T05:56:55.968682+00:00",
+  "page_title": "Churro Toffee (Disneyland Copycat!)ExpandFacebookPinterestInstagramYouTubeXSearchToggle MenuSearchHomeScroll to topScroll to topExpandFacebookTwitterInstagramPinterestYouTubeToggle Menu CloseSearch",
+  "publisher": "The Slow Roasted Italian",
+  "canonical_hint": "https://www.theslowroasteditalian.com/churro-toffee-disney-recipe/",
+  "recipe_data": [
+    {
+      "name": "Churro Toffee (Disneyland Copycat!)",
+      "description": "Try this Churro Toffee Disneyland copycat recipe to enjoy magically sweet and buttery bites from your very own kitchen. So easy to make!",
+      "author": {
+        "@id": "https://www.theslowroasteditalian.com/#/schema/person/8e26269c02ab464faceb1f7a175b607e"
+      },
+      "recipeIngredient": [
+        "2 cups salted butter",
+        "2 cups granulated sugar",
+        "2 teaspoons vanilla extract",
+        "1 cup whole raw almonds",
+        "20 ounces white chocolate melting wafers (2 10 ounce packages)",
+        "cinnamon sugar (combine 6 tablespoons granulated sugar with 1 teaspoon ground cinnamon)"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Prepare a half sheet pan or jelly roll pan by lining with parchment paper. This will make a thicker toffee.",
+          "name": "Prepare a half sheet pan or jelly roll pan by lining with parchment paper. This will make a thicker toffee.",
+          "url": "https://www.theslowroasteditalian.com/churro-toffee-disney-recipe/#wprm-recipe-13184-step-0-0"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "In a heavy saucepan, melt together the butter and sugar over medium heat, stirring constantly to keep the sugar from burning on the bottom of the pan.",
+          "name": "In a heavy saucepan, melt together the butter and sugar over medium heat, stirring constantly to keep the sugar from burning on the bottom of the pan.",
+          "url": "https://www.theslowroasteditalian.com/churro-toffee-disney-recipe/#wprm-recipe-13184-step-0-1"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Once the butter has fully melted, continue cooking over medium heat, stirring frequently and closely monitoring the temperature of the mixture.",
+          "name": "Once the butter has fully melted, continue cooking over medium heat, stirring frequently and closely monitoring the temperature of the mixture.",
+          "url": "https://www.theslowroasteditalian.com/churro-toffee-disney-recipe/#wprm-recipe-13184-step-0-2"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Meanwhile, prepare the almonds by grinding or chopping. Spread chopped almonds on a baking sheet and bake at 350°F for 3-5 minutes or until the almonds become fragrant and are beginning to brown lightly. Remove roasted almonds from the oven and the hot pan to prevent them from burning. Set aside.",
+          "name": "Meanwhile, prepare the almonds by grinding or chopping. Spread chopped almonds on a baking sheet and bake at 350°F for 3-5 minutes or until the almonds become fragrant and are beginning to brown lightly. Remove roasted almonds from the oven and the hot pan to prevent them from burning. Set aside.",
+          "url": "https://www.theslowroasteditalian.com/churro-toffee-disney-recipe/#wprm-recipe-13184-step-0-3"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "When the temperature of the sugar/butter mixture reaches 270°F, monitor it very carefully as it will jump in temperature quickly at this point. Stir constantly and cook until the mixture reaches precisely 300°F and then remove it immediately from the stovetop.",
+          "name": "When the temperature of the sugar/butter mixture reaches 270°F, monitor it very carefully as it will jump in temperature quickly at this point. Stir constantly and cook until the mixture reaches precisely 300°F and then remove it immediately from the stovetop.",
+          "url": "https://www.theslowroasteditalian.com/churro-toffee-disney-recipe/#wprm-recipe-13184-step-0-4"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Stir in the vanilla extract (mixture will bubble up) and the chopped, roasted almonds.",
+          "name": "Stir in the vanilla extract (mixture will bubble up) and the chopped, roasted almonds.",
+          "url": "https://www.theslowroasteditalian.com/churro-toffee-disney-recipe/#wprm-recipe-13184-step-0-5"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Spread into prepared pan.",
+          "name": "Spread into prepared pan.",
+          "url": "https://www.theslowroasteditalian.com/churro-toffee-disney-recipe/#wprm-recipe-13184-step-0-6"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Allow the toffee to cool just slightly (1-2 minutes) until it thickens enough to hold its shape when separated. Use a spatula or plastic knife to create lines in the toffee - separating it into 12 squares. Go over the same lines a couple times if needed to make sure it is mostly separated. The toffee wil snap apart along the lines if some of it is still connected.",
+          "name": "Allow the toffee to cool just slightly (1-2 minutes) until it thickens enough to hold its shape when separated. Use a spatula or plastic knife to create lines in the toffee - separating it into 12 squares. Go over the same lines a couple times if needed to make sure it is mostly separated. The toffee wil snap apart along the lines if some of it is still connected.",
+          "url": "https://www.theslowroasteditalian.com/churro-toffee-disney-recipe/#wprm-recipe-13184-step-0-7"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Allow toffee to cool completely - placed in the freezer, it will cool in about 15 minutes. Once cold, break apart the toffee pieces.",
+          "name": "Allow toffee to cool completely - placed in the freezer, it will cool in about 15 minutes. Once cold, break apart the toffee pieces.",
+          "url": "https://www.theslowroasteditalian.com/churro-toffee-disney-recipe/#wprm-recipe-13184-step-0-8"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Blot any excess butter or loose nuts from the cooled toffee. Prepare another sheet pan with parchment paper and set near your work space. Be sure the cinnamon sugar mixture is nearby also.",
+          "name": "Blot any excess butter or loose nuts from the cooled toffee. Prepare another sheet pan with parchment paper and set near your work space. Be sure the cinnamon sugar mixture is nearby also.",
+          "url": "https://www.theslowroasteditalian.com/churro-toffee-disney-recipe/#wprm-recipe-13184-step-0-9"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Place melting wafers in a shallow bowl and microwave in 30 second increments, stirring between each, until melted and smooth.",
+          "name": "Place melting wafers in a shallow bowl and microwave in 30 second increments, stirring between each, until melted and smooth.",
+          "url": "https://www.theslowroasteditalian.com/churro-toffee-disney-recipe/#wprm-recipe-13184-step-0-10"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Dip each toffee piece into the white chocolate, coating it on each side and tapping excess chocolate back into the bowl.",
+          "name": "Dip each toffee piece into the white chocolate, coating it on each side and tapping excess chocolate back into the bowl.",
+          "url": "https://www.theslowroasteditalian.com/churro-toffee-disney-recipe/#wprm-recipe-13184-step-0-11"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Hold the dipped toffee over the bowl of cinnamon sugar and use a spoon to sprinkle the cinnamon sugar over the wet chocolate.",
+          "name": "Hold the dipped toffee over the bowl of cinnamon sugar and use a spoon to sprinkle the cinnamon sugar over the wet chocolate.",
+          "url": "https://www.theslowroasteditalian.com/churro-toffee-disney-recipe/#wprm-recipe-13184-step-0-12"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Place coated toffee piece onto parchment lined sheet pan. Continue dipping toffee squares and coating with cinnamon sugar.",
+          "name": "Place coated toffee piece onto parchment lined sheet pan. Continue dipping toffee squares and coating with cinnamon sugar.",
+          "url": "https://www.theslowroasteditalian.com/churro-toffee-disney-recipe/#wprm-recipe-13184-step-0-13"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Allow the chocolate to set up completely. You can speed up set time by placing the sheet pan in the refrigerator or freezer.",
+          "name": "Allow the chocolate to set up completely. You can speed up set time by placing the sheet pan in the refrigerator or freezer.",
+          "url": "https://www.theslowroasteditalian.com/churro-toffee-disney-recipe/#wprm-recipe-13184-step-0-14"
+        }
+      ],
+      "prepTime": "PT20M",
+      "cookTime": "PT15M",
+      "totalTime": "PT35M",
+      "recipeYield": [
+        "8"
+      ],
+      "recipeCategory": [
+        "Dessert"
+      ],
+      "recipeCuisine": [
+        "Mexican"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "servingSize": "1",
+        "calories": "1088 kcal",
+        "fatContent": "78 g",
+        "saturatedFatContent": "44 g",
+        "carbohydrateContent": "96 g",
+        "sugarContent": "93 g",
+        "fiberContent": "2 g",
+        "proteinContent": "8 g",
+        "cholesterolContent": "137 mg",
+        "sodiumContent": "429 mg"
+      },
+      "image": [
+        "https://www.theslowroasteditalian.com/wp-content/uploads/2021/10/Churro-Toffee-Disney-Recipe-SQUARE.jpg",
+        "https://www.theslowroasteditalian.com/wp-content/uploads/2021/10/Churro-Toffee-Disney-Recipe-SQUARE-500x500.jpg",
+        "https://www.theslowroasteditalian.com/wp-content/uploads/2021/10/Churro-Toffee-Disney-Recipe-SQUARE-500x375.jpg",
+        "https://www.theslowroasteditalian.com/wp-content/uploads/2021/10/Churro-Toffee-Disney-Recipe-SQUARE-480x270.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://www.theslowroasteditalian.com/wp-content/uploads/2021/10/Churro-Toffee-Disney-Recipe-SQUARE.jpg",
+    "https://www.theslowroasteditalian.com/wp-content/uploads/2021/10/Churro-Toffee-Disney-Recipe-SQUARE-500x500.jpg",
+    "https://www.theslowroasteditalian.com/wp-content/uploads/2021/10/Churro-Toffee-Disney-Recipe-SQUARE-500x375.jpg",
+    "https://www.theslowroasteditalian.com/wp-content/uploads/2021/10/Churro-Toffee-Disney-Recipe-SQUARE-480x270.jpg",
+    "https://www.theslowroasteditalian.com/wp-content/uploads/2022/06/Churro-Toffee-Disney-Recipe.jpg"
+  ],
+  "page_text": "8\nServings\n15 minutes minutes\nCook Time\n💬 Comments Jump to Recipe\n★ ★ ★ ★ ★ 2 votes\nThe C hurro Toffee at Disneyland is a magical combination of all your favorite sweet flavors. It’s just the right amount of crunchy, with caramel and cinnamon flavors throughout. Enjoy buttery, sugary bites right at home with this recipe for churro toffee!\nChurro Toffee Disneyland\nThis is my absolute favorite treat at Disneyland. Seriously, I grab at least 5 on my way home because they keep so well and I can enjoy the magic a little longer.\nNow, I can whip up a batch of Disney churro toffee whenever a craving strikes! They make wonderful treats to tuck into gift baskets as well.\nYou can find several other Disney recipe favorites around here such as Tigger Tails , Jack Jack Num Num Cookies , and a creamy Dole Whip !\nFor something more savory, try these corn dogs or a Monte Cristo sandwich like the one at Cafe Orleans.\nIngredient Notes and Substitutions\nButter – You’ll need salted sticks for this churro toffee recipe to help balance all the sweetness!\nIf you only have unsalted on hand, add 1 teaspoon of kosher salt to the melted butter and sugar mixture.\nSugar – Use regular granulated sugar to make the churro toffee and for the cinnamon sugar coating.\nVanilla Extract – Adds a touch of warmth and enhances the buttery, caramel-like flavors.\nRaw Almonds – This means they are not peeled, roasted, salted, or chopped — just almonds in their natural state.\nYou’ll need to chop them yourself and then roast them for the best flavor and texture.\nWhile the churro toffee at Disneyland contains almonds, you can easily omit these for a nut-free version.\nWhite Chocolate Melting Wafers – These are typically kept in bags with the cake decorating supplies. They may be labeled as “candy melts” or “candy coating” instead.\nAlmond bark is the best substitute for this churro toffee Disneyland copycat, but you can use white chocolate chips in a pinch.\nCinnamon Sugar – It’s so easy to make your own! Just mix 1 teaspoon of ground cinnamon into 6 tablespoons (just over 1/3 cup) of sugar.\nTips and Tricks to Make Disneyland Churro Toffee\nWatch the thermometer carefully.\nThat last 25 to 30 degrees jumps quickly when boiling the sugar mixture, so keep a close eye on it.\nIf the temperature goes over, the sugar will burn and you’ll need to start over.\nAvoid cracks.\nPress grid lines into your Disneyland churro toffee while still warm so it’s easier to break it apart once cooled.\nIt’s fine if it is still partially connected at the base — this will snap apart cleanly since it is thinner.\nTip for roasting almonds:\nThe process is much quicker when they are chopped first, so don’t skip that step!\nRemove them from the oven as soon as they are light golden brown and transfer to a bowl or plate. Otherwise, they can burn if they continue to sit on the hot pan.\nWant to save some effort?\nInstead of dipping individual squares, simply spread the white chocolate over the top and sprinkle the whole pan with cinnamon sugar.\nOnce it is set, break Disney churro toffee into large pieces. They won’t be uniform in shape or fully coated, but they’ll still be delicious!\nPrep Ahead\nLine baking sheets with parchment\nChop and roast almonds\nMake cinnamon sugar\nKitchen Tools You Will Need\nBaking Sheets lined with Parchment Paper – Be sure to use a half sheet size (13×18-inch) with sides for a thicker toffee.\nMedium Saucepan – Heats evenly and is easy to clean too.\nA sturdy Silicone Spatula can be used for scraping, stirring, and smoothing and is easy to clean too!\nA Candy Thermometer ensures you don’t burn your sugar.\nMixing Bowls – I like to have a variety of sizes on hand, and this set has them all.\nStoring Leftover Churro Toffee\nOnce it’s fully set, transfer pieces to an airtight container or storage bag. Keep at room temperature for best results.\nIf your kitchen is particularly warm, you can store Disneyland churro toffee in the refrigerator instead. Just let it warm on the counter for a few minutes before taking a bite.\nDisney Churro Toffee FAQ\nWhat’s the best way to chop almonds?\nThe simplest method is with a large, sharp knife and cutting board. Chop a handful at a time and switch angles so the pieces are more uniform in size.\nOtherwise, a food processor will be the fastest method. Avoid running the blade continuously, as this will cause the nuts to release their oils and form a paste. Instead, pulse until they reach your desired consistency.\nWhy is my toffee chewy?\nUsually, it’s due to too much moisture — either you didn’t measure the ingredients carefully or you didn’t cook the butter and sugar mixture hot enough.\nPay close attention to your measurements and your thermometer. It’s also best to avoid humidity, so try to make this churro toffee recipe on a clear day!\nWhere can I buy churro toffee at Disneyland?\nYou’ll find this treat at Marceline’s Confectionary (Downtown Disney), Candy Palace and Candy Kitchen (Main Street, U.S.A. in Disneyland Park), and Trolley Treats (Disney California Adventure Park).\nEnjoy!\nWith love, from our simple kitchen to yours.\nDon’t miss a thing! Follow us on\nFacebook | X | Pinterest | Instagram\nOther Dessert Recipes\nOutrageous Cherry Dr Pepper Cake\nNo Bake Peanut Butter Bars\nChocolate Fudge Cake\nNo Bake Avalanche Cookies\n🍔 Copycat Creations Vol 1\nCraving your favorite restaurant meals at home? This exclusive ebook has the boldest, most requested copycat recipes — from fast food faves to sit-down classics.\n👉 Buy your copy now and start cooking the meals you love!\nGet the Ebook\nChurro Toffee (Disneyland Copycat!)\nAuthor: Donna Elick\nTry this Churro Toffee Disneyland copycat recipe to enjoy magically sweet and buttery bites from your very own kitchen. So easy to make!\n5 stars from 2 reviews\nTried this recipe? Please comment and review !\nPrint Recipe Pin Recipe\nCook Mode Prevent your screen from going dark\nPrep Time 20 minutes mins\nCook Time 15 minutes mins\nTotal Time 35 minutes mins\nCourse Dessert\nCuisine Mexican\nMethod Stovetop\nServings 8\nIngredients\n1x 2x 3x\n▢ 2 cups salted butter\n▢ 2 cups granulated sugar\n▢ 2 teaspoons vanilla extract\n▢ 1 cup whole raw almonds\n▢ 20 ounces white chocolate melting wafers , 2 10 ounce packages\n▢ cinnamon sugar , combine 6 tablespoons granulated sugar with 1 teaspoon ground cinnamon\nInstructions\nPrepare a half sheet pan or jelly roll pan by lining with parchment paper. This will make a thicker toffee.\nIn a heavy saucepan, melt together the butter and sugar over medium heat, stirring constantly to keep the sugar from burning on the bottom of the pan.\nOnce the butter has fully melted, continue cooking over medium heat, stirring frequently and closely monitoring the temperature of the mixture.\nMeanwhile, prepare the almonds by grinding or chopping. Spread chopped almonds on a baking sheet and bake at 350°F for 3-5 minutes or until the almonds become fragrant and are beginning to brown lightly. Remove roasted almonds from the oven and the hot pan to prevent them from burning. Set aside.\nWhen the temperature of the sugar/butter mixture reaches 270°F, monitor it very carefully as it will jump in temperature quickly at this point. Stir constantly and cook until the mixture reaches precisely 300°F and then remove it immediately from the stovetop.\nStir in the vanilla extract (mixture will bubble up) and the chopped, roasted almonds.\nSpread into prepared pan.\nAllow the toffee to cool just slightly (1-2 minutes) until it thickens enough to hold its shape when separated. Use a spatula or plastic knife to create lines in the toffee – separating it into 12 squares. Go over the same lines a couple times if needed to make sure it is mostly separated. The toffee wil snap apart along the lines if some of it is still connected.\nAllow toffee to cool completely – placed in the freezer, it will cool in about 15 minutes. Once cold, break apart the toffee pieces.\nBlot any excess butter or loose nuts from the cooled toffee. Prepare another sheet pan with parchment paper and set near your work space. Be sure the cinnamon sugar mixture is nearby also.\nPlace melting wafers in a shallow bowl and microwave in 30 second increments, stirring between each, until melted and smooth.\nDip each toffee piece into the white chocolate, coating it on each side and tapping excess chocolate back into the bowl.\nHold the dipped toffee over the bowl of cinnamon sugar and use a spoon to sprinkle the cinnamon sugar over the wet chocolate.\nPlace coated toffee piece onto parchment lined sheet pan. Continue dipping toffee squares and coating with cinnamon sugar.\nAllow the chocolate to set up completely. You can speed up set time by placing the sheet pan in the refrigerator or freezer.\nTried this recipe? Let us know how it was!\nOriginally published September 2021, updated and republished November 2024\nDisclosure: Posts may contain affiliate links. If you purchase a product through an affiliate link your price will remain the same and The Slow Roasted Italian will automatically receive a small commission. Thank you for supporting us, it helps us keep creating new recipes.\nWelcome!\nWe’re Donna and Chad, the dream team behind The Slow Roasted Italian. Our focus is on taking complicated OUT of the kitchen. Life is busy enough, making meals should be fast and easy, to help make your life as simple as possible. Read More >>\nFacebook\nPinterest\nInstagram\nYouTube\nX\nRelated Posts\nLeave a Reply Cancel reply\n5 Comments\nThese are so quick and easy to make, and absolutely delicious! Love making these as a sweet treat for my kids and family.\nReply\nThis churro toffee recipe from Donna and Chad’s The Slow Roasted Italian website is pure heaven! It’s as delicious as it is easy to make. 5 stars!\nReply\nHi Alex!\nWe’re so glad that you enjoy our recipes!!\nTSRI Team Member,\nDevlyn\nReply\nI can’t believe how close this churro toffee recipe is to the one I had at the restaurant. Donna and Chad are culinary geniuses!\nReply\nHi Michael!\nWe’re so glad you enjoyed the recipe!!\nTSRI Team Member,\nDevlyn\nReply",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://www.theslowroasteditalian.com/churro-toffee-disney-recipe/"
+}

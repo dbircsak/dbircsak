@@ -1,0 +1,74 @@
+{
+  "recipe_id": "58a808124236d9ef",
+  "source_url": "https://www.eatwell101.com/healthy-chicken-pasta-salad-recipe",
+  "boards": [
+    "Food"
+  ],
+  "pins": [
+    {
+      "board": "Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909832272655/",
+      "pin_title": "This may contain: a glass bowl filled with pasta salad on top of a wooden table"
+    }
+  ],
+  "page_title": "Healthy Chicken Pasta Salad with Avocado, Tomato, and Basil ﻿",
+  "publisher": "www.eatwell101.com",
+  "canonical_hint": "https://www.eatwell101.com/healthy-chicken-pasta-salad-recipe",
+  "recipe_data": [
+    {
+      "name": "Healthy Chicken Pasta Salad with Avocado, Tomato, and Basil ﻿",
+      "description": "Healthy chicken pasta salad is packed with flavor, protein and veggies. Try this pasta salad recipe for a quick lunch or a light dinner!",
+      "author": {
+        "@type": "Person",
+        "name": "Christina Cherrier",
+        "description": "Christina Cherrier is a recipe developer and editor for Eatwell101 since 2011. She specializes in savory recipes, quick dinner options, and holiday menus. She is a professionally trained cook and worked as a consultant in the hospitality industry."
+      },
+      "recipeIngredient": [
+        "2 medium cooked chicken breasts, shredded or chopped (we used rotisserie chicken)",
+        "2 ripe avocado pitted and diced",
+        "1 pound cooked rotini pasta or similar, chilled",
+        "1/2 cup chopped red onion",
+        "1 cup cherry tomatoes, halved",
+        "1/2 cup freshly chopped basil",
+        "Salt and fresh cracked pepper, to taste"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "name": "Step 1",
+          "text": "Add the shredded chicken, pasta, onion, avocado, cherry tomatoes, and basil in a large bowl."
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Step 2",
+          "text": "In a jar, combine the ingredients for the dressing: vinegar, Italian seasoning, Olive oil, salt and pepper."
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Step 3",
+          "text": "Drizzle your chicken pasta salad with the dressing. Toss gently until all the ingredients are combined. Serve the chicken pasta salad immediately, or chill for later. Enjoy! ❤️"
+        }
+      ],
+      "prepTime": "PT10M",
+      "cookTime": "PT10M",
+      "recipeYield": "6 servings",
+      "recipeCategory": "Chicken, Cook, Cooking &amp; Meals, Salads, ",
+      "recipeCuisine": "American",
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "calories": "665 calories"
+      },
+      "image": "https://www.eatwell101.com/wp-content/uploads/2019/07/Chicken-Pasta-Salad-recipe.jpg",
+      "url": "https://www.eatwell101.com/healthy-chicken-pasta-salad-recipe"
+    }
+  ],
+  "photo_urls": [
+    "https://www.eatwell101.com/wp-content/uploads/2019/07/Chicken-Pasta-Salad-recipe.jpg"
+  ],
+  "page_text": "",
+  "text_truncated": false,
+  "final_url": "https://www.eatwell101.com/healthy-chicken-pasta-salad-recipe",
+  "collected_at": "2026-12-19T06:35:13.266804+00:00",
+  "status": "collected",
+  "manual_import": true
+}

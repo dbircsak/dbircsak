@@ -1,0 +1,139 @@
+{
+  "recipe_id": "a50f84517a4743be",
+  "source_url": "https://eatwithclarity.com/asian-edamame-crunch-salad/",
+  "boards": [
+    "Healthy Food"
+  ],
+  "pins": [
+    {
+      "board": "Healthy Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909839964094/",
+      "pin_title": "Edamame Peanut Crunch Salad"
+    }
+  ],
+  "collected_at": "2026-12-19T05:55:39.050140+00:00",
+  "page_title": "Edamame Peanut Crunch Salad - Eat With ClarityEdamame Peanut Crunch Salad - Eat With Clarity",
+  "publisher": "Eat With Clarity",
+  "canonical_hint": "https://eatwithclarity.com/asian-edamame-crunch-salad/",
+  "recipe_data": [
+    {
+      "name": "Asian Edamame Peanut Crunch Salad",
+      "description": "Crunchy, savory, perfectly spicy, this simple Asian crunch edamame salad is the ultimate meal prep lunch recipe. It's naturally vegan, gluten free, easy to make and drizzled with a peanut dressing that is to die for.",
+      "author": {
+        "@type": "Person",
+        "name": "Claire Cary",
+        "url": "https://eatwithclarity.com/about/"
+      },
+      "recipeIngredient": [
+        "1/2 cup uncooked quinoa",
+        "1 pound frozen edamame (not in the shell) (16 ounce)",
+        "1 1/2 cups shredded red cabbage",
+        "2 cups finely chopped kale",
+        "2 large carrots",
+        "1/4 cup chopped scallions",
+        "1/2 cup chopped cilantro",
+        "1 cup chopped roasted cashews (can sub for peanuts)",
+        "Optional: crispy wonton strips",
+        "3 tablespoons natural creamy peanut butter (preferably unsalted)",
+        "2 tablespoons rice vinegar",
+        "2 tablespoons honey (maple syrup for vegan)",
+        "1 tablespoon toasted sesame oil",
+        "2 tablespoons low sodium soy sauce or tamari",
+        "1 teaspoon grated fresh ginger",
+        "2 clove garlic (minced)",
+        "2 teaspoons sriracha (can omit if you don't like spice)",
+        "2-4 tablespoons water to thin"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Rinse the quinoa and add to a pot with 1 cup of water. Cook according to these instructions.",
+          "name": "cook quinoa",
+          "url": "https://eatwithclarity.com/asian-edamame-crunch-salad/#wprm-recipe-11825-step-0-0"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Meanwhile, add the edamame to a bowl with 1/2 cup of water and cover. Microwave on high for 5-7 minutes, or add to a steamer basket and steam on the stove.",
+          "name": "steam edamame",
+          "url": "https://eatwithclarity.com/asian-edamame-crunch-salad/#wprm-recipe-11825-step-0-1"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "While those are cooking, prepare the other veggies. Shred the cabbage (I like to use a mandoline), finely chop the kale, grate the carrot and chop the scallions and cilantro.",
+          "name": "chop vegetables",
+          "url": "https://eatwithclarity.com/asian-edamame-crunch-salad/#wprm-recipe-11825-step-0-2"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "When the edamame and quinoa are done, let cool for about 10 minutes.",
+          "name": "cool",
+          "url": "https://eatwithclarity.com/asian-edamame-crunch-salad/#wprm-recipe-11825-step-0-3"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Add all ingredients for the dressing into a shaker bottle, mason jar, or just a bowl and whisk together until smooth. Taste and adjust seasonings as desired.",
+          "name": "make dressing",
+          "url": "https://eatwithclarity.com/asian-edamame-crunch-salad/#wprm-recipe-11825-step-0-4"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Add the quinoa, edamame and all veggies to a large mixing bowl.",
+          "name": "assemble",
+          "url": "https://eatwithclarity.com/asian-edamame-crunch-salad/#wprm-recipe-11825-step-0-5"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Pour the dressing on top and mix until well combined.",
+          "name": "add dressing",
+          "url": "https://eatwithclarity.com/asian-edamame-crunch-salad/#wprm-recipe-11825-step-0-6"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Top with chopped roasted cashews and a sprinkle of red pepper flakes.",
+          "name": "serve",
+          "url": "https://eatwithclarity.com/asian-edamame-crunch-salad/#wprm-recipe-11825-step-0-7"
+        }
+      ],
+      "prepTime": "PT20M",
+      "cookTime": "PT20M",
+      "totalTime": "PT40M",
+      "recipeYield": [
+        "6",
+        "6 servings"
+      ],
+      "recipeCategory": [
+        "Salad"
+      ],
+      "recipeCuisine": [
+        "Asian"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "servingSize": "1 cup",
+        "calories": "366 kcal",
+        "sugarContent": "9.1 g",
+        "fatContent": "19.4 g",
+        "carbohydrateContent": "34 g",
+        "fiberContent": "7.7 g",
+        "proteinContent": "17.3 g"
+      },
+      "image": [
+        "https://eatwithclarity.com/wp-content/uploads/2021/08/asian-edamame-crunch-salad-3.jpg",
+        "https://eatwithclarity.com/wp-content/uploads/2021/08/asian-edamame-crunch-salad-3-500x500.jpg",
+        "https://eatwithclarity.com/wp-content/uploads/2021/08/asian-edamame-crunch-salad-3-500x375.jpg",
+        "https://eatwithclarity.com/wp-content/uploads/2021/08/asian-edamame-crunch-salad-3-480x270.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://eatwithclarity.com/wp-content/uploads/2021/08/asian-edamame-crunch-salad-3.jpg",
+    "https://eatwithclarity.com/wp-content/uploads/2021/08/asian-edamame-crunch-salad-3-500x500.jpg",
+    "https://eatwithclarity.com/wp-content/uploads/2021/08/asian-edamame-crunch-salad-3-500x375.jpg",
+    "https://eatwithclarity.com/wp-content/uploads/2021/08/asian-edamame-crunch-salad-3-480x270.jpg",
+    "https://eatwithclarity.com/wp-content/uploads/2021/08/asian-edamame-crunch-salad-2.jpg"
+  ],
+  "page_text": "Meal Type » Gluten Free Appetizers and Sides » Edamame Peanut Crunch Salad\nEdamame Peanut Crunch Salad\nClaire Cary\nBy\nClaire Cary\n4.99 from 100 votes\nUpdated: November 13, 2025\nJump to Recipe\nCrunchy, savory and perfectly spiced, this simple Asian crunch edamame salad is the ultimate meal prep recipe. It’s naturally vegetarian, gluten free, easy to make and drizzled with a peanut dressing that is to die for.\nI know this is called an edamame salad , but before you go and imagine a tasteless pile of soybeans, let me tell you about this recipe.\nIt starts with a base of, you guessed it… edamame! It’s then mixed up with a bunch of different raw veggies (kale, cabbage, carrots) and quinoa which will soon taste nothing like veggies usually taste like. Kind of like my broccoli salad .\nEverything will be smothered in a creamy, tangy, subtly sweet peanut dressing that comes together in a matter of 30 seconds.\nTop it all off with crunchy roasted cashews, chopped cilantro and scallions for flavor and a pinch of red pepper flakes if you like it spicy.\nTo really make it taste and feel like a dish from your favorite restaurant, add a handful of crispy wonton sticks on top! Be sure to try my peach & quinoa salad , chicken crunch salad or vegan taco salad next!\nHow to make an edamame salad\nRinse the quinoa and add to a pot with 1 cup of water. Cook according to these instructions .\nMeanwhile, add the edamame to a bowl with 1/2 cup of water and cover. Microwave on high for 5-7 minutes, or add to a steamer basket and steam on the stove.\nLike other soybeans, you don’t want to eat raw edamame straight from the bag, so we just need to cook it quickly before adding to the salad.\nWhile those are cooking, prepare the other veggies. Shred the cabbage (I like to use a mandoline ), finely chop the kale, grate the carrot and chop the scallions and cilantro. When the edamame and quinoa are done, let cool for about 10 minutes.\nAdd all ingredients for the dressing into a shaker bottle, mason jar, or just a bowl and whisk together until smooth. Taste and adjust seasonings as desired.\nDepending on the peanut butter and soy sauce you used, you may want a small pinch of salt. Add the quinoa, edamame and all veggies to a large mixing bowl.\nPour the dressing on top of the salad and mix until well combined. Top with chopped roasted cashews and a sprinkle of red pepper flakes.\nWANT TO SAVE THIS RECIPE?\nEnter your email below & we’ll send it straight to your inbox. Plus you’ll get great new recipes from us every week!\nThe best asian dressing for salad\nI love a good carrot ginger dressing on an Asian salad but this recipe has a creamy peanut butter dressing. It works really well since we have a base of tough and crunchy veggies like kale and cabbage, plus quinoa to soak it all up.\nMake it a meal!\nThis edamame salad is so loaded with protein from the edamame and quinoa, healthy fats from the dressing and fiber from all the veggies so it is definitely a meal all on its own!\nHowever, if you want to bulk it up, serve this salad with grilled chicken, teriyaki salmon , or my orange cauliflower , sesame tofu or teriyaki tofu for a vegetarian option.\nI also like to add a few hard boiled eggs on the side for a bit more protein. This salad pairs well with so many things, so you really can’t go wrong!\nHow to store\nThis salad gets better with time as the dressing has a chance to soften the veggies and infuse them with flavor. As prepared, it will keep in the fridge for about 5 days in an air tight container.\nVariations\nPeanut butter . If you have a peanut allergy, sub the peanut butter in the dressing for any other nut or seed butter of your choice. For this recipe, I’d recommend almond, cashew, or sunflower seed butter.\nOther veggies. Feel free to throw in or take out any veggies from this recipe. Don’t like kale? Sub for spinach or arugula! Add some broccoli, cucumber or anything else you enjoy.\nThis recipe is easily customizable depending on what you have on hand.\nPro tip: To make life easier, I recommend purchasing shelled edamame for this recipe. Shelled edamame has been removed from the shell so you won’t need to do that yourself.\nCan’t get enough salads? Try these next!\nQuinoa Tabbouleh Salad\nThai Noodle Salad\nBest Thai Peanut Sauce\nPeanut Quinoa Salad\nTomato Cucumber Salad\nMediterranean Lentil Salad\nSpicy Asian Cucumber Salad\nLastly, if you want more recipes straight to your inbox, be sure to subscribe to my email list . As always, tag me on instagram if you make this recipe so I can see your creation!\n4.99 from 100 votes\nAsian Edamame Peanut Crunch Salad\nby: claire cary\nCrunchy, savory, perfectly spicy, this simple Asian crunch edamame salad is the ultimate meal prep lunch recipe. It’s naturally vegan, gluten free, easy to make and drizzled with a peanut dressing that is to die for.\nPrint / Pin / Rate\nPrep: 20 minutes mins\nCook: 20 minutes mins\nTotal: 40 minutes mins\n6\n1x 2x 3x\nIngredients\nSalad:\n▢ ½ cup uncooked quinoa\n▢ 1 pound frozen edamame (not in the shell) 16 ounce\n▢ 1 ½ cups shredded red cabbage\n▢ 2 cups finely chopped kale\n▢ 2 large carrots\n▢ ¼ cup chopped scallions\n▢ ½ cup chopped cilantro\n▢ 1 cup chopped roasted cashews can sub for peanuts\n▢ Optional: crispy wonton strips\nDressing:\n▢ 3 tablespoons natural creamy peanut butter preferably unsalted\n▢ 2 tablespoons rice vinegar\n▢ 2 tablespoons honey maple syrup for vegan\n▢ 1 tablespoon toasted sesame oil\n▢ 2 tablespoons low sodium soy sauce or tamari\n▢ 1 teaspoon grated fresh ginger\n▢ 2 clove garlic minced\n▢ 2 teaspoons sriracha can omit if you don’t like spice\n▢ 2-4 tablespoons water to thin\nUS Customary – Metric\nInstructions\nRinse the quinoa and add to a pot with 1 cup of water. Cook according to these instructions .\nMeanwhile, add the edamame to a bowl with 1/2 cup of water and cover. Microwave on high for 5-7 minutes, or add to a steamer basket and steam on the stove.\nWhile those are cooking, prepare the other veggies. Shred the cabbage (I like to use a mandoline), finely chop the kale, grate the carrot and chop the scallions and cilantro.\nWhen the edamame and quinoa are done, let cool for about 10 minutes.\nAdd all ingredients for the dressing into a shaker bottle , mason jar, or just a bowl and whisk together until smooth. Taste and adjust seasonings as desired.\nAdd the quinoa, edamame and all veggies to a large mixing bowl.\nPour the dressing on top and mix until well combined.\nTop with chopped roasted cashews and a sprinkle of red pepper flakes.\nNotes\nThis salad gets better with time as the dressing has a change to soften the veggies and infuse them with flavor. It will keep in the fridge for about 5 days in an air tight container.\nTo make life easier, I recommend purchasing shelled edamame for this recipe. Shelled edamame has been removed from the shell so you won’t need to do that yourself.\nServing: 1 cup / Calories: 366 kcal / Carbohydrates: 34 g / Protein: 17.3 g / Fat: 19.4 g / Fiber: 7.7 g / Sugar: 9.1 g\nDid you make this?\nMention @eatwithclarity or tag #eatwithclarity !\n4.99 from 100 votes ( 37 ratings without comment )\nleave a comment and rating Cancel reply\nComments\nJan May\nNovember 15, 2026\nSecond time I’ve made this delicious recipe. Quick, easy and the peanut dressing divine. The flavours compliment each other well. My daughter makes this recipe too and they enjoy it at much as I do.\nReply\nKelly\nOctober 5, 2026\nThis was absolutely fabulous. I forgot the quinoa, but followed the instructions precisely otherwise. Will definitely make again.\nReply\nEmily\nAugust 31, 2026\nThe ultimate crowd pleaser. I’m now not allowed to bring any other salad to my yearly girls’ weekend cottage trip.\nReply\nClaire Cary\nAugust 31, 2026\nLove! Thanks, Emily!\nReply\nCB\nAugust 25, 2026\nOh, this was soooo good!\nDidn’t add cabbage (personal dietary restrictions) so upped the amount of kale. This is definitely my new favourite.\nReply\nSherri\nAugust 16, 2026\nThis was delicious and I will definitely make again. I improvised the salad a bit based on what I had on hand but the dressing is so good it makes it easy to use up what you have and it’s still going to be amazing. My favorite meal prep salad right now.\nReply\nMichelle\nJuly 5, 2026\nDelicious! Very flavourful recipe and healthy too. Thank you!\nReply\nJill\nJune 6, 2026\nWow! This was so flavorful and the high nutrition foods in there is a huge bonus. This will be made often, everyone loved it. What a tasty nutritious lunch for work. Thank you for a great recipe!!\nReply",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://eatwithclarity.com/asian-edamame-crunch-salad/"
+}

@@ -1,0 +1,143 @@
+{
+  "recipe_id": "dcd5fc4377397947",
+  "source_url": "http://www.the-girl-who-ate-everything.com/2010/11/cranberry-and-pecan-brie-en-croute.html",
+  "boards": [
+    "Food"
+  ],
+  "pins": [
+    {
+      "board": "Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909817182403/",
+      "pin_title": "Cranberry and Pecan Brie En Croute - The Girl Who Ate Everything"
+    },
+    {
+      "board": "Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909816156028/",
+      "pin_title": "Cranberry and Pecan Brie En Croute - The Girl Who Ate Everything"
+    }
+  ],
+  "collected_at": "2026-12-19T06:03:06.552988+00:00",
+  "page_title": "Cranberry and Pecan Brie En Croute - The Girl Who Ate Everything",
+  "publisher": "The Girl Who Ate Everything",
+  "canonical_hint": "https://www.the-girl-who-ate-everything.com/cranberry-and-pecan-brie-en-croute/",
+  "recipe_data": [
+    {
+      "name": "Cranberry and Pecan Brie En Croute",
+      "description": "Cranberry and Pecan Brie En Croute - a festive appetizer that gets devoured in minutes.",
+      "author": {
+        "@id": "https://www.the-girl-who-ate-everything.com/#/schema/person/d16e25524e66904bf004f0f98f666e43"
+      },
+      "recipeIngredient": [
+        "1 sheet frozen puff pastry (, thawed)",
+        "1 (8 ounce) wheel of Brie cheese",
+        "1/3 cup chopped pecans",
+        "1 tablespoon butter",
+        "1/4 teaspoon cinnamon",
+        "1/4 cup dried cranberries",
+        "1/4 cup brown sugar",
+        "1 egg, beaten"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Preheat oven to 375°F.",
+          "name": "Preheat oven to 375°F.",
+          "url": "https://www.the-girl-who-ate-everything.com/cranberry-and-pecan-brie-en-croute/#wprm-recipe-17206-step-0-0"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Soak dried cranberries in a small bowl of water for one minute so that they are not hard.",
+          "name": "Soak dried cranberries in a small bowl of water for one minute so that they are not hard.",
+          "url": "https://www.the-girl-who-ate-everything.com/cranberry-and-pecan-brie-en-croute/#wprm-recipe-17206-step-0-1"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Lay thawed puff pastry sheet on a cookie sheet.",
+          "name": "Lay thawed puff pastry sheet on a cookie sheet.",
+          "url": "https://www.the-girl-who-ate-everything.com/cranberry-and-pecan-brie-en-croute/#wprm-recipe-17206-step-0-2"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "In a small saucepan, melt butter. Stir in pecans and cinnamon and toast for about 3 minutes.",
+          "name": "In a small saucepan, melt butter. Stir in pecans and cinnamon and toast for about 3 minutes.",
+          "url": "https://www.the-girl-who-ate-everything.com/cranberry-and-pecan-brie-en-croute/#wprm-recipe-17206-step-0-3"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Place Brie in the middle of the puff pastry.",
+          "name": "Place Brie in the middle of the puff pastry.",
+          "url": "https://www.the-girl-who-ate-everything.com/cranberry-and-pecan-brie-en-croute/#wprm-recipe-17206-step-0-4"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Place pecan mixture on top of Brie.",
+          "name": "Place pecan mixture on top of Brie.",
+          "url": "https://www.the-girl-who-ate-everything.com/cranberry-and-pecan-brie-en-croute/#wprm-recipe-17206-step-0-5"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Place brown sugar on top of pecan mixture. The heat of the pecan mixture will help melt the brown sugar.",
+          "name": "Place brown sugar on top of pecan mixture. The heat of the pecan mixture will help melt the brown sugar.",
+          "url": "https://www.the-girl-who-ate-everything.com/cranberry-and-pecan-brie-en-croute/#wprm-recipe-17206-step-0-6"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Drain cranberries. Place them on top of brown sugar.",
+          "name": "Drain cranberries. Place them on top of brown sugar.",
+          "url": "https://www.the-girl-who-ate-everything.com/cranberry-and-pecan-brie-en-croute/#wprm-recipe-17206-step-0-7"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Bring the edges of the puff pastry up and press them together making sure to seal the dough. If you have excess dough you can cut a leaf or decoration to add to the top of the Brie.",
+          "name": "Bring the edges of the puff pastry up and press them together making sure to seal the dough. If you have excess dough you can cut a leaf or decoration to add to the top of the Brie.",
+          "url": "https://www.the-girl-who-ate-everything.com/cranberry-and-pecan-brie-en-croute/#wprm-recipe-17206-step-0-8"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Using a pastry brush, brush the entire pastry with the beaten egg.",
+          "name": "Using a pastry brush, brush the entire pastry with the beaten egg.",
+          "url": "https://www.the-girl-who-ate-everything.com/cranberry-and-pecan-brie-en-croute/#wprm-recipe-17206-step-0-9"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Bake for 15-20 minutes in the oven or until the pastry is a golden brown.",
+          "name": "Bake for 15-20 minutes in the oven or until the pastry is a golden brown.",
+          "url": "https://www.the-girl-who-ate-everything.com/cranberry-and-pecan-brie-en-croute/#wprm-recipe-17206-step-0-10"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Serve with crackers or just by the slice.",
+          "name": "Serve with crackers or just by the slice.",
+          "url": "https://www.the-girl-who-ate-everything.com/cranberry-and-pecan-brie-en-croute/#wprm-recipe-17206-step-0-11"
+        }
+      ],
+      "prepTime": "PT10M",
+      "cookTime": "PT20M",
+      "totalTime": "PT30M",
+      "recipeYield": [
+        "8",
+        "8 servings"
+      ],
+      "recipeCategory": [
+        "Appetizer"
+      ],
+      "recipeCuisine": [
+        "American"
+      ],
+      "image": [
+        "https://www.the-girl-who-ate-everything.com/wp-content/uploads/2012/10/Cranberry-and-Pecan-Brie-En-Croute-1.jpg",
+        "https://www.the-girl-who-ate-everything.com/wp-content/uploads/2012/10/Cranberry-and-Pecan-Brie-En-Croute-1-400x375.jpg",
+        "https://www.the-girl-who-ate-everything.com/wp-content/uploads/2012/10/Cranberry-and-Pecan-Brie-En-Croute-1-400x270.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://www.the-girl-who-ate-everything.com/wp-content/uploads/2012/10/Cranberry-and-Pecan-Brie-En-Croute-1.jpg",
+    "https://www.the-girl-who-ate-everything.com/wp-content/uploads/2012/10/Cranberry-and-Pecan-Brie-En-Croute-1-400x375.jpg",
+    "https://www.the-girl-who-ate-everything.com/wp-content/uploads/2012/10/Cranberry-and-Pecan-Brie-En-Croute-1-400x270.jpg"
+  ],
+  "page_text": "Home » Appetizers » Cranberry and Pecan Brie En Croute\nCranberry and Pecan Brie En Croute\nposted by Christy Denney Nov 3, 2023 38 comments »\nJump to Recipe\nThis Cranberry and Pecan Brie En Croute is brie, cranberries, brown sugar, and pecans wrapped in flaky puff pastry dough.\nI may earn commissions for purchases made through links on this post.\nCRANBERRY AND PECAN BRIE EN CROUTE\nI’m headed to the beach with my family that’s in town visiting but not until I share with you one of my favorite holiday appetizers – Cranberry and Pecan Brie En Croute. It’s great for Thanksgiving or Christmas as an appetizer.\nIt’s Brie topped with cinnamon toasted pecans, cranberries, and brown sugar all wrapped in a buttery puff pastry. John and I ate this all by ourselves.\nIf you need a tutorial on toasting pecans, my friend Cheryl has a great one.\nJust place the Brie on the puff pastry and pile on toasted cinnamon pecans, cranberries, and brown sugar.\nOTHER APPETIZER RECIPES\nCranberry Salsa\nMarinated Cheese Appetizer\nEasy Feta Dip\nStrawberry Cheesecake Dip\nCranberry and Pecan Brie En Croute\nChristy Denney\n4.58 from 7 votes\nCranberry and Pecan Brie En Croute - a festive appetizer that gets devoured in minutes.\nPrint Pin Rate\nPrep Time: 10 minutes mins\nCook Time: 20 minutes mins\nTotal Time: 30 minutes mins\nServings: 8 servings\nIngredients\n½ 1x 2x\n1 sheet frozen puff pastry , , thawed\n1 (8 ounce) wheel of Brie cheese\n1/3 cup chopped pecans\n1 tablespoon butter\n1/4 teaspoon cinnamon\n1/4 cup dried cranberries\n1/4 cup brown sugar\n1 egg, beaten\nInstructions\nPreheat oven to 375°F.\nSoak dried cranberries in a small bowl of water for one minute so that they are not hard.\nLay thawed puff pastry sheet on a cookie sheet.\nIn a small saucepan, melt butter. Stir in pecans and cinnamon and toast for about 3 minutes.\nPlace Brie in the middle of the puff pastry.\nPlace pecan mixture on top of Brie.\nPlace brown sugar on top of pecan mixture. The heat of the pecan mixture will help melt the brown sugar.\nDrain cranberries. Place them on top of brown sugar.\nBring the edges of the puff pastry up and press them together making sure to seal the dough. If you have excess dough you can cut a leaf or decoration to add to the top of the Brie.\nUsing a pastry brush, brush the entire pastry with the beaten egg.\nBake for 15-20 minutes in the oven or until the pastry is a golden brown.\nServe with crackers or just by the slice.\nNotes\nSource: adapted from this recipe: Brie en Croute\nCuisine: American\nCourse: Appetizer\nAuthor: Christy Denney\nAll Recipes Appetizers Cheese Tablespoon Thanksgiving Recipes\noriginally published on Nov 20, 2010 (last updated Nov 3, 2023 )\n38 comments Leave a comment »",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://www.the-girl-who-ate-everything.com/cranberry-and-pecan-brie-en-croute/"
+}

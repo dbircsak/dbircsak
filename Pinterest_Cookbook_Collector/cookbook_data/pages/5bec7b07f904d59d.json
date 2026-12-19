@@ -1,0 +1,17 @@
+{
+  "recipe_id": "5bec7b07f904d59d",
+  "source_url": "http://www.cowboycharcoal.com/national-hot-pastrami-sandwich-day/",
+  "boards": [
+    "Food"
+  ],
+  "pins": [
+    {
+      "board": "Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909832317389/",
+      "pin_title": "Cowboy Charcoal | Grilled Pastrami and Cheese Sandwich with Carmelized Onions Recipe | Cowboy Charcoal"
+    }
+  ],
+  "collected_at": "2026-12-19T06:43:42.032741+00:00",
+  "status": "fetch_error",
+  "error": "robots.txt inaccessible (HTTP 403); not fetching"
+}

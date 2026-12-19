@@ -1,0 +1,151 @@
+{
+  "recipe_id": "a777df7d7c33db26",
+  "source_url": "http://cookiesandcups.com/cream-cheese-filled-pumpkin-praline-bars/",
+  "boards": [
+    "Desserts"
+  ],
+  "pins": [
+    {
+      "board": "Desserts",
+      "pin_url": "https://www.pinterest.com/pin/183169909828143737/",
+      "pin_title": "This may contain: three pieces of cake sitting on top of a metal tray next to some walnuts"
+    }
+  ],
+  "collected_at": "2026-12-19T06:06:28.355741+00:00",
+  "page_title": "Pumpkin Cheesecake Bars | Cookies & Cupsclockcutleryflagfolderinstagrampinterestfacebookprintsquaresheartheart solid",
+  "publisher": "Cookies and Cups",
+  "canonical_hint": "https://cookiesandcups.com/cream-cheese-filled-pumpkin-praline-bars/",
+  "recipe_data": [
+    {
+      "name": "Pumpkin Cheesecake Bars",
+      "description": "These easy pumpkin cheesecake bars have layers of tender pumpkin cake and creamy cheesecake filling. A crunchy pecan praline on top makes this the ultimate fall dessert!",
+      "author": {
+        "@type": "Person",
+        "name": "Shelly"
+      },
+      "recipeIngredient": [
+        "1/2 cup butter, room temperature",
+        "1 cup light brown sugar",
+        "1 tablespoon pumpkin pie spice",
+        "1 teaspoon vanilla",
+        "2 eggs",
+        "1 teaspoon kosher salt",
+        "1/2 teaspoon baking soda",
+        "1/2 teaspoon baking powder",
+        "1 cup canned pumpkin",
+        "1 cup flour",
+        "8 ounces cream cheese, room temperature",
+        "1/3 cup granulated sugar",
+        "1 egg",
+        "1 teaspoon vanilla",
+        "1/4 cup cold butter",
+        "1/2 cup light brown sugar",
+        "3/4 cup flour",
+        "3/4 cup chopped pecans"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Preheat your oven to 350°F. Line a 9&#215;13-inch baking dish with aluminum foil and coat in with nonstick spray. Set aside.",
+          "url": "https://cookiesandcups.com/cream-cheese-filled-pumpkin-praline-bars/#instruction-step-1"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "In the bowl of your stand mixer fitted with the paddle attachment, add the butter and brown sugar for the cake. Mix together for 2 minutes on medium speed.",
+          "url": "https://cookiesandcups.com/cream-cheese-filled-pumpkin-praline-bars/#instruction-step-2"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Add in the pumpkin pie spice and mix for 20 more seconds until incorporated, scraping the sides of the bowl as necessary. Add in the vanilla, eggs, salt, baking soda, and baking powder, and continue mixing until smooth.",
+          "url": "https://cookiesandcups.com/cream-cheese-filled-pumpkin-praline-bars/#instruction-step-3"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Add the pumpkin and mix on low speed until combined, then add the flour. Mix the batter until just incorporated.",
+          "url": "https://cookiesandcups.com/cream-cheese-filled-pumpkin-praline-bars/#instruction-step-4"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Spread half of the batter onto the bottom of the prepared pan. Transfer the remaining batter into a small bowl while you make your filling.",
+          "url": "https://cookiesandcups.com/cream-cheese-filled-pumpkin-praline-bars/#instruction-step-5"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "In the clean bowl of your stand mixer, add the cream cheese and sugar. Using the paddle attachment, mix until smooth.",
+          "url": "https://cookiesandcups.com/cream-cheese-filled-pumpkin-praline-bars/#instruction-step-6"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Add in the egg and vanilla and continue to mix on medium speed until combined.",
+          "url": "https://cookiesandcups.com/cream-cheese-filled-pumpkin-praline-bars/#instruction-step-7"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Spread the cheesecake filling over the batter in the pan, then top with the remaining batter.",
+          "url": "https://cookiesandcups.com/cream-cheese-filled-pumpkin-praline-bars/#instruction-step-8"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "In the clean bowl of your stand mixer fitted with the paddle attachment, add the butter and brown sugar for the praline. Beat until smooth, then add the flour and pecans and mix until combined and crumbly, about 1 minute. ",
+          "url": "https://cookiesandcups.com/cream-cheese-filled-pumpkin-praline-bars/#instruction-step-9"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Sprinkle the praline mixture on top of the pumpkin cake batter.",
+          "url": "https://cookiesandcups.com/cream-cheese-filled-pumpkin-praline-bars/#instruction-step-10"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Bake for 30-35 minutes until the center is set to the touch.",
+          "url": "https://cookiesandcups.com/cream-cheese-filled-pumpkin-praline-bars/#instruction-step-11"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Allow to cool on a wire rack completely and cut into bars.",
+          "url": "https://cookiesandcups.com/cream-cheese-filled-pumpkin-praline-bars/#instruction-step-12"
+        }
+      ],
+      "prepTime": "PT20M",
+      "cookTime": "PT35M",
+      "totalTime": "PT55M",
+      "recipeYield": [
+        "30",
+        "30 bars"
+      ],
+      "recipeCategory": "Dessert",
+      "recipeCuisine": "American",
+      "nutrition": {
+        "servingSize": null,
+        "calories": "159 calories",
+        "sugarContent": "10 g",
+        "sodiumContent": "132.9 mg",
+        "fatContent": "9.6 g",
+        "saturatedFatContent": "4.7 g",
+        "transFatContent": "0 g",
+        "carbohydrateContent": "16.6 g",
+        "fiberContent": "0.7 g",
+        "proteinContent": "2.2 g",
+        "cholesterolContent": "38.5 mg",
+        "@type": "nutritionInformation"
+      },
+      "image": [
+        "https://cookiesandcups.com/wp-content/uploads/2017/10/creamcheesepumpkinbar-11-400x400-225x225.jpg",
+        "https://cookiesandcups.com/wp-content/uploads/2017/10/creamcheesepumpkinbar-11-400x400-260x195.jpg",
+        "https://cookiesandcups.com/wp-content/uploads/2017/10/creamcheesepumpkinbar-11-400x400-320x180.jpg",
+        "https://cookiesandcups.com/wp-content/uploads/2017/10/creamcheesepumpkinbar-11-400x400.jpg"
+      ],
+      "url": "https://cookiesandcups.com/cream-cheese-filled-pumpkin-praline-bars/"
+    }
+  ],
+  "photo_urls": [
+    "https://cookiesandcups.com/wp-content/uploads/2017/10/creamcheesepumpkinbar-11-400x400-225x225.jpg",
+    "https://cookiesandcups.com/wp-content/uploads/2017/10/creamcheesepumpkinbar-11-400x400-260x195.jpg",
+    "https://cookiesandcups.com/wp-content/uploads/2017/10/creamcheesepumpkinbar-11-400x400-320x180.jpg",
+    "https://cookiesandcups.com/wp-content/uploads/2017/10/creamcheesepumpkinbar-11-400x400.jpg",
+    "https://cookiesandcups.com/wp-content/uploads/2016/09/creamcheesepumpkinbar-11.jpg"
+  ],
+  "page_text": "Cookies & Cups > Recipes > Cookies > Cookie Bars > Pumpkin Cheesecake Bars\nBy: Shelly Posted: Sep 26, 2016 Updated: Oct 19, 2023 21 Comments\n★ ★ ★ ★ 4 from 5 reviews\nJump to Recipe\nSave\nMy Favorites\nThese easy pumpkin cheesecake bars have a smooth and creamy cheesecake filling sandwiched between layers of moist and tender pumpkin cake. With plenty of warm spice and a crunchy pecan praline, they’re the ultimate fall dessert!\nLooking for more cozy treats to make this fall? Try this classic pumpkin cheesecake recipe and my pumpkin cream cheese bars , next. You might also like these gooey caramel apple cheesecake bars .\nWhy I Love These Pumpkin Cheesecake Bars\nThese rich and creamy pumpkin cheesecake bars are one of my favorite fall desserts! They’re easy to make, with layers of moist, spiced pumpkin cake filled with silky cheesecake and a buttery, crunchy, pecan praline topping. All those flavors and textures work so well together! Here’s why you need to make these for your next fall occasion:\nPecan praline topping. My chewy praline recipe uses simple ingredients and adds crunch, nuttiness, and an irresistible caramelized flavor to these cheesecake bars. It reminds me a bit of a crumb cake or coffee cake. Too good!\nSeriously irresistible. Whether I make these pumpkin cheesecake bars as a weeknight treat, Thanksgiving dessert, or for a potluck, they’re a total crowd-pleaser. They’re loaded with fall flavors like hearty pumpkin and warm spices, and they’re indulgent but not too heavy.\nQuick and easy to make. These rich pumpkin cheesecake bars taste like they come from a 5-star bakery, but they’re ready to eat in an hour or less!\nWhat You’ll Need\nHere are some notes on the ingredients you’ll need to make this favorite fall dessert. Head to the recipe card at the end of the post for a printable list with the exact amounts for each ingredient.\nButter – Salted or unsalted, brought to room temperature.\nBrown Sugar – I prefer light brown sugar for this recipe, but you can use dark brown sugar or granulated sugar in a pinch.\nPumpkin Pie Spice – This is a classic spice blend made with cinnamon, nutmeg, ginger, and allspice (or cloves) to flavor pumpkin pie . You’ll find it in most major supermarkets, or you can make your own using the individual spices.\nVanilla – Always use 100% pure vanilla extract for the best flavor.\nEggs\nBaking Soda, Baking Powder, and Salt\nCanned Pumpkin – Make sure to use 100% canned pumpkin puree (unflavored and unsweetened). Not to be confused with canned pumpkin pie filling, which is NOT the same thing.\nFlour – All purpose works perfectly here.\nCheesecake Filling – I use an adaptation of my classic cheesecake filling. All you need is room-temperature cream cheese, sugar, egg, and vanilla.\nPraline – Made with COLD butter, sugar, flour, and chopped pecans. You can use any nut you’d like. Other good choices are walnuts or hazelnuts.\nHow to Make Pumpkin Cheesecake Bars\nThese chewy, creamy pumpkin cheesecake bars have three different components (cake, filling, and topping), and each layer is easy to put together. Follow along below, and scroll down to the recipe card for printable instructions.\nMake the batter. First, cream together the butter and sugar, then add pumpkin pie spice, vanilla, eggs, salt, and leavening (baking powder and baking soda). Slowly mix in the pumpkin puree. Finally, add the flour and mix until that’s combined.\nMake the cheesecake filling. Meanwhile, beat sugar with softened cream cheese. Add the egg and vanilla, and mix until it’s nice and smooth.\nAssemble. Spread half of the pumpkin cake batter into the bottom of a lined and greased 9×13″ baking dish. Pour over the cheesecake filling, and top that with a final layer of cake batter.\nAdd the praline. To make the pecan topping, mix butter and brown sugar, then add chopped pecans and flour and mix to form a crumble. Sprinkle the pecan praline evenly over the top of the bars.\nBake. Bake these pumpkin cheesecake bars at 350ºF in the center of the oven. It usually takes about 30-35 minutes for the center to bake through. Afterward, cool the bars on a wire rack.\nRecipe Tips\nDon’t over-mix the cake. When you’re making moist and fluffy pumpkin cake, make sure that you don’t over-mix the batter. Cake batter that’s been over-mixed results in a cake that’s dense and chewy. Mix the batter until the ingredients are just incorporated.\nUse room-temperature eggs. I always use room-temperature eggs when baking. Eggs that are cold don’t mix as well with the other ingredients, which will make your cake have a worse texture. If you use room-temperature eggs, the cake will be smooth, light, and fluffy.\nCool completely. It’s really tempting to eat these decadent pumpkin cheesecake bars as soon as they come out of the oven. But for best results, let the dessert cool completely before cutting into it and eating it. The pumpkin bars will firm up as they rest, giving them a better texture and making them easier to cut.\nRotate if necessary. It’s a good idea to check on your pumpkin cheesecake bars halfway through baking time. Some ovens don’t heat evenly, so the bars might be cooking unevenly. If the dessert looks like it’s cooking more on one side than on the other, simply rotate the baking dish.\nUse different nuts. I use pecans when I make this fall dessert because I think they go so well with rich pumpkin and warm pumpkin pie spices. But you can use any type of nuts that you like for the buttery praline. Feel free to use walnuts, hazelnuts, or whatever type of nut is your favorite.\nScale the recipe. This recipe makes about 30 tender, praline-covered pumpkin cheesecake bars. But it’s really easy to increase the size of the recipe. If you’re hosting or attending a party, you can double or triple these cheesecake bars if needed (Tip: Use the 2X and 3X toggles in the recipe card to scale the ingredient amounts).\nHow to Store Cheesecake Bars\nRefrigerate. These creamy pumpkin cheesecake bars last in the fridge for up to 5 days. Make sure to let the bars cool completely, then refrigerate them in an airtight container.\nFreeze. To freeze these bars, let them cool completely and place them in an airtight container or bag. They’ll last in the freezer for 3 months. Thaw the bars overnight in the fridge before serving.\nMore Pumpkin Desserts\nPumpkin Cookies\nPumpkin Cobbler\nMini Pumpkin Cheesecakes\nPumpkin Blondies\nPumpkin Bread\nPrint\nDescription\nThese easy pumpkin cheesecake bars have layers of tender pumpkin cake and creamy cheesecake filling. A crunchy pecan praline on top makes this the ultimate fall dessert!\nIngredients\nScale 1x 2x 3x\nFor the Cake\n1/2 cup butter, room temperature\n1 cup light brown sugar\n1 tablespoon pumpkin pie spice\n1 teaspoon vanilla\n2 eggs\n1 teaspoon kosher salt\n1/2 teaspoon baking soda\n1/2 teaspoon baking powder\n1 cup canned pumpkin\n1 cup flour\nFor the Filling\n8 ounces cream cheese, room temperature\n1/3 cup granulated sugar\n1 egg\n1 teaspoon vanilla\nFor the Praline Topping\n1/4 cup cold butter\n1/2 cup light brown sugar\n3/4 cup flour\n3/4 cup chopped pecans\nInstructions\nPreheat your oven to 350°F. Line a 9×13-inch baking dish with aluminum foil and coat in with nonstick spray. Set aside.\nIn the bowl of your stand mixer fitted with the paddle attachment , add the butter and brown sugar for the cake. Mix together for 2 minutes on medium speed.\nAdd in the pumpkin pie spice and mix for 20 more seconds until incorporated, scraping the sides of the bowl as necessary. Add in the vanilla, eggs, salt, baking soda, and baking powder, and continue mixing until smooth.\nAdd the pumpkin and mix on low speed until combined, then add the flour. Mix the batter until just incorporated.\nSpread half of the batter onto the bottom of the prepared pan. Transfer the remaining batter into a small bowl while you make your filling.\nIn the clean bowl of your stand mixer, add the cream cheese and sugar. Using the paddle attachment, mix until smooth.\nAdd in the egg and vanilla and continue to mix on medium speed until combined.\nSpread the cheesecake filling over the batter in the pan, then top with the remaining batter.\nIn the clean bowl of your stand mixer fitted with the paddle attachment, add the butter and brown sugar for the praline. Beat until smooth, then add the flour and pecans and mix until combined and crumbly, about 1 minute.\nSprinkle the praline mixture on top of the pumpkin cake batter.\nBake for 30-35 minutes until the center is set to the touch.\nAllow to cool on a wire rack completely and cut into bars.\nNotes\nStore in an airtight container in the fridge for 5 days, or in the freezer for 3 months.\nFeel free to use any kind of nuts.\nNutrition\nServing Size:\nCalories: 159\nSugar: 10 g\nSodium: 132.9 mg\nFat: 9.6 g\nCarbohydrates: 16.6 g\nProtein: 2.2 g\nCholesterol: 38.5 mg\nWant To Save This Recipe?\nSave Recipe\nMy Favorites\nFind more recipes like this:\nBrownies and Blondies\nCheesecake\nCookie Bars\nDessert\nFall Baking\nHalloween\nHolidays & Occasions\nRecipes\nThanksgiving\nSave\nYou might also like...\nRate this recipe and share a comment Cancel Reply\n21 comments on “Pumpkin Cheesecake Bars”\nDelicious! Here is what we did: We doubled this recipe for one half-sheet pan (using risers). Then we made 2 batches to serve for a party of 100 guests (2 half-sheet pans). We agree that the top layer of the cake batter was slim so we just piped it over the top and gently spread around with an offset not to mix into the cream cheese layer. The topping covers it, so its fine. We obviously had to bake to temp as it took a lot longer for the larger pans.\nFor the Streusel Topping, we blitzed it in a food processor which worked much better than the paddle. Doubling the Streusel for next time I will cut back on the flour.\nReply\nThis was a miss for me. I had trouble stretching the batter to cover the 9×13 pan, which meant that by the third layer it was starting to swirl together. The streusel wasn’t crumbly enough. And the spice was way too subtle for me. If I made it again, I’d use a smaller pan and double the pumpkin spice or add cinnamon.\nReply\nThe video shows a hand mixer, not a stand mixture. The base looked like it was curdled because I used the directions and didn’t check the video first.\nReply\nI use a stand mixer, but you can also use a hand mixer. The mixer won’t affect the outcome, unless you overmix, which is easier to do with a hand mixer 🙂\nReply\nDefinitely more like a coffee cake. They were good, but not what I was expecting from the description.\nReply\nSo- I totally read this wrong and used a whole can of pumpkin. I added an extra 1/4 cup Einkorn flour. I also had to substitute walnuts and dark brown sugar. The pumpkin to cream cheese ratio is a bit off having used a whole can but they are delicious!\nReply\nThis is streusel, not praline.\nReply\nDo you think walnuts will be ok to used ?\nThanks\nReply",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://cookiesandcups.com/cream-cheese-filled-pumpkin-praline-bars/"
+}

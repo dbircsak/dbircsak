@@ -1,0 +1,153 @@
+{
+  "recipe_id": "e225a0ba44d1079a",
+  "source_url": "http://www.delish.com/cooking/recipe-ideas/recipes/a51437/chocolate-strawberry-cheesecakes-recipe/",
+  "boards": [
+    "Desserts"
+  ],
+  "pins": [
+    {
+      "board": "Desserts",
+      "pin_url": "https://www.pinterest.com/pin/183169909828879672/",
+      "pin_title": "This may contain: three cupcakes with chocolate frosting and strawberries on top"
+    }
+  ],
+  "collected_at": "2026-12-19T05:57:02.146631+00:00",
+  "page_title": "Best Chocolate-Covered Strawberry Cheesecakes Recipe - How to Make Chocolate-Covered Strawberry Cheesecakes",
+  "publisher": "Delish",
+  "canonical_hint": "https://www.delish.com/cooking/recipe-ideas/a51437/chocolate-strawberry-cheesecakes-recipe/",
+  "recipe_data": [
+    {
+      "name": "Chocolate-Covered Strawberry Cheesecakes",
+      "description": "If you're looking for the sweetest, easy dessert for Valentine's Day, these chocolate-covered strawberry cheesecakes should be at the top of your list. ",
+      "author": {
+        "name": "Lindsay Funston",
+        "url": "https://www.delish.com/author/11955/lindsay-funston/",
+        "@type": "Person",
+        "description": "Lindsay Funston is the former Executive Editor at Delish, where she managed all food, culture, video and social content. She had worn many hats at the brand over the years: traveling the country in pursuit of pickles, creating gravity-defying \"cheese pulls\", and almost burning down the Delish kitchen with marshmallow cupcakes.",
+        "jobTitle": "Former Executive Editor",
+        "image": "https://hips.hearstapps.com/rover/profile_photos/375b9b89-bc18-4a34-8be0-a61bb9a5e0cb_1651534337.file",
+        "knowsAbout": [
+          "Meals & Cooking",
+          "Food Trends",
+          "Occasions",
+          "Food News",
+          "Entertaining & Parties"
+        ]
+      },
+      "recipeIngredient": [
+        "14 graham crackers, crushed",
+        "4 tbsp. melted butter",
+        "1/4 tsp. kosher salt",
+        "2 blocks cream cheese, softened",
+        "2 large eggs",
+        "1/2 c. sour cream",
+        "1/4 c. sugar",
+        "1 tsp. vanilla",
+        "Pinch of salt",
+        "1 c. melted semisweet chocolate",
+        "12 strawberries"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Preheat oven to 325º and line a 12-cup muffin tin with paper liners. Spray liners with cooking spray. In a large bowl, combine crushed graham crackers, melted butter, and salt and stir until completely moistened."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Press graham mixture into paper liners and set aside. "
+        },
+        {
+          "@type": "HowToStep",
+          "text": "In a large bowl, beat cream cheese until light and fluffy. Add eggs, sour cream, sugar, vanilla, and salt and beat until combined. Pour filling over graham crusts."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Bake until center is slightly jiggly, 20 minutes. Let cool in muffin tin, then refrigerate at least 2 hours before topping with chocolate."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Spoon melted chocolate over cheesecake tops, then dip strawberries in melted chocolate and rest on top."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Let set until firm."
+        }
+      ],
+      "prepTime": "PT0S",
+      "cookTime": "PT0S",
+      "totalTime": "PT2H30M",
+      "recipeYield": "12",
+      "recipeCategory": [
+        "date night",
+        "food gift",
+        "Valentine's Day",
+        "dessert"
+      ],
+      "recipeCuisine": [
+        "Cake Cuisine",
+        "Cheesecake Cuisine",
+        "Semisweet Chocolate Cuisine",
+        "Berry Cuisine",
+        "Strawberry Cuisine",
+        "Sugar Cuisine",
+        "Cheese Cuisine",
+        "Cream Cheese Cuisine",
+        "Cracker Cuisine",
+        "Graham Cracker Cuisine",
+        "Cream Cuisine",
+        "Sour Cream Cuisine",
+        "Kosher Salt Cuisine",
+        "Butter Cuisine",
+        "Valentine's Day Recipe Cuisine",
+        "Muffin Tin Cuisine"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "calories": " 3478 Calories",
+        "fatContent": "229 g",
+        "saturatedFatContent": "123 g",
+        "transFatContent": "2 g",
+        "cholesterolContent": "803 mg",
+        "sodiumContent": "2518 mg",
+        "carbohydrateContent": "319 g",
+        "fiberContent": "20 g",
+        "sugarContent": "212 g",
+        "proteinContent": "50 g"
+      },
+      "image": [
+        {
+          "@type": "ImageObject",
+          "height": 1200,
+          "thumbnail": "https://hips.hearstapps.com/hmg-prod/images/chocolate-covered-strawberry-cheesecakes-horizontal-1674494122.jpg?crop=0.669xw:1.00xh;0.166xw,0&resize=100:*",
+          "url": "https://hips.hearstapps.com/hmg-prod/images/chocolate-covered-strawberry-cheesecakes-horizontal-1674494122.jpg?crop=0.669xw:1.00xh;0.166xw,0&resize=1200:*",
+          "width": 1200
+        },
+        {
+          "@type": "ImageObject",
+          "height": 900,
+          "thumbnail": "https://hips.hearstapps.com/hmg-prod/images/chocolate-covered-strawberry-cheesecakes-horizontal-1674494122.jpg?crop=0.669xw:1.00xh;0.166xw,0&resize=100:*",
+          "url": "https://hips.hearstapps.com/hmg-prod/images/chocolate-covered-strawberry-cheesecakes-horizontal-1674494122.jpg?crop=0.8894416804864567xw:1xh;center,top&resize=1200:*",
+          "width": 1200
+        },
+        {
+          "@type": "ImageObject",
+          "height": 675,
+          "thumbnail": "https://hips.hearstapps.com/hmg-prod/images/chocolate-covered-strawberry-cheesecakes-horizontal-1674494122.jpg?crop=0.669xw:1.00xh;0.166xw,0&resize=100:*",
+          "url": "https://hips.hearstapps.com/hmg-prod/images/chocolate-covered-strawberry-cheesecakes-horizontal-1674494122.jpg?crop=1xw:0.8432256059664388xh;center,top&resize=1200:*",
+          "width": 1200
+        }
+      ],
+      "url": "https://www.delish.com/cooking/recipe-ideas/a51437/chocolate-strawberry-cheesecakes-recipe/"
+    }
+  ],
+  "photo_urls": [
+    "https://hips.hearstapps.com/hmg-prod/images/chocolate-covered-strawberry-cheesecakes-horizontal-1674494122.jpg?crop=0.669xw:1.00xh;0.166xw,0&resize=1200:*",
+    "https://hips.hearstapps.com/hmg-prod/images/chocolate-covered-strawberry-cheesecakes-horizontal-1674494122.jpg?crop=0.8894416804864567xw:1xh;center,top&resize=1200:*",
+    "https://hips.hearstapps.com/hmg-prod/images/chocolate-covered-strawberry-cheesecakes-horizontal-1674494122.jpg?crop=1xw:0.8432256059664388xh;center,top&resize=1200:*",
+    "https://hips.hearstapps.com/hmg-prod/images/chocolate-covered-strawberry-cheesecakes-horizontal-1674494122.jpg?crop=1.00xw:0.751xh;0,0.100xh&resize=1200:*"
+  ],
+  "page_text": "Yields:\n12\nTotal Time:\n2 hrs 30 mins\nSave Print I made it\nIf you just can't make up your mind about what Valentine's Day dessert to make for a special someone this year, why not combine two for the best-of-both-worlds? These chocolate-covered strawberry cheesecakes combine two classic desserts—simple chocolate-covered strawberries and creamy cheesecake —into one bite-sized, mini treat .\nFor this recipe, we created our melted chocolate for our strawberries from a ganache made from melted semisweet chocolate, but you can use dark if that's more your thing. If you'd rather go classic and simple, use our chocolate-covered strawberries recipe as a guide to developing a simple melted chocolate for your strawberries.\nWant to make these ahead of time? No problem! Once prepared, store in an airtight container (where they won't touch each other too much) in your fridge for 2-3 days.\nMade this? Let us know how it went in the comments below!\nAdvertisement - Continue Reading Below\nMake this recipe faster with Cook Mode.\nDownload the Delish app for free!\nPrint I made it\nIngredients\nSee All Nutritional Information\n14 graham crackers, crushed\n4 Tbsp. melted butter\n1/4 tsp. kosher salt\n2 blocks cream cheese, softened\n2 large eggs\n1/2 cup sour cream\n1/4 cup sugar\n1 tsp. vanilla\nPinch of salt\n1 cup melted semisweet chocolate\n12 strawberries\nDirections\nStep 1 Preheat oven to 325º and line a 12-cup muffin tin with paper liners. Spray liners with cooking spray. In a large bowl, combine crushed graham crackers, melted butter, and salt and stir until completely moistened.\nStep 2 Press graham mixture into paper liners and set aside.\nStep 3 In a large bowl, beat cream cheese until light and fluffy. Add eggs, sour cream, sugar, vanilla, and salt and beat until combined. Pour filling over graham crusts.\nStep 4 Bake until center is slightly jiggly, 20 minutes. Let cool in muffin tin, then refrigerate at least 2 hours before topping with chocolate.\nStep 5 Spoon melted chocolate over cheesecake tops, then dip strawberries in melted chocolate and rest on top.\nStep 6 Let set until firm.\nI made it\nRate it\nPHOTO: RACHEL VANNI; FOOD STYLING: FRANCESCA ZANI\nAdvertisement - Continue Reading Below\nReaders Also Read\nClassic Chili\n40 mins\n45 Beyond-Cozy Winter Dinners\n46 Easy Bite-Sized Appetizer Recipes\n20 Best Slow-Cooker Chicken Recipes\nAdvertisement - Continue Reading Below\nGingerbread Cookies\n3 hrs 15 mins\nCreamy Tuscan Chicken\n45 mins\n35 Best Weeknight Chicken Dinners\nSimple Slow-Cooker & Crockpot Recipes\nCopycat Olive Garden Zuppa Toscana\n45 mins\nPrime Rib\n3 hrs 10 mins\n33 Best Weeknight Dinners\nBest Shepherd's Pie\n2 hrs\nAdvertisement - Continue Reading Below",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://www.delish.com/cooking/recipe-ideas/a51437/chocolate-strawberry-cheesecakes-recipe/"
+}

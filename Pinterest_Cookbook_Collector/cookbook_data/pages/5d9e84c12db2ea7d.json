@@ -1,0 +1,110 @@
+{
+  "recipe_id": "5d9e84c12db2ea7d",
+  "source_url": "http://www.spendwithpennies.com/recipe-bacon-brown-sugar-smokies/",
+  "boards": [
+    "Food"
+  ],
+  "pins": [
+    {
+      "board": "Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909823898457/",
+      "pin_title": "This may contain: bacon brown sugar smokies on a white plate"
+    }
+  ],
+  "collected_at": "2026-12-19T06:02:34.936366+00:00",
+  "page_title": "Brown Sugar Bacon Wrapped Smokies",
+  "publisher": "Spend With Pennies",
+  "canonical_hint": "https://www.spendwithpennies.com/recipe-bacon-brown-sugar-smokies/",
+  "recipe_data": [
+    {
+      "name": "Brown Sugar Bacon Wrapped Smokies",
+      "description": "These bacon wrapped smokies with brown sugar make a great appetizer. They&#39;re easy to make, can be prepared ahead of time and they freeze well.",
+      "author": {
+        "@id": "https://www.spendwithpennies.com/#/schema/person/1212dd6ee15c360b58032f7b23d46110"
+      },
+      "recipeIngredient": [
+        "1 pound bacon (1 package)",
+        "14 ounces mini smokies (1 package)",
+        "½ cup brown sugar",
+        "¼ teaspoon cayenne pepper (or to taste)"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Preheat oven to 425°F. Line a baking pan with foil.",
+          "name": "Preheat oven to 425°F. Line a baking pan with foil.",
+          "url": "https://www.spendwithpennies.com/recipe-bacon-brown-sugar-smokies/#wprm-recipe-135993-step-0-0"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Cut Bacon into thirds. Wrap 1 piece of bacon around each mini smokie and secure with a toothpick.",
+          "name": "Cut Bacon into thirds. Wrap 1 piece of bacon around each mini smokie and secure with a toothpick.",
+          "url": "https://www.spendwithpennies.com/recipe-bacon-brown-sugar-smokies/#wprm-recipe-135993-step-0-1"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Combine cayenne pepper and brown sugar and roll each smokie in the mixture. (Note: They can be frozen at this point)",
+          "name": "Combine cayenne pepper and brown sugar and roll each smokie in the mixture. (Note: They can be frozen at this point)",
+          "url": "https://www.spendwithpennies.com/recipe-bacon-brown-sugar-smokies/#wprm-recipe-135993-step-0-2"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Place on prepared pans and bake for 10 minutes.",
+          "name": "Place on prepared pans and bake for 10 minutes.",
+          "url": "https://www.spendwithpennies.com/recipe-bacon-brown-sugar-smokies/#wprm-recipe-135993-step-0-3"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Flip smokies and cook an additional 10 minutes or until bacon is crispy. (Add an extra 5 minutes if baking from frozen).",
+          "name": "Flip smokies and cook an additional 10 minutes or until bacon is crispy. (Add an extra 5 minutes if baking from frozen).",
+          "url": "https://www.spendwithpennies.com/recipe-bacon-brown-sugar-smokies/#wprm-recipe-135993-step-0-4"
+        }
+      ],
+      "prepTime": "PT10M",
+      "cookTime": "PT20M",
+      "totalTime": "PT30M",
+      "recipeYield": [
+        "12",
+        "12 servings"
+      ],
+      "recipeCategory": [
+        "Appetizer"
+      ],
+      "recipeCuisine": [
+        "American"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "calories": "242 kcal",
+        "carbohydrateContent": "11 g",
+        "proteinContent": "10 g",
+        "fatContent": "18 g",
+        "saturatedFatContent": "6 g",
+        "cholesterolContent": "48 mg",
+        "sodiumContent": "566 mg",
+        "sugarContent": "10 g",
+        "transFatContent": "1 g",
+        "fiberContent": "1 g",
+        "unsaturatedFatContent": "8 g",
+        "servingSize": "1 serving"
+      },
+      "image": [
+        "https://www.spendwithpennies.com/wp-content/uploads/2013/02/Brown-Sugar-Bacon-Smokies-21.jpg",
+        "https://www.spendwithpennies.com/wp-content/uploads/2013/02/Brown-Sugar-Bacon-Smokies-21-500x500.jpg",
+        "https://www.spendwithpennies.com/wp-content/uploads/2013/02/Brown-Sugar-Bacon-Smokies-21-500x375.jpg",
+        "https://www.spendwithpennies.com/wp-content/uploads/2013/02/Brown-Sugar-Bacon-Smokies-21-480x270.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://www.spendwithpennies.com/wp-content/uploads/2013/02/Brown-Sugar-Bacon-Smokies-21.jpg",
+    "https://www.spendwithpennies.com/wp-content/uploads/2013/02/Brown-Sugar-Bacon-Smokies-21-500x500.jpg",
+    "https://www.spendwithpennies.com/wp-content/uploads/2013/02/Brown-Sugar-Bacon-Smokies-21-500x375.jpg",
+    "https://www.spendwithpennies.com/wp-content/uploads/2013/02/Brown-Sugar-Bacon-Smokies-21-480x270.jpg",
+    "https://www.spendwithpennies.com/wp-content/uploads/2016/01/SpendWithPennies-Brown-Sugar-Bacon-Smokies-32.jpg"
+  ],
+  "page_text": "These bacon wrapped smokies with brown sugar make a great appetizer! They are easy to make and can easily be made ahead of time & they freeze well!\nThese bacon wrapped smokies with brown sugar are so yummy! Adding a hint of cayenne pepper makes them extra amazing!\nMy mom made these for my kids one day while she was here babysitting… and they LOVED them! So being Grandma, she made a whole entire huge bag of them and froze them for us to just pop into the oven when they wanted a few! Don’t worry though, big kids love these too… perfect with a grainy mustard and a cold beer on game day!\nYep, you can make these bacon wrapped appetizers ahead of time and pop ’em in the freezer. Bake them right from frozen when guests show up at your door (just add an extra 5 minutes to the cook time)!\nThings you’ll need for this recipe:\n* Toothpicks * Smokies * Bacon * Foil *\n5 from 163 votes\nAuthor Holly Nilsson\nBrown Sugar Bacon Wrapped Smokies\nAuthor Holly Nilsson\nServings 12 servings\nThese bacon wrapped smokies with brown sugar make a great appetizer. They're easy to make, can be prepared ahead of time and they freeze well.\nSave Saved Rate Print\nAdd to Favorites\nServings 12 servings\nPrep Time 10 minutes minutes\nCook Time 20 minutes minutes\nTotal Time 30 minutes minutes\nIngredients\n1x 2x 3x\n▢ 1 pound bacon 1 package\n▢ 14 ounces mini smokies 1 package\n▢ ½ cup brown sugar\n▢ ¼ teaspoon cayenne pepper or to taste\nInstructions\nPreheat oven to 425°F. Line a baking pan with foil.\nCut Bacon into thirds. Wrap 1 piece of bacon around each mini smokie and secure with a toothpick.\nCombine cayenne pepper and brown sugar and roll each smokie in the mixture. (Note: They can be frozen at this point)\nPlace on prepared pans and bake for 10 minutes.\nFlip smokies and cook an additional 10 minutes or until bacon is crispy. (Add an extra 5 minutes if baking from frozen).\nNotes\nNOTE: Do not mix the brown sugar with the smokies ON the foil lined pan because the excess brown sugar may burn. Rub the brown sugar on the smokies prior to putting them on the pan.\n5 from 163 votes\nNutrition Information\nCalories: 242 | Carbohydrates: 11 g | Protein: 10 g | Fat: 18 g | Saturated Fat: 6 g | Polyunsaturated Fat: 2 g | Monounsaturated Fat: 6 g | Trans Fat: 1 g | Cholesterol: 48 mg | Sodium: 566 mg | Potassium: 86 mg | Fiber: 1 g | Sugar: 10 g | Vitamin A: 31 IU | Vitamin C: 1 mg | Calcium: 23 mg | Iron: 1 mg\nNutrition information provided is an estimate and will vary based on cooking methods and brands of ingredients used.\nCourse Appetizer\nCuisine American\n© SpendWithPennies.com. Content and photographs are copyright protected. Sharing of this recipe is both encouraged and appreciated. Copying and/or pasting full recipes to any social media is strictly prohibited. Please view my photo use policy here .\nTried this recipe?\nMention @spendpennies and tag #spendwithpennies on Instagram!\nHere are a few more recipes you’ll love\n* Crab Rangoon * Popper Mini Egg Rolls * Fried Pickles *\nshare\nPin Facebook Tweet Email\nCategories:\nAppetizer Recipes , Recipes\nRecipes You'll Love\nCowboy Caviar\nJalapeno Popper Dip (Video)\nEasy Pickled Eggs (No Canning Required)\nJalapeno Poppers\nAbout the author\nHolly Nilsson is the creator of Spend With Pennies, where she creates easy, comforting recipes made for real life. She is also the author of the best selling cookbook “Everyday Comfort,” which delivers hearty, home-cooked meals designed for real life.\nSee more posts by Holly\nFree eBook!\nSubscribe to receive weekly recipes and get a FREE Bonus e-book: Quick & Easy Weeknight Meals!\nYou can unsubscribe anytime by clicking the “unsubscribe” link at the bottom of emails you receive.\n5 from 163 votes ( 145 ratings without comment )\nLeave a Reply Cancel reply\nComments\nCan these be baked and then kept in the crockpot for a party ? Thanks !\nReply\nThis should work just fine Nia. If you try it I would love to hear how it turns out!\nReply",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://www.spendwithpennies.com/recipe-bacon-brown-sugar-smokies/"
+}

@@ -1,0 +1,147 @@
+{
+  "recipe_id": "2c8ac9e157d3ba12",
+  "source_url": "https://thenovicechefblog.com/loaded-potato-and-meatloaf-casserole/",
+  "boards": [
+    "Food"
+  ],
+  "pins": [
+    {
+      "board": "Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909839674592/",
+      "pin_title": "This may contain: a piece of meat and cheese casserole on a plate"
+    }
+  ],
+  "collected_at": "2026-12-19T05:54:35.426118+00:00",
+  "page_title": "Loaded Potato and Meatloaf Casserole | The Novice Chef",
+  "publisher": "The Novice Chef",
+  "canonical_hint": "https://thenovicechefblog.com/loaded-potato-and-meatloaf-casserole/",
+  "recipe_data": [
+    {
+      "name": "Loaded Potato and Meatloaf Casserole",
+      "description": "Creamy homemade mashed potatoes top a moist and flavorful meatloaf in this easy casserole dinner. Bacon and cheddar make it even better! Yes, this Loaded Potato and Meatloaf Casserole checks all the boxes, and then some!",
+      "author": {
+        "@type": "Person",
+        "name": "Jessica - The Novice Chef"
+      },
+      "recipeIngredient": [
+        "1 ½ pounds lean ground beef or turkey",
+        "½ cup chopped white onion",
+        "1 tablespoon minced garlic",
+        "1 cup seasoned bread crumbs",
+        "1 tablespoon Worcestershire sauce",
+        "1 large egg (lightly beaten)",
+        "⅓ cup cottage cheese",
+        "½ cup BBQ sauce",
+        "2 pounds potatoes (peeled and diced)",
+        "½ cup butter",
+        "½ cup sour cream",
+        "½ cup warm milk (or half and half)",
+        "1 teaspoon kosher salt",
+        "1 teaspoon ground black pepper",
+        "6 slices thick bacon (cooked and crumbled)",
+        "1 ½ cups cheddar cheese (shredded)"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Preheat the oven to 375°F. Spray a 9x13 inch pan with nonstick cooking spray and set aside.",
+          "name": "Preheat the oven to 375°F. Spray a 9x13 inch pan with nonstick cooking spray and set aside.",
+          "url": "https://thenovicechefblog.com/loaded-potato-and-meatloaf-casserole/#wprm-recipe-60984-step-0-0"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "In a large mixing bowl, combine the hamburger, onion, garlic, bread crumbs, Worcestershire sauce, egg, cottage cheese, and BBQ sauce.",
+          "name": "In a large mixing bowl, combine the hamburger, onion, garlic, bread crumbs, Worcestershire sauce, egg, cottage cheese, and BBQ sauce.",
+          "url": "https://thenovicechefblog.com/loaded-potato-and-meatloaf-casserole/#wprm-recipe-60984-step-0-1"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Add the meatloaf into the pan, and spread it into an even layer. Place in the oven, and bake for 30 minutes.",
+          "name": "Add the meatloaf into the pan, and spread it into an even layer. Place in the oven, and bake for 30 minutes.",
+          "url": "https://thenovicechefblog.com/loaded-potato-and-meatloaf-casserole/#wprm-recipe-60984-step-0-2"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "While the meatloaf is cooking, add the potatoes to a pan and cover with water. Cook over medium heat until tender.",
+          "name": "While the meatloaf is cooking, add the potatoes to a pan and cover with water. Cook over medium heat until tender.",
+          "url": "https://thenovicechefblog.com/loaded-potato-and-meatloaf-casserole/#wprm-recipe-60984-step-0-3"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Drain the water from the potatoes, and add the butter. Beat with a hand mixer to combine. Add the sour cream, warm milk, salt, and pepper, and mix again to combine.",
+          "name": "Drain the water from the potatoes, and add the butter. Beat with a hand mixer to combine. Add the sour cream, warm milk, salt, and pepper, and mix again to combine.",
+          "url": "https://thenovicechefblog.com/loaded-potato-and-meatloaf-casserole/#wprm-recipe-60984-step-0-4"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Remove the meatloaf from the oven, and pour off any excess grease.",
+          "name": "Remove the meatloaf from the oven, and pour off any excess grease.",
+          "url": "https://thenovicechefblog.com/loaded-potato-and-meatloaf-casserole/#wprm-recipe-60984-step-0-5"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Spread the mashed potatoes over the meatloaf, then add the cheddar cheese and bacon bits.",
+          "name": "Spread the mashed potatoes over the meatloaf, then add the cheddar cheese and bacon bits.",
+          "url": "https://thenovicechefblog.com/loaded-potato-and-meatloaf-casserole/#wprm-recipe-60984-step-0-6"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Return the meatloaf into the oven for an additional 15 minutes, until the potatoes are hot and the cheese has melted.",
+          "name": "Return the meatloaf into the oven for an additional 15 minutes, until the potatoes are hot and the cheese has melted.",
+          "url": "https://thenovicechefblog.com/loaded-potato-and-meatloaf-casserole/#wprm-recipe-60984-step-0-7"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Remove the pan from the oven, and serve the meatloaf with your favorite sides.",
+          "name": "Remove the pan from the oven, and serve the meatloaf with your favorite sides.",
+          "url": "https://thenovicechefblog.com/loaded-potato-and-meatloaf-casserole/#wprm-recipe-60984-step-0-8"
+        }
+      ],
+      "prepTime": "PT30M",
+      "cookTime": "PT45M",
+      "totalTime": "PT30M",
+      "recipeYield": [
+        "8",
+        "8 Servings"
+      ],
+      "recipeCategory": [
+        "Beef"
+      ],
+      "recipeCuisine": [
+        "American"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "servingSize": "1",
+        "calories": "707 kcal",
+        "carbohydrateContent": "46 g",
+        "proteinContent": "44 g",
+        "fatContent": "38 g",
+        "saturatedFatContent": "19 g",
+        "transFatContent": "1 g",
+        "cholesterolContent": "186 mg",
+        "sodiumContent": "1089 mg",
+        "fiberContent": "4 g",
+        "sugarContent": "11 g",
+        "unsaturatedFatContent": "15 g"
+      },
+      "image": [
+        "https://thenovicechefblog.com/wp-content/uploads/2021/12/Loaded-Potato-and-Meatloaf-Casserole-1.jpeg",
+        "https://thenovicechefblog.com/wp-content/uploads/2021/12/Loaded-Potato-and-Meatloaf-Casserole-1-500x500.jpeg",
+        "https://thenovicechefblog.com/wp-content/uploads/2021/12/Loaded-Potato-and-Meatloaf-Casserole-1-500x375.jpeg",
+        "https://thenovicechefblog.com/wp-content/uploads/2021/12/Loaded-Potato-and-Meatloaf-Casserole-1-480x270.jpeg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://thenovicechefblog.com/wp-content/uploads/2021/12/Loaded-Potato-and-Meatloaf-Casserole-1.jpeg",
+    "https://thenovicechefblog.com/wp-content/uploads/2021/12/Loaded-Potato-and-Meatloaf-Casserole-1-500x500.jpeg",
+    "https://thenovicechefblog.com/wp-content/uploads/2021/12/Loaded-Potato-and-Meatloaf-Casserole-1-500x375.jpeg",
+    "https://thenovicechefblog.com/wp-content/uploads/2021/12/Loaded-Potato-and-Meatloaf-Casserole-1-480x270.jpeg",
+    "https://thenovicechefblog.com/wp-content/uploads/2022/08/Loaded-Potato-and-Meatloaf-Casserole-Image.jpg"
+  ],
+  "page_text": "Jump to Recipe\nCreamy homemade mashed potatoes top a moist and flavorful meatloaf in this decadent take on shepherd’s pie. Bacon and cheddar make it even better! Yes, this Loaded Potato and Meatloaf Casserole will make your weeknight meal a breeze!\nA Quick Meat-and-Potatoes Dinner with Tons of Flavor!\nQuestion: What do you get when you combine a hearty, barbecue-sauced meatloaf with buttery, loaded mashed potatoes?\nAnswer: Just about the perfect family dinner! This cheesy, bacon-topped casserole has all of the above. And it’s so easy to make, you won’t mind at all when your family asks for it again and again! A close cousin of shepherd’s pie, this easy casserole takes meat and potatoes to savory new heights. Yum!\nSo the next time you’re in need of a super-simple, yet fun dinner option that doesn’t take a lot of prep (and who doesn’t need one of those, approximately five nights per week!) reach for this recipe. Everyone will devour the tender, moist meatloaf with its topping of homemade mashed potatoes, melting cheese, and crispy bacon.\nTell Me More about This Meatloaf Casserole\nDefinitely: Loaded potato and meatloaf casserole is:\nFamily-Friendly\nEasy to Make\nQuick\nHearty\nCheesy\nFreezer-Friendly\nPerfect for Weeknights\nWhat Ingredients Do You Need?\nTo make this easy casserole, you mostly need basic pantry staples. However, there are some unusual twists, like cottage cheese in the meatloaf (trust me, you’re going to love it!), as well as BBQ sauce. Let’s take a closer look at each ingredient:\nFor the Meatloaf\nGround Meat: I usually go with lean hamburger in this recipe, but lean ground turkey is great as well.\nOnion: Chop up half an onion. Any kind of onion is fine.\nGarlic: Fresh garlic gives the brightest flavor, but if you’d rather use powdered garlic, that’s also good.\nBread Crumbs: Any seasoned breadcrumbs that you like will work. Don’t have breadcrumbs? You can also use crushed crackers, or even rolled oats. Don’t use steel-cut oats.\nWorcestershire Sauce: This classic condiment adds loads of savory flavor. A little goes a long way, though, so don’t overdo it or the whole meatloaf casserole will taste like nothing but Worcestershire!\nEgg: One large egg, lightly beaten, helps bind the meatloaf mixture together.\nCottage Cheese: Tangy cottage cheese adds flavor and a little creamy, melty oomph to each bite of meatloaf.\nBBQ Sauce: Any variety that you like is fine.\nFor the Loaded Potatoes\nPotatoes: Peel and dice up your potatoes. Russets are my go-to, but Yukon gold also make good mashed potatoes. My favorite garlic mashed potatoes would also be great in this casserole. You could also use store bought potatoes to save time.\nButter: Salted or unsalted is fine. If you use salted butter, you may want to adjust the amount of salt in the recipe.\nSour Cream: For the best results, have the sour cream at or close to room temperature.\nMilk: Warm up the milk before adding it to the potatoes. You can also use half and half.\nSalt and Pepper\nBacon: You’ll need just a few slices of thick bacon, cooked and crumbled. You can cook this on the stove while you cook the potatoes, or easily cook the bacon in the oven while the meatloaf bakes. Easy!\nCheese: Shredded cheddar cheese puts the finishing touch on this down-home meatloaf casserole.\nLet’s Make Loaded Potato and Meatloaf Casserole!\nThere are two basic components to this recipe: the meatloaf, and the mashed potatoes. Making both of these at the same time is easy! Then you just spread the potatoes over the meatloaf, top it with cheese and bacon, and melt!\nGet Ready to Cook! Before you get started cooking, set your oven to preheat. You will want it preheating to 375°F. Then grease a large baking dish (13×9) with butter, oil, or a little bit of nonstick cooking spray. Set the dish aside.\nMake the Meatloaf. In a large mixing bowl, combine all of the meatloaf ingredients, and mix them up with a big spoon or your hands. Don’t overmix, or the meatloaf will be tough. Place the meatloaf mixture in your greased baking dish, and press it into an even layer. Bake for 30 minutes.\nCook the Potatoes. While the meatloaf is cooking, place the potatoes in a medium saucepan, and cover them with water. You don’t have to use a lot of water—just enough to barely cover the potatoes. Turn the heat to medium, and bring the potatoes to a simmer. Cook them just until they’re tender, 10 to 15 minutes.\nMash the Potatoes. Once the potatoes are tender, drain all of the water out. Add the butter to the saucepan, and mash the potatoes. I like to use a hand mixer to mash my potatoes very smooth. Next, add the sour cream, warm milk, salt, and pepper, and mix again to combine.\nLayer the Potatoes, Cheese, and Bacon over the Meatloaf. Once the meatloaf has baked for half an hour, take it out of the oven. Carefully pour off any excess grease. Spread the mashed potatoes on top of the meatloaf, and then sprinkle cheddar cheese and bacon bits over the top of the potatoes.\nBake. Return the meatloaf casserole to the oven, and bake for 15 more minutes to melt the cheese and allow the flavors to meld.\nEnjoy! Serve the loaded potato and meatloaf casserole with your favorite sides for an easy meal!\nMy Favorite Tips!\nYou can truly make this flexible recipe your own, in so many ways! Here are my favorite tips for making this to suit your tribe.\nLow Carb Option: Top this casserole with mashed sweet potatoes or cauliflower, instead of regular potatoes, for a crazy-good dinner that’s lower in carbs.\nItalian: I like to barbecue in my meatloaf, but it’s also scrumptious with a little marinara instead! Sprinkle some oregano and basil in there for even more flavor.\nAdd Veggies: Give a nod to shepherd’s pie, and throw some peas and carrots on top of your meatloaf to add a layer of tasty vegetables (with practically no extra effort!).\nYummy Sides to Go with Meatloaf Casserole\nThis simple meatloaf casserole is really just about a one-dish meal, but I do usually like to make one veggie side. Here are a few easy favorites the whole family will love!\nAsparagus: Got ten minutes? Got fresh asparagus? Then you have to try this simple Air Fryer Asparagus with lemon and Parmesan! It’s so good, and so easy to make.\nCandied Carrots: The sweetness of classic Candied Carrots is always a welcome addition to the table around here. Kids and grownups alike love this one!\nSalad: A simple garden salad or Greek Salad makes a fresh, crisp pairing with meat and potatoes. Perfection!\nStoring and Reheating Leftovers\nTo refrigerate , cover the casserole well or place leftovers in airtight containers or bags. It will keep in the refrigerator for up to 5 days.\nTo freeze , wrap well or place in airtight containers. Freeze for up to three months. Thaw before reheating.\nReheat leftovers in an ovenproof dish at 375°F until heated through. Test several places in the casserole using an Instant Read thermometer, to make sure it is fully reheated.\nCan I Make This Potato and Meatloaf Casserole Ahead?\nSure! Loaded potato and meatloaf casserole is an excellent choice for storing and reheating. Just wrap it or store it as directed above, and make sure to thaw (if frozen) overnight in the refrigerator before reheating.\n4.4 from 171 votes\nPrint Pin Save Saved!\nLoaded Potato and Meatloaf Casserole\nYield: 8 Servings\nCreamy homemade mashed potatoes top a moist and flavorful meatloaf in this easy casserole dinner. Bacon and cheddar make it even better! Yes, this Loaded Potato and Meatloaf Casserole checks all the boxes, and then some!\nPrep 30 minutes minutes\nCook 45 minutes minutes\nTotal 30 minutes minutes\nIngredients\n▢ 1 ½ pounds lean ground beef or turkey\n▢ ½ cup chopped white onion\n▢ 1 tablespoon minced garlic\n▢ 1 cup seasoned bread crumbs\n▢ 1 tablespoon Worcestershire sauce\n▢ 1 large egg , lightly beaten\n▢ ⅓ cup cottage cheese\n▢ ½ cup BBQ sauce\n▢ 2 pounds potatoes , peeled and diced\n▢ ½ cup butter\n▢ ½ cup sour cream\n▢ ½ cup warm milk , or half and half\n▢ 1 teaspoon kosher salt\n▢ 1 teaspoon ground black pepper\n▢ 6 slices thick bacon , cooked and crumbled\n▢ 1 ½ cups cheddar cheese , shredded\nInstructions\nPreheat the oven to 375°F. Spray a 9×13 inch pan with nonstick cooking spray and set aside.\nIn a large mixing bowl, combine the hamburger, onion, garlic, bread crumbs, Worcestershire sauce, egg, cottage cheese, and BBQ sauce.\nAdd the meatloaf into the pan, and spread it into an even layer. Place in the oven, and bake for 30 minutes.\nWhile the meatloaf is cooking, add the potatoes to a pan and cover with water. Cook over medium heat until tender.\nDrain the water from the potatoes, and add the butter. Beat with a hand mixer to combine. Add the sour cream, warm milk, salt, and pepper, and mix again to combine.\nRemove the meatloaf from the oven, and pour off any excess grease.\nSpread the mashed potatoes over the meatloaf, then add the cheddar cheese and bacon bits.\nReturn the meatloaf into the oven for an additional 15 minutes, until the potatoes are hot and the cheese has melted.\nRemove the pan from the oven, and serve the meatloaf with your favorite sides.\nTried this recipe? Leave a comment and rating ! It only takes a minute and helps support our family-run blog.\nNotes\nStorage:\nFridge: Cover the casserole well, or place leftovers in airtight containers or bags, and store in the refrigerator for up to 5 days.\nFreezer: Wrap casserole well or place in airtight containers. Freeze for up to three months. Thaw before reheating.\nReheat: Place leftovers in an ovenproof dish at 375°F until heated through. Test several places in the casserole using an Instant Read thermometer, to make sure it is fully reheated.\nNutrition\nServing: 1 , Calories: 707 kcal , Carbohydrates: 46 g , Protein: 44 g , Fat: 38 g , Saturated Fat: 19 g , Polyunsaturated Fat: 15 g , Trans Fat: 1 g , Cholesterol: 186 mg , Sodium: 1089 mg , Fiber: 4 g , Sugar: 11 g\n© Jessica – The Novice Chef\nCuisine: American\nCategory: Beef\nAdd to Favorites\nCategories:\nBeef\nCasserole Recipes\nDinner Ideas\nFamily Recipes\nRecipes\nMore Casserole Recipes To Try\nMeatball Casserole – Ziti, cheese, sauce, and meatballs bake to perfection with no effort.\nDorito Casserole – The perfect party or potluck dish that I never end up with leftovers of.\nCheesy Chicken Spaghetti Casserole – This baked pasta dinner is perfect for feeding a big family.\nMac and Cheese Casserole – It’s supremely cheesy and perfect for special events.\nPost may contain affiliate links.\nPin\nShare\nTweet\nEmail",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://thenovicechefblog.com/loaded-potato-and-meatloaf-casserole/"
+}

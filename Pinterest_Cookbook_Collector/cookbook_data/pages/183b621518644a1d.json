@@ -1,0 +1,117 @@
+{
+  "recipe_id": "183b621518644a1d",
+  "source_url": "https://thatovenfeelin.com/black-beans-sausage-and-rice-skillet/",
+  "boards": [
+    "Food"
+  ],
+  "pins": [
+    {
+      "board": "Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909841186955/",
+      "pin_title": "Black Beans, Sausage and Rice Skillet"
+    }
+  ],
+  "collected_at": "2026-12-19T05:54:14.983589+00:00",
+  "page_title": "Black Beans, Sausage and Rice Skillet - That Oven Feelinmenu iconsearch icon",
+  "publisher": "That Oven Feelin",
+  "canonical_hint": "https://thatovenfeelin.com/black-beans-sausage-and-rice-skillet/",
+  "recipe_data": [
+    {
+      "name": "One-Pot Sausage and Rice Skillet",
+      "description": "One-pan Black Beans, Sausage and Rice Skillet—smoky, hearty, 30-minute dinner perfection. Easy weeknight meal, budget-friendly, gluten-free option, meal-prep ready.",
+      "author": {
+        "@id": "https://thatovenfeelin.com/#/schema/person/14d6c94b764e5a345d09c612d42935eb"
+      },
+      "recipeIngredient": [
+        "1 tablespoon olive oil",
+        "13 ounces smoked sausage, sliced into 1/4-inch coins",
+        "1 medium yellow onion, diced",
+        "1 red bell pepper, diced",
+        "3 cloves garlic, minced",
+        "1 cup long-grain white rice, rinsed and drained",
+        "2 cups low-sodium chicken broth",
+        "1 can (14.5 ounces) diced tomatoes, undrained",
+        "1 teaspoon paprika",
+        "1 teaspoon Italian seasoning",
+        "1/4 teaspoon red pepper flakes (optional, for heat)",
+        "1/2 teaspoon kosher salt (plus more to taste)",
+        "1/4 teaspoon ground black pepper",
+        "2 tablespoons chopped fresh parsley or sliced green onions (for serving)"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Warm the olive oil in a large lidded skillet over medium-high heat. Add the sliced sausage and cook, stirring occasionally, until browned on the edges, 3–4 minutes.",
+          "name": "Warm the olive oil in a large lidded skillet over medium-high heat. Add the sliced sausage and cook, stirring occasionally, until browned on the edges, 3–4 minutes.",
+          "url": "https://thatovenfeelin.com/black-beans-sausage-and-rice-skillet/#wprm-recipe-14332-step-0-0"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Add the diced onion and bell pepper. Cook until softened and lightly golden, 4–5 minutes, scraping up any browned bits from the pan.",
+          "name": "Add the diced onion and bell pepper. Cook until softened and lightly golden, 4–5 minutes, scraping up any browned bits from the pan.",
+          "url": "https://thatovenfeelin.com/black-beans-sausage-and-rice-skillet/#wprm-recipe-14332-step-0-1"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Stir in the garlic, paprika, Italian seasoning, red pepper flakes, salt, and pepper. Cook until fragrant, about 30 seconds.",
+          "name": "Stir in the garlic, paprika, Italian seasoning, red pepper flakes, salt, and pepper. Cook until fragrant, about 30 seconds.",
+          "url": "https://thatovenfeelin.com/black-beans-sausage-and-rice-skillet/#wprm-recipe-14332-step-0-2"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Add the rinsed rice and stir to coat it in the oil and seasonings for 30–60 seconds.",
+          "name": "Add the rinsed rice and stir to coat it in the oil and seasonings for 30–60 seconds.",
+          "url": "https://thatovenfeelin.com/black-beans-sausage-and-rice-skillet/#wprm-recipe-14332-step-0-3"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Pour in the chicken broth and the diced tomatoes with their juices. Stir well and bring the mixture to a full boil.",
+          "name": "Pour in the chicken broth and the diced tomatoes with their juices. Stir well and bring the mixture to a full boil.",
+          "url": "https://thatovenfeelin.com/black-beans-sausage-and-rice-skillet/#wprm-recipe-14332-step-0-4"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Reduce heat to low, cover, and simmer gently until the rice is tender and most of the liquid is absorbed, 15–18 minutes. Avoid stirring while it cooks.",
+          "name": "Reduce heat to low, cover, and simmer gently until the rice is tender and most of the liquid is absorbed, 15–18 minutes. Avoid stirring while it cooks.",
+          "url": "https://thatovenfeelin.com/black-beans-sausage-and-rice-skillet/#wprm-recipe-14332-step-0-5"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Remove from heat and rest, covered, for 5 minutes. Fluff with a fork, adjust salt and pepper to taste, and garnish with parsley or green onions. Serve hot.",
+          "name": "Remove from heat and rest, covered, for 5 minutes. Fluff with a fork, adjust salt and pepper to taste, and garnish with parsley or green onions. Serve hot.",
+          "url": "https://thatovenfeelin.com/black-beans-sausage-and-rice-skillet/#wprm-recipe-14332-step-0-6"
+        }
+      ],
+      "prepTime": "PT10M",
+      "cookTime": "PT25M",
+      "totalTime": "PT35M",
+      "recipeYield": [
+        "4",
+        "4 servings"
+      ],
+      "recipeCategory": [
+        "Dinner",
+        "Main Course"
+      ],
+      "recipeCuisine": [
+        "American"
+      ],
+      "image": [
+        "https://thatovenfeelin.com/wp-content/uploads/2025/09/Black-Beans-Sausage-and-Rice-Skillet-1.png",
+        "https://thatovenfeelin.com/wp-content/uploads/2025/09/Black-Beans-Sausage-and-Rice-Skillet-1-500x500.png",
+        "https://thatovenfeelin.com/wp-content/uploads/2025/09/Black-Beans-Sausage-and-Rice-Skillet-1-500x375.png",
+        "https://thatovenfeelin.com/wp-content/uploads/2025/09/Black-Beans-Sausage-and-Rice-Skillet-1-480x270.png"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://thatovenfeelin.com/wp-content/uploads/2025/09/Black-Beans-Sausage-and-Rice-Skillet-1.png",
+    "https://thatovenfeelin.com/wp-content/uploads/2025/09/Black-Beans-Sausage-and-Rice-Skillet-1-500x500.png",
+    "https://thatovenfeelin.com/wp-content/uploads/2025/09/Black-Beans-Sausage-and-Rice-Skillet-1-500x375.png",
+    "https://thatovenfeelin.com/wp-content/uploads/2025/09/Black-Beans-Sausage-and-Rice-Skillet-1-480x270.png"
+  ],
+  "page_text": "One-pan Black Beans, Sausage and Rice Skillet—smoky, hearty, 30-minute dinner perfection. Easy weeknight meal, budget-friendly, gluten-free option, meal-prep ready.\nMeet your new weeknight hero: a Black Beans, Sausage and Rice Skillet that’s bold, cozy, and wildly versatile. This one-pan dinner layers smoky sausage, fluffy rice, and creamy black beans with Tex-Mex vibes in under 30 minutes. It’s the kind of family-friendly rice skillet that shows up when you need dinner fast—and still tastes like you tried. If you love a classic sausage and rice recipe but want a little extra protein and fiber, this version is your upgrade. Hungry? Let’s dig into what makes this one-pot sausage and rice truly special.\nWhat Makes This Black Beans, Sausage and Rice Skillet Special?\nWhy you’ll love it: It’s a one-pan rice and beans dinner with big flavor, easy steps, and tons of ways to make it your own—think Cajun, Tex-Mex, or mild and kid-friendly.\nOne-pan convenience: Fewer dishes, more dinner. A true one-skillet sausage and rice recipe for busy nights.\n30-minute meal: Weeknight-friendly and faster than takeout. Perfect for an easy dinner with rice and sausage.\nProtein + fiber boost: Black beans add satiety and nutrients to this sausage and rice skillet without extra work.\nBudget-friendly pantry win: Uses staples like canned beans, rice, and broth. Great for meal planning.\nCustomizable heat: Make it Cajun, Tex-Mex, or mild. Add jalapeño or hot sauce for a spicy sausage and rice skillet.\nGluten-free + dairy-free option: Naturally gluten-free when using GF sausage and broth; skip cheese or use dairy-free cheese.\nMeal-prep ready: Reheats perfectly for lunches. This is a rock-solid meal prep rice bowl.\nKid-approved comfort: Smoky sausage, fluffy rice, sweet peppers—familiar flavors, cozy texture.\nWant to save this recipe?\nJust drop your email here and I'll send it right away! Plus you'll get new recipes from me every week. Yes please!\nIngredient Notes\nHere’s what to grab: No amounts here—just smart notes so you can shop your pantry and swap with confidence for this smoked sausage and rice dish.\nSmoked sausage: Andouille for heat, kielbasa for mild, or chicken/turkey sausage for lighter. Slice into coins for quick browning.\nRice: Long-grain white or jasmine works best for a fluffy, one-pot rice skillet. Brown rice takes longer; see tips below.\nBlack beans: Canned, drained, and rinsed for clean flavor. Pinto or kidney beans also work.\nOnion + bell pepper: The aromatic base. Red or green pepper both shine here.\nGarlic: Freshly minced for punchy, savory depth.\nTomato paste: Concentrated umami and color; a little goes a long way.\nDiced tomatoes or tomatoes with green chiles (optional): Adds moisture and gentle tang.\nBroth: Chicken or vegetable. Low-sodium helps you control seasoning in your sausage and rice.\nSpices: Cumin, smoked paprika, oregano, chili powder or Cajun seasoning for a Tex-Mex/Cajun vibe. Add a pinch of coriander if you have it.\nCorn (optional): Sweet pop and color—frozen or canned works.\nLime: Brightens everything at the end. Lemon works in a pinch.\nCilantro or green onions: Fresh finish and color.\nOlive oil or avocado oil: For sautéing and sausage browning.\nSea salt + black pepper: Season in layers for the best flavor.\nCheese (optional): Monterey Jack, pepper jack, or cheddar for a melty finish.\nHow To Make Black Beans, Sausage and Rice Skillet\nGame plan: Brown sausage, build flavor with aromatics and spices, simmer rice, then fold in beans and finish with fresh lime and herbs. This is a true one-pot sausage and rice recipe you’ll come back to again and again.\nBrown the sausage: Heat oil in a large skillet (with lid) over medium-high. Add sliced smoked sausage and cook until the edges crisp and brown. Remove to a plate, leaving the flavorful fat behind.\nSauté aromatics: Add onion and bell pepper with a pinch of salt. Cook until softened and lightly golden, 4–5 minutes. Stir in garlic; cook 30 seconds until fragrant.\nBloom spices: Stir in tomato paste, cumin, smoked paprika, oregano, and chili powder/Cajun seasoning. Cook 1 minute to toast and deepen flavor.\nToast the rice: Add uncooked rice; stir to coat in the tomato-spice mixture for 30–60 seconds. This helps keep grains separate in your rice skillet.\nDeglaze and simmer: Pour in broth (and diced tomatoes if using), scraping up browned bits. Return sausage to the pan. Bring to a gentle simmer.\nCover and cook: Reduce heat to low, cover tightly, and cook until rice is tender and liquid is absorbed (about 15 minutes for long-grain white; avoid lifting the lid).\nAdd beans and corn: Stir in rinsed black beans and corn. Cover and let steam on low 3–4 minutes to warm through.\nFinish and serve: Turn off heat. Rest 5 minutes. Fluff with a fork, squeeze in lime juice, and fold in cilantro/green onions. Taste and adjust salt/pepper. Top with cheese if you like.\nPro Tips\nRinse your rice: A quick rinse removes excess starch and helps prevent gumminess.\nMind the ratio: For most long-grain white rice: ~1 cup rice to 1.5 cups liquid in a covered skillet. Adjust if using tomatoes (they add moisture).\nNo peeking: Keeping the lid on traps steam so your one-pot rice cooks evenly.\nIf rice is underdone: Add 2–3 tablespoons hot broth, cover, and cook on low 3 more minutes.\nIf it’s too wet: Uncover and let it sit on low heat 2–3 minutes to evaporate excess liquid.\nGet that sear: Browning sausage first builds the savory base you want in a smoked sausage and rice skillet.\nInstant Pot option: Sauté sausage, aromatics, and spices; stir in rice and broth. Pressure cook 3 minutes (white rice), 10 minutes (brown rice), natural release 10. Stir in beans at the end.\nBrown rice swap: Use 1.75–2x liquid; simmer 35–40 minutes on low. Add beans during the last 10 minutes so they don’t blow out.\nOven method: After toasting rice and adding liquid, cover and bake at 375°F (190°C) for 20–22 minutes. Fold in beans; rest 5 minutes.\nStorage & Reheating\nMake it once, love it all week: This sausage, rice, and black beans skillet is a meal-prep superstar.\nFridge: Store in airtight containers up to 4 days. Great for grab-and-go lunches.\nFreeze: Cool completely; portion and freeze up to 2 months. Thaw in the fridge overnight.\nReheat on stovetop: Warm in a skillet over medium with a splash of broth or water until steamy.\nMicrowave: Cover loosely and heat in 60–90 second bursts, stirring in between. Add a squeeze of lime to wake it up.\nRevive dry leftovers: Stir in a teaspoon of olive oil or a spoonful of salsa for moisture and flavor.\nVariations & Substitutions\nMake it your way: These easy twists keep dinner exciting and help you use what you have.\nCajun-style: Use andouille and Cajun seasoning; finish with parsley instead of cilantro. Spicy sausage and rice for the win.\nTex-Mex: Add chipotle in adobo and a handful of pepper jack; top with avocado and pico.\nSpanish-inspired: Swap in Spanish chorizo and add extra smoked paprika; finish with olives if you’re into it.\nVeggie-friendly: Use plant-based sausage and veggie broth. Keep it dairy-free or sprinkle dairy-free cheese.\nLighter option: Chicken or turkey sausage, and add extra bell peppers or zucchini.\nBean swap: Pinto or kidney beans work; even chickpeas for a nutty twist.\nRice alternatives: Quinoa (same method, 15 minutes) or cauliflower rice (stir in at the end and cook 3–4 minutes).\nAdd greens: Fold in baby spinach or kale in the last 2 minutes until wilted.\nCheesy finish: Monterey Jack melts like a dream. For dairy-free, try shredded vegan cheese.\nLow-sodium: Use low-sodium broth and taste as you go—smoked sausage can be salty.\nBig flavor, small effort—this Black Beans, Sausage and Rice Skillet nails that sweet spot between comfort food and smart eating. It’s a one-skillet dinner that actually earns a spot in the weekly rotation: fast, flexible, and seriously satisfying. If you cook one new recipe this week, let this be the one.\nFAQ\nWhat kind of rice works best for sausage and rice?\nLong-grain white or jasmine gives the fluffiest texture in a one-pot sausage and rice skillet. Brown rice works too—just add more liquid and time (see tips above).\nCan I make this gluten-free?\nYes. Use certified gluten-free smoked sausage and broth. The rest of the ingredients are naturally gluten-free. Skip cheese or use a GF, DF cheese if needed.\nHow do I keep the rice from getting mushy?\nRinse your rice, toast it briefly in the pan, and stick to the 1:1.5 rice-to-liquid guideline for white rice. Keep the lid on and avoid stirring during the simmer.\nCan I use different beans?\nTotally. Pinto, kidney, or even chickpeas will work in this sausage and rice dinner. Just drain and rinse before adding so the flavors stay bright and clean.\nIs this good for meal prep?\n10/10. It keeps 4 days in the fridge and reheats beautifully. Pack with lime wedges and hot sauce for a killer lunch bowl.\nCan I make it spicier (or not spicy at all)?\nMake it yours! For heat: andouille, jalapeño, chipotle, or hot sauce. For mild: kielbasa and skip the spicy seasonings; add sweet bell peppers for balance.\nWhat if I only have frozen sausage?\nThaw it quickly in cool water or slice partially thawed and brown a bit longer. The sear matters—it’s the base of flavor for this skillet rice recipe.\nCan I add cheese?\nYes! Stir in a handful of Monterey Jack or cheddar at the end and cover 1–2 minutes to melt. Or keep it dairy-free—still amazing.\nRecipe Card\nOne-Pot Sausage and Rice Skillet\nOne-pan Black Beans, Sausage and Rice Skillet—smoky, hearty, 30-minute dinner perfection. Easy weeknight meal, budget-friendly, gluten-free option, meal-prep ready.\nNo ratings yet\nPrint Pin Rate\nCourse: Dinner, Main Course\nCuisine: American\nKeyword: one pot, sausage and rice, skillet dinner, weeknight meal\nPrep Time: 10 minutes minutes\nCook Time: 25 minutes minutes\nTotal Time: 35 minutes minutes\nServings: 4 servings\nCook Mode Prevent your screen from going dark\nEquipment\n▢\nLarge skillet with lid\n▢\nChef's knife\n▢\nCutting board\n▢\nMeasuring cups and spoons\n▢\nWooden spoon\nIngredients\n1x 2x 3x\nIngredients\n▢ 1 tablespoon olive oil\n▢ 13 ounces smoked sausage, sliced into ¼-inch coins\n▢ 1 medium yellow onion, diced\n▢ 1 red bell pepper, diced\n▢ 3 cloves garlic, minced\n▢ 1 cup long-grain white rice, rinsed and drained\n▢ 2 cups low-sodium chicken broth\n▢ 1 can (14.5 ounces) diced tomatoes, undrained\n▢ 1 teaspoon paprika\n▢ 1 teaspoon Italian seasoning\n▢ ¼ teaspoon red pepper flakes optional, for heat\n▢ ½ teaspoon kosher salt plus more to taste\n▢ ¼ teaspoon ground black pepper\n▢ 2 tablespoons chopped fresh parsley or sliced green onions for serving\nInstructions\nWarm the olive oil in a large lidded skillet over medium-high heat. Add the sliced sausage and cook, stirring occasionally, until browned on the edges, 3–4 minutes.\nAdd the diced onion and bell pepper. Cook until softened and lightly golden, 4–5 minutes, scraping up any browned bits from the pan.\nStir in the garlic, paprika, Italian seasoning, red pepper flakes, salt, and pepper. Cook until fragrant, about 30 seconds.\nAdd the rinsed rice and stir to coat it in the oil and seasonings for 30–60 seconds.\nPour in the chicken broth and the diced tomatoes with their juices. Stir well and bring the mixture to a full boil.\nReduce heat to low, cover, and simmer gently until the rice is tender and most of the liquid is absorbed, 15–18 minutes. Avoid stirring while it cooks.\nRemove from heat and rest, covered, for 5 minutes. Fluff with a fork, adjust salt and pepper to taste, and garnish with parsley or green onions. Serve hot.\nNotes\nRinse the rice to remove extra starch and keep the grains fluffy. If the rice isn’t tender when the liquid is mostly absorbed, add 1–2 tablespoons of water, cover, and cook a few minutes more. For brown rice, add extra broth and increase the simmer time to about 40–45 minutes. Want more heat? Use andouille sausage or add a pinch of cayenne. Leftovers keep 3–4 days refrigerated; reheat with a splash of broth. This dish also freezes well for up to 3 months.\nTried this recipe? Mention @ThatOvenFeelin or tag #ThatOvenFeelin !\nKeep the one-pan magic going: Explore more easy dinners on That Oven Feelin , or browse related ideas: skillet dinners , rice recipes , black bean recipes , meal prep , and 30-minute meals .\nMore Main Dishes\nCrockpot Chicken Fajitas (Easy Set-and-Forget Recipe)\nFettuccine Carbonara\nCabbage Roll Skillet Recipe\nChicken and Dressing Casserole\nLeave a Comment Cancel reply",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://thatovenfeelin.com/black-beans-sausage-and-rice-skillet/"
+}

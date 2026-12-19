@@ -1,0 +1,17 @@
+{
+  "recipe_id": "a1300d2d2dd3c8ef",
+  "source_url": "http://www.positivelysplendid.com/2013/09/pecan-cheesecake-squares.html",
+  "boards": [
+    "Desserts"
+  ],
+  "pins": [
+    {
+      "board": "Desserts",
+      "pin_url": "https://www.pinterest.com/pin/183169909818973831/",
+      "pin_title": "This may contain: two pieces of pecan cheesecake squares on a wooden table with the title overlay"
+    }
+  ],
+  "collected_at": "2026-12-19T06:43:54.221406+00:00",
+  "status": "fetch_error",
+  "error": "Publisher returned HTTP 500"
+}

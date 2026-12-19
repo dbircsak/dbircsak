@@ -1,0 +1,124 @@
+{
+  "recipe_id": "1e61872fcc32b829",
+  "source_url": "https://www.saltysidedish.com/salami-roses/",
+  "boards": [
+    "Food"
+  ],
+  "pins": [
+    {
+      "board": "Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909838959680/",
+      "pin_title": "This may contain: how to make appetizers with meat and cheese on skewers - step by step instructions"
+    }
+  ],
+  "collected_at": "2026-12-19T05:54:45.045544+00:00",
+  "page_title": "Salami Roses with Mozzarella Balls (Viral) | Salty Side DishPinterestFacebookExpandExpandExpandExpandExpandExpandsearchSearchsearchSearchPreviousContinue",
+  "publisher": "Salty Side Dish",
+  "canonical_hint": "https://www.saltysidedish.com/salami-roses/",
+  "recipe_data": [
+    {
+      "name": "Salami Rose Appetizer (TikTok Viral)",
+      "description": "Salami Roses with Mozzarella Balls is a great viral appetizer recipe. Learn how to make meat roses and serve them up for a stunning snack board display.",
+      "author": {
+        "@id": "https://www.saltysidedish.com/#/schema/person/2d22b3b5449aa4ada70f8e13fab9ea5e"
+      },
+      "recipeIngredient": [
+        "8 oz. Mozzarella Balls (drained of water)",
+        "6 oz. Salami",
+        "fresh mint leaves",
+        "everything bagel seasoning"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "To make roses, place two salami pieces next to each other, overlapping slightly.",
+          "name": "To make roses, place two salami pieces next to each other, overlapping slightly.",
+          "url": "https://www.saltysidedish.com/salami-roses/#wprm-recipe-32510-step-0-0"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Fold in half lengthwise, so you have \"two hills\" and a flat bottom of the salami.",
+          "name": "Fold in half lengthwise, so you have \"two hills\" and a flat bottom of the salami.",
+          "url": "https://www.saltysidedish.com/salami-roses/#wprm-recipe-32510-step-0-1"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Beginning with one end, roll the salami, and you'll end with a rose. ",
+          "name": "Beginning with one end, roll the salami, and you'll end with a rose. ",
+          "url": "https://www.saltysidedish.com/salami-roses/#wprm-recipe-32510-step-0-2"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Slide one mozzarella ball onto a skewer.",
+          "name": "Slide one mozzarella ball onto a skewer.",
+          "url": "https://www.saltysidedish.com/salami-roses/#wprm-recipe-32510-step-0-3"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Add 1-2 mint leaves, followed by a salami rose.",
+          "name": "Add 1-2 mint leaves, followed by a salami rose.",
+          "url": "https://www.saltysidedish.com/salami-roses/#wprm-recipe-32510-step-0-4"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Add 1-2 additional mint leaves and one more mozzarella ball.",
+          "name": "Add 1-2 additional mint leaves and one more mozzarella ball.",
+          "url": "https://www.saltysidedish.com/salami-roses/#wprm-recipe-32510-step-0-5"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Sprinkle with everything bagel seasoning. ",
+          "name": "Sprinkle with everything bagel seasoning. ",
+          "url": "https://www.saltysidedish.com/salami-roses/#wprm-recipe-32510-step-0-6"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Serve immediately or cover and refrigerate until ready to serve. ",
+          "name": "Serve immediately or cover and refrigerate until ready to serve. ",
+          "url": "https://www.saltysidedish.com/salami-roses/#wprm-recipe-32510-step-0-7"
+        }
+      ],
+      "prepTime": "PT5M",
+      "recipeYield": [
+        "12",
+        "12 salami skewers"
+      ],
+      "recipeCategory": [
+        "Appetizer Recipes",
+        "TikTok Recipes"
+      ],
+      "recipeCuisine": [
+        "American"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "servingSize": "2 skewers",
+        "calories": "105 kcal",
+        "carbohydrateContent": "0.2 g",
+        "proteinContent": "7 g",
+        "fatContent": "9 g",
+        "saturatedFatContent": "3 g",
+        "cholesterolContent": "18 mg",
+        "sodiumContent": "334 mg",
+        "unsaturatedFatContent": "3 g"
+      },
+      "image": [
+        "https://www.saltysidedish.com/wp-content/uploads/2022/11/salami-rose-skewers-tutorial-1.jpg",
+        "https://www.saltysidedish.com/wp-content/uploads/2022/11/salami-rose-skewers-tutorial-1-500x500.jpg",
+        "https://www.saltysidedish.com/wp-content/uploads/2022/11/salami-rose-skewers-tutorial-1-500x375.jpg",
+        "https://www.saltysidedish.com/wp-content/uploads/2022/11/salami-rose-skewers-tutorial-1-480x270.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://www.saltysidedish.com/wp-content/uploads/2022/11/salami-rose-skewers-tutorial-1.jpg",
+    "https://www.saltysidedish.com/wp-content/uploads/2022/11/salami-rose-skewers-tutorial-1-500x500.jpg",
+    "https://www.saltysidedish.com/wp-content/uploads/2022/11/salami-rose-skewers-tutorial-1-500x375.jpg",
+    "https://www.saltysidedish.com/wp-content/uploads/2022/11/salami-rose-skewers-tutorial-1-480x270.jpg",
+    "https://www.saltysidedish.com/wp-content/uploads/2022/11/salami-rose-skewers-tutorial.jpg"
+  ],
+  "page_text": "This post may contain affiliate links from our partners. Please read the Privacy Policy & Cookie Policy.\nThere is no doubt that salami makes a perfect appetizer , and with this awesome hack to turn salami pieces into a rose, your next charcuterie board display will be divine – and delicious.\nThe Salami Rose tutorial below will show you how to make meat roses that can be duplicated with any other appetizer meats and make your holiday boards stand out.\nWhy you will love making Salami Roses!\nWhether making this fun appetizer for a charcuterie board or serving up to guests at a party, salami roses with mozzarella balls are more than just a decoration.\nThese itty bitty meat roses are quick to make (just a minute or so!) and great use of cold cuts.\nHoliday fun without the work – Maybe a little over the top, but these fancy-looking meat roses are a great way to impress and a stunning addition to a tray.\nTikTok Salami Roses for the win!\nWe learned about this amazing TikTok Viral food hack from creator @Kampers_Kitchen . You can see the entire food video below:\nOur thoughts on this Viral Recipe – You know what’s delicious, this…but with Everything Bagel Seasoning ! I love this type of cheese, but I always feel like it needs salt!\nSo this seasoning was perfect for it. Plus, everything bagel has a lot of organic feel to this display and ties in a fancy authentic look and feel.\nIngredients:\n“cherry size” fresh mozzarella balls , drained – my mozzarella said Fresh Mozzarella, Ciliegine “cherry Size” on the tub.\nSalami – My salami was Italian dry salami, 5oz, and I didn’t get the deli salami as that’s probably 3-3-1/2″ around. This salami is 2 or 2.5″, which I think is necessary for the “roses” on this small toothpick skewer. These are also bigger than the pepperoni you’d buy in the package.\nfresh mint leaves\neverything bagel seasoning\nHow to make a Salami Rose.\nTo make roses, place two slices of salami pieces next to each other, overlapping slightly.\nFold in half lengthwise, so you have “two hills” and a flat bottom of the salami.\nBeginning with one end, roll the pieces of salami, and you’ll end with a rose.\nTo assemble on skewers: Slide one mozzarella ball onto a skewer.\nAdd 1-2 mint leaves, followed by a salami rose.\nAdd 1-2 additional mint leaves and one more mozzarella ball.\nSprinkle with everything bagel seasoning .\nServe salami flowers immediately on grazing boards or cover and refrigerate until ready to serve.\nExpert Charcuterie Board Tips\nServe these beautiful salami slices with a wine glass or champagne flute of your favorite beverage. The rose shape pairs perfectly on snack boards in just a couple of minutes.\nTry this simple charcuterie board idea for a beautiful rose with other cold meats! Make sure they have a circle shape and are a large enough slice of meat to get a nice roll.\nFor meats that are not the right shape, use a circle cookie cutter or biscuit cutter. Stiffer meats like pepperoni and cured meats like prosciutto or Canadian bacon are all great meat options for a nice decorative touch with minimal effort.\nCommon pairings to serve salami rosettes with are fresh fruit, chocolate dipping sauce , nuts ( I prefer almonds and pecans ), cheese slices, and adding board with crackers. Anything you can serve on an appetizer platter can go well.\nRelated Viral Appetizer Recipes\nJalapeno Poppers are a great appetizer for nearly any occasion – or whip up stuffed jalapenos in an air fryer for a treat for one!\nBring on the apple slices or graham crackers; a peanut butter cream cheese ball is perfection in the fall.\nBacon is great for toppings, but it also can make finger food for snack boards! Try making twisted bacon for an on-the-go grab crunch.\nSee all of our tiktok recipes here or our entire site dedicated to viral recipes over here.\n5 from 2 votes\nclick the stars to rate!\nSalami Rose Appetizer (TikTok Viral)\nAuthor Trisha Haas – Salty Side Dish\nPrep Time 5 minutes mins\n12 salami skewers\nPrint Recipe\nPin Recipe\nRate Recipe\nSave Recipe Saved!\nSalami Roses with Mozzarella Balls is a great viral appetizer recipe. Learn how to make meat roses and serve them up for a stunning snack board display.\nCook Mode Prevent your screen from going dark\nIngredients\n1x 2x 3x\n▢ 8 oz. Mozzarella Balls drained of water\n▢ 6 oz. Salami\n▢ fresh mint leaves\n▢ everything bagel seasoning\nInstructions\nTo make roses, place two salami pieces next to each other, overlapping slightly.\nFold in half lengthwise, so you have \"two hills\" and a flat bottom of the salami.\nBeginning with one end, roll the salami, and you'll end with a rose.\nSlide one mozzarella ball onto a skewer.\nAdd 1-2 mint leaves, followed by a salami rose.\nAdd 1-2 additional mint leaves and one more mozzarella ball.\nSprinkle with everything bagel seasoning.\nServe immediately or cover and refrigerate until ready to serve.\nNotes\nNotes on ingredients – My salami was: Italian dry salami, 5oz, and my mozzarella said Fresh Mozzarella, Ciliegine “cherry Size” on the tub. I didn’t get the deli salami as that’s probably 3-3-1/2″ around. This salami is 2 or 2.5″, which I think is necessary for the “roses” on this small toothpick skewer. These are also bigger than the pepperoni you’d buy in the package.\nToggle Nutrition Info.\nNutrition\nServing: 2 skewers | Calories: 105 kcal | Carbohydrates: 0.2 g | Protein: 7 g | Fat: 9 g | Saturated Fat: 3 g | Polyunsaturated Fat: 1 g | Monounsaturated Fat: 2 g | Cholesterol: 18 mg | Sodium: 334 mg | Potassium: 54 mg | Calcium: 69 mg | Iron: 0.2 mg\nNutritional Disclaimer: The nutritional data provided here is auto-calculated and intended for your convenience only. As it’s generated via automation, its accuracy may be compromised. For precise nutritional insight, please compute the values utilizing the actual ingredients in your recipe through your chosen nutrition calculator or application.\nSharing of this recipe is encouraged and appreciated. Copying of full recipe to any social media is prohibited.\nDid You Make This Recipe?\nMake sure to follow Salty Side Dish on Pinterest and rate the recipe here and make sure to leave a comment below!\n5 from 2 votes\n5 from 2 votes ( 2 ratings without comment )\nLeave A Comment Cancel reply\n4 Comments\nWhat size are your skewers?\nReply\nWe used a small toothpick skewer, about 4 inches. You can really use any size you like focusing on the rose or adding extra leaves and mozzarella balls. Since its not an appetizer that has to be cooked, the assembly is more about your creativity.\nHow far in advanced can these be made? We are preparing for a wedding and want to make these. But everything must be nearly done if not fully completed before packing and moving 2 days ahead. There will be maybe 4 people preparing foods, decorating, setting up tables, chairs, etc. Of course then tending to the food and drinks. Not to mention full clean up afterwards.\nReply\nI havent tested these for 2 days. I would suggest just making a few quick ones and putting in fridge and seeing how they hold up with your transfer. My instinct says it should be fine but my worry mainly is the wilting of the leaves.",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://www.saltysidedish.com/salami-roses/"
+}

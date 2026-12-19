@@ -1,0 +1,89 @@
+{
+  "recipe_id": "c1783fce0a87011b",
+  "source_url": "https://life-in-the-lofthouse.com/teriyaki-chicken-casserole/",
+  "boards": [
+    "Food"
+  ],
+  "pins": [
+    {
+      "board": "Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909839643431/",
+      "pin_title": "This may contain: this is an image of a casserole with chicken and broccoli in it"
+    }
+  ],
+  "collected_at": "2026-12-19T05:54:38.375281+00:00",
+  "page_title": "Teriyaki Chicken Casserole - Life In The LofthouseFacebookInstagramPinterestYouTubeSearchExpandExpandExpandExpandToggle MenuExpandExpandExpandExpandSearchToggle Menu CloseSearch",
+  "publisher": "Life In The Lofthouse",
+  "canonical_hint": "https://life-in-the-lofthouse.com/teriyaki-chicken-casserole/",
+  "recipe_data": [
+    {
+      "name": "Teriyaki Chicken Casserole",
+      "description": "Teriyaki Chicken Casserole is full of savory chicken, rice and vegetables. The teriyaki sauce gives it outstanding flavor!",
+      "author": {
+        "@id": "https://life-in-the-lofthouse.com/#/schema/person/d1c491fa266894b69aaf82201d27ef92"
+      },
+      "recipeIngredient": [
+        "3/4 cup low-sodium soy sauce",
+        "1/2 cup water",
+        "1/4 cup brown sugar",
+        "1/2 teaspoon ground ginger",
+        "1/2 teaspoon minced garlic",
+        "2 Tablespoons cornstarch + 2 Tablespoons water",
+        "1 pound boneless skinless chicken breasts",
+        "1 bag (12 ounces) refrigerated stir-fry vegetables (broccoli, carrots, snow peas, etc.) (steamed)",
+        "3 cups cooked brown or white rice"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Preheat oven to 350° F. Spray a 9x13-inch baking pan with non-stick spray.",
+          "name": "Preheat oven to 350° F. Spray a 9x13-inch baking pan with non-stick spray.",
+          "url": "https://life-in-the-lofthouse.com/teriyaki-chicken-casserole/#wprm-recipe-17955-step-0-0"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Combine soy sauce, ½ cup water, brown sugar, ginger and garlic in a small saucepan and cover. Bring to a boil over medium heat. Remove lid and cook for one minute once boiling.",
+          "name": "Combine soy sauce, ½ cup water, brown sugar, ginger and garlic in a small saucepan and cover. Bring to a boil over medium heat. Remove lid and cook for one minute once boiling.",
+          "url": "https://life-in-the-lofthouse.com/teriyaki-chicken-casserole/#wprm-recipe-17955-step-0-1"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Meanwhile, stir together the corn starch and 2 tablespoons of water in a separate dish until smooth. Once sauce is boiling, add mixture to the saucepan and stir to combine. Cook until the sauce starts to thicken then remove from heat.",
+          "name": "Meanwhile, stir together the corn starch and 2 tablespoons of water in a separate dish until smooth. Once sauce is boiling, add mixture to the saucepan and stir to combine. Cook until the sauce starts to thicken then remove from heat.",
+          "url": "https://life-in-the-lofthouse.com/teriyaki-chicken-casserole/#wprm-recipe-17955-step-0-2"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Place the chicken breasts in the prepared pan. Then place the steamed veggies all around the chicken breasts. Pour one cup of the sauce over top of chicken and veggies. Cover pan with foil and bake for 30 minutes or until internal temperature of chicken reaches 165 degrees F. Remove from oven. Carefully remove foil and shred chicken while still in the dish, using two forks.",
+          "name": "Place the chicken breasts in the prepared pan. Then place the steamed veggies all around the chicken breasts. Pour one cup of the sauce over top of chicken and veggies. Cover pan with foil and bake for 30 minutes or until internal temperature of chicken reaches 165 degrees F. Remove from oven. Carefully remove foil and shred chicken while still in the dish, using two forks.",
+          "url": "https://life-in-the-lofthouse.com/teriyaki-chicken-casserole/#wprm-recipe-17955-step-0-3"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Add the cooked rice to the casserole dish. Add most of the remaining sauce, reserving a bit to drizzle over the top when serving. Gently toss everything together until combined. Return to oven and cook 10 minutes or until everything is heated through. Remove from oven and let stand 5 minutes before serving. Drizzle each serving with remaining sauce. Enjoy!",
+          "name": "Add the cooked rice to the casserole dish. Add most of the remaining sauce, reserving a bit to drizzle over the top when serving. Gently toss everything together until combined. Return to oven and cook 10 minutes or until everything is heated through. Remove from oven and let stand 5 minutes before serving. Drizzle each serving with remaining sauce. Enjoy!",
+          "url": "https://life-in-the-lofthouse.com/teriyaki-chicken-casserole/#wprm-recipe-17955-step-0-4"
+        }
+      ],
+      "recipeYield": [
+        "4"
+      ],
+      "image": [
+        "https://life-in-the-lofthouse.com/wp-content/uploads/2019/04/Teriyaki-Chicken-Casserole45.jpg",
+        "https://life-in-the-lofthouse.com/wp-content/uploads/2019/04/Teriyaki-Chicken-Casserole45-500x500.jpg",
+        "https://life-in-the-lofthouse.com/wp-content/uploads/2019/04/Teriyaki-Chicken-Casserole45-500x375.jpg",
+        "https://life-in-the-lofthouse.com/wp-content/uploads/2019/04/Teriyaki-Chicken-Casserole45-480x270.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://life-in-the-lofthouse.com/wp-content/uploads/2019/04/Teriyaki-Chicken-Casserole45.jpg",
+    "https://life-in-the-lofthouse.com/wp-content/uploads/2019/04/Teriyaki-Chicken-Casserole45-500x500.jpg",
+    "https://life-in-the-lofthouse.com/wp-content/uploads/2019/04/Teriyaki-Chicken-Casserole45-500x375.jpg",
+    "https://life-in-the-lofthouse.com/wp-content/uploads/2019/04/Teriyaki-Chicken-Casserole45-480x270.jpg"
+  ],
+  "page_text": "Jump to Recipe\nFacebook\nX\nShare\nPinterest\n492.5K Shares\nTeriyaki Chicken Casserole is full of savory chicken, rice and vegetables. The teriyaki sauce gives it outstanding flavor. This delicious meal is one your family will love!\nFirst off, I must say I have to give Carrian from Oh Sweet Basil top notch credit for this fantastic recipe! If you are looking for an incredible, delicious and healthy meal to feed your family- this is it!\nThis Teriyaki Chicken Casserole is one you’ll love and even the kiddos too.\nI think casseroles get a bad rap, and I can totally see why. Especially when they’re packed with a bunch of processed ingredients and cream-of-whatever soups everyone loves to hate. (I use them but not all the time.) For me though, I adore a good casserole. As a main or side dish. They’re comforting, yummy and usually pretty darn easy to whip up. I love that.\nThis one happens to be full of ingredients that are good for you and it is so delicious! When I made it for dinner the other week it hit a home run with my family. When my quiet hubby raves about a meal while we’re eating- I know it’s a winner. This will make an appearance often in the dinner rotation. 🙂\nMORE CASSEROLE RECIPES YOU MAY LIKE:\nFrench Onion Beef Casserole\nChicken Noodle Casserole\nPoppy Seed Chicken Casserole\nLoaded Chicken and Potato Casserole\nTeriyaki Chicken Casserole\nTeriyaki Chicken Casserole is full of savory chicken, rice and vegetables. The teriyaki sauce gives it outstanding flavor!\n4.89 from 68 votes\nPRINT PIN RATE\nServings: 4\nIngredients\n3/4 cup low-sodium soy sauce\n1/2 cup water\n1/4 cup brown sugar\n1/2 teaspoon ground ginger\n1/2 teaspoon minced garlic\n2 Tablespoons cornstarch + 2 Tablespoons water\n1 pound boneless skinless chicken breasts\n1 bag (12 ounces) refrigerated stir-fry vegetables (broccoli, carrots, snow peas, etc.) steamed\n3 cups cooked brown or white rice\nInstructions\nPreheat oven to 350° F. Spray a 9×13-inch baking pan with non-stick spray.\nCombine soy sauce, ½ cup water, brown sugar, ginger and garlic in a small saucepan and cover. Bring to a boil over medium heat. Remove lid and cook for one minute once boiling.\nMeanwhile, stir together the corn starch and 2 tablespoons of water in a separate dish until smooth. Once sauce is boiling, add mixture to the saucepan and stir to combine. Cook until the sauce starts to thicken then remove from heat.\nPlace the chicken breasts in the prepared pan. Then place the steamed veggies all around the chicken breasts. Pour one cup of the sauce over top of chicken and veggies. Cover pan with foil and bake for 30 minutes or until internal temperature of chicken reaches 165 degrees F. Remove from oven. Carefully remove foil and shred chicken while still in the dish, using two forks.\nAdd the cooked rice to the casserole dish. Add most of the remaining sauce, reserving a bit to drizzle over the top when serving. Gently toss everything together until combined. Return to oven and cook 10 minutes or until everything is heated through. Remove from oven and let stand 5 minutes before serving. Drizzle each serving with remaining sauce. Enjoy!\nNotes\nNutrition Info: 1 serving = 464 calories / 1.5 fat / 21 carbs / 31 protein\nRecipe makes 4 servings total.\nTried this recipe? Mention @lifeinthelofthouse or tag #lifeinthelofthouse !\nWANT TO SAVE THIS RECIPE FOR LATER?\nPIN IT TO YOUR FAVORITE PINTEREST BOARD!\nWANT TO SAVE THIS RECIPE FOR LATER?\nPin it to your favorite Pinterest board so you have it when you're ready!\nFacebook\nX\nShare\nPinterest\n492.5K Shares\n180 Comments\nWe loved this recipe. It has a lot of flavor. I am definitely making it again. Thank you!\nReply\nGreat and easy recipe. I added honey to the sauce recipe to sweeten it a bit more. I didn’t have the steamed stir fry veggies. I used instead bag of broccoli, water chestnuts, and thinly sliced carrots. It was amazing!\nReply\nThis is delicious! It was easy to make and the flavors were great! Thanks for sharing this.\nReply\nThis is an excellent recipe. I usually don’t change anything the first time I try a new recipe, but I did add more sugar to the sauce, only because I like it sweeter. Will definitely add to my rotation, and might try adding pineapple tidbits next time. It’s just sooo good.\nReply\nThe recipe sounds great! Have you ever tried freezing it?\nReply\nLooks wonderful and I will make this soon. I am just worried that adding steamed veggies to the chicken and then baking for about 30 minutes will make them soggy. Anyone have any issues with that?\nReply\nI added some frozen stir fry veg and it was perfect x\nReply\nThis recipe was a big hit with my culinary arts group! The only things we changed were adding extra garlic and cubing the raw chicken breast. Not a grain of rice was left.\nReply\nI love this recipe and have made it many times. in recipes, I always use Coconut Aminos instead of soy sauce because it has way less sodium and\ntastes just as good. I also double the sauce for this recipe!\nReply\nCan I substitute chicken breast with boneless skinless chicken thighs?\nReply\nYes! You will need to cook the chicken thighs a little longer though. I would give them an extra 8 to 10 minutes to bake or until the internal temperature of the thighs reaches 170 degrees F.\nReply\nCan the general recipe be followed using bottled teriyaki sauce?\nReply\nYes, absolutely!\nReply\nCan you use fresh veggies instead of bagged?\nReply\nAbsolutely 🙂\nReply\nGreat & easy recipe! I modified a bit – used 3lbs cut raw chicken THIGHS and used 2 cups UNCOOKED jasmine rice – had to change cooking time to 75 minutes since uncooked rice. I also cooked my veggies seperate. I made this recipe the day before so it was so nice to just place in oven when got home from work. Whole family liked. Thaks for the recipe!\nReply\n4.89 from 68 votes\nLeave a Reply Cancel reply",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://life-in-the-lofthouse.com/teriyaki-chicken-casserole/"
+}

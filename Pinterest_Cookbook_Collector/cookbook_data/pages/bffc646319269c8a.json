@@ -1,0 +1,118 @@
+{
+  "recipe_id": "bffc646319269c8a",
+  "source_url": "https://www.abeautifulplate.com/pasta-fennel-kale-and-lemon/",
+  "boards": [
+    "Food"
+  ],
+  "pins": [
+    {
+      "board": "Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909838117255/",
+      "pin_title": "Pasta with Fennel, Kale, and Lemon"
+    }
+  ],
+  "collected_at": "2026-12-19T05:54:53.060361+00:00",
+  "page_title": "Pasta with Fennel, Kale, and Lemon - A Beautiful Plate",
+  "publisher": "A Beautiful Plate",
+  "canonical_hint": "https://www.abeautifulplate.com/pasta-fennel-kale-and-lemon/",
+  "recipe_data": [
+    {
+      "name": "Pasta with Fennel, Kale, and Lemon",
+      "description": "This simple fennel pasta combines sautéed onion, fennel, lacinato kale, lots of garlic, some red pepper flakes, and is finished with a good squeeze of fresh lemon juice. It is the kind of dinner that can be made in time it takes to bring a large pot of water to a boil.",
+      "author": {
+        "@type": "Person",
+        "name": "Laura / A Beautiful Plate"
+      },
+      "recipeIngredient": [
+        "2-3 tablespoons extra virgin olive oil",
+        "½ large red onion (thinly sliced)",
+        "2 fennel bulbs, tough outer layer removed and fronds reserved (thinly sliced)",
+        "3 large garlic cloves (finely slivered)",
+        "2-3 large pinches red pepper flakes",
+        "1 large bunch of lacinato kale (tough stems discard and leaves roughly chopped)",
+        "juice of one lemon",
+        "10 ounces spinach fettuccine",
+        "kosher salt",
+        "freshly ground black pepper",
+        "grated Parmigiano-Reggiano cheese",
+        "fennel fronds",
+        "chili pepper oil (optional)"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Put a large pot of well-salted water on to boil. Heat the olive oil in a large frying pan over low heat. Add the onion and cook gently for 5 minutes, or until the onions are beginning to soften.",
+          "name": "Put a large pot of well-salted water on to boil. Heat the olive oil in a large frying pan over low heat. Add the onion and cook gently for 5 minutes, or until the onions are beginning to soften.",
+          "url": "https://www.abeautifulplate.com/pasta-fennel-kale-and-lemon/#wprm-recipe-42831-step-0-0"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Turn up the heat to medium, add the sliced fennel, and saute gently for an additional 6 to 8 minutes or until the fennel is tender and slightly caramelized. Add the garlic and red pepper flakes and continue to cook, stirring frequently, for another minute or two. Turn off the heat.",
+          "name": "Turn up the heat to medium, add the sliced fennel, and saute gently for an additional 6 to 8 minutes or until the fennel is tender and slightly caramelized. Add the garlic and red pepper flakes and continue to cook, stirring frequently, for another minute or two. Turn off the heat.",
+          "url": "https://www.abeautifulplate.com/pasta-fennel-kale-and-lemon/#wprm-recipe-42831-step-0-1"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "When the fennel is almost cooked, add the pasta to the pan of boiling water and cook until al dente, adding the kale to the pasta pot about 2 to 3 minutes before the pasta is done cooking.",
+          "name": "When the fennel is almost cooked, add the pasta to the pan of boiling water and cook until al dente, adding the kale to the pasta pot about 2 to 3 minutes before the pasta is done cooking.",
+          "url": "https://www.abeautifulplate.com/pasta-fennel-kale-and-lemon/#wprm-recipe-42831-step-0-2"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Drain the pasta (reserving ½ cup of the starchy cooking water) and greens thoroughly and toss with the onion and fennel mixture in the pan - adding pasta water if necessary. Add the lemon juice, season with salt and pepper, and serve immediately.",
+          "name": "Drain the pasta (reserving ½ cup of the starchy cooking water) and greens thoroughly and toss with the onion and fennel mixture in the pan - adding pasta water if necessary. Add the lemon juice, season with salt and pepper, and serve immediately.",
+          "url": "https://www.abeautifulplate.com/pasta-fennel-kale-and-lemon/#wprm-recipe-42831-step-0-3"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Drizzle each serving with chile oil, fennel fronds, and lots of grated parmigiano-reggiano cheese.",
+          "name": "Drizzle each serving with chile oil, fennel fronds, and lots of grated parmigiano-reggiano cheese.",
+          "url": "https://www.abeautifulplate.com/pasta-fennel-kale-and-lemon/#wprm-recipe-42831-step-0-4"
+        }
+      ],
+      "prepTime": "PT10M",
+      "cookTime": "PT25M",
+      "totalTime": "PT40M",
+      "recipeYield": [
+        "3",
+        "3 - 4 Large Servings"
+      ],
+      "recipeCategory": [
+        "Pastas, Risottos, and Grains"
+      ],
+      "recipeCuisine": [
+        "Italian"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "servingSize": "1 serving",
+        "calories": "330 kcal",
+        "carbohydrateContent": "34 g",
+        "proteinContent": "9 g",
+        "fatContent": "20 g",
+        "saturatedFatContent": "3 g",
+        "cholesterolContent": "1 mg",
+        "sodiumContent": "351 mg",
+        "fiberContent": "8 g",
+        "sugarContent": "7 g",
+        "unsaturatedFatContent": "16 g"
+      },
+      "image": [
+        "https://www.abeautifulplate.com/wp-content/uploads/2013/11/pasta-with-fennel-kale-and-lemon-1-111.jpg",
+        "https://www.abeautifulplate.com/wp-content/uploads/2013/11/pasta-with-fennel-kale-and-lemon-1-111-500x500.jpg",
+        "https://www.abeautifulplate.com/wp-content/uploads/2013/11/pasta-with-fennel-kale-and-lemon-1-111-500x375.jpg",
+        "https://www.abeautifulplate.com/wp-content/uploads/2013/11/pasta-with-fennel-kale-and-lemon-1-111-480x270.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://www.abeautifulplate.com/wp-content/uploads/2013/11/pasta-with-fennel-kale-and-lemon-1-111.jpg",
+    "https://www.abeautifulplate.com/wp-content/uploads/2013/11/pasta-with-fennel-kale-and-lemon-1-111-500x500.jpg",
+    "https://www.abeautifulplate.com/wp-content/uploads/2013/11/pasta-with-fennel-kale-and-lemon-1-111-500x375.jpg",
+    "https://www.abeautifulplate.com/wp-content/uploads/2013/11/pasta-with-fennel-kale-and-lemon-1-111-480x270.jpg"
+  ],
+  "page_text": "Home » Recipes » Dinners » Healthier Dinners » Pasta with Fennel, Kale, and Lemon\nPasta with Fennel, Kale, and Lemon\nJump to Recipe\nby Laura on November 12, 2013 69\nThis post may contain affiliate links. Full privacy policy here.\nHave I ever told you guys just how much I love pasta? Actually, love isn’t a strong enough word to convey my feelings towards this food group. Obsessed is better.\nWhole wheat pasta, homemade pasta (even chickpea pasta ), dried pasta, you name it. I don’t even want to know how many pounds of pasta I’ve consumed over the years. Actually, that thought is a bit frightening now that I think about it. Let’s move on…\nIt has been far too long since I shared a normal, everyday pasta recipe with you. This most likely has to do with the fact that the pasta dishes I cook most often are totally just thrown together. I mean, sometimes we have a plan–i.e. tomato sauce, pesto, etc.\nBut I can’t even tell you the last time I’ve actually written anything down. I’m usually more concerned, at that point, with the eating part of the equation.\nIn fact, the following sentence escapes my lips almost every time I’m asked to explain how I made some pasta dish or sauce… “You have to feel [insert ingredient here]’s presence.” [Connor rolls his eyes every time I say that.]\nI know…I sound like an old lady. But that’s sort of how I cook pasta dishes around here.\nAnd if you weren’t already aware, I’m also a total pasta topping snob. As in, if you don’t have the proper cheese to top pasta with (and by that, I mean Parmigiano-Reggiano. Grana Padano at the very least..perhaps Romano or Pecorino, depending on the dish), don’t even bother to make it. I told you I was a snob.\nOf course, that rule doesn’t apply with any type of seafood pasta. Because to Italians, that’s blasphemy. [But I have caved and done this on more than one occasion. Testament to my love of cheese.]\nThis dish combines sauteed onion, fennel, lacinato kale, lots of garlic, some red pepper flakes, and is finished with a good squeeze of fresh lemon juice. It’s simple, but delicious.\nIt is the kind of meal that can be made in the amount of time it takes to bring a large pot of water to a boil and cook the pasta. That’s always nice, right?\nOnce sauteed, the fennel begins to lose some of its stronger anise flavor and becomes much sweeter. The kale adds a touch of bitterness–and the lemon juice brightens up the entire dish.\nI finished each plate with a drizzle of chili pepper oil (you can buy it or make your own–using the note in the recipe!), fennel fronds, and a large handful of cheese. More importantly, I wrote it all down this time. Enjoy!\nPasta with Fennel, Kale, and Lemon\n4.5 stars ( 122 ratings)\nPrint Pin Review Save Saved!\nYield: 3 - 4 Large Servings\nPrep: 10 minutes minutes\nCook: 25 minutes minutes\nAdditional Time: 5 minutes minutes\nTotal: 40 minutes minutes\nThis simple fennel pasta combines sautéed onion, fennel, lacinato kale, lots of garlic, some red pepper flakes, and is finished with a good squeeze of fresh lemon juice. It is the kind of dinner that can be made in time it takes to bring a large pot of water to a boil.\nIngredients\n2-3 tablespoons extra virgin olive oil\n½ large red onion thinly sliced\n2 fennel bulbs, tough outer layer removed and fronds reserved thinly sliced\n3 large garlic cloves finely slivered\n2-3 large pinches red pepper flakes\n1 large bunch of lacinato kale tough stems discard and leaves roughly chopped\njuice of one lemon\n10 ounces spinach fettuccine\nkosher salt\nfreshly ground black pepper\nGarnishes:\ngrated Parmigiano-Reggiano cheese\nfennel fronds\nchili pepper oil optional\nInstructions\nPut a large pot of well-salted water on to boil. Heat the olive oil in a large frying pan over low heat. Add the onion and cook gently for 5 minutes, or until the onions are beginning to soften.\nTurn up the heat to medium, add the sliced fennel, and saute gently for an additional 6 to 8 minutes or until the fennel is tender and slightly caramelized. Add the garlic and red pepper flakes and continue to cook, stirring frequently, for another minute or two. Turn off the heat.\nWhen the fennel is almost cooked, add the pasta to the pan of boiling water and cook until al dente, adding the kale to the pasta pot about 2 to 3 minutes before the pasta is done cooking.\nDrain the pasta (reserving ½ cup of the starchy cooking water) and greens thoroughly and toss with the onion and fennel mixture in the pan - adding pasta water if necessary. Add the lemon juice, season with salt and pepper, and serve immediately.\nDrizzle each serving with chile oil, fennel fronds, and lots of grated parmigiano-reggiano cheese.\nTips for Success:\nChile oil is available at Whole Foods and other grocery stores–or make your own by lightly heating a cup of olive oil with one tablespoon red pepper flakes.\nServing: 1 serving , Calories: 330 kcal , Carbohydrates: 34 g , Protein: 9 g , Fat: 20 g , Saturated Fat: 3 g , Polyunsaturated Fat: 16 g , Cholesterol: 1 mg , Sodium: 351 mg , Fiber: 8 g , Sugar: 7 g\nAuthor: Laura / A Beautiful Plate\nCourse: Pastas, Risottos, and Grains\nCuisine: Italian\nThis post contains affiliate links, which means that I make a small commission off items you purchase at no additional cost to you. Please read my privacy policy for more information.",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://www.abeautifulplate.com/pasta-fennel-kale-and-lemon/"
+}

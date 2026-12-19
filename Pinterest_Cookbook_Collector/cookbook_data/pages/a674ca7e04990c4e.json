@@ -1,0 +1,127 @@
+{
+  "recipe_id": "a674ca7e04990c4e",
+  "source_url": "https://www.recipetineats.com/greek-lemon-potatoes/",
+  "boards": [
+    "Food"
+  ],
+  "pins": [
+    {
+      "board": "Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909832435065/",
+      "pin_title": "Greek Lemon Potatoes"
+    }
+  ],
+  "collected_at": "2026-12-19T05:56:47.879713+00:00",
+  "page_title": "Greek Lemon Potatoes - RecipeTin Eats",
+  "publisher": "RecipeTin Eats",
+  "canonical_hint": "https://www.recipetineats.com/greek-lemon-potatoes/",
+  "recipe_data": [
+    {
+      "name": "Greek Lemon Potatoes",
+      "description": "Recipe video above. The idea behind this recipe is that the potatoes suck up the amazing lemon-garlic-oregano flavoured broth, then roasted until golden crispy edges. These won&#039;t go super crunchy because of the way they&#039;re cooked - but you won&#039;t miss the crunch because they have flavour unlike any other ordinary roasted potato! If crunch is what you&#039;re after, try these recipes: Duck Fat Potatoes, or Truly Crunchy Roast Potatoes.",
+      "author": {
+        "@id": "https://www.recipetineats.com/#/schema/person/1684e6a75e9f91ae2e33ca2de95b47e2"
+      },
+      "recipeIngredient": [
+        "1.2 kg / 2.5lb   potatoes ((Aus: Desiree, US: Yukon Gold, UK: Maris Piper) (Note 1))",
+        "1 1/2 cups chicken stock/broth (, low sodium (Note 2))",
+        "1/2  cup olive oil",
+        "1/3 cup lemon juice",
+        "5  garlic cloves (, finely grated using microplane (Note 3))",
+        "1 tbsp dried oregano",
+        "2 tsp salt ((Note 4))",
+        "Lemon wedges, fresh oregano leaves"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Preheat oven to 200°C/390°F (180°Cfan).",
+          "name": "Preheat oven to 200°C/390°F (180°Cfan).",
+          "url": "https://www.recipetineats.com/greek-lemon-potatoes/#wprm-recipe-31397-step-0-0"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Cut potatoes: Peel potatoes and cut large ones into thick wedges - about 3cm / 1.2&quot; thick - and medium ones into 3 (see photo in post).",
+          "name": "Cut potatoes: Peel potatoes and cut large ones into thick wedges - about 3cm / 1.2&quot; thick - and medium ones into 3 (see photo in post).",
+          "url": "https://www.recipetineats.com/greek-lemon-potatoes/#wprm-recipe-31397-step-0-1"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Coat potatoes: Place potatoes in a roasting pan with all the other ingredients. Toss well.",
+          "name": "Coat potatoes: Place potatoes in a roasting pan with all the other ingredients. Toss well.",
+          "url": "https://www.recipetineats.com/greek-lemon-potatoes/#wprm-recipe-31397-step-0-2"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Roast 45 minutes: Roast for 20 minutes. Turn potatoes, roast for a further 25 to 30 minutes until the liquid is mostly absorbed by potatoes/evaporated and you&#039;re left with mainly oil in the pan.",
+          "name": "Roast 45 minutes: Roast for 20 minutes. Turn potatoes, roast for a further 25 to 30 minutes until the liquid is mostly absorbed by potatoes/evaporated and you&#039;re left with mainly oil in the pan.",
+          "url": "https://www.recipetineats.com/greek-lemon-potatoes/#wprm-recipe-31397-step-0-3"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "To crisp the potatoes (optional): Transfer potatoes to a separate tray. (Note 3) Tilt the original roasting pan and scoop off as much of the oil as you can (some juices is ok), then drizzle over the potatoes.",
+          "name": "To crisp the potatoes (optional): Transfer potatoes to a separate tray. (Note 3) Tilt the original roasting pan and scoop off as much of the oil as you can (some juices is ok), then drizzle over the potatoes.",
+          "url": "https://www.recipetineats.com/greek-lemon-potatoes/#wprm-recipe-31397-step-0-4"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Roast 35 minutes: Transfer potatoes to oven and roast for 35 - 40 minutes, turning once or twice, until potatoes are golden and a bit crispy on the edges.",
+          "name": "Roast 35 minutes: Transfer potatoes to oven and roast for 35 - 40 minutes, turning once or twice, until potatoes are golden and a bit crispy on the edges.",
+          "url": "https://www.recipetineats.com/greek-lemon-potatoes/#wprm-recipe-31397-step-0-5"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Heat pan juices: Return pan #1 with the garlic juices to the oven for the last 5 - 10 minutes or so to reduce down and make the garlic golden. (Optional, Note 4)",
+          "name": "Heat pan juices: Return pan #1 with the garlic juices to the oven for the last 5 - 10 minutes or so to reduce down and make the garlic golden. (Optional, Note 4)",
+          "url": "https://www.recipetineats.com/greek-lemon-potatoes/#wprm-recipe-31397-step-0-6"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Plate up: Transfer potatoes to serving platter. Drizzle over the reduced garlic pan juices (or toss potatoes in the pan). Serve, garnished with lemon wedges and oregano if desired. ",
+          "name": "Plate up: Transfer potatoes to serving platter. Drizzle over the reduced garlic pan juices (or toss potatoes in the pan). Serve, garnished with lemon wedges and oregano if desired. ",
+          "url": "https://www.recipetineats.com/greek-lemon-potatoes/#wprm-recipe-31397-step-0-7"
+        }
+      ],
+      "prepTime": "PT10M",
+      "cookTime": "PT70M",
+      "totalTime": "PT80M",
+      "recipeYield": [
+        "5"
+      ],
+      "recipeCategory": [
+        "Sides"
+      ],
+      "recipeCuisine": [
+        "Greek"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "calories": "349 kcal",
+        "carbohydrateContent": "32 g",
+        "proteinContent": "7 g",
+        "fatContent": "22 g",
+        "saturatedFatContent": "3 g",
+        "sodiumContent": "976 mg",
+        "fiberContent": "6 g",
+        "servingSize": "1 serving"
+      },
+      "image": [
+        "https://www.recipetineats.com/tachyon/2018/09/Greek-Lemon-Potatoes_2.jpg",
+        "https://www.recipetineats.com/tachyon/2018/09/Greek-Lemon-Potatoes_2.jpg?resize=500%2C500",
+        "https://www.recipetineats.com/tachyon/2018/09/Greek-Lemon-Potatoes_2.jpg?resize=500%2C375",
+        "https://www.recipetineats.com/tachyon/2018/09/Greek-Lemon-Potatoes_2.jpg?resize=480%2C270"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://www.recipetineats.com/tachyon/2018/09/Greek-Lemon-Potatoes_2.jpg",
+    "https://www.recipetineats.com/tachyon/2018/09/Greek-Lemon-Potatoes_2.jpg?resize=500%2C500",
+    "https://www.recipetineats.com/tachyon/2018/09/Greek-Lemon-Potatoes_2.jpg?resize=500%2C375",
+    "https://www.recipetineats.com/tachyon/2018/09/Greek-Lemon-Potatoes_2.jpg?resize=480%2C270",
+    "https://www.recipetineats.com/tachyon/2018/09/Greek-Lemon-Potatoes_1.jpg"
+  ],
+  "page_text": "Definitely a cut above the usual roasted potatoes! The unique thing about Greek Lemon Potatoes is that they are cooked in a heavily flavoured lemon garlic broth so they suck up all that flavour before roasting to golden perfection. They’re utterly addictive!\nGreek Lemon Potatoes\nWelcome back to the final instalment of GREEK WEEK!!! We started the week with Greek Chicken marinated in the most incredible yogurt marinade, served up a big pan of homemade Greek Baklava on Wednesday and we’re finishing up the week with the much anticipated Greek Lemon Potatoes!\nWe’re serving all these with a side of fresh Greek Salad and Tzatziki for dolloping (in the Greek Chicken recipe) – and see here for more Greek recipes.\nPlate smashing is optional – but loads of garlic in everything is not!\nLet’s be clear about one thing up front:\nThese are not your usual roasted potatoes\nDon’t get me wrong. Throw spuds in the oven drizzled with oil, salt and pepper, and I’ll happily munch my way through them.\nMake the effort to follow a few extra steps to make the crunchiest roast potatoes you’ve ever had , and it’s like all my Christmases have come at once. Thick, craggy crusts, perfectly seasoned, fluffy insides.\nBut these roasted Greek Lemon Potatoes….\nThese are unlike any other roasted potato I’ve ever had because they’re flavoured all the way through . Flavoured with all THIS ↓↓↓\nHow I cut potatoes for this recipe\nWe want chunky pieces for this recipe so they hold up to the relatively long cooking time. I cut medium potatoes into 3 pieces, as pictured below, and large potatoes into quarters or thick wedges.\nHALF BRAISED, HALF ROASTED\nThe idea behind Greek Lemon Potatoes is that they are braised in a lemon-garlic flavoured broth so they suck up all that flavour, then you continue roasting them until the liquid evaporates, leaving behind just the oil to roast the potatoes until golden.\nThe concept sounds easy enough, but actually, it’s quite tricky to do in one pan . I swear, it’s scientifically impossible to roast potatoes until golden without the garlic burning. It’s one or the other – golden garlic or golden potatoes (unless, like I do with my Herb Roasted Potatoes, you add the garlic midway through cooking).\nAlso, I kept ending up with burnt ridges on the potato from the lemon juice and broth that caramelises on the base of the pan, and a disappointing lack of golden crusts promised by recipes I used.\nAfter two, three, five, seven attempts, I threw every recipe I read out the window (virtually) and settled on an easier, less risky way of making Greek Lemon Potatoes so they come out as golden as possible : Braise in one pan to suck up flavour, transfer to a tray to bake until golden, drizzled with the flavoured oil from Pan 1.\nHow to make Greek Lemon Potatoes (my safer way)\nYou can skip the transference step if you want. But just be mindful that you’ll need to keep a super close eye on the potatoes and they won’t be as golden as you see in these photos, you’ll likely end up with thin dark burnt ridges and the garlic with burn (gee, I’m really making this sound appetising! 😂)\nIn the interest of total transparency …\nBecause I hate recipes that lie, I want to be 100% clear about expectations: these are not the crispiest roast potatoes in the world. I truly think it’s scientifically impossible to get seriously crispy roast potatoes once they’ve been submerged in all that lemon and broth (believe me, I tried my heart out!).\nSo if seriously crunchy potatoes is what you are after – and I’m talking seriously thick crunchy crust and they stay crisp for ages – use this recipe: Duck Fat Potatoes or Truly Crunchy Roast Potatoes .\nBut these Greek Lemon Potatoes do have nice crispy edges and some crispy surfaces (see video and photos) and in any case, you won’t miss major crunch factor because these have so much more flavour than any other roasted potato.\nIt was actually scary how much of these I was able to consume in one sitting. I just couldn’t stop – they are so darn good!! – Nagi x\nMore spud-tacular recipes\nTruly Crunchy Roast Potatoes\nCrispy Smashed Potatoes\nParmesan-crusted Potatoes\nMini Potato Gratin Stacks\nTwice-baked Stuffed Jacket Potatoes\nPotato Dauphinoise\nPotato Rosti\nWatch how to make it\nHungry for more? Subscribe to my newsletter and follow along on Facebook , Pinterest and Instagram for all of the latest updates.\nGreek Lemon Potatoes\nAuthor: Nagi\nPrep: 10 minutes mins\nCook: 1 hour hr 10 minutes mins\nTotal: 1 hour hr 20 minutes mins\nSides\nGreek\n4.95 from 324 votes\nServings 5\nTap or hover to scale\nPrint\n2292\n38330\nRecipe video above. The idea behind this recipe is that the potatoes suck up the amazing lemon-garlic-oregano flavoured broth, then roasted until golden crispy edges. These won't go super crunchy because of the way they're cooked – but you won't miss the crunch because they have flavour unlike any other ordinary roasted potato! If crunch is what you're after, try these recipes: Duck Fat Potatoes , or Truly Crunchy Roast Potatoes .\nIngredients\nCups Metric\n▢ 1.2 kg / 2.5lb potatoes (Aus: Desiree, US: Yukon Gold, UK: Maris Piper) (Note 1)\n▢ 1 1/2 cups chicken stock/broth , low sodium (Note 2)\n▢ 1/2 cup olive oil\n▢ 1/3 cup lemon juice\n▢ 5 garlic cloves , finely grated using microplane (Note 3)\n▢ 1 tbsp dried oregano\n▢ 2 tsp salt (Note 4)\nGarnish (optional)\n▢ Lemon wedges, fresh oregano leaves\nCook Mode Prevent screen from sleeping\nInstructions\nPreheat oven to 200°C/390°F (180°Cfan).\nCut potatoes: Peel potatoes and cut large ones into thick wedges – about 3cm / 1.2\" thick – and medium ones into 3 (see photo in post).\nCoat potatoes: Place potatoes in a roasting pan with all the other ingredients. Toss well.\nRoast 45 minutes: Roast for 20 minutes. Turn potatoes, roast for a further 25 to 30 minutes until the liquid is mostly absorbed by potatoes/evaporated and you're left with mainly oil in the pan.\nTo crisp the potatoes (optional): Transfer potatoes to a separate tray. (Note 3) Tilt the original roasting pan and scoop off as much of the oil as you can (some juices is ok), then drizzle over the potatoes.\nRoast 35 minutes: Transfer potatoes to oven and roast for 35 – 40 minutes, turning once or twice, until potatoes are golden and a bit crispy on the edges.\nHeat pan juices: Return pan #1 with the garlic juices to the oven for the last 5 – 10 minutes or so to reduce down and make the garlic golden. (Optional, Note 4)\nPlate up: Transfer potatoes to serving platter. Drizzle over the reduced garlic pan juices (or toss potatoes in the pan). Serve, garnished with lemon wedges and oregano if desired.\nRecipe Notes:\n1. Potatoes – use starchy, not waxy potatoes, as they absorb flavour better.\nAustralia: Sebago potatoes (the common dirt brushed potatoes) are a good alternative. They are marginally less crispy, but almost nearly as good!\n2. Braising liquid – Can use water + 2 stock cubes or 2 tsp powder instead, but liquid stock is tastier. Can use veg stock instead of chicken.\n3. Garlic – it’s best to use a microplane to finely grate the garlic so it dissolves in the stock so you don’t end up with burnt little garlic bits at the end. This is a recipe improvement added in March 2021.\n4. Salt – I know it sounds like a lot of salt but potatoes need it!\n5. You can skip this step to transfer the potatoes to a separate tray but you’ll either have to make do with non-crispy-not-really-even-golden potatoes OR golden potatoes with burnt edges and tons of burnt garlic everywhere. You choose…\nIf you’re ok with less colour, you can leave them in the same pan and keep roasting for another 20 minutes, but don’t let them go too far such that the garlic burns.\nI like to drizzle the residual garlic pan juices over the potatoes, rather than tossing them, just to preserve the crispy edges. You could in fact just use pan juices without reducing, up to you. This step is also optional.\n6. Nutrition per serving, slightly over because you actually lose a lot of oil in the pan with the cooking method I use to make them extra crispy.\nNutrition Information:\nCalories: 349 cal (17%) Carbohydrates: 32 g (11%) Protein: 7 g (14%) Fat: 22 g (34%) Saturated Fat: 3 g (19%) Sodium: 976 mg (42%) Potassium: 1079 mg (31%) Fiber: 6 g (25%) Vitamin C: 34 mg (41%) Calcium: 80 mg (8%) Iron: 8.1 mg (45%)\nKeywords: Greek Lemon Potatoes, Greek Potatoes\nDid you make this recipe? I love hearing how you went with my recipes! Tag me on Instagram at @recipe_tin .\nLife of Dozer\nWhen Dozer stole a dog treat at the pet shop while I was trying to take cute photos of him eyeing off the treats…..\nPrevious Post\nBaklava\nNext Post\nTaco Soup\nHi, I'm Nagi !\nI believe you can make great food with everyday ingredients even if you’re short on time and cost conscious. You just need to cook clever and get creative!\nRead More\nFree Recipe eBooks\nJoin my free email list to receive THREE free cookbooks!\nReader Interactions\nLeave a Comment Cancel reply\n623 Comments\nSort by: Newest\nNewest\nMost helpful\nI made this with your Greek chicken and Greek salad recipes and it was one of the best meals I’ve had in a while. Thank you so much for helping make meal planning easy with recipes that are reliable and easy to make.\nGreetings from South Africa 🇿🇦\nIs this helpful? 2 likes\nReply\nThe recipe heading says 1hr10mins but now that I’m cooking it, that doesn’t add up.\nRoast 45 mins then roast 35 mins = 1hr20mins.\nThat is a LONG time to spend on potatoes. I know Nagi is Potato Girl but I wish I’d noticed that before because now everything else isn’t timed right!\nIs this helpful? 3 likes\nReply\nMade as instructed and it was a 10/10. Flavor, texture and appearance…absolutely perfect!\nIs this helpful? 1 like\nReply\nMade as instructed and it was 10/10. Flavor, texture and appearance was absolutely perfect!\nIs this helpful? 1 like\nReply\nMade as instructed and it was 10/10. Flavor, texture and appearance was absolutely perfect!\nIs this helpful? 1 like\nReply\nI’ve made this recipe numerous times. I just got an air fryer. This time, I baked the potatoes for 40 min and then scooped out the potatoes and returned the liquid back into the oven to reduce. I then air fried the potatoes in 2 batches for about 10 mins each at 450C and then returned them back to the reduced liquid. It turned out fantastic.\nIs this helpful? 1 like\nReply\nThis is my all-time favourite spud side dish. Have played around with shortening the oven time by using the microwave for the pre-crisp part of the cook and also to make ahead. Am an air-fryer novice and curious whether others have tried and can suggest cook time? 🙏\nIs this helpful? 1 like\nReply\nNagi. Your website for baked goods to other things is always a gift but these potatoes following all the tedious extra steps was 10/10 worth it !! Thank you for your service – from canada\nIs this helpful? 1 like\nReply\nWould I use the same cooking time if I use small yellow potatoes that are already cooked?\nIs this helpful? 1 like\nReply\nExcellent flavour.\nI doubled the recipe for a dinner party of 10. I then had to drain off 2 cups of the liquid to try to get the potatoes to the crisp stage. Next time would try with enough potatoes for 10 servings but would keep the liquid volume to the 5 serving level. And then access.\nFlavour wise they were great.\nIs this helpful? 1 like\nReply\nCan I prepare this ahead of time?\nIs this helpful? 3 likes\nReply\nAmazing! Flavorful, cooked perfectly with great texture. They are not crunchy but have an almost caramelized layer. Will make again! Did not edit the recipe and did the optional part by transferring to a pan.\nIs this helpful? 0 likes\nReply\nLoved these potatoes! I made them for a friend and she requested the recipe! It’s a keeper!\nIs this helpful? 0 likes\nReply\nVery good. Optional steps shouldn’t really be optional.\nIs this helpful? 1 like\nReply\nMade this recipe with smaller potatoes to accompany my roasted Greek chicken. Did not add the chicken stock and came out wonderful. Will keep for future use.\nIs this helpful? 1 like\nReply\nHello Nagi, thank you for this wonderful recipe!\nThese are the best Greek oven roasted potatoes we have ever had,\nand have become a family favorite.😁\nIs this helpful? 0 likes\nReply\nbest. potatoes. Evah! And so easy.\nIs this helpful? 0 likes\nReply\nMade this but replaced olive oil with duck fat.\nIs this helpful? 0 likes\nReply\nMade these fab potatoes today to accompany my roast Greek chicken. I took the wedges out after the 45 minutes and transferred to a pan and roasted them with no left over oil. I took the leftover chicken stock/oil sauce and made gravy with some added corn flour. Game changer! It was lemony, salty and perfect to drizzle on the chicken, roast capsicum and wedges.\nThanks Nagi!\nIs this helpful? 0 likes\nReply\nAs all commented before, these were amazing and all eaten with delight at our birthday bash. I did in my bench top glass oven so I didn’t need to transfer and made it one dish.I should have tripled recipe. Thanks again Nagi.\nIs this helpful? 0 likes\nReply\nThis recipe is EXCELLENT! I cut it in half for 2 people and we gobbled the potatoes all up. I will definitely be making this again…and again! Thank-you.\nIs this helpful? 0 likes\nReply\nOlder Comments\nLoad more comments\nLoading more comments…\nBack to top of comments",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://www.recipetineats.com/greek-lemon-potatoes/"
+}

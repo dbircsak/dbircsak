@@ -1,0 +1,17 @@
+{
+  "recipe_id": "374884e88ec9bd07",
+  "source_url": "http://www.shutterbean.com/2017/pressed-italian-sandwiches/",
+  "boards": [
+    "Food"
+  ],
+  "pins": [
+    {
+      "board": "Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909832273882/",
+      "pin_title": "Pressed Italian Sandwiches"
+    }
+  ],
+  "collected_at": "2026-12-19T06:20:53.766126+00:00",
+  "status": "fetch_error",
+  "error": "Publisher returned HTTP 404"
+}

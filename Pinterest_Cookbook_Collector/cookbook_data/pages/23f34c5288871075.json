@@ -1,0 +1,175 @@
+{
+  "recipe_id": "23f34c5288871075",
+  "source_url": "https://www.buzzfeed.com/merleoneal/roasted-veggie-salad-with-maple-balsamic-vinaigrette?bffbtasty=&ref=bffbtasty",
+  "boards": [
+    "Healthy Food"
+  ],
+  "pins": [
+    {
+      "board": "Healthy Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909832005204/",
+      "pin_title": "Roasted Veggie Salad With Maple Balsamic Vinaigrette Recipe by Tasty"
+    }
+  ],
+  "collected_at": "2026-12-19T06:03:31.747848+00:00",
+  "page_title": "Roasted Veggie Salad With Maple Balsamic Vinaigrette Recipe by TastyTasty LogoBuzzFeed LogoClockPlayPinterestFacebookEmailInstagramLinkSMSTwitterYouTubeWhatsAppXSearchClockRight ArrowArrow DownCaret downCaret upCaret leftCaret rightHamburger MenuPop OutThumbs upThumbs up buySpeechAudio onReplayPlusMinusWalmart Grocery PickupSad smiley faceNo resultsSwapMoreYour grocery bagSuccessShop Tasty MerchYour Cart (empty)Your CartFacebookPinterestEmailPrintSmsTwitterWhatsappCommentTips HighlightsRed XGreen CheckTasty Logo footer",
+  "publisher": "tasty.co",
+  "canonical_hint": "https://tasty.co/recipe/roasted-veggie-salad-with-maple-balsamic-vinaigrette",
+  "recipe_data": [
+    {
+      "name": "Roasted Veggie Salad With Maple Balsamic Vinaigrette Recipe by Tasty",
+      "description": "Savor the flavors of fall with this Roasted Veggie Salad, drizzled with a delightful Maple Balsamic Vinaigrette. This colorful and nutritious dish is perfect for a light lunch or a scrumptious side!",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "Merle O'Neal"
+        }
+      ],
+      "recipeIngredient": [
+        "1 bell pepper, chopped",
+        "1 lb sweet potato, skinned and chopped",
+        "1 lb brussels sprouts, halved",
+        "1 red onion, sliced",
+        "1 teaspoon fresh oregano",
+        "1 teaspoon salt",
+        "1 teaspoon pepper",
+        "3 tablespoons olive oil",
+        "1 cup spinach, for salad base",
+        "1 tablespoon feta cheese, to garnish",
+        "3 tablespoons olive oil",
+        "2 tablespoons balsamic vinaigrette",
+        "1 teaspoon maple syrup"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "name": "Preheat oven to 400ºF (200ºC).",
+          "text": "Preheat oven to 400ºF (200ºC).",
+          "url": "https://tasty.co/recipe/roasted-veggie-salad-with-maple-balsamic-vinaigrette#step-1"
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Combine all vegetables (except spinach) in large bowl and stir.",
+          "text": "Combine all vegetables (except spinach) in large bowl and stir.",
+          "url": "https://tasty.co/recipe/roasted-veggie-salad-with-maple-balsamic-vinaigrette#step-2",
+          "video": {
+            "@type": "Clip",
+            "name": "Combine all vegetables (except spinach) in large bowl and stir.",
+            "startOffset": 1,
+            "endOffset": 9.667,
+            "url": "https://tasty.co/recipe/roasted-veggie-salad-with-maple-balsamic-vinaigrette?t=1#step-2"
+          }
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Add salt, pepper, oregano, and olive oil for the salad and stir.",
+          "text": "Add salt, pepper, oregano, and olive oil for the salad and stir.",
+          "url": "https://tasty.co/recipe/roasted-veggie-salad-with-maple-balsamic-vinaigrette#step-3",
+          "video": {
+            "@type": "Clip",
+            "name": "Add salt, pepper, oregano, and olive oil for the salad and stir.",
+            "startOffset": 10.967,
+            "endOffset": 21.117,
+            "url": "https://tasty.co/recipe/roasted-veggie-salad-with-maple-balsamic-vinaigrette?t=10.967#step-3"
+          }
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Spread vegetables on baking sheet and bake for 40 minutes.",
+          "text": "Spread vegetables on baking sheet and bake for 40 minutes.",
+          "url": "https://tasty.co/recipe/roasted-veggie-salad-with-maple-balsamic-vinaigrette#step-4",
+          "video": {
+            "@type": "Clip",
+            "name": "Spread vegetables on baking sheet and bake for 40 minutes.",
+            "startOffset": 22.117,
+            "endOffset": 27.616,
+            "url": "https://tasty.co/recipe/roasted-veggie-salad-with-maple-balsamic-vinaigrette?t=22.117#step-4"
+          }
+        },
+        {
+          "@type": "HowToStep",
+          "name": "To prepare the dressing, combine olive oil, balsamic vinaigrette, and maple syrup in a small bowl and stir until well-combined.",
+          "text": "To prepare the dressing, combine olive oil, balsamic vinaigrette, and maple syrup in a small bowl and stir until well-combined.",
+          "url": "https://tasty.co/recipe/roasted-veggie-salad-with-maple-balsamic-vinaigrette#step-5",
+          "video": {
+            "@type": "Clip",
+            "name": "To prepare the dressing, combine olive oil, balsamic vinaigrette, and maple syrup in a small bowl and stir until well-combined.",
+            "startOffset": 29.049,
+            "endOffset": 35.55,
+            "url": "https://tasty.co/recipe/roasted-veggie-salad-with-maple-balsamic-vinaigrette?t=29.049#step-5"
+          }
+        },
+        {
+          "@type": "HowToStep",
+          "name": "In a bowl, add spinach and any other greens you prefer.",
+          "text": "In a bowl, add spinach and any other greens you prefer. Sprinkle roasted vegetables and feta cheese over the top.",
+          "url": "https://tasty.co/recipe/roasted-veggie-salad-with-maple-balsamic-vinaigrette#step-6",
+          "video": {
+            "@type": "Clip",
+            "name": "In a bowl, add spinach and any other greens you prefer.",
+            "startOffset": 39.516,
+            "endOffset": 44.917,
+            "url": "https://tasty.co/recipe/roasted-veggie-salad-with-maple-balsamic-vinaigrette?t=39.516#step-6"
+          }
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Drizzle dressing over salad.",
+          "text": "Drizzle dressing over salad.",
+          "url": "https://tasty.co/recipe/roasted-veggie-salad-with-maple-balsamic-vinaigrette#step-7",
+          "video": {
+            "@type": "Clip",
+            "name": "Drizzle dressing over salad.",
+            "startOffset": 45.917,
+            "endOffset": 50.217,
+            "url": "https://tasty.co/recipe/roasted-veggie-salad-with-maple-balsamic-vinaigrette?t=45.917#step-7"
+          }
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Enjoy!",
+          "text": "Enjoy!",
+          "url": "https://tasty.co/recipe/roasted-veggie-salad-with-maple-balsamic-vinaigrette#step-8",
+          "video": {
+            "@type": "Clip",
+            "name": "Enjoy!",
+            "startOffset": 50.467,
+            "endOffset": 51.917,
+            "url": "https://tasty.co/recipe/roasted-veggie-salad-with-maple-balsamic-vinaigrette?t=50.467#step-8"
+          }
+        }
+      ],
+      "prepTime": "PT15M",
+      "cookTime": "PT40M",
+      "totalTime": "PT55M",
+      "recipeYield": "4 servings",
+      "recipeCategory": "Meal",
+      "recipeCuisine": "North American",
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "calories": "284 calories",
+        "carbohydrateContent": "44 grams",
+        "fatContent": "9 grams",
+        "fiberContent": "7 grams",
+        "proteinContent": "6 grams",
+        "sugarContent": "15 grams"
+      },
+      "image": [
+        "https://img.buzzfeed.com/video-api-prod/assets/b76f75cdf9604d11911f669bc6f167d6/THUMB_1.jpg?fill=1600:900;center,center",
+        "https://img.buzzfeed.com/video-api-prod/assets/b76f75cdf9604d11911f669bc6f167d6/THUMB_1.jpg?fill=1600:1200;center,center",
+        "https://img.buzzfeed.com/video-api-prod/assets/b76f75cdf9604d11911f669bc6f167d6/THUMB_1.jpg?fill=1600:1600;center,center"
+      ],
+      "url": "https://tasty.co/recipe/roasted-veggie-salad-with-maple-balsamic-vinaigrette"
+    }
+  ],
+  "photo_urls": [
+    "https://img.buzzfeed.com/video-api-prod/assets/b76f75cdf9604d11911f669bc6f167d6/THUMB_1.jpg?fill=1600:900;center,center",
+    "https://img.buzzfeed.com/video-api-prod/assets/b76f75cdf9604d11911f669bc6f167d6/THUMB_1.jpg?fill=1600:1200;center,center",
+    "https://img.buzzfeed.com/video-api-prod/assets/b76f75cdf9604d11911f669bc6f167d6/THUMB_1.jpg?fill=1600:1600;center,center",
+    "https://img.buzzfeed.com/video-api-prod/assets/b76f75cdf9604d11911f669bc6f167d6/THUMB_1.jpg"
+  ],
+  "page_text": "Meal Lunch Salads Kosher Halal Dressings Dietary Seasonal High-Fiber Low-Sugar Under 1 Hour Meal Prep Winter Summer Fall Weeknight Party Baking Sides Dinner Easy Vegetarian Vegan Healthy Gluten-Free Dairy-Free North American\nRoasted Veggie Salad With Maple Balsamic Vinaigrette\nfeatured in Satisfying Salads That Don't Suck\nSavor the flavors of fall with this Roasted Veggie Salad, drizzled with a delightful Maple Balsamic Vinaigrette. This colorful and nutritious dish is perfect for a light lunch or a scrumptious side!\nMerle O'Neal\nTasty Team\nUpdated on May 04, 2023\n98 % would make again\nShare via facebook\nShare via pinterest\nShare via email\nShare via sms\nPrint\nTotal Time\n55 minutes\n55 min\nPrep Time\n15 minutes\n15 min\nCook Time\n40 minutes\n40 min\nTotal Time\n55 minutes\n55 min\nPrep Time\n15 minutes\n15 min\nCook Time\n40 minutes\n40 min\nIngredients\nfor 4 servings\nSalad\n1 bell pepper , chopped\n1 lb sweet potato ( 455 g ) , skinned and chopped\n1 lb brussels sprouts ( 455 g ) , halved\n1 red onion , sliced\n1 teaspoon fresh oregano\n1 teaspoon salt\n1 teaspoon pepper\n3 tablespoons olive oil\n1 cup spinach ( 40 g ) , for salad base\n1 tablespoon feta cheese , to garnish\nDressing\n3 tablespoons olive oil\n2 tablespoons balsamic vinaigrette\n1 teaspoon maple syrup\nNutrition Info\nView Info\nCalories 284\nFat 9 g\nCarbs 44 g\nFiber 7 g\nSugar 15 g\nProtein 6 g\nEstimated values based on one serving size.\nPreparation\nPreheat oven to 400ºF (200ºC).\nCombine all vegetables (except spinach) in large bowl and stir.\nAdd salt, pepper, oregano, and olive oil for the salad and stir.\nSpread vegetables on baking sheet and bake for 40 minutes.\nTo prepare the dressing, combine olive oil, balsamic vinaigrette, and maple syrup in a small bowl and stir until well-combined.\nIn a bowl, add spinach and any other greens you prefer. Sprinkle roasted vegetables and feta cheese over the top.\nDrizzle dressing over salad.\nEnjoy!\nLove this recipe? Download the Tasty app to save it and discover others like it.\nRelated Recipes\nRoasted Veggie Summer Salad\nSheet Tray Roasted Mushroom Salad\nRoasted Veggie Quinoa Salad\nSweet Potato Pomegranate Salad\nSeared Salmon With Smoky Squash Salad\nRoasted Veggie Salad With Avocado Dressing\nPeach And Tomato Panzanella\nPresented by Walmart\nFall Harvest Salad Supreme\nChicken Cobb Salad With Homemade Ranch",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://tasty.co/recipe/roasted-veggie-salad-with-maple-balsamic-vinaigrette"
+}

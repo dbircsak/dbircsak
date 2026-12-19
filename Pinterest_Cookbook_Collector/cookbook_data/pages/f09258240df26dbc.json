@@ -1,0 +1,286 @@
+{
+  "recipe_id": "f09258240df26dbc",
+  "source_url": "https://joyfoodsunshine.com/chicken-pot-pie/",
+  "boards": [
+    "Food"
+  ],
+  "pins": [
+    {
+      "board": "Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909839586004/",
+      "pin_title": "This may contain: a slice of chicken pot pie on a plate with a fork"
+    }
+  ],
+  "collected_at": "2026-12-19T05:54:39.946116+00:00",
+  "page_title": "Best Homemade Chicken Pot Pie Recipe (From Scratch) - JoyFoodSunshine",
+  "publisher": "JoyFoodSunshine",
+  "canonical_hint": "https://joyfoodsunshine.com/chicken-pot-pie/",
+  "recipe_data": [
+    {
+      "name": "Best Homemade Chicken Pot Pie Recipe (From Scratch)",
+      "description": "This homemade Chicken Pot Pie recipe is made completely from scratch and is the best chicken pot pie you'll ever eat. A delicious filling made with a from-scratch sauce is nestled between two layers of flaky, buttery homemade pie crust for a meal your entire family will love. ",
+      "author": {
+        "@id": "https://joyfoodsunshine.com/#/schema/person/26aa1eec196fcfdeab13ab7a9999d220"
+      },
+      "recipeIngredient": [
+        "2 ½ cups all-purpose flour",
+        "1 teaspoon fine sea salt",
+        "1 teaspoon granulated sugar",
+        "1 cup salted butter (chilled and cubed)",
+        "½ cup ice water",
+        "2 chicken breasts (cooked and shredded (about 4-5 cups))",
+        "2 red potatoes (diced (about 2 cups))",
+        "4 Tablespoons butter (divided)",
+        "½ cup water",
+        "1 ½ Tablespoons minced garlic",
+        "3 carrots (diced)",
+        "2 stalks celery ((1 cup), diced)",
+        "½ cup onion (diced)",
+        "Salt and freshly ground pepper",
+        "½ cup frozen peas",
+        "½ cup frozen corn",
+        "2 cups water",
+        "2 ½ Tablespoons better than bouillon chicken base",
+        "1 ½ cups whole milk",
+        "¾ cup all purpose flour",
+        "½ teaspoon onion powder",
+        "½ teaspoon sea salt",
+        "¼ teaspoon black pepper",
+        "½ teaspoon garlic powder",
+        "1 Tablespoon heavy cream ((or whole or 2% milk))",
+        "1 egg yolk"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToSection",
+          "name": "Make the Crust",
+          "itemListElement": [
+            {
+              "@type": "HowToStep",
+              "text": "Add flour, sea salt, sugar, butter and ice cold water to the container of a food processor fitted with the “S” blade.",
+              "name": "Add flour, sea salt, sugar, butter and ice cold water to the container of a food processor fitted with the “S” blade.",
+              "url": "https://joyfoodsunshine.com/chicken-pot-pie/#wprm-recipe-24492-step-0-0"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Process until coarse crumbs form.",
+              "name": "Process until coarse crumbs form.",
+              "url": "https://joyfoodsunshine.com/chicken-pot-pie/#wprm-recipe-24492-step-0-1"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Dump the dough mixture out onto a work surface and form it into a ball. Then divide it into two equal portions and form those portions into two discs.",
+              "name": "Dump the dough mixture out onto a work surface and form it into a ball. Then divide it into two equal portions and form those portions into two discs.",
+              "url": "https://joyfoodsunshine.com/chicken-pot-pie/#wprm-recipe-24492-step-0-2"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Wrap each disc in plastic wrap and chill in the fridge for at least 1 hour, or overnight.",
+              "name": "Wrap each disc in plastic wrap and chill in the fridge for at least 1 hour, or overnight.",
+              "url": "https://joyfoodsunshine.com/chicken-pot-pie/#wprm-recipe-24492-step-0-3"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "After crust has chilled and you are ready to make the chicken pot pie:",
+              "name": "After crust has chilled and you are ready to make the chicken pot pie:",
+              "url": "https://joyfoodsunshine.com/chicken-pot-pie/#wprm-recipe-24492-step-0-4"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Preheat oven to 425 degrees F.",
+              "name": "Preheat oven to 425 degrees F.",
+              "url": "https://joyfoodsunshine.com/chicken-pot-pie/#wprm-recipe-24492-step-0-5"
+            }
+          ]
+        },
+        {
+          "@type": "HowToSection",
+          "name": "Make the Sauce",
+          "itemListElement": [
+            {
+              "@type": "HowToStep",
+              "text": "In a medium bowl, whisk together flour, onion powder, garlic powder, garlic salt and pepper.",
+              "name": "In a medium bowl, whisk together flour, onion powder, garlic powder, garlic salt and pepper.",
+              "url": "https://joyfoodsunshine.com/chicken-pot-pie/#wprm-recipe-24492-step-1-0"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Add milk and whisk until combined, set aside.",
+              "name": "Add milk and whisk until combined, set aside.",
+              "url": "https://joyfoodsunshine.com/chicken-pot-pie/#wprm-recipe-24492-step-1-1"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "In a 4-quart pan over medium heat, boil water.",
+              "name": "In a 4-quart pan over medium heat, boil water.",
+              "url": "https://joyfoodsunshine.com/chicken-pot-pie/#wprm-recipe-24492-step-1-2"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Add chicken bouillon and whisk until dissolved.",
+              "name": "Add chicken bouillon and whisk until dissolved.",
+              "url": "https://joyfoodsunshine.com/chicken-pot-pie/#wprm-recipe-24492-step-1-3"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Add milk/dry ingredient mixture to boiling water/bouillon, whisk to combine.",
+              "name": "Add milk/dry ingredient mixture to boiling water/bouillon, whisk to combine.",
+              "url": "https://joyfoodsunshine.com/chicken-pot-pie/#wprm-recipe-24492-step-1-4"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Cook over medium heat, stirring constantly, until thick (about 3 minutes).",
+              "name": "Cook over medium heat, stirring constantly, until thick (about 3 minutes).",
+              "url": "https://joyfoodsunshine.com/chicken-pot-pie/#wprm-recipe-24492-step-1-5"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Remove from heat, cover and set aside.",
+              "name": "Remove from heat, cover and set aside.",
+              "url": "https://joyfoodsunshine.com/chicken-pot-pie/#wprm-recipe-24492-step-1-6"
+            }
+          ]
+        },
+        {
+          "@type": "HowToSection",
+          "name": "Make the Filling",
+          "itemListElement": [
+            {
+              "@type": "HowToStep",
+              "text": "Add potatoes, 2 TBS butter and garlic and water to a large, nonstick saucepan and cover. Cook covered for 10 minutes, or until the potatoes are soft, stirring occasionally.",
+              "name": "Add potatoes, 2 TBS butter and garlic and water to a large, nonstick saucepan and cover. Cook covered for 10 minutes, or until the potatoes are soft, stirring occasionally.",
+              "url": "https://joyfoodsunshine.com/chicken-pot-pie/#wprm-recipe-24492-step-2-0"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Add carrots, onion, celery and additional 2 TBS butter. Cover and cook for 10 minutes, or until soft, stirring occasionally.",
+              "name": "Add carrots, onion, celery and additional 2 TBS butter. Cover and cook for 10 minutes, or until soft, stirring occasionally.",
+              "url": "https://joyfoodsunshine.com/chicken-pot-pie/#wprm-recipe-24492-step-2-1"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Add peas, corn, chicken and sauce. Stir until combined. Remove from heat and set aside.",
+              "name": "Add peas, corn, chicken and sauce. Stir until combined. Remove from heat and set aside.",
+              "url": "https://joyfoodsunshine.com/chicken-pot-pie/#wprm-recipe-24492-step-2-2"
+            }
+          ]
+        },
+        {
+          "@type": "HowToSection",
+          "name": "Assemble the Chicken Pot Pie",
+          "itemListElement": [
+            {
+              "@type": "HowToStep",
+              "text": "Roll out both discs of dough.",
+              "name": "Roll out both discs of dough.",
+              "url": "https://joyfoodsunshine.com/chicken-pot-pie/#wprm-recipe-24492-step-3-0"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Fit one disc to the bottom of the pie plate. Roll out the second to be used as the top.",
+              "name": "Fit one disc to the bottom of the pie plate. Roll out the second to be used as the top.",
+              "url": "https://joyfoodsunshine.com/chicken-pot-pie/#wprm-recipe-24492-step-3-1"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Place bottom dough into the pie plate.",
+              "name": "Place bottom dough into the pie plate.",
+              "url": "https://joyfoodsunshine.com/chicken-pot-pie/#wprm-recipe-24492-step-3-2"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Put filling on top of the crust.",
+              "name": "Put filling on top of the crust.",
+              "url": "https://joyfoodsunshine.com/chicken-pot-pie/#wprm-recipe-24492-step-3-3"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Add the other crust on top, pinch the edges together and cut an “X” in the top.",
+              "name": "Add the other crust on top, pinch the edges together and cut an “X” in the top.",
+              "url": "https://joyfoodsunshine.com/chicken-pot-pie/#wprm-recipe-24492-step-3-4"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Whisk together the egg yolk and heavy cream.",
+              "name": "Whisk together the egg yolk and heavy cream.",
+              "url": "https://joyfoodsunshine.com/chicken-pot-pie/#wprm-recipe-24492-step-3-5"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Brush it all over the crust with a pastry brush.",
+              "name": "Brush it all over the crust with a pastry brush.",
+              "url": "https://joyfoodsunshine.com/chicken-pot-pie/#wprm-recipe-24492-step-3-6"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Use a pie crust shield to protect the outer crust.",
+              "name": "Use a pie crust shield to protect the outer crust.",
+              "url": "https://joyfoodsunshine.com/chicken-pot-pie/#wprm-recipe-24492-step-3-7"
+            }
+          ]
+        },
+        {
+          "@type": "HowToSection",
+          "name": "Bake, Cool &amp; Serve",
+          "itemListElement": [
+            {
+              "@type": "HowToStep",
+              "text": "Bake at 425 for 30 - 35 minutes on the lower rack of your oven, until the crust is golden brown and the filling is bubbling. Remove the pie crush shield in the last 5 minutes of baking if the outer crust is not browning.",
+              "name": "Bake at 425 for 30 - 35 minutes on the lower rack of your oven, until the crust is golden brown and the filling is bubbling. Remove the pie crush shield in the last 5 minutes of baking if the outer crust is not browning.",
+              "url": "https://joyfoodsunshine.com/chicken-pot-pie/#wprm-recipe-24492-step-4-0"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Remove from the oven and place the chicken pot pie on a wire cooling rack. Cool for at least 10 minutes before serving.",
+              "name": "Remove from the oven and place the chicken pot pie on a wire cooling rack. Cool for at least 10 minutes before serving.",
+              "url": "https://joyfoodsunshine.com/chicken-pot-pie/#wprm-recipe-24492-step-4-1"
+            }
+          ]
+        }
+      ],
+      "prepTime": "PT30M",
+      "cookTime": "PT40M",
+      "totalTime": "PT130M",
+      "recipeYield": [
+        "14",
+        "14 Servings"
+      ],
+      "recipeCategory": [
+        "Main Course"
+      ],
+      "recipeCuisine": [
+        "American"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "servingSize": "1 portion",
+        "calories": "355 kcal",
+        "carbohydrateContent": "34 g",
+        "proteinContent": "13 g",
+        "fatContent": "19 g",
+        "saturatedFatContent": "11 g",
+        "cholesterolContent": "82 mg",
+        "sodiumContent": "681 mg",
+        "fiberContent": "2 g",
+        "sugarContent": "4 g"
+      },
+      "image": [
+        "https://joyfoodsunshine.com/wp-content/uploads/2020/08/homemade-chicken-pot-pie-recipe-6.jpg",
+        "https://joyfoodsunshine.com/wp-content/uploads/2020/08/homemade-chicken-pot-pie-recipe-6-500x500.jpg",
+        "https://joyfoodsunshine.com/wp-content/uploads/2020/08/homemade-chicken-pot-pie-recipe-6-500x375.jpg",
+        "https://joyfoodsunshine.com/wp-content/uploads/2020/08/homemade-chicken-pot-pie-recipe-6-480x270.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://joyfoodsunshine.com/wp-content/uploads/2020/08/homemade-chicken-pot-pie-recipe-6.jpg",
+    "https://joyfoodsunshine.com/wp-content/uploads/2020/08/homemade-chicken-pot-pie-recipe-6-500x500.jpg",
+    "https://joyfoodsunshine.com/wp-content/uploads/2020/08/homemade-chicken-pot-pie-recipe-6-500x375.jpg",
+    "https://joyfoodsunshine.com/wp-content/uploads/2020/08/homemade-chicken-pot-pie-recipe-6-480x270.jpg",
+    "https://joyfoodsunshine.com/wp-content/uploads/2020/08/homemade-chicken-pot-pie-recipe-16x9-1.jpg"
+  ],
+  "page_text": "Best Homemade Chicken Pot Pie Recipe (From Scratch)\nBy Laura Sandford\nUpdated Mar 25, 2024\n4.98 from 69 votes\n79 Comments\nJump to Recipe\nPin Recipe Share Save to Favorites\nThis post may contain affiliate links. Please read our disclosure policy .\nThis homemade Chicken Pot Pie recipe is made completely from scratch and is the best chicken pot pie you’ll ever eat. A delicious filling made with a from-scratch sauce is nestled between two layers of flaky, buttery homemade pie crust for a meal your entire family will love.\nIs there a more classic, cozy, fall meal than Chicken Pot Pie (or classic homemade meatloaf )? This homemade Chicken Pot Pie recipe is made from scratch and is the best chicken pot pie you’ll ever eat.\nI often find chicken pot pie recipes with lots of processed ingredients – but not this from scratch version! You’ll never used condensed soups or buy a frozen pot pie again after trying this homemade chicken pot pie.\nThe delicious filling is thick and made with a from-scratch sauce that is never runny. And it’s all enveloped in a homemade double layer pie crust that is flaky and buttery, a meal your entire family will love.\nChicken Pot Pie Recipe: Ingredients & Substitutions\nCrust. See notes on this All Butter Pie Crust Recipe for substitutions on the crust ingredients.\nCooked chicken breasts. I most often use diced rotisserie chicken. You can use leftover grilled chicken, crock pot pulled chicken or cook it on the stovetop (instructions in the recipe card). You can also use leftover turkey and make turkey pot pie.\nRed potatoes. Yukon Gold potatoes are a great substitute if you don’t have red potatoes.\nCarrots, Celery, Peas, Corn. You can add or subtract just about any of the veggies in this recipe and use your favorites with great results.\nBetter Than Bouillon. This is a pretty important ingredient in this chicken pot pie recipe. It is my favorite chicken base by far and imparts the best flavor. You can use another brand or bouillon cubes.\nWhole milk. 2% milk or half and half are good substitutions.\nAll-purpose flour. You can sub gluten-free all-purpose flour if desired. Also bread flour works well in a pinch.\nEgg Wash. Optional but recommended. You can use just an egg yolk or just cream if desired, but I find a combination works the best.\nHow to mMake Chicken Pot Pie (from scratch)\nThere are a few steps in this chicken pot pie recipe, but it really is easy to make! As always, we’ll walk through the process step-by-step and don’t forget to watch the video!\nMake the Crust\nSo many people wonder, “How do you make chicken pot pie crust from scratch?” Well It’s really easy and takes less than 5 minutes! You can follow this all-butter pie crust tutorial and video for more detailed information on how to make it!\nIt’s important to make the crust first because it has to chill for at least 1 hour before being rolled and used in this chicken pot pie recipe.\nMake the Sauce\nThe next step in the process is to make the sauce, and then set it aside while you cook potatoes and veggies for the filling. To do this, whisk together flour, onion powder, garlic powder, garlic salt pepper and milk together in a small bowl.\nIn a 4-quart pan over medium heat, boil water, then add the chicken bouillon and whisk until dissolved. Add the milk mixture to boiling water/bouillon and cook over medium heat, stirring constantly, until thick (about 3 minutes). Remove from heat and set aside to use later.\nMake the Filling\nAdd potatoes, 2 TBS butter and garlic and water to a large, nonstick saucepan and cover. Cook, covered for 10 minutes, or until the potatoes are soft, stirring occasionally.\nAdd carrots, onion, celery and additional 2 TBS butter. Cover and cook for 10 minutes, or until soft, stirring occasionally.\nHow to Cook Chicken for Chicken Pot Pie\nIf you don’t keep rotisserie chicken on hand, to cook the chicken breasts follow these instructions:\nCover chicken breasts in chicken broth and bring to a boil.\nBoil the chicken covered for about 20-30 minutes, or until easily shredded. Remember, the thicker your chicken breasts are, the longer they will need to cook.\nAdd peas, corn, chicken and sauce and then stir to combine. Cover and set aside while you roll out the pie crusts.\nAssemble\nNow it’s time to put all the delicious parts of this chicken pot pie together!\nRoll out both discs of dough. Fit one disc to the bottom of the pie plate. Roll out the second to be used as the top. Place bottom dough into the pie plate, then pour the filling into the bottom crust and spread it out evenly.\nAdd the other crust on top, pinch the edges together and cut an “X” in the top. Brush with the egg wash (if desired).\nBake & Cool\nUse a pie crust shield to protect the outer crust and bake at 425 for 30 – 35 minutes on the lower rack of your oven, until the crust is golden brown and the filling is bubbling. Remove the pie crush shield in the last 5 minutes of baking if the outer crust is not browning.\nRemove from the oven and place the chicken pot pie on a wire cooling rack. Cool for at least 10 minutes before serving.\nServe!\nWhile I usually serve this homemade chicken pot pie warm as a meal of it’s own (no side dishes required. You can choose to serve it with your favorite side dishes! Here are some recommendations on what to serve with chicken pot pie:\nSalad. We love serving chicken pot pie with a nice green salad, like this burrata salad , kale salad, etc.\nDinner rolls. These homemade dinner rolls are the perfect compliment to this chicken pot pie!\nBread. Who doesn’t love to eat bread alongside chicken pot pie? This dutch oven bread or Pretzel bread are great choices.\nVegetables. A side of roasted green beans , roasted broccoli, or balsamic roasted vegetables are great side dishes to serve with chicken pot pie.\nFAQs about Chicken Pot Pie\nHow do you keep chicken pie from getting soggy on the bottom?\nIf you find you have a soggy bottom crust I have two suggestions on how to troubleshoot that:\nMake sure the filling is cooled slightly before adding it to the bottom crust.\nBake the chicken pot pie on the lowest rack in your oven to ensure it bakes thoroughly.\nHow do I thicken chicken pot pie?\nThankfully the homemade sauce in this chicken pot pie recipes ensures that your final result will be a beautifully thick, not liquidy homemade chicken pot pie!\nHow long does chicken pot pie last in the fridge?\nIf you don’t eat it all in 24 hours, (which we almost always do) this chicken pot pie recipe from scratch will last for 3-5 days when stored in an airtight container in the refrigerator.\nCan you freeze Homemade Chicken pot pie?\nYes. I recommend baking the entire thing and then putting it in the freezer. To reheat, simply cover the frozen chicken pot pie with foil and warm it in the oven at 375 degrees F for 35-45 minutes.\nIf you make and love my recipes, it would mean so much to me if you would leave a comment and rating! And don’t forget to follow along on Instagram , Pinterest , Facebook , TikTok and Youtube – be sure to tag @joyfoodsunshine and use the hashtag #joyfoodsunshine so I can see your creations!\nSave Saved Pin Print\nBest Homemade Chicken Pot Pie Recipe (From Scratch)\nLaura Sandford\nThis homemade Chicken Pot Pie recipe is made completely from scratch and is the best chicken pot pie you’ll ever eat. A delicious filling made with a from-scratch sauce is nestled between two layers of flaky, buttery homemade pie crust for a meal your entire family will love.\n4.98 from 69 votes\nAdd as Google preferred source\nCourse Main Course\nCuisine American\nServings 14 Servings\nCalories 355\nPrep Time 30 minutes minutes\nCook Time 40 minutes minutes\nChilling time (crust) 1 hour hour\nTotal Time 2 hours hours 10 minutes minutes\nVideo\nEquipment\npie dish\npie crust shield\nrolling pin\nmeasuring spoons\nmeasuring cups\n3 quart saucepan\nglass batter bowl\nspatula\nwhisk\npastry brush\nIngredients\nUS Customary Metric\n1x 2x 3x\nDouble Pie Crust\n▢ 2 ½ cups all-purpose flour\n▢ 1 teaspoon fine sea salt\n▢ 1 teaspoon granulated sugar\n▢ 1 cup salted butter chilled and cubed\n▢ ½ cup ice water\nChicken pot pie filling\n▢ 2 chicken breasts cooked and shredded (about 4-5 cups)\n▢ 2 red potatoes diced (about 2 cups)\n▢ 4 Tablespoons butter divided\n▢ ½ cup water\n▢ 1 ½ Tablespoons minced garlic\n▢ 3 carrots diced\n▢ 2 stalks celery (1 cup), diced\n▢ ½ cup onion diced\n▢ Salt and freshly ground pepper\n▢ ½ cup frozen peas\n▢ ½ cup frozen corn\nChicken pot pie filling sauce\n▢ 2 cups water\n▢ 2 ½ Tablespoons better than bouillon chicken base\n▢ 1 ½ cups whole milk\n▢ ¾ cup all purpose flour\n▢ ½ teaspoon onion powder\n▢ ½ teaspoon sea salt\n▢ ¼ teaspoon black pepper\n▢ ½ teaspoon garlic powder\nEgg Wash\n▢ 1 Tablespoon heavy cream (or whole or 2% milk)\n▢ 1 egg yolk\nInstructions\nMake the Crust\nAdd flour, sea salt, sugar, butter and ice cold water to the container of a food processor fitted with the “S” blade.\nProcess until coarse crumbs form.\nDump the dough mixture out onto a work surface and form it into a ball. Then divide it into two equal portions and form those portions into two discs.\nWrap each disc in plastic wrap and chill in the fridge for at least 1 hour, or overnight.\nAfter crust has chilled and you are ready to make the chicken pot pie:\nPreheat oven to 425 degrees F.\nMake the Sauce\nIn a medium bowl, whisk together flour, onion powder, garlic powder, garlic salt and pepper.\nAdd milk and whisk until combined, set aside.\nIn a 4-quart pan over medium heat, boil water.\nAdd chicken bouillon and whisk until dissolved.\nAdd milk/dry ingredient mixture to boiling water/bouillon, whisk to combine.\nCook over medium heat, stirring constantly, until thick (about 3 minutes).\nRemove from heat, cover and set aside.\nMake the Filling\nAdd potatoes, 2 TBS butter and garlic and water to a large, nonstick saucepan and cover. Cook covered for 10 minutes, or until the potatoes are soft, stirring occasionally.\nAdd carrots, onion, celery and additional 2 TBS butter. Cover and cook for 10 minutes, or until soft, stirring occasionally.\nAdd peas, corn, chicken and sauce. Stir until combined. Remove from heat and set aside.\nAssemble the Chicken Pot Pie\nRoll out both discs of dough.\nFit one disc to the bottom of the pie plate. Roll out the second to be used as the top.\nPlace bottom dough into the pie plate.\nPut filling on top of the crust.\nAdd the other crust on top, pinch the edges together and cut an “X” in the top.\nWhisk together the egg yolk and heavy cream.\nBrush it all over the crust with a pastry brush.\nUse a pie crust shield to protect the outer crust.\nBake, Cool & Serve\nBake at 425 for 30 – 35 minutes on the lower rack of your oven, until the crust is golden brown and the filling is bubbling. Remove the pie crush shield in the last 5 minutes of baking if the outer crust is not browning.\nRemove from the oven and place the chicken pot pie on a wire cooling rack. Cool for at least 10 minutes before serving.\nNotes\nIngredient Substitutions\nCrust. See notes on this All Butter Pie Crust Recipe for substitutions on the crust ingredients.\nCooked chicken breasts. I most often use diced rotisserie chicken. You can use leftover grilled chicken, crock pot pulled chicken or cook it on the stovetop (instructions in the recipe card). You can also use leftover turkey and make turkey pot pie.\nRed potatoes. Yukon Gold potatoes are a great substitute if you don’t have red potatoes.\nCarrots, Celery, Peas, Corn. You can add or subtract just about any of the veggies in this recipe and use your favorites with great results.\nBetter Than Bouillon. This is a pretty important ingredient in this chicken pot pie recipe. It is my favorite chicken base by far and imparts the best flavor. You can use another brand or bouillon cubes.\nWhole milk. 2% milk or half and half are good substitutions.\nAll-purpose flour. You can sub gluten-free all-purpose flour if desired. Also bread flour works well in a pinch.\nEgg Wash. Optional but recommended. You can use just an egg yolk or just cream if desired, but I find a combination works the best.\nHow to Cook Chicken for Chicken Pot Pie\nIf you don’t have leftover chicken, cook it like this:\nCover chicken breasts in chicken broth and bring to a boil.\nBoil the chicken covered for about 20-30 minutes, or until easily shredded. Remember, the thicker your chicken breasts are, the longer they will need to cook.\nNutrition\nServing: 1 portion | Calories: 355 kcal | Carbohydrates: 34 g | Protein: 13 g | Fat: 19 g | Saturated Fat: 11 g | Cholesterol: 82 mg | Sodium: 681 mg | Potassium: 432 mg | Fiber: 2 g | Sugar: 4 g | Vitamin A: 2825 IU | Vitamin C: 7 mg | Calcium: 61 mg | Iron: 2 mg\nNutrition information is automatically calculated, so should only be used as an approximation.\nDid you enjoy this recipe? Have a question? Leave a comment below!\nBroccoli Chicken & Rice Casserole\nChicken Tetrazzini\nChicken Noodle Soup Recipe\n40 Best Chicken Breast Recipes\nSlow Cooker Pulled Chicken\nBaked Chicken Breasts\nMini Chocolate Chip Cookies\nCookie Dough Bites\nCinnamon Sugar Cookies\nHot Cocoa Cookies\n4.98 from 69 votes ( 25 ratings without comment )\nPost a Comment or Ask a Question! Cancel reply\n79 Comments\nI’ve made this several times and it is a hit. Love that the filling is firm and holds together. This is a keeper. Thanks\nReply\nThank you so much Sue!!!\nReply\nLaura, it’s been years since I’ve seen you, and I was so happy when I got connected to your recipes online. I make your recipes all the time and have never been disappointed. There are always compliments, and I direct everyone here. 🙂 My boys licked their plates clean with this one. Delicious!\nReply\nThank you so much Meghan! I hope we see each other again! <3\nReply\nThis is very tasty, easy to make. I was able to use up some leftover chicken and veggies in this. This made two pies, one for later.\nReply\nThank you Sherry!\nReply\nI may have used a little more vegetable than the recipe called for, which could have led to the one thing I would change. I would make an additional a cup or two of the sauce. It was a little drier than we like. On the other hand, the homemade crust was fabulous!!!\nReply\nThis is a fantastic recipe. It makes a generous amount of filling so I baked it in a casserole dish with just a top crust. It’s perfectly seasoned and my family loved it. Be sure to sure to use the egg wash on top- browns up beautifully. I put this in the “ serve to company” recipe file.\nReply\nI love the idea to only use a top crust, Mary! I’m so glad you found a new family favorite recipe!\nReply\nHave you ever frozen this?\nReply\nYes! You can freeze it before or after baking.\nReply\nLove this recipe and am making it as a meal prep for my pregnant sister in law! How long should you bake it from frozen?\nI found this recipe because I bought a chicken pot pie that was so DRY, it needed a sauce. This sauce was the perfect flavour and texture. I reheated the pie, lifted the top pastry and spooned over the sauce. Made it totally edible. Will definitely be making your whole pie next time!\nReply\nI’m so glad this sauce helped you in a pinch, Tom!!\nReply",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://joyfoodsunshine.com/chicken-pot-pie/"
+}

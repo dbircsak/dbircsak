@@ -1,0 +1,127 @@
+{
+  "recipe_id": "417367c19a6d58b5",
+  "source_url": "http://www.shugarysweets.com/2015/06/lemon-cheesecake-bars",
+  "boards": [
+    "Desserts"
+  ],
+  "pins": [
+    {
+      "board": "Desserts",
+      "pin_url": "https://www.pinterest.com/pin/183169909822610322/",
+      "pin_title": "This may contain: lemon cheesecake bars stacked on top of each other in a blue plate with text overlay"
+    }
+  ],
+  "collected_at": "2026-12-19T06:06:06.400654+00:00",
+  "page_title": "Lemon Cheesecake Bars Recipe",
+  "publisher": "Shugary Sweets",
+  "canonical_hint": "https://www.shugarysweets.com/lemon-cheesecake-bars/",
+  "recipe_data": [
+    {
+      "name": "Lemon Cheesecake Bars Recipe",
+      "description": "Sweet Lemon Cheesecake Bars have a cookie crust, lemon cheesecake filling, and white chocolate chip cookie topping!",
+      "author": {
+        "@id": "https://www.shugarysweets.com/#/schema/person/3bedfafb2fe10eee7edc416cee23caee"
+      },
+      "recipeIngredient": [
+        "2 cups Nilla Wafers (crumbs (about 60 cookies))",
+        "1/4 cup granulated sugar",
+        "1/2 cup unsalted butter (melted)",
+        "2 packages cream cheese, softened (8 ounce each )",
+        "3/4 cup granulated sugar",
+        "2 large eggs",
+        "1 teaspoon lemon extract",
+        "1 lemon (zested)",
+        "3/4 cup unsalted butter (softened)",
+        "1 1/2 cup granulated sugar",
+        "1 large egg",
+        "3/4 teaspoon vanilla extract",
+        "1 1/2 teaspoon baking powder",
+        "1/4 teaspoon kosher salt",
+        "2 cups all-purpose flour",
+        "1 lemon (zested)",
+        "11 ounce white chocolate morsels (I use Ghirardelli)"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Line a 13x9 baking dish with parchment paper. Set aside. Preheat oven to 350 degrees.",
+          "name": "Line a 13x9 baking dish with parchment paper. Set aside. Preheat oven to 350 degrees.",
+          "url": "https://www.shugarysweets.com/lemon-cheesecake-bars/#wprm-recipe-32865-step-0-0"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "In a food processor, pulse Nilla Wafer cookies with sugar until fine crumbs. Add in melted butter and pulse until combined.",
+          "name": "In a food processor, pulse Nilla Wafer cookies with sugar until fine crumbs. Add in melted butter and pulse until combined.",
+          "url": "https://www.shugarysweets.com/lemon-cheesecake-bars/#wprm-recipe-32865-step-0-1"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Press crumbs into the bottom of prepared baking dish. Using the palm of your hand, press crumbs firmly until they are pressed into the bottom of the dish.",
+          "name": "Press crumbs into the bottom of prepared baking dish. Using the palm of your hand, press crumbs firmly until they are pressed into the bottom of the dish.",
+          "url": "https://www.shugarysweets.com/lemon-cheesecake-bars/#wprm-recipe-32865-step-0-2"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "For the filling, beat cream cheese with sugar, eggs, lemon extract and lemon zest using the whisk attachment of your electric mixer. Beat until fluffy and smooth (about 3-4 minutes). Pour over cookie crust.",
+          "name": "For the filling, beat cream cheese with sugar, eggs, lemon extract and lemon zest using the whisk attachment of your electric mixer. Beat until fluffy and smooth (about 3-4 minutes). Pour over cookie crust.",
+          "url": "https://www.shugarysweets.com/lemon-cheesecake-bars/#wprm-recipe-32865-step-0-3"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "For the cookie dough, beat butter and sugar for 2 minutes. Add egg, vanilla and lemon zest and beat until combined. Add in baking powder, salt and flour, beating until fully blended. Fold in white chocolate morsels. Scoop dough by large spoonfuls onto the top of the cheesecake layer. Use your fingertips to spread gently until covered.",
+          "name": "For the cookie dough, beat butter and sugar for 2 minutes. Add egg, vanilla and lemon zest and beat until combined. Add in baking powder, salt and flour, beating until fully blended. Fold in white chocolate morsels. Scoop dough by large spoonfuls onto the top of the cheesecake layer. Use your fingertips to spread gently until covered.",
+          "url": "https://www.shugarysweets.com/lemon-cheesecake-bars/#wprm-recipe-32865-step-0-4"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Bake for 30-35 minutes until lightly browned. The center will still be jiggly, that's okay. Allow to cool completely. Refrigerate for 4 hours (or overnight). Slice and serve COLD. Enjoy!",
+          "name": "Bake for 30-35 minutes until lightly browned. The center will still be jiggly, that's okay. Allow to cool completely. Refrigerate for 4 hours (or overnight). Slice and serve COLD. Enjoy!",
+          "url": "https://www.shugarysweets.com/lemon-cheesecake-bars/#wprm-recipe-32865-step-0-5"
+        }
+      ],
+      "prepTime": "PT30M",
+      "cookTime": "PT30M",
+      "totalTime": "PT300M",
+      "recipeYield": [
+        "24",
+        "24 large bars"
+      ],
+      "recipeCategory": [
+        "Cheesecake"
+      ],
+      "recipeCuisine": [
+        "American"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "servingSize": "1 cookie bar",
+        "calories": "339 kcal",
+        "carbohydrateContent": "42 g",
+        "proteinContent": "3 g",
+        "fatContent": "18 g",
+        "saturatedFatContent": "11 g",
+        "cholesterolContent": "59 mg",
+        "sodiumContent": "126 mg",
+        "sugarContent": "31 g",
+        "unsaturatedFatContent": "6 g"
+      },
+      "image": [
+        "https://www.shugarysweets.com/wp-content/uploads/2018/08/lemon-cheesecake-bars-recipe.jpg",
+        "https://www.shugarysweets.com/wp-content/uploads/2018/08/lemon-cheesecake-bars-recipe-500x500.jpg",
+        "https://www.shugarysweets.com/wp-content/uploads/2018/08/lemon-cheesecake-bars-recipe-500x375.jpg",
+        "https://www.shugarysweets.com/wp-content/uploads/2018/08/lemon-cheesecake-bars-recipe-480x270.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://www.shugarysweets.com/wp-content/uploads/2018/08/lemon-cheesecake-bars-recipe.jpg",
+    "https://www.shugarysweets.com/wp-content/uploads/2018/08/lemon-cheesecake-bars-recipe-500x500.jpg",
+    "https://www.shugarysweets.com/wp-content/uploads/2018/08/lemon-cheesecake-bars-recipe-500x375.jpg",
+    "https://www.shugarysweets.com/wp-content/uploads/2018/08/lemon-cheesecake-bars-recipe-480x270.jpg",
+    "https://www.shugarysweets.com/wp-content/uploads/2018/08/lemon-cheesecake-bars-facebook.jpg"
+  ],
+  "page_text": "258547 shares\nFacebook 761\nPinterest 257786\nLemon Cheesecake Bars have a vanilla wafer crust layered with lemon cookie dough and cheesecake filling. You won’t be able to eat just one!\nI’m obsessed with cheesecake cookies bars, and this lemon version ranks as one of my favorites!\nThis recipe was originally published in June 2015. I updated the recipe notes in March 2025.\nAimee’s Recipe Notes\nTaste- Buttery vanilla wafer crust, creamy cheesecake, and lemon cookie topping!\nServing- Serve chilled for best flavor!\nStorage- These bars should be stored in the refrigerator for up to 5 days. Or freeze them for up to 3 months.\nYield- This makes a 13×9 baking dish. Cut the pieces small, as they are rich and filling!\nCan’t decide between No Bake Lemon Cheesecake and Lemon Bars ? Lemon Cheesecake Cookie Bars combine the best of all worlds!\nFeatured Review⭐⭐⭐⭐⭐\n“These were a huge hit at a dinner party. It’s great because so can cut into smaller bites for a little something sweet. I even had someone take the recipe that night.” – Lisa\nIngredient Notes\nBe sure to scroll to the end of the recipe card for full measurements and ingredients.\nLemon extract. This is the secret to amazing, bright lemon flavor without having to squeeze a ton of lemons. Use pure lemon extract (not artificial flavoring) for best results.\nLemon zest. The zest is the yellow part of a lemon’s rind. Remove it from the lemon with a zesting tool or microplane grater. Use our guide on how to zest a lemon for best tips and tricks.\nCream Cheese. Use full fat and make sure it’s softened before blending into cheesecake filling.\nNilla wafers. If you can’t get these where you live, you can use any vanilla wafer style cookie to make the crust instead, or use our graham cracker crust recipe .\nHow to Make Lemon Cheesecake Bars\nFor the crust: Pulverize the wafer cookies in your food processor with sugar. When the cookies have become fine crumbs, add melted butter and combine. Press the cookie crust into the bottom of a baking dish.\nFor the cheesecake filling: Use the whisk attachment to beat all filling ingredients together in a stand mixer. Pour it over the cookie crust.\nFor the lemon cookie dough : Beat butter and sugar together until well combined. Add in eggs, lemon zest and vanilla extract . Then add the dry ingredients and beat until blended.\nAssemble: Scoop the dough on top of the cheesecake layer. Use your hands to spread the dough out so it’s fully covering the cheesecake. Bake the bars until the tops are lightly browned. Refrigerate for at least four hours and serve cold!\nTips and Tricks\nDo not overbake. The center of the Lemon Cheesecake Bars will be a little jiggly when you take them out of the oven. It’ll continue firming up as it cools.\nStore in the refrigerator. These taste best when they’ve had several hours to get nice and cold. I like to make them the day before and let them chill overnight.\nLine your pan. Place a sheet of parchment paper in the bottom of your baking dish. It prevents the bars from getting stuck and makes clean up easier!\nCutting bars. Use a clean sharp knife to cut these. Between cuts, wipe the knife with a paper towel.\nFreezing. For perfect edges, you can even freeze the bars and cut them while they’re still frozen. Let them thaw in the fridge before serving.\nMore Easy Desserts\nMake Lemon Poke Cake is a delicious treat for your next family function!\nThis easy and crunchy Lemon Biscotti is the perfect way to start your morning!\nThis Coconut Lemon Cake is zesty and yummy! Make some smooth and homemade Lemon Curd with it!\nMake this easy No Bake Cheesecake bars that the whole family will enjoy!\nIf you like lemon desserts as much as I do, make sure to try my classic Lemon Cheesecake Recipe . These Lemon Crunch Cookies are always delicious too!\nIf you love layered cheesecake bars I’ve got some other fun flavors too, like these Snickerdoodle Cheesecake Bars and of course traditional Chocolate Chip Cheesecake Bars ! My peanut butter cheesecake bars are perfect for the peanut butter lover!\nPin this now to find it later\nPin It\nSave Saved Pin Print\nRemove Ads\nLemon Cheesecake Bars Recipe\n5 from 12 votes\nBy: Aimee Shugarman\nSweet Lemon Cheesecake Bars have a cookie crust, lemon cheesecake filling, and white chocolate chip cookie topping!\nPrep Time: 30 minutes minutes\nCook Time: 30 minutes minutes\nChill Time: 4 hours hours\nTotal Time: 5 hours hours\nServings: 24 large bars\nIngredients\n1x 2x 3x\nFor the Crust:\n▢ 2 cups Nilla Wafers crumbs (about 60 cookies)\n▢ ¼ cup granulated sugar\n▢ ½ cup unsalted butter melted\nFor the Cheesecake Filling:\n▢ 2 packages cream cheese, softened 8 ounce each\n▢ ¾ cup granulated sugar\n▢ 2 large eggs\n▢ 1 teaspoon lemon extract\n▢ 1 lemon zested\nFor the Cookie layer:\n▢ ¾ cup unsalted butter softened\n▢ 1 ½ cup granulated sugar\n▢ 1 large egg\n▢ ¾ teaspoon vanilla extract\n▢ 1 ½ teaspoon baking powder\n▢ ¼ teaspoon kosher salt\n▢ 2 cups all-purpose flour\n▢ 1 lemon zested\n▢ 11 ounce white chocolate morsels I use Ghirardelli\nInstructions\nLine a 13×9 baking dish with parchment paper. Set aside. Preheat oven to 350 degrees.\nIn a food processor, pulse Nilla Wafer cookies with sugar until fine crumbs. Add in melted butter and pulse until combined.\nPress crumbs into the bottom of prepared baking dish. Using the palm of your hand, press crumbs firmly until they are pressed into the bottom of the dish.\nFor the filling, beat cream cheese with sugar, eggs, lemon extract and lemon zest using the whisk attachment of your electric mixer. Beat until fluffy and smooth (about 3-4 minutes). Pour over cookie crust.\nFor the cookie dough, beat butter and sugar for 2 minutes. Add egg, vanilla and lemon zest and beat until combined. Add in baking powder, salt and flour, beating until fully blended. Fold in white chocolate morsels. Scoop dough by large spoonfuls onto the top of the cheesecake layer. Use your fingertips to spread gently until covered.\nBake for 30-35 minutes until lightly browned. The center will still be jiggly, that’s okay. Allow to cool completely. Refrigerate for 4 hours (or overnight). Slice and serve COLD. Enjoy!\nNotes\nDo not overbake. The center of the Lemon Cheesecake Bars will be a little jiggly when you take them out of the oven. It’ll continue firming up as it cools.\nStore in the refrigerator. These taste best when they’ve had several hours to get nice and cold. I like to make them the day before and let them chill overnight.\nLine your pan. Place a sheet of parchment paper in the bottom of your baking dish. It prevents the bars from getting stuck and makes clean up easier!\nCutting bars. Use a clean sharp knife to cut these. Between cuts, wipe the knife with a paper towel.\nFreezing. For perfect edges, you can even freeze the bars and cut them while they’re still frozen. Let them thaw in the fridge before serving.\nVideo\nNutrition\nServing: 1 cookie bar , Calories: 339 kcal , Carbohydrates: 42 g , Protein: 3 g , Fat: 18 g , Saturated Fat: 11 g , Polyunsaturated Fat: 6 g , Cholesterol: 59 mg , Sodium: 126 mg , Sugar: 31 g\nCourse: Cheesecake\nCuisine: American\nDid you make this recipe? Mention @shugarysweets or tag #shugarysweets !\nEggnog Cheesecake Bars\nMini Cherry Cheesecakes\nSugar-Free Pineapple Cheesecake\nNo Bake Pineapple Cheesecake Bars\nCold, creamy and sweet Lemon Cheesecake Bars make everyone happy!\nAbout Aimee Shugarman\nAimee is a dessert lover (specifically rice krispie treats ), workout enthusiast, self-taught foodie, and recipe creator.\nLearn more about Aimee .\nAffiliate Disclosure: **There may be affiliate links in this post! By clicking on them, or purchasing recommended items I may receive a small compensation. However, I only recommend products I love! Thank you for supporting Shugary Sweets! See my disclosure policy for more info**\nCategories: Best Brownies and Dessert Bars Recipe , Cheesecake , Desserts , Recipes for Cookies\nPosted on August 9, 2021\nShares 21k Facebook Pin Tweet Email\nEggnog Cheesecake Bars\nMini Cherry Cheesecakes\nSugar-Free Pineapple Cheesecake\nComments & Reviews\nThese are absolutely delicious. I gave some to my post man, the lady I pet sit her dog and several neighbors and they all want some for Christmas. They r very expensive to make so don’t be shocked by the sticker price. I will be making them for Christmas. I will start following your facebook page.\nReply\nThank you Deborah! I appreciate it 🙂\nReply\nWould gluten free flour work in these?\nReply\nYes you can use King Arthur Flour, Measure for Measure gluten free flour. That’s the brand I test my baking with.\nReply\nI love to cook and bake quite a bit, and am constantly trying new recipes. This is hands down one of the best dessert recipes I’ve ever made and I’ve been cooking for 40 years. I tried a small square while it was cooling and it was so delicious slightly warm. The combination of sweet and sour, the white chocolate with the cheesecake layer and amazing crust was phenomenal! Thank you for an outstanding recipe. Can’t wait to serve to my book club tomorrow. Will be making the often.\nReply\nYou’ll have to try some of my other cookie combos too (the snickerdoodle cheesecake bar is quite good as well).\nReply\nI made these yesterday for today’s Sunday dinner. They were a hit! I did make some changes though – 1/3 cup butter in the crust, scant 1/4 cup sugar in the crust. Used 1/2 cup sugar in the filling and will cut it to 1/3 cup next time. Used 2 tablespoons fresh lemon juice in place of the extract. Cut the sugar in the cookie layer down to 1 cup but will do 3/4 next time. And only did 5.5 ounces white chocolate chips instead of 11 ounces. Bars were still very sweet but they were well liked by everyone. Baked the full 35 minutes and chilled in the fridge for about 16 hours. Had zero problems with cutting and serving them. Thanks for such a fun, lemony treat!\nReply\nThese were a huge hit at a dinner party. It’s great because so can cut into smaller bites for a little something sweet. I even had someone take the recipe that night.\nReply\nThis is the second time I’ve made these and they are a home run with the whole family. I would change nothing! Helpful tip, flatten cookie dough in your hands and lay on top. First time I made a mess. A delicious mess, that turned out perfectly.. just made life easier this go around. Simply superb!\nReply\nI can’t wait to make these! I’m going to try something different with the crust. Instead of Nilla cookies I’m going to try doing it with Biscoff cookies. Whatcha think? YUMMY!!\nReply\nI think that sounds delicious.\nReply\nLove the lemon squares recipes.delucious\nI made this in the form of a pie and it was AMAZING! My entire family is raving about it. 10/10 will try again!\nReply\nI just made these and I am blown away. The cheesecake layer is so lemony and flavorful. The crust is addictive. Putting it in my summer-bake rotation.\nReply\nI am now obsessed with these bars! They freeze really well too!\nReply\nThank you so much for this lemon cheesecake bars recipe! So easy to make and taste so delicious!\nReply\nThank you so much for this lemon cheesecake bars recipe! So easy to make and taste so delicious!\nReply\nVery sweet and a bit too complex with competing flavors and consistency. Would love just the lemon cheesecake or the cookie topping separately. My first thought was there is a lot going on here. Give it an A for creativity but not something I would make again.\nReply\nOur family loves the cookie and cheesecake combo. I do have a lemon cookie recipe as well as a lemon cheesecake recipe on the site you can search if you prefer.\nReply\nThanks Aimee. I will try the lemon cheesecake. What a bonus that’s it’s no bake.\nReply\nIf Prep this can I store it in the refrigerator then bake them next day or two? Same with freezing then baking?\nI have made these multiple times now…it’s a hit!!!\nReply\nI have made these several times and I always have a hard time cutting them because the cheesecake layer is so soft. How do you cut them so that they maintain their structure?\nPS, everyone loves these lemon cheesecake bars!\nReply\nAfter refrigerating, they should be nice and set up firmly enough to cut into bars. Use a sharp knife and wipe it with a paper towel between cuts. You can also freeze these bars, cut while frozen for clean edges, then let thaw in refrigerator after cut.\nReply\n5 from 12 votes\nLeave a Reply Cancel reply",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://www.shugarysweets.com/lemon-cheesecake-bars/"
+}

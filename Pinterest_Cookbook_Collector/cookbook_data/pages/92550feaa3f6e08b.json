@@ -1,0 +1,17 @@
+{
+  "recipe_id": "92550feaa3f6e08b",
+  "source_url": "http://cooking.nytimes.com/recipes/12852-foolproof-pie-dough",
+  "boards": [
+    "Desserts"
+  ],
+  "pins": [
+    {
+      "board": "Desserts",
+      "pin_url": "https://www.pinterest.com/pin/183169909832395670/",
+      "pin_title": "This may contain: an uncooked pie crust on top of a wooden table next to a pie plate"
+    }
+  ],
+  "collected_at": "2026-12-19T06:22:00.724051+00:00",
+  "status": "fetch_error",
+  "error": "Publisher returned HTTP 403"
+}

@@ -1,0 +1,122 @@
+{
+  "recipe_id": "726dad988dfc9709",
+  "source_url": "https://www.spendwithpennies.com/zucchini-bread/",
+  "boards": [
+    "Desserts"
+  ],
+  "pins": [
+    {
+      "board": "Desserts",
+      "pin_url": "https://www.pinterest.com/pin/183169909835488150/",
+      "pin_title": "This may contain: some brownies are stacked on top of each other with the words extra moist zucchini bread"
+    }
+  ],
+  "collected_at": "2026-12-19T05:56:54.826860+00:00",
+  "page_title": "The Best Zucchini Bread",
+  "publisher": "Spend With Pennies",
+  "canonical_hint": "https://www.spendwithpennies.com/zucchini-bread/",
+  "recipe_data": [
+    {
+      "name": "The Best Zucchini Bread",
+      "description": "This Zucchini Bread recipe makes two extra moist loaves with a hint of cinnamon.",
+      "author": {
+        "@id": "https://www.spendwithpennies.com/#/schema/person/1212dd6ee15c360b58032f7b23d46110"
+      },
+      "recipeIngredient": [
+        "2 cups all-purpose flour",
+        "1½ cups granulated sugar",
+        "2 teaspoons baking soda",
+        "1 tablespoon cinnamon",
+        "1 teaspoon salt",
+        "3 large eggs",
+        "2 cups grated zucchini (about 2 small (do not squeeze out moisture))",
+        "¾ cup vegetable oil",
+        "1 tablespoon vanilla extract",
+        "1½ cups chopped walnuts (or pecans)"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Preheat the oven to 350˚F. Grease two 8x4-inch loaf pans or line with parchment paper.",
+          "name": "Preheat oven",
+          "url": "https://www.spendwithpennies.com/zucchini-bread/#wprm-recipe-140149-step-0-0"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "In a medium bowl, combine flour, sugar, baking soda, cinnamon, and salt with a whisk. Set aside.",
+          "name": "Combine Dry Ingredients",
+          "url": "https://www.spendwithpennies.com/zucchini-bread/#wprm-recipe-140149-step-0-1"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "In a large bowl, beat the eggs. Add the grated zucchini, oil, and vanilla. Mix well to combine.",
+          "name": "Combine Wet Ingredients",
+          "url": "https://www.spendwithpennies.com/zucchini-bread/#wprm-recipe-140149-step-0-2"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Add the dry ingredients and the walnuts to the zucchini mixture. Gently stir just until combined.",
+          "name": "Mix ingredients",
+          "url": "https://www.spendwithpennies.com/zucchini-bread/#wprm-recipe-140149-step-0-3"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Divide the batter evenly over the prepared pans and bake for 50 to 60 minutes or until a toothpick comes out clean.",
+          "name": "Bake",
+          "url": "https://www.spendwithpennies.com/zucchini-bread/#wprm-recipe-140149-step-0-4"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Cool in the pans for 5 minutes, remove from the pan, and cool on a wire rack.",
+          "name": "Cool in the pans for 5 minutes, remove from the pan, and cool on a wire rack.",
+          "url": "https://www.spendwithpennies.com/zucchini-bread/#wprm-recipe-140149-step-0-5"
+        }
+      ],
+      "prepTime": "PT15M",
+      "cookTime": "PT60M",
+      "totalTime": "PT75M",
+      "recipeYield": [
+        "24",
+        "24 servings"
+      ],
+      "recipeCategory": [
+        "Bread",
+        "Breakfast",
+        "Dessert",
+        "Snack"
+      ],
+      "recipeCuisine": [
+        "American"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "calories": "208 kcal",
+        "carbohydrateContent": "22 g",
+        "proteinContent": "3 g",
+        "fatContent": "12 g",
+        "saturatedFatContent": "1 g",
+        "cholesterolContent": "20 mg",
+        "sodiumContent": "197 mg",
+        "fiberContent": "1 g",
+        "sugarContent": "13 g",
+        "servingSize": "1 serving"
+      },
+      "image": [
+        "https://www.spendwithpennies.com/wp-content/uploads/2024/03/1200-The-Best-Zucchini-Bread-2-SpendWithPennies.jpg",
+        "https://www.spendwithpennies.com/wp-content/uploads/2024/03/1200-The-Best-Zucchini-Bread-2-SpendWithPennies-500x500.jpg",
+        "https://www.spendwithpennies.com/wp-content/uploads/2024/03/1200-The-Best-Zucchini-Bread-2-SpendWithPennies-500x375.jpg",
+        "https://www.spendwithpennies.com/wp-content/uploads/2024/03/1200-The-Best-Zucchini-Bread-2-SpendWithPennies-480x270.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://www.spendwithpennies.com/wp-content/uploads/2024/03/1200-The-Best-Zucchini-Bread-2-SpendWithPennies.jpg",
+    "https://www.spendwithpennies.com/wp-content/uploads/2024/03/1200-The-Best-Zucchini-Bread-2-SpendWithPennies-500x500.jpg",
+    "https://www.spendwithpennies.com/wp-content/uploads/2024/03/1200-The-Best-Zucchini-Bread-2-SpendWithPennies-500x375.jpg",
+    "https://www.spendwithpennies.com/wp-content/uploads/2024/03/1200-The-Best-Zucchini-Bread-2-SpendWithPennies-480x270.jpg"
+  ],
+  "page_text": "Moist and delicious, this has been dubbed the best zucchini bread by so many people!\nThis zucchini bread recipe make two loaves that are extra moist with a warm cinnamon flavor (and a handful of nuts if you’d like)!\nThis post may contain affiliate links. Please read our disclosure policy .\nHere’s Why We Can’t Get Enough…\nAdding shredded zucchini to bread makes baking extra moist .\nIt’s easy to make with ingredients you likely have on hand.\nThis zucchini bread recipe freezes well or keeps for a few days on the counter.\nThis zucchini bread recipe makes two loaves , so it’s perfect to make one to enjoy and one to give away (or freeze).\nHow to Prepare Zucchini for Bread\nPeeling zucchini: There is no need to peel medium or small zucchini as the skin is very thin and will not add noticeable flavor or texture. If you’re using an extra large zucchini from the garden, it can be peeled and the seeds should be removed by scraping with a spoon.\nGrating zucchini: This recipe uses grated zucchini. Use the larger holes on a box grater or a food processor grater (don’t dice or chop it). Once grated, do not squeeze the zucchini dry, as the liquid keeps it moist.\nHow to Make Zucchini Bread\nLike most quick bread recipes, this zucchini loaf is easy to make and requires just a few minutes of prep time. I line my loaf pans with parchment paper to make the bread extra easy to remove.\nGrate Zucchini: Use the larger side of a box grater to shred zucchini.\nPrep Wet & Dry Ingredients: Combine wet and dry ingredients in separate bowls ( recipe below ).\nCombine: Stir wet and dry ingredients just until moistened.\nBake: Pour into prepared pans and bake.\nVariations\nadd chopped walnuts or pecans\nswap the cinnamon for other warm spices like pumpkin pie spice , or add a pinch of nutmeg\ndried cranberries or raisins are a great addition\nswap out the walnuts for chocolate chips or mini chocolate chips\nTips For The Best Zucchini Bread\nSmall to medium zucchinis (or even summer squash) work best.\nEnsure ingredients are at room temperature.\nCombine the dry ingredients with a whisk, this acts a bit like sifting the flour.\nDo not overmix.\nCooking times can vary slightly, so be sure to check the bread early and bake just until a toothpick comes out clean.\nFreezing and Storage\nYou can store zucchini bread on the counter for up to 2 days. It’s very moist, so if you’ll be keeping it longer than 2 days, refrigerate or freeze it.\nFreezer: Like most quick bread, zucchini bread can be frozen. Be sure to cool completely first. Freeze it in slices wrapped in plastic wrap and then aluminum foil. Freezing in slices makes it easy to thaw just as much as you’d like to eat.\nMore Zucchini Treats\nChocolate Chip Zucchini Banana Bread\nPumpkin Zucchini Bread\nZucchini Brownies with 1 Minute Frosting!\nZucchini Cake\nDid you make this homemade Zucchini Bread? Be sure to leave a rating and a comment below!\n4.91 from 2868 votes\nAuthor Holly Nilsson\nThe Best Zucchini Bread\nAuthor Holly Nilsson\nServings 24 servings\nThis Zucchini Bread recipe makes two extra moist loaves with a hint of cinnamon.\nSave Saved Rate Print\nAdd to Favorites\nServings 24 servings\nPrep Time 15 minutes minutes\nCook Time 1 hour hour\nTotal Time 1 hour hour 15 minutes minutes\nEquipment\nBox Grater\n1 Mixing Bowls\n2 8 x 4-inch Loaf Pan\nIngredients\n1x 2x 3x\n▢ 2 cups all-purpose flour\n▢ 1½ cups granulated sugar\n▢ 2 teaspoons baking soda\n▢ 1 tablespoon cinnamon\n▢ 1 teaspoon salt\n▢ 3 large eggs\n▢ 2 cups grated zucchini about 2 small (do not squeeze out moisture)\n▢ ¾ cup vegetable oil\n▢ 1 tablespoon vanilla extract\n▢ 1½ cups chopped walnuts or pecans\nInstructions\nPreheat the oven to 350˚F. Grease two 8×4-inch loaf pans or line with parchment paper.\nIn a medium bowl, combine flour, sugar, baking soda, cinnamon, and salt with a whisk. Set aside.\nIn a large bowl, beat the eggs. Add the grated zucchini, oil, and vanilla. Mix well to combine.\nAdd the dry ingredients and the walnuts to the zucchini mixture. Gently stir just until combined.\nDivide the batter evenly over the prepared pans and bake for 50 to 60 minutes or until a toothpick comes out clean.\nCool in the pans for 5 minutes, remove from the pan, and cool on a wire rack.\nVideo\nNotes\nThis recipe should be baked in 8×4-inch loaf pans (not 9×5-inch pans).\nUse the larger side of a box grater to shred the zucchini. There is no need to peel it first unless it is a very large garden zucchini with thick skin.\nIf the zucchini is extra large (from the garden), you may need to scrape out some of the seeds with a spoon.\nDo not squeeze the zucchini dry, moisture is needed for this bread.\nStore zucchini bread at room temperature for up to 2 days. It’s very moist so if you’ll be keeping it longer you’ll want to refrigerate or freeze it.\nTo freeze, cool completely, wrap tightly in plastic, then place in zip freezer bag for up to a year.\n4.91 from 2868 votes\nNutrition Information\nCalories: 208 | Carbohydrates: 22 g | Protein: 3 g | Fat: 12 g | Saturated Fat: 1 g | Cholesterol: 20 mg | Sodium: 197 mg | Potassium: 78 mg | Fiber: 1 g | Sugar: 13 g | Vitamin A: 50 IU | Vitamin C: 2 mg | Calcium: 17 mg | Iron: 1 mg\nNutrition information provided is an estimate and will vary based on cooking methods and brands of ingredients used.\nCourse Bread, Breakfast, Dessert, Snack\nCuisine American\n© SpendWithPennies.com. Content and photographs are copyright protected. Sharing of this recipe is both encouraged and appreciated. Copying and/or pasting full recipes to any social media is strictly prohibited. Please view my photo use policy here .\nTried this recipe?\nMention @spendpennies and tag #spendwithpennies on Instagram!\nshare\nPin Facebook Tweet Email\nCategories:\nBaking & Breads , Breakfast , Desserts , Recipes\nRecipes You'll Love\nEasy Banana Bread Recipe\n30 Minute Dinner Rolls\nCopy Cat CinnaBon Recipe\nCarrot Muffins\nAbout the author\nHolly Nilsson is the creator of Spend With Pennies, where she creates easy, comforting recipes made for real life. She is also the author of the best selling cookbook “Everyday Comfort,” which delivers hearty, home-cooked meals designed for real life.\nSee more posts by Holly\nFree eBook!\nSubscribe to receive weekly recipes and get a FREE Bonus e-book: Quick & Easy Weeknight Meals!\nYou can unsubscribe anytime by clicking the “unsubscribe” link at the bottom of emails you receive.\n4.91 from 2868 votes ( 1,949 ratings without comment )\nLeave a Reply Cancel reply\nComments\nMade 1 loaf and 6 muffins from this recipe.\nMuffins took 30 minutes, the loaf went for 55 minutes. Variations: Added chopped pecans instead of walnuts and half white half light brown sugar, no cinnamon (my preference). Perfect, moist and delicious Zucchini Bread recipe.\nReply\nhi! i have been making this recipie for years! i am curious if you can add black walnuts to this recipie?\nReply\nAutumn, we love hearing that! Yes, black walnuts would be delicious. Fold in about ½–¾ cup chopped at the end. They have a stronger flavor than regular walnuts, so you could start on the smaller side\nReply\nthank you for the wonderful recipes.\nI will be using them both for the Xmas holiday. Merry Christmas 🎄\nReply\nPhyllis, you are very welcome. Merry Christmas!\nReply\nCan the recipe be doubled to make more than two loaves at a time? If so would I just double everything exactly?\nReply\nMichelle, yes it can be doubled. There is a toggle on the recipe card (2x, 3x) which should double, or triple the ingredients. Hope that helps.\nReply\nWould it be wise to just double or triple everything or just do this regular 2- 8×4 loaf pan recipe one at a time. Does it alter the flavor or consistency by doubling and tripling? thanks..\nHi Michelle, doubling or tripling won’t change the flavor. For the best texture, I’d mix one batch at a time, since it’s easier to avoid overmixing a smaller amount of batter. If you do make one large batch, stir just until combined, divide it between more 8×4 pans, and leave a little space between them in the oven. The bake time may be slightly longer with more pans. Enjoy!\nOh my goodness! This was the best zucchini bread I have ever made. So moist and perfect. I did sub olive oil as I didn’t have any vegetable oil on hand and added mini chocolate chips. Turned out perfect!\nReply\nCan this recipe be used for Muffins instead of putting in Loaf pans?\nReply\nWhile I haven’t tried it as muffins, many readers have. One reader made 14 muffins and baked them at 425°F for 5 minutes and then approximately 20 minutes at 350°F (I would suggest checking them early). Let us know how it goes!\nReply\nI made this recipe squeezing out the zucchini. It wasn’t until I put it in the oven and sat down to see how to store it that I saw the instructions in the “notes” to not squeeze it. This should have been declared in the ingredients section. I hope it turns out decent enough to eat so I did not waste all the ingredients :(\nReply\nOh no, Marilyn! I hope it still turned out delicious for you! I have updated the recipe card so that it is clearer for readers. Thank you for pointing that out!\nReply\nI did squeeze the zucchini out but it turned out fine and delicious. I am going to make it again and leave the moisture in the zucchini. I do live at high altitude and I added 1 cup of walnuts and 1 cup of chocolate chips.\nReply\nAbsolutely delicious and moist! Thank you for sharing\nReply\nI made this today at home and I was disappointed with the recipe. all you taste is sugar and vegetable oil. because of the amount of sugar in this recipe, it burns way before the hour is up. There are way better recipes online\nReply\nI’m sorry to hear you didn’t love this recipe Kendra, thank you for trying it.\nReply\nFirst time to make a zucchini bread and it turned out well. My 14 year old was suspicious of it as soon as she saw the shredded zucchini. She loved it .The sides sort of caramelized adding some crunch (might have left it too long as I didn’t have the recommended size loaf pans). It also helped that I used mini chocolate chips and crushed Filipino dark chocolate tablea (1 piece – again I had to improvise as I didn’t have enough chocolate chips). Will make it again.\nReply\nI had an extra small zucchini from a stir fry that I had made and remembered my grandmother making zucchini bread when I was a child. I found this recipe and it was so good!! I did make a couple of substitutions….used olive oil instead of vegetable oil, and added 1 package of Nestle dark chocolate chips. The baking time at 350 did take about 1.5 hrs instead of an hour, but it otherwise came out amazing! This tasted very much like my childhood. :-)\nReply\nRecipe is easy to follow and breads are delicious. Glad two loafs can be baked. Thank you for sharing this delicious recipe.\nReply\nYou’re very welcome Patricia!\nReply\nHow can you use baking soda without an acid?\nReply\nYou can find detailed information on the testing page for this recipe .\nReply\nI made this recipe for first time it was all right need more zucchini less cinnamon\nReply\nI’ve made this recipe twice now. I didn’t have the right size loaf pan, so I made mini loaves. Each time I got 13 mini loaves. I adjusted the bake time to 20-24 minutes. They were perfect and so moist. I got rave reviews for the bread. This is my go-to recipe from now on. Not squeezing the juice out of the grated squash is a great hack. Thank you!\nReply\nMy husband and I love this recipe. I add pecans to my loaf since he doesn’t like nuts in his baked goods. I also sub with a flax egg and non-dairy butter for the eggs and oil since I can’t have dairy. Always delicious!!\nReply\nMy go to recipe. Tasty, incredibly moist. The recipe comes together very easy. I check at suggested bake time, but I find it needs a little extra time till toothpick comes out clean.\nI have given to friends and they loved it.\nMy family likes with chocolate chips.\nReply",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://www.spendwithpennies.com/zucchini-bread/"
+}

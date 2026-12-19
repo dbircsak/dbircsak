@@ -1,0 +1,121 @@
+{
+  "recipe_id": "23b935ab8cb7f4c0",
+  "source_url": "https://thecleaneatingcouple.com/chicken-tortellini-soup/",
+  "boards": [
+    "Food"
+  ],
+  "pins": [
+    {
+      "board": "Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909839846345/",
+      "pin_title": "Chicken Tortellini Soup with Spinach"
+    }
+  ],
+  "page_title": "Chicken Spinach Tortellini Soup",
+  "publisher": "The Clean Eating Couple",
+  "canonical_hint": "https://thecleaneatingcouple.com/chicken-tortellini-soup/",
+  "recipe_data": [
+    {
+      "name": "Chicken Spinach Tortellini Soup",
+      "description": "An Easy Chicken Tortellini Soup Recipe anyone can make! This delicious chicken tortellini soup with spinach is hearty, cozy and so yummy!",
+      "author": {
+        "@id": "https://thecleaneatingcouple.com/#/schema/person/c0d63806739269add5049966785ccc1d"
+      },
+      "recipeIngredient": [
+        "2 tablespoons olive oil (or butter)",
+        "1 cup diced yellow onion (1 small onion)",
+        "1 cup diced carrot",
+        "1 cup diced celery",
+        "½ tablespoon garlic (minced)",
+        "1/4 cup all purpose flour",
+        "8 cups chicken broth (low or no salt)",
+        "1 lb boneless skinless chicken breasts",
+        "1/2 teaspoon dried sage",
+        "1/4 teaspoon dried thyme",
+        "1/2 teaspoon black pepper",
+        "1/4 teaspoon salt",
+        "9 ounces package cheese tortellini",
+        "3 cups baby spinach (roughly chopped)",
+        "¼ cup whole milk (optional)"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Heat butter or olive oil in a large soup pot over medium heat. Add onion, carrots and celery and sauté for 5-7 minutes, until they start to soften. Add in garlic and continue cooking for 1 minute.",
+          "name": "Heat butter or olive oil in a large soup pot over medium heat. Add onion, carrots and celery and sauté for 5-7 minutes, until they start to soften. Add in garlic and continue cooking for 1 minute.",
+          "url": "https://thecleaneatingcouple.com/chicken-tortellini-soup/#wprm-recipe-55690-step-0-0"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Whisk in flour and let it cook for 1 minute, then whisk in 2 cups chicken broth. Cook for 2-3 minutes over low heat, until it thickens. Add in remaining broth, chicken breasts, sage, thyme, salt and pepper and stir well.",
+          "name": "Whisk in flour and let it cook for 1 minute, then whisk in 2 cups chicken broth. Cook for 2-3 minutes over low heat, until it thickens. Add in remaining broth, chicken breasts, sage, thyme, salt and pepper and stir well.",
+          "url": "https://thecleaneatingcouple.com/chicken-tortellini-soup/#wprm-recipe-55690-step-0-1"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Bring to a boil, then reduce heat to low and simmer for 15 minutes. Remove chicken breast and shred with two forks.",
+          "name": "Bring to a boil, then reduce heat to low and simmer for 15 minutes. Remove chicken breast and shred with two forks.",
+          "url": "https://thecleaneatingcouple.com/chicken-tortellini-soup/#wprm-recipe-55690-step-0-2"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Return the shredded chicken to the pot, add tortellini and bring to a gentle boil, cooking for 8-10 minutes (follow package cook time directions!)",
+          "name": "Return the shredded chicken to the pot, add tortellini and bring to a gentle boil, cooking for 8-10 minutes (follow package cook time directions!)",
+          "url": "https://thecleaneatingcouple.com/chicken-tortellini-soup/#wprm-recipe-55690-step-0-3"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Once the tortellini have cooked, reduce heat and add in the spinach and cream. Stir together to combine, and serve warm.",
+          "name": "Once the tortellini have cooked, reduce heat and add in the spinach and cream. Stir together to combine, and serve warm.",
+          "url": "https://thecleaneatingcouple.com/chicken-tortellini-soup/#wprm-recipe-55690-step-0-4"
+        }
+      ],
+      "prepTime": "PT10M",
+      "cookTime": "PT35M",
+      "totalTime": "PT45M",
+      "recipeYield": [
+        "6",
+        "6 people"
+      ],
+      "recipeCategory": [
+        "Soup"
+      ],
+      "recipeCuisine": [
+        "American"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "servingSize": "2 cup servings",
+        "calories": "309 kcal",
+        "carbohydrateContent": "28 g",
+        "proteinContent": "24 g",
+        "fatContent": "11 g",
+        "saturatedFatContent": "2 g",
+        "transFatContent": "0.01 g",
+        "cholesterolContent": "66 mg",
+        "sodiumContent": "415 mg",
+        "fiberContent": "3 g",
+        "sugarContent": "4 g",
+        "unsaturatedFatContent": "5 g"
+      },
+      "image": [
+        "https://thecleaneatingcouple.com/wp-content/uploads/2023/03/chicken-tortellini-soup-1.jpg",
+        "https://thecleaneatingcouple.com/wp-content/uploads/2023/03/chicken-tortellini-soup-1-500x500.jpg",
+        "https://thecleaneatingcouple.com/wp-content/uploads/2023/03/chicken-tortellini-soup-1-500x375.jpg",
+        "https://thecleaneatingcouple.com/wp-content/uploads/2023/03/chicken-tortellini-soup-1-480x270.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://thecleaneatingcouple.com/wp-content/uploads/2023/03/chicken-tortellini-soup-1.jpg",
+    "https://thecleaneatingcouple.com/wp-content/uploads/2023/03/chicken-tortellini-soup-1-500x500.jpg",
+    "https://thecleaneatingcouple.com/wp-content/uploads/2023/03/chicken-tortellini-soup-1-500x375.jpg",
+    "https://thecleaneatingcouple.com/wp-content/uploads/2023/03/chicken-tortellini-soup-1-480x270.jpg"
+  ],
+  "page_text": "",
+  "text_truncated": false,
+  "final_url": "https://thecleaneatingcouple.com/chicken-tortellini-soup/",
+  "collected_at": "2026-12-19T06:35:13.160486+00:00",
+  "status": "collected",
+  "manual_import": true
+}

@@ -1,0 +1,119 @@
+{
+  "recipe_id": "56739d4f85651f00",
+  "source_url": "http://www.cookingclassy.com/2015/01/amish-baked-oatmeal/",
+  "boards": [
+    "Healthy Food"
+  ],
+  "pins": [
+    {
+      "board": "Healthy Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909827689997/",
+      "pin_title": "This may contain: the steps to making baked oatmeal are shown"
+    }
+  ],
+  "collected_at": "2026-12-19T05:57:21.761066+00:00",
+  "page_title": "Baked Oatmeal Recipe - Cooking ClassyToggle MenuFavoritesToggle SearchClose MenuToggle dropdownToggle dropdownToggle dropdownFavoritesToggle SearchClose SearchSearchShare on FacebookSave to PinterestShare by emailShare on FacebookSave to PinterestShare by emailInstagramPinterestFacebookYouTubeInstagramPinterestFacebookYouTube",
+  "publisher": "Cooking Classy",
+  "canonical_hint": "https://www.cookingclassy.com/amish-baked-oatmeal/",
+  "recipe_data": [
+    {
+      "name": "Amish Baked Oatmeal Recipe",
+      "description": "This is such a simple and delicious way to prepare oatmeal! And finally an oatmeal that's not just mush. The whole family will love this! You can also prep the night before and bake the following morning (chill overnight then remove and let it rest at room temp while the oven preheats).&nbsp;",
+      "author": {
+        "@type": "Person",
+        "name": "Jaclyn Bell",
+        "url": "https://www.cookingclassy.com/jaclyn-bell/"
+      },
+      "recipeIngredient": [
+        "1 1/2 cups milk ((preferably anything but skim))",
+        "2 large eggs",
+        "1/2 cup maple syrup or packed light-brown sugar*",
+        "1/4 cup butter, (melted)",
+        "1 1/2 tsp baking powder",
+        "1 1/2 tsp vanilla extract",
+        "1 tsp cinnamon",
+        "1/4 tsp salt",
+        "3 cups rolled oats ((quick oats works fine too))"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Preheat oven to 350 degrees. Butter an 8 by 8-inch baking dish, set aside.",
+          "name": "Preheat oven to 350 degrees. Butter an 8 by 8-inch baking dish, set aside.",
+          "url": "https://www.cookingclassy.com/amish-baked-oatmeal/#wprm-recipe-31059-step-0-0"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "In a large mixing bowl whisk together milk, eggs, maple syrup or brown sugar, butter, baking powder, vanilla, cinnamon and salt.",
+          "name": "In a large mixing bowl whisk together milk, eggs, maple syrup or brown sugar, butter, baking powder, vanilla, cinnamon and salt.",
+          "url": "https://www.cookingclassy.com/amish-baked-oatmeal/#wprm-recipe-31059-step-0-1"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Mix in oats.",
+          "name": "Mix in oats.",
+          "url": "https://www.cookingclassy.com/amish-baked-oatmeal/#wprm-recipe-31059-step-0-2"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Pour into prepared baking dish and spread evenly**.",
+          "name": "Pour into prepared baking dish and spread evenly**.",
+          "url": "https://www.cookingclassy.com/amish-baked-oatmeal/#wprm-recipe-31059-step-0-3"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Bake in preheated oven 30 - 40 minutes until set.",
+          "name": "Bake in preheated oven 30 - 40 minutes until set.",
+          "url": "https://www.cookingclassy.com/amish-baked-oatmeal/#wprm-recipe-31059-step-0-4"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Let cool slightly then cut into squares and serve warm with fresh fruit, nuts, milk, a little cream or half and half, maple syrup or honey if desired.",
+          "name": "Let cool slightly then cut into squares and serve warm with fresh fruit, nuts, milk, a little cream or half and half, maple syrup or honey if desired.",
+          "url": "https://www.cookingclassy.com/amish-baked-oatmeal/#wprm-recipe-31059-step-0-5"
+        }
+      ],
+      "prepTime": "PT10M",
+      "cookTime": "PT35M",
+      "totalTime": "PT45M",
+      "recipeYield": [
+        "8"
+      ],
+      "recipeCategory": [
+        "Breakfast"
+      ],
+      "recipeCuisine": [
+        "Amish"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "calories": "262 kcal",
+        "carbohydrateContent": "37 g",
+        "proteinContent": "7 g",
+        "fatContent": "10 g",
+        "saturatedFatContent": "5 g",
+        "cholesterolContent": "60 mg",
+        "sodiumContent": "164 mg",
+        "fiberContent": "3 g",
+        "sugarContent": "15 g",
+        "servingSize": "1 serving"
+      },
+      "image": [
+        "https://www.cookingclassy.com/wp-content/uploads/2019/08/baked-oatmeal-02.jpg",
+        "https://www.cookingclassy.com/wp-content/uploads/2019/08/baked-oatmeal-02-500x500.jpg",
+        "https://www.cookingclassy.com/wp-content/uploads/2019/08/baked-oatmeal-02-500x375.jpg",
+        "https://www.cookingclassy.com/wp-content/uploads/2019/08/baked-oatmeal-02-480x270.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://www.cookingclassy.com/wp-content/uploads/2019/08/baked-oatmeal-02.jpg",
+    "https://www.cookingclassy.com/wp-content/uploads/2019/08/baked-oatmeal-02-500x500.jpg",
+    "https://www.cookingclassy.com/wp-content/uploads/2019/08/baked-oatmeal-02-500x375.jpg",
+    "https://www.cookingclassy.com/wp-content/uploads/2019/08/baked-oatmeal-02-480x270.jpg"
+  ],
+  "page_text": "Home Recipes Breakfast Oatmeal & Granola\nAmish Baked Oatmeal\nBy Jaclyn Bell Updated October 6, 2025\n(79)\nJump to Recipe\nSave Saved\nShare\nThis post may contain affiliate links. Read my disclosure policy .\nBaked Oatmeal – this delicious breakfast is made with nutritious oats, sweetened with maple syrup, and flavored with cinnamon and vanilla. It’s a hearty, delicious way to start the day!\nEasy Amish Baked Oatmeal\nThe perfect breakfast to serve any day of the year! You can’t go wrong with this comforting, homestyle baked oatmeal. When you serve it freshly baked, no one will be able to resist! Even picky eaters will love it.\nIt’s an easy breakfast recipe your whole family can agree on. It’s one of my favorite ways to make oatmeal!\nBaked oatmeal is such a unique type of oatmeal, with a texture and taste unlike any of the microwave, stovetop, slow cooker, Instant Pot, or overnight versions you’ve tried. So finally, an oatmeal that has some structure to it!\nIt’s not just some baby food mush that slides off your spoon (because I know some people hate that mushy texture). This stuff holds its shape!\nIf you’d like, you can prep this the night before and pop it in the oven the next morning. Or you can make it in advance and reheat individual portions over the next few days! Can’t beat a make-ahead breakfast (especially if you aren’t a morning person like me).\nAmish Baked Oatmeal Ingredients:\nFor this healthy baked oatmeal recipe, you’ll need:\nEggs – this helps the mixture bind and stick together so it can be cut into squares.\nMaple syrup or light brown sugar – you can adjust the amount to taste. I’d recommend using at least 1/4 cup and no more than 3/4 cup.\nBaking powder – preferably use aluminum-free baking powder. It doesn’t have that strange aftertaste.\nCinnamon – in addition to cinnamon, you can add other warm spices like nutmeg, ginger, and cloves for extra flavor.\nVanilla extract – Use real vanilla extract for the best flavor.\nSalt – this keeps it from tasting flat.\nMilk – I like to use whole or 2% milk here.\nButter – salted or unsalted butter will work here.\nRolled Oats – rolled old-fashioned or quick oats can be used here.\nHow to Make Baked Oatmeal:\nPreheat oven and prepare baking dish: preheat oven to 350 degrees F and grease an 8×8-inch baking dish.\nWhisk together everything except oats: in a large mixing bowl, whisk together milk, eggs, maple syrup or brown sugar, melted butter, cinnamon, vanilla, baking powder, and salt.\nMix in oats: add oats and stir in to blend.\nPour into baking dish and bake: pour into prepared baking dish, spread evenly, and bake in preheated oven until set, about 30 – 40 minutes. Let cool slightly before slicing and serving.\nCan I Use Steel-Cut Oats?\nNo, rolled oats or quick oats are the only types of oats that will work in this recipe.\nCan I Use Non-Dairy Milk?\nYes, another non-dairy milk will be fine here, such as almond milk, oat milk, coconut milk, or rice milk.\nHow to Make it into Muffins:\nAdd 1/2 cup applesauce to the liquid mixture (in addition to the ingredients listed). Divide the oatmeal mixture among 12 greased or paper-lined muffin cups. Bake 20 – 25 minutes.\nBest Baked Oatmeal Toppings:\nThis is delicious plain on its own, but for a delicious upgrade, try one or two of the toppings listed.\nFresh fruit (berries, sliced bananas, diced apples, etc)\nNuts (pecans, almonds, walnuts)\nCoconut\nMaple syrup or honey\nMilk or cream\nChocolate chips\nRaisins or dried cranberries\nButter\nTips for the Best Baked Oatmeal:\nDon’t skip the cinnamon or vanilla, it makes this taste like a treat!\nLet it cool slightly for cleaner cut portions.\nThis baked oatmeal is best enjoyed warm, either warm from the oven or reheated in the microwave. It’s not as good served chilled.\nMore Easy Oatmeal Recipes You’ll Love:\nApple Cinnamon Baked Oatmeal\nBanana Pecan Baked Oatmeal\nOatmeal 8 Ways\nOvernight Oats Five Ways\nOatmeal Cake\nGet 16 quick & easy 30-minute recipes, plus weekly recipes!\nAmish Baked Oatmeal Recipe\nServings: 8\nPrep Time: 10 minutes mins\nCook Time: 35 minutes mins\nTotal Time: 45 minutes mins\n4.98 from 79 votes\nThis is such a simple and delicious way to prepare oatmeal! And finally an oatmeal that's not just mush. The whole family will love this! You can also prep the night before and bake the following morning (chill overnight then remove and let it rest at room temp while the oven preheats).\nCook Mode\nPrint\nSave Saved\nRate\nShare\nIngredients\n1 1/2 cups milk (preferably anything but skim)\n2 large eggs\n1/2 cup maple syrup or packed light-brown sugar*\n1/4 cup butter, melted\n1 1/2 tsp baking powder\n1 1/2 tsp vanilla extract\n1 tsp cinnamon\n1/4 tsp salt\n3 cups rolled oats (quick oats works fine too)\nInstructions\nPreheat oven to 350 degrees. Butter an 8 by 8-inch baking dish, set aside.\nIn a large mixing bowl whisk together milk, eggs, maple syrup or brown sugar, butter, baking powder, vanilla, cinnamon and salt.\nMix in oats.\nPour into prepared baking dish and spread evenly**.\nBake in preheated oven 30 - 40 minutes until set.\nLet cool slightly then cut into squares and serve warm with fresh fruit, nuts, milk, a little cream or half and half, maple syrup or honey if desired.\nNotes\n*Sweetener amount can be adjusted to taste, I recommend using at least 1/4 cup (mildly sweet) and no more than 3/4 cup (really sweet).\n**Oatmeal mixture can be refrigerated overnight if desired, then remove from fridge and let rest at room temperature 20 minutes while oven preheats and bake as directed.\nNutrition estimate based on using low-fat milk.\nNutrition Facts\nAmish Baked Oatmeal Recipe\nAmount per Serving\nCalories\n262\n% Daily Value*\nFat\n10\ng\n15\n%\nSaturated Fat\n5\ng\n31\n%\nCholesterol\n60\nmg\n20\n%\nSodium\n164\nmg\n7\n%\nPotassium\n327\nmg\n9\n%\nCarbohydrates\n37\ng\n12\n%\nFiber\n3\ng\n13\n%\nSugar\n15\ng\n17\n%\nProtein\n7\ng\n14\n%\nVitamin A\n282\nIU\n6\n%\nCalcium\n143\nmg\n14\n%\nIron\n2\nmg\n11\n%\n* Percent Daily Values are based on a 2000 calorie diet.\nNutrition values are estimates only. See full Nutritional Disclaimer .\nAuthor: Jaclyn Bell\nCourse: Breakfast\nCuisine: Amish\nKeyword: Baked Oatmeal, Breakfast\nRecipe originally published January 2015. Photos have been updated, and the recipe revised to include another 1/4 cup of milk along with simplified mixing instructions.",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://www.cookingclassy.com/amish-baked-oatmeal/"
+}

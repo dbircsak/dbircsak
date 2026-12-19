@@ -1,0 +1,17 @@
+{
+  "recipe_id": "cdcbe4097696c216",
+  "source_url": "http://damndelicious.net/2012/07/21/pesto-pasta-with-sun-dried-tomatoes-and-roasted/",
+  "boards": [
+    "Food"
+  ],
+  "pins": [
+    {
+      "board": "Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909818902938/",
+      "pin_title": "This may contain: a white plate topped with pasta and green beans"
+    }
+  ],
+  "collected_at": "2026-12-19T06:43:44.046108+00:00",
+  "status": "fetch_error",
+  "error": "Publisher returned HTTP 403"
+}

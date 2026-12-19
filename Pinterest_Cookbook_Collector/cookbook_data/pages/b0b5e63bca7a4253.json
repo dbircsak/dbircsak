@@ -1,0 +1,17 @@
+{
+  "recipe_id": "b0b5e63bca7a4253",
+  "source_url": "http://sunshinem0n5t3r.tumblr.com/",
+  "boards": [
+    "Food"
+  ],
+  "pins": [
+    {
+      "board": "Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909816249824/",
+      "pin_title": "sunshinem0n5t3r"
+    }
+  ],
+  "collected_at": "2026-12-19T06:43:44.218962+00:00",
+  "status": "fetch_error",
+  "error": "Publisher robots.txt disallows access"
+}

@@ -1,0 +1,166 @@
+{
+  "recipe_id": "8e21576cb6c0425f",
+  "source_url": "https://bakemesomesugar.com/lemon-zucchini-bread/",
+  "boards": [
+    "Desserts"
+  ],
+  "pins": [
+    {
+      "board": "Desserts",
+      "pin_url": "https://www.pinterest.com/pin/183169909837990792/",
+      "pin_title": "Lemon Zucchini Bread with a Lemon Glaze"
+    }
+  ],
+  "collected_at": "2026-12-19T05:56:12.735948+00:00",
+  "page_title": "Lemon Zucchini Bread with a Lemon Glaze • Bake Me Some Sugarsearchsearchsearchsearch",
+  "publisher": "Bake Me Some Sugar",
+  "canonical_hint": "https://bakemesomesugar.com/lemon-zucchini-bread/",
+  "recipe_data": [
+    {
+      "name": "Lemon Zucchini Bread",
+      "description": "Lemon Zucchini Bread is a quick bread recipe that is a lemon flavored bread studded with grated zucchini in each bite. A sweet lemon glaze drizzled on top.",
+      "author": {
+        "@id": "https://bakemesomesugar.com/#/schema/person/cb940da0214c46bab41f7647fde77d17"
+      },
+      "recipeIngredient": [
+        "1 1/2 cups all-purpose flour",
+        "1 teaspoon salt",
+        "1 teaspoon baking soda",
+        "1 teaspoon baking powder",
+        "3/4 cups white sugar",
+        "Zest of 1 lemon",
+        "1/2 cup vegetable oil",
+        "2  eggs",
+        "1 Tablespoon lemon juice",
+        "1 1/2 teaspoons vanilla extract",
+        "1 1/2 cups grated zucchini (approximately 2 medium)",
+        "1/2 cup powdered confectioner's sugar",
+        "2-3 Tablespoons lemon juice"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Preheat your oven to 350 degrees F. Then grease your loaf pan and set it aside.",
+          "name": "Preheat your oven to 350 degrees F. Then grease your loaf pan and set it aside.",
+          "url": "https://bakemesomesugar.com/lemon-zucchini-bread/#wprm-recipe-26075-step-0-0"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Grate your zucchini and then sprinkle with 1/2 teaspoon of salt and place in a strainer and let it sit for about 10 minutes. This is going to help release excess liquid.",
+          "name": "Grate your zucchini and then sprinkle with 1/2 teaspoon of salt and place in a strainer and let it sit for about 10 minutes. This is going to help release excess liquid.",
+          "url": "https://bakemesomesugar.com/lemon-zucchini-bread/#wprm-recipe-26075-step-0-1"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "In a small bowl you will add your flour, salt, baking soda, and baking powder. Mix and set it aside.",
+          "name": "In a small bowl you will add your flour, salt, baking soda, and baking powder. Mix and set it aside.",
+          "url": "https://bakemesomesugar.com/lemon-zucchini-bread/#wprm-recipe-26075-step-0-2"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Then in a mixing bowl or with a stand mixer place the granulated sugar and add lemon zest. Use your hands to massage the lemon zest and the sugar together. This is going to release all the lemon flavor.",
+          "name": "Then in a mixing bowl or with a stand mixer place the granulated sugar and add lemon zest. Use your hands to massage the lemon zest and the sugar together. This is going to release all the lemon flavor.",
+          "url": "https://bakemesomesugar.com/lemon-zucchini-bread/#wprm-recipe-26075-step-0-3"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Next add in the oil and mix on medium speed for 2 minutes. Let the sugar mixture get nice and fluffy.",
+          "name": "Next add in the oil and mix on medium speed for 2 minutes. Let the sugar mixture get nice and fluffy.",
+          "url": "https://bakemesomesugar.com/lemon-zucchini-bread/#wprm-recipe-26075-step-0-4"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Then you will add in your eggs, lemon juice, and vanilla.",
+          "name": "Then you will add in your eggs, lemon juice, and vanilla.",
+          "url": "https://bakemesomesugar.com/lemon-zucchini-bread/#wprm-recipe-26075-step-0-5"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Slowly mix in the flour.",
+          "name": "Slowly mix in the flour.",
+          "url": "https://bakemesomesugar.com/lemon-zucchini-bread/#wprm-recipe-26075-step-0-6"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Squeeze the zucchini to release any extra liquid and place in the mixing bowl and mix it up.",
+          "name": "Squeeze the zucchini to release any extra liquid and place in the mixing bowl and mix it up.",
+          "url": "https://bakemesomesugar.com/lemon-zucchini-bread/#wprm-recipe-26075-step-0-7"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Pour into a greased pan and bake for 45-50 minutes or until the center of the loaf comes out clean of wet batter.",
+          "name": "Pour into a greased pan and bake for 45-50 minutes or until the center of the loaf comes out clean of wet batter.",
+          "url": "https://bakemesomesugar.com/lemon-zucchini-bread/#wprm-recipe-26075-step-0-8"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Place the loaf pan on a cooling rack and allow it to cool.",
+          "name": "Place the loaf pan on a cooling rack and allow it to cool.",
+          "url": "https://bakemesomesugar.com/lemon-zucchini-bread/#wprm-recipe-26075-step-0-9"
+        },
+        {
+          "@type": "HowToSection",
+          "name": "Glaze Directions",
+          "itemListElement": [
+            {
+              "@type": "HowToStep",
+              "text": "If you want to mix up the glaze add the powdered sugar and lemon in a bowl and whisk till nice and smooth.",
+              "name": "If you want to mix up the glaze add the powdered sugar and lemon in a bowl and whisk till nice and smooth.",
+              "url": "https://bakemesomesugar.com/lemon-zucchini-bread/#wprm-recipe-26075-step-1-0"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Once the bread has cooled a bit pour over the bread and allow it to dry about 20 minutes. Then slice and serve.",
+              "name": "Once the bread has cooled a bit pour over the bread and allow it to dry about 20 minutes. Then slice and serve.",
+              "url": "https://bakemesomesugar.com/lemon-zucchini-bread/#wprm-recipe-26075-step-1-1"
+            }
+          ]
+        }
+      ],
+      "prepTime": "PT10M",
+      "cookTime": "PT50M",
+      "totalTime": "PT60M",
+      "recipeYield": [
+        "12",
+        "12 slices"
+      ],
+      "recipeCategory": [
+        "Desserts"
+      ],
+      "recipeCuisine": [
+        "American"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "servingSize": "1 g",
+        "calories": "194 kcal",
+        "carbohydrateContent": "25 g",
+        "proteinContent": "3 g",
+        "fatContent": "9 g",
+        "saturatedFatContent": "2 g",
+        "transFatContent": "1 g",
+        "cholesterolContent": "27 mg",
+        "sodiumContent": "297 mg",
+        "fiberContent": "0.4 g",
+        "sugarContent": "13 g",
+        "unsaturatedFatContent": "7 g"
+      },
+      "image": [
+        "https://bakemesomesugar.com/wp-content/uploads/2023/05/zucchini-bread-recipe-easy.jpg",
+        "https://bakemesomesugar.com/wp-content/uploads/2023/05/zucchini-bread-recipe-easy-500x500.jpg",
+        "https://bakemesomesugar.com/wp-content/uploads/2023/05/zucchini-bread-recipe-easy-500x375.jpg",
+        "https://bakemesomesugar.com/wp-content/uploads/2023/05/zucchini-bread-recipe-easy-480x270.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://bakemesomesugar.com/wp-content/uploads/2023/05/zucchini-bread-recipe-easy.jpg",
+    "https://bakemesomesugar.com/wp-content/uploads/2023/05/zucchini-bread-recipe-easy-500x500.jpg",
+    "https://bakemesomesugar.com/wp-content/uploads/2023/05/zucchini-bread-recipe-easy-500x375.jpg",
+    "https://bakemesomesugar.com/wp-content/uploads/2023/05/zucchini-bread-recipe-easy-480x270.jpg"
+  ],
+  "page_text": "262 shares\nShare\nTweet\nPin\nYum\nLemon Zucchini Bread is a quick bread recipe that is a lemon flavored bread studded with grated zucchini in each bite. A sweet lemon glaze drizzled on top.\nJump to Recipe\nAre you on the hunt for a few new ways to use up fresh zucchini from the garden? If so, dive into this lemon zucchini bread . This is a sweet lemon bread that is studded with grated zucchini and topped with a lemon glaze poured on top. Slice and serve up this delicious lemon bread recipe.\nThis zucchini lemon bread is super moist and decadent. Whip this up with simple pantry staple ingredients. If you are a lover of zucchini like me then you might want to try a few of my other zucchini recipes. Try these lemon poppyseed zucchini muffins , chocolate zucchini muffins , or even this ground beef zucchini skillet .\nTable Of Contents\nWhat is lemon zucchini bread?\nIngredients\nHow to Make\nPro Tips\nStoring\nFAQs\nRelated Recipes\nLemon Zucchini Bread\nLemon Glaze\nGlaze Directions\nWhat is lemon zucchini bread?\nLemon zucchini bread is a delicious quick bread recipe that uses fresh lemon juice and grated zucchini to create a sweet and moist bread. This is a dessert bread that is then covered in a lemon glaze. Slice and serve up for parties, take to a potluck, bake sale, or gift to a loved one.\nIngredients\nFlour – Reach for all-purpose flour for this recipe. Scoop it into the measuring cup and then level it off.\nSalt – This is going to really help elevate and balance out the flavors of the cake.\nBaking Soda and Baking Powder\nWhite Granulated Sugar\nLemon – You will use zest and lemon juice.\nVegetable Oil – This oil is going to keep your cake nice and moist.\nEggs – Large, room temperature eggs.\nVanilla Extract – Adds a nice balance of flavors to the bread.\nZucchini – Grate your zucchini and remove excess liquid.\nPowdered Sugar – You will use this for the glaze with lemon juice.\nHow to Make\nFull steps on how to make this lemon zucchini bread are featured at the bottom of the post. This is a quick walk-through of how it is made.\nStart by grating your zucchini. Place the grated zucchini in a strainer and sprinkle with 1/2 teaspoon of salt and let it sit for 10 minutes or so to release excess juice.\nIn a bowl, you will add your flour, salt, baking soda, and baking powder and mix well. Set it aside.\nIn a large bowl, you will add your sugar and then add the lemon zest. Use your fingers and massage the zest with the sugar to help enhance the lemon flavor.\nPour in the oil and mix for 2 minutes on medium speed.\nNext, add the eggs and mix in the lemon juice and vanilla. Mix to combine.\nStir in the grated zucchini and work in the flour a little at a time.\nOnce well mixed pour into a greased loaf pan.\nBake as directed and then allow the loaf cool.\nThen mix up the lemon glaze and drizzle over the top of the lemon bread.\nPro Tips\nMake sure to remove excess water from the zucchini. This will help to make sure the excess liquid won’t water down the bread.\nMaking sure to massage the lemon zest with sugar is going to really enhance the lemon flavor of the bread.\nDon’t overmix the bread or it can make it dense. Mix enough to ensure ingredients are combined well.\nThe glaze is optional. You can serve plain or top with dusted powdered sugar for extra sweetness.\nStoring\nRefrigerate – I recommend refrigerating any of the lemon zucchini loaf in the fridge in an airtight container or sealed container. This bread will last up to 5 days in the fridge.\nFreezer – Next if you want to freze the bread. Wrap well in plastic wrap and then place in a freezer bag or freezer container. Freeze for up to 3 months. Then thaw on the counter or thaw in the fridge overnight.\nFAQs\nDo you remove the seeds from zucchini before making bread?\nGenerally no you will not need to remove any seeds before making zucchini bread. But if you are going to use a large zucchini then you might remove the larger seeds.\nDo you squeeze out the liquid from zucchini for bread?\nIt will depend on the recipe as to what they recommend. You will find that some recipes do have you remove the excess liquid and others recommend not to squeeze as it can remove too much liquid. So it is always recommended to follow the recipe as directed.\nWhy does my zucchini bread fall apart when I cut it?\nIf you slice your bread when it is warm it can cause the bread to crumble. Another thing to look for if there is too much moisture in the bread it will crumble as well.\nRelated Recipes\nOreo Banana Bread\nPumpkin Bread\nBlueberry Bread\nCherry Loaf\nPeanut Butter Banana Bread\nHave you tried the recipe? If so, please leave a star ⭐️⭐️⭐️⭐️⭐️ rating in the recipe card below or drop a comment. Also stay in touch with me through social media by following me on Facebook , Pinterest , or My Facebook Group\nCreated by: Kelsey\nLemon Zucchini Bread\nCourse Desserts\nCuisine American\nServings 12 slices\nLemon Zucchini Bread is a quick bread recipe that is a lemon flavored bread studded with grated zucchini in each bite. A sweet lemon glaze drizzled on top.\nPrint Recipe\nPin Recipe\nPrep Time 10 minutes mins\nCook Time 50 minutes mins\nTotal Time 1 hour hr\nCook Mode Prevent your screen from going dark\nIngredients\n1x 2x 3x\n1 1/2 cups all-purpose flour\n1 teaspoon salt\n1 teaspoon baking soda\n1 teaspoon baking powder\n3/4 cups white sugar\nZest of 1 lemon\n1/2 cup vegetable oil\n2 eggs\n1 Tablespoon lemon juice\n1 1/2 teaspoons vanilla extract\n1 1/2 cups grated zucchini approximately 2 medium\nLemon Glaze\n1/2 cup powdered confectioner’s sugar\n2-3 Tablespoons lemon juice\nInstructions\nPreheat your oven to 350 degrees F. Then grease your loaf pan and set it aside.\nGrate your zucchini and then sprinkle with 1/2 teaspoon of salt and place in a strainer and let it sit for about 10 minutes. This is going to help release excess liquid.\nIn a small bowl you will add your flour, salt, baking soda, and baking powder. Mix and set it aside.\nThen in a mixing bowl or with a stand mixer place the granulated sugar and add lemon zest. Use your hands to massage the lemon zest and the sugar together. This is going to release all the lemon flavor.\nNext add in the oil and mix on medium speed for 2 minutes. Let the sugar mixture get nice and fluffy.\nThen you will add in your eggs, lemon juice, and vanilla.\nSlowly mix in the flour.\nSqueeze the zucchini to release any extra liquid and place in the mixing bowl and mix it up.\nPour into a greased pan and bake for 45-50 minutes or until the center of the loaf comes out clean of wet batter.\nPlace the loaf pan on a cooling rack and allow it to cool.\nGlaze Directions\nIf you want to mix up the glaze add the powdered sugar and lemon in a bowl and whisk till nice and smooth.\nOnce the bread has cooled a bit pour over the bread and allow it to dry about 20 minutes. Then slice and serve.\nNotes\nLemon and Sugar – Massaging the lemon and sugar together will help release all the fragrances of the citrus. The warm touch of your hands it will enhance the citrus even more.\nZucchini – Grating the zucchini and letting it sit in a strainer for 10 minutes allows the excess just to drip off. Too much liquid can cause it to be too wet.\nRefrigerate – You will want to refrigerate any of the bread you do not eat right away. It will store for about 4-5 days in the fridge.\nFreeze – You can also freeze the bread for 3-5 months. Just wrap in plastic wrap and then place in a freezer container and freeze. Thaw in the fridge overnight or on the counter for about an hour.\nNutrition\nServing: 1 g Calories: 194 kcal Carbohydrates: 25 g Protein: 3 g Fat: 9 g Saturated Fat: 2 g Polyunsaturated Fat: 3 g Monounsaturated Fat: 4 g Trans Fat: 1 g Cholesterol: 27 mg Sodium: 297 mg Potassium: 65 mg Fiber: 0.4 g Sugar: 13 g Vitamin A: 40 IU Vitamin C: 1 mg Calcium: 22 mg Iron: 1 mg\ndid you make this recipe?\nMake sure to follow on Pinterest @bakemesomesugar and on Instagram @bakemesomesugar\nShare by Email Pin Recipe Share on Facebook\nReader Interactions\nLeave A Reply! Cancel reply",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://bakemesomesugar.com/lemon-zucchini-bread/"
+}

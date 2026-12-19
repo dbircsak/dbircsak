@@ -1,0 +1,128 @@
+{
+  "recipe_id": "6c429d76f876884b",
+  "source_url": "http://www.cookingclassy.com/2015/10/chicken-fajita-and-rice-soup/",
+  "boards": [
+    "Food"
+  ],
+  "pins": [
+    {
+      "board": "Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909828567746/",
+      "pin_title": "This may contain: chicken fajita and rice soup in a pan with limes on the side"
+    }
+  ],
+  "collected_at": "2026-12-19T05:57:05.585308+00:00",
+  "page_title": "Chicken Fajita Soup {Hearty and Delicious!} - Cooking ClassyToggle MenuFavoritesToggle SearchClose MenuToggle dropdownToggle dropdownToggle dropdownFavoritesToggle SearchClose SearchSearchShare on FacebookSave to PinterestShare by emailShare on FacebookSave to PinterestShare by emailInstagramPinterestFacebookYouTubeInstagramPinterestFacebookYouTube",
+  "publisher": "Cooking Classy",
+  "canonical_hint": "https://www.cookingclassy.com/chicken-fajita-and-rice-soup/",
+  "recipe_data": [
+    {
+      "name": "Chicken Fajita Soup",
+      "description": "Chicken fajitas in soup form! This is such a filling and flavorful soup and you'll love these tasty Tex-Mex flavors. It's loaded with chicken, rice, black beans and veggies.",
+      "author": {
+        "@type": "Person",
+        "name": "Jaclyn Bell",
+        "url": "https://www.cookingclassy.com/jaclyn-bell/"
+      },
+      "recipeIngredient": [
+        "1 cup dry long-grain white rice",
+        "2 bell peppers, (chopped into 1/2-inch pieces (3 cups))",
+        "2 cups chopped yellow onion ((2 small))",
+        "4 cloves garlic, (minced)",
+        "1 Tbsp olive oil",
+        "5 1/2 cups low-sodium chicken broth",
+        "1 (14.5 oz) can fire roasted diced tomatoes",
+        "4 tsp chili powder",
+        "1 Tbsp ancho chili powder",
+        "1 1/2 tsp ground cumin",
+        "1 1/2 tsp paprika",
+        "3/4 tsp oregano",
+        "Salt and freshly ground black pepper",
+        "1 lb boneless skinless chicken breast, (pounded evenly with flat side of meat mallet to 1/2-inch thickness)",
+        "1 (14.5 oz) can black beans, drained and rinsed",
+        "1/3 cup chopped cilantro",
+        "2 Tbsp fresh lime juice",
+        "Mexican cheese blend and sour cream for serving ((optional))"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Prepare rice according to directions listed on package.",
+          "name": "Prepare rice according to directions listed on package.",
+          "url": "https://www.cookingclassy.com/chicken-fajita-and-rice-soup/#wprm-recipe-31384-step-0-0"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Meanwhile, heat olive oil in a large pot over medium-high heat. Add bell peppers and onion and saute 3 minutes then add garlic and saute 1 minute longer.&nbsp;",
+          "name": "Meanwhile, heat olive oil in a large pot over medium-high heat. Add bell peppers and onion and saute 3 minutes then add garlic and saute 1 minute longer.&nbsp;",
+          "url": "https://www.cookingclassy.com/chicken-fajita-and-rice-soup/#wprm-recipe-31384-step-0-1"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Pour in chicken broth and diced tomatoes. Stir in chili powder, ancho chili powder, cumin, paprika, oregano and season with salt and pepper to taste.&nbsp;",
+          "name": "Pour in chicken broth and diced tomatoes. Stir in chili powder, ancho chili powder, cumin, paprika, oregano and season with salt and pepper to taste.&nbsp;",
+          "url": "https://www.cookingclassy.com/chicken-fajita-and-rice-soup/#wprm-recipe-31384-step-0-2"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Add chicken and bring to a light boil. Reduce heat to medium-low, cover and simmer until chicken has cooked through (chicken should register 165 degrees in center on an instant read thermometer), about 10 - 15 minutes.&nbsp;",
+          "name": "Add chicken and bring to a light boil. Reduce heat to medium-low, cover and simmer until chicken has cooked through (chicken should register 165 degrees in center on an instant read thermometer), about 10 - 15 minutes.&nbsp;",
+          "url": "https://www.cookingclassy.com/chicken-fajita-and-rice-soup/#wprm-recipe-31384-step-0-3"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Transfer chicken to a cutting board (while continuing to cook soup mixture to soften veggies) and let chicken rest 5 minutes, then cut into small strips.&nbsp;",
+          "name": "Transfer chicken to a cutting board (while continuing to cook soup mixture to soften veggies) and let chicken rest 5 minutes, then cut into small strips.&nbsp;",
+          "url": "https://www.cookingclassy.com/chicken-fajita-and-rice-soup/#wprm-recipe-31384-step-0-4"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Return chicken to soup, stir in cooked rice (see notes), black beans, cilantro and lime juice. Serve warm with cheese and sour cream if desired.",
+          "name": "Return chicken to soup, stir in cooked rice (see notes), black beans, cilantro and lime juice. Serve warm with cheese and sour cream if desired.",
+          "url": "https://www.cookingclassy.com/chicken-fajita-and-rice-soup/#wprm-recipe-31384-step-0-5"
+        }
+      ],
+      "prepTime": "PT15M",
+      "cookTime": "PT30M",
+      "totalTime": "PT45M",
+      "recipeYield": [
+        "7"
+      ],
+      "recipeCategory": [
+        "Soup"
+      ],
+      "recipeCuisine": [
+        "Tex-Mex"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "calories": "328 kcal",
+        "carbohydrateContent": "44 g",
+        "proteinContent": "24 g",
+        "fatContent": "5 g",
+        "saturatedFatContent": "1 g",
+        "cholesterolContent": "41 mg",
+        "sodiumContent": "414 mg",
+        "fiberContent": "7 g",
+        "sugarContent": "5 g",
+        "servingSize": "1 serving"
+      },
+      "image": [
+        "https://www.cookingclassy.com/wp-content/uploads/2015/10/chicken_fajita_soup4..jpg",
+        "https://www.cookingclassy.com/wp-content/uploads/2015/10/chicken_fajita_soup4.-500x500.jpg",
+        "https://www.cookingclassy.com/wp-content/uploads/2015/10/chicken_fajita_soup4.-500x375.jpg",
+        "https://www.cookingclassy.com/wp-content/uploads/2015/10/chicken_fajita_soup4.-480x270.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://www.cookingclassy.com/wp-content/uploads/2015/10/chicken_fajita_soup4..jpg",
+    "https://www.cookingclassy.com/wp-content/uploads/2015/10/chicken_fajita_soup4.-500x500.jpg",
+    "https://www.cookingclassy.com/wp-content/uploads/2015/10/chicken_fajita_soup4.-500x375.jpg",
+    "https://www.cookingclassy.com/wp-content/uploads/2015/10/chicken_fajita_soup4.-480x270.jpg"
+  ],
+  "page_text": "Home Recipes Dinner Chicken\nChicken Fajita Soup\nBy Jaclyn Bell Updated March 11, 2020\n(14)\nJump to Recipe\nSave Saved\nShare\nThis post may contain affiliate links. Read my disclosure policy .\nChicken Fajita Soup – i t’s loaded with chicken, rice, black beans and veggies making it perfectly hearty and filling.\nAll the classic Tex-Mex flavors of fajitas in soup form! Who could resist?\nChicken Fajita Soup Recipe\nYet one more thing I had to try in soup form, because it is fall after all! I’ve always loved chicken fajitas and I love soup just as much so the two are just meant to come together right?\nI’ve already made this soup twice in two weeks! It’s easy to make and it’s packed with all the flavors of classic chicken fajitas. To keep it hearty and filling I decided to add rice and black bean, and I personally like tomatoes on my fajitas (I make my fajitas more like a taco and load on the toppings) so you’ll also find the tomatoes here.\nAnd I went with the fire roasted to help gives this soup that classic charred fajita flavor.\nHow to Make Chicken Fajita Soup\nCook rice as directed on package.\nIn a pot saute veggies.\nAdd in broth, tomatoes, and seasonings.\nAdd chicken and bring to a boil then reduce heat and simmer to cook through.\nSlice chicken, return to soup along with rice, black beans, cilantro and lime.\nEasy as can be!\nCan I Make it in a Crock Pot?\nYes you could also cook this Chicken fajita soup in the crock pot. To do so:\nSaute the onion and garlic first.\nAdd to slow cooker with other ingredients up to and including chicken.\nCook on low heat about 5 hours.\nShred chicken, return to soup along with black beans, cooked rice, cilantro and lime.\nTips\nEvery now and then I’ll get a comment on some of my recipes that have 1 – 2 Tbsp of chili powder in them with people saying it was too spicy. If you aren’t used to chili powder you may find this chicken fajita soup a little spicy (also be sure not to buy hot chili powder).\nThis soup wasn’t too spicy for my mom or kids who don’t like spicy foods, so hopefully it’s not for any of you.\nAnd as a side note, I used 2/3 of a yellow, red and green bell pepper instead of just using 2. Only for more color but I didn’t want to confuse anyone so I’d just thought I’d throw it out there.\nMore Soup Recipes You’ll Love!\nSlow Cooker Chili\nGrilled Chicken Tortilla Soup\nMexican Vegetable Soup\nCreamy Mexican Corn Chowder\nChicken Enchilada Soup\nTaco Soup\nGet 16 quick & easy 30-minute recipes, plus weekly recipes!\nChicken Fajita Soup\nServings: 7\nPrep Time: 15 minutes mins\nCook Time: 30 minutes mins\nTotal Time: 45 minutes mins\n4.93 from 14 votes\nChicken fajitas in soup form! This is such a filling and flavorful soup and you'll love these tasty Tex-Mex flavors. It's loaded with chicken, rice, black beans and veggies.\nCook Mode\nPrint\nSave Saved\nRate\nShare\nIngredients\n1 cup dry long-grain white rice\n2 bell peppers, chopped into 1/2-inch pieces (3 cups)\n2 cups chopped yellow onion (2 small)\n4 cloves garlic, minced\n1 Tbsp olive oil\n5 1/2 cups low-sodium chicken broth\n1 (14.5 oz) can fire roasted diced tomatoes\n4 tsp chili powder\n1 Tbsp ancho chili powder\n1 1/2 tsp ground cumin\n1 1/2 tsp paprika\n3/4 tsp oregano\nSalt and freshly ground black pepper\n1 lb boneless skinless chicken breast, pounded evenly with flat side of meat mallet to 1/2-inch thickness\n1 (14.5 oz) can black beans, drained and rinsed\n1/3 cup chopped cilantro\n2 Tbsp fresh lime juice\nMexican cheese blend and sour cream for serving (optional)\nInstructions\nPrepare rice according to directions listed on package.\nMeanwhile, heat olive oil in a large pot over medium-high heat. Add bell peppers and onion and saute 3 minutes then add garlic and saute 1 minute longer.\nPour in chicken broth and diced tomatoes. Stir in chili powder, ancho chili powder, cumin, paprika, oregano and season with salt and pepper to taste.\nAdd chicken and bring to a light boil. Reduce heat to medium-low, cover and simmer until chicken has cooked through (chicken should register 165 degrees in center on an instant read thermometer), about 10 - 15 minutes.\nTransfer chicken to a cutting board (while continuing to cook soup mixture to soften veggies) and let chicken rest 5 minutes, then cut into small strips.\nReturn chicken to soup, stir in cooked rice (see notes), black beans, cilantro and lime juice. Serve warm with cheese and sour cream if desired.\nNotes\nIf you don't plan on serving the whole pot of soup right away, don't add the rice. It will being to absorb the broth as it rests so just add the rice to each serving.\nNutrition Facts\nChicken Fajita Soup\nAmount per Serving\nCalories\n328\n% Daily Value*\nFat\n5\ng\n8\n%\nSaturated Fat\n1\ng\n6\n%\nCholesterol\n41\nmg\n14\n%\nSodium\n414\nmg\n18\n%\nPotassium\n827\nmg\n24\n%\nCarbohydrates\n44\ng\n15\n%\nFiber\n7\ng\n29\n%\nSugar\n5\ng\n6\n%\nProtein\n24\ng\n48\n%\nVitamin A\n2410\nIU\n48\n%\nVitamin C\n52.2\nmg\n63\n%\nCalcium\n87\nmg\n9\n%\nIron\n3.4\nmg\n19\n%\n* Percent Daily Values are based on a 2000 calorie diet.\nNutrition values are estimates only. See full Nutritional Disclaimer .\nAuthor: Jaclyn Bell\nCourse: Soup\nCuisine: Tex-Mex\nKeyword: Soup",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://www.cookingclassy.com/chicken-fajita-and-rice-soup/"
+}

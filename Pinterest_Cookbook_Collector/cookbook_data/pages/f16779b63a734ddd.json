@@ -1,0 +1,17 @@
+{
+  "recipe_id": "f16779b63a734ddd",
+  "source_url": "http://imagecooking.com/2014/10/30/chicken-rice-one-pot/",
+  "boards": [
+    "Food"
+  ],
+  "pins": [
+    {
+      "board": "Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909830712567/",
+      "pin_title": "This may contain: a pot filled with rice and carrots on top of a wooden table"
+    }
+  ],
+  "collected_at": "2026-12-19T06:20:55.839931+00:00",
+  "status": "fetch_error",
+  "error": "Publisher returned HTTP 404"
+}

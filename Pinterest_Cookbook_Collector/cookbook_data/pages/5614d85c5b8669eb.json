@@ -1,0 +1,119 @@
+{
+  "recipe_id": "5614d85c5b8669eb",
+  "source_url": "http://www.shugarysweets.com/2013/01/orange-lemon-and-lime-citrus-cookies",
+  "boards": [
+    "Desserts"
+  ],
+  "pins": [
+    {
+      "board": "Desserts",
+      "pin_url": "https://www.pinterest.com/pin/183169909828144155/",
+      "pin_title": "This may contain: orange lemon lime citrus cookies are stacked on top of each other with the title above it"
+    }
+  ],
+  "collected_at": "2026-12-19T06:05:16.997796+00:00",
+  "page_title": "Orange, Lemon and Lime Citrus Cookies - Shugary Sweets",
+  "publisher": "Shugary Sweets",
+  "canonical_hint": "https://www.shugarysweets.com/orange-lemon-and-lime-citrus-cookies/",
+  "recipe_data": [
+    {
+      "name": "Orange, Lemon, and Lime Citrus Cookies",
+      "description": "Orange, Lemon and Lime Citrus Cookies- chewy, sweet cookies with citrus zest and rolled in sugar",
+      "author": {
+        "@id": "https://www.shugarysweets.com/#/schema/person/3bedfafb2fe10eee7edc416cee23caee"
+      },
+      "recipeIngredient": [
+        "3/4 cup unsalted butter (softened)",
+        "1 1/2 cups granulated sugar (divided)",
+        "1 large egg",
+        "2 cups all-purpose flour",
+        "1 1/2 teaspoon baking powder",
+        "1/2 teaspoon baking soda",
+        "1 orange (zested)",
+        "1 lemon (zested)",
+        "1 lime (zested)"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "In a small bowl, zest all the citrus. Remove about 2 teaspoons of zest and place in a separate bowl. Add 1/2 cup granulated sugar to the 2 teaspoons of zest. Combine with a fork and set aside.",
+          "name": "In a small bowl, zest all the citrus. Remove about 2 teaspoons of zest and place in a separate bowl. Add 1/2 cup granulated sugar to the 2 teaspoons of zest. Combine with a fork and set aside.",
+          "url": "https://www.shugarysweets.com/orange-lemon-and-lime-citrus-cookies/#wprm-recipe-34118-step-0-0"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "In a mixing bowl, add butter and remaining 1 cup sugar. Beat for 1-2 minutes. Add egg and beat until combined. Add flour, baking powder and baking soda. Beat until combined. Slowly add in zest.",
+          "name": "In a mixing bowl, add butter and remaining 1 cup sugar. Beat for 1-2 minutes. Add egg and beat until combined. Add flour, baking powder and baking soda. Beat until combined. Slowly add in zest.",
+          "url": "https://www.shugarysweets.com/orange-lemon-and-lime-citrus-cookies/#wprm-recipe-34118-step-0-1"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Line a baking sheet with parchment paper. Roll cookies into 3/4-1inch balls. Then roll them in the sugar/zest mixture, coating generously.",
+          "name": "Line a baking sheet with parchment paper. Roll cookies into 3/4-1inch balls. Then roll them in the sugar/zest mixture, coating generously.",
+          "url": "https://www.shugarysweets.com/orange-lemon-and-lime-citrus-cookies/#wprm-recipe-34118-step-0-2"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Place ball on cookie sheet and repeat. Using a flat bottom of a cup, press the ball slightly to form a disc. Repeat for all balls. I then pressed a little extra sugar on the tops of the cookies at this point (totally optional).",
+          "name": "Place ball on cookie sheet and repeat. Using a flat bottom of a cup, press the ball slightly to form a disc. Repeat for all balls. I then pressed a little extra sugar on the tops of the cookies at this point (totally optional).",
+          "url": "https://www.shugarysweets.com/orange-lemon-and-lime-citrus-cookies/#wprm-recipe-34118-step-0-3"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Bake in a 350 degree oven for 10-12 minutes. Remove and cool on wire rack.",
+          "name": "Bake in a 350 degree oven for 10-12 minutes. Remove and cool on wire rack.",
+          "url": "https://www.shugarysweets.com/orange-lemon-and-lime-citrus-cookies/#wprm-recipe-34118-step-0-4"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Store in a covered container for up to a week. ENJOY.",
+          "name": "Store in a covered container for up to a week. ENJOY.",
+          "url": "https://www.shugarysweets.com/orange-lemon-and-lime-citrus-cookies/#wprm-recipe-34118-step-0-5"
+        }
+      ],
+      "prepTime": "PT15M",
+      "cookTime": "PT10M",
+      "totalTime": "PT25M",
+      "recipeYield": [
+        "48",
+        "48 cookies"
+      ],
+      "recipeCategory": [
+        "Cookies"
+      ],
+      "recipeCuisine": [
+        "American"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "servingSize": "1 cookie",
+        "calories": "70 kcal",
+        "carbohydrateContent": "10 g",
+        "proteinContent": "1 g",
+        "fatContent": "3 g",
+        "saturatedFatContent": "2 g",
+        "cholesterolContent": "12 mg",
+        "sodiumContent": "30 mg",
+        "sugarContent": "6 g",
+        "unsaturatedFatContent": "1 g"
+      },
+      "image": [
+        "https://www.shugarysweets.com/wp-content/uploads/2013/01/citrus-cookies-recipe.jpg",
+        "https://www.shugarysweets.com/wp-content/uploads/2013/01/citrus-cookies-recipe-500x500.jpg",
+        "https://www.shugarysweets.com/wp-content/uploads/2013/01/citrus-cookies-recipe-500x375.jpg",
+        "https://www.shugarysweets.com/wp-content/uploads/2013/01/citrus-cookies-recipe-480x270.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://www.shugarysweets.com/wp-content/uploads/2013/01/citrus-cookies-recipe.jpg",
+    "https://www.shugarysweets.com/wp-content/uploads/2013/01/citrus-cookies-recipe-500x500.jpg",
+    "https://www.shugarysweets.com/wp-content/uploads/2013/01/citrus-cookies-recipe-500x375.jpg",
+    "https://www.shugarysweets.com/wp-content/uploads/2013/01/citrus-cookies-recipe-480x270.jpg",
+    "https://www.shugarysweets.com/wp-content/uploads/2013/01/citrus-cookies-facebook.jpg"
+  ],
+  "page_text": "68541 shares\nFacebook 205\nPinterest 68336\nOrange, Lemon and Lime Citrus Cookies – Sweet cookies with citrus zest are rolled in sugar for a crackly exterior that yields to an incredibly chewy center. Change up your dessert routine with this fruity twist on a classic sugar cookie!\nWhy this Recipe Works\nWhat makes these simple citrus cookies so dang delicious? It’s a combination of the citrus flavor from the zest of real lemons, oranges and limes plus the extra sugar on top!\nInstead of using extracts or artificial flavor additives, these cookies have freshly grated zest.\nBy rolling the cookies in sugar then sprinkling even MORE sugar on top, you give them a crunch that contrasts with the soft and chewy center of the cookie.\nAnd like most drop cookies, these couldn’t be any easier to make!\nJust mix, roll, bake and eat!\nIf you love citrus desserts, be sure to my our melt in your mouth lemon shortbread cookies to your dessert list.\nIngredient Notes\nLemon, Lime and Orange Zest – Use a zester to remove the outermost waxy layer of the skin, being careful to avoid the bitter white peel. Substitute all oranges for an orange cookie, all lemons for lemon cookies, etc. Or you can mix and match according to your preferences. Use our tutorial on how to zest lemons for best tips and tricks.\nUnsalted Butter – Reduce the amount of added kosher salt in the recipe if using salted butter. Forget to soften your butter? Use our guide on how to soften butter quickly!\nGranulated sugar- Divide the sugar. You’ll use some in the cookie dough and more for rolling the cookies prior to baking.\nStock up on citrus and try my sugar free lemon cookie recipe next!\nEasy Instructions\nFor the dough:\nZest the citrus and combine two teaspoons of zest with two tablespoons of granulated sugar. Set the remaining zest aside.\nIn a separate bowl, beat the butter with the remaining cup of sugar. Beat in one egg, followed by the dry ingredients.\nSlowly add in the reserved zest.\nTo bake :\nForm the dough into balls using your hands. Roll each ball in the sugar/zest mix and place on a baking sheet. Use the bottom of a cup to lightly press each cookie dough ball into a disk.\nBake for 10 -12 minutes, then transfer the cookies to a wire rack to cool.\nTips & Tricks\nAdd more sugar just before baking. After flattening the cookies into disks, I like to sprinkle a bit more sugar on top. This is totally optional but helps compensate for any sugar that sticks to the bottom of the glass you used to press the cookies.\nNo grater? No problem. Use a sharp knife to cut the zest off of the fruit, then finely mince before using in the recipe.\nMix up the citrus. I love the flavor the citrus cookies have when I use an equal amount of orange, lemon and lime. Feel free to mix it up with different varieties of orange, meyer lemons or tangerines.\nStoring. Keep the cooled cookies in an airtight container at room temperature. They’ll stay good for up to one week.\nLove these cookies? Try adding citrus to our favorite chewy sugar cookies !\nRecipe FAQs\nHow do you zest a citrus fruit?\nThe easiest way to zest an orange, lemon or lime is with a microplane zester. Hold the fruit in place over a bowl and drag the fruit down the grates. You’ll see tiny flecks of the peel fall into your bowl! Consistent and perfect results every time.\nCan you freeze citrus sugar cookies?\nYes, these cookies will freeze well! Store in freezer bags and thaw overnight in the fridge before enjoying. The sugar will lose some of its crackle but they still taste delicious.\nWhat kinds of citrus fruit work best in this recipe?\nAny juicy flavorful citrus fruit tastes great. I love using regular limes and lemons and navel oranges. The zest of cara cara oranges, tangelos and tangerines would also taste great in this citrus cookie recipe.\nMore Citrus Desserts\nCherry Margarita Pound Cake : made with limes, tequila and a cherry glaze. DELISH!\nLemon Cupcakes with Lemon Buttercream : from scratch lemon cake and frosting!\nOrange Peel Candy : candied citrus is so delicious to eat plain, or chop it up and put it in your desserts!\nLemon Cheesecake Cake : sweet lemon cake from scratch with a cheesecake center and topped with tangy citrus frosting.\nIf you love tangy citrus flavor, have you tried my delicious Starbuck’s copycat Lemon Loaf ? It’s a thick pound cake with sweet icing. My orange bread recipe is also a reader favorite!\nPin this now to find it later\nPin It\nSave Saved Pin Print\nRemove Ads\nOrange, Lemon, and Lime Citrus Cookies\n5 from 6 votes\nBy: Aimee Shugarman\nOrange, Lemon and Lime Citrus Cookies – chewy, sweet cookies with citrus zest and rolled in sugar\nPrep Time: 15 minutes minutes\nCook Time: 10 minutes minutes\nTotal Time: 25 minutes minutes\nServings: 48 cookies\nIngredients\n1x 2x 3x\n▢ ¾ cup unsalted butter softened\n▢ 1 ½ cups granulated sugar divided\n▢ 1 large egg\n▢ 2 cups all-purpose flour\n▢ 1 ½ teaspoon baking powder\n▢ ½ teaspoon baking soda\n▢ 1 orange zested\n▢ 1 lemon zested\n▢ 1 lime zested\nInstructions\nIn a small bowl, zest all the citrus. Remove about 2 teaspoons of zest and place in a separate bowl. Add 1/2 cup granulated sugar to the 2 teaspoons of zest. Combine with a fork and set aside.\nIn a mixing bowl, add butter and remaining 1 cup sugar. Beat for 1-2 minutes. Add egg and beat until combined. Add flour, baking powder and baking soda. Beat until combined. Slowly add in zest.\nLine a baking sheet with parchment paper. Roll cookies into 3/4-1inch balls. Then roll them in the sugar/zest mixture, coating generously.\nPlace ball on cookie sheet and repeat. Using a flat bottom of a cup, press the ball slightly to form a disc. Repeat for all balls. I then pressed a little extra sugar on the tops of the cookies at this point (totally optional).\nBake in a 350 degree oven for 10-12 minutes. Remove and cool on wire rack.\nStore in a covered container for up to a week. ENJOY.\nNotes\nZest. Each fruit will yield roughly 1 Tablespoon of loose zest. The orange may yield 2 Tablespoons.\nAdd more sugar just before baking. After flattening the cookies into disks, I like to sprinkle a bit more sugar on top. This is totally optional but helps compensate for any sugar that sticks to the bottom of the glass you used to press the cookies.\nNo grater? No problem. Use a sharp knife to cut the zest off of the fruit, then finely mince before using in the recipe. Use our tips and trick on how to zest a lemon .\nMix up the citrus. I love the flavor the citrus cookies have when I use an equal amount of orange, lemon and lime. Feel free to mix it up with different varieties of orange, meyer lemons or tangerines.\nStoring. Keep the cooled cookies in an airtight container at room temperature. They'll stay good for up to one week.\nNutrition\nServing: 1 cookie , Calories: 70 kcal , Carbohydrates: 10 g , Protein: 1 g , Fat: 3 g , Saturated Fat: 2 g , Polyunsaturated Fat: 1 g , Cholesterol: 12 mg , Sodium: 30 mg , Sugar: 6 g\nCourse: Cookies\nCuisine: American\nDid you make this recipe? Mention @shugarysweets or tag #shugarysweets !\nThe bright citrus flavor in these cookies is downright irresistible! With lemon, lime and orange zest, Citrus Cookies make the perfect addition to your party platters, pot lucks or holiday cookie trays.\nAbout Aimee Shugarman\nAimee is a dessert lover (specifically rice krispie treats ), workout enthusiast, self-taught foodie, and recipe creator.\nLearn more about Aimee .\nAffiliate Disclosure: **There may be affiliate links in this post! By clicking on them, or purchasing recommended items I may receive a small compensation. However, I only recommend products I love! Thank you for supporting Shugary Sweets! See my disclosure policy for more info**\nCategories: Desserts , Recipes for Cookies\nPosted on July 2, 2021\nShare 1.2k Facebook Pin Tweet Email\nEggnog Cheesecake Bars\nChewy Molasses Cookies\nPudding Cookies Recipe\nComments & Reviews\nMade these for the block party, and they were a big hit! A refreshing change of flavor from the usual chocolate, caramel, or nut type of cookies I usually bring. Will be making these again next week for company. Great recipe!\nReply\nThank you!\nReply\nIt’s been several years since I’ve made Amy’s recipe. But it is still a family favorite in our house. Refreshingly citrusy flavors in a wonderfully textured cookie.\nHappy Valentine’s Day!\nReply\nSo glad this is a favorite 🙂\nReply\nI made these twice. The first time I flattened the cookies firmly. When they spread in the oven they looked like pancakes, LOL. But they were delicious.\nI just made them again with smaller cookie balls and a gentle flattening with a glass. They turned out perfectly! They look and taste amazing. I will be making these again!\nReply\nOh dear, glad the second batch redeemed themselves 🙂\nReply\nCann they be frozen as batter or baked? Which is better?\nReply\nEither!\nReply\nDid you have to add any extra dry ingredients to make up for the juice, or did it not really matter. I only ask because that sounds fantastic!\nReply\nCan I freeze at the rolled into a ball stage, and then when ready take them out of the freezer, thaw and cook? Also, I was hoping to add to Christmas cookie boxes…can they last 1 week?\nThank you!\nTanya\nReply\nHow much zest do you end up with altogether? If I switch up the citrus fruits, I want to be sure to end up with the correct amount of zest.\nReply\nAbout 3-4 Tablespoons of LOOSELY measured zest 🙂\nReply\nthese were quick to make, had amazing texture and a very nice flavor! the sugar topping was the perfect final sweet touch on top!\nReply\nThese are by far one of our favorite cookies! We absolutely loved how delicious and yummy these were. Such an easy and great flavor too! Can’t wait to make these again!\nReply\nThese are definitely the most refreshing cookies. The zest makes them burst with flavor! A delicious summer cookie!\nReply\nMade this recipe with a few tweaks……monk fruit for sugar and a portion of almond flour in place of white flour. And I put in a little fresh orange juice and also squeezed a fresh blood orange in as well. Love the refreshing citrus flavor! Will definitely make these again.\nReply\nMade this recipe with a few tweaks……monk fruit for sugar and a portion of almond flour in place of white flour. And I put in a little fresh orange juice and also squeezed a fresh blood orange in as well. Love the refreshing citrus flavor! Will definitely make these again.\nReply\nReply\nReply\nje vais essayer cela\nReply\n5 from 6 votes\nLeave a Reply Cancel reply",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://www.shugarysweets.com/orange-lemon-and-lime-citrus-cookies/"
+}

@@ -1,0 +1,125 @@
+{
+  "recipe_id": "8d89e68ea9460373",
+  "source_url": "http://pintsizedbaker.com/macadamia-nut-chocolate-chip-cookies/",
+  "boards": [
+    "Desserts"
+  ],
+  "pins": [
+    {
+      "board": "Desserts",
+      "pin_url": "https://www.pinterest.com/pin/183169909835556432/",
+      "pin_title": "This may contain: two oatmeal cookies with chocolate chips and almonds on a white plate"
+    }
+  ],
+  "collected_at": "2026-12-19T06:04:31.150998+00:00",
+  "page_title": "Macadamia Nut Chocolate Chip Cookies • Pint Sized Baker",
+  "publisher": "The Pint Sized Baker",
+  "canonical_hint": "https://pintsizedbaker.com/macadamia-nut-chocolate-chip-cookies/",
+  "recipe_data": [
+    {
+      "name": "Macadamia Nut Chocolate Chip Cookies with Coconut",
+      "description": "Amazing Chocolate Chip cookies studded with Macadamia Nuts and coconut flakes. How much better can Christmas time get?",
+      "author": {
+        "@type": "Person",
+        "name": "Susanne Queck",
+        "url": "https://pintsizedbaker.com/about-us/#susanne-queck"
+      },
+      "recipeIngredient": [
+        "10 ½ oz Flour",
+        "½ tsp Baking Soda",
+        "¼ tsp Salt",
+        "12 Tbls Butter (melted and cooled)",
+        "1 cup Dark Brown Sugar",
+        "½ cup Sugar",
+        "1 Egg",
+        "1 Egg Yolk",
+        "2 tsp Vanilla Extract",
+        "1½ cups Chocolate Chips",
+        "1 cups Macadamia Nuts",
+        "1 cups Shredded Coconut"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Preheat oven to 325° F (160° C).",
+          "name": "Preheat oven to 325° F (160° C).",
+          "url": "https://pintsizedbaker.com/macadamia-nut-chocolate-chip-cookies/#wprm-recipe-31987-step-0-0"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Use your paddle attachment in your mixer and cream butter and sugars. Beat in eggs and vanilla. Add in dry ingredients and mix on low until incorporated.Stir in chips, nuts, and coconut by hand.",
+          "name": "Use your paddle attachment in your mixer and cream butter and sugars. Beat in eggs and vanilla. Add in dry ingredients and mix on low until incorporated.Stir in chips, nuts, and coconut by hand.",
+          "url": "https://pintsizedbaker.com/macadamia-nut-chocolate-chip-cookies/#wprm-recipe-31987-step-0-1"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Measure out 2 Tbls of batter per cookie and place it on a cookie sheet lined with parchment or a silicone mat.",
+          "name": "Measure out 2 Tbls of batter per cookie and place it on a cookie sheet lined with parchment or a silicone mat.",
+          "url": "https://pintsizedbaker.com/macadamia-nut-chocolate-chip-cookies/#wprm-recipe-31987-step-0-2"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "To get beautifully topped, bakery looking cookies here’s a tip – roll the cookie dough smooth, pull it apart in half, point the “ripped” centers up and reattach the two halves. Do not smooth again. Leave it alone.",
+          "name": "To get beautifully topped, bakery looking cookies here’s a tip – roll the cookie dough smooth, pull it apart in half, point the “ripped” centers up and reattach the two halves. Do not smooth again. Leave it alone.",
+          "url": "https://pintsizedbaker.com/macadamia-nut-chocolate-chip-cookies/#wprm-recipe-31987-step-0-3"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Bake for 15 minutes watching not to burn.",
+          "name": "Bake for 15 minutes watching not to burn.",
+          "url": "https://pintsizedbaker.com/macadamia-nut-chocolate-chip-cookies/#wprm-recipe-31987-step-0-4"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Let cool for 5 minutes on the pan then move to a cooling rack.",
+          "name": "Let cool for 5 minutes on the pan then move to a cooling rack.",
+          "url": "https://pintsizedbaker.com/macadamia-nut-chocolate-chip-cookies/#wprm-recipe-31987-step-0-5"
+        }
+      ],
+      "prepTime": "PT10M",
+      "cookTime": "PT15M",
+      "totalTime": "PT25M",
+      "recipeYield": [
+        "48",
+        "48 cookies"
+      ],
+      "recipeCategory": [
+        "Cookie"
+      ],
+      "recipeCuisine": [
+        "International"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "servingSize": "1 cookie",
+        "calories": "142 kcal",
+        "fatContent": "9 g",
+        "saturatedFatContent": "5 g",
+        "cholesterolContent": "15 mg",
+        "sodiumContent": "50 mg",
+        "carbohydrateContent": "15 g",
+        "fiberContent": "1 g",
+        "sugarContent": "9 g",
+        "proteinContent": "2 g",
+        "transFatContent": "0.1 g",
+        "unsaturatedFatContent": "3.3 g"
+      },
+      "image": [
+        "https://pintsizedbaker.com/wp-content/uploads/2017/07/chocolate-chip-coconut-macadamia-cookies.jpg",
+        "https://pintsizedbaker.com/wp-content/uploads/2017/07/chocolate-chip-coconut-macadamia-cookies-500x500.jpg",
+        "https://pintsizedbaker.com/wp-content/uploads/2017/07/chocolate-chip-coconut-macadamia-cookies-500x375.jpg",
+        "https://pintsizedbaker.com/wp-content/uploads/2017/07/chocolate-chip-coconut-macadamia-cookies-480x270.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://pintsizedbaker.com/wp-content/uploads/2017/07/chocolate-chip-coconut-macadamia-cookies.jpg",
+    "https://pintsizedbaker.com/wp-content/uploads/2017/07/chocolate-chip-coconut-macadamia-cookies-500x500.jpg",
+    "https://pintsizedbaker.com/wp-content/uploads/2017/07/chocolate-chip-coconut-macadamia-cookies-500x375.jpg",
+    "https://pintsizedbaker.com/wp-content/uploads/2017/07/chocolate-chip-coconut-macadamia-cookies-480x270.jpg"
+  ],
+  "page_text": "Macadamia Nut Chocolate Chip Cookies\nSusanne Queck\nNovember 4, 2024\n4.7 from 3 votes\n25 minutes mins\n48 cookies\nJump to Recipe\nSplurge a little and toss in some macadamia nuts and coconut in your chocolate chip cookie batter. You’ll love these Macadamia Nut Chocolate Chip Coconut Cookies, not only for Christmas.\nChewy Nut Chocolate Chip Cookies\nI know y’all love thick and chewy Chocolate Chip Cookies! What makes them even better are Macadamia Nuts that have been hand carried all the way back from Hawaii! Well, maybe not hand carried directly… more like lugged around in a suitcase… but I think you get my drift.\nCoconut adds that little something.\nVariations\nYou can also replace the macadamia nuts with other types of nuts, such as hazelnuts, walnuts or aromatic pecans. Chop them freshly for best results.\nA special christmassy flavor is added when you add dry roasted almonds. The fine marzipan flavor gives the cookies a special twist. For some extra chewiness add some mini marshmellows.\nStore your cookies the right way\nYour delicious Macadamia Chocolate Chip Cookies should be stored in an airtight container. Cookie containers or metal tins are best. These keep them dark at the same time.\nAnything with nuts should get as little light as possible. But probably these little treats don’t survive that long anyway.\nAlso try Macadamia Nut Shortbread Cookies , Chocolate Hazelnut Spread or one of the other amazing christmas cookies .\nMacadamia Nut Chocolate Chip Cookies with Coconut\nAmazing Chocolate Chip cookies studded with Macadamia Nuts and coconut flakes. How much better can Christmas time get?\nTime\nTotal time Total Time 25 minutes mins\nPreparation time Prep Time 10 minutes mins\nCooking time Cook Time 15 minutes mins\nServings Servings 48 cookies\nRating\n4.7 from 3 votes\nSave Saved!\nWhatsApp Email Pinterest Facebook Share on X Bluesky Mastodon\nShare Print Pin\nIngredients\nUS Custom Metric\n▢ 10 ½ oz Flour\n▢ ½ tsp Baking Soda\n▢ ¼ tsp Salt\n▢ 12 Tbls Butter melted and cooled\n▢ 1 cup Dark Brown Sugar\n▢ ½ cup Sugar\n▢ 1 Egg\n▢ 1 Egg Yolk\n▢ 2 tsp Vanilla Extract\n▢ 1½ cups Chocolate Chips\n▢ 1 cups Macadamia Nuts\n▢ 1 cups Shredded Coconut\nStep by Step\nPreheat oven to 325° F (160° C).\nUse your paddle attachment in your mixer and cream butter and sugars. Beat in eggs and vanilla. Add in dry ingredients and mix on low until incorporated.\nStir in chips, nuts, and coconut by hand.\nMeasure out 2 Tbls of batter per cookie and place it on a cookie sheet lined with parchment or a silicone mat.\nTo get beautifully topped, bakery looking cookies here’s a tip – roll the cookie dough smooth, pull it apart in half, point the “ripped” centers up and reattach the two halves. Do not smooth again. Leave it alone.\nBake for 15 minutes watching not to burn.\nLet cool for 5 minutes on the pan then move to a cooling rack.\nStart Kitchen Assistent\nOpens the recipe step by step. Your screen stays on.\nEquipment\nMixing Bowl\nCookie Sheet\nTips\nNutrition\nServing: 1 cookie\nCalories: 142 kcal\nCarbs: 15 g\nProtein: 2 g\nFat: 9 g\nRecipe by: Susanne Queck\nSave Saved!\nPinterest WhatsApp Print\nMade it? Tell us how it went.\nTap a star to rate this recipe.\nImages, text and all other content Copyrighted©Karyn Granrud, Susanne Queck and Wunderlander Verlag LLC, or ©Pro Stock Media via Canva.com. Unlicensed republishing NOT permitted. As an Amazon affiliate, we earn on qualified purchases.\nOriginally published: July 3, 2017 | Last updated: November 4, 2024\nSusanne Queck\nI'm Susanne, the baker and dessert maker behind this blog since 2021. Born in Germany, based in New Zealand. Every recipe is tested by me and my family until it’s foolproof. Not Pinterest-perfect, but real. Join me on my sweet journey! More about me.\n4.67 from 3 votes ( 3 ratings without comment )\nHave a look at these\nAmaretti Almond Cookies\nHaupia Tarts (Hawaiian Coconut Dessert)\nM&M Oatmeal Cookies",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://pintsizedbaker.com/macadamia-nut-chocolate-chip-cookies/"
+}

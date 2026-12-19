@@ -1,0 +1,126 @@
+{
+  "recipe_id": "c4b54580de0609c3",
+  "source_url": "http://www.melskitchencafe.com/soft-and-chewy-ginger-molasses-cookies/",
+  "boards": [
+    "Desserts"
+  ],
+  "pins": [
+    {
+      "board": "Desserts",
+      "pin_url": "https://www.pinterest.com/pin/183169909828716220/",
+      "pin_title": "Soft and Chewy Ginger Molasses Cookies"
+    }
+  ],
+  "collected_at": "2026-12-19T06:05:09.484607+00:00",
+  "page_title": "Soft and Chewy Ginger Molasses Cookies | Mel's Kitchen Cafe",
+  "publisher": "Mel's Kitchen Cafe",
+  "canonical_hint": "https://www.melskitchencafe.com/soft-and-chewy-ginger-molasses-cookies/",
+  "recipe_data": [
+    {
+      "name": "Soft and Chewy Ginger Molasses Cookies",
+      "author": {
+        "@type": "Person",
+        "name": "Mel"
+      },
+      "recipeIngredient": [
+        "4 cups all-purpose flour",
+        "2 teaspoons baking soda",
+        "1 teaspoon salt",
+        "2 teaspoons ground cinnamon",
+        "1 teaspoon ground cloves",
+        "1 teaspoon ground ginger",
+        "1 1/2 cups salted butter, softened",
+        "1 1/2 cups granulated sugar",
+        "2 large eggs",
+        "1/2 cup molasses",
+        "Sugar for rolling"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Preheat the oven to 375 degrees F. Line a couple large, rimmed baking sheets with parchment paper, silpat liners or lightly coat with nonstick cooking spray. Set aside.",
+          "name": "Preheat the oven to 375 degrees F. Line a couple large, rimmed baking sheets with parchment paper, silpat liners or lightly coat with nonstick cooking spray. Set aside.",
+          "url": "https://www.melskitchencafe.com/soft-and-chewy-ginger-molasses-cookies/#wprm-recipe-57228-step-0-0"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "In a medium bowl, whisk together the flour, baking soda, salt, cinnamon, cloves, and ginger. Set aside.",
+          "name": "In a medium bowl, whisk together the flour, baking soda, salt, cinnamon, cloves, and ginger. Set aside.",
+          "url": "https://www.melskitchencafe.com/soft-and-chewy-ginger-molasses-cookies/#wprm-recipe-57228-step-0-1"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "In a large bowl (or in the bowl of an electric stand mixer), beat together the butter and granulated sugar, 2-3 minutes, until light and creamy. Add the molasses and eggs and mix until well-combined, another 2-3 minutes.",
+          "name": "In a large bowl (or in the bowl of an electric stand mixer), beat together the butter and granulated sugar, 2-3 minutes, until light and creamy. Add the molasses and eggs and mix until well-combined, another 2-3 minutes.",
+          "url": "https://www.melskitchencafe.com/soft-and-chewy-ginger-molasses-cookies/#wprm-recipe-57228-step-0-2"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Stir in the dry ingredients and mix until combined.",
+          "name": "Stir in the dry ingredients and mix until combined.",
+          "url": "https://www.melskitchencafe.com/soft-and-chewy-ginger-molasses-cookies/#wprm-recipe-57228-step-0-3"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "The dough can be rolled and baked right away, but the cookies will be slightly thicker and chewier if refrigerated for a bit. If so, chill for 20-30 minutes (or up to several days) before rolling into balls.",
+          "name": "The dough can be rolled and baked right away, but the cookies will be slightly thicker and chewier if refrigerated for a bit. If so, chill for 20-30 minutes (or up to several days) before rolling into balls.",
+          "url": "https://www.melskitchencafe.com/soft-and-chewy-ginger-molasses-cookies/#wprm-recipe-57228-step-0-4"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Roll the dough into 1-inch balls (you can make them smaller or larger, too) and then roll the cookie dough balls into granulated sugar. Space the cookies an inch or so apart on the lined cookie sheets and bake for 8-10 minutes (don't over bake if you want a soft, chewy cookie). Adjust the baking time, more or less, if the cookies are overly small or large.",
+          "name": "Roll the dough into 1-inch balls (you can make them smaller or larger, too) and then roll the cookie dough balls into granulated sugar. Space the cookies an inch or so apart on the lined cookie sheets and bake for 8-10 minutes (don't over bake if you want a soft, chewy cookie). Adjust the baking time, more or less, if the cookies are overly small or large.",
+          "url": "https://www.melskitchencafe.com/soft-and-chewy-ginger-molasses-cookies/#wprm-recipe-57228-step-0-5"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Remove the cookies to a cooling rack and let cool completely. These cookies stay soft and chewy well-covered for several days at room temperature and the baked cookies also freeze very well.",
+          "name": "Remove the cookies to a cooling rack and let cool completely. These cookies stay soft and chewy well-covered for several days at room temperature and the baked cookies also freeze very well.",
+          "url": "https://www.melskitchencafe.com/soft-and-chewy-ginger-molasses-cookies/#wprm-recipe-57228-step-0-6"
+        }
+      ],
+      "prepTime": "PT15M",
+      "cookTime": "PT10M",
+      "totalTime": "PT25M",
+      "recipeYield": [
+        "36",
+        "36 Cookies (2-3 dozen depending on size)"
+      ],
+      "recipeCategory": [
+        "Dessert"
+      ],
+      "recipeCuisine": [
+        "American"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "servingSize": "1  Cookie",
+        "calories": "169 kcal",
+        "carbohydrateContent": "23 g",
+        "proteinContent": "2 g",
+        "fatContent": "8 g",
+        "saturatedFatContent": "5 g",
+        "cholesterolContent": "31 mg",
+        "sodiumContent": "199 mg",
+        "fiberContent": "1 g",
+        "sugarContent": "12 g"
+      },
+      "image": [
+        "https://www.melskitchencafe.com/wp-content/uploads/2014/12/ginger-molasses-cookies5.jpg",
+        "https://www.melskitchencafe.com/wp-content/uploads/2014/12/ginger-molasses-cookies5-500x500.jpg",
+        "https://www.melskitchencafe.com/wp-content/uploads/2014/12/ginger-molasses-cookies5-500x375.jpg",
+        "https://www.melskitchencafe.com/wp-content/uploads/2014/12/ginger-molasses-cookies5-480x270.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://www.melskitchencafe.com/wp-content/uploads/2014/12/ginger-molasses-cookies5.jpg",
+    "https://www.melskitchencafe.com/wp-content/uploads/2014/12/ginger-molasses-cookies5-500x500.jpg",
+    "https://www.melskitchencafe.com/wp-content/uploads/2014/12/ginger-molasses-cookies5-500x375.jpg",
+    "https://www.melskitchencafe.com/wp-content/uploads/2014/12/ginger-molasses-cookies5-480x270.jpg"
+  ],
+  "page_text": "Home » Recipes » Desserts » Cookies » Soft and Chewy Ginger Molasses Cookies\nSoft and Chewy Ginger Molasses Cookies\nJump to Recipe\n268 Comments\nAuthor: Mel Updated: December 7, 2026\nClassic soft and chewy ginger molasses cookies – these delectable, holiday (or anytime) treats are like gingerbread in cookie form!\nThese chewy, ginger molasses cookies are the epitome of holiday flavors, if you ask me. They taste like Christmas. They make your house smell like Christmas.\nBasically, it’s just not the Christmas season without them. I grew up eating these delightful little cookies and can’t live without them this time of year.\nOnce the soft ginger molasses cookies are baked – well, game on. It’s officially time to jingle the bells and trim the tree and blare the Christmas carols (except I’ve actually been playing Christmas music for weeks now – don’t sue me).\nThe super soft cookie dough is rolled into balls and then rolled into granulated sugar to give that signature crunchy-sweet outer coating.\nThe key to this recipe is to use *just* the right amount of flour.\nToo little and the dough will be too soft to roll (and the cookies will spread like crazy); too much and the tasty cookies will stay mounded instead of flattening with the signature crackly tops.\nI use my handy kitchen scale to measure exactly 20 ounces. If you’re measuring with a cup, fluff the flour really well, scoop the measuring cup into the flour and then level off with a straight edge.\nThere really is nothing quite like these classic soft molasses cookies. They are divine.\nIf you want a crazy delicious variation, try adding fresh orange zest to the dough. You have to trust me on this one. It takes these cookies completely over the top.\nI shouldn’t know this, but I do: these cookies are still amazingly chewy, albeit slightly chilly, straight out of the freezer, which makes me think they’d be absolutely ridiculous (in a good way) with some pumpkin or vanilla or cinnamon ice cream sandwiched inside.\nOk, so now that I’ve said that out loud, I’m not going to be able to sleep until I make that happen.\nThese cookies have been around a long time and are insanely popular with so many of you! I’ve compiled a list of FAQ’s below in case you don’t want to read through the hundreds of comments.\nMy cookies didn’t flatten and crackle? What happened?\nAnswer: Often when cookies stay puffy while baking instead of flattening the way they should, the dough has been overfloured. Make sure to measure the flour with a light hand (if you are weighing, it should be 20 ounces). I fluff the flour in the container, dip in the measuring cup and then level. Don’t pack the flour in the measuring cup. Also, because ovens vary in exact temperature (sometimes by upwards of 25-50 degrees!), try decreasing the oven temperature by 25 degrees and see if that helps.\nMy cookies spread all over the place? Help!\nAnswer: On the flipside of what I answered above, cookies can spread for a couple reasons, but one of the most common culprits (and easiest to fix) is oven temperature. If you have convection bake option on your oven, using it can help (if a recipe says to bake at 350 degrees F, I suggest using 325 for convection bake and checking 1-2 minutes earlier than normal). If you don’t have convection bake, try increasing the oven temperature to 375 degrees F – that often helps! Otherwise, your dough might need a bit more flour (sometimes just a couple tablespoons).\nCan I leave out the cloves? Or add allspice? Or use real ginger?\nAnswer: Great questions! The only variation I’ve ever tried is cutting down and/or leaving out the cloves. Otherwise, you’ll have to experiment and see what flavor profile you like best! Leaving out or changing the spices most likely won’t affect the texture of the cookies – just the flavor.\nCan I make these ginger cookies ahead of time?\nAnswer: Yes! The baked and cooled cookies stay soft and chewy for several days (well-covered at room temperature). The baked cookies also freeze great. I usually stack them in a large, rectangle tupperware-type container separating the layers with wax or parchment paper or in a freezer ziploc bag. The dough can also be made ahead of time, shaped into balls, and frozen. The cookies can be baked from frozen (add a few minutes to the baking time).\nOne Year Ago: Homemade Peppermint Patties {Sugar Rush Gift Edition #3}\nTwo Years Ago: Killer Crunch Brownies\nThree Years Ago: Sweet Berry Bruschetta\nSoft and Chewy Ginger Molasses Cookies\nYield: 36 Cookies (2-3 dozen depending on size)\nPrep Time: 15 minutes mins\nCook Time: 10 minutes mins\nTotal Time: 25 minutes mins\n4.74 stars ( 308 ratings)\nPrint Pin Rate Save Saved!\nIngredients\n4 cups ( 568 g ) all-purpose flour\n2 teaspoons baking soda\n1 teaspoon salt\n2 teaspoons ground cinnamon\n1 teaspoon ground cloves\n1 teaspoon ground ginger\n1 ½ cups ( 340 g ) salted butter, softened\n1 ½ cups ( 318 g ) granulated sugar\n2 large eggs\n½ cup molasses\nSugar for rolling\nCook Mode Prevent your screen from going dark\nInstructions\nPreheat the oven to 375 degrees F. Line a couple large, rimmed baking sheets with parchment paper, silpat liners or lightly coat with nonstick cooking spray. Set aside.\nIn a medium bowl, whisk together the flour, baking soda, salt, cinnamon, cloves, and ginger. Set aside.\nIn a large bowl (or in the bowl of an electric stand mixer), beat together the butter and granulated sugar, 2-3 minutes, until light and creamy. Add the molasses and eggs and mix until well-combined, another 2-3 minutes.\nStir in the dry ingredients and mix until combined.\nThe dough can be rolled and baked right away, but the cookies will be slightly thicker and chewier if refrigerated for a bit. If so, chill for 20-30 minutes (or up to several days) before rolling into balls.\nRoll the dough into 1-inch balls (you can make them smaller or larger, too) and then roll the cookie dough balls into granulated sugar. Space the cookies an inch or so apart on the lined cookie sheets and bake for 8-10 minutes (don’t over bake if you want a soft, chewy cookie). Adjust the baking time, more or less, if the cookies are overly small or large.\nRemove the cookies to a cooling rack and let cool completely. These cookies stay soft and chewy well-covered for several days at room temperature and the baked cookies also freeze very well.\nAuthor: Mel\nCourse: Dessert\nCuisine: American\nMethod: Bake\nServing: 1 Cookie , Calories: 169 kcal , Carbohydrates: 23 g , Protein: 2 g , Fat: 8 g , Saturated Fat: 5 g , Cholesterol: 31 mg , Sodium: 199 mg , Fiber: 1 g , Sugar: 12 g\nRecommended Products\nKitchenAid Stand Mixer\nTwo Sided Measuring Spoons\nCookie Sheet {Half Sheet Pan}\nSmall Metal Spatula\nRecipe Source: from Mel’s Kitchen Cafe\nRecipe originally posted Dec 2014; updated Jan 2020 with new photos, recipe notes, etc.\nOther Recipes Like This:\nSoft Gingerbread Swig Sugar Cookies {Copycat Recipe}\nGinger Crinkle Cookies\nGingerbread Cookie Butter Oatmeal Cookies\nGingerbread Cookie Cheesecake Bars\nDisclaimer: I am a participant in the Amazon Services LLC Associates Program, an affiliate advertising program designed to provide a means for me to earn fees by linking to Amazon.com and affiliated sites. As an Amazon Associate I earn from qualifying purchases.\nChristmas Cookies Desserts Holiday Gift Giving The Best Cookies The Best Holiday Baking Recipes",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://www.melskitchencafe.com/soft-and-chewy-ginger-molasses-cookies/"
+}

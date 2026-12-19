@@ -1,0 +1,143 @@
+{
+  "recipe_id": "d8f0c35a39739d32",
+  "source_url": "https://40aprons.com/pomodoro-sauce/",
+  "boards": [
+    "Food"
+  ],
+  "pins": [
+    {
+      "board": "Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909839388920/",
+      "pin_title": "This may contain: an image of a bowl of food with the title text overlay reads, rock and roll pomodoro sauce"
+    }
+  ],
+  "collected_at": "2026-12-19T05:54:43.421031+00:00",
+  "page_title": "Pomodoro Sauce - 40 ApronsExpandExpandExpandExpandExpandsearchSearchsearchSearchSearchPreviousContinue",
+  "publisher": "40 Aprons",
+  "canonical_hint": "https://40aprons.com/pomodoro-sauce/",
+  "recipe_data": [
+    {
+      "name": "Pomodoro Sauce",
+      "description": "One bite of this delicious tomato sauce will make you feel like you&#039;re dining in an authentic Italian trattoria, without ever leaving your kitchen!",
+      "author": {
+        "@id": "https://40aprons.com/#/schema/person/cc2d6c1aed63494fd53ce23cf1813ce6"
+      },
+      "recipeIngredient": [
+        "2 tablespoons olive oil",
+        "1 medium onion (finely chopped, approximately 1 cup)",
+        "3 large cloves garlic (minced, approximately 2 tablespoons)",
+        "2 28-ounce cans whole peeled San Marzano tomatoes (56 ounces (1588 grams) total, do not drain)",
+        "¼ cup chopped fresh basil leaves",
+        "1 ½ teaspoons kosher salt (more or less to taste)",
+        "½ teaspoon freshly ground black pepper (more or less to taste)",
+        "cooked pasta of choice",
+        "grated parmesan"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Place large saucepan on stovetop over medium-high heat. When saucepan is warm, add 2 tablespoons olive oil. Swirl and tilt pan as needed to distribute oil across surface of saucepan, and continue heating saucepan until oil is hot and shimmery.",
+          "name": "Place large saucepan on stovetop over medium-high heat. When saucepan is warm, add 2 tablespoons olive oil. Swirl and tilt pan as needed to distribute oil across surface of saucepan, and continue heating saucepan until oil is hot and shimmery.",
+          "url": "https://40aprons.com/pomodoro-sauce/#wprm-recipe-61910-step-0-0"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "When oil is ready, add 1 medium onion (chopped) to saucepan and stir to incorporate onion into oil. Sauté onions, stirring occasionally, 8 to 10 minutes or until onions are very soft.",
+          "name": "When oil is ready, add 1 medium onion (chopped) to saucepan and stir to incorporate onion into oil. Sauté onions, stirring occasionally, 8 to 10 minutes or until onions are very soft.",
+          "url": "https://40aprons.com/pomodoro-sauce/#wprm-recipe-61910-step-0-1"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Once onions have softened, reduce heat under saucepan to medium. Add 3 large cloves garlic (minced) and stir to incorporate. Sauté garlic 60 seconds or until just fragrant, stirring constantly.",
+          "name": "Once onions have softened, reduce heat under saucepan to medium. Add 3 large cloves garlic (minced) and stir to incorporate. Sauté garlic 60 seconds or until just fragrant, stirring constantly.",
+          "url": "https://40aprons.com/pomodoro-sauce/#wprm-recipe-61910-step-0-2"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "When garlic is fragrant, add 2 28-ounce cans whole peeled San Marzano tomatoes and stir to incorporate. Increase heat under saucepan to high and bring mixture to boil, stirring occasionally.",
+          "name": "When garlic is fragrant, add 2 28-ounce cans whole peeled San Marzano tomatoes and stir to incorporate. Increase heat under saucepan to high and bring mixture to boil, stirring occasionally.",
+          "url": "https://40aprons.com/pomodoro-sauce/#wprm-recipe-61910-step-0-3"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "When tomato mixture begins to boil, immediately reduce heat under saucepan to low. Simmer mixture 20 minutes, stirring occasionally and breaking up tomatoes with wooden spoon or spatula.",
+          "name": "When tomato mixture begins to boil, immediately reduce heat under saucepan to low. Simmer mixture 20 minutes, stirring occasionally and breaking up tomatoes with wooden spoon or spatula.",
+          "url": "https://40aprons.com/pomodoro-sauce/#wprm-recipe-61910-step-0-4"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "After 20 minutes, add ¼ cup chopped fresh basil leaves to saucepan and stir to incorporate. Simmer mixture 5 minutes more, stirring occasionally.",
+          "name": "After 20 minutes, add ¼ cup chopped fresh basil leaves to saucepan and stir to incorporate. Simmer mixture 5 minutes more, stirring occasionally.",
+          "url": "https://40aprons.com/pomodoro-sauce/#wprm-recipe-61910-step-0-5"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "After 5 minutes, remove saucepan from heat. Add 1 ½ teaspoons kosher salt and ½ teaspoon freshly ground black pepper, then stir to incorporate. Let mixture cool slightly.",
+          "name": "After 5 minutes, remove saucepan from heat. Add 1 ½ teaspoons kosher salt and ½ teaspoon freshly ground black pepper, then stir to incorporate. Let mixture cool slightly.",
+          "url": "https://40aprons.com/pomodoro-sauce/#wprm-recipe-61910-step-0-6"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "When mixture has cooled slightly, insert immersion blender into saucepan. Purée mixture until sauce is thick and mostly smooth. See Notes below if using standard blender.",
+          "name": "When mixture has cooled slightly, insert immersion blender into saucepan. Purée mixture until sauce is thick and mostly smooth. See Notes below if using standard blender.",
+          "url": "https://40aprons.com/pomodoro-sauce/#wprm-recipe-61910-step-0-7"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "When satisfied with consistency, taste sauce and adjust salt and/or pepper if needed. When satisfied with flavor of sauce, add cooked pasta of choice to saucepan and stir to cover pasta in pomodoro sauce.",
+          "name": "When satisfied with consistency, taste sauce and adjust salt and/or pepper if needed. When satisfied with flavor of sauce, add cooked pasta of choice to saucepan and stir to cover pasta in pomodoro sauce.",
+          "url": "https://40aprons.com/pomodoro-sauce/#wprm-recipe-61910-step-0-8"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Portion pasta and pomodoro sauce evenly between serving bowls or plates, top with grated parmesan if desired, and serve immediately.",
+          "name": "Portion pasta and pomodoro sauce evenly between serving bowls or plates, top with grated parmesan if desired, and serve immediately.",
+          "url": "https://40aprons.com/pomodoro-sauce/#wprm-recipe-61910-step-0-9"
+        }
+      ],
+      "prepTime": "PT15M",
+      "cookTime": "PT45M",
+      "totalTime": "PT60M",
+      "recipeYield": [
+        "6",
+        "6 servings"
+      ],
+      "recipeCategory": [
+        "Sauce"
+      ],
+      "recipeCuisine": [
+        "Italian"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "servingSize": "1 serving",
+        "calories": "117 kcal",
+        "carbohydrateContent": "16 g",
+        "proteinContent": "3 g",
+        "fatContent": "5 g",
+        "saturatedFatContent": "1 g",
+        "sodiumContent": "715 mg",
+        "fiberContent": "3 g",
+        "sugarContent": "11 g",
+        "unsaturatedFatContent": "6 g"
+      },
+      "image": [
+        "https://40aprons.com/wp-content/uploads/2021/07/classic-pomodoro-sauce-3.jpg",
+        "https://40aprons.com/wp-content/uploads/2021/07/classic-pomodoro-sauce-3-500x500.jpg",
+        "https://40aprons.com/wp-content/uploads/2021/07/classic-pomodoro-sauce-3-500x375.jpg",
+        "https://40aprons.com/wp-content/uploads/2021/07/classic-pomodoro-sauce-3-480x270.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://40aprons.com/wp-content/uploads/2021/07/classic-pomodoro-sauce-3.jpg",
+    "https://40aprons.com/wp-content/uploads/2021/07/classic-pomodoro-sauce-3-500x500.jpg",
+    "https://40aprons.com/wp-content/uploads/2021/07/classic-pomodoro-sauce-3-500x375.jpg",
+    "https://40aprons.com/wp-content/uploads/2021/07/classic-pomodoro-sauce-3-480x270.jpg",
+    "https://40aprons.com/wp-content/uploads/2021/07/classic-pomodoro-sauce-2.jpg"
+  ],
+  "page_text": "This Post May Contain Affiliate Links. Please Read Our Disclosure Policy .\nSimple pomodoro sauce is rich, vibrant, and so easy to make, you’ll never opt for jarred tomato sauce again. With a single bite, you’ll feel like you’re dining in an authentic Italian trattoria , without ever leaving your kitchen. Hands down my go-to tomato pasta sauce recipe, and one my kids and husband ask for again and again!\nWhat Makes This Recipe So Good\nThis is my family’s favorite tomato sauce, hands down. It’s full of rich, classic flavors that instantly take me right back to our trips to Italy. Pasta pomodoro is high on the list of comfort foods in my house.\nPomodoro sauce is so easy to make that I’m confident you’ll never want store-bought jarred pasta sauce again. Aside from the basil and to some degree the garlic, you can honestly keep all the ingredients you’ll need on hand so you can throw together a fresh, homemade pomodoro sauce on a moment’s notice. That’s how easy it is!\nBecause of its mild, bright flavor, this sauce is ridiculously versatile. It’s good on literally any type of pasta, from your favorite short or long noodles to gnocchi or ravioli. You can also use it for an easy chicken parm or serve it with your favorite homemade meatballs .\nFun fact: While both sauces are made from tomatoes, only one is named for them. “Pomodoro” means “tomato” in Italian. “Marinara” comes from “marinaro”, which translates to “seafaring”. It’s thought to have been the sauce-of-choice for Italian sailors.\nChef’s Tips\nOne of the key characteristics of pomodoro sauce is its smooth consistency – but how do you go from whole San Marzano tomatoes to a smooth tomato sauce? Well, that’s easy! Just use an immersion blender! With an immersion blender, you don’t have to transfer the hot tomato mixture to another container. Just move the saucepan off the heat and let the mixture cool slightly, the plop the immersion blender into the saucepan and off you go!\nIf you don’t have an immersion blender, a standard blender will work fine, but might take a little more time and effort. Blending hot mixtures in a blender can be very dangerous, so heed the notes in the recipe card below. Let the mixture cool a good bit before you start blending, and work in as many batches are you need to.\nThe flavors of the pomodoro sauce will deepen over time, so feel free to keep your heat low and draw out the cook times if you’re not in a hurry! You can also prepare the sauce up to 24 hours before you plan to serve it. Just let it cool completely, then refrigerate it in an airtight container. Before serving, reheat the sauce on the stovetop over low heat just until it’s warmed through.\nFrequently Asked Questions\nWhat is pomodoro sauce made of?\nYou might find some variation in the details between recipes, but pomodoro sauce always starts with mild tomatoes, olive oil (or extra virgin olive oil), garlic, fresh basil, and salt.\nPomodoro sauce vs. marinara – what’s the difference?\nWhile both are made from tomatoes, pomodoro is typically a thicker, smoother sauce than the chunkier marinara. Pomodoro is also a simpler sauce, lacking the various herbs and spices that are usually part of a marinara.\nWhat does pomodoro sauce taste like?\nMade from lower-acidity tomatoes than other sauces, pomodoro is rich and robust yet beautifully balanced with the slightest hint of natural sweetness. Earthy garlic and basil give the sauce more depth while complimenting the Italian flavors in the recipe.\nOther Delicious Italian-Inspired Recipes You’ll Love\nChicken Carbonara\nSpaghetti Alfredo\nChicken Francese\nBaked Italian Dressing Chicken (Only 2 Ingredients!)\nAir Fryer Pizza\nChicken Romano\nHealthy Chicken Alfredo with Spaghetti Squash (Whole30, Paleo, Dairy Free)\nEggplant Lasagna\nChicken Parmesan Soup\nStuffed Artichokes\nCrispy Chicken Fritta (Olive Garden Copycat)\nPaleo Carbonara with Palmini\nBaked Feta Pasta\nOne-Pot Chicken Pesto Pasta\nCreamy Chicken Piccata\nMarry Me Chicken Pasta\nAntipasto Salad with Easy Italian Vinaigrette\nKeto Spaghetti\nChicken Vesuvio\nRecipe By: Cheryl Malik\n5 from 6 votes\nPomodoro Sauce\nPrep 15 minutes minutes\nCook 45 minutes minutes\nTotal 1 hour hour\nOne bite of this delicious tomato sauce will make you feel like you're dining in an authentic Italian trattoria, without ever leaving your kitchen!\nCheryl Malik\nPrint\nPin\nSave Saved!\nRemove Ads\n6 servings\nCook Mode (toggle on to prevent screen dimming)\nEquipment\nLarge saucepan 6-quart or 8-quart\nLarge wooden spoon or silicone spatula\nimmersion blender or standard blender, see Notes\nIngredients\nFor the Pomodoro Sauce\n▢ 2 tablespoons olive oil\n▢ 1 medium onion finely chopped, approximately 1 cup\n▢ 3 large cloves garlic minced, approximately 2 tablespoons\n▢ 2 28-ounce cans whole peeled San Marzano tomatoes 56 ounces (1588 grams) total, do not drain\n▢ ¼ cup chopped fresh basil leaves\n▢ 1 ½ teaspoons kosher salt more or less to taste\n▢ ½ teaspoon freshly ground black pepper more or less to taste\nServing Suggestions (All Optional)\n▢ cooked pasta of choice\n▢ grated parmesan\nGet Recipe Ingredients\nInstructions\nPlace large saucepan on stovetop over medium-high heat. When saucepan is warm, add 2 tablespoons olive oil . Swirl and tilt pan as needed to distribute oil across surface of saucepan, and continue heating saucepan until oil is hot and shimmery.\nWhen oil is ready, add 1 medium onion (chopped) to saucepan and stir to incorporate onion into oil. Sauté onions, stirring occasionally, 8 to 10 minutes or until onions are very soft.\nOnce onions have softened, reduce heat under saucepan to medium. Add 3 large cloves garlic (minced) and stir to incorporate. Sauté garlic 60 seconds or until just fragrant, stirring constantly.\nWhen garlic is fragrant, add 2 28-ounce cans whole peeled San Marzano tomatoes and stir to incorporate. Increase heat under saucepan to high and bring mixture to boil, stirring occasionally.\nWhen tomato mixture begins to boil, immediately reduce heat under saucepan to low. Simmer mixture 20 minutes, stirring occasionally and breaking up tomatoes with wooden spoon or spatula.\nAfter 20 minutes, add ¼ cup chopped fresh basil leaves to saucepan and stir to incorporate. Simmer mixture 5 minutes more, stirring occasionally.\nAfter 5 minutes, remove saucepan from heat. Add 1 ½ teaspoons kosher salt and ½ teaspoon freshly ground black pepper , then stir to incorporate. Let mixture cool slightly.\nWhen mixture has cooled slightly, insert immersion blender into saucepan. Purée mixture until sauce is thick and mostly smooth. See Notes below if using standard blender.\nWhen satisfied with consistency, taste sauce and adjust salt and/or pepper if needed. When satisfied with flavor of sauce, add cooked pasta of choice to saucepan and stir to cover pasta in pomodoro sauce.\nPortion pasta and pomodoro sauce evenly between serving bowls or plates, top with grated parmesan if desired, and serve immediately.\nUnlike other pasta sauces, pomodoro sauce is intended to be served in smaller amounts, just enough to cover the pasta but not so much that your pasta is heavily coated in sauce.\nTips for Blending Hot Mixtures\nFill the blender no more than halfway. You may have to blend your ingredients in a few batches.\nAfter pouring the mixture into the blender, let it sit a few minutes to cool slightly before blending.\nBefore blending, remove the center cap from the blender lid and cover the hole with a dish towel instead. This will keep pressure from building up inside the blender. Keep your hand on the lid to hold it down while blending.\nClick for Nutrition Info\nApproximate Information for One Serving\nServing Size: 1 serving Calories: 117 cal Protein: 3 g Fat: 5 g Saturated Fat: 1 g Trans Fat: 0 g Cholesterol: 0 mg Sodium: 715 mg Potassium: 825 mg Total Carbs: 16 g Fiber: 3 g Sugar: 11 g Added Sugars: 0 g Net Carbs: 13 g Vitamin A: 54 IU Vitamin C: 3 mg Calcium: 134 mg Iron: 4 mg\nNutrition Disclaimers Number of total servings shown is approximate. Actual number of servings will depend on your preferred portion sizes.\nNutritional values shown are general guidelines and reflect information for 1 serving using the ingredients listed, not including any optional ingredients. Actual macros may vary slightly depending on specific brands and types of ingredients used.\nTo determine the weight of one serving, prepare the recipe as instructed. Weigh the finished recipe, then divide the weight of the finished recipe (not including the weight of the container the food is in) by the desired number of servings. Result will be the weight of one serving.\nDid You Make This Recipe?\nTag @40aprons on Instagram and be sure to leave a review on the blog post!\nRate this Recipe Tag @40Aprons on Instagram\nCheryl Malik\nIn addition to being a certified health coach, certified yoga instructor, and mom of 3, Cheryl is also the recipe developer, editor-in-chief, food photographer, and passionate foodie behind 40 Aprons. Having spent the last 10+ years as a food blogger, she's become known for her flavorful recipes, detailed instructions, gorgeous photography, and down-to-earth approach to food and cooking in general.\nNever Miss A Meal!\nNew Recipes Straight To Your Inbox\nA curated selection of our most recent recipes, delivered straight to your inbox once a week.\nThank you!\nYou have successfully joined our subscriber list.\nLeave A Review Cancel reply\nThis site uses Akismet to reduce spam. Learn how your comment data is processed.\n14 Comments\nJust made this and it was absolutely delicious. Such simple ingredients produce a very tasty result. I can’t wait to try it over fresh pasta next time! My husband is Italian and learned to make sauce from his Italian grandpa, and he had seconds. I rarely leave recipe reviews but couldn’t hold back because this was so good.\nReply\nOoh, we’re so glad it was good enough for seconds! Thanks so much for sharing, Heather!\nReply\nEXCELLENT and so easy! My husband and daughter really loved it. I will be regularly making this now!!\nReply\nWe’re so glad it was a hit with the whole family! Thanks so much for sharing, Dee!\nReply\neasy and makes a super simple and tasty sauce\nReply\nWe’re so glad you enjoyed it, Rajan! 😊\nReply\nI made this last night and it was HEAVENLY! My four-year-old sat next to me with a bistro spoon and frequently scooping out samplings to slurp. I did too! I made a batch of Ina Garten’s classic meatballs and used some of the pomodoro sauce to cover the meatballs in and simmer them until they were cooked through. My husband and I made homemade egg pasta and made it into spaghetti noodles. I tossed the spaghetti noodles in the pomodoro sauce until it was just coated and put the meatballs on top. My husband said this is his favorite rendition of spaghetti that he has ever had. I am looking forward to the leftovers of this at lunchtime. I did add 1/4 teaspoon of baking soda to the sauce as I saw an Italian Mama explain in a youtube video that this helps cut some of the acidity in tomato sauces.\nReply\nYour dinner sounds delicious, Naomi, and I’m so happy everyone enjoyed the sauce so much!\nReply\nMy absolute favourite, I come back to this one every time! Thanks for a perfect recipe.\nReply\nThank you so much, Lea!\nReply\nThis has become my new weekly favorite dinner. I like my sauce chunky so I let the tomatoes heat through before breaking them up slightly in the sauce. I pour it over angel hair pasta and top it with a mixture of freshly grated Parmigiana Reggiano and Pecorino Romano cheeses. It is definitely my favorite pasta dish.\nReply\nSo glad you love it, Diana! It’s such a great recipe to keep in rotation! 😊\nReply\nThis was seriously the best pasta sauce I’ve ever had. My husband who says the best sauce he’s ever had was in Rome said this one tastes just like it! I can’t believe no one has commented here yet. I got the recipe off Pinterest and plenty of comments there on how delicious this recipe is. I followed the recipe for the most part- but may have added extra basil. I didn’t measure. I also puréed my San Marzano tomatoes in a food processor before adding them to the onions and garlic and the texture was perfect and kept the onions intact. Just a preference. I am so thrilled to find this recipe- way better than some in my authentic Italian cookbooks! Thanks!\nReply\nThank you so much, Khadija, for such a kind review! I’m so happy you both enjoyed this pomodoro sauce so much!\nReply\nWhere To Next?",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://40aprons.com/pomodoro-sauce/"
+}

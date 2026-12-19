@@ -1,0 +1,130 @@
+{
+  "recipe_id": "edbe5a85e9228c1b",
+  "source_url": "http://www.yellowblissroad.com/tortellini-soup-with-italian-sausage-spinach/",
+  "boards": [
+    "Food"
+  ],
+  "pins": [
+    {
+      "board": "Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909830628445/",
+      "pin_title": "Sausage Tortellini Soup with Spinach {Ready in 45 Minutes} – Yellow Bliss Road"
+    }
+  ],
+  "collected_at": "2026-12-19T06:02:06.203090+00:00",
+  "page_title": "Sausage Tortellini Soup with Spinach {Ready in 45 Minutes} – Yellow Bliss Road",
+  "publisher": "Yellow Bliss Road",
+  "canonical_hint": "https://www.yellowblissroad.com/tortellini-soup-with-italian-sausage-spinach/",
+  "recipe_data": [
+    {
+      "name": "Sausage Tortellini Soup with Spinach",
+      "description": "This Sausage Tortellini Soup has Italian sausage, cheese tortellini, and spinach in a rich tomato broth. Hearty, flavorful, and perfect for weeknight dinners.",
+      "author": {
+        "@id": "https://www.yellowblissroad.com/#/schema/person/c6fab76ce345d20a12ab313972d909df"
+      },
+      "recipeIngredient": [
+        "1 tablespoon vegetable oil",
+        "1 pound ground Italian sausage ((mild or spicy))",
+        "1/2 cup diced onion ((about 1/2 medium sized onion))",
+        "1 tablespoon minced garlic ((3-4 garlic cloves))",
+        "28 ounces canned crushed tomatoes",
+        "32 ounces vegetable or chicken broth",
+        "2 tablespoons fresh chopped basil ((or 1 teaspoon dried))",
+        "Salt and pepper (to taste)",
+        "9 ounces refrigerated cheese tortellini",
+        "2 cups packed fresh baby spinach",
+        "6 baguette slices ((about 1/3 of a baguette))",
+        "1 tablespoon butter",
+        "2 tablespoons freshly shredded Parmesan cheese"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Heat oil in a large pot or Dutch oven over medium-high heat. Add diced onion and sauté for 3-4 minutes until softened.",
+          "name": "Heat oil in a large pot or Dutch oven over medium-high heat. Add diced onion and sauté for 3-4 minutes until softened.",
+          "url": "https://www.yellowblissroad.com/tortellini-soup-with-italian-sausage-spinach/#wprm-recipe-22162-step-0-0"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Add Italian sausage and garlic. Cook, breaking the sausage into pieces, until browned and no longer pink, about 4-5 minutes. Drain any excess grease.",
+          "name": "Add Italian sausage and garlic. Cook, breaking the sausage into pieces, until browned and no longer pink, about 4-5 minutes. Drain any excess grease.",
+          "url": "https://www.yellowblissroad.com/tortellini-soup-with-italian-sausage-spinach/#wprm-recipe-22162-step-0-1"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Stir in crushed tomatoes, broth, basil, salt, and pepper. Bring to a boil, then reduce heat to low. Cover and simmer for 20-30 minutes.",
+          "name": "Stir in crushed tomatoes, broth, basil, salt, and pepper. Bring to a boil, then reduce heat to low. Cover and simmer for 20-30 minutes.",
+          "url": "https://www.yellowblissroad.com/tortellini-soup-with-italian-sausage-spinach/#wprm-recipe-22162-step-0-2"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Add tortellini and cook for 5 minutes, or until pasta is tender.",
+          "name": "Add tortellini and cook for 5 minutes, or until pasta is tender.",
+          "url": "https://www.yellowblissroad.com/tortellini-soup-with-italian-sausage-spinach/#wprm-recipe-22162-step-0-3"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Stir in spinach, cover, and turn off heat. Let sit for 1-2 minutes until spinach is wilted.",
+          "name": "Stir in spinach, cover, and turn off heat. Let sit for 1-2 minutes until spinach is wilted.",
+          "url": "https://www.yellowblissroad.com/tortellini-soup-with-italian-sausage-spinach/#wprm-recipe-22162-step-0-4"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Serve topped with Parmesan cheese and a cheesy crostini if desired.",
+          "name": "Serve topped with Parmesan cheese and a cheesy crostini if desired.",
+          "url": "https://www.yellowblissroad.com/tortellini-soup-with-italian-sausage-spinach/#wprm-recipe-22162-step-0-5"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "For Crostini (Optional): Slice baguette into ½-inch thick pieces. Butter one side and place butter-side down in a hot skillet until golden. Flip, top with Parmesan, and cook until the other side is golden. Cover briefly if needed to melt cheese.",
+          "name": "For Crostini (Optional): Slice baguette into ½-inch thick pieces. Butter one side and place butter-side down in a hot skillet until golden. Flip, top with Parmesan, and cook until the other side is golden. Cover briefly if needed to melt cheese.",
+          "url": "https://www.yellowblissroad.com/tortellini-soup-with-italian-sausage-spinach/#wprm-recipe-22162-step-0-6"
+        }
+      ],
+      "prepTime": "PT10M",
+      "cookTime": "PT35M",
+      "totalTime": "PT45M",
+      "recipeYield": [
+        "6",
+        "6 servings"
+      ],
+      "recipeCategory": [
+        "Dinner",
+        "Soup"
+      ],
+      "recipeCuisine": [
+        "American",
+        "Italian"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "calories": "534 kcal",
+        "carbohydrateContent": "40 g",
+        "proteinContent": "22 g",
+        "fatContent": "33 g",
+        "saturatedFatContent": "13 g",
+        "cholesterolContent": "80 mg",
+        "sodiumContent": "1654 mg",
+        "fiberContent": "5 g",
+        "sugarContent": "9 g",
+        "servingSize": "1 serving"
+      },
+      "image": [
+        "https://www.yellowblissroad.com/wp-content/uploads/2018/12/Tortellini-Soup-social.jpg",
+        "https://www.yellowblissroad.com/wp-content/uploads/2018/12/Tortellini-Soup-social-500x500.jpg",
+        "https://www.yellowblissroad.com/wp-content/uploads/2018/12/Tortellini-Soup-social-500x375.jpg",
+        "https://www.yellowblissroad.com/wp-content/uploads/2018/12/Tortellini-Soup-social-480x270.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://www.yellowblissroad.com/wp-content/uploads/2018/12/Tortellini-Soup-social.jpg",
+    "https://www.yellowblissroad.com/wp-content/uploads/2018/12/Tortellini-Soup-social-500x500.jpg",
+    "https://www.yellowblissroad.com/wp-content/uploads/2018/12/Tortellini-Soup-social-500x375.jpg",
+    "https://www.yellowblissroad.com/wp-content/uploads/2018/12/Tortellini-Soup-social-480x270.jpg"
+  ],
+  "page_text": "This post may contain affiliate links. Please read our disclosure policy .\nThis Sausage Tortellini Soup has Italian sausage, cheese tortellini, and fresh spinach in a rich, savory tomato broth. It’s hearty, full of flavor, and comes together in about 45 minutes. Perfect for busy weeknights when you want something cozy and satisfying.\nIf you love tortellini as much as we do, try my Creamy Chicken Tortellini Soup for a creamier version, or this Italian Sausage Tortellini Skillet when you want pasta without the broth.\nPin this recipe for later! Pin This\nBefore You Get Started\nA few quick tips to make sure your soup turns out perfectly:\nDon’t add the tortellini too early. Tortellini cooks quickly and will turn mushy if it simmers too long. Add it in the last 5-10 minutes of cooking, just until tender.\nWant it creamier? Stir in ½ to 1 cup of heavy cream when you add the tortellini. It transforms the tomato broth into something rich and silky.\nUse mild or spicy sausage based on your family’s preference. Mild Italian sausage gives you all the flavor without the heat. Spicy works great if your crew likes a little kick.\nPlanning for leftovers? If you know you’ll have extra, cook the tortellini separately and add it to individual bowls. This keeps the pasta from absorbing too much liquid and getting soft overnight.\nRECIPE WALK-THROUGH\nHow To Make Sausage Tortellini Soup\nSee the recipe card below for full, detailed instructions\nThis soup comes together quickly and the longer you let it simmer, the better the flavors develop. Here’s how to make it:\nStep 1: Cook the Sausage\nHeat a tablespoon of oil in a large pot or Dutch oven over medium-high heat. Add the diced onion and sauté for 3-4 minutes until it starts to soften.\nCrumble in the Italian sausage and add the minced garlic. I use about a tablespoon of minced garlic (3-4 cloves) because I love it with Italian dishes, but feel free to scale back.\nCook until the sausage is browned and no longer pink, about 4-5 minutes. Break it into small pieces as it cooks.\nTip: Drain any excess grease before moving to the next step. This keeps your broth from getting greasy.\nStep 2: Build the Soup Base\nStir in the crushed tomatoes, broth, fresh basil, and a pinch of salt and pepper. San Marzano tomatoes are my favorite for the best flavor. If your tomatoes taste a little acidic, add a small pinch of sugar to balance it out.\nBring everything to a boil, then reduce the heat to low. Cover and let it simmer for 20-30 minutes. This is where all those flavors come together.\nThe longer you simmer, the richer the flavor. Just make sure you don’t add the tortellini until the end.\nStep 3: Add the Tortellini and Spinach\nOnce the soup has simmered, add the tortellini and cook for about 5 minutes, or until the pasta is just tender. If you’re using frozen or dried tortellini instead of refrigerated, check the package and add a few extra minutes .\nAdd the spinach, stir it in, and cover the pot. Turn off the heat and let it sit for a minute or two. The spinach will wilt from the residual heat. Use more spinach if you love greens, or swap in kale for a heartier texture .\nTip: The tortellini will continue to absorb liquid as it sits, so serve the soup soon after adding the pasta for the best texture.\nLadle into bowls and top with freshly grated Parmesan cheese.\nPair your soup with garlic bread and a copycat Olive Garden Salad for a complete Italian-inspired dinner.\nOptional: Top It with a Cheesy Crostini\nWant to take this soup to the next level? Float a crispy, cheesy crostini on top. It soaks up all that tomato goodness and adds the best texture.\nSlice a French baguette into ½-inch thick slices.\nButter one side and place butter-side down in a hot skillet until golden brown.\nFlip the bread, sprinkle with Parmesan cheese, and cook until the other side is golden.\nCover with a lid for 30 seconds if the cheese needs help melting.\nAdd one to each bowl when serving. Your family will love it!\nCooking Variations\nDouble the Recipe: This soup doubles easily. Just make sure you have a 7-quart pot so everything fits comfortably.\nSlow Cooker Method: Brown the sausage with onion and garlic in a skillet on the stovetop first, then drain the grease. Add the sausage, tomatoes, broth, and seasonings to your slow cooker. Cook on LOW for 3-4 hours. Add the tortellini, cover, and cook for 30 minutes or until tender. Stir in the spinach and cook for another 5-10 minutes until wilted.\nInstant Pot Method: Use the sauté function to brown the sausage with onion and garlic. Deglaze the pot with a splash of broth, then add the remaining broth and tomatoes. Cancel sauté, seal the lid, and pressure cook on HIGH for 5 minutes. Natural release for 5 minutes, then quick release. Switch back to sauté, bring to a simmer, add the tortellini and cook for 5 minutes. Stir in the spinach until wilted. Season and serve.\nStorage Tips\nStorage and Reheating\nRefrigerator: Store leftover soup in an airtight container for 3-4 days. The tortellini will absorb liquid and soften a bit overnight, but it still tastes great.\nPro Tip for Leftovers: If you know you’ll have leftovers, cook the tortellini separately and add it to individual bowls. Store the pasta and soup in separate containers. This keeps the tortellini from getting mushy.\nFreezer: Freeze the soup base (sausage, tomatoes, and broth) without the tortellini for up to 3 months. Thaw overnight in the fridge, reheat on the stove, and add freshly cooked tortellini when ready to serve.\nReheating: Reheat gently on the stovetop over low heat. Add a splash of broth if the soup has thickened. You can also microwave individual portions.\nFrequently Asked Questions\nDo I cook tortellini before adding it to soup?\nNo, you don’t need to cook it separately. Add the refrigerated tortellini directly to the simmering soup and cook for about 5 minutes until tender. If using frozen or dried tortellini, follow the package timing and add a few extra minutes.\nHow do I keep tortellini from getting mushy in soup?\nAdd the tortellini at the very end of cooking, just before serving. It only needs 5-10 minutes in the broth. For leftovers, store the soup and pasta separately so the tortellini doesn’t continue absorbing liquid.\nCan I use milk instead of heavy cream?\nYou can, but the soup won’t be as rich or silky. Whole milk works better than low-fat. For a thicker result, whisk a tablespoon of flour into the milk before adding. Half-and-half is a good middle ground.\nWhat can I use instead of Italian sausage?\nGround chicken, ground turkey, or ground beef all work. You’ll lose some of the Italian seasoning flavor, so consider adding a teaspoon of Italian seasoning or fennel seeds to the pot.\nCan I make this soup in a slow cooker?\nYes! Brown the sausage first on the stovetop, then add everything except the tortellini and spinach to the slow cooker. Cook on LOW for 3-4 hours. Add the tortellini in the last 30 minutes and the spinach in the last 5-10 minutes.\nCan I add other vegetables?\nAbsolutely. Diced carrots and celery are great additions. Sauté them with the onion at the beginning. Zucchini or diced bell peppers also work well.\nMore Soup Recipes to Try\nLooking for more cozy, family-friendly soups? Try one of these favorites:\nLasagna Soup\nItalian Chicken Soup\nLoaded Baked Potato Soup\nHamburger Soup\nHomemade Chicken Soup\nFor more ideas, browse all of our soup recipes .\nRecipe\nSausage Tortellini Soup with Spinach\n4.78 from 362 votes\nKristin Maxwell\nThis Sausage Tortellini Soup has Italian sausage, cheese tortellini, and spinach in a rich tomato broth. Hearty, flavorful, and perfect for weeknight dinners.\nPrep Time 10 minutes mins\nCook Time 35 minutes mins\nTotal Time 45 minutes mins\nServings 6 servings\nPrint Recipe Pin Recipe Review Recipe\nIngredients\n1x 2x 3x\nSoup\n1 tablespoon vegetable oil\n1 pound ground Italian sausage (mild or spicy)\n1/2 cup diced onion (about ½ medium sized onion)\n1 tablespoon minced garlic (3-4 garlic cloves)\n28 ounces canned crushed tomatoes\n32 ounces vegetable or chicken broth\n2 tablespoons fresh chopped basil (or 1 teaspoon dried)\nSalt and pepper to taste\n9 ounces refrigerated cheese tortellini\n2 cups packed fresh baby spinach\nCrostini (optional):\n6 baguette slices (about ⅓ of a baguette)\n1 tablespoon butter\n2 tablespoons freshly shredded Parmesan cheese\nCook Mode Prevent your screen from going dark\nInstructions\nHeat oil in a large pot or Dutch oven over medium-high heat. Add diced onion and sauté for 3-4 minutes until softened.\nAdd Italian sausage and garlic. Cook, breaking the sausage into pieces, until browned and no longer pink, about 4-5 minutes. Drain any excess grease.\nStir in crushed tomatoes, broth, basil, salt, and pepper. Bring to a boil, then reduce heat to low. Cover and simmer for 20-30 minutes.\nAdd tortellini and cook for 5 minutes, or until pasta is tender.\nStir in spinach, cover, and turn off heat. Let sit for 1-2 minutes until spinach is wilted.\nServe topped with Parmesan cheese and a cheesy crostini if desired.\nFor Crostini (Optional): Slice baguette into ½-inch thick pieces. Butter one side and place butter-side down in a hot skillet until golden. Flip, top with Parmesan, and cook until the other side is golden. Cover briefly if needed to melt cheese.\nNotes\nDon’t overcook the tortellini. Add it in the last 5-10 minutes. It will turn mushy if it simmers too long.\nFor leftovers: Cook tortellini separately and add to individual bowls. Store soup and pasta in separate containers to prevent mushy pasta.\nMake it creamy: Stir in ½ to 1 cup heavy cream when you add the tortellini.\nSausage swap: Ground chicken, turkey, or beef all work. Add Italian seasoning if using plain ground meat.\nFrozen or dried tortellini: Adjust cooking time based on package directions. Frozen may need 2-3 extra minutes.\nBalance acidity: If the tomatoes taste too acidic, add a small pinch of sugar.\nAdd more veggies: Sauté diced carrots and celery with the onion for extra nutrition.\nSlow cooker option: Brown sausage first, then cook soup base on LOW 3-4 hours. Add tortellini in last 30 minutes, spinach in last 5-10 minutes.\nFreezing: Freeze soup base without tortellini for up to 3 months. Add fresh tortellini when reheating.\nReheating: Warm gently on stovetop. Add a splash of broth if it has thickened.\nKeyword tortellini soup\nNutrition\nCalories: 534 kcal Carbohydrates: 40 g Protein: 22 g Fat: 33 g Saturated Fat: 13 g Cholesterol: 80 mg Sodium: 1654 mg Potassium: 669 mg Fiber: 5 g Sugar: 9 g Vitamin A: 1651 IU Vitamin C: 18 mg Calcium: 165 mg Iron: 4 mg\nNutritional Disclaimer Kristin Maxwell of “Yellow Bliss Road” is not a dietician or nutritionist, and any nutritional information shared is an estimate. For accurate calorie counts and other nutritional values, we recommend running the ingredients through your preferred online nutritional calculator. Calories and other nutritional values can vary depending on which brands were used.\nHave you tried this recipe?\nLet us know how it was by leaving a review or sharing on Instagram with the tag #yellowblissroad\nKristin Maxwell\nKristin Maxwell is the creator and main recipe developer, writer, and photographer of Yellow Bliss Road. A self-taught cook and self-appointed foodie, she specializes in easy, flavorful and approachable recipes for any home cook.\nRead More About Kristin\nSoups + Stews\nEasy Broccoli Cheese Soup\nSoups + Stews\nAlbondigas Soup\nChicken Soup\nHomemade Chicken Soup\nSoups + Stews\nRoasted Butternut Squash Soup\n4.78 from 362 votes ( 225 ratings without comment )\nLeave a Comment Cancel reply\nThis site uses Akismet to reduce spam. Learn how your comment data is processed.\nComments\nMy family loves this!\nReply\nSo glad you enjoyed it Colleen! Thanks for stopping by.\nReply\nI have cooked this recipe too many times to count. It is a quick, weeknight staple that I keep in the regular rotation.\nReply\nThat’s awesome Sarah! Thanks for stopping by to share.\nReply\nThis was a perfect & easy dinner on a cold evening. 5 stars!\nReply\nAwesome feedback James! Thanks for stopping by to share your experience with us.\nReply\nGreat soup and easy to make! Family favorite!\nReply\nThanks for stopping by LG!\nReply\nHave been making this delicious soup for quite a while now. I like to cook the tortellini separately and add to individual bowls while I’m serving. This way if I have leftovers (usually only two of us)the tortellini don’t get too mushy. Thank you for this recipe!\nReply\nYou are so welcome Elizabeth! Fantastic feedback, thanks for stopping by to share.\nReply\nI love this recipe! Im making it again today but realized I have no fresh basil! Wondering if dried basil would give it the same verall flavor?\nReply\nYou can use dried basil – just double the amount.\nReply\nSee More Comments",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://www.yellowblissroad.com/tortellini-soup-with-italian-sausage-spinach/"
+}

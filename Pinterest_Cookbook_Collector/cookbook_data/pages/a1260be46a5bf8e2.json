@@ -1,0 +1,155 @@
+{
+  "recipe_id": "a1260be46a5bf8e2",
+  "source_url": "https://therecipecritic.com/christmas-tree-pull-apart-bread/",
+  "boards": [
+    "Food"
+  ],
+  "pins": [
+    {
+      "board": "Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909839846346/",
+      "pin_title": "This may contain: a person dipping sauce on top of some scallops with rosemary sprigs"
+    }
+  ],
+  "collected_at": "2026-12-19T05:54:24.629586+00:00",
+  "page_title": "Christmas Tree Pull Apart Bread | The Recipe Critic",
+  "publisher": "The Recipe Critic",
+  "canonical_hint": "https://therecipecritic.com/christmas-tree-pull-apart-bread/",
+  "recipe_data": [
+    {
+      "name": "Christmas Tree Pull-Apart Bread",
+      "description": "Christmas tree pull apart bread is cheesy on the inside, and soft and chewy on the outside! It is formed in the shape of a Christmas tree and baked to perfection. Served with your favorite marinara sauce, this is sure to become your new Christmas tradition!",
+      "author": {
+        "@id": "https://therecipecritic.com/#/schema/person/ae2ed0ce49d93c153919f465a8886b57"
+      },
+      "recipeIngredient": [
+        "pizza dough, (cut into 33 pieces)",
+        "mozzarella cheese, (cut into 33 pieces)",
+        "1/4 cup butter, (melted)",
+        "3 tablespoons parmesan cheese, (grated)",
+        "1/4 teaspoon garlic powder",
+        "1 tablespoon dried Italian seasoning",
+        "1 cup marinara sauce, (for dipping)"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Line a baking sheet with parchment paper and preheat the oven to 425 degrees Fahrenheit.",
+          "name": "Line a baking sheet with parchment paper and preheat the oven to 425 degrees Fahrenheit.",
+          "url": "https://therecipecritic.com/christmas-tree-pull-apart-bread/#wprm-recipe-196996-step-0-0"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Flour the counter and place the pizza dough on top. Cut the pizza dough into 33 small pieces.",
+          "name": "Flour the counter and place the pizza dough on top. Cut the pizza dough into 33 small pieces.",
+          "url": "https://therecipecritic.com/christmas-tree-pull-apart-bread/#wprm-recipe-196996-step-0-1"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Cut the mozzarella cheese into 33 small pieces.",
+          "name": "Cut the mozzarella cheese into 33 small pieces.",
+          "url": "https://therecipecritic.com/christmas-tree-pull-apart-bread/#wprm-recipe-196996-step-0-2"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Flatten out a piece of dough and place a cheese piece in the middle. Gather the dough up and around the cheese. Secure the dough around the cheese.",
+          "name": "Flatten out a piece of dough and place a cheese piece in the middle. Gather the dough up and around the cheese. Secure the dough around the cheese.",
+          "url": "https://therecipecritic.com/christmas-tree-pull-apart-bread/#wprm-recipe-196996-step-0-3"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Repeat the steps until all 33 cheese balls are formed.",
+          "name": "Repeat the steps until all 33 cheese balls are formed.",
+          "url": "https://therecipecritic.com/christmas-tree-pull-apart-bread/#wprm-recipe-196996-step-0-4"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Arrange the balls on the prepared pan. Start with 7 balls on the bottom then build the tree up by placing one less ball on each row. Work your way up the tree in the order of 7, 6, 5, 4, 3, 2, 1.",
+          "name": "Arrange the balls on the prepared pan. Start with 7 balls on the bottom then build the tree up by placing one less ball on each row. Work your way up the tree in the order of 7, 6, 5, 4, 3, 2, 1.",
+          "url": "https://therecipecritic.com/christmas-tree-pull-apart-bread/#wprm-recipe-196996-step-0-5"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Once you reach the top of the tree with one ball then place three more balls around the top ball to form the star.",
+          "name": "Once you reach the top of the tree with one ball then place three more balls around the top ball to form the star.",
+          "url": "https://therecipecritic.com/christmas-tree-pull-apart-bread/#wprm-recipe-196996-step-0-6"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Place the last two balls at the base of the tree for the stem.",
+          "name": "Place the last two balls at the base of the tree for the stem.",
+          "url": "https://therecipecritic.com/christmas-tree-pull-apart-bread/#wprm-recipe-196996-step-0-7"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Combine the melted butter, parmesan cheese, garlic powder, and Italian seasonings in a bowl. Whisk until incorporated.",
+          "name": "Combine the melted butter, parmesan cheese, garlic powder, and Italian seasonings in a bowl. Whisk until incorporated.",
+          "url": "https://therecipecritic.com/christmas-tree-pull-apart-bread/#wprm-recipe-196996-step-0-8"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Using a pastry brush, brush the dough balls generously with the butter mixture.",
+          "name": "Using a pastry brush, brush the dough balls generously with the butter mixture.",
+          "url": "https://therecipecritic.com/christmas-tree-pull-apart-bread/#wprm-recipe-196996-step-0-9"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Bake for 15-18 minutes until your tree is golden brown.",
+          "name": "Bake for 15-18 minutes until your tree is golden brown.",
+          "url": "https://therecipecritic.com/christmas-tree-pull-apart-bread/#wprm-recipe-196996-step-0-10"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Serve with a marinara sauce for dipping and enjoy!",
+          "name": "Serve with a marinara sauce for dipping and enjoy!",
+          "url": "https://therecipecritic.com/christmas-tree-pull-apart-bread/#wprm-recipe-196996-step-0-11"
+        }
+      ],
+      "prepTime": "PT15M",
+      "cookTime": "PT15M",
+      "totalTime": "PT30M",
+      "recipeYield": [
+        "11"
+      ],
+      "recipeCategory": [
+        "Appetizer",
+        "Bread"
+      ],
+      "recipeCuisine": [
+        "American"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "servingSize": "3 balls",
+        "calories": "49 kcal",
+        "carbohydrateContent": "2 g",
+        "proteinContent": "1 g",
+        "fatContent": "5 g",
+        "saturatedFatContent": "3 g",
+        "transFatContent": "0.2 g",
+        "cholesterolContent": "12 mg",
+        "sodiumContent": "161 mg",
+        "fiberContent": "1 g",
+        "sugarContent": "1 g",
+        "unsaturatedFatContent": "1.2 g"
+      },
+      "image": [
+        "https://therecipecritic.com/wp-content/uploads/2022/12/pullapartchristmastree-1.jpg",
+        "https://therecipecritic.com/wp-content/uploads/2022/12/pullapartchristmastree-1-500x500.jpg",
+        "https://therecipecritic.com/wp-content/uploads/2022/12/pullapartchristmastree-1-500x375.jpg",
+        "https://therecipecritic.com/wp-content/uploads/2022/12/pullapartchristmastree-1-480x270.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://therecipecritic.com/wp-content/uploads/2022/12/pullapartchristmastree-1.jpg",
+    "https://therecipecritic.com/wp-content/uploads/2022/12/pullapartchristmastree-1-500x500.jpg",
+    "https://therecipecritic.com/wp-content/uploads/2022/12/pullapartchristmastree-1-500x375.jpg",
+    "https://therecipecritic.com/wp-content/uploads/2022/12/pullapartchristmastree-1-480x270.jpg",
+    "https://therecipecritic.com/wp-content/uploads/2022/12/Screen-Shot-2022-12-10-at-10.45.07-AM.png"
+  ],
+  "page_text": "Add as Google Preferred Source\nThis website may contain affiliate links and advertising so that we can provide recipes to you. Read my disclosure policy .\nChristmas tree pull apart bread is cheesy on the inside, and soft and chewy on the outside! It is formed in the shape of a Christmas tree and baked to perfection. Served with your favorite marinara sauce, this is sure to become your new Christmas tradition!\nI love making bread. It makes the house smell incredible, and it’s so fun to watch dough turn into a fluffy, delicious ball of bread. If you love making bread too, you’ll have to try this classic Grandma’s Perfect Homemade Bread , it’s the homemade sandwich bread recipe you’ve been waiting for. And you might as well try this amazingly simple cinnamon roll monkey bread and super delicious apple bread too!\nPull Apart Christmas Tree Bread\nWhat holiday doesn’t need cheesy, buttery, dippable bread? That’s why I love the idea of making this Christmas tree pull apart bread for your Christmas celebration! It is fun, festive, and seriously, everyone is going to love it. We all love monkey bread , right? This is basically savory monkey bread that is stuffed with cheese! It really doesn’t get easier to dress up your holiday table than this.\nIf you have tried the dinner roll wreath, you are going to love this recipe. It’s even easier, and every bite is stuffed with cheese! It’s the perfect way to compliment your Christmas charcuterie board or to go alongside your Christmas dinner ham . You can dress up the presentation with herbs like rosemary and parsley. It is the perfect side dish for this holiday season!\nIngredients\nThese ingredients are so simple and come together to make THE most delicious bread. Pizza dough is amazing on its own, then you stuff it and dip in in marinara sauce for a heavenly bite every time. You can find the exact measurements below in the recipe card.\nPizza Dough: If you have your favorite homemade pizza dough recipe, that will be perfect for this pull apart bread! You could also buy a pre-made pizza dough. Whatever is easiest for you and your family!\nMozzarella Cheese: Mozzarella cheese is perfect for stuffing this bread. It melts perfectly on the inside of the bread.\nButter: You will want to use unsalted butter. You mix the melted butter with parmesan, garlic powder, and herbs to make the sauce that you brush on top of the bread before baking it.\nParmesan Cheese: Parmesan cheese has the perfect flavor for this bread. It’s what you love to sprinkle on top of your pizza!\nGarlic Powder: Garlic powder brings out the sweet and savory flavors in this dish.\nDried Italian Seasoning : Italian seasoning is a blend of herbs that you already love on your pizza like oregano and thyme. It adds so much flavor to the bread!\nMarinara Sauce : I love making my own homemade marinara sauce, but you can use whatever you like best! You could make Alfredo sauce or even pizza sauce , because it’s pizza dough, so you know it’s going to be amazing.\nChristmas Tree Pull Apart Bread Recipe\nThis Christmas tree pull apart bread recipe is so easy to put together, and looks so festive on the table! The Christmas tree shape is so cute, and it’s fun to gobble it up. I know my family and I really enjoyed this bread together, and I know you will too.\nPrep: Line a baking sheet with parchment paper and preheat the oven to 425 degrees Fahrenheit.\nCut Bread: Flour the counter and place the pizza dough on top of your floured surface. Cut the pizza dough with a pizza cutter or knife into 33 small pieces.\nCut Cheese: Cut the mozzarella cheese into 33 small pieces.\nShape and Fill: Flatten out a piece of dough and place a cheese piece in the middle. Then gather the dough up and around the cheese. Secure the dough around the cheese.\nRepeat: Repeat the steps until all 33 cheese balls are formed.\nArrange: Arrange the balls on the prepared pan. Start with 7 balls on the bottom then build the tree up by placing one less ball on each row. Then work your way up the tree in the order of 7, 6, 5, 4, 3, 2, 1.\nMake Star: Once you reach the top of the tree with one ball then place three more balls around the top ball to form the star.\nAdd Stem: Place the last two balls at the base of the tree for the stem.\nWhisk: Combine the melted butter, parmesan cheese, garlic powder, and Italian seasonings in a bowl. Then whisk until incorporated.\nBrush: Using a pastry brush, brush the dough balls generously with the butter mixture.\nBake: Bake for 15-18 minutes until your tree is golden brown.\nEnjoy: Serve with a marinara sauce for dipping and enjoy!\nTips for Making Christmas Tree Pull Apart Bread\nThis Christmas tree pull apart bread is so easy to make, and you can change the flavor by adding different ingredients. You could even make a sweet tree instead of savory! Here are my tips for making this side dish.\nPinch the Seam: Make sure that when you are stuffing the bread, you pinch the seam closed. You don’t want to see any cheese because it will spill out of the dough, and it will make your bread look different shapes. You want it to stay in a nice little ball while baking!\nAdding Butter to the Top: This is a crucial step! It adds so much flavor to the bread, and it helps them get nice and golden brown. You can change up the flavors of the butter sauce by adding different herbs and seasonings. Make it your own!\nMake it Sweet: Do you love dessert pizza? Then you would love a sweet version of this dish! You can sweeten up some cream cheese by adding brown sugar and cinnamon and add that to the middle instead of mozzarella. Then you could brush the top with butter that has cinnamon added to it. Finish it off with a powdered sugar glaze or add a white chocolate sauce for dipping. You’re going to love it!\nStoring Leftovers\nThis side dish is so yummy, I doubt you will have any leftovers! If you do need to store your Christmas tree pull apart bread, here is what I would do.\nIn the Refrigerator: Pull apart bread is best eaten within 24 hours, but it can last up to 3 days in the refrigerator stored in an airtight container . When you reheat the bread, use the oven or a toaster oven. The microwave can make the bread hard.\nSide Dishes\nWorld’s Best Green Bean Casserole\n40 minutes\nSide Dishes\nBrown Sugar Glazed Carrots\n40 minutes\nSide Dishes\nParmesan Garlic Roasted Potatoes\n40 minutes\nSide Dishes\n5 Ingredient Corn Casserole\n50 minutes\nPin this now to find it later\nPin It\nSave Saved Pin Print\nAdd as Google Preferred Source\nChristmas Tree Pull-Apart Bread\n5 from 2 votes\nBy: Alyssa Rivers\nChristmas tree pull apart bread is cheesy on the inside, and soft and chewy on the outside! It is formed in the shape of a Christmas tree and baked to perfection. Served with your favorite marinara sauce, this is sure to become your new Christmas tradition!\nPrep Time: 15 minutes minutes\nCook Time: 15 minutes minutes\nTotal Time: 30 minutes minutes\nServings: 11\nCook Mode Prevent your screen from going dark\nIngredients\n1x 2x 3x\n▢ pizza dough, cut into 33 pieces\n▢ mozzarella cheese, cut into 33 pieces\n▢ 1/4 cup butter, melted\n▢ 3 tablespoons parmesan cheese, grated\n▢ 1/4 teaspoon garlic powder\n▢ 1 tablespoon dried Italian seasoning\n▢ 1 cup marinara sauce, for dipping\nInstructions\nLine a baking sheet with parchment paper and preheat the oven to 425 degrees Fahrenheit.\nFlour the counter and place the pizza dough on top. Cut the pizza dough into 33 small pieces.\nCut the mozzarella cheese into 33 small pieces.\nFlatten out a piece of dough and place a cheese piece in the middle. Gather the dough up and around the cheese. Secure the dough around the cheese.\nRepeat the steps until all 33 cheese balls are formed.\nArrange the balls on the prepared pan. Start with 7 balls on the bottom then build the tree up by placing one less ball on each row. Work your way up the tree in the order of 7, 6, 5, 4, 3, 2, 1.\nOnce you reach the top of the tree with one ball then place three more balls around the top ball to form the star.\nPlace the last two balls at the base of the tree for the stem.\nCombine the melted butter, parmesan cheese, garlic powder, and Italian seasonings in a bowl. Whisk until incorporated.\nUsing a pastry brush, brush the dough balls generously with the butter mixture.\nBake for 15-18 minutes until your tree is golden brown.\nServe with a marinara sauce for dipping and enjoy!\nNutrition\nServing: 3 balls Calories: 49 kcal Carbohydrates: 2 g Protein: 1 g Fat: 5 g Saturated Fat: 3 g Polyunsaturated Fat: 0.2 g Monounsaturated Fat: 1 g Trans Fat: 0.2 g Cholesterol: 12 mg Sodium: 161 mg Potassium: 75 mg Fiber: 1 g Sugar: 1 g Vitamin A: 244 IU Vitamin C: 2 mg Calcium: 28 mg Iron: 0.4 mg\nNutrition information is automatically calculated, so should only be used as an approximation.\nAdditional Info\nCourse: Appetizer, Bread\nCuisine: American\nTried this recipe? Mention @alyssa_therecipecritic or tag #therecipecritic !\nLike this recipe? Share it!\nPin Facebook Tweet Yummly Email\nCategorized as:\nBread , Christmas , Dinner , Easy , Holiday , Recipe Skill Levels , Side Dishes\nAbout Alyssa Rivers\nAlyssa Rivers is the author of 'The Tried and True Cookbook', a professional food photographer, experienced recipe-developer and American Culinary Federation certified. Having a passion for cooking, her tried and true recipes have been featured on Good Morning America, Today Food, Buzzfeed and more.\nRead More About Me\nChristmas\nChristmas Dinner Menu for Under $60 (Yes, It Feeds 6–8!)\nDinner\nClassic Honey Glazed Ham\n2 hours 20 minutes\nDinner\n6-Ingredient Chicken Enchilada Casserole\n40 minutes\n5 from 2 votes\nLeave a comment Cancel reply\n11 Comments\nThis was by far the biggest hit on Christmas. Everyone loved it.\nReply\nYay! I’m so glad to hear this! Thank you for sharing and for coming back to leave a comment and a review! I really appreciate it!\nReply\nI haven’t made this yet but when I do I’ll rate it. Thinking about it is making me hungry though. Can I use string cheese sticks and cut them up for the cheese? Is it the same thing?\nReply\nYes you can! That’s a super easy way to prepare this dish. ?\nReply\nCan I make it ahead and than bake it the next day.\nReply\nYou definitely can. ?\nI made this tonight and the vultures in my family ate it all up. Do ya think they loved it? YUP!! I would add less garlic and italian seasoning for my taste. Thank you for sharing this delicious treat.\nReply\nSo happy your family loved it! This pull apart bread is always a hit with mine as well!\nReply\nWhen I place the ball of pizza dough on the floured counter, do I roll it out to a certain size? Or do I just flatten the top down?\nReply\nIs this one container of pizza dough? How many ounces of cheese?\nReply\nYes! And 1 pound of cheese!\nReply",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://therecipecritic.com/christmas-tree-pull-apart-bread/"
+}

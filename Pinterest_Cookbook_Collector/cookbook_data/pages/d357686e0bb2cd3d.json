@@ -1,0 +1,17 @@
+{
+  "recipe_id": "d357686e0bb2cd3d",
+  "source_url": "http://healthyaperture.com/blog/post/chili-lime-beef-and-black-bean-bowls-with-avocado-crema",
+  "boards": [
+    "Food"
+  ],
+  "pins": [
+    {
+      "board": "Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909829547619/",
+      "pin_title": "This may contain: a bowl filled with beef and bean bowls on top of a wooden table next to sliced avocado"
+    }
+  ],
+  "collected_at": "2026-12-19T06:20:58.070202+00:00",
+  "status": "fetch_error",
+  "error": "Publisher returned HTTP 404"
+}

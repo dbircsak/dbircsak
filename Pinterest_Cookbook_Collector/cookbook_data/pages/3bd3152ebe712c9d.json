@@ -1,0 +1,161 @@
+{
+  "recipe_id": "3bd3152ebe712c9d",
+  "source_url": "https://lemonsandzest.com/crock-pot-turkey-breast/",
+  "boards": [
+    "Food"
+  ],
+  "pins": [
+    {
+      "board": "Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909840818194/",
+      "pin_title": "10 Minute Prep Crock Pot Turkey Breast | Lemons & Zest"
+    }
+  ],
+  "collected_at": "2026-12-19T05:54:19.536821+00:00",
+  "page_title": "10 Minute Prep Crock Pot Turkey Breast | Lemons & Zest",
+  "publisher": "Lemons & Zest",
+  "canonical_hint": "https://lemonsandzest.com/crock-pot-turkey-breast/",
+  "recipe_data": [
+    {
+      "name": "Crockpot Turkey Breast",
+      "description": "The key to the juiciest Crock Pot Bone In Turkey Breast is cooking it in the crockpot! Quite possibly the easiest turkey dinner you will make with only 10 minutes of prep time! A delicious butter rub with herbs garlic and a touch of citrus. A great holiday meal but also great for a simple family dinner!",
+      "author": {
+        "@id": "https://lemonsandzest.com/#/schema/person/5facb18ddc65f5ceef6169a10f03fc87"
+      },
+      "recipeIngredient": [
+        "4 lb bone in turkey breast (boneless will work, but cooks more quickly)",
+        "1 large onion (sliced thick)",
+        "4 T unsalted butter (melted)",
+        "zest of 1 orange",
+        "½ T fresh sage (chopped)",
+        "½ T fresh thyme (chopped)",
+        "4 garlic cloves (freshly minced)",
+        "½ tsp pepper",
+        "½ T fresh rosemary (chopped)",
+        "1 tsp dried oregano (you can use fresh but harder to find)",
+        "2-3 tsp salt (adjust as desired)",
+        "2 c drippings from slow cooker (add broth if needed)",
+        "¼ c butter",
+        "¼ c flour",
+        "Salt and pepper (to taste)"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToSection",
+          "name": "Slow Cook The Turkey",
+          "itemListElement": [
+            {
+              "@type": "HowToStep",
+              "text": "Remove the thawed turkey breast from the refrigerator and allow to come to room temperature for about 30 minutes.",
+              "name": "Remove the thawed turkey breast from the refrigerator and allow to come to room temperature for about 30 minutes.",
+              "url": "https://lemonsandzest.com/crock-pot-turkey-breast/#wprm-recipe-40595-step-0-0"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Whisk together the herb butter rub ingredients.",
+              "name": "Whisk together the herb butter rub ingredients.",
+              "url": "https://lemonsandzest.com/crock-pot-turkey-breast/#wprm-recipe-40595-step-0-1"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Pat the turkey dry with a paper towel and brush and spread the rub all over the outside of the turkey and rubbing some under the skin as well.",
+              "name": "Pat the turkey dry with a paper towel and brush and spread the rub all over the outside of the turkey and rubbing some under the skin as well.",
+              "url": "https://lemonsandzest.com/crock-pot-turkey-breast/#wprm-recipe-40595-step-0-2"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Place the sliced onions in an even layer at the bottom of the slow cooker to form a bed to prop the turkey on for more even cooking.",
+              "name": "Place the sliced onions in an even layer at the bottom of the slow cooker to form a bed to prop the turkey on for more even cooking.",
+              "url": "https://lemonsandzest.com/crock-pot-turkey-breast/#wprm-recipe-40595-step-0-3"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Cook on low for about 5-6 hours or until an internal temperature reaches 165°F in the middle of the turkey.Check the temperature at 5 hours. Do not slow cook on high for best results. For a smaller turkey breast, cook on low 4-5 hours.",
+              "name": "Cook on low for about 5-6 hours or until an internal temperature reaches 165°F in the middle of the turkey.Check the temperature at 5 hours. Do not slow cook on high for best results. For a smaller turkey breast, cook on low 4-5 hours.",
+              "url": "https://lemonsandzest.com/crock-pot-turkey-breast/#wprm-recipe-40595-step-0-4"
+            }
+          ]
+        },
+        {
+          "@type": "HowToSection",
+          "name": "Crisp The Skin:",
+          "itemListElement": [
+            {
+              "@type": "HowToStep",
+              "text": "When the turkey is cooked, transfer to a sheet pan or baking pan or heatsafe dish. Broil on HIGH for about 4-6 minutes or until browned. Allow to rest for 10 minutes before serving.",
+              "name": "When the turkey is cooked, transfer to a sheet pan or baking pan or heatsafe dish. Broil on HIGH for about 4-6 minutes or until browned. Allow to rest for 10 minutes before serving.",
+              "url": "https://lemonsandzest.com/crock-pot-turkey-breast/#wprm-recipe-40595-step-1-0"
+            }
+          ]
+        },
+        {
+          "@type": "HowToSection",
+          "name": "Prepare the Gravy:",
+          "itemListElement": [
+            {
+              "@type": "HowToStep",
+              "text": "In a saucepan, melt the butter over medium heat.",
+              "name": "In a saucepan, melt the butter over medium heat.",
+              "url": "https://lemonsandzest.com/crock-pot-turkey-breast/#wprm-recipe-40595-step-2-0"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Add in the flour and whisk for about 1 minute or until combined fully. Add half of the drippings/broth mixture (you can strain the drippings for extra smooth gravy) and whisk until combined and smooth.",
+              "name": "Add in the flour and whisk for about 1 minute or until combined fully. Add half of the drippings/broth mixture (you can strain the drippings for extra smooth gravy) and whisk until combined and smooth.",
+              "url": "https://lemonsandzest.com/crock-pot-turkey-breast/#wprm-recipe-40595-step-2-1"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Slowly add in the rest of the drippings and whisk to smooth. Cook for another 3-4 minutes or until its almost to desired thickness. Remove from the stove and allow for a few minutes before serving.",
+              "name": "Slowly add in the rest of the drippings and whisk to smooth. Cook for another 3-4 minutes or until its almost to desired thickness. Remove from the stove and allow for a few minutes before serving.",
+              "url": "https://lemonsandzest.com/crock-pot-turkey-breast/#wprm-recipe-40595-step-2-2"
+            }
+          ]
+        }
+      ],
+      "prepTime": "PT10M",
+      "cookTime": "PT360M",
+      "totalTime": "PT370M",
+      "recipeYield": [
+        "8"
+      ],
+      "recipeCategory": [
+        "Main Course"
+      ],
+      "recipeCuisine": [
+        "American"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "calories": "357 kcal",
+        "carbohydrateContent": "5 g",
+        "proteinContent": "50 g",
+        "fatContent": "15 g",
+        "saturatedFatContent": "8 g",
+        "transFatContent": "0.5 g",
+        "cholesterolContent": "154 mg",
+        "sodiumContent": "1314 mg",
+        "fiberContent": "1 g",
+        "sugarContent": "1 g",
+        "unsaturatedFatContent": "6 g",
+        "servingSize": "1 serving"
+      },
+      "image": [
+        "https://lemonsandzest.com/wp-content/uploads/2024/11/Crockpot-Turkey-Breast-3.19.jpg",
+        "https://lemonsandzest.com/wp-content/uploads/2024/11/Crockpot-Turkey-Breast-3.19-500x500.jpg",
+        "https://lemonsandzest.com/wp-content/uploads/2024/11/Crockpot-Turkey-Breast-3.19-500x375.jpg",
+        "https://lemonsandzest.com/wp-content/uploads/2024/11/Crockpot-Turkey-Breast-3.19-480x270.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://lemonsandzest.com/wp-content/uploads/2024/11/Crockpot-Turkey-Breast-3.19.jpg",
+    "https://lemonsandzest.com/wp-content/uploads/2024/11/Crockpot-Turkey-Breast-3.19-500x500.jpg",
+    "https://lemonsandzest.com/wp-content/uploads/2024/11/Crockpot-Turkey-Breast-3.19-500x375.jpg",
+    "https://lemonsandzest.com/wp-content/uploads/2024/11/Crockpot-Turkey-Breast-3.19-480x270.jpg"
+  ],
+  "page_text": "Jump to Recipe Saved Recipe Save Recipe\nThis post may contain affiliate links .\nThe key to the juiciest Crock Pot Bone In Turkey Breast is cooking it in the crockpot! Quite possibly the easiest turkey dinner you will make with only 10 minutes of prep time! A delicious butter rub with herbs garlic and a touch of citrus. A great holiday meal but also great for a simple family dinner!\nThis is your friendly reminder that you can have a delicious juicy turkey any time of the year! And a slow cooker turkey breast is a simple, family friendly recipe that you don’t need a special occasion to make!\nIt pairs so perfectly with everything from parmesan mashed potatoes , to corn bread casserole , and of course, cranberry chutney , but also the simplest of sides like roasted green beans , boursin mashed potatoes or Brussels sprouts . Oh and you will always want quick and easy no yeast dinner rolls with this dish!\nIt makes for a perfect Thanksgiving dinner for a small gathering! We love making this no-nonsense turkey for dinner, beyond just the holidays!\nWhy You Love This Crockpot Turkey Breast Recipe:\nSlow cooking your turkey is pretty fail proof. Cooking a turkey can be VERY intimidating and this is a a great place to start if you are a newbie. You have more wiggle room with slow cooking than other methods.\nIt is a super easy way to cook a turkey. Juicy and tender on the inside with crispy skin on the outside. The slow cooker is just a great way to cook your turkey for a smaller crew with very little hassle. Brush the turkey with the buttery herb mixture, prop it on some onions, set it and walk away. Come back to Thanksgiving dinner! Minimal effort required!\nF eeds a smaller crowd. You don’t have to get a 25 pound bird when just feeding a handful of guests. Instead, you will have plenty for the group without piles of leftover meat that could get wasted in the end.\nPairs perfectly with all of your favorite side dishes! I know this is mainly going to be a holiday recipe served up with perhaps some Apple Sage Stuffing , Cheesy Cornbread Casserole , Maple Glazed Herb Roasted Carrots , rolls and a few other sides. But this recipe is great for any time you can get your hands on a turkey breast beyond your Thanksgiving meal! And think outside the classic sides–try some Parmesan Crusted Potatoes and this fall Apple Arugula Salad as well!\nFreezer friendly. The cooked turkey breast is very freezer friendly. You can freeze it freshly sliced and pull it out on a night you don’t know what to make or just don’t have the energy. Leftovers won’t have to go to waste!\nRecipe Ingredients:\nturkey breast: no need to cook a whole turkey, you can find bone-in turkey breast as well quite easily during the holidays. They can come in single or double breasted. We use a double breasted in this recipe. You can use a boneless turkey breast if desired, cooking time will vary slightly and cook in a slightly shorter time than bone in.\nbutter : unsalted butter is our preference, but you can opt for salted. Adjust the salt in the butter herb rub if desired to lessen it slightly. You will use butter in the turkey gravy you make from the drippings as well. Olive oil could technically be used in place of the butter but I find the butter to be much better overall when making this recipe.\ngarlic : freshly minced garlic cloves are ideal. This will add the most flavor and make for the best turkey in my opinion. Garlic powder can be used as a last resort.\nfresh herbs: fresh sage, thyme and rosemary are used in this recipe. You can opt for a poultry seasoning herb mixture if that is what you find in the grocery.\nseasoning : we use dried oregano versus fresh because it tends to be harder to find in stores. If you happen to find fresh oregano, use it! Other than that, sea salt and black pepper round it out.\norange zest: this is a key ingredient that sets this juicy turkey breast recipe apart. The pop of citrus in the rub really shines through and adds some wow to the turkey–your guests will notice it and you will love it so much!\nflour : this is for the gravy. You can use a gluten free all purpose flour to make this recipe gluten free.\nStep-By-Step Instructions:\nSee the recipe card below for full details and ingredient measurements and use this section for photo guide!\nPrepare the turkey: Remove the thawed turkey breast from the refrigerator and allow to come to room temperature for about 30 minutes.\nWhisk together the herb butter rub ingredients.\nPat the turkey dry with a paper towel and brush and spread the rub all over the outside of the turkey and rubbing some under the skin as well.\nPlace the sliced onions in an even layer at the bottom of the slow cooker to form a bed to prop the turkey on for more even cooking. My slow cooker is a 6 quart pot. You will need at least this size for a 4 lb. turkey.\nCook on low for about 5-6 hours or until an internal temperature reaches 165°F in the middle of the turkey.\nCheck the temperature at 5 hours. Do not slow cook on high for best results. For a smaller turkey breast, cook on low 4-5 hours.\nCrisp the skin: When the turkey is cooked, transfer to a sheet pan or baking pan or heat safe dish. Broil on HIGH for about 4-6 minutes or until browned.\nLet turkey rest for 20 minutes before carving.\nMake the gravy: In a saucepan, melt the butter over medium heat.\nAdd in the flour and whisk for about 1 minute or until combined fully. Add half of the drippings/broth mixture (you can strain the drippings for extra smooth gravy) and whisk until combined and smooth.\nSlowly add in the rest of the drippings and whisk to smooth. Cook for another 3-4 minutes or until its almost to desired thickness. Remove from the stove and allow for a few minutes before serving your homemade gravy!\nRecipe Tips\nTurkey breast can come in a variety of cuts. For this recipe, a double breasted, bone-in turkey breast is used. Some may even have legs attached! You can use any, single, double and follow the directions, just keep an eye on internal temperature with a good instant read meat thermometer as the size of the turkey can shift the cook time a bit. Also, keep the skin on for the most moist and juicy meat as well as the crispy golden brown outside.\nBrining your turkey. Many frozen, packaged turkeys in the United States come already brined. If your bird has not been brined, you will want to do so. Here is a great resource for brining a turkey breast .\nIt is best to make this the day you plan to serve it. Turkey will not be nearly as juicy and tender if made in advance and then reheated. I suggest making this turkey recipe the day you plan on serving it for best results.\nStorage:\nTo store leftover turkey, transfer to an airtight container and store for about 3-4 days. You can also upcycle it into another recipe such as this Turkey Lentil Soup , Chicken Lemon Orzo Soup or Easy Rotisserie Chicken Noodle Soup (just use turkey in place of the chicken!).\nTo freeze leftover meat, allow it to cool completely and then transfer to a freezer safe bag or container. Freeze for up to 3 months and thaw overnight in the refrigerator before reheating.\nCan You Cook a Frozen Turkey Breast In The Slow Cooker?\nMany sources say it is not safe to cook a turkey breast in the slow cooker from frozen. Others say it is ok. I would say to play it safe and not risk food-borne illness and cook your turkey another way.\nIf you opt to cook this slow cooker turkey breast recipe from frozen or partially thawed, it will still cook, just know there is risk. It can be done though and will take a bit longer to cook overall.\nFall Recipes\nSimple Apple Sage Stuffing\nSide Dishes\nSweet Honey Cornbread Casserole\nThanksgiving Recipes\nCranberry Apple Chutney Recipe\nInstant Pot\nInstant Pot Garlic Parmesan Mashed Potatoes\nHUNGRY FOR MORE? Subscribe to my newsletter and follow me on Facebook , Instagram and Pinterest for all the latest!\nTap stars to rate!\n5 from 3 votes\nCrockpot Turkey Breast\nBy: Lorie Yarro\nThe key to the juiciest Crock Pot Bone In Turkey Breast is cooking it in the crockpot! Quite possibly the easiest turkey dinner you will make with only 10 minutes of prep time! A delicious butter rub with herbs garlic and a touch of citrus. A great holiday meal but also great for a simple family dinner!\nSave Saved Pin Print\nAdd As Trusted Google Source\nPrep Time: 10 minutes minutes\nCook Time: 6 hours hours\nTotal Time: 6 hours hours 10 minutes minutes\nServings: 8\nIngredients\n1x 2x 3x\nFor the Turkey:\n▢ 4 lb bone in turkey breast , boneless will work, but cooks more quickly\n▢ 1 large onion , sliced thick\nFor the Herb Butter Rub:\n▢ 4 T unsalted butter , melted\n▢ zest of 1 orange\n▢ ½ T fresh sage , chopped\n▢ ½ T fresh thyme , chopped\n▢ 4 garlic cloves , freshly minced\n▢ ½ tsp pepper\n▢ ½ T fresh rosemary , chopped\n▢ 1 tsp dried oregano , you can use fresh but harder to find\n▢ 2-3 tsp salt , adjust as desired\nFor the Gravy:\n▢ 2 c drippings from slow cooker , add broth if needed\n▢ ¼ c butter\n▢ ¼ c flour\n▢ Salt and pepper , to taste\nInstructions\nSlow Cook The Turkey\nRemove the thawed turkey breast from the refrigerator and allow to come to room temperature for about 30 minutes.\nWhisk together the herb butter rub ingredients.\nPat the turkey dry with a paper towel and brush and spread the rub all over the outside of the turkey and rubbing some under the skin as well.\nPlace the sliced onions in an even layer at the bottom of the slow cooker to form a bed to prop the turkey on for more even cooking.\nCook on low for about 5-6 hours or until an internal temperature reaches 165°F in the middle of the turkey.Check the temperature at 5 hours. Do not slow cook on high for best results. For a smaller turkey breast, cook on low 4-5 hours.\nCrisp The Skin:\nWhen the turkey is cooked, transfer to a sheet pan or baking pan or heatsafe dish. Broil on HIGH for about 4-6 minutes or until browned. Allow to rest for 10 minutes before serving.\nPrepare the Gravy:\nIn a saucepan, melt the butter over medium heat.\nAdd in the flour and whisk for about 1 minute or until combined fully. Add half of the drippings/broth mixture (you can strain the drippings for extra smooth gravy) and whisk until combined and smooth.\nSlowly add in the rest of the drippings and whisk to smooth. Cook for another 3-4 minutes or until its almost to desired thickness. Remove from the stove and allow for a few minutes before serving.\nNotes\nTurkey breast can come in a variety of cuts. For this recipe, a double breasted, bone-in turkey breast is used. Some may even have legs attached! You can use any, single, double and follow the directions, just keep an eye on internal temperature with a good instant read meat thermometer as the size of the turkey can shift the cook time a bit. Also, keep the skin on for the most moist and juicy meat as well as the crispy golden brown outside.\nBrining your turkey. Many frozen, packaged turkeys in the United States come already brined. If your bird has not been brined, you will want to do so. Here is a great resource for brining a turkey breast .\nIt is best to make this the day you plan to serve it. Turkey will not be nearly as juicy and tender if made in advance and then reheated. I suggest making this turkey recipe the day you plan on serving it for best results.\nNutrition\nCalories: 357 kcal , Carbohydrates: 5 g , Protein: 50 g , Fat: 15 g , Saturated Fat: 8 g , Polyunsaturated Fat: 2 g , Monounsaturated Fat: 4 g , Trans Fat: 0.5 g , Cholesterol: 154 mg , Sodium: 1314 mg , Potassium: 600 mg , Fiber: 1 g , Sugar: 1 g , Vitamin A: 424 IU , Vitamin C: 2 mg , Calcium: 49 mg , Iron: 2 mg\nNutrition information is automatically calculated, so should only be used as an approximation.\nDid you enjoy this recipe? Have a question? Leave a comment below!\nShop This Post:\nCrock Pot\nBuy Now →\nGarlic Press\nBuy Now →\nCitrus Juicer\nBuy Now →\nSheet Pan With Cooking Rack\nBuy Now →\n5 from 3 votes\nLeave a comment Cancel reply\n7 Comments\nWorks great and herb butter rub is delicious! So easy to make!!!\nReply\nThank you so much for the amazing compliment!! So glad you enjoyed this recipe. I really appreciate you taking the time to leave a review!!\nReply\nThis was amazing! I used a 3lb boneless turkey breast roast on low in the crock pot and it was ready in about 3 hours. I strained the drippings for gravy and the flavor was great. Very fresh and a little citrusy from the orange zest. I will definitely be making this again.\nReply\nThanks so much for sharing. So happy you loved it!\nReply\nHope you love this delicious holiday recipe! If you make it, let me know what you think in the comments!\nReply\nHow thick should the onions be for the turkey bed? Trying it out now! Hoping for the best!!\nReply\nAbout half an inch give or take should be just fine. Enjoy!\nReply",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://lemonsandzest.com/crock-pot-turkey-breast/"
+}

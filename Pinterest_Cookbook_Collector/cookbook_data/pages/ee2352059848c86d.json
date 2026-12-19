@@ -1,0 +1,105 @@
+{
+  "recipe_id": "ee2352059848c86d",
+  "source_url": "https://www.iheartnaptime.net/crockpot-beef-and-broccoli-recipe/",
+  "boards": [
+    "Food"
+  ],
+  "pins": [
+    {
+      "board": "Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909841187121/",
+      "pin_title": "Crockpot Beef and Broccoli"
+    }
+  ],
+  "collected_at": "2026-12-19T05:54:13.043590+00:00",
+  "page_title": "Crockpot Beef and Broccoli - I Heart NaptimePinterestFacebookInstagramToggle SearchToggle MenuClose MenuToggle dropdownToggle SearchClose SearchSearchPinterestFacebookInstagramPinterestFacebookInstagram",
+  "publisher": "I Heart Naptime",
+  "canonical_hint": "https://www.iheartnaptime.net/crockpot-beef-and-broccoli-recipe/",
+  "recipe_data": [
+    {
+      "name": "Crockpot Beef and Broccoli Recipe",
+      "description": "This crockpot beef and broccoli is easy to make with minimal prep! Let your crock pot do the work for this dinner full of tender, flavorful and hearty beef and broccoli.",
+      "author": {
+        "@id": "https://www.iheartnaptime.net/#/schema/person/03b5c6f8e403f23063e164e67c4e606f"
+      },
+      "recipeIngredient": [
+        "1 1/2 pounds flank steak (or beef chuck) (, sliced against the grain in thin strips)",
+        "1 cup low-sodium beef broth",
+        "1/2 cup low-sodium soy sauce",
+        "1/4 cup light brown sugar",
+        "1 Tablespoon sesame oil",
+        "1 Tablespoon minced garlic",
+        "2-3 Tablespoons cornstarch",
+        "3-4 cups chopped broccoli (, frozen or fresh)"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Add beef to crockpot. In the base of a crockpot, add 1 1/2 pounds sliced beef.",
+          "name": "Add",
+          "url": "https://www.iheartnaptime.net/crockpot-beef-and-broccoli-recipe/#wprm-recipe-128002-step-0-0"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Make sauce. In a medium bowl, whisk together the 1 cup broth, 1/2 cup soy sauce, 1/4 cup brown sugar, 1 Tablespoon sesame oil and 1 Tablespoon minced garlic. Pour over beef. Cook on low 3-4 hours, or until meat is cooked through and tender.",
+          "name": "Whisk",
+          "url": "https://www.iheartnaptime.net/crockpot-beef-and-broccoli-recipe/#wprm-recipe-128002-step-0-1"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Add broccoli. Remove 1/4 cup liquid or use 1/4 cup water and whisk in the 2-3 Tablespoons cornstarch. Stir back into the pot. Add 3-4 cups broccoli. Cook an additional 20 minutes on high, or until the broccoli is tender. Season to taste.",
+          "name": "Cook",
+          "url": "https://www.iheartnaptime.net/crockpot-beef-and-broccoli-recipe/#wprm-recipe-128002-step-0-2"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Serve. Serve over rice with sesame seeds, if desired.",
+          "name": "Serve",
+          "url": "https://www.iheartnaptime.net/crockpot-beef-and-broccoli-recipe/#wprm-recipe-128002-step-0-3"
+        }
+      ],
+      "prepTime": "PT10M",
+      "cookTime": "PT180M",
+      "totalTime": "PT190M",
+      "recipeYield": [
+        "6"
+      ],
+      "recipeCategory": [
+        "Main Dish"
+      ],
+      "recipeCuisine": [
+        "Chinese"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "calories": "253 kcal",
+        "carbohydrateContent": "16 g",
+        "proteinContent": "28 g",
+        "fatContent": "8 g",
+        "saturatedFatContent": "3 g",
+        "cholesterolContent": "68 mg",
+        "sodiumContent": "916 mg",
+        "fiberContent": "1 g",
+        "sugarContent": "10 g",
+        "unsaturatedFatContent": "4 g",
+        "servingSize": "1 serving"
+      },
+      "image": [
+        "https://www.iheartnaptime.net/wp-content/uploads/2023/08/Crockpot-Beef-and-Broccoli-I-Heart-Naptime.jpg",
+        "https://www.iheartnaptime.net/wp-content/uploads/2023/08/Crockpot-Beef-and-Broccoli-I-Heart-Naptime-500x500.jpg",
+        "https://www.iheartnaptime.net/wp-content/uploads/2023/08/Crockpot-Beef-and-Broccoli-I-Heart-Naptime-500x375.jpg",
+        "https://www.iheartnaptime.net/wp-content/uploads/2023/08/Crockpot-Beef-and-Broccoli-I-Heart-Naptime-480x270.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://www.iheartnaptime.net/wp-content/uploads/2023/08/Crockpot-Beef-and-Broccoli-I-Heart-Naptime.jpg",
+    "https://www.iheartnaptime.net/wp-content/uploads/2023/08/Crockpot-Beef-and-Broccoli-I-Heart-Naptime-500x500.jpg",
+    "https://www.iheartnaptime.net/wp-content/uploads/2023/08/Crockpot-Beef-and-Broccoli-I-Heart-Naptime-500x375.jpg",
+    "https://www.iheartnaptime.net/wp-content/uploads/2023/08/Crockpot-Beef-and-Broccoli-I-Heart-Naptime-480x270.jpg"
+  ],
+  "page_text": "Home Recipe Index Dinner\nCrockpot Beef and Broccoli\nBy Jamielyn Nye . Updated Oct 11, 2024\n4.98 from 39 votes\nTime: 3 hours hrs 10 minutes mins\nServings: 6\nJump to Recipe\nPin This!\nThis crockpot beef and broccoli is easy to make with minimal prep! Let your crock pot do the work for this dinner full of tender, flavorful and hearty beef and broccoli.\nThis post may contain affiliate links. Read disclosure policy .\nEasy Crock Pot Beef and Broccoli\nThis is one of my favorite meals to make in the slow cooker, along with my crockpot lasagna , crockpot potato soup and creamy Italian chicken . All are easy, family-friendly and I love that you can just dump in the ingredients and go.\nThis crockpot beef and broccoli recipe will definitely satisfy all your cravings for take out. The meat is tender and the sauce is super flavorful just like in my ground beef broccoli recipe made on the stove. Plus it’s less expensive and healthier than ordering out, too.\nRecipe Ingredients\nBudget friendly ingredients and 10 minutes make this slow cooker dinner so much better than Chinese take out!\nFind the full printable recipe with specific measurements below.\nBeef: I used flank steak to make this slow cooker beef and broccoli. When sliced into thin strips against the grain it becomes so tender! Boneless beef chuck roast is another great option.\nBroccoli: While fresh broccoli will taste best, you can use frozen broccoli.\nSauce: Beef broth, soy sauce, brown sugar, sesame oil and minced garlic are simple yet flavorful when combined!\nCornstarch mixture: To thicken the sauce you will need both cornstarch and some of the sauce from the beef and broccoli or water.\nVariations\nBeef: I prefer flank steak but round steak, sirloin steak, chuck roast or stew meat can also be used.\nSoy sauce: You can also use liquid aminos or for gluten-free use tamari sauce. Add some oyster sauce if you would like!\nVeggies: Add other veggies like bell peppers, mushrooms, snap peas and carrots for a slow cooker beef stir fry!\nRed pepper flakes: A pinch or two of red pepper flakes adds a small kick of heat to the sauce! Fresh ginger would also add a spicy taste.\nGreen onions and sesame seeds: For garnish add green onions and sesames seeds for additional taste and crunch.\nHow to Make Crockpot Beef and Broccoli\nMake the sauce by whisking together the broth, soy sauce, brown sugar, sesame oil and minced garlic. Add beef to crockpot, then pour the sauce on top.\nTurn to low setting and cook until the meat is cooked through, about 3 hours.\nRemove 1/4 cup of the liquid from the crockpot. Whisk cornstarch into the liquid mixture, then add the mixture back into the crockpot and stir. Add in the broccoli and cook for another 20 to 30 minutes, or until the broccoli is tender. Serve with rice!\nSlow Cooker Beef and Broccoli Tips\nTime saver: Buy the precooked frozen rice from Trader Joe’s for easy serving. You can also buy frozen or pre-chopped broccoli to make this dish quickly.\nWhen to add broccoli to slow cooker: For the best crockpot beef and broccoli recipe add it about 30 minutes before serving. If you add it with the beef it will be mushy.\nDon’t forget the cornstarch! It helps to thicken the sauce. Whisk it in right before adding the broccoli.\nExtra sauce: If there’s any extra sauce left in the crockpot, I like to add a spoonful on top right before serving.\nServing Suggestions\nMake the most of this Chinese-inspired crock pot broccoli and beef by adding a few other buffet favorites like sweet and sour chicken or the following sides:\nFried rice\nWhite rice or cauliflower rice\nChow mein noodles\nCream cheese wontons\nEgg rolls\nNeed more slow cooker beef recipes ? Try slow cooker beef bourguignon , slow cooker brisket sandwich or crockpot beef stew !\nMore Crockpot Recipes\nSee all\nSlow Cooker Honey Garlic Chicken\nEASY Crockpot Salsa Chicken\nShredded Beef Tacos\nSlow Cooker Teriyaki Chicken\nSee all\nCrockpot Beef and Broccoli Recipe\n4.98 from 39 votes\nRecipe by: Jamielyn Nye\nPrep Time: 10 minutes mins\nCook Time: 3 hours hrs\nTotal Time: 3 hours hrs 10 minutes mins\nServings: 6\nThis crockpot beef and broccoli is easy to make with minimal prep! Let your crock pot do the work for this dinner full of tender, flavorful and hearty beef and broccoli.\nPrint Pin This! Save Saved Rate\nVideo\nIngredients\n1 ½ pounds flank steak (or beef chuck) , sliced against the grain in thin strips\n1 cup low-sodium beef broth\n½ cup low-sodium soy sauce\n¼ cup light brown sugar\n1 Tablespoon sesame oil\n1 Tablespoon minced garlic\nAdd after cooking\n2-3 Tablespoons cornstarch\n3-4 cups chopped broccoli , frozen or fresh\nFor serving: Cooked rice, Sesame seeds\nInstructions\nAdd beef to crockpot. In the base of a crockpot, add 1 1/2 pounds sliced beef.\nMake sauce . In a medium bowl, whisk together the 1 cup broth, 1/2 cup soy sauce, 1/4 cup brown sugar, 1 Tablespoon sesame oil and 1 Tablespoon minced garlic. Pour over beef. Cook on low 3-4 hours, or until meat is cooked through and tender.\nAdd broccoli . Remove 1/4 cup liquid or use 1/4 cup water and whisk in the 2-3 Tablespoons cornstarch. Stir back into the pot. Add 3-4 cups broccoli. Cook an additional 20 minutes on high, or until the broccoli is tender. Season to taste.\nServe. Serve over rice with sesame seeds, if desired.\nLast step: Please leave a comment and rating after you make the recipe.\nNotes\nVariations:\nAdd other veggies like bell peppers, mushrooms, snap peas and carrots.\nUse precooked rice or frozen/pre-chopped broccoli for convenience.\nServe with cauliflower rice for a low carb option.\nSauce: If there’s any extra sauce left in the crockpot, I like to add a spoonful on top right before serving.\nNutrition\nCalories: 253 kcal , Carbohydrates: 16 g , Protein: 28 g , Fat: 8 g , Saturated Fat: 3 g , Polyunsaturated Fat: 1 g , Monounsaturated Fat: 3 g , Cholesterol: 68 mg , Sodium: 916 mg , Potassium: 698 mg , Fiber: 1 g , Sugar: 10 g , Vitamin A: 274 IU , Vitamin C: 40 mg , Calcium: 61 mg , Iron: 2 mg\nNutrition provided is an estimate. It will vary based on specific ingredients used.\nFAQs\nCan I use frozen broccoli?\nYes! It may become more mushy than fresh broccoli but will still taste great. Do not defrost the frozen broccoli florets just add them to the slow cooker at the same time you would have added the fresh broccoli.\nHow long does it take for the broccoli to cook in the crockpot?\nSince we are cooking the broccoli in sauce that is already heated, it should take around 30 minutes for your broccoli to cook and for the sauce to thicken.\nCan I make this recipe ahead of time?\nYes, prep it the night before, store covered in the refrigerator then all you have to do is toss it in the crockpot in the morning or 3-4 hours before you plan to serve dinner.\nHow to store leftovers?\nStore leftovers in an airtight container up to 4 days. Reheat in the microwave or on the stove with a splash of water to rehydrate and keep the leftovers from drying out.\nFreeze leftovers in an airtight container up to two months. Thaw overnight in the fridge before heating and serving.\nCategorized as: Asian , Beef , Crockpot , Crockpot , Dinner , One Pot\nJamielyn Nye is the founder and recipe creator at I Heart Naptime. She is the author of the I Heart Naptime Cookbook and shares easy family-friendly recipes and desserts for every occasion.\nRead more\n4.98 from 39 votes ( 7 ratings without comment )\nAdd a Comment Cancel reply\nComments\nJordann Krumm\nDec 10, 2026\nLoved this recipe. Simple to put together, and I used a rolled rump roast and shredded the cooked beef instead of slicing flank into strips. Super easy and flavorful. Will make again, for sure.\nReply\nSarah @IHeartNaptime\nDec 10, 2026\nSo glad you enjoyed the beef and broccoli!\nReply\nCheryl\nNov 29, 2026\nCant wait to try your CROCKPOT recipe for beef n brocc!!! Thank you!! –question: i usually VELVET the beef when i do mine — im assuming in a crockpot its NOT a good idea cuz the beef will turn to mush??? (im asking cuz i dont wanna ruin it!! 😂)\nThanks!! Cheryl\nReply\nSarah @IHeartNaptime\nNov 30, 2026\nNo, you do not need to do that since you are not cooking over high heat.\nReply\nNadine E Sportsman\nNov 23, 2026\nCan I use olive oil if no sesame oil?\nReply\nSarah @IHeartNaptime\nNov 24, 2026\nYes, but sesame oil adds so much flavor and you will lose that.\nReply\nKitty\nOct 8, 2026\nThe Ingredients List says 1/4 cup brown sugar, while the Instructions say 1/3 cup brown sugar. Which is correct? Thanks for the great recipes!\nReply\nSarah @IHeartNaptime\nOct 9, 2026\nSorry about that it’s 1/4 cup.\nReply\nRhonda\nSep 20, 2026\nCan I make this on the stove and how please?\nReply\nSarah @IHeartNaptime\nSep 21, 2026\nHi Rhonda, we have only made this in the slow cooker. You could loosely follow Chicken, Broccoli and Mushroom Stir Fry keeping in mind that steak cooks faster.\nReply\nHeather\nSep 15, 2026\nDelicious! I added a 20 oz bag of frozen Asian style vegetables the last 30 minutes and it tasted great. Thanks for the great recipe!\nReply\nSarah @IHeartNaptime\nSep 16, 2026\nSo glad you enjoyed this crockpot beef and broccoli!\nReply\nJen\nAug 17, 2026\nMy whole family loved this recipe! So simple and so delicious 😋😋\nReply\nKevin\nAug 16, 2026\nAmazing! It turned out super hearty and delicious. It’s a great meal prepping option to save time during the week.\nReply\nSarah @IHeartNaptime\nAug 17, 2026\nSo glad you loved this crockpot beef and broccoli!\nReply\nLoad More",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://www.iheartnaptime.net/crockpot-beef-and-broccoli-recipe/"
+}

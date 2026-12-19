@@ -1,0 +1,110 @@
+{
+  "recipe_id": "60f70e1573154d68",
+  "source_url": "https://5itemsorless.com/5-ingredient-crockpot-chicken-curry/",
+  "boards": [
+    "Food"
+  ],
+  "pins": [
+    {
+      "board": "Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909841514686/",
+      "pin_title": "5 Ingredient Crockpot Chicken Curry - Trader Joe's 5 Items or Less"
+    }
+  ],
+  "collected_at": "2026-12-19T05:54:10.634593+00:00",
+  "page_title": "5 Ingredient Crockpot Chicken Curry - Trader Joe's 5 Items or Less",
+  "publisher": "Trader Joe's 5 Items or Less",
+  "canonical_hint": "https://5itemsorless.com/5-ingredient-crockpot-chicken-curry/",
+  "recipe_data": [
+    {
+      "name": "Crockpot Chicken Curry",
+      "description": "If you love Thai takeout as much as I do, you're going to love this recipe.It’s creamy, cozy, a little sweet, a little savory, and the best part? You toss everything in the slow cooker, walk away, and dinner basically makes itself.",
+      "author": {
+        "@id": "https://5itemsorless.com/#/schema/person/e1e23066b31d6c26965f8ea2b837c09f"
+      },
+      "recipeIngredient": [
+        "1 lb Boneless, Skinless Chicken Breasts",
+        "11 oz Thai Style Yellow Curry Sauce",
+        "1 can Coconut Cream (or Coconut Milk)",
+        "1 Medium size Gold or Russett Potato",
+        "2-3 Carrots",
+        "cooking spray",
+        "salt",
+        "pepper"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Start by peeling your carrots and slicing them into one-inch rounds.",
+          "name": "Start by peeling your carrots and slicing them into one-inch rounds.",
+          "url": "https://5itemsorless.com/5-ingredient-crockpot-chicken-curry/#wprm-recipe-6057-step-0-0"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Then peel and cube your potato into small, bite-sized pieces.",
+          "name": "Then peel and cube your potato into small, bite-sized pieces.",
+          "url": "https://5itemsorless.com/5-ingredient-crockpot-chicken-curry/#wprm-recipe-6057-step-0-1"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Dice the chicken breasts into bite-sized chunks and season with salt & pepper.",
+          "name": "Dice the chicken breasts into bite-sized chunks and season with salt & pepper.",
+          "url": "https://5itemsorless.com/5-ingredient-crockpot-chicken-curry/#wprm-recipe-6057-step-0-2"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Give your crockpot a quick spray with cooking spray.",
+          "name": "Give your crockpot a quick spray with cooking spray.",
+          "url": "https://5itemsorless.com/5-ingredient-crockpot-chicken-curry/#wprm-recipe-6057-step-0-3"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Shake the jar of Thai Style Yellow Curry Sauce really well, then pour the whole thing into the crockpot. Add the chicken, carrots, and potato, and stir it all together until everything is coated in that golden curry sauce.",
+          "name": "Shake the jar of Thai Style Yellow Curry Sauce really well, then pour the whole thing into the crockpot. Add the chicken, carrots, and potato, and stir it all together until everything is coated in that golden curry sauce.",
+          "url": "https://5itemsorless.com/5-ingredient-crockpot-chicken-curry/#wprm-recipe-6057-step-0-4"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Put the lid on, set your crockpot to Low, and let it cook for about 5-6 hours.",
+          "name": "Put the lid on, set your crockpot to Low, and let it cook for about 5-6 hours.",
+          "url": "https://5itemsorless.com/5-ingredient-crockpot-chicken-curry/#wprm-recipe-6057-step-0-5"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "About 30 minutes before serving, shake your can of coconut cream and pour in half of it. Stir gently to mix it into the curry. Cover again and let it finish cooking for 30 minutes so the flavors can blend together.",
+          "name": "About 30 minutes before serving, shake your can of coconut cream and pour in half of it. Stir gently to mix it into the curry. Cover again and let it finish cooking for 30 minutes so the flavors can blend together.",
+          "url": "https://5itemsorless.com/5-ingredient-crockpot-chicken-curry/#wprm-recipe-6057-step-0-6"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "When it’s done, give everything a final stir, spoon the curry over warm rice, and dig in.",
+          "name": "When it’s done, give everything a final stir, spoon the curry over warm rice, and dig in.",
+          "url": "https://5itemsorless.com/5-ingredient-crockpot-chicken-curry/#wprm-recipe-6057-step-0-7"
+        }
+      ],
+      "totalTime": "PT300M",
+      "recipeYield": [
+        "2"
+      ],
+      "recipeCategory": [
+        "Dinner"
+      ],
+      "image": [
+        "https://5itemsorless.com/wp-content/uploads/2025/10/crockpot-chicken-curry-pic1.jpg",
+        "https://5itemsorless.com/wp-content/uploads/2025/10/crockpot-chicken-curry-pic1-500x500.jpg",
+        "https://5itemsorless.com/wp-content/uploads/2025/10/crockpot-chicken-curry-pic1-500x375.jpg",
+        "https://5itemsorless.com/wp-content/uploads/2025/10/crockpot-chicken-curry-pic1-480x270.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://5itemsorless.com/wp-content/uploads/2025/10/crockpot-chicken-curry-pic1.jpg",
+    "https://5itemsorless.com/wp-content/uploads/2025/10/crockpot-chicken-curry-pic1-500x500.jpg",
+    "https://5itemsorless.com/wp-content/uploads/2025/10/crockpot-chicken-curry-pic1-500x375.jpg",
+    "https://5itemsorless.com/wp-content/uploads/2025/10/crockpot-chicken-curry-pic1-480x270.jpg"
+  ],
+  "page_text": "Jump to Recipe Print Recipe\nIf you love Thai takeout as much as I do, you are going to love this Crockpot recipe. It’s creamy, cozy, a little sweet, a little savory, and the best part? You toss everything in the slow cooker, walk away, and dinner basically makes itself.\nTrader Joe’s Thai Style Yellow Curry Sauce is one of those hidden gems I don’t talk about enough. It’s creamy, flavorful, and has that perfect mellow spice that makes it taste like you ordered takeout without actually having to leave the house. When you pair it with coconut cream, tender chicken, and a few simple veggies, it turns into this cozy, rich curry dish that feels way fancier than the effort it takes.\nWhy You Will Love This Recipe\nThis recipe is the ultimate win for busy weeknights because it’s truly just five ingredients —and every single one comes from Trader Joe’s. There’s no chopping ten things, no running to multiple stores, and no complicated steps. You can literally toss everything in the crockpot before work or errands, and by the time you’re ready for dinner, you can just serve and enjoy.\nIt’s also a completely hands off meal, which is the dream scenario when you’ve had a long day. The slow cooker does all the magic while you get to do… literally anything else. No stirring, no hovering, no timing things just right. It’s the kind of recipe that makes you feel like you’re winning at dinner with almost no effort.\nAnd let’s talk about the flavor and texture.Creamy coconut, rich curry sauce, tender chunks of chicken, and perfectly soft veggies. It’s hearty and comforting without being heavy, and somehow feels both indulgent and wholesome at the same time. The curry sauce has that slow cooked depth that makes it taste like it took hours (because it did, but you didn’t have to do a thing).\nIngredients You Will Need\nHere’s everything you’ll need to grab from Trader Joe’s. Just five simple ingredients that come together into the coziest slow cooker dinner:\nThai Style Yellow Curry Sauce : The star of the show. It’s rich, flavorful, and has just the right amount of warmth without being too spicy.\nCoconut Cream : This takes the curry from good to amazing. It adds a creamy, velvety texture and balances out the spice perfectly. You can also use Coconut Milk if you’d like.\nBoneless Skinless Chicken Breasts : A classic base for curry. They get super tender after simmering for hours in that flavorful sauce.\nGold or Russett Potato : Just one potato is all you need for a little extra heartiness and texture. It soaks up the curry sauce in the best way.\nCarrots : They add a hint of natural sweetness and hold up beautifully in the slow cooker without turning mushy.\nOptional but highly recommended: a pinch of salt, and some warm jasmine rice on the side to soak up all that delicious sauce.\nStep by Step Directions\nPrep your veggies. Start by peeling your carrots and slicing them into one inch rounds. Just thick enough so they hold their shape while cooking. Then peel and cube your potato into small, bite sized pieces. This helps everything cook evenly and gives you a nice mix of textures in every bite.\nCut and season your chicken. Chop the chicken breasts into bite-sized chunks so they cook faster and soak up all that curry flavor. Sprinkle with a bit of salt for seasoning.\nMix everything together. Give your crockpot a quick spray with cooking spray (it makes cleanup so much easier later). Shake the jar of Thai Style Yellow Curry Sauce really well, then pour the whole thing into the crockpot. Add the chicken, carrots, and potato, and stir it all together until everything is coated in that golden curry sauce.\nCook low and slow. Put the lid on, set your crockpot to Low , and let it cook for about 5 hours .\nAdd the coconut cream. About 30 minutes before serving, shake your can of coconut cream and pour in half of it. Stir gently to mix it into the curry. You’ll notice the sauce instantly becomes creamier and silkier. Cover again and let it finish cooking so the flavors can blend together.\nServe and enjoy. When it’s done, give everything a final stir, spoon the curry over warm rice, and dig in.\nScreenshot\nWhat to Serve It With\nThis curry is dreamy over a bed of jasmine or brown rice, but it’s also delicious with:\nTrader Joe’s frozen naan (the garlic one is so good)\nCauliflower rice if you’re keeping things light\nA squeeze of lime for brightness\nCrockpot Chicken Curry\nIf you love Thai takeout as much as I do, you're going to love this recipe . It’s creamy, cozy, a little sweet, a little savory, and the best part? You toss everything in the slow cooker, walk away, and dinner basically makes itself.\n5 from 1 vote\nPrint Recipe Pin Recipe\nTotal Time 5 hours hrs\nCourse Dinner\nServings 2\nIngredients\n1 lb Boneless, Skinless Chicken Breasts\n11 oz Thai Style Yellow Curry Sauce\n1 can Coconut Cream or Coconut Milk\n1 Medium size Gold or Russett Potato\n2-3 Carrots\ncooking spray\nsalt\npepper\nInstructions\nStart by peeling your carrots and slicing them into one-inch rounds.\nThen peel and cube your potato into small, bite-sized pieces.\nDice the chicken breasts into bite-sized chunks and season with salt & pepper.\nGive your crockpot a quick spray with cooking spray.\nShake the jar of Thai Style Yellow Curry Sauce really well, then pour the whole thing into the crockpot. Add the chicken, carrots, and potato, and stir it all together until everything is coated in that golden curry sauce.\nPut the lid on, set your crockpot to Low , and let it cook for about 5-6 hours.\nAbout 30 minutes before serving, shake your can of coconut cream and pour in half of it. Stir gently to mix it into the curry. Cover again and let it finish cooking for 30 minutes so the flavors can blend together.\nWhen it’s done, give everything a final stir, spoon the curry over warm rice, and dig in.\nKeyword baby carrots, baby yellow potatoes, chicken, coconut cream, crockpot, curry\nComments\nWe LOVED this! so good. We added spinach at the end as well for extra veggie goodness.\nReply\nLeave a Reply Cancel reply",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://5itemsorless.com/5-ingredient-crockpot-chicken-curry/"
+}

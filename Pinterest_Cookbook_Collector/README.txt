@@ -4,6 +4,22 @@ Open cookbook_data/recipe_sources.html in a browser. It lists all saved
 entries alphabetically and links to their original pages. The status shows
 whether an entry was extracted, needs review or failed to download.
 
+COOKBOOK DATA IN GIT
+Add cookbook_data/recipe_drafts.json, ignored_recipes.json, pages/ and, if
+present, summaries/ to Git to preserve drafts and cached source records.
+These source records may include publisher text, URLs and board metadata;
+review them before sharing the repository. Downloaded images, image selection
+history, personal review notes and generated reports remain local, so back
+them up separately if needed.
+
+After a fresh clone, rebuild the generated data offline:
+    python collect_recipes.py export
+    python collect_recipes.py standardize
+    python collect_recipes.py prepare-ai
+    python render_recipes.py
+    python render_recipes.py --needs-review
+    python compare_recipes.py --all
+
 COMPARE RECIPE DRAFTS WITH SAVED SOURCES
     python compare_recipes.py
 This creates cookbook_data/recipe_comparisons.html for drafts needing review.

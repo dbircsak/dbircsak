@@ -1,0 +1,135 @@
+{
+  "recipe_id": "4a81ff05c5e72eec",
+  "source_url": "http://www.thegardengrazer.com/2014/04/quinoa-avocado-spinach-power-salad.html",
+  "boards": [
+    "Healthy Food"
+  ],
+  "pins": [
+    {
+      "board": "Healthy Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909822819977/",
+      "pin_title": "This may contain: a salad with avocado and tomatoes in a white bowl"
+    },
+    {
+      "board": "Healthy Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909822439059/",
+      "pin_title": "This may contain: quinoa avocado spinach power salad"
+    }
+  ],
+  "collected_at": "2026-12-19T06:06:04.236831+00:00",
+  "page_title": "Quinoa Avocado Spinach Power Salad - The Garden Grazermenu iconsubscribesearch icon",
+  "publisher": "The Garden Grazer",
+  "canonical_hint": "https://www.thegardengrazer.com/quinoa-avocado-spinach-power-salad/",
+  "recipe_data": [
+    {
+      "name": "Quinoa Avocado Spinach Power Salad",
+      "description": "A nourishing quinoa salad with creamy avocado, sweet tomatoes, and fresh spinach. Easy to make and full of energizing, plant-based goodness!",
+      "author": {
+        "@type": "Person",
+        "name": "Kaitlin McGinn",
+        "url": "https://www.thegardengrazer.com/about/"
+      },
+      "recipeIngredient": [
+        "1 cup white quinoa",
+        "2 medium avocados",
+        "3 oz. fresh baby spinach",
+        "1 pint grape/cherry tomatoes",
+        "3 green onions",
+        "2 Tbsp. red wine vinegar",
+        "1-2 cloves garlic",
+        "1/8 tsp. salt (more to taste)"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Rinse and cook quinoa according to package directions.* (I use a ratio of 1 cup quinoa to 1 1/2 cups water for fluffier quinoa.)",
+          "name": "Rinse and cook quinoa according to package directions.* (I use a ratio of 1 cup quinoa to 1 1/2 cups water for fluffier quinoa.)",
+          "url": "https://www.thegardengrazer.com/quinoa-avocado-spinach-power-salad/#wprm-recipe-5332-step-0-0"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Meanwhile, roughly chop the spinach. Place it in a large mixing bowl.",
+          "name": "Meanwhile, roughly chop the spinach. Place it in a large mixing bowl.",
+          "url": "https://www.thegardengrazer.com/quinoa-avocado-spinach-power-salad/#wprm-recipe-5332-step-0-1"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Mince garlic and add to spinach.",
+          "name": "Mince garlic and add to spinach.",
+          "url": "https://www.thegardengrazer.com/quinoa-avocado-spinach-power-salad/#wprm-recipe-5332-step-0-2"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Halve or quarter the tomatoes, slice green onions, and dice avocado.",
+          "name": "Halve or quarter the tomatoes, slice green onions, and dice avocado.",
+          "url": "https://www.thegardengrazer.com/quinoa-avocado-spinach-power-salad/#wprm-recipe-5332-step-0-3"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "When quinoa is done cooking, immediately add it to the large bowl with spinach and garlic. Toss well to combine, then let it sit for a couple minutes. (This allows the heat from the quinoa to lightly wilt the spinach and mellow the garlic.)",
+          "name": "When quinoa is done cooking, immediately add it to the large bowl with spinach and garlic. Toss well to combine, then let it sit for a couple minutes. (This allows the heat from the quinoa to lightly wilt the spinach and mellow the garlic.)",
+          "url": "https://www.thegardengrazer.com/quinoa-avocado-spinach-power-salad/#wprm-recipe-5332-step-0-4"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Then add the tomatoes, green onions, red wine vinegar, and salt. Stir to combine.",
+          "name": "Then add the tomatoes, green onions, red wine vinegar, and salt. Stir to combine.",
+          "url": "https://www.thegardengrazer.com/quinoa-avocado-spinach-power-salad/#wprm-recipe-5332-step-0-5"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Add the avocado and lightly toss. Taste and add more vinegar or salt if desired. Serve this salad right away while it&#39;s still warm, at room temperature, or chilled.",
+          "name": "Add the avocado and lightly toss. Taste and add more vinegar or salt if desired. Serve this salad right away while it&#39;s still warm, at room temperature, or chilled.",
+          "url": "https://www.thegardengrazer.com/quinoa-avocado-spinach-power-salad/#wprm-recipe-5332-step-0-6"
+        }
+      ],
+      "prepTime": "PT5M",
+      "cookTime": "PT20M",
+      "totalTime": "PT25M",
+      "recipeYield": [
+        "5",
+        "5 medium bowls"
+      ],
+      "recipeCategory": [
+        "Main Dish",
+        "Salad",
+        "Side Dish"
+      ],
+      "recipeCuisine": [
+        "Gluten-Free",
+        "Oil-Free",
+        "Vegan"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "calories": "270 kcal",
+        "carbohydrateContent": "32 g",
+        "proteinContent": "7 g",
+        "fatContent": "14 g",
+        "saturatedFatContent": "2 g",
+        "sodiumContent": "75 mg",
+        "fiberContent": "9 g",
+        "sugarContent": "2 g",
+        "unsaturatedFatContent": "11 g",
+        "servingSize": "1 serving"
+      },
+      "image": [
+        "https://www.thegardengrazer.com/wp-content/uploads/2014/04/quinoa-avocado-spinach-power-salad-75.jpg",
+        "https://www.thegardengrazer.com/wp-content/uploads/2014/04/quinoa-avocado-spinach-power-salad-75-500x500.jpg",
+        "https://www.thegardengrazer.com/wp-content/uploads/2014/04/quinoa-avocado-spinach-power-salad-75-500x375.jpg",
+        "https://www.thegardengrazer.com/wp-content/uploads/2014/04/quinoa-avocado-spinach-power-salad-75-480x270.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://www.thegardengrazer.com/wp-content/uploads/2014/04/quinoa-avocado-spinach-power-salad-75.jpg",
+    "https://www.thegardengrazer.com/wp-content/uploads/2014/04/quinoa-avocado-spinach-power-salad-75-500x500.jpg",
+    "https://www.thegardengrazer.com/wp-content/uploads/2014/04/quinoa-avocado-spinach-power-salad-75-500x375.jpg",
+    "https://www.thegardengrazer.com/wp-content/uploads/2014/04/quinoa-avocado-spinach-power-salad-75-480x270.jpg",
+    "https://www.thegardengrazer.com/wp-content/uploads/2014/04/quinoa-avocado-power-salad-cover-75-2.jpg"
+  ],
+  "page_text": "Jump to Recipe\nThis fresh Quinoa Avocado Spinach Power Salad recipe comes together in about 25 minutes! It's a nourishing plant-based dish that's perfect for picnics, packed lunches, meal prep, entertaining, and easy meals at home. (Vegan, gluten-free, oil-free.)\nQuinoa and avocados are a match made in heaven! They really shine together in this hearty, nourishing power salad. It's packed with satisfying texture and feel-good ingredients that make it both energizing and filling .\nFresh spinach, juicy tomatoes, green onion, and garlic add brightness, all tied together with a simple red wine vinegar dressing.\nBest of all, it's incredibly easy to make in about 25 minutes. It's a crowd-pleasing dish that's great for take-along lunches, summer gatherings, potlucks, meal prep, or easy meals at home.\nI had a lot of fun creating this recipe (over 12 years ago now!) and I hope it becomes a favorite in your kitchen too.\nIngredients for Quinoa Power Salad\nFor this recipe, you'll toss together in a large bowl:\nWhite quinoa : This is a good source of protein and fiber among many other nutrients. Quinoa is also a complete protein which means it contains all nine essential amino acids. Quinoa is often classified as a grain, but technically it's a seed, making it gluten-free. There are a few different varieties, but I prefer the mild flavor of white quinoa in this recipe.\nAvocado : You'll need two medium avocados for this recipe. Their smooth, buttery texture and rich flavor is perfect paired with the fluffy quinoa! I like to find just-ripe avocados that are still firm but with a slight give and softness.\nFresh baby spinach : I like tender spinach in this recipe, but you could include baby kale as well if you'd like.\nGrape tomatoes or cherry tomatoes : You'll need one pint, which is about 8-10 ounces. I like using grape or cherry tomatoes because they're so sweet and flavorful. But you could substitute roma tomato, plum tomato, or other ripe garden tomatoes if you wish.\nGreen onion (scallion): Or you can substitute finely diced red onion for a stronger taste.\nRed wine vinegar : Start with the noted two tablespoons and add more for extra tanginess! For a different flavor profile, readers have reported success substituting this with apple cider vinegar or balsamic vinegar. Or you can use fresh lemon juice and lemon zest instead.\nFresh garlic cloves : I like the flavor of fresh garlic, but you can use a half teaspoon dried garlic powder instead.\nCustomizing\nHerbs: Add fresh herbs like parsley, cilantro, or basil for added flavor. Or you can also add dried herbs to the dressing. (Dijon mustard is also a tasty addition to the dressing!) For a hint of spice, add black pepper or chili powder to taste.\nVeggies: Stir in cucumber or red bell pepper for added crunch. Roasted bell pepper or Kalamata olives would be tasty too!\nVegan cheese: Sprinkle dairy-free feta cheese crumbles on top before serving if desired.\nProtein: Toss in chickpeas, white beans, or seeds to add even more plant-based protein and fiber.\nOil: The dressing is made oil-free, but feel free to whisk in a tablespoon of good quality extra-virgin olive oil if preferred.\nServing\nServe this salad right away while it's still warm, at room temperature, or chilled. I find it delicious all ways! You can enjoy it as a main dish or side dish .\nIt's great made ahead of time, so it's a fantastic option for meal prep, picnics, potlucks, parties, and beyond.\nStoring\nStore the leftovers in a sealed container in the refrigerator. I find it keeps for about 3-4 days. If preparing ahead, you can also save the avocado to add right before serving if you wish. This helps keep it fresh.\nFor more inspiration, also browse all vegan salad recipes or quinoa recipes .\nQuinoa Avocado Spinach Power Salad\nA nourishing quinoa salad with creamy avocado, sweet tomatoes, and fresh spinach. Easy to make and full of energizing, plant-based goodness!\n4.84 from 25 votes\nPrint Pin Comment\nPrep Time: 5 minutes minutes\nCook Time: 20 minutes minutes\nTotal Time: 25 minutes minutes\nCuisine: Gluten-Free, Oil-Free, Vegan\nServings: 5 medium bowls\nUS Customary Metric\nIngredients\n1 cup white quinoa\n2 medium avocados\n3 oz. fresh baby spinach\n1 pint grape/cherry tomatoes\n3 green onions\n2 Tbsp. red wine vinegar\n1-2 cloves garlic\n1/8 tsp. salt (more to taste)\nInstructions\nRinse and cook quinoa according to package directions.* (I use a ratio of 1 cup quinoa to 1 1/2 cups water for fluffier quinoa.)\nMeanwhile, roughly chop the spinach. Place it in a large mixing bowl.\nMince garlic and add to spinach.\nHalve or quarter the tomatoes, slice green onions, and dice avocado.\nWhen quinoa is done cooking, immediately add it to the large bowl with spinach and garlic. Toss well to combine, then let it sit for a couple minutes. (This allows the heat from the quinoa to lightly wilt the spinach and mellow the garlic.)\nThen add the tomatoes, green onions, red wine vinegar, and salt. Stir to combine.\nAdd the avocado and lightly toss. Taste and add more vinegar or salt if desired. Serve this salad right away while it's still warm, at room temperature, or chilled.\nNotes\n*To cook 1 cup quinoa: In a small saucepan, boil 1.5 cups water (or vegetable broth for more flavor). Once boiling, add rinsed quinoa, reduce heat, cover and simmer for about 15 minutes or until liquid has absorbed.\nCustomizing: The dressing and flavors are flexible. I keep it simple with red wine vinegar, but you can add fresh lemon juice, Dijon mustard, dried herbs, or fresh herbs for more flavor. Cucumber, olives, or bell pepper are great additions too.\nYield: Recipe makes about 8 cups salad. That's about 5 servings of 1.5 heaping cups. Or you can stretch it to 8 smaller side dish servings that are 1 cup each.\nRecipe originally posted April 2014. Updated July 2024.\nNutrition Per Serving (Estimate)\nNutrition Facts\nQuinoa Avocado Spinach Power Salad\nAmount per Serving\nCalories\n270\n% Daily Value*\nFat\n14\ng\n22\n%\nSaturated Fat\n2\ng\n13\n%\nPolyunsaturated Fat\n3\ng\nMonounsaturated Fat\n8\ng\nPotassium\n800\nmg\n23\n%\nCarbohydrates\n32\ng\n11\n%\nFiber\n9\ng\n38\n%\nSugar\n2\ng\n2\n%\nProtein\n7\ng\n14\n%\nVitamin A\n2011\nIU\n40\n%\nVitamin C\n25\nmg\n30\n%\nCalcium\n54\nmg\n5\n%\nIron\n3\nmg\n17\n%\n* Percent Daily Values are based on a 2000 calorie diet.\nSodium content: This is omitted as I cannot provide an accurate number. I encourage you to calculate your own to provide a much more precise reading based on the exact ingredients, brands, and amounts you're using.\nCourse: Main Dish, Salad, Side Dish\nAuthor: Kaitlin McGinn\nAbout The Recipe Developer\nKaitlin McGinn is the recipe developer and photographer behind The Garden Grazer since 2012 - 14+ years creating plant-based recipes.\nLet's Stay Connected Join my monthly newsletter filled with easy, delicious plant-based recipe inspiration: Subscribe here!\nIf you're enjoying this Quinoa Avocado Spinach Power Salad, also check out:\nSouthwestern Chopped Salad with Cilantro-Lime Dressing\nBlack Bean Lentil Salad\nSpaghetti Salad\nCucumber Salad\nFollow The Garden Grazer on Instagram , Pinterest , X (Twitter) , or Facebook for more updates and inspiration.\nMore Vegan Salad Recipes\nMexican Bean Salad with Creamy Chipotle Dressing\nFall Harvest Quinoa Salad (Vegan!)\nAsian Broccoli Slaw with Sesame-Ginger Dressing\nGreek Orzo Pasta Salad (Easy!)\nComments\nLeave a Reply Cancel reply\nDelicious. Just made the salad. It’s still warm and tastes wonderful. I added Dijon mustard and a bit of dried herbs. Thank you!!\nReply\nWonderful to hear! Your addition of mustard and dried herbs sounds perfect. Thanks for sharing your kind and helpful feedback!\nReply\nThis is so good! A simple light yet filling dish. I left out the onions, garlic, and red wine vinegar since I don’t like these and used the 1/2 tsp. garlic powder and juice from half a freshly squeezed lemon instead and it tasted great. I highly recommend this dish and will be making it again.\nReply\nThis is fantastic, Tanya! So glad you were able to make this your own with the ingredients you love. Lemon is perfect! Thrilled you enjoyed it enough to want to make it again. Thanks for coming back to share your very kind and helpful feedback!\nReply\nI used to make this all the time and I lost the recipe. I’m so glad I found it again on your site! Do you know what cookbook this was from originally? I’d love to find it again. My kids loved this recipe.\nReply\nHi Ree! So glad you and your family enjoy it. This recipe was my own kitchen creation many years ago (back in 2014) and has been published here on my website ever since. I've updated the photos since then, so that may be the confusion!\nReply\nDelicious! I used rice vinegar with a little toasted sesame oil. Our first meal I added shrimp, and our second meal I added smoked salmon. This is now one of my favorite meals!!!\nReply\nI'm honored to hear it's one of your favorite meals, Corrine! Thanks for sharing your very kind feedback!\nReply\nHad to modify as I am in Mexico and short of ingredients. Used broccoli instead of spinach. Added garlic, ginger and onions and sautéed a bit before adding tomatoes and peppers. Added the avocado just before serving. Everything worked out well.\nReply\nHello, Michelle! Wow, I'm so glad you were able to make this dish your own with the ingredients available to you. It sounds absolutely wonderful! Thanks for sharing your kind and helpful feedback.\nReply\nThis was awesome. Everyone loved it. Used evoo and balsamic vinegar with a bit of dijon.\nReply\nSo great to hear everyone enjoyed! And I love your version of the dressing - sounds fantastic. Thanks for sharing!\nReply\nEnjoying every bite of it right now! Pleasantly surprised! Thank you!\nReply\nSo great to hear!\nReply\nLoved this salad!!!! Instead of the vinegar, tossed it with some EVOO and lemon juice. Added a little grilled chicken. AMAZING!!!!!!\nReply\nWonderful to hear you enjoyed, Diane! Thanks for sharing!\nReply\nA++++ Excellent!!! I have been making this salad for years. It is one of my favorites and it stores well in the fridge for a days. I usually add the avocado right before I have a serving. It is so good, makes me feel great, I usually have some wonderful energy after I eat it. Thank you so much for such a great recipe.\nReply\nI'm so happy you've been enjoying it for so long! Thanks for taking the time to share your glowing review. It's very appreciated!\nReply\nHi Kaitlin!\nI just wanted to thank you for this recipe. I’ve had it in my “stash” for several years but never tried it until last week. WOW! Have we been missing out! It is so delicious and so easy. It’s now going to be a regular addition to our menu. We eat it as a main dish salad and it’s so satisfying and cool for hot, humid NC days. Thanks so much!\nReply\nHello, Jackie! Aww, that's amazing to hear. I appreciate you giving it a try and sharing your very kind feedback. Thank you!\nReply\nI just made this salad for lunch and OMG.....it's AMAZING! I love every ingredient in it!\nReply\nAwesome! Thanks for the feedback!\nReply\nI love this recipe! I make it pretty frequently and it's good to take to dinners with non vegans, as they all like it too! Also it's a super good left over.\nReply\nFun to hear the carnivores enjoy it too - thanks for the feedback!\nReply\nI love this. Thank you. I sprinkle a little feta before serving. It tastes better cold.\nReply\nWonderful - thanks for sharing!\nReply\nI made this for a picnic. It is very good. Next time I will double the spinach and add lemon juice or zest to the dressing. I love that it's good made ahead. Thanks for the recipe!\nReply\nGreat to hear it was enjoyed on your picnic, Karon! More spinach and lemon sounds fantastic for next time! Thanks for your feedback.\nReply\nGreat recipe! I found adding fresh lemon juice prevented the avocados from turning brown if you want leftovers for the following days.\nReply\nOh and I used the tricolor quinoa which made it look even prettier!\nReply\nGreat tips! Thanks a lot for sharing.\nReply\nThis looks delicious! Do you have any suggestions for a substitute if I don't have red wine vinegar? Thanks so much!\nReply\nHello, Leslie! Fresh lemon juice or another vinegar like apple cider would be a great substitute.\nReply\nJust made this made this for dinner tonight and it was awesome! Very light on the tummy and fulfilling at the same time. I added almonds to mine.\nReply\nWhat a fun idea with the almonds - thanks for sharing!\nReply\nDoing a 10 Day Clean Eating Challenge and this was today's lunch. YUM! Thanks so much for sharing! (Your website and salads are playing a big part in my challenge.)\nReply\nGreat to hear, Natalie!\nReply\nWe had this for dinner tonight and it tasted just as delicious as it looked! I added chickpeas to make it a bit more filling. Thanks for all the great, healthy inspiration!\nReply\nThat's so great! Love the chickpea addition!\nReply\nThis was amazing! Even my 7 year old loved it! I doubled the spinach and added lemon. YUM! Thank you for a great recipe!\nReply\nLove this! Thanks for sharing, Veronica!\nReply\nI saw this on Pinterest and I was so excited that I had all the ingredients on hand. I made it right away for lunch. It was SO good! Thanks for the awesome recipe. I'll be making this over and over again.\nReply\nLove when that happens! Glad you enjoyed!\nReply\nGREAT summer salad! I LOVED it!\nReply\nAwesome to hear!\nReply\nI just made this tonight. So light and refreshing! Awesome. Thanks!\nReply\nWonderful! Thanks for the feedback, Holly!\nReply\nJust made this. AMAZING!!!\nReply\nYay! Thrilled to hear you enjoyed it, Jena!\nReply\nWe ate all our spinach in last night's green salad so I cubed up some zucchini. Otherwise, followed your recipe to use the rest of my leftover quinoa. PERFECT!\nReply\nGreat addition! Thanks for your helpful feedback!\nReply\nWe made this for dinner last night, and it was fabulous! Used red bell pepper instead of tomato, since daughter doesn't care for tomato, and it added a nice kick. Thanks for sharing this easy and delicious recipe! Doesn't hurt that it's good for you, too!\nReply\nThat's a great idea! Thanks for sharing, Roni!\nReply\nI loved this salad! Even my little 7 year old liked it. Very tasty. I ended up doubling the spinach. Packing up leftovers for hubby's lunch. Thanks for the quick easy meal, the only thing I didn't have on hand was the avocado.\nReply\nSo great to hear you and your family enjoyed it, Shan!\nReply",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://www.thegardengrazer.com/quinoa-avocado-spinach-power-salad/"
+}

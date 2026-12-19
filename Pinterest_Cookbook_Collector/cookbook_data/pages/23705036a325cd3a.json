@@ -1,0 +1,119 @@
+{
+  "recipe_id": "23705036a325cd3a",
+  "source_url": "http://www.ambitiouskitchen.com/2015/03/paleo-coconut-flour-chocolate-chip-cookies/",
+  "boards": [
+    "Healthy Food"
+  ],
+  "pins": [
+    {
+      "board": "Healthy Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909822777851/",
+      "pin_title": "This may contain: chocolate chip cookies stacked on top of each other with the words paleo coconut flour"
+    }
+  ],
+  "collected_at": "2026-12-19T06:05:59.646836+00:00",
+  "page_title": "Paleo Coconut Flour Chocolate Chip Cookies - Ambitious Kitchenicon-search",
+  "publisher": "Ambitious Kitchen",
+  "canonical_hint": "https://www.ambitiouskitchen.com/paleo-coconut-flour-chocolate-chip-cookies/",
+  "recipe_data": [
+    {
+      "name": "Paleo Coconut Flour Chocolate Chip Cookies",
+      "description": "Whip up these coconut flour chocolate chip cookies in under 20 minutes. Only 1 bowl needed! They're grain free, paleo, gluten free and dairy free.",
+      "author": {
+        "@type": "Person",
+        "name": "Monique Volz of Ambitious Kitchen",
+        "url": "https://www.ambitiouskitchen.com/about/",
+        "sameAs": [
+          "https://www.facebook.com/ambitiouskitchen",
+          "https://www.instagram.com/ambitiouskitchen/",
+          "https://www.pinterest.com/moniquevolz/",
+          "https://twitter.com/ambitiouskitch"
+        ]
+      },
+      "recipeIngredient": [
+        "3/4 cup unsalted creamy almond butter",
+        "1/2 cup organic coconut sugar",
+        "2 tablespoons coconut oil, melted and cooled",
+        "2  eggs",
+        "1/4 cup coconut flour (I used Trader Joe's)",
+        "1/2 teaspoon baking soda",
+        "1/4 teaspoon salt",
+        "1/3 cup dairy free dark chocolate chips (I used Enjoy Life)"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Preheat oven to 350 degrees F. Line a cookie sheet with parchment paper.",
+          "name": "Preheat oven to 350 degrees F. Line a cookie sheet with parchment paper.",
+          "url": "https://www.ambitiouskitchen.com/paleo-coconut-flour-chocolate-chip-cookies/#wprm-recipe-24778-step-0-0"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "In the bowl of a food processor, add in almond butter, coconut sugar and coconut oil; process until it comes together, about 1 minute. Add in eggs and process again. The dough will probably seize up at this point, but don't worry that's okay.",
+          "name": "In the bowl of a food processor, add in almond butter, coconut sugar and coconut oil; process until it comes together, about 1 minute. Add in eggs and process again. The dough will probably seize up at this point, but don't worry that's okay.",
+          "url": "https://www.ambitiouskitchen.com/paleo-coconut-flour-chocolate-chip-cookies/#wprm-recipe-24778-step-0-1"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Next, add in coconut flour, baking soda and salt; process again until a dough forms. Gently fold in chocolate chips.",
+          "name": "Next, add in coconut flour, baking soda and salt; process again until a dough forms. Gently fold in chocolate chips.",
+          "url": "https://www.ambitiouskitchen.com/paleo-coconut-flour-chocolate-chip-cookies/#wprm-recipe-24778-step-0-2"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Use a cookie scoop to drop dough onto prepared cookie sheet. You can flatten dough with the palm of your hand if you'd like to have cookies like mine in the photo, or if you prefer, you can leave the dough as is and cookies will be a bit puffier.",
+          "name": "Use a cookie scoop to drop dough onto prepared cookie sheet. You can flatten dough with the palm of your hand if you'd like to have cookies like mine in the photo, or if you prefer, you can leave the dough as is and cookies will be a bit puffier.",
+          "url": "https://www.ambitiouskitchen.com/paleo-coconut-flour-chocolate-chip-cookies/#wprm-recipe-24778-step-0-3"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Bake for 8-10 minutes or until cookies turn slightly golden brown around the edges. Allow them to cool on cookie sheet for at least 5 minutes, then transfer to a wire rack to finish cooling. Repeat with remaining dough. Makes around 20 cookies.",
+          "name": "Bake for 8-10 minutes or until cookies turn slightly golden brown around the edges. Allow them to cool on cookie sheet for at least 5 minutes, then transfer to a wire rack to finish cooling. Repeat with remaining dough. Makes around 20 cookies.",
+          "url": "https://www.ambitiouskitchen.com/paleo-coconut-flour-chocolate-chip-cookies/#wprm-recipe-24778-step-0-4"
+        }
+      ],
+      "prepTime": "PT10M",
+      "cookTime": "PT10M",
+      "totalTime": "PT20M",
+      "recipeYield": [
+        "18",
+        "18 cookies"
+      ],
+      "recipeCategory": [
+        "Cookies",
+        "Dairy Free",
+        "Dessert",
+        "Gluten",
+        "Grain Free",
+        "Paleo"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "servingSize": "1 cookie",
+        "calories": "119 kcal",
+        "carbohydrateContent": "9.8 g",
+        "proteinContent": "3.5 g",
+        "fatContent": "8.5 g",
+        "fiberContent": "1.7 g",
+        "sugarContent": "7.4 g"
+      },
+      "image": [
+        "https://www.ambitiouskitchen.com/wp-content/uploads/2015/03/paleo-cookies-714x725.jpg",
+        "https://www.ambitiouskitchen.com/wp-content/uploads/fly-images/35967/paleo-cookies-714x725-500x500-c.jpg",
+        "https://www.ambitiouskitchen.com/wp-content/uploads/fly-images/35967/paleo-cookies-714x725-500x375-c.jpg",
+        "https://www.ambitiouskitchen.com/wp-content/uploads/fly-images/35967/paleo-cookies-714x725-480x270-c.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://www.ambitiouskitchen.com/wp-content/uploads/2015/03/paleo-cookies-714x725.jpg",
+    "https://www.ambitiouskitchen.com/wp-content/uploads/fly-images/35967/paleo-cookies-714x725-500x500-c.jpg",
+    "https://www.ambitiouskitchen.com/wp-content/uploads/fly-images/35967/paleo-cookies-714x725-500x375-c.jpg",
+    "https://www.ambitiouskitchen.com/wp-content/uploads/fly-images/35967/paleo-cookies-714x725-480x270-c.jpg",
+    "https://www.ambitiouskitchen.com/wp-content/uploads/2015/03/IMG_7457.jpg"
+  ],
+  "page_text": "Food Winter\nMarch 10, 2015\nPaleo Coconut Flour Chocolate Chip Cookies\nWhip up these paleo coconut flour chocolate chip cookies in under 20 minutes. Only 1 bowl needed! They’re grain free, paleo, gluten free and dairy free.\nPrep Time\n10 mins\nCook Time\n10 mins\nTotal Time\n20 mins\nThis post may contain affiliate links, which means that I make a small commission off items you purchase at no additional cost to you. Please read my policy page .\nJump to Recipe\nSo I’m back from my fabulous trip to the Bahamas, St. Thomas and St. Maarten and ready to push cookies in your face. You get me, right? I promise to chat about all the details of my trip soon. It’s been a little hard to adjust to being back home. Vacation blues means cookies are a necessity, right?\nAnd a Twilight marathon.\nOkay, maybe that’s just me.\nI stared in my cupboard craving cookies and found my bag of coconut flour that never seems to get used enough. WIN. Next I decided to start a giant cookie experiment in my food processor. Yep, whipping up baked goodies in the food processor is basically the best thing because it does the mixing for you. Thank goodness the recipe turned out because cleaning that thing isn’t ever fun; especially when I have to do it more than once.\nFREE Ultimate Guide to Cookie Baking\nSign up below and get a FREE printable e-book with my best tips & tricks for baking perfect cookies every time!\nThese cookies are a dream come true for all of you gluten free and/or paleo friends. They’re probably one of the easiest cookies I’ve ever made and I love the fact that there aren’t a million ingredients.\nOh and did I mention options?! So many options to try when it comes to these cookies. Don’t you love a cookie that fits into nearly every dietary need?\nWhat ingredients do you need to make coconut flour chocolate chip cookies?\nAlmond butter: If you’d like, you can use cashew butter, peanut butter or any other nut butter. Also I believe sunflower seed butter would work, however often times baked goodies can turn green when you use seed butter. Don’t worry, they’ll still be safe (and delicious) to eat!\nCoconut sugar: I love using coconut sugar in my cookie recipes but you can also feel free to use honey or maple syrup; I would advise using 1/4-1/3 cup. You may also use brown sugar (but of course then they aren’t paleo). Try an organic brown sugar (the kind that’s unrefined).\nCoconut flour: If you don’t have coconut flour, you can try making my grain free almond butter chocolate chunk cookies instead. They are delicious!\nChocolate: If you want to avoid chocolate, try nibs! Or you can add in shredded coconut, dried cranberries, raisins or whatever your heart desires.\nEggs: Unfortunately there are no substitutions for the eggs. You can try a flax egg, but I’m not positive if it will work. Please leave a comment if you do try flax eggs in this recipe.\nI hope you absolutely love these little bites. They’re my favorite right off of the cookie sheet when they are crisp on the outside and warm on the inside. As the days pass, you’ll notice them getting softer and more cake-like in consistency.\nIf you have any questions about which natural sweeteners I recommend, check out my guide on unrefined sweeteners and how to bake with them.\nIf you make this recipe, be sure to leave a comment below and rate the recipe! You can also snap and picture and post it on Instagram using the hashtag #ambitiouskitchen. And of course be sure to follow Ambitious Kitchen on Instagram . xo!\nMore paleo treats you’ll love:\nPaleo No Bake Cookie Dough Truffles\nChocolate Chip Coconut Flour Banana Bread\nFlourless Paleo Chocolate Almond Butter Cookies\nPaleo Double Chocolate Tahini Muffins\nGrain Free Tahini Brownies (the best brownies I’ve ever eaten!)\nPaleo Coconut Flour Chocolate Chip Cookies\n4.83 from 34 votes\nby by : Monique Volz of Ambitious Kitchen\nLeave A Review Print Recipe\nPrep Time 10 minutes minutes\nCook Time 10 minutes minutes\nTotal Time 20 minutes minutes\nServes Serves 18 cookies\nWhip up these coconut flour chocolate chip cookies in under 20 minutes. Only 1 bowl needed! They're grain free, paleo, gluten free and dairy free.\nIngredients\n3/4 cup unsalted creamy almond butter\n1/2 cup organic coconut sugar\n2 tablespoons coconut oil, melted and cooled\n2 eggs\n1/4 cup coconut flour (I used Trader Joe's)\n1/2 teaspoon baking soda\n1/4 teaspoon salt\n1/3 cup dairy free dark chocolate chips (I used Enjoy Life)\nInstructions\nPreheat oven to 350 degrees F. Line a cookie sheet with parchment paper.\nIn the bowl of a food processor, add in almond butter, coconut sugar and coconut oil; process until it comes together, about 1 minute. Add in eggs and process again. The dough will probably seize up at this point, but don't worry that's okay.\nNext, add in coconut flour, baking soda and salt; process again until a dough forms. Gently fold in chocolate chips.\nUse a cookie scoop to drop dough onto prepared cookie sheet. You can flatten dough with the palm of your hand if you'd like to have cookies like mine in the photo, or if you prefer, you can leave the dough as is and cookies will be a bit puffier.\nBake for 8-10 minutes or until cookies turn slightly golden brown around the edges. Allow them to cool on cookie sheet for at least 5 minutes, then transfer to a wire rack to finish cooling. Repeat with remaining dough. Makes around 20 cookies.\nRecipe Notes\nCheck above for recipe substitutions.\nNutrition\nServing: 1 cookie Calories: 119 cal Carbohydrates: 9.8 g Protein: 3.5 g Fat: 8.5 g Fiber: 1.7 g Sugar: 7.4 g\nDownload My FREE 7-Day Meal Plan\nJoin the AK email list and get my brand new, FREE Simple & Nourishing 7-day Meal Plan delivered to your inbox.\nNava Morris says:\nOctober 13, 2024\nHi, Can I use avocado or canola oil in place of the coconut oil?\nReply\nMonique replied:\nOctober 15, 2024\nI’d recommend butter or vegan butter instead! I’m afraid the avocado or canola oil will leave an odd taste in these.\nReply\nNava Morris says:\nOctober 10, 2024\nI’d like to try these and other cookie recipes of yours. Can I use avocado or canola oil instead of coconut oil in your recipes?\nReply\nMonique replied:\nOctober 15, 2024\nHi! I’d recommend butter or vegan butter instead to maintain the right flavor.\nReply\nNoreen says:\nMarch 14, 2023\nTrying to keep my consumption of processed sugar down so i used 100% cacao chips and substituted pure maple syrup for the coconut sugar (added a couple extra tsps of the coconut flour). These satisfied the desire for a warm cookie!\nReply\nMonique replied:\nMarch 20, 2023\nYUM! Sounds amazing, glad this recipe turned out great and you’re loving them 🙂\nReply\nB says:\nJanuary 29, 2021\nNot enough flour. Sticky AF\nReply\nMonique replied:\nFebruary 3, 2021\nsorry to hear you had an issue! feel free to add more coconut flour next time if you need it. The dough is rather sticky though and should bake up well. I always recommend using a cookie scoop to help.\nReply\nMegan says:\nOctober 7, 2020\nI substituted peanut butter for the almond butter because mine had gone bad and really didn’t enjoy these cookies. It tastes like an overly moist sweet peanut butter cookie with chocolate chips.\nReply\nMonique replied:\nOctober 8, 2020\nSorry to hear that! I’d suggest sticking with the almond butter for the right taste & texture.\nReply\nAdhiti says:\nAugust 20, 2020\nHey,\nI tried your recipe with few changes . I have used Peanut butter instead of almond butter since that was the only option available at my place. Also, i have used organic brown sugar .\nThe cookies turned out really nice, Looked good. They are soft and chewy.\nThanks for such a quick and wonderful healthy recipe\nReply\nMonique replied:\nAugust 20, 2020\nPerfect! So glad you enjoyed!\nReply\nManda says:\nApril 24, 2020\nThese came out amazing!! I mixed almond butter and peanut butter. I also added a dash of Maple Syrup. Soo good!\nJust wondering how long they are good for? In and out of the fridge?\nReply\nMonique replied:\nApril 27, 2020\nPerfect! The cookies should stay good for 5 days at room temperature in cooler weather. If humid, I recommend transferring cookies to the fridge in a glass container after a day or two.\nReply\nBecca says:\nNovember 27, 2019\nThese are so delicious! Thanks so much for sharing the recipe. Quick question-what’s the best way to store them? Do they need to be refrigerated because of the almond butter or is it okay to leave them at room temp?\nThanks again!\nReply\nMonique replied:\nDecember 3, 2019\nGlad you loved them! You can leave them at room temp for a few days, they should be just fine! Side note: they are also delicious straight from the freezer!\nReply\nMonique says:\nOctober 4, 2019\nThese are some of my favorite cookies!\nReply\nCaz says:\nAugust 26, 2019\nOMG this recipe is amazing. I struggle with a sweet tooth and looking for healthy alternatives. These brownies are definitely are going to be a staple in my kitchen.\nReply\nMonique replied:\nAugust 26, 2019\nGlad you found these! Perfect treat.\nReply\nKrystal Phang says:\nFebruary 1, 2019\nI made this using a flax egg and used 1 tbsp of agave nectar n 1 tbsp of coconut sugar instead. Also opted out the coconut oil and OMG THESE SMELLED AND TASTED SOO GOODDD! I’ll be trying out this recipe with different Nut butters and I’m so positive that all of it will taste amazing😍😍 THANK U SO MUCHH!! ❤️\nReply\nMonique replied:\nFebruary 12, 2019\nGlad those swaps worked out! 🙂\nReply\nLibby says:\nJanuary 20, 2019\nYum!! I came across this recipe hoping to use up the bag of coconut flour I rarely touch. They were delish. I don’t like to eat the hard almond butter at the bottom of the jar either, so this was a great use for the 5 almost empty jars I have lying around 😂 I just added a bit more oil!\nReply\nMonique replied:\nJanuary 31, 2019\nPerfect! Totally know what you mean about the almond butter at the bottom of the jar – glad you were able to use it up! 🙂\nReply\nskye says:\nDecember 10, 2018\nHello–\nI’ve been looking for a cookie recipe that uses carob and coconut flour.\nI was wondering if it’s possible to remove the chocolate chips from this recipe and instead use powdered carob as the ‘chocolate’ flavor? And, if possible, how much carob powder do you think I would need, and if I’d have to adjust any other measurements.\nAlso, is it possible to substitute flax eggs for the eggs?\nThank you!\nReply\nMonique replied:\nDecember 12, 2018\nI have not tried it with carob powder. I might suggest cacao nibs instead to replace the chocolate chips. I think flax eggs would work just fine!\nReply\nSamantha says:\nSeptember 25, 2018\ni added gluten free oats and they turned out amazing!\nReply\nMonique replied:\nSeptember 25, 2018\nGreat! Love these ones.\nReply\nCassandra Diaz says:\nApril 23, 2018\nYUM! Our toddler is whining as I type for ANOTHER cookie. They are wonderful. A few substitutions for what we had on hand, and they did come out very soft (though held together fine) and for some odd reason have a green tint to the inner cookie..any ideas why?!?! My husband thought I did a crazy spinach sneak attack hah!\nI used 1/4 regular PB and 1/2 sunbutter (though it was a little runny come to think of it.)\nUsed 1/2 or less of the sugar\nAdded 1 tea vanilla and a sprinkle of cinnamon\nSmall handful of chia seeds for crunch\nInstead of CChips, I used chunky Cacao nibs.\nI do think I needed to add a tbl of coconut flour till it was a little more thick or chill before baking.\nAny ideas as to why there is a greenish tint to the inner cookie?\nReply\nMonique replied:\nMay 4, 2018\nThe green is probably from the sunbutter! Sunflower seed products can turn greenish when they interact with baking soda 🙂 completely harmless!\nReply\nSheri says:\nMarch 3, 2018\nSo, I thought I’d give this a try after reading the comments butI added 1/4 c cocoa powder. They are still in the oven, but the dough is divine! I’ve been craving brownies, but without the wheat flour. Can’t wait to try them baked.\nThe best gluten free cookies to date!\nReply\nMonique replied:\nMarch 6, 2018\nDelicious! So glad you enjoyed!\nReply\nHolly H.H. says:\nJanuary 17, 2018\nYou can substitute your eggs in most baking recipes with the following\n1 mashed banana = 1 egg\n1 tbs. of applesauce = 1 egg.\nVegan all the way!\nReply\nMonique replied:\nJanuary 18, 2018\nYes! I put together a video of some vegan egg substitutes here , too 🙂\nReply\nSerena Samsel says:\nDecember 28, 2017\nCan I use coconut butter?\nReply\nMonique replied:\nJanuary 2, 2018\nI would recommend sticking with almond butter or peanut butter!\nReply\nSerena Samsel says:\nDecember 28, 2017\nCan I used coconut butter instead of almond butter in this recipe?\nReply\njaniQ says:\nDecember 3, 2017\nMy mother and I just made the recipe together, and we took the option of using maple syrup (1/4 cup) instead of the coconut sugar, and also substituted flax eggs (2 TBSP of ground flax for 5 TBSP of water until gelled) for the two eggs. We also substituted the unsulphured dried Bing cherries instead of chocolate chips. The recipe is moist and chewy and delicious, and has filled our need for something sweet…thank you so much 🙂\nReply\nMonique replied:\nDecember 4, 2017\nAmazing! So glad that you both enjoyed these (and had the chance to bake together!) 🙂\nReply\nKristin says:\nNovember 22, 2017\nMine came out very runny.\nI used butter not almond butter. I wish i could add a picture.\nReply\nMonique replied:\nNovember 22, 2017\nHi Kristin! Be sure to use almond butter next time, and then they should be just great 🙂\nReply\nAnthony e says:\nSeptember 21, 2017\nOmg! Amazing I use peanut butter\nReply\nMonique replied:\nSeptember 22, 2017\nDelicious!\nReply\nMarise says:\nSeptember 19, 2017\nCould I skip the chocolate chips and go ahead and bake with other ingredients? Please respond.\nReply\nMonique replied:\nSeptember 19, 2017\nYou bet!\nReply\nMonica says:\nJuly 30, 2017\nSo I am a month into this diet. I was very skeptical that it would taste like a cookie….however, I was pleasantly surprised! They were delicious! This gave me hope….that I can do this diet. My son grabbed a cookie and I held my breath. I asked him if it was good and he said YES! I was stoked! I made them for me but again I was pleasantly surprised! Cannot wait to try more of your recipes.\nReply\nMonique replied:\nAugust 1, 2017\nI’m so glad you enjoyed these, Monica! And hope you can try out some more recipes here 🙂\nReply\nMonica says:\nJuly 30, 2017\nSo I am a month into this diet. I was very skeptical that it would taste like a cookie….however, I was pleasantly surprised! They were delicious! This gave me hope….that I can do this diet. My son grabbed a cookie and I held my breath. I asked him if it was good and he said YES! I was stoked! I made them for me but again I was pleasantly surprised! Cannot wait to try more of your recipes.\nReply\nJennifer Nielsen says:\nJune 8, 2017\nReally good I cut the sugar in half and it still is very good, didn’t notice the difference\nReply\nMandy Kennelly says:\nMay 4, 2017\nGood lord! This cookies are absolutely delicious! I made these to celebrate the end of finals and I am so glad I did! Great way to end the year!\nReply\nAmie says:\nApril 12, 2017\nTurned out very yummy ,kids loved it! Me too had to double the coconut flour\nReply\nRK says:\nApril 10, 2017\nLove these little cookies 🙂 I made some subs: peanut butter, Swerve, chia seeds (instead of eggs). They were tiny and cakey and so good! Making them for a second time today 🙂\nThanks for the recipe!\nReply\nDeanna says:\nMarch 25, 2017\nAre there any sugar-free chocolate chips out there? While I love the Enjoy Life brand, they have sugar in them.\nReply\nAndrew replied:\nApril 10, 2018\nYes – they are “Pascha Organic Dark Chocolate Baking Chips 100% Cacao Unsweetened — 8.8 oz” – these are the only ones I have found – they do melt differently, but they are delicioius!!\nReply\nKara Walters says:\nMarch 5, 2017\nI used 4 tablespoons of chia seeds soaked in around 6 tablespoons of water instead of eggs- it worked wonderfully. Lovely cookies!!\nReply\nVanessa says:\nFebruary 25, 2017\nI just stumbled on this website looking for cookies to make with coconut flour, since I have a bag I need to use. I have never been particularly good at baking cookies but these came out perfect!!!! Firm on the outside chewy inside. Deliciousssss. Will make these again and again, thank you so much for the recipe!\nReply\nOlive Oil Orange Yogurt Coffee Cake\nHoney Mustard Apple Tuna Salad\nThe Most Delicious Breakfast Cookies\nWeekend Favorites: 12.11.15",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://www.ambitiouskitchen.com/paleo-coconut-flour-chocolate-chip-cookies/"
+}

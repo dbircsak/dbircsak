@@ -1,0 +1,17 @@
+{
+  "recipe_id": "894698f9cfd7cc59",
+  "source_url": "https://www.cookeasyfood.com/2019/07/tomato-spinach-chicken-spaghetti-recipes.html",
+  "boards": [
+    "Food"
+  ],
+  "pins": [
+    {
+      "board": "Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909832918408/",
+      "pin_title": "Tomato Spinach Chicken Spaghetti Recipes"
+    }
+  ],
+  "collected_at": "2026-12-19T06:39:41.632854+00:00",
+  "status": "fetch_error",
+  "error": "[Errno 11001] getaddrinfo failed"
+}

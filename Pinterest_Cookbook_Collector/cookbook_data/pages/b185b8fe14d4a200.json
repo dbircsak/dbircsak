@@ -1,0 +1,113 @@
+{
+  "recipe_id": "b185b8fe14d4a200",
+  "source_url": "http://life-in-the-lofthouse.com/chicken-bacon-ranch-baked-penne/",
+  "boards": [
+    "Food"
+  ],
+  "pins": [
+    {
+      "board": "Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909824130683/",
+      "pin_title": "Chicken Bacon Ranch Baked Penne"
+    }
+  ],
+  "collected_at": "2026-12-19T06:02:33.124656+00:00",
+  "page_title": "Chicken Bacon Ranch Baked Penne - Life In The LofthouseFacebookInstagramPinterestYouTubeSearchExpandExpandExpandExpandToggle MenuExpandExpandExpandExpandSearchToggle Menu CloseSearch",
+  "publisher": "Life In The Lofthouse",
+  "canonical_hint": "https://life-in-the-lofthouse.com/chicken-bacon-ranch-baked-penne/",
+  "recipe_data": [
+    {
+      "name": "Chicken Bacon Ranch Baked Penne",
+      "description": "Penne pasta, creamy Alfredo sauce, and crispy bacon come together to create this Chicken Bacon Ranch Baked Penne!",
+      "author": {
+        "@id": "https://life-in-the-lofthouse.com/#/schema/person/d1c491fa266894b69aaf82201d27ef92"
+      },
+      "recipeIngredient": [
+        "2 Tablespoons all-purpose flour",
+        "3/4 cup heavy whipping cream",
+        "1/2 cup milk ((2% or whole milk))",
+        "3/4 cup salted butter",
+        "1 block (8 ounces) cream cheese",
+        "1/2 cup grated Parmesan cheese",
+        "1/2 teaspoon garlic powder",
+        "1 pound penne pasta",
+        "1/2 pound cooked chicken breast (chopped or shredded (A rotisserie chicken works great in this recipe))",
+        "1/2 cup ranch dressing",
+        "6 slices cooked bacon (chopped)",
+        "1 cup freshly grated Mozzarella cheese",
+        "freshly chopped parsley ((optional))"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Preheat oven to 350 degrees F. Spray a 9x13-inch baking dish with cooking spray. Set aside.",
+          "name": "Preheat oven to 350 degrees F. Spray a 9x13-inch baking dish with cooking spray. Set aside.",
+          "url": "https://life-in-the-lofthouse.com/chicken-bacon-ranch-baked-penne/#wprm-recipe-23297-step-0-0"
+        },
+        {
+          "@type": "HowToSection",
+          "name": "Alfredo Sauce",
+          "itemListElement": [
+            {
+              "@type": "HowToStep",
+              "text": "In a small bowl combine flour, heavy whipping cream and milk. Whisk until smooth and combined. Set aside.",
+              "name": "In a small bowl combine flour, heavy whipping cream and milk. Whisk until smooth and combined. Set aside.",
+              "url": "https://life-in-the-lofthouse.com/chicken-bacon-ranch-baked-penne/#wprm-recipe-23297-step-1-0"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "In a medium saucepan, over medium-low heat, add butter and cream cheese. Stir with a whisk until both are melted.",
+              "name": "In a medium saucepan, over medium-low heat, add butter and cream cheese. Stir with a whisk until both are melted.",
+              "url": "https://life-in-the-lofthouse.com/chicken-bacon-ranch-baked-penne/#wprm-recipe-23297-step-1-1"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Slowly add in flour/milk mixture to saucepan. Continue to whisk until mixture starts to thicken. This takes a few minutes. Once thickened, remove from heat. Stir in Parmesan cheese and garlic powder until sauce is smooth and creamy. Set aside.",
+              "name": "Slowly add in flour/milk mixture to saucepan. Continue to whisk until mixture starts to thicken. This takes a few minutes. Once thickened, remove from heat. Stir in Parmesan cheese and garlic powder until sauce is smooth and creamy. Set aside.",
+              "url": "https://life-in-the-lofthouse.com/chicken-bacon-ranch-baked-penne/#wprm-recipe-23297-step-1-2"
+            }
+          ]
+        },
+        {
+          "@type": "HowToSection",
+          "name": "Chicken Bacon Ranch Penne",
+          "itemListElement": [
+            {
+              "@type": "HowToStep",
+              "text": "Cook penne pasta in a large pot of water until al dente. Drain water and return pasta to pot. Add the cooked chicken, Alfredo sauce, and ranch dressing. Carefully stir to combine. Pour mixture into prepared baking dish; spreading out evenly. Sprinkle the chopped bacon and Mozzarella cheese evenly over the top.",
+              "name": "Cook penne pasta in a large pot of water until al dente. Drain water and return pasta to pot. Add the cooked chicken, Alfredo sauce, and ranch dressing. Carefully stir to combine. Pour mixture into prepared baking dish; spreading out evenly. Sprinkle the chopped bacon and Mozzarella cheese evenly over the top.",
+              "url": "https://life-in-the-lofthouse.com/chicken-bacon-ranch-baked-penne/#wprm-recipe-23297-step-2-0"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Bake, uncovered, for 25 minutes or until hot, bubbly and cheese is melted. Carefully remove from oven. Allow to stand for 5 minutes before serving. Serve with fresh chopped parsley, if desired. Enjoy!",
+              "name": "Bake, uncovered, for 25 minutes or until hot, bubbly and cheese is melted. Carefully remove from oven. Allow to stand for 5 minutes before serving. Serve with fresh chopped parsley, if desired. Enjoy!",
+              "url": "https://life-in-the-lofthouse.com/chicken-bacon-ranch-baked-penne/#wprm-recipe-23297-step-2-1"
+            }
+          ]
+        }
+      ],
+      "prepTime": "PT25M",
+      "cookTime": "PT25M",
+      "recipeYield": [
+        "6"
+      ],
+      "image": [
+        "https://life-in-the-lofthouse.com/wp-content/uploads/2020/12/IMG_0353.jpg",
+        "https://life-in-the-lofthouse.com/wp-content/uploads/2020/12/IMG_0353-500x500.jpg",
+        "https://life-in-the-lofthouse.com/wp-content/uploads/2020/12/IMG_0353-500x375.jpg",
+        "https://life-in-the-lofthouse.com/wp-content/uploads/2020/12/IMG_0353-480x270.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://life-in-the-lofthouse.com/wp-content/uploads/2020/12/IMG_0353.jpg",
+    "https://life-in-the-lofthouse.com/wp-content/uploads/2020/12/IMG_0353-500x500.jpg",
+    "https://life-in-the-lofthouse.com/wp-content/uploads/2020/12/IMG_0353-500x375.jpg",
+    "https://life-in-the-lofthouse.com/wp-content/uploads/2020/12/IMG_0353-480x270.jpg"
+  ],
+  "page_text": "Jump to Recipe\nFacebook\nX\nShare\nPinterest\n399.5K Shares\nPenne pasta, creamy Alfredo, melty cheese, and crispy bacon come together to create this Chicken Bacon Ranch Baked Penne.\nI would be lying if I said this Chicken Bacon Ranch Baked Penne recipe wasn’t one of my favorites on my blog. It’s just so creamy, cheesy and basically a pan full of comfort! What’s not to love?\nIf things weren’t already amazing, there’s also tender chicken and ranch flavoring to accompany all the other delicious ingredients. It’s a dish that combines all the things we love about comfort foods, and I’m totally here for it!\nWhile this pasta dish is perfect to make year round, I especially love to make it around the colder months. There’s nothing better than sitting around the dinner table with your family on a cold night enjoying a warm bowl of this heavenly Chicken Bacon Ranch Baked Penne.\nIt’s a dish the whole family will adore, and that’s coming from a mother who has a few picky eaters in her house. 😉\nThis baked penne also makes for the perfect take-in meal for that neighbor, friend, or family member who could use a helping hand. It’s so simple to make, comes together easily, and is always a crowd-pleaser!\nTo really create the ultimate comforting meal, you could serve this pasta dish with a side of Garlic Parmesan Breadsticks , Gorgonzola Garlic Bread , or a simple salad!\nThis dish is so delicious and filled with hearty ingredients that it’s perfect to serve as is. But for those of you who like a little more to their meals, those would be some tasty options! 🙂\nMORE DELICIOUS PASTA DISHES YOU MAY ALSO LIKE:\nRed and White Pasta\nCreamy Pasta Primavera\nChicken Ranch Pasta Bake\nChicken Alfredo Pasta Bake\nChicken Bacon Ranch Baked Penne\nPenne pasta, creamy Alfredo sauce, and crispy bacon come together to create this Chicken Bacon Ranch Baked Penne!\n5 from 14 votes\nPRINT PIN RATE\nPrep Time: 25 minutes minutes\nCook Time: 25 minutes minutes\nServings: 6\nIngredients\nAlfredo Sauce\n2 Tablespoons all-purpose flour\n3/4 cup heavy whipping cream\n1/2 cup milk (2% or whole milk)\n3/4 cup salted butter\n1 block (8 ounces) cream cheese\n1/2 cup grated Parmesan cheese\n1/2 teaspoon garlic powder\nChicken Bacon Ranch Penne\n1 pound penne pasta\n1/2 pound cooked chicken breast chopped or shredded (A rotisserie chicken works great in this recipe)\n1/2 cup ranch dressing\n6 slices cooked bacon chopped\n1 cup freshly grated Mozzarella cheese\nfreshly chopped parsley (optional)\nInstructions\nPreheat oven to 350 degrees F. Spray a 9×13-inch baking dish with cooking spray. Set aside.\nAlfredo Sauce\nIn a small bowl combine flour, heavy whipping cream and milk. Whisk until smooth and combined. Set aside.\nIn a medium saucepan, over medium-low heat, add butter and cream cheese. Stir with a whisk until both are melted.\nSlowly add in flour/milk mixture to saucepan. Continue to whisk until mixture starts to thicken. This takes a few minutes. Once thickened, remove from heat. Stir in Parmesan cheese and garlic powder until sauce is smooth and creamy. Set aside.\nChicken Bacon Ranch Penne\nCook penne pasta in a large pot of water until al dente. Drain water and return pasta to pot. Add the cooked chicken, Alfredo sauce, and ranch dressing. Carefully stir to combine. Pour mixture into prepared baking dish; spreading out evenly. Sprinkle the chopped bacon and Mozzarella cheese evenly over the top.\nBake, uncovered, for 25 minutes or until hot, bubbly and cheese is melted. Carefully remove from oven. Allow to stand for 5 minutes before serving. Serve with fresh chopped parsley, if desired. Enjoy!\nTried this recipe? Mention @lifeinthelofthouse or tag #lifeinthelofthouse !\nWANT TO SAVE THIS RECIPE FOR LATER?\nPIN IT TO YOUR FAVORITE PINTEREST BOARD!\nWANT TO SAVE THIS RECIPE FOR LATER?\nPin it to your favorite Pinterest board so you have it when you're ready!\nFacebook\nX\nShare\nPinterest\n399.5K Shares\n41 Comments\nWhat is heaving cream?\nReply\nIt was an error. Its heavy whipping cream 🙂\nReply\nCan I use jar Alfredo sauce instead of making it?\nReply\nYes absolutely!\nReply\n5 from 14 votes\nLeave a Reply Cancel reply",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://life-in-the-lofthouse.com/chicken-bacon-ranch-baked-penne/"
+}

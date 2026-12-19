@@ -1,0 +1,128 @@
+{
+  "recipe_id": "2d1b6e034dfbf634",
+  "source_url": "https://celebratingsweets.com/raspberry-crumble-cookies/",
+  "boards": [
+    "Desserts"
+  ],
+  "pins": [
+    {
+      "board": "Desserts",
+      "pin_url": "https://www.pinterest.com/pin/183169909836932994/",
+      "pin_title": "This may contain: three cookies stacked on top of each other"
+    }
+  ],
+  "collected_at": "2026-12-19T05:56:20.306946+00:00",
+  "page_title": "Raspberry Crumble Cookies (Raspberry Shortbread) - Celebrating Sweetsmenu iconsubscribesearch icon",
+  "publisher": "Celebrating Sweets",
+  "canonical_hint": "https://celebratingsweets.com/raspberry-crumble-cookies/",
+  "recipe_data": [
+    {
+      "name": "Raspberry Crumble Cookies (Raspberry Shortbread)",
+      "description": "These raspberry crumble cookies are a delicious twist on classic shortbread! They feature a buttery shortbread crust, sweet-tart raspberry jam filling, and a tender crumb topping. They&#39;re baked in a muffin pan, giving them a perfectly round shape and irresistible texture.",
+      "author": {
+        "@id": "https://celebratingsweets.com/#/schema/person/30fecdc09659f2e198c44bb5947c5435"
+      },
+      "recipeIngredient": [
+        "1¼ cups (160g) all purpose flour",
+        "½ cup (113g) chilled unsalted butter (cut into pieces)",
+        "⅓ cup (67g) granulated sugar",
+        "¼ teaspoon salt",
+        "½ teaspoon pure vanilla extract",
+        "¼ teaspoon almond extract",
+        "¾ cup (205g) jam/preserves (I use raspberry) (room temperature)",
+        "powdered sugar (optional garnish)"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Preheat oven to 350°F with a rack in the middle of the oven.",
+          "name": "Preheat oven to 350°F with a rack in the middle of the oven.",
+          "url": "https://celebratingsweets.com/raspberry-crumble-cookies/#wprm-recipe-29059-step-0-0"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "With a hand mixer of stand mixer fitted with the paddle attachment, beat flour, butter, sugar, salt. While the mixer is running, add in the extracts. Continue mixing until the dough is crumbly and sandy and the pieces of butter are pea-sized.",
+          "name": "With a hand mixer of stand mixer fitted with the paddle attachment, beat flour, butter, sugar, salt. While the mixer is running, add in the extracts. Continue mixing until the dough is crumbly and sandy and the pieces of butter are pea-sized.",
+          "url": "https://celebratingsweets.com/raspberry-crumble-cookies/#wprm-recipe-29059-step-0-1",
+          "image": "https://celebratingsweets.com/wp-content/uploads/2022/05/Raspberry-Crumble-Cookies.jpg"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Grease a 12-count standard sized muffin pan (see notes for jumbo muffin pan) OR line with paper liners*.",
+          "name": "Grease a 12-count standard sized muffin pan (see notes for jumbo muffin pan) OR line with paper liners*.",
+          "url": "https://celebratingsweets.com/raspberry-crumble-cookies/#wprm-recipe-29059-step-0-2",
+          "image": "https://celebratingsweets.com/wp-content/uploads/2022/05/Raspberry-Crumble-Cookies-2.jpg"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Using a 2-tablespoon scoop (loosely measured, not packed), transfer 2 tablespoons of dough into each muffin cup. Once you&#39;ve filled all 12 you should have about 1 cup of crumbs left for the topping. Use a small glass (like a shot glass or espresso cup) to pack the dough into each muffin cup.",
+          "name": "Using a 2-tablespoon scoop (loosely measured, not packed), transfer 2 tablespoons of dough into each muffin cup. Once you&#39;ve filled all 12 you should have about 1 cup of crumbs left for the topping. Use a small glass (like a shot glass or espresso cup) to pack the dough into each muffin cup.",
+          "url": "https://celebratingsweets.com/raspberry-crumble-cookies/#wprm-recipe-29059-step-0-3"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Stir the jam vigorously to loosen it up a bit. Fill each cup with about 2 generous teaspoons of jam. If the jam doesn&#39;t naturally spread out you can use the back of a spoon to spread it. Try not to take it all the way to the edges.",
+          "name": "Stir the jam vigorously to loosen it up a bit. Fill each cup with about 2 generous teaspoons of jam. If the jam doesn&#39;t naturally spread out you can use the back of a spoon to spread it. Try not to take it all the way to the edges.",
+          "url": "https://celebratingsweets.com/raspberry-crumble-cookies/#wprm-recipe-29059-step-0-4",
+          "image": "https://celebratingsweets.com/wp-content/uploads/2022/05/Raspberry-Crumble-Cookies-3.jpg"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Crumble remaining dough over the top of the jam layer, pinching some pieces of dough into small chunks. Bake for about 20 minutes, until the jam is bubbling and the edges are golden brown. Place on a wire rack to cool completely. Once they are room temperature I recommend chilling them in the fridge for an hour or two, for easier removal.",
+          "name": "Crumble remaining dough over the top of the jam layer, pinching some pieces of dough into small chunks. Bake for about 20 minutes, until the jam is bubbling and the edges are golden brown. Place on a wire rack to cool completely. Once they are room temperature I recommend chilling them in the fridge for an hour or two, for easier removal.",
+          "url": "https://celebratingsweets.com/raspberry-crumble-cookies/#wprm-recipe-29059-step-0-5",
+          "image": "https://celebratingsweets.com/wp-content/uploads/2022/05/Raspberry-Crumble-Cookies-4.jpg"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Run a thin sharp knife or a small offset spatula around the edges of each cookie to help you remove them.  Dust with powdered sugar, if desired.",
+          "name": "Run a thin sharp knife or a small offset spatula around the edges of each cookie to help you remove them.  Dust with powdered sugar, if desired.",
+          "url": "https://celebratingsweets.com/raspberry-crumble-cookies/#wprm-recipe-29059-step-0-6"
+        }
+      ],
+      "prepTime": "PT20M",
+      "cookTime": "PT20M",
+      "totalTime": "PT220M",
+      "recipeYield": [
+        "12"
+      ],
+      "recipeCategory": [
+        "Dessert"
+      ],
+      "recipeCuisine": [
+        "American"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "calories": "196 kcal",
+        "carbohydrateContent": "30 g",
+        "proteinContent": "2 g",
+        "fatContent": "8 g",
+        "saturatedFatContent": "5 g",
+        "transFatContent": "1 g",
+        "cholesterolContent": "20 mg",
+        "sodiumContent": "116 mg",
+        "fiberContent": "1 g",
+        "sugarContent": "16 g",
+        "unsaturatedFatContent": "3 g",
+        "servingSize": "1 serving"
+      },
+      "image": [
+        "https://celebratingsweets.com/wp-content/uploads/2026/12/Raspberry-Crumble-Cookies-1-4.jpg",
+        "https://celebratingsweets.com/wp-content/uploads/2026/12/Raspberry-Crumble-Cookies-1-4-500x500.jpg",
+        "https://celebratingsweets.com/wp-content/uploads/2026/12/Raspberry-Crumble-Cookies-1-4-500x375.jpg",
+        "https://celebratingsweets.com/wp-content/uploads/2026/12/Raspberry-Crumble-Cookies-1-4-480x270.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://celebratingsweets.com/wp-content/uploads/2026/12/Raspberry-Crumble-Cookies-1-4.jpg",
+    "https://celebratingsweets.com/wp-content/uploads/2026/12/Raspberry-Crumble-Cookies-1-4-500x500.jpg",
+    "https://celebratingsweets.com/wp-content/uploads/2026/12/Raspberry-Crumble-Cookies-1-4-500x375.jpg",
+    "https://celebratingsweets.com/wp-content/uploads/2026/12/Raspberry-Crumble-Cookies-1-4-480x270.jpg"
+  ],
+  "page_text": "Pin\nEmail\nSave\nThese raspberry crumble cookies are a delicious twist on classic shortbread! They feature a buttery shortbread crust, sweet-tart raspberry jam filling, and a tender crumb topping. They’re baked in a muffin pan, giving them a perfectly round shape and irresistible texture.\nInspired by the popular Costco raspberry crumble cookies, this homemade version is made with simple ingredients and your favorite flavor of jam.\nWhat sets this recipe apart\nElevated : This is a slightly fancier version of shortbread, with a beautiful presentation.\nFlavor: Vanilla and a touch of almond extract give this shortbread a bakery-style flavor.\nTwo pan sizes : This recipe can be made in a standard size muffin pan or a jumbo muffin pan.\nVersatile : Use your favorite flavor of jam in the filling. Lemon curd would also work.\nVisual recipe overview\n*Full recipe below in recipe card *\nShortbread dough\nUsing a mixer, beat butter, flour, sugar, vanilla extract, almond extract, and salt until the butter is broken down into small pieces and the mixture looks crumbly.\nCrust\nUsing a 2-tablespoon scoop, add dough into greased standard-size muffin cups. Flatten to form the crust.\nJam\nAdd two-teaspoons of jam onto the crust.\nTopping\nCrumble the remaining shortbread dough over the top.\nBake and cool\nBake until light golden brown. Cool completely before removing from the pan.\nMy recipe testing tips and notes\nChill time: To easily remove these from the pan they should be fully cool, ideally chilled. I typically cool them to room temp for an hour, then transfer to the refrigerator for another hour or two.\nCookie scoop: A two- tablespoon cookie scoop and a two- teaspoon cookie scoop work great for portioning out the crust and the jam and for a standard size muffin pan.\nCrust: Use a shot glass or small espresso cup to pack the crust into each muffin cup.\nJam: Play around with different flavors of jam to find your favorite.\nRemoval: Grease your muffin pan well before adding the cookie dough. After baking and chilling, run a small offset spatula, or a thin knife, around the edges of each cookie and they will pop out. Alternately, you can line the muffin pan with paper liners.\nLarger size: Prefer to make these large, like the Costco size? Use a jumbo muffin pan. I have instructions in the recipe card.\nStandard vs jumbo muffin pan\nStandard muffin pan: I prefer a slightly smaller version of these cookies (compared to Costco size), so I often make them in a standard size muffin pan. The recipe as written yields 12 cookies. This size is perfect for holiday cookie trays, dessert platters, and gifting.\nJumbo muffin pan: The Costco version of these cookies is quite large (almost like a mini tart). If you’d like to replicate their size, I recommend using a jumbo muffin pan. The recipe below yields 7 large bakery-style cookies. Feel free to double the recipe if you need a larger batch.\nOptional garnishes\nDust the cookies with powdered sugar or make a simple icing of powdered sugar, milk, and a drop of vanilla to drizzle over the top. Be sure to cool the cookies before adding the garnish.\nYou might also like\nAlmond Jam Bars\nOatmeal Jam Bars\nSoft Sugar Cookies with Strawberry Frosting\nMixed Berry Crumble Bars\nSave this Recipe!\nI’ll email this post to you, so you can come back to it later!\nRecipe\nRaspberry Crumble Cookies (Raspberry Shortbread)\nThese raspberry crumble cookies are a delicious twist on classic shortbread! They feature a buttery shortbread crust, sweet-tart raspberry jam filling, and a tender crumb topping. They're baked in a muffin pan, giving them a perfectly round shape and irresistible texture.\n4.97 from 78 votes\nPrint Pin\nCourse: Dessert\nCuisine: American\nPrep Time: 20 minutes minutes\nCook Time: 20 minutes minutes\nChill time: 3 hours hours\nTotal Time: 3 hours hours 40 minutes minutes\nServings: 12\nCalories: 196 kcal\nAuthor: Allison Mattina\nIngredients\n▢ 1¼ cups (160g) all purpose flour\n▢ ½ cup (113g) chilled unsalted butter , cut into pieces\n▢ ⅓ cup (67g) granulated sugar\n▢ ¼ teaspoon salt\n▢ ½ teaspoon pure vanilla extract\n▢ ¼ teaspoon almond extract\n▢ ¾ cup (205g) jam/preserves (I use raspberry) , room temperature\n▢ powdered sugar , optional garnish\nInstructions\nPreheat oven to 350°F with a rack in the middle of the oven.\nWith a hand mixer of stand mixer fitted with the paddle attachment, beat flour, butter, sugar, salt. While the mixer is running, add in the extracts. Continue mixing until the dough is crumbly and sandy and the pieces of butter are pea-sized.\nGrease a 12-count standard sized muffin pan (see notes for jumbo muffin pan) OR line with paper liners*.\nUsing a 2-tablespoon scoop (loosely measured, not packed), transfer 2 tablespoons of dough into each muffin cup. Once you've filled all 12 you should have about 1 cup of crumbs left for the topping. Use a small glass (like a shot glass or espresso cup) to pack the dough into each muffin cup.\nStir the jam vigorously to loosen it up a bit. Fill each cup with about 2 generous teaspoons of jam. If the jam doesn't naturally spread out you can use the back of a spoon to spread it. Try not to take it all the way to the edges.\nCrumble remaining dough over the top of the jam layer, pinching some pieces of dough into small chunks. Bake for about 20 minutes, until the jam is bubbling and the edges are golden brown. Place on a wire rack to cool completely. Once they are room temperature I recommend chilling them in the fridge for an hour or two, for easier removal.\nRun a thin sharp knife or a small offset spatula around the edges of each cookie to help you remove them. Dust with powdered sugar, if desired.\nVideo\nNotes\n*I typically do not use paper liners and I have never had any problem getting these out of the pan. If you’d prefer to use liners feel free to do so. It does make for easier cleanup.\nPan size : If you’d like to make these cookies larger (closer to the Costco size) use a jumbo muffin pan. You will get about 7 large cookies. Fill each of the seven greased cups with 3-tablespoons of crumbs, press into an even layer. Top with one heaping tablespoon of jam, spread into an even layer but don’t go all the way to the edges. Sprinkle remaining crumbs on top. Bake time is 20-23 minutes.\nStoring : Store tightly covered at room temperature for up to three days or freeze for up to 3 months. Serve at room temperature.\nNutrition\nCalories: 196 kcal | Carbohydrates: 30 g | Protein: 2 g | Fat: 8 g | Saturated Fat: 5 g | Polyunsaturated Fat: 1 g | Monounsaturated Fat: 2 g | Trans Fat: 1 g | Cholesterol: 20 mg | Sodium: 116 mg | Potassium: 33 mg | Fiber: 1 g | Sugar: 16 g | Vitamin A: 236 IU | Vitamin C: 2 mg | Calcium: 9 mg | Iron: 1 mg\nNutritional Information is an estimate based on third-party calculations and may vary based on products used and serving sizes.\nTried this recipe? Leave a comment and rating below!\nMore Cookie Recipes\nChunky Salted Peanut Cookies\nOatmeal Chocolate Chip Cookies\nFudgy Chocolate Cookie Bars\nOatmeal Chocolate Chip Bars with Cream Cheese Frosting\nComments\n4.97 from 78 votes ( 34 ratings without comment )\nLeave a Reply Cancel reply\ncan I use raspberry preserves instead?\nReply\nSure! Enjoy!\nReply\n« Older Comments",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://celebratingsweets.com/raspberry-crumble-cookies/"
+}

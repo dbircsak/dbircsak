@@ -1,0 +1,110 @@
+{
+  "recipe_id": "a1ddf4475d0175dd",
+  "source_url": "https://juliasalbum.com/ravioli-with-spinach-artichokes-capers-sun-dried-tomatoes/",
+  "boards": [
+    "Food"
+  ],
+  "pins": [
+    {
+      "board": "Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909832301122/",
+      "pin_title": "This may contain: pasta with chicken, spinach and sun dried tomatoes"
+    }
+  ],
+  "collected_at": "2026-12-19T05:56:49.014589+00:00",
+  "page_title": "Italian Ravioli with Spinach, Artichokes, Capers, Sun-Dried Tomatoes - Julia's Albummenu iconFacebookInstagramPinterestsubscribesearch iconFacebookInstagramPinterest",
+  "publisher": "Julia's Album",
+  "canonical_hint": "https://juliasalbum.com/ravioli-with-spinach-artichokes-capers-sun-dried-tomatoes/",
+  "recipe_data": [
+    {
+      "name": "Italian Ravioli with Spinach, Artichokes, Capers, Sun-Dried Tomatoes",
+      "description": "Italian Ravioli with Spinach, Artichokes, Capers, Sun-Dried Tomatoes. The vegetables are sautéed in garlic and olive oil.&nbsp; &nbsp;Meatless, refreshing,&nbsp;Mediterranean style pasta recipe that doesn't need any meat - this meal will keep you full!",
+      "author": {
+        "@id": "https://juliasalbum.com/#/schema/person/fc71aa90e6cd8f959a39df193fcd9b3c"
+      },
+      "recipeIngredient": [
+        "8 oz ravioli (use cheese ravioli or pesto ravioli)",
+        "2 tablespoons olive oil",
+        "1/4 cup sun-dried tomatoes (chopped)",
+        "1 cup artichoke hearts (chopped)",
+        "4 cloves garlic (minced)",
+        "3 tablespoons capers (drained)",
+        "1/2 teaspoon Italian seasoning",
+        "2 cups spinach ( fresh)",
+        "1 tablespoon olive oil (and more (if desired))",
+        "1/4 cup Parmesan cheese (shredded)"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Cook ravioli until al dente.&nbsp; Drain.&nbsp;&nbsp;",
+          "name": "Cook ravioli until al dente.&nbsp; Drain.&nbsp;&nbsp;",
+          "url": "https://juliasalbum.com/ravioli-with-spinach-artichokes-capers-sun-dried-tomatoes/#wprm-recipe-10513-step-0-0"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "In a large skillet, heat 2 tablespoons of olive oil on medium heat.  Add chopped sun-dried tomatoes, chopped artichokes, minced garlic, capers, Italian seasoning and cook for 2 minutes.  Add fresh spinach, and continue cooking and stirring until the spinach wilts.  ",
+          "name": "In a large skillet, heat 2 tablespoons of olive oil on medium heat.  Add chopped sun-dried tomatoes, chopped artichokes, minced garlic, capers, Italian seasoning and cook for 2 minutes.  Add fresh spinach, and continue cooking and stirring until the spinach wilts.  ",
+          "url": "https://juliasalbum.com/ravioli-with-spinach-artichokes-capers-sun-dried-tomatoes/#wprm-recipe-10513-step-0-1"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "To the skillet with sautéed vegetables, on medium-low heat, add cooked ravioli, 1 tablespoon of olive oil, and stir.&nbsp; The dish should be salty enough from capers.&nbsp; &nbsp;If it's not, add more salt (or capers), if needed.",
+          "name": "To the skillet with sautéed vegetables, on medium-low heat, add cooked ravioli, 1 tablespoon of olive oil, and stir.&nbsp; The dish should be salty enough from capers.&nbsp; &nbsp;If it's not, add more salt (or capers), if needed.",
+          "url": "https://juliasalbum.com/ravioli-with-spinach-artichokes-capers-sun-dried-tomatoes/#wprm-recipe-10513-step-0-2"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "When serving, top with shredded Parmesan cheese.&nbsp;&nbsp;",
+          "name": "When serving, top with shredded Parmesan cheese.&nbsp;&nbsp;",
+          "url": "https://juliasalbum.com/ravioli-with-spinach-artichokes-capers-sun-dried-tomatoes/#wprm-recipe-10513-step-0-3"
+        }
+      ],
+      "prepTime": "PT15M",
+      "cookTime": "PT15M",
+      "totalTime": "PT30M",
+      "recipeYield": [
+        "4",
+        "4 people"
+      ],
+      "recipeCategory": [
+        "Main Course"
+      ],
+      "recipeCuisine": [
+        "Italian",
+        "Mediterranean"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "calories": "389 kcal",
+        "carbohydrateContent": "32 g",
+        "proteinContent": "13 g",
+        "fatContent": "24 g",
+        "saturatedFatContent": "5 g",
+        "cholesterolContent": "35 mg",
+        "sodiumContent": "836 mg",
+        "fiberContent": "4 g",
+        "sugarContent": "4 g",
+        "unsaturatedFatContent": "9 g",
+        "servingSize": "1 serving"
+      },
+      "image": [
+        "https://juliasalbum.com/wp-content/uploads/2018/03/italian-ravioli-with-sun-dried-tomatoes-artichokes-capers-and-parmesan-cheese.jpg",
+        "https://juliasalbum.com/wp-content/uploads/2018/03/italian-ravioli-with-sun-dried-tomatoes-artichokes-capers-and-parmesan-cheese-500x500.jpg",
+        "https://juliasalbum.com/wp-content/uploads/2018/03/italian-ravioli-with-sun-dried-tomatoes-artichokes-capers-and-parmesan-cheese-500x375.jpg",
+        "https://juliasalbum.com/wp-content/uploads/2018/03/italian-ravioli-with-sun-dried-tomatoes-artichokes-capers-and-parmesan-cheese-480x270.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://juliasalbum.com/wp-content/uploads/2018/03/italian-ravioli-with-sun-dried-tomatoes-artichokes-capers-and-parmesan-cheese.jpg",
+    "https://juliasalbum.com/wp-content/uploads/2018/03/italian-ravioli-with-sun-dried-tomatoes-artichokes-capers-and-parmesan-cheese-500x500.jpg",
+    "https://juliasalbum.com/wp-content/uploads/2018/03/italian-ravioli-with-sun-dried-tomatoes-artichokes-capers-and-parmesan-cheese-500x375.jpg",
+    "https://juliasalbum.com/wp-content/uploads/2018/03/italian-ravioli-with-sun-dried-tomatoes-artichokes-capers-and-parmesan-cheese-480x270.jpg",
+    "https://juliasalbum.com/wp-content/uploads/2018/03/italian-ravioli-with-sun-dried-tomatoes-spinach-and-artichokes.jpg"
+  ],
+  "page_text": "1.1M shares\nPinterest 1.1M\nFacebook 9.7K\nJump to Recipe Print Save Saved!\nItalian Ravioli with Spinach, Artichokes, Capers, Sun-Dried Tomatoes. The vegetables are sautéed in olive oil. Meatless, refreshing, Mediterranean-style pasta recipe that doesn't need any meat!\nWhat kind of ravioli to use?\nFor this recipe, I used store-bought ravioli stuffed with pesto. You can use ravioli stuffed with anything! You can also use cheese stuffed ravioli, veggie stuffed ravioli, or pretty much any kind of ravioli you see in the store. You can make your own ravioli if you like too.\nBack in the day, I used to make my own homemade Italian-style ravioli from scratch, such as these spinach and goat cheese ravioli or these delicious spinach and ricotta cheese ravioli .\nWhat makes this recipe work?\nTo make ravioli taste delicious and not boring or bland, you have to make sure the ravioli is accompanied by something that enhances its flavor , such as a delicious sauce or a bed of vegetables. In this case, I sautéed chopped sun-dried tomatoes, chopped artichokes, capers, and spinach in olive oil and garlic and then added cooked ravioli into all of this deliciousness.\nThe recipe takes only 30 minutes from start to finish. Easy and fast is always good!\nYou can use any type of ravioli you like. Stuffed with anything. Store-bought or homemade. Any ravioli will work in this recipe.\nThese Italian ravioli taste so good and look amazing on a plate. Great presentation (that's easy to make) never hurts!\nIngredients needed for this Italian ravioli recipe:\nstore-bought ravioli (cheese ravioli, or pesto ravioli)\nolive oil\nsun-dried tomatoes\nartichoke hearts\ncapers\ngarlic\nItalian seasoning\nspinach, fresh\nParmesan cheese, shredded\nHow to make Italian ravioli:\n1) Cook store-purchased ravioli until al dente . Drain.\n2) Heat 2 tablespoons of olive oil on medium heat in a large skillet. Add chopped sun-dried tomatoes, chopped artichokes, capers, minced garlic, Italian seasoning, and cook for 2 minutes . Add fresh spinach, and continue cooking and stirring until the spinach wilts.\n3) To the skillet with sautéed vegetables, on medium-low heat, add cooked ravioli, 1 tablespoon of olive oil, and stir. The dish should be salty enough from capers . Sprinkle with shredded Parmesan cheese when serving.\nEasy recipe\nI love spinach and artichokes, and I knew they would make a great combination with ravioli. And, capers and sun-dried tomatoes always make pasta recipes even more delicious.\nIt's such an easy recipe, especially if you buy high-quality, pre-made ravioli in the store - and there are plenty of choices these days. Just dress them up with these sautéed vegetables, and you have a delicious dinner that everybody will enjoy. This Italian ravioli recipe tastes like something from the Mediterranean restaurant: pasta, veggies, olive oil, and garlic. What's not to like?\nWhile store-bought ravioli work great in this recipe, you can always make your own ravioli and use your own homemade ravioli with this recipe as well.\nI've made 3 different types of ravioli completely from scratch in my own kitchen in the past and published the recipes with detailed instructions on this blog. I used ravioli mold to make my own homemade ravioli but you can use your own favorite ravioli-making tool. See the recipes below.\nHomemade ravioli recipes:\nI made these ravioli completely from scratch (made my own ravioli dough, ravioli filling, etc.) - see 3 recipes below:\nRavioli with spinach and ricotta cheese filling, in tomato cream sauce\nRavioli with Goat Cheese and Spinach filling in a delicious creamy Mushroom and Parmesan sauce\nPumpkin Ravioli with brown butter sauce and pecans\nOther ravioli recipes you might like\nIf you enjoyed this Italian ravioli recipe, you might enjoy these recipes that you can make with store-bought ravioli, as well:\nMushroom Ravioli with Spinach\nChicken Ravioli Skillet with Basil Pesto and Veggies\nButternut Squash Ravioli with Brown Butter Sauce and Pecans\n4.73 from 1069 votes\nItalian Ravioli with Spinach, Artichokes, Capers, Sun-Dried Tomatoes\nItalian Ravioli with Spinach, Artichokes, Capers, Sun-Dried Tomatoes. The vegetables are sautéed in garlic and olive oil. Meatless, refreshing, Mediterranean style pasta recipe that doesn't need any meat - this meal will keep you full!\nPrint Recipe Pin Recipe Save Recipe Saved!\nPrep Time 15 minutes mins\nCook Time 15 minutes mins\nTotal Time 30 minutes mins\nCourse Main Course\nCuisine Italian, Mediterranean\nServings 4 people\nCalories per serving 389 kcal\nAuthor: Julia\nIngredients\n8 oz ravioli use cheese ravioli or pesto ravioli\n2 tablespoons olive oil\n¼ cup sun-dried tomatoes chopped\n1 cup artichoke hearts chopped\n4 cloves garlic minced\n3 tablespoons capers drained\n½ teaspoon Italian seasoning\n2 cups spinach fresh\n1 tablespoon olive oil and more (if desired)\n¼ cup Parmesan cheese shredded\nUS Customary - Metric\nCook Mode Prevent your screen from going dark\nInstructions\nCook ravioli until al dente. Drain.\nIn a large skillet, heat 2 tablespoons of olive oil on medium heat. Add chopped sun-dried tomatoes, chopped artichokes, minced garlic, capers, Italian seasoning and cook for 2 minutes. Add fresh spinach, and continue cooking and stirring until the spinach wilts.\nTo the skillet with sautéed vegetables, on medium-low heat, add cooked ravioli, 1 tablespoon of olive oil, and stir. The dish should be salty enough from capers. If it's not, add more salt (or capers), if needed.\nWhen serving, top with shredded Parmesan cheese.\nNutrition\nNutrition Information\nItalian Ravioli with Spinach, Artichokes, Capers, Sun-Dried Tomatoes\nAmount per Serving\nCalories\n389\n% Daily Value*\nFat\n24\ng\n37\n%\nSaturated Fat\n5\ng\n31\n%\nPolyunsaturated Fat\n1\ng\nMonounsaturated Fat\n8\ng\nCholesterol\n35\nmg\n12\n%\nSodium\n836\nmg\n36\n%\nPotassium\n343\nmg\n10\n%\nCarbohydrates\n32\ng\n11\n%\nFiber\n4\ng\n17\n%\nSugar\n4\ng\n4\n%\nProtein\n13\ng\n26\n%\nVitamin A\n2028\nIU\n41\n%\nVitamin C\n19\nmg\n23\n%\nCalcium\n130\nmg\n13\n%\nIron\n8\nmg\n44\n%\n* Percent Daily Values are based on a 2000 calorie diet.\nNutrition Disclaimer:\nThe nutritional information on this website is only an estimate and is provided for convenience and as a courtesy only. The accuracy of the nutritional information for any recipe on this site is not guaranteed. It should not be used as a substitute for a professional nutritionist’s advice.\nKeyword how to make ravioli, Italian ravioli, ravioli\n« Bacon and Mushroom Smothered Pork Chops\nItalian Salad with Chicken, Spinach, Artichokes »\n1.1M shares\nPinterest 1.1M\nFacebook 9.7K\nReader Interactions\nComments\nSubmit your question or provide a review of the recipe + star rating RIGHT HERE. Cancel reply\nI made this for myself tonite, cut ingredient list in half. Used 4 large Pastosa cheese ravioli. Very tasty. Definitely needs salt. On the dry side, needs more oil. If I were making this for 4, I would double+ the ingredients.\nReply\nThank you for the helpful feedback, Maria! I’d also suggest reserving a little pasta cooking water to toss with the ravioli at the end, along with an extra drizzle of olive oil.\nReply\nWhat kind of artichokes? canned, can you buy fresh?\nReply\nHi Barb! I used Seggiano Roasted Artichoke Hearts marinated in extra virgin olive oil. ❤️\nReply\nAre the artichokes marinated?\nReply\nHi Terrie! Yes! I use **Seggiano Roasted Artichoke Hearts** (the name of the brand), which are marinated with herbs and seasonings and packed in extra virgin olive oil. They're incredibly flavorful and work beautifully in this ravioli recipe!\nReply\nThe Ravioli with sun-dried tomatoes, artichokes and capers are very delicious. And they are easily prepared. They will definitely become one of my go-to recipes. My friends who were invited for dinner subsequently subscribed to Julia’s Album.\nReply\nEva, this made me smile — how fun that your friends enjoyed it enough to subscribe! ❤️ That’s the best kind of compliment. ❤️ Really appreciate you making the recipe and passing it along! 🙂\nReply\nGreat Recipe. I was looking for something other than tomato base. I followed the recipe exactly. We loved it. Will definitely make again. Thank you.\nReply\nI am so glad you loved this combo! I personally prefer it to the tomato base as it can be a bit too acidic. Thank you for your 5-star review! 🙂\nReply\nDelicious! I've sauteed some mushrooms (just because I had them in the fridge and wanted to use them) first then continued with the recipe. Thank you for sharing your recipe!\nReply\nThank you for your wonderful review, Roxana! 🙂 I love the addition of mushrooms! 🙂\nReply\nI made this tonight for dinner and my husband and I both loved it! I added sliced cremini mushrooms and they were delicious in the dish. I’m thinking of adding pignolia nuts the next time I make this!\nReply\nHi Diana! So happy you both loved it!! 🙂 Cremini mushrooms sound so good in there, and pine nuts will be a perfect addition next time!\nReply\nThis sounds amazing. I’m having friends over in a couple of days and want to make this dish. I would like to visit with them and then be ready for the meal without having to do a lot of cooking in front of them. Could I make the sauce (without putting in the spinach), refrigerate it, then reheat and add the spinach?\nReply\nHi Nancy! That sounds like a great plan! Here is what I recommend:\nMake the sauce ahead, then cook the ravioli the day of (or cook it in advance too) and add the spinach right before serving. It takes just a few minutes and keeps the texture and color at their best.\nReply\n« Older Comments",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://juliasalbum.com/ravioli-with-spinach-artichokes-capers-sun-dried-tomatoes/"
+}

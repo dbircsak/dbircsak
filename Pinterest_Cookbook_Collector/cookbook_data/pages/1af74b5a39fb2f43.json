@@ -1,0 +1,120 @@
+{
+  "recipe_id": "1af74b5a39fb2f43",
+  "source_url": "https://www.cleverlysimple.com/the-best-gingerbread-cookies-recipe/",
+  "boards": [
+    "Desserts"
+  ],
+  "pins": [
+    {
+      "board": "Desserts",
+      "pin_url": "https://www.pinterest.com/pin/183169909835842711/",
+      "pin_title": "The Best Gingerbread Cookies"
+    }
+  ],
+  "collected_at": "2026-12-19T05:56:24.991090+00:00",
+  "page_title": "Gingerbread Cookies - Cleverly SimpleExpandExpandExpandExpandExpandSearchsearchSearchSearchPreviousContinue",
+  "publisher": "Cleverly Simple",
+  "canonical_hint": "https://www.cleverlysimple.com/the-best-gingerbread-cookies-recipe/",
+  "recipe_data": [
+    {
+      "name": "The Best Gingerbread Cookies Recipe",
+      "description": "These gingerbread cookies are incredibly soft, flavorful, and packed with spices like cinnamon, cloves, and ginger. Plus, they&#39;re perfectly dense and taste great even without any icing on top! ",
+      "author": {
+        "@id": "https://www.cleverlysimple.com/#/schema/person/2bd1aca29e876549f1b595e225ec2b71"
+      },
+      "recipeIngredient": [
+        "2/3 cup canola oil",
+        "1/4 cup blackstrap molasses",
+        "1 cup dark brown sugar (or light brown sugar)",
+        "2 large eggs",
+        "3 cups all-purpose flour",
+        "2 teaspoons ground cinnamon",
+        "2 teaspoons ground ginger",
+        "1 teaspoon ground cloves",
+        "1 teaspoon baking soda",
+        "1/2 teaspoon salt"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Whisk together the flour, spices, soda and salt. Set aside.",
+          "name": "Whisk together the flour, spices, soda and salt. Set aside.",
+          "url": "https://www.cleverlysimple.com/the-best-gingerbread-cookies-recipe/#wprm-recipe-83084-step-0-0"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Using a mixer, mix the oil, molasses and brown sugar together. Then, using the same wet bowl, mix in the eggs, one at a time.",
+          "name": "Using a mixer, mix the oil, molasses and brown sugar together. Then, using the same wet bowl, mix in the eggs, one at a time.",
+          "url": "https://www.cleverlysimple.com/the-best-gingerbread-cookies-recipe/#wprm-recipe-83084-step-0-1"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Next, slowly stir in your bowl of the flour mixture into the mixer bowl of wet ingredients.  Add one cup at a time to make it easy for you.",
+          "name": "Next, slowly stir in your bowl of the flour mixture into the mixer bowl of wet ingredients.  Add one cup at a time to make it easy for you.",
+          "url": "https://www.cleverlysimple.com/the-best-gingerbread-cookies-recipe/#wprm-recipe-83084-step-0-2"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "The dough will still be quite sticky. Place the dough onto a heavily floured surface and with floured hands, work in more flour with your hands until the dough is no longer sticky.",
+          "name": "The dough will still be quite sticky. Place the dough onto a heavily floured surface and with floured hands, work in more flour with your hands until the dough is no longer sticky.",
+          "url": "https://www.cleverlysimple.com/the-best-gingerbread-cookies-recipe/#wprm-recipe-83084-step-0-3"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Wrap the dough in plastic wrap and refrigerate for at least 3 hours but it's best to leave in refrigerator overnight.",
+          "name": "Wrap the dough in plastic wrap and refrigerate for at least 3 hours but it's best to leave in refrigerator overnight.",
+          "url": "https://www.cleverlysimple.com/the-best-gingerbread-cookies-recipe/#wprm-recipe-83084-step-0-4"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Preheat oven to 350˚ F.  On a lightly floured surface, roll out dough 1/4 inch thick and cut out!  Bake for 8 minutes on ungreased cookie sheets until just starting to crack.  Let cool for 2 minutes before removing from cookie sheet.",
+          "name": "Preheat oven to 350˚ F.  On a lightly floured surface, roll out dough 1/4 inch thick and cut out!  Bake for 8 minutes on ungreased cookie sheets until just starting to crack.  Let cool for 2 minutes before removing from cookie sheet.",
+          "url": "https://www.cleverlysimple.com/the-best-gingerbread-cookies-recipe/#wprm-recipe-83084-step-0-5"
+        }
+      ],
+      "prepTime": "PT200M",
+      "cookTime": "PT8M",
+      "recipeYield": [
+        "24"
+      ],
+      "recipeCategory": [
+        "Dessert"
+      ],
+      "recipeCuisine": [
+        "American"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "servingSize": "1 cookie",
+        "calories": "164 kcal",
+        "sugarContent": "12 g",
+        "sodiumContent": "104 mg",
+        "fatContent": "7 g",
+        "saturatedFatContent": "1 g",
+        "transFatContent": "0.03 g",
+        "carbohydrateContent": "24 g",
+        "fiberContent": "1 g",
+        "proteinContent": "2 g",
+        "cholesterolContent": "16 mg",
+        "unsaturatedFatContent": "6 g"
+      },
+      "image": [
+        "https://www.cleverlysimple.com/wp-content/uploads/2015/11/gingerbread-cookies-5-1.jpg",
+        "https://www.cleverlysimple.com/wp-content/uploads/2015/11/gingerbread-cookies-5-1-500x500.jpg",
+        "https://www.cleverlysimple.com/wp-content/uploads/2015/11/gingerbread-cookies-5-1-500x375.jpg",
+        "https://www.cleverlysimple.com/wp-content/uploads/2015/11/gingerbread-cookies-5-1-480x270.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://www.cleverlysimple.com/wp-content/uploads/2015/11/gingerbread-cookies-5-1.jpg",
+    "https://www.cleverlysimple.com/wp-content/uploads/2015/11/gingerbread-cookies-5-1-500x500.jpg",
+    "https://www.cleverlysimple.com/wp-content/uploads/2015/11/gingerbread-cookies-5-1-500x375.jpg",
+    "https://www.cleverlysimple.com/wp-content/uploads/2015/11/gingerbread-cookies-5-1-480x270.jpg",
+    "https://www.cleverlysimple.com/wp-content/uploads/2015/11/gingerbread-cookies-4.jpg"
+  ],
+  "page_text": "These gingerbread cookies are incredibly soft, flavorful, and packed with spices like cinnamon, cloves, and ginger. Plus, they’re perfectly dense and taste great even without any icing on top!\nI may earn a small commission from links in this post. Disclosure policy\nThese gingerbread cookies are great even without icing, softer than other gingerbread cookies for the perfect bite every time. They’re a must-try for anyone who loves the classic gingerbread flavor in a cookie that’s not too hard or too soft.\nIf you’re a fan of gingerbread cookies, you’ll also love my recipes for ginger snap cookies and vintage molasses cookies . They all share that wonderful spicy-sweet flavor that’s perfect for the holidays.\nI tested this recipe over and over until I found the perfect spiced flavor and texture. This family favorite will not disappoint!\nWhy I Love This Recipe\nNot Your Typical Gingerbread: This recipe does not produce your typical snappy crunch gingerbread that makes for sturdy walls in a decorated house.\nPerfectly Soft: Instead, they are slightly crunchy on the outside and soft and moist on the inside – just as I prefer a cookie to be.\nNo Butter Needed: This recipe doesn’t require any butter or shortening. Instead, it uses a unique combination of canola oil and blackstrap molasses for a healthier option without sacrificing flavor.\nFamily Favorite: These gingerbread cookies have the perfect amount of spice without being overpoweringly gingery. My kids love them, and they’re a hit with the whole family!\nKey Ingredients\nCanola Oil: This will be used as the main fat in our recipe, providing a moist and tender texture to our gingerbread cookies. The unique blending of canola oil and blackstrap molasses is what makes our cookies stand out.\nBlackstrap Molasses: It will add a rich, robust flavor and a deep, dark color to our gingerbread cookies. Its unique flavor is not overpoweringly sweet, which pairs perfectly with the icing.\nDark Brown Sugar: This will sweeten our cookies and also add a hint of molasses flavor, complement the blackstrap molasses, and keep the cookies moist.\nEggs: They will act as a binding agent in our recipe, holding all the ingredients together, and also add a bit of structure to the cookies.\nAll-Purpose Flour: This is the base of our cookie dough, providing the structure for our cookies.\nGround Cinnamon, Ground Ginger, Ground Cloves: These spices will give our gingerbread cookies their signature warm, cozy flavor. The spice is there, but not overpoweringly strong, making them perfect for kids.\nSalt: It will enhance the flavors of the other ingredients in our recipe, making the cookies more flavorful overall.\nEquipment\nMixer: You’ll need a stand mixer or a handheld mixer to blend the oil, molasses, brown sugar, and eggs, as well as to incorporate the flour mixture into the wet ingredients.\nRolling Pin: This is essential for rolling out the gingerbread cookie dough to a 1/4 inch thickness before using cookie cutters to cut out your shapes.\nCookie Cutters: These are used to cut the gingerbread cookie dough into your desired shapes before baking.\nHow to Make Gingerbread Cookies\nPreparation\nFirst, gather all your ingredients and make sure they are at room temperature. This will help them combine more easily and evenly.\nStep 1 – Prepare the Dry Ingredients\nStart by whisk together the flour, ground ginger, ground cinnamon, baking soda, and salt. Once they are well combined, set this dry mixture aside.\nStep 2 – Mix the Wet Ingredients\nIn a separate bowl, using a hand mixer, combine the vegetable oil, molasses, and brown sugar. Once these are mixed, add the eggs one at a time, mixing well after each addition.\nStep 3 – Combine the Ingredients\nNow, slowly add the dry flour mixture to the wet ingredients in the mixer bowl. To make this easier, add the flour mixture one cup at a time. The dough will be quite sticky at this stage.\nStep 4 – Kneading the Dough\nFlour a clean, flat surface and your hands. Turn the sticky dough out onto the floured surface and knead it, adding more flour as needed, until the dough is no longer sticky.\nStep 5 – Chill the Dough\nOnce the dough reaches the right consistency, wrap it in plastic wrap and refrigerate it. It’s best to leave the dough in the refrigerator overnight, but it should be chilled for at least 3 hours.\nStep 6 – Preheat the Oven and Roll the Dough\nAfter the dough has chilled, preheat your oven to 350˚ F. On a lightly floured surface, roll out the dough to a 1/4 inch thickness.\nStep 7 – Cut the Cookies\nUse cookie cutters to cut the rolled-out dough into your desired shapes. Place the cut cookies on ungreased baking sheets.\nStep 8 – Bake the Cookies\nPlace the baking sheets in the preheated oven and bake the cookies for 8 minutes. You’ll know they’re ready when they just start to crack.\nStep 9 – Cool and Serve\nAfter baking, let the cookies cool on the baking sheets for 2 minutes before transferring them to a wire rack to cool completely. Once cooled, the cookies are ready to serve. Enjoy your delicious, homemade gingerbread cookies!\nExpert Tip\nTo ensure your gingerbread cookies have the perfect texture, don’t skip the step of refrigerating the dough. Chilling it for at least 3 hours (or, even better, overnight) allows the flavors to develop and makes the dough easier to handle when it’s time to roll and cut out your cookies.\nHow to Make Gingerbread Cookies Video\nRecipe Variations\nIcing: Instead of just dusting with powdered sugar, you can also try spreading or decorating with vanilla icing after the cookies have cooled.\nThicker Cookies: If you prefer your gingerbread cookies on the thicker side, roll out the dough to 1/2 inch thickness instead of 1/4 inch.\nWhat to Serve With\nThese gingerbread cookies are a classic holiday treat and are perfect for serving at festive gatherings. You can serve them with a glass of cold milk for a delicious afternoon snack.\nIf you’re hosting a holiday party, you can also include these cookies in your dessert spread. They pair well with a hot cup of coffee or tea.\nThese gingerbread cookies also make a great homemade gift. You can package them in a decorative tin or box and give them to your friends and family.\nMake Ahead Instructions\nPreparing and freezing the dough is an easy way to prep ahead. You can pop the dough in a freezer bag and store it in the freezer for up to 3 months. Allow it to thaw completely before rolling, cutting, and baking.\nRecipe FAQs\nWhat kind of molasses do you use for gingerbread cookies?\nUsing blackstrap molasses gives a more robust flavor to the cookies. Because it is more concentrated, I suggest using it for this recipe to bring out the bold flavors.\nWhy are my gingerbread cookies spreading?\nIf your dough is not fully chilled, it can alter your finished product. For this recipe, we recommend chilling for at least 3 hours, but overnight is best.\nDo you decorate gingerbread cookies before or after baking?\nThe cookies need to be cool before adding any icing. If it’s added when the cookie is warm, the icing will melt, and you won’t have those nice tight white lines on your gingerbread men if you choose to add icing.\nStoring and Reheating\nStoring: After baking, let the gingerbread cookies cool completely. Store them in an airtight container at room temperature for up to 1 wees.\nFreezing: You can also freeze the dough. After you cut out the cookies, place them on a baking sheet and freeze until solid. Then transfer them to a freezer bag or airtightly sealed container. They can be frozen for up to 3 months.\nThaw: When you’re ready to bake, simply let the dough thaw in the refrigerator. Once it’s completely thawed, roll and cut the cookies as usual.\nMore Cookie Recipes You’ll Enjoy\nAlmond Thumbprint Cookies with Jelly\nChewy Maple Cookies\nCranberry Biscotti Recipe\nButter Brickle Cookies\nServing Size\nWhat to Expect: This gingerbread cookie recipe yields about 2 dozen deliciously spiced cookies.\nHow to Scale: If you want to make more than 2 dozen cookies, you can double the recipe. Just make sure your mixing bowl is large enough to accommodate the increased volume of ingredients. Follow the rest of the instructions as directed, and you’ll have twice the number of tasty gingerbread cookies.\nWant to save this recipe?\nEnter your email & I’ll send it to your inbox. Plus, get great new recipes from me every week!\nCreated by: Lynette Rice\nThe Best Gingerbread Cookies Recipe\nCourse Dessert\nCuisine American\nPrep Time 3 hours hours 20 minutes minutes\nCook Time 8 minutes minutes\nServings 24\nPrint\nPin\nRate\nAdd to Preferred Sources\n24\nThese gingerbread cookies are incredibly soft, flavorful, and packed with spices like cinnamon, cloves, and ginger. Plus, they're perfectly dense and taste great even without any icing on top!\nVideo\nIngredients\n1x 2x 3x\n▢ 2/3 cup canola oil\n▢ 1/4 cup blackstrap molasses\n▢ 1 cup dark brown sugar or light brown sugar\n▢ 2 large eggs\n▢ 3 cups all-purpose flour\n▢ 2 teaspoons ground cinnamon\n▢ 2 teaspoons ground ginger\n▢ 1 teaspoon ground cloves\n▢ 1 teaspoon baking soda\n▢ 1/2 teaspoon salt\nInstructions\nWhisk together the flour, spices, soda and salt. Set aside.\nUsing a mixer, mix the oil, molasses and brown sugar together. Then, using the same wet bowl, mix in the eggs, one at a time.\nNext, slowly stir in your bowl of the flour mixture into the mixer bowl of wet ingredients. Add one cup at a time to make it easy for you.\nThe dough will still be quite sticky. Place the dough onto a heavily floured surface and with floured hands, work in more flour with your hands until the dough is no longer sticky.\nWrap the dough in plastic wrap and refrigerate for at least 3 hours but it’s best to leave in refrigerator overnight.\nPreheat oven to 350˚ F. On a lightly floured surface, roll out dough 1/4 inch thick and cut out! Bake for 8 minutes on ungreased cookie sheets until just starting to crack. Let cool for 2 minutes before removing from cookie sheet.\nNotes\nBlackstrap Molasses: Using blackstrap gives a more robust flavor to the cookies. Because it is more concentrated we suggest using it for this recipe to bring out the bold flavors.\nExpert Tip: Make sure to fully chill the dough before rolling out and cutting. If your cookies start to spread too much, it’s because they were not chilled long enough. To help with this, chill the dough overnight. Also, chill the dough in the refrigerator in between batches of rolling out.\nMake Ahead: Preparing and freezing the dough is an easy way to prep ahead. You can pop the dough in a freezer bag and store it in the freezer for up to 3 months. Allow it to thaw completely before rolling, cutting, and baking.\nStoring: After baking, let the gingerbread cookies cool completely. Store them in an airtight container at room temperature for up to 1 wees.\nFreezing: You can also freeze the dough. After you cut out the cookies, place them on a baking sheet and freeze until solid. Then transfer them to a freezer bag or airtightly sealed container. They can be frozen for up to 3 months.\nThaw: When you’re ready to bake, simply let the dough thaw in the refrigerator. Once it’s completely thawed, roll and cut the cookies as usual.\nOptional Decorating: Sprinkle with powdered sugar while warm. Let fully cool before decorating with icing.\nNutrition\nServing: 1 cookie | Calories: 164 kcal | Carbohydrates: 24 g | Protein: 2 g | Fat: 7 g | Saturated Fat: 1 g | Polyunsaturated Fat: 2 g | Monounsaturated Fat: 4 g | Trans Fat: 0.03 g | Cholesterol: 16 mg | Sodium: 104 mg | Potassium: 90 mg | Fiber: 1 g | Sugar: 12 g | Vitamin A: 23 IU | Vitamin C: 0.01 mg | Calcium: 22 mg | Iron: 1 mg\n*Nutrition provided is an estimate. It will vary based on specific ingredients used.\nThis recipe was originally published in 2015. It has been updated with more detailed instructions and more clear pictures. The recipe remains the same.\nMeredith Edwards\nMeredith is a pastor’s wife and stay-at-home mom living in NW Ohio and is the author and photographer of many recipes on Cleverly Simple. She loves to adapt recipes to her family’s eclectic tastes and is learning to provide nourishment for any bellies who walk through the door at a moment’s notice.\n4.61 from 76 votes ( 48 ratings without comment )\nLeave a Reply Cancel reply\n139 Comments\nSo glad you enjoy them! 😊\nReply\nGreat gingerbread taste! No need for icing or powdered sugar to decorate. It’s a family favorite and a tradition to make for the holidays.\nReply\nI had a similar experience to Mary. The dough before chilling was more like brownie batter. I was stressed! I don’t compress the flour when I measure it. That’s where I think the problem was. Can you add weight measurements for the flour? Most of us have kitchen scales these days. In the end, with generous flouring during rolling, they turned out fine. The flavor is excellent.\nReply\nI’m sorry your dough was too wet at first. I only use measuring cups, but 3 cups of flour is equal to 360 grams.\nReply\nSo I tried this out never made these with oil. Not sure where i went wrong but i felt the batter was very soft had to add another cup of flour and real knead it. I even kept it in the fridge over night. Is this common to have to add another cup of flour …..just curious? ive gone over & over the recipe and I did add everything in exact amts spooned the flour?\nthanks\nReply\nHi Mary! Did you make them with 2/3 cup oil as directed? The dough should not need another cup of flour beyond the 3 original cups. I’m not sure why they didn’t turn out for you if you followed the recipe exactly.\nReply\nHello! I couldn’t find the video recipe in the page, I’d like to see so I would understand better the instructions as it’s my first time doing gingerbread cookies! I can’t wait to try it! Thank you!\nReply\nHi! The video is embedded in the recipe card. You can play it from there. I will look at adding it to the post in the future when I update the page. Here’s the direct link to the recipe card: https://www.cleverlysimple.com/the-best-gingerbread-cookies-recipe/#wprm-recipe-container-83084 . The video can be found below the instructions. 🙂\nReply\nAbsolutely amazing gingerbread! The best I’ve ever made or eaten. I make them every year for Christmas.\nReply\nThank you, Jo!\nSo glad you enjoy the recipe 🙂\nReply\nOne of our favorite recipes.\nHow Can I use this recipe for gingerbread house.\nThank you\nReply\nHi Fran!\nThank you! This recipe makes a softer cookie, which might not work for the frame of a house. However, you can always try. I’ve never attempted it!\nReply\nI’m just about to make these and I don’t have blackstrap only regular molasses. I do use the same measurements of the blackstrap or I more of my reg molasses? thank you\nReply\nHi Mary!\nYou can sub regular molasses for blackstrap and use the same amount! However, it will alter the flavor of these cookie since blackstrap has a richer, more bitter flavor.\nReply",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://www.cleverlysimple.com/the-best-gingerbread-cookies-recipe/"
+}

@@ -1,0 +1,134 @@
+{
+  "recipe_id": "83e5214adf6449e3",
+  "source_url": "https://www.thekitchenmagpie.com/thick-chewy-white-chocolate-chip-macadamia-nut-cookies/",
+  "boards": [
+    "Desserts"
+  ],
+  "pins": [
+    {
+      "board": "Desserts",
+      "pin_url": "https://www.pinterest.com/pin/183169909829356091/",
+      "pin_title": "This may contain: white chocolate macadamia cookies stacked on top of each other with text overlay"
+    }
+  ],
+  "collected_at": "2026-12-19T05:56:38.281296+00:00",
+  "page_title": "Thick & Chewy White Chocolate Chip Macadamia Nut Cookies - The Kitchen Magpie",
+  "publisher": "The Kitchen Magpie",
+  "canonical_hint": "https://www.thekitchenmagpie.com/thick-chewy-white-chocolate-chip-macadamia-nut-cookies/",
+  "recipe_data": [
+    {
+      "name": "Thick and Chewy White Chocolate Macadamia Nut Cookies",
+      "description": "Nothing beats a white chocolate chip macadamia nut cookie for a treat. These buttery, chewy, and utterly decadent cookies are a must-bake!",
+      "author": {
+        "@id": "https://www.thekitchenmagpie.com/#/schema/person/9ce8d36af7140c71b42a0849f78a9e47"
+      },
+      "recipeIngredient": [
+        "2 1/4 cups all-purpose flour",
+        "1 teaspoon baking soda",
+        "1 teaspoon salt",
+        "3/4 cup butter",
+        "1 cup packed brown sugar",
+        "1/2 cup granulated sugar",
+        "2 teaspoons vanilla",
+        "2 large eggs",
+        "1 cup white chocolate chips",
+        "1 cup macadamia nuts (toasted if desired)"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Preheat your oven to 350 °F. Get out two baking sheets and line with parchment paper.",
+          "name": "Preheat your oven to 350 °F. Get out two baking sheets and line with parchment paper.",
+          "url": "https://www.thekitchenmagpie.com/thick-chewy-white-chocolate-chip-macadamia-nut-cookies/#wprm-recipe-44218-step-0-0"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Whisk together the flour, baking soda, and salt in a medium-sized bowl. Set aside.",
+          "name": "Whisk together the flour, baking soda, and salt in a medium-sized bowl. Set aside.",
+          "url": "https://www.thekitchenmagpie.com/thick-chewy-white-chocolate-chip-macadamia-nut-cookies/#wprm-recipe-44218-step-0-1"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "In a bowl attached to a stand mixer with the paddle attachment (or using a hand mixer), cream the butter and sugar until it’s light and fluffy. Beat in the eggs, one at a time, until fully incorporated. Mix in the vanilla.",
+          "name": "In a bowl attached to a stand mixer with the paddle attachment (or using a hand mixer), cream the butter and sugar until it’s light and fluffy. Beat in the eggs, one at a time, until fully incorporated. Mix in the vanilla.",
+          "url": "https://www.thekitchenmagpie.com/thick-chewy-white-chocolate-chip-macadamia-nut-cookies/#wprm-recipe-44218-step-0-2"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Slowly, on low speed, beat in the flour mixture until fully incorporated.",
+          "name": "Slowly, on low speed, beat in the flour mixture until fully incorporated.",
+          "url": "https://www.thekitchenmagpie.com/thick-chewy-white-chocolate-chip-macadamia-nut-cookies/#wprm-recipe-44218-step-0-3"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Once that is done, fold in the white chocolate chips and macadamia nuts by hand.",
+          "name": "Once that is done, fold in the white chocolate chips and macadamia nuts by hand.",
+          "url": "https://www.thekitchenmagpie.com/thick-chewy-white-chocolate-chip-macadamia-nut-cookies/#wprm-recipe-44218-step-0-4"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Drop by tablespoonful onto the prepared baking sheets. You can use a tablespoon-sized cookie scoop as well.",
+          "name": "Drop by tablespoonful onto the prepared baking sheets. You can use a tablespoon-sized cookie scoop as well.",
+          "url": "https://www.thekitchenmagpie.com/thick-chewy-white-chocolate-chip-macadamia-nut-cookies/#wprm-recipe-44218-step-0-5"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Bake in the preheated oven for 10-12 minutes, until golden brown and slightly underdone, checking to make sure that the edges are baked completely and the middle is almost baked through but not quite. Cool on the sheets completely.",
+          "name": "Bake in the preheated oven for 10-12 minutes, until golden brown and slightly underdone, checking to make sure that the edges are baked completely and the middle is almost baked through but not quite. Cool on the sheets completely.",
+          "url": "https://www.thekitchenmagpie.com/thick-chewy-white-chocolate-chip-macadamia-nut-cookies/#wprm-recipe-44218-step-0-6"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Store in an airtight container at room temperature for up to 5 days or freeze for up to 3 months.",
+          "name": "Store in an airtight container at room temperature for up to 5 days or freeze for up to 3 months.",
+          "url": "https://www.thekitchenmagpie.com/thick-chewy-white-chocolate-chip-macadamia-nut-cookies/#wprm-recipe-44218-step-0-7"
+        }
+      ],
+      "prepTime": "PT15M",
+      "cookTime": "PT15M",
+      "totalTime": "PT25M",
+      "recipeYield": [
+        "24",
+        "24 cookies"
+      ],
+      "recipeCategory": [
+        "Dessert"
+      ],
+      "recipeCuisine": [
+        "American"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "calories": "232 kcal",
+        "carbohydrateContent": "27 g",
+        "proteinContent": "3 g",
+        "fatContent": "13 g",
+        "saturatedFatContent": "6 g",
+        "cholesterolContent": "32 mg",
+        "sodiumContent": "204 mg",
+        "fiberContent": "1 g",
+        "sugarContent": "18 g",
+        "transFatContent": "0.2 g",
+        "unsaturatedFatContent": "7 g",
+        "servingSize": "1 serving"
+      },
+      "image": [
+        "https://www.thekitchenmagpie.com/wp-content/uploads/images/2024/07/WhiteChocolateMacadamiaNutCookies1.jpg",
+        "https://www.thekitchenmagpie.com/wp-content/uploads/images/2024/07/WhiteChocolateMacadamiaNutCookies1-500x500.jpg",
+        "https://www.thekitchenmagpie.com/wp-content/uploads/images/2024/07/WhiteChocolateMacadamiaNutCookies1-500x375.jpg",
+        "https://www.thekitchenmagpie.com/wp-content/uploads/images/2024/07/WhiteChocolateMacadamiaNutCookies1-480x270.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://www.thekitchenmagpie.com/wp-content/uploads/images/2024/07/WhiteChocolateMacadamiaNutCookies1.jpg",
+    "https://www.thekitchenmagpie.com/wp-content/uploads/images/2024/07/WhiteChocolateMacadamiaNutCookies1-500x500.jpg",
+    "https://www.thekitchenmagpie.com/wp-content/uploads/images/2024/07/WhiteChocolateMacadamiaNutCookies1-500x375.jpg",
+    "https://www.thekitchenmagpie.com/wp-content/uploads/images/2024/07/WhiteChocolateMacadamiaNutCookies1-480x270.jpg",
+    "https://www.thekitchenmagpie.com/wp-content/uploads/images/2024/07/WhiteChocolateMacadamiaNutCookies2.jpg"
+  ],
+  "page_text": "This post may contain affiliate links. Please read our privacy policy for additional information.\nWhite chocolate chip macadamia nut cookies are a favorite among many for good reason – they are my VERY favorite cookie when I want a decadent treat! These cookies are soft, rich, and chewy, with a slight crunch from the macadamia nuts. The macadamias add a buttery, nutty flavor that contrasts nicely with the flavor of the white chocolate chips.\nWhy I Think You’ll Love This Recipe\nThese cookies are ready to bake in 10 minutes and easy enough for kids to tackle (these are my daughter’s favorite cookies, so she makes them, as you can see!)\nLoaded up with macadamia nuts, these unique-tasting cookies are a decadent treat.\nEasy White Chocolate Macadamia Nut Cookies\nThese cookies are one of the few that are thick and chewy, and they are the epitome of comfort and indulgence, which makes for a great cookie. These cookies offer a unique twist with the added crunch of macadamia nuts, setting them apart from my other popular cookie choice, the classic thick and chewy chocolate chip cookie that readers can’t get enough of.\nWant to save this recipe?\nEnter your email and I’ll send it straight to your inbox, plus my best recipes!\nHow To Toast Macadamia Nuts\nToasting macadamia nuts in your oven helps bring out their bright, buttery flavor. Bake them on a cookie tray at 350°F for about 10 minutes, stirring every 1-2 minutes to ensure they do not burn. (they can burn fast!)They should be lightly browned and hot. Let them cool, then use them in the recipe.\nHow To Make Sure Your Cookies Don’t Stick\nLining a pan with parchment paper is always a great way to prevent sticking. You can re-use parchment paper several times if desired as well.If you want something more affordable and reusable, try silicone baking mats! Silicone baking mats can be heated up to 428°F in the oven and can be used for many years of baking.\nHow to Make White Chocolate Chip Macadamia Nut Cookies\nThese easy one-bowl cookies can be made quickly, and you can have them ready before your oven is done heating up!\nPreheat the oven to 350 °F. Cream the butter and sugar, add the eggs and vanilla, and then beat in the flour, baking soda, and salt.\nFold in the chocolate chips and macadamia nuts by hand.\nDrop by heaping tablespoon onto the baking sheets.\nBake at 350 for 10-12 minutes until golden brown.\nKarlynn’s Tips & Tricks\nMake these nice and thick using a two tablespoon cookie scoop. The normal single tablespoon cookie dough scoop ones are smaller but no less delicious!\nIf you want them even thicker, refrigerate the dough for 10-15 minutes before baking.\nWhite chocolate is great but not usually my first choice. However, when you pair it with these buttery vanilla cookies and luxuriously rich macadamia nuts, suddenly, I will eat several of these cookies and enjoy every bite!\nWho else would choose these as their top cookie?\nHappy baking!\nLove,\nKarlynn\nPeppermint Chocolate Coconut Macaroon Cookies\nChristmas Cookies\nCheesecake Chocolate Chip Cookies\nChocolate Chip Cookies\nToffee Crunch Cookies\nCookies\nNutella Stuffed Hazelnut Chocolate Chip Cookie Recipe\nChocolate Chip Cookies\nWant to save this recipe?\nEnter your email and I’ll send it straight to your inbox, plus my best recipes!\nThick and Chewy White Chocolate Macadamia Nut Cookies\nNothing beats a white chocolate chip macadamia nut cookie for a treat. These buttery, chewy, and utterly decadent cookies are a must-bake!\n5 from 17 votes\nPrep: 15 minutes mins\nCook: 15 minutes mins\nServings: 24 cookies\nCalories: 232\nBy: Karlynn Johnston\nPrint Pin Rate Save Saved Email yourself this recipe\nVideo\nEmail this recipe to yourself\nIncludes the full shopping list + 1-tap print link.\nIngredients\n1x 2x 3x\n▢ 2 1/4 cups all-purpose flour\n▢ 1 teaspoon baking soda\n▢ 1 teaspoon salt\n▢ 3/4 cup butter\n▢ 1 cup packed brown sugar\n▢ 1/2 cup granulated sugar\n▢ 2 teaspoons vanilla\n▢ 2 large eggs\n▢ 1 cup white chocolate chips\n▢ 1 cup macadamia nuts , toasted if desired\nInstructions\nPreheat your oven to 350 °F. Get out two baking sheets and line with parchment paper.\nWhisk together the flour, baking soda, and salt in a medium-sized bowl. Set aside.\nIn a bowl attached to a stand mixer with the paddle attachment (or using a hand mixer), cream the butter and sugar until it’s light and fluffy. Beat in the eggs, one at a time, until fully incorporated. Mix in the vanilla.\nSlowly, on low speed, beat in the flour mixture until fully incorporated.\nOnce that is done, fold in the white chocolate chips and macadamia nuts by hand.\nDrop by tablespoonful onto the prepared baking sheets. You can use a tablespoon-sized cookie scoop as well.\nBake in the preheated oven for 10-12 minutes, until golden brown and slightly underdone, checking to make sure that the edges are baked completely and the middle is almost baked through but not quite. Cool on the sheets completely.\nStore in an airtight container at room temperature for up to 5 days or freeze for up to 3 months.\nNotes\nPlay around with the amounts of nuts you want to add. They are pricey, but you can add in another half cup if wanted!\nToasting the macadamia nuts adds a depth of flavor that can’t be beat!\nGet my best-selling cookbooks!\nNutrition\nCalories: 232 kcal | Carbohydrates: 27 g | Protein: 3 g | Fat: 13 g | Saturated Fat: 6 g | Polyunsaturated Fat: 1 g | Monounsaturated Fat: 6 g | Trans Fat: 0.2 g | Cholesterol: 32 mg | Sodium: 204 mg | Potassium: 75 mg | Fiber: 1 g | Sugar: 18 g | Vitamin A: 202 IU | Vitamin C: 0.1 mg | Calcium: 33 mg | Iron: 1 mg\nNutrition information is automatically calculated, so should only be used as an approximation.\nLike this? Leave a comment below!\nSave this to your Cookies or Dessert Boards, and Remember to FOLLOW ME ON PINTEREST!\nfacebook twitter instagram pinterest youtube\nKarlynn Johnston\nI’m a busy mom of two, wife & cookbook author who loves creating fast, fresh meals for my little family on the Canadian prairies. Karlynn Facts: I'm allergic to broccoli. I've never met a cocktail that I didn't like. I would rather burn down my house than clean it. Most of all, I love helping YOU get dinner ready because there's nothing more important than connecting with our loved ones around the dinner table!\nLearn more about me\nSite Index Chocolate chip cookies Cookies Macadamia nuts\nReader Interactions\nComments & Recipe Tips Share a tip or comment!\nI love your cookies!! You sent a recipe for a cookie that I want to make. I lost it somehow but it was supposed to be thick and chewy because you baked ice cream scoops of dough and then pressed them when they came from the oven. Please send it again.\nI love baking cookies for our first responders, the Humane Society, and anyone else who serves the community . I can hardly wait to bake the first batch of white chocolate chip and macadamia cookies, AND all the rest of them too. Thank you.\nPerfect\nLove these cookies! I usually make ‘Big, Fat, Chewy Chocolate Cookies’ and wanted something different. It was more costly but well worth the expense! The cost for macadamia nuts are atrocious today. I’m unaware of how much they cost a year ago; Today, November 11, 2023 I bought a bag of salted, macadamia nuts from Costco for $24.00; imported from Hawaii. The recent unfortunate (planned in my opinion) fires in Maui could possibly be a reason why they’re so expensive; but then again, I don’t know if they were much cheaper before. I didn’t realize them being so much. Regardless, the cookies are AMAZING!\nAbsolutely the best white chocolate macadamia nut cookie recipe 😁 I baked them in my Ninja wood fire grill . Thank you for sharing your recipe 👍👍😁\nI halved the recipe, baked it in an 8″ round cake pan, carefully (and cleverly, I might add!) packed it, then shipped it off to my son-in-law who is deployed overseas. It arrived in one piece and was devoured by him and his fellow soldiers who loved your recipe as much as I do. I made your recipe last Christmas and made individual cookies that time. Everyone loved them!\nThese turned out so good!! Not too sweet, just right.. Thank you 😊\nMy favourite cookies by a long shot!!!! Perfection every single time. Each time I have baked these my butter has been cold. I just let my mixer do the job of softening while I get the rest of the ingredients ready. Once I add the sugar and vanilla the butter softens a lot more. I also add some salt even though my butter is salted. I think using the cold butter helps the cookies not spread out too thin. I always use butter to bake with unless recipe calls for margarine or other fat.\nDear lord they are so delicious !!!\nThey are delicious and I also added a 3.4 0z box of instant white chocolate…my crew said they are better than subway cookies lol….thank u for this recipe\nIs the butter supposed to be room temp? Cold?\nroom temp\nJust baked a batch and these are amazing! Thanks for an awesome recipe!! 😋\nMade as directed only replaced the white chocolate chips with sweetened coconut flakes. (Not a fan of white chocolate) and added an extra 1/4 cup of macadamia nuts.\nUsed a small cookie scoop and got a whopping 80 cookies!!\nAt that, only 13.3 grams of carbs for 2 cookies!! Fits my diabetic sweet craving without the cold flavor/taste of the erythritol. Love it!!!!\nNutrition Facts\nServing size: 2\nServings: 40\nAmount per serving\nCalories 127\n% Daily Value*\nTotal Fat 7.8g 10%\nSaturated Fat 3.6g 18%\nCholesterol 17mg 6%\nSodium 69mg 3%\nTotal Carbohydrate 13.3g 5%\nDietary Fiber 0.8g 3%\nTotal Sugars 7.3g\nProtein 1.6g\nVitamin D 3mcg 16%\nCalcium 10mg 1%\nIron 1mg 3%\nPotassium 32mg 1%\nThese cookies are bakery quality. Made the recipe as written. So delicious. I recommend using Ghirardelli white chocolate chips for the best taste.\nCame out super flat and thin. I used a scooper to make them round balls. The only thing I did was spray the pan.\nStephanie. The reason that the cookies came out flat. Is because you sprayed the pan. Do not spray the pan next time and the cookies will come out perfect.\nAmazing cookies. Definitely 5 *.\nOMG! These are so good! Hubby cannot stop eating these cookies. Will definitely make these again.\nThese were sooooo good! Will be making again.\nLight crispy fluffy and buttery! Great recipe I will make again.\namazing!!\nThis is similar to the recipe I have been using for 35 years..but mine also calls for shredded coconut & sour cream..super cookies..\nCan you please share? Sounds amazing!\nHello! Your recipe looks delicious! I’m just curious as to how it could take 9 hours and 19 minutes to prep and 9 hours and 19 minutes to bake…? I know that’s not correct, you might consider fixing it though.\nThese look delicious by the way ! Definitely will try out but with almonds 🙂\nThese were the best! THanks!\nThese were delicious! I have to bake these up agaibn!\nThese cookies are making my mouth water. I wish I had a batch right now.\nThose look perfect and I’m totally craving some right now!\nChewy cookies are the best… especially white chocolate chip macadamia nut ones!\nI love thick and chewy cookies! This is the perfect afternoon treat!\nI really don’t like white chocolate either so I’ve never been tempted to try these. I’m totally convinced I’ve been missing out now!\nThese cookies have been extremely temperamental for me. I have made them multiple times. Sometimes they are fluffy and don’t spread, other times they spread real thin. I can’t figure out what is going on. They are delicious either way but obviously super thin cookies don’t look as pretty.\nI love my cookies chewy!\n5 from 17 votes\nLeave a Comment or Recipe Tip Cancel reply",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://www.thekitchenmagpie.com/thick-chewy-white-chocolate-chip-macadamia-nut-cookies/"
+}

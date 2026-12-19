@@ -1,0 +1,113 @@
+{
+  "recipe_id": "ec4313914d7292a1",
+  "source_url": "https://realsimplegood.com/easy-thai-beef-salad/",
+  "boards": [
+    "Healthy Food"
+  ],
+  "pins": [
+    {
+      "board": "Healthy Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909838139976/",
+      "pin_title": "Easy Thai Beef Salad"
+    }
+  ],
+  "collected_at": "2026-12-19T05:55:48.186535+00:00",
+  "page_title": "Easy Thai Beef Salad",
+  "publisher": "Real Simple Good",
+  "canonical_hint": "https://realsimplegood.com/easy-thai-beef-salad/",
+  "recipe_data": [
+    {
+      "name": "Easy Thai Beef Salad",
+      "description": "A colorful veggie packed meal, this easy-to-make Thai beef salad will be a new favorite! It&#039;s made with skirt steak, but flank steak will work great too, fresh veggies and cashew butter based sauce.",
+      "author": {
+        "@id": "https://realsimplegood.com/#/schema/person/5c3eb6fce209d27b1914bb4915dd0190"
+      },
+      "recipeIngredient": [
+        "1.5 lbs skirt steak ((or flank steak))",
+        "6 cups shredded cabbage",
+        "1 cup cilantro, chopped",
+        "1 carrot, shredded",
+        "1 red bell pepper, diced",
+        "1 cucumber, diced ((medium sized, or half of a large one))",
+        "1 mango, cubed",
+        "1 lime, juice of",
+        "1/4 tsp sea salt",
+        "1/4 cup creamy cashew butter",
+        "2 tbsp sesame oil",
+        "2 tbsp coconut aminos",
+        "2 tbsp apple cider vinegar ((or rice vinegar))",
+        "1 inch fresh ginger, peeled and grated on a microplane",
+        "1 clove garlic, minced",
+        "Water, to thin ((add 1 tbsp at a time until it reaches your desired consistency – we used about 2 tbsp))",
+        "Sea salt, to taste"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Heat your grill to high heat (450-500° F). Season steak with salt and pepper on both sides.",
+          "name": "Heat your grill to high heat (450-500° F). Season steak with salt and pepper on both sides.",
+          "url": "https://realsimplegood.com/easy-thai-beef-salad/#wprm-recipe-29045-step-0-0"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Prep all of the salad ingredients as noted, and place in a large bowl and toss. Also prep ginger and garlic and set aside.",
+          "name": "Prep all of the salad ingredients as noted, and place in a large bowl and toss. Also prep ginger and garlic and set aside.",
+          "url": "https://realsimplegood.com/easy-thai-beef-salad/#wprm-recipe-29045-step-0-1"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Add the steak to the grill and grill for 3-4 minutes and flip. Grill for another 2-4 minutes, or until the steak is cooked to your liking. Remove and place on a cutting board to rest for at least 5 minutes. See notes below for cooking in a skillet on the stove.",
+          "name": "Add the steak to the grill and grill for 3-4 minutes and flip. Grill for another 2-4 minutes, or until the steak is cooked to your liking. Remove and place on a cutting board to rest for at least 5 minutes. See notes below for cooking in a skillet on the stove.",
+          "url": "https://realsimplegood.com/easy-thai-beef-salad/#wprm-recipe-29045-step-0-2"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "While the steak is grilling, combine all of the sauce ingredients in a bowl with a whisk.",
+          "name": "While the steak is grilling, combine all of the sauce ingredients in a bowl with a whisk.",
+          "url": "https://realsimplegood.com/easy-thai-beef-salad/#wprm-recipe-29045-step-0-3"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Pour the sauce over the salad and toss.",
+          "name": "Pour the sauce over the salad and toss.",
+          "url": "https://realsimplegood.com/easy-thai-beef-salad/#wprm-recipe-29045-step-0-4"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Once steak has rested, slice the steak against the grain and top the salad with it. Serve and enjoy!",
+          "name": "Once steak has rested, slice the steak against the grain and top the salad with it. Serve and enjoy!",
+          "url": "https://realsimplegood.com/easy-thai-beef-salad/#wprm-recipe-29045-step-0-5"
+        }
+      ],
+      "prepTime": "PT25M",
+      "cookTime": "PT10M",
+      "totalTime": "PT35M",
+      "recipeYield": [
+        "6"
+      ],
+      "recipeCategory": [
+        "Main Course",
+        "Salad"
+      ],
+      "recipeCuisine": [
+        "Asian"
+      ],
+      "image": [
+        "https://realsimplegood.com/wp-content/uploads/Easy-thai-beef-salad-6.jpg",
+        "https://realsimplegood.com/wp-content/uploads/Easy-thai-beef-salad-6-500x500.jpg",
+        "https://realsimplegood.com/wp-content/uploads/Easy-thai-beef-salad-6-500x375.jpg",
+        "https://realsimplegood.com/wp-content/uploads/Easy-thai-beef-salad-6-480x270.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://realsimplegood.com/wp-content/uploads/Easy-thai-beef-salad-6.jpg",
+    "https://realsimplegood.com/wp-content/uploads/Easy-thai-beef-salad-6-500x500.jpg",
+    "https://realsimplegood.com/wp-content/uploads/Easy-thai-beef-salad-6-500x375.jpg",
+    "https://realsimplegood.com/wp-content/uploads/Easy-thai-beef-salad-6-480x270.jpg"
+  ],
+  "page_text": "Cabbage, carrots, bell pepper and cucumber add all the right crunch, flavor and color. Plus, some juicy mango adds the perfect amount of sweet to balance out the savory notes in the sauce.\nWhat our readers are saying\nThis is hands-down the best Thai dish I have ever made! So flavorful and hearty. This recipe is definitely going in my rotation!\nJenny\nRead more reviews >>\nthis recipe\nWhat if I can’t grill my steak?\nNo worries. You can cook it on the stove in a cast iron skillet. Here are the simple steps we tested for skillet cooking.\nHeat a large skillet over medium high heat and add in some avocado oil. Season steak with salt and pepper on both sides. Depending on the size of your skillet, you may have to cut your steak in half and cook it in two batches.\nOnce the skillet is hot, add the steak and cook for 3-4 minutes. Flip and cook for another 2-4 minutes, or until the steak is cooked to your liking.\nWhat if I can’t find mango for this Thai salad?\nTrust us. You’re going to love it and want a similar substitute if you can’t find it. From all of our testing of this recipe, the fresh fruit is the perfect bit of sweetness to balance out all the savory flavors in the steak and cashew sauce. If you can’t find mango, here are some ideas for substitutes.\nPeach\nPapaya\nNectarine\nApricot\nWe hope you love this recipe as much as we do!\nDon’t forget to leave a quick star rating and review below, we read every comment and truly appreciate your feedback. Also, be sure to browse the rest of our easy, delicious recipes to find some other favorites too!\n5 from 6 ratings\nGet the Recipe:\nEasy Thai Beef Salad\nPrep: 25 minutes mins\nCook: 10 minutes mins\nTotal: 35 minutes mins\nServings: 6\nA colorful veggie packed meal, this easy-to-make Thai beef salad will be a new favorite! It's made with skirt steak, but flank steak will work great too, fresh veggies and cashew butter based sauce.\nPrint Recipe Pin Recipe Leave a Review\nIngredients\n½ 1x 2x 3x\nFor the salad:\n1.5 lbs skirt steak , (or flank steak)\n6 cups shredded cabbage\n1 cup cilantro, chopped\n1 carrot, shredded\n1 red bell pepper, diced\n1 cucumber, diced , (medium sized, or half of a large one)\n1 mango, cubed\n1 lime, juice of\n1/4 tsp sea salt\nFor the dressing:\n1/4 cup creamy cashew butter\n2 tbsp sesame oil\n2 tbsp coconut aminos\n2 tbsp apple cider vinegar , (or rice vinegar)\n1 inch fresh ginger, peeled and grated on a microplane\n1 clove garlic, minced\nWater, to thin , (add 1 tbsp at a time until it reaches your desired consistency – we used about 2 tbsp)\nSea salt, to taste\nInstructions\nHeat your grill to high heat (450-500° F). Season steak with salt and pepper on both sides.\nPrep all of the salad ingredients as noted, and place in a large bowl and toss. Also prep ginger and garlic and set aside.\nAdd the steak to the grill and grill for 3-4 minutes and flip. Grill for another 2-4 minutes, or until the steak is cooked to your liking. Remove and place on a cutting board to rest for at least 5 minutes. See notes below for cooking in a skillet on the stove.\nWhile the steak is grilling, combine all of the sauce ingredients in a bowl with a whisk.\nPour the sauce over the salad and toss.\nOnce steak has rested, slice the steak against the grain and top the salad with it. Serve and enjoy!\nLast Step:\nPlease leave a star rating and comment to let us know how you liked this recipe! Your ratings and reviews help our business grow, thank you!\nNotes\nYou can also cook the steak in a skillet on the stove rather than grilling.\nHeat a large skillet over medium high heat and add in some avocado oil. Season steak with salt and pepper on both sides. Depending on the size of your skillet, you may have to cut your steak in half and cook it in two batches.\nOnce the skillet is hot and shimmering, add the steak and cook for 3-4 minutes. Flip and cook for another 2-4 minutes, or until the steak is cooked to your liking.\nCourse: Main Course , Salad\nAuthor: Erica Winn\nCuisine: Asian\nDid you make this recipe? Tag @realsimplegood with hashtag #realsimplegood on Instagram. We love to see what you make!\nLike this Recipe?\nSHARE IT NOW OR PIN IT FOR LATER!\nPin 216\nShare\n216 Shares\nBeef Entrées Meal Prep Quick + Easy Salads\nposted by Erica Winn on February 28, 2021 (last updated Jul 15, 2025)\n10 comments Leave a comment »",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://realsimplegood.com/easy-thai-beef-salad/"
+}

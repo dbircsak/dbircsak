@@ -1,0 +1,154 @@
+{
+  "recipe_id": "21832633eda56eac",
+  "source_url": "http://weekendcraft.com/breakfast/overnight-lemon-blueberry-french-toast/",
+  "boards": [
+    "Desserts"
+  ],
+  "pins": [
+    {
+      "board": "Desserts",
+      "pin_url": "https://www.pinterest.com/pin/183169909839844998/",
+      "pin_title": "Overnight Lemon Blueberry French Toast"
+    }
+  ],
+  "collected_at": "2026-12-19T06:04:27.412772+00:00",
+  "page_title": "Overnight Lemon Blueberry French Toast - Weekend Craft",
+  "publisher": "Weekend Craft",
+  "canonical_hint": "https://weekendcraft.com/recipes/breakfast/overnight-lemon-blueberry-french-toast/",
+  "recipe_data": [
+    {
+      "name": "Overnight Lemon Blueberry French Toast",
+      "description": "A delicious french toast casserole that you can make the night before. A perfect combination of fresh blueberry and lemons. It&#x27;s bright flavors makes it perfect for breakfast or brunch. It&#x27;s so good you may even want to have it for dessert!",
+      "recipeIngredient": [
+        "1 Loaf of Brioche Bread Cubed",
+        "1 1/2 Cups of Blueberries",
+        "6 Eggs",
+        "2 Cups of Whole Milk",
+        "Juice of One Lemon",
+        "Zest of One Lemon",
+        "1 tbsp of Vanilla Extract",
+        "3 tbsp of Light Brown Sugar ",
+        "1 tsp of Cinnamon",
+        "1/2 tsp of Salt",
+        "Confectioner's sugar or maple syrup (optional)",
+        "",
+        "Topping",
+        "4 tbsp of Brown Sugar",
+        "2 tbsp of Granulated Sugar",
+        "2 tbsp of Cold Butter",
+        "1/2 tbsp of Cinnamon"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Grease a 13x9 inch pan.",
+          "position": 1,
+          "name": "Grease a 13x9 inch pan.",
+          "url": "https://weekendcraft.com/recipes/breakfast/overnight-lemon-blueberry-french-toast/#mv_create_94_1"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Cube Brioche bread into bite size pieces and layer in the greased pan.",
+          "position": 2,
+          "name": "Cube Brioche bread into bite size pieces and...",
+          "url": "https://weekendcraft.com/recipes/breakfast/overnight-lemon-blueberry-french-toast/#mv_create_94_2"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Combine eggs, milk, lemon juice, lemon zest, vanilla, brown sugar, cinnamon and salt.",
+          "position": 3,
+          "name": "Combine eggs, milk, lemon juice, lemon zest, vanilla,...",
+          "url": "https://weekendcraft.com/recipes/breakfast/overnight-lemon-blueberry-french-toast/#mv_create_94_3"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Add blueberries to your pan of cubed bread.",
+          "position": 4,
+          "name": "Add blueberries to your pan of cubed bread.",
+          "url": "https://weekendcraft.com/recipes/breakfast/overnight-lemon-blueberry-french-toast/#mv_create_94_4"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Pour egg mixture over cubed bread and blueberries.",
+          "position": 5,
+          "name": "Pour egg mixture over cubed bread and blueberries.",
+          "url": "https://weekendcraft.com/recipes/breakfast/overnight-lemon-blueberry-french-toast/#mv_create_94_5"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Cover and store overnight.",
+          "position": 6,
+          "name": "Cover and store overnight.",
+          "url": "https://weekendcraft.com/recipes/breakfast/overnight-lemon-blueberry-french-toast/#mv_create_94_6"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "In the morning take the pan out of the fridge and let it sit on the counter for about 20-30 minutes. You don't want to put a cold pyrex in the oven it can shatter.",
+          "position": 7,
+          "name": "In the morning take the pan out of...",
+          "url": "https://weekendcraft.com/recipes/breakfast/overnight-lemon-blueberry-french-toast/#mv_create_94_7"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Preheat oven to 350 degrees",
+          "position": 8,
+          "name": "Preheat oven to 350 degrees",
+          "url": "https://weekendcraft.com/recipes/breakfast/overnight-lemon-blueberry-french-toast/#mv_create_94_8"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "For the topping combine brown sugar, granulated sugar and cinnamon. Cut in cold butter.",
+          "position": 9,
+          "name": "For the topping combine brown sugar, granulated sugar...",
+          "url": "https://weekendcraft.com/recipes/breakfast/overnight-lemon-blueberry-french-toast/#mv_create_94_9"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Sprinkle topping over your french toast.",
+          "position": 10,
+          "name": "Sprinkle topping over your french toast.",
+          "url": "https://weekendcraft.com/recipes/breakfast/overnight-lemon-blueberry-french-toast/#mv_create_94_10"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Bake for 40 minutes at 350 degrees.",
+          "position": 11,
+          "name": "Bake for 40 minutes at 350 degrees.",
+          "url": "https://weekendcraft.com/recipes/breakfast/overnight-lemon-blueberry-french-toast/#mv_create_94_11"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Top with confectioner's sugar or maple syrup when served.",
+          "position": 12,
+          "name": "Top with confectioner's sugar or maple syrup when...",
+          "url": "https://weekendcraft.com/recipes/breakfast/overnight-lemon-blueberry-french-toast/#mv_create_94_12"
+        }
+      ],
+      "prepTime": "PT10M",
+      "cookTime": "PT40M",
+      "totalTime": "PT50M",
+      "recipeCategory": "Recipes",
+      "recipeCuisine": "Breakfast",
+      "image": [
+        "https://weekendcraft.com/wp-content/uploads/2020/08/lemonblueberryfrenchtoast-720x720.jpg",
+        "https://weekendcraft.com/wp-content/uploads/2020/08/lemonblueberryfrenchtoast-720x540.jpg",
+        "https://weekendcraft.com/wp-content/uploads/2020/08/lemonblueberryfrenchtoast.jpg",
+        "https://weekendcraft.com/wp-content/uploads/2020/08/lemonblueberryfrenchtoast-720x405.jpg",
+        "https://weekendcraft.com/wp-content/uploads/2020/08/lemonblueberryfrenchtoast-735x1022.jpg"
+      ],
+      "url": "https://weekendcraft.com/recipes/breakfast/overnight-lemon-blueberry-french-toast/"
+    }
+  ],
+  "photo_urls": [
+    "https://weekendcraft.com/wp-content/uploads/2020/08/lemonblueberryfrenchtoast-720x720.jpg",
+    "https://weekendcraft.com/wp-content/uploads/2020/08/lemonblueberryfrenchtoast-720x540.jpg",
+    "https://weekendcraft.com/wp-content/uploads/2020/08/lemonblueberryfrenchtoast.jpg",
+    "https://weekendcraft.com/wp-content/uploads/2020/08/lemonblueberryfrenchtoast-720x405.jpg",
+    "https://weekendcraft.com/wp-content/uploads/2020/08/lemonblueberryfrenchtoast-735x1022.jpg",
+    "https://weekendcraft.com/wp-content/uploads/2020/08/lemonblueberryfrenchtoast4.jpg"
+  ],
+  "page_text": "Jump to Recipe\nThis post contains affiliate links, please read our disclosure policy .\nA delicious french toast casserole that can be made the night before. A perfect combination of fresh blueberry and lemons\nOvernight french toast is such an easy casserole to make for breakfast. Today I am going to show you how to make overnight lemon blueberry french toast casserole.\nMornings can be hectic. In my family we love to make some make ahead meals that we can just pop in the oven. Usually it’s a hash brown casserol e but I thought what about overnight french toast? This is a great option for breakfast or brunch. We also like to make overnight french toast for special occasions like Christmas, Easter or even a birthday or a baby/wedding shower brunch.\nLemon Blueberry Flavor Combination\nOne of my favorite summer flavor combinations is lemon and blueberry. Blueberry mix well with citrus. Their delicate sweet yet sometimes tart flavor pairs well with lemon. Now this isn’t my first time combining these flavors. My lemon blueberry cake recipe has been a favorite for years. As well as these lemon blueberry muffins and lemon blueberry dutch baby.\nLooking for other breakfast recipes? Try this blueberry coffee cake , cranberry orange overnight french toast or instant pot vanilla yogurt .\nWhich French Bread to Use For French Toast\nNow you can use any French bread but I prefer brioche. Brioche is a soft bread I am not a fan when my french toast is too crunchy. It is made with more eggs and butter than most bread which gives it a rich flavor. Some people like to make their french toast in whole slices but for a casserole I like to cube the bread into bite size pieces. One loaf should be more than enough to fill your 13×9 baking pan.\nLooking for a place to buy brioche? I really like the brioche from Trader Joes.\nLemon blueberry not a favorite for everyone in your family? This can be easily made with cranberries or chocolate chips and be just as delicious!\nWhen is Blueberry Season?\nBlueberry season really depends on where you live. In New England out season typically runs from early July to early September. But in the South some states are as early as April. The great thing about blueberries is that they freeze well.\nCan you use frozen blueberries?\nYes! I find in most baked goods you can use frozen blueberries.So if you do get the chance to go blueberry picking don’t be afraid to pick a few extra to get you through the Winter. That way we have local blueberries year round. Our favorites are Maine blueberries. They are the wild blueberries that are very tiny. You haven’t lived until you’ve had a blueberry pie from Moody’s Diner in Maine.\nPrep Time 10 minutes\nCook Time 40 minutes\nTotal Time 50 minutes\nIngredients\n1 Loaf of Brioche Bread Cubed\n1 1/2 Cups of Blueberries\n6 Eggs\n2 Cups of Whole Milk\nJuice of One Lemon\nZest of One Lemon\n1 tbsp of Vanilla Extract\n3 tbsp of Light Brown Sugar\n1 tsp of Cinnamon\n1/2 tsp of Salt\nConfectioner's sugar or maple syrup (optional)\nTopping\n4 tbsp of Brown Sugar\n2 tbsp of Granulated Sugar\n2 tbsp of Cold Butter\n1/2 tbsp of Cinnamon\nInstructions\nGrease a 13x9 inch pan.\nCube Brioche bread into bite size pieces and layer in the greased pan.\nCombine eggs, milk, lemon juice, lemon zest, vanilla, brown sugar, cinnamon and salt.\nAdd blueberries to your pan of cubed bread.\nPour egg mixture over cubed bread and blueberries.\nCover and store overnight.\nIn the morning take the pan out of the fridge and let it sit on the counter for about 20-30 minutes. You don't want to put a cold pyrex in the oven it can shatter.\nPreheat oven to 350 degrees\nFor the topping combine brown sugar, granulated sugar and cinnamon. Cut in cold butter.\nSprinkle topping over your french toast.\nBake for 40 minutes at 350 degrees.\nTop with confectioner's sugar or maple syrup when served.\nNotes\nFor a stronger lemon taste add 1 more lemon to zest and juice. Make sure to not put the pan in the oven too cold.\nLooking to feed a crowd? This recipe makes a 13×9 dish. It’s enough to bring to a brunch, potluck or for on the go breakfasts for the week.\nLemon Blueberry Poppy Seed Muffins\nAn easy recipe for blueberry lemon poppy seed muffins that is perfect for blueberry season. A easy on the go breakfast for any morning.\nGet the Recipe\nLemon Blueberry Cake Recipe\nAn almost homemade lemon blueberry bundt cake recipe using a boxed cake mix.\nContinue Reading\nBlueberry Muffins\nAn easy recipe for blueberry muffins that is perfect for blueberry season. A simple on the go breakfast for any morning.\nContinue Reading\nBlueberry Baked Oatmeal\nBlueberry baked oatmeal is Amish-style baked oatmeal with blueberries. It’s an easy and delicious breakfast that you can make ahead of time.\nContinue Reading\nLemon Blueberry Muffins\nAn easy recipe for Lemon blueberry muffins that is perfect for blueberry season. A perfect on the go breakfast for any morning.\nContinue Reading\nBlueberry Coffee Cake\nThis blueberry coffee cake recipe is the perfect breakfast recipe to feed your family or a crowdpleaser.\nContinue Reading\nSharing is caring!\n480 shares\nShare\nTweet\nPin\nLike this recipe? Share it with friends!\nPin Facebook Tweet Yummly Email\nAbout Michelle Beaton\nWelcome to Weekend Craft. Life is busy so I am all about getting projects done on the weekend, whether it be crafts, DIY, home decor, or crafting with your Cricut.\nRead More About Me\nRecipes\nPina Colada Muffins\nRecipes\nStrawberry Butter\nRecipes\nLemon Raspberry Muffins\nRecipes\nHomemade Pop Tarts with Pie Crust\nLeave a comment Cancel reply\n16 Comments\nDoes this freeze well? I’m planning on making it a few days ahead, and was going to put it in freezer once baked. Your thoughts? Or should I prep it, place it in freezer, and then bake it when ready to eat?\nThanks!\nReply",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://weekendcraft.com/recipes/breakfast/overnight-lemon-blueberry-french-toast/"
+}

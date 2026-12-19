@@ -1,0 +1,139 @@
+{
+  "recipe_id": "3a8b0b9199d5c57b",
+  "source_url": "https://www.gimmesomeoven.com/gingerbread-cookies/",
+  "boards": [
+    "Desserts"
+  ],
+  "pins": [
+    {
+      "board": "Desserts",
+      "pin_url": "https://www.pinterest.com/pin/183169909834436892/",
+      "pin_title": "Gingerbread Cookies"
+    }
+  ],
+  "collected_at": "2026-12-19T05:57:17.533904+00:00",
+  "page_title": "Gingerbread Cookies | Gimme Some Oven",
+  "publisher": "Gimme Some Oven",
+  "canonical_hint": "https://www.gimmesomeoven.com/gingerbread-cookies/",
+  "recipe_data": [
+    {
+      "name": "Gingerbread Cookies",
+      "description": "This classic cut-out gingerbread cookie recipe is easy to make, perfect for decorating, and always so delicious.",
+      "author": {
+        "@id": "https://www.gimmesomeoven.com/#/schema/person/f2ec3b8956be0c3431af79ad7e71d6b5"
+      },
+      "recipeIngredient": [
+        "3 1/4 cups all-purpose flour",
+        "1 tablespoon ground cinnamon",
+        "1 tablespoon ground ginger",
+        "3/4 teaspoon baking soda",
+        "3/4 teaspoon ground cloves",
+        "1/2 teaspoon ground nutmeg",
+        "1/2 teaspoon salt",
+        "3/4 cup unsalted butter (softened to room temperature)",
+        "1/2 cup packed brown sugar",
+        "1 large egg",
+        "1/2 cup unsulfured molasses",
+        "1 1/2 teaspoons vanilla extract",
+        "(optional) zest of one small orange",
+        "optional toppings: simple icing (see below) (red hots, sprinkles, etc.)",
+        "2 cups powdered sugar",
+        "2-3 tablespoons milk",
+        "1/4 teaspoon vanilla extract"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToSection",
+          "name": "To Make The Gingerbread Cookies:",
+          "itemListElement": [
+            {
+              "@type": "HowToStep",
+              "text": "In a large mixing bowl, whisk together flour, cinnamon, ginger, baking soda, cloves, salt and nutmeg. Set aside.",
+              "name": "In a large mixing bowl, whisk together flour, cinnamon, ginger, baking soda, cloves, salt and nutmeg. Set aside.",
+              "url": "https://www.gimmesomeoven.com/gingerbread-cookies/#wprm-recipe-59987-step-0-0"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "In an electric stand mixer fitted with the paddle attachment (or alternately, you can use a hand mixer and a separate large mixing bowl), beat the butter and sugar together for 2 minutes on medium-high speed until light and fluffy.  Add in egg, molasses and vanilla, and beat on medium speed until combined. Reduce mixer speed to low, and gradually add the flour mixture until just combined.",
+              "name": "In an electric stand mixer fitted with the paddle attachment (or alternately, you can use a hand mixer and a separate large mixing bowl), beat the butter and sugar together for 2 minutes on medium-high speed until light and fluffy.  Add in egg, molasses and vanilla, and beat on medium speed until combined. Reduce mixer speed to low, and gradually add the flour mixture until just combined.",
+              "url": "https://www.gimmesomeoven.com/gingerbread-cookies/#wprm-recipe-59987-step-0-1"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Divide the dough into two equal portions, and form them each into a ball.  Then gently use your hands to flatten each ball into a 1-inch thick disk, wrap tightly in plastic wrap, and refrigerate for 1 hour or so, or until the dough is chilled yet still somewhat pliable.  (Or you can refrigerate the dough for a longer period of time, and then later let soften on the countertop for 15-20 minutes before rolling it out.)",
+              "name": "Divide the dough into two equal portions, and form them each into a ball.  Then gently use your hands to flatten each ball into a 1-inch thick disk, wrap tightly in plastic wrap, and refrigerate for 1 hour or so, or until the dough is chilled yet still somewhat pliable.  (Or you can refrigerate the dough for a longer period of time, and then later let soften on the countertop for 15-20 minutes before rolling it out.)",
+              "url": "https://www.gimmesomeoven.com/gingerbread-cookies/#wprm-recipe-59987-step-0-2"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Once you are ready to bake the cookies, heat the oven to 350°F and line a baking sheet with parchment paper; set aside.",
+              "name": "Once you are ready to bake the cookies, heat the oven to 350°F and line a baking sheet with parchment paper; set aside.",
+              "url": "https://www.gimmesomeoven.com/gingerbread-cookies/#wprm-recipe-59987-step-0-3"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Unwrap the dough and place it on a large, lightly-floured hard surface.  Use a floured  to roll the dough evenly until it is approximately 1/8-inch thick.  Then use your favorite  to cut out your desired shapes, re-rolling the dough as needed to cut out more.  Transfer to parchment-covered baking sheets.",
+              "name": "Unwrap the dough and place it on a large, lightly-floured hard surface.  Use a floured  to roll the dough evenly until it is approximately 1/8-inch thick.  Then use your favorite  to cut out your desired shapes, re-rolling the dough as needed to cut out more.  Transfer to parchment-covered baking sheets.",
+              "url": "https://www.gimmesomeoven.com/gingerbread-cookies/#wprm-recipe-59987-step-0-4"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Bake for 8 to 10 minutes, or until the cookies are crisp around the edges and on top. Remove from oven and let cool for 5 minutes, then transfer to a wire rack to finish cooling.",
+              "name": "Bake for 8 to 10 minutes, or until the cookies are crisp around the edges and on top. Remove from oven and let cool for 5 minutes, then transfer to a wire rack to finish cooling.",
+              "url": "https://www.gimmesomeoven.com/gingerbread-cookies/#wprm-recipe-59987-step-0-5"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Once the cookies are room temperature, feel free to decorate them as desired with the icing (see below) plus any extra sprinkles or candies.  Serve and enjoy immediately, or store in a sealed container for up to 4 days.",
+              "name": "Once the cookies are room temperature, feel free to decorate them as desired with the icing (see below) plus any extra sprinkles or candies.  Serve and enjoy immediately, or store in a sealed container for up to 4 days.",
+              "url": "https://www.gimmesomeoven.com/gingerbread-cookies/#wprm-recipe-59987-step-0-6"
+            }
+          ]
+        },
+        {
+          "@type": "HowToSection",
+          "name": "To Make The Simple Icing:",
+          "itemListElement": [
+            {
+              "@type": "HowToStep",
+              "text": "Whisk all ingredients together in a mixing bowl until smooth.  If your icing is too thin, add in a little more powdered sugar.  If your icing is too thick, add in a tiny bit of milk.",
+              "name": "Whisk all ingredients together in a mixing bowl until smooth.  If your icing is too thin, add in a little more powdered sugar.  If your icing is too thick, add in a tiny bit of milk.",
+              "url": "https://www.gimmesomeoven.com/gingerbread-cookies/#wprm-recipe-59987-step-1-0"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Use a piping bag, or a ziplock bag (with the corner snipped off), or a plastic squeeze bottle to pipe the icing onto the cookies.",
+              "name": "Use a piping bag, or a ziplock bag (with the corner snipped off), or a plastic squeeze bottle to pipe the icing onto the cookies.",
+              "url": "https://www.gimmesomeoven.com/gingerbread-cookies/#wprm-recipe-59987-step-1-1"
+            }
+          ]
+        }
+      ],
+      "prepTime": "PT25M",
+      "cookTime": "PT10M",
+      "totalTime": "PT35M",
+      "recipeCategory": [
+        "Dessert"
+      ],
+      "recipeCuisine": [
+        "American"
+      ],
+      "image": [
+        "https://www.gimmesomeoven.com/wp-content/uploads/2010/12/Classic-Gingerbread-Cookies-Recipe-1.jpg",
+        "https://www.gimmesomeoven.com/wp-content/uploads/2010/12/Classic-Gingerbread-Cookies-Recipe-1-500x500.jpg",
+        "https://www.gimmesomeoven.com/wp-content/uploads/2010/12/Classic-Gingerbread-Cookies-Recipe-1-500x375.jpg",
+        "https://www.gimmesomeoven.com/wp-content/uploads/2010/12/Classic-Gingerbread-Cookies-Recipe-1-480x270.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://www.gimmesomeoven.com/wp-content/uploads/2010/12/Classic-Gingerbread-Cookies-Recipe-1.jpg",
+    "https://www.gimmesomeoven.com/wp-content/uploads/2010/12/Classic-Gingerbread-Cookies-Recipe-1-500x500.jpg",
+    "https://www.gimmesomeoven.com/wp-content/uploads/2010/12/Classic-Gingerbread-Cookies-Recipe-1-500x375.jpg",
+    "https://www.gimmesomeoven.com/wp-content/uploads/2010/12/Classic-Gingerbread-Cookies-Recipe-1-480x270.jpg"
+  ],
+  "page_text": "This classic cut-out gingerbread cookie recipe is easy to make, perfect for decorating, and always so delicious.\n‘Tis the season!\nIf you are planning to bake up a batch of gingerbread cookies over the holidays, I have the perfect recipe for you.\nIt’s one that I have used for years and years now, based originally off of a gingerbread recipe from Elise Bauer (whom many of you know and love from SimplyRecipes.com ), and it is perfection. You can bake it up to be as soft or as crispy as you’d like. It’s perfect for cutting out all of your favorite gingerbread people. It’s made with the tastiest warming spices, including lots of ginger and cinnamon. And bonus — a batch of gingerbread baking in the oven is guaranteed to make your home smell amazing.\nOver the years, I have tinkered around with various spices and add-ins for the recipe, and lately have been enjoying adding some orange zest to the dough, which plays beautifully with the warming spices. But feel free to play around and spice the dough however you like. And of course, the more frostings and sprinkles that you’d like to add, the merrier!\nLet’s make a batch.\nGingerbread Cookie Ingredients:\nTo make this gingerbread cookie recipe, you will need:\nFlour: I traditionally use all-purpose flour for this recipe, but white whole wheat flour will also work.\nSpices: Ground cinnamon, ginger, cloves and nutmeg.\nBaking soda, salt, egg and vanilla extract: Because…cookies.\nMolasses: I recommend using unsulphured molasses .\nBrown sugar: To add some extra molasses-y flavor to the cookies.\nButter: Softened completely to room temperature.\n(Optional) Orange Zest: The subtle citrus notes pair really nicely with the cinnamon.\nPlus any kind of icing, powdered sugar, sprinkles or candies (such as red hots) that you would like to add on top of your cookies, either before or after baking. For the batch shown here, I just made a simple icing out of powdered sugar, milk and vanilla extract.\nGingerbread Cookie Equipment:\nYou will also need the following equipment to make these gingerbread cookies:\nCookie cutters: I’ve used this set of 101 cookie cutters for years and always love them!\nRolling pin: I love this marble rolling pin , but any type of standard rolling pin will do.\nMixer: Either a stand mixer or hand mixer will be great!\nPastry bag (optional): If you’d like to get extra detailed with your icing, I would recommend using a pastry bag with tips . But I just used a simple ziplock for mine, and snipped off a tiny corner with some scissors.\nHow To Make Gingerbread Cookies:\nSo how do you make gingerbread cookies? It’s simple!\nWhisk together your dry ingredients. Flour, cinnamon, ginger, baking soda, cloves, salt and nutmeg.\nBeat the dough. Using either a stand mixer or a hand mixer, beat the butter and sugar together until light and fluffy. Add in eggs and molasses, and beat on medium speed until combined. Then gradually add in the flour mixture, and beat on medium-low speed until just combined.\nChill the dough. Divide the dough into two equal portions, and form them each into a ball. Then gently use your hands to flatten each ball into a 1-inch thick disk, wrap tightly in plastic wrap, and refrigerator for an hour or so until the dough is chilled but still slightly pliable.\nRoll and cut the dough. Unwrap one of the discs and place it on a lightly-floured surface. Use a floured rolling pin to roll the dough evenly until it is approximately 1/8-inch thick. Then use your favorite cookie cutters to cut out your desired shapes, re-rolling the dough as needed to cut out more. Transfer the dough shapes to to a parchment-covered baking sheet.\nBake. At 350°F for about 8 to 10 minutes, or until the cookies are crisp around the edges and on top. Remove from oven and let cool for 5 minutes, then transfer to a wire rack to finish cooling.\nDecorate: Once the cookies cool to room temperature, feel free to decorate them as desired with the icing (see below) and serve. Then dive in, or transfer them to a sealed container and store (or freeze) for later.\nPossible Gingerbread Cookie Variations:\nWant to decorate your gingerbread cookies? Feel free to top them with:\nIcing: As I mentioned above, I typically just use a quick powdered sugar icing. But royal icing, maple icing, or any other kind of frosting you like would work.\nPowdered sugar: Feel free to dust your cookies lightly with powdered sugar.\nRed hots: We grew up poking red hots into our gingerbread, which I still find delicious.\nSprinkles: There are so many fun sprinkles that you could add to these cookies! Lately I’ve been loving all of the fun sprinkle mixes from Sprinkle Pop . Or if you happen to be looking for some naturally-colored sprinkles, check out the cute sprinkles from Supernatural . (Both are available on Amazon.)\nMore Favorite Cookie Recipes:\nLooking for more cookie baking inspiration? Here are few more of my classic faves:\nChocolate Chip Cookies\nChocolate Chocolate Chip Cookies\nChocolate Crinkle Cookies\nPeanut Butter Cookies\nBrown Sugar Cookies\nNo-Bake Cookies\nChewy Ginger Molasses Cookies\nGingerbread Cookies\n4.72 from 125 votes\nPrep Time: 25 minutes minutes\nCook Time: 10 minutes minutes\nTotal Time: 35 minutes minutes\nAuthor: Ali\nReview Pin Print\nADD AS A GOOGLE TRUSTED SOURCE\nThis classic cut-out gingerbread cookie recipe is easy to make, perfect for decorating, and always so delicious.\nVideo\nEquipment\n▢\nMolasses\n▢\nCookie Cutters\n▢\nRolling Pin\nIngredients\nGingerbread Cookies Recipe:\n3 1/4 cups all-purpose flour\n1 tablespoon ground cinnamon\n1 tablespoon ground ginger\n3/4 teaspoon baking soda\n3/4 teaspoon ground cloves\n1/2 teaspoon ground nutmeg\n1/2 teaspoon salt\n3/4 cup unsalted butter , softened to room temperature\n1/2 cup packed brown sugar\n1 large egg\n1/2 cup unsulfured molasses\n1 1/2 teaspoons vanilla extract\n(optional) zest of one small orange\noptional toppings: simple icing (see below) , red hots, sprinkles, etc.\nSimple Icing Recipe:\n2 cups powdered sugar\n2-3 tablespoons milk\n1/4 teaspoon vanilla extract\nInstructions\nTo Make The Gingerbread Cookies:\n▢\nIn a large mixing bowl , whisk together flour, cinnamon, ginger, baking soda, cloves, salt and nutmeg. Set aside.\n▢\nIn an electric stand mixer fitted with the paddle attachment (or alternately, you can use a hand mixer and a separate large mixing bowl ), beat the butter and sugar together for 2 minutes on medium-high speed until light and fluffy. Add in egg, molasses and vanilla, and beat on medium speed until combined. Reduce mixer speed to low, and gradually add the flour mixture until just combined.\n▢\nDivide the dough into two equal portions, and form them each into a ball. Then gently use your hands to flatten each ball into a 1-inch thick disk, wrap tightly in plastic wrap, and refrigerate for 1 hour or so, or until the dough is chilled yet still somewhat pliable. (Or you can refrigerate the dough for a longer period of time, and then later let soften on the countertop for 15-20 minutes before rolling it out.)\n▢\nOnce you are ready to bake the cookies, heat the oven to 350°F and line a baking sheet with parchment paper ; set aside.\n▢\nUnwrap the dough and place it on a large, lightly-floured hard surface. Use a floured\nto roll the dough evenly until it is approximately 1/8-inch thick. Then use your favorite\nto cut out your desired shapes, re-rolling the dough as needed to cut out more. Transfer to parchment-covered baking sheets.\n▢\nBake for 8 to 10 minutes, or until the cookies are crisp around the edges and on top. Remove from oven and let cool for 5 minutes, then transfer to a wire rack to finish cooling.\n▢\nOnce the cookies are room temperature, feel free to decorate them as desired with the icing (see below) plus any extra sprinkles or candies. Serve and enjoy immediately, or store in a sealed container for up to 4 days.\nTo Make The Simple Icing:\n▢\nWhisk all ingredients together in a mixing bowl until smooth. If your icing is too thin, add in a little more powdered sugar. If your icing is too thick, add in a tiny bit of milk.\n▢\nUse a piping bag , or a ziplock bag (with the corner snipped off), or a plastic squeeze bottle to pipe the icing onto the cookies.\nNotes\nSource: Recipe slightly adapted from Elise Bauer of SimplyRecipes.com . The instructions were also edited in December 2020 to encourage rolling out the dough when it is chilled yet still slightly soft, instead of completely chilled and hard.\nAdditional Info\nCourse: Dessert\nCuisine: American\nDid you make this? Let me know how it turned out in the comments below!\nThis post contains affiliate links.\nShare This Post\nFacebook Tweet Pin Email\nPosted By Ali Martin\nUpdated Sep 16, 2025\nCategorized As:\nBudget-Friendly Recipes Christmas Cookies Dessert Recipes\n276 Comments\nAbout Ali Martin\nHi, I'm Ali Martin! I created this site in 2009 to celebrate good food and gathering around the table. I live in San Diego with my husband and two young boys and love creating simple, reliable, delicious recipes that anyone can make!\nMore About Me\nLoaded Mashed Potato Casserole\nFalafel\nBlackened Tilapia\nOne-Pan Pesto Orzo with Sausage and Tomatoes\n4.72 from 125 votes\nLeave a comment Cancel reply\n276 Comments\nI have been using this gingerbread cookie recipe for years now. Its one of the best, my only change is i add orange rest to the spice blend\nReply\nThis recipe is absolutely perfect! Great texture and holds shapes as it should. So glad I found it!\nReply",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://www.gimmesomeoven.com/gingerbread-cookies/"
+}

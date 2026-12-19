@@ -1,0 +1,109 @@
+{
+  "recipe_id": "e2b91941f8a205d0",
+  "source_url": "http://www.wellplated.com/thai-cashew-chicken/",
+  "boards": [
+    "Food"
+  ],
+  "pins": [
+    {
+      "board": "Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909828627014/",
+      "pin_title": "This may contain: stir fry with cashew chicken, broccoli and red peppers in a skillet"
+    }
+  ],
+  "collected_at": "2026-12-19T06:05:55.783263+00:00",
+  "page_title": "Cashew Chicken - WellPlated.com",
+  "publisher": "Well Plated by Erin Clarke",
+  "canonical_hint": "https://www.wellplated.com/thai-cashew-chicken/",
+  "recipe_data": [
+    {
+      "name": "Cashew Chicken",
+      "description": "This easy cashew chicken recipe is ready in just 20 minutes! Juicy chicken, crisp veggies and a sweet, savory sauce make it delish.",
+      "author": {
+        "@id": "https://www.wellplated.com/erin-clarke/#person"
+      },
+      "recipeIngredient": [
+        "1 ¼ pounds boneless skinless chicken breasts ((about 2 large), cut into bite-sized pieces)",
+        "2 tablespoons cornstarch (or substitute arrowroot powder)",
+        "¼ teaspoon kosher salt",
+        "¼ teaspoon ground black pepper",
+        "1 ½ tablespoons canola oil",
+        "3 medium red bell peppers (seeded and cut into bite-sized pieces)",
+        "1 large head of broccoli (cut into florets (about 4 cups))",
+        "1 bunch green onions (about 6 medium, thinly sliced)",
+        "⅔ cup dry roasted (unsalted cashews)",
+        "Cooked brown rice ( or quinoa for serving)",
+        "¼ cup reduced-sodium soy sauce",
+        "3 tablespoons seasoned rice vinegar",
+        "2 tablespoons honey (plus additional to taste)",
+        "1 tablespoon freshly grated ginger",
+        "2 cloves garlic (minced (about 2 teaspoons))",
+        "¼-½ teaspoon red pepper flakes (plus additional to taste)"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "In a small bowl, toss the chicken pieces with the cornstarch, salt, and pepper.",
+          "name": "Toss",
+          "url": "https://www.wellplated.com/thai-cashew-chicken/#wprm-recipe-33632-step-0-0",
+          "image": "https://www.wellplated.com/wp-content/uploads/2025/01/How-to-Make-Cashew-Chicken.jpg"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Heat the oil in a large skillet over medium high. Once the oil is hot and shiny, add the chicken mixture and sauté for 4 minutes, just until lightly browned. Add the bell pepper, broccoli, and green onions. Continue sautéing until the chicken is cooked through and the vegetables are crisp-tender, about 5 additional minutes. Stir in the cashews and cook for 30 additional seconds.",
+          "name": "Stir-fry",
+          "url": "https://www.wellplated.com/thai-cashew-chicken/#wprm-recipe-33632-step-0-1",
+          "image": "https://www.wellplated.com/wp-content/uploads/2025/01/How-to-Make-Cashew-Chicken-1.jpg"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "While the chicken and vegetables are cooking, prepare the sauce. In a small bowl or large measuring cup, stir together the soy sauce, rice vinegar, 2 tablespoons honey, ginger, garlic, and ¼ teaspoon red pepper flakes. Taste and add additional honey and/or red pepper flakes as desired (I added an additional ¼ teaspoon red pepper flakes). Pour the sauce over the skillet and toss to coat. Enjoy immediately with brown rice.",
+          "name": "Finish",
+          "url": "https://www.wellplated.com/thai-cashew-chicken/#wprm-recipe-33632-step-0-2",
+          "image": "https://www.wellplated.com/wp-content/uploads/2025/01/How-to-Make-Cashew-Chicken-7.jpg"
+        }
+      ],
+      "prepTime": "PT10M",
+      "cookTime": "PT10M",
+      "totalTime": "PT20M",
+      "recipeYield": [
+        "4",
+        "4 servings"
+      ],
+      "recipeCategory": [
+        "Main Course"
+      ],
+      "recipeCuisine": [
+        "Thai"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "servingSize": "1 (of 4) with 1/2 cup prepared brown rice",
+        "calories": "553 kcal",
+        "carbohydrateContent": "57 g",
+        "proteinContent": "35 g",
+        "fatContent": "18 g",
+        "saturatedFatContent": "3 g",
+        "cholesterolContent": "75 mg",
+        "fiberContent": "8 g",
+        "sugarContent": "19 g"
+      },
+      "image": [
+        "https://www.wellplated.com/wp-content/uploads/2025/01/Best-Cashew-Chicken-Recipe.jpg",
+        "https://www.wellplated.com/wp-content/uploads/2025/01/Best-Cashew-Chicken-Recipe-500x500.jpg",
+        "https://www.wellplated.com/wp-content/uploads/2025/01/Best-Cashew-Chicken-Recipe-500x375.jpg",
+        "https://www.wellplated.com/wp-content/uploads/2025/01/Best-Cashew-Chicken-Recipe-480x270.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://www.wellplated.com/wp-content/uploads/2025/01/Best-Cashew-Chicken-Recipe.jpg",
+    "https://www.wellplated.com/wp-content/uploads/2025/01/Best-Cashew-Chicken-Recipe-500x500.jpg",
+    "https://www.wellplated.com/wp-content/uploads/2025/01/Best-Cashew-Chicken-Recipe-500x375.jpg",
+    "https://www.wellplated.com/wp-content/uploads/2025/01/Best-Cashew-Chicken-Recipe-480x270.jpg"
+  ],
+  "page_text": "This post contains affiliate links.\nThis easy Cashew Chicken recipe is a lightened up version of the restaurant favorite—and it’s ready in just 20 minutes! With juicy chicken, crisp veggies, and the best sweet and savory sauce, it’s going to be a HIT.\nA dynamite stir fry that has weeknight dinner wrapped.\nToday’s recipe is my adaptation of the Thai Cashew Chicken that Ben and I had at nearly every restaurant north of Bangkok when we visited many years ago.\nIf you’ve had cashew chicken at take-out restaurants, you’ll be familiar with the rich, savory flavors of the sauce and the warm crunch of the cashews. This particular cashew chicken recipe, however, is much lighter and healthier than what you’ll find in a restaurant.\nI packed my version with veggies, sweetened the sauce naturally with honey, then served it over whole-grain brown rice. Honestly, I didn’t miss the extra oil and sugar one bit, and I don’t think you will either.\nStir-fries are a faithful companion on busy weeknights (so is Pineapple Chicken ). Start to finish, this simple cashew chicken stir-fry is ready in 20 minutes flat, even fewer if your veggies and chicken are already prepped!\nKey Ingredients\nYou’ll find the full list of ingredients in the recipe card below, but here are some notes to keep in mind.\nChicken Breasts . Boneless skinless breasts are a weeknight hero. If you prefer, you can swap in chicken thighs.\nVegetables . Red bell peppers, broccoli, and green onions.\nCashews . The star of the show! The belle of the ball! Use dry roasted and unsalted cashews.\nStir-Fry Sauce . Soy sauce brings the umami and savory, while rice vinegar and honey balances it with sweetness. Ginger, garlic, and red pepper flakes bring the ZIP and ZING.\nHow to Make Cashew Chicken\nPrepare . Toss the chicken with the cornstarch, salt, and pepper and heat the oil in a wok or skillet set over medium-high.\nCook the Chicken . Once the oil is shimmering, add the chicken and cook until it’s lightly browned.\nAdd the Veggies and Cashews . Stir in the bell pepper, broccoli, and green onions. Once the vegetables are tender-crisp, stir in the cashews and cook for 30 additional seconds.\nWhisk Together the Sauce . While the chicken and vegetables cook, combine the soy sauce, rice vinegar, honey, ginger, garlic, and red pepper flakes. Adjust the amount of honey and red pepper flakes as needed.\nFinish . Pour the sauce into the skillet and toss to coat. Serve the cashew chicken with rice and ENJOY!\nWhat to Serve With Cashew Chicken\nNeed some inspiration that goes beyond white rice ? Here are some ideas:\nWhole Grains . Brown rice is my favorite (especially Instant Pot Brown Rice ), but cooked quinoa will pack some extra protein into your meal.\nAsian-Inspired Salads . Like this Asian Cucumber Salad .\nMore Thai Dishes . For the takeout experience at home! This Shrimp Pad Thai is a favorite.\nMore Chicken Stir Fry Recipes\nTeriyaki Chicken Stir Fry\nTofu Stir Fry\nEasy Peanut Chicken with Veggies\nSave Saved Review\n164k Pinterest Facebook Email\n164k\nSHARES\nPrint\nCashew Chicken\n4.92 From 45 reviews . Help us out! Review HERE . Help out & review HERE\nAUTHOR: Erin Clarke\nPrep: 10 minutes mins\nCook: 10 minutes mins\nTotal: 20 minutes mins\nServings: 4 servings\nSave Saved Review\n164k Pinterest Facebook Email\n164k\nSHARES\nPrint\nAdd Well Plated to Google Favorites\nThis easy cashew chicken recipe is ready in just 20 minutes! Juicy chicken, crisp veggies and a sweet, savory sauce make it delish.\nEmail Me the Recipe!\nFrom time to time, we’ll send you Well Plated emails. You can unsubscribe anytime. Have an account? Log In .\nIngredients\n1x 2x 3x\nFor the Cashew Chicken:\n1 ¼ pounds boneless skinless chicken breasts (about 2 large), cut into bite-sized pieces\n2 tablespoons cornstarch or substitute arrowroot powder\n¼ teaspoon kosher salt\n¼ teaspoon ground black pepper\n1 ½ tablespoons canola oil\n3 medium red bell peppers seeded and cut into bite-sized pieces\n1 large head of broccoli cut into florets (about 4 cups)\n1 bunch green onions about 6 medium, thinly sliced\n⅔ cup dry roasted unsalted cashews\nCooked brown rice or quinoa for serving\nFor the Sauce:\n¼ cup reduced-sodium soy sauce\n3 tablespoons seasoned rice vinegar\n2 tablespoons honey plus additional to taste\n1 tablespoon freshly grated ginger\n2 cloves garlic minced (about 2 teaspoons)\n¼-½ teaspoon red pepper flakes plus additional to taste\nInstructions\nSHOW IMAGES\nIn a small bowl, toss the chicken pieces with the cornstarch, salt, and pepper.\nHeat the oil in a large skillet over medium high. Once the oil is hot and shiny, add the chicken mixture and sauté for 4 minutes, just until lightly browned. Add the bell pepper, broccoli, and green onions. Continue sautéing until the chicken is cooked through and the vegetables are crisp-tender, about 5 additional minutes. Stir in the cashews and cook for 30 additional seconds.\nWhile the chicken and vegetables are cooking, prepare the sauce. In a small bowl or large measuring cup, stir together the soy sauce, rice vinegar, 2 tablespoons honey, ginger, garlic, and ¼ teaspoon red pepper flakes. Taste and add additional honey and/or red pepper flakes as desired (I added an additional ¼ teaspoon red pepper flakes). Pour the sauce over the skillet and toss to coat. Enjoy immediately with brown rice.\nNotes\nTO STORE : Store leftover cashew chicken in an airtight storage container in the refrigerator for up to 4 days.\nTO REHEAT : Rewarm gently in the microwave or on the stovetop over low heat.\nTO FREEZE : Transfer leftovers to an airtight container or freezer bag. Place in the freezer for up to 3 months. Let thaw overnight in the refrigerator before reheating.\nNutrition\nServing: 1 (of 4) with 1/2 cup prepared brown rice Calories: 553 kcal Carbohydrates: 57 g Protein: 35 g Fat: 18 g Saturated Fat: 3 g Cholesterol: 75 mg Fiber: 8 g Sugar: 19 g\nThai Chicken Curry\nVegetarian Pad Thai\nMassaman Curry\nAir Fryer Chicken Breast\nBaked Salmon\nSlow Cooker Honey Garlic Chicken\nGround Beef and Potatoes\nDid you try this recipe?\nI want to see!\nFollow @wellplated on Instagram, snap a photo, and tag it #wellplated . I love to know what you are making!\nErin Clarke\nHi, I’m Erin Clarke, cookbook author and the home cook behind Well Plated. I’ve helped millions of people cook healthier meals that actually taste amazing and sold over 220,000 books! I’m here to help you save time, dirty fewer dishes, and feel great about what you’re eating, without overthinking it. Welcome!\nLearn more about Erin\nLeave a Comment Cancel reply\nDid you make this recipe?\nDon't forget to leave a review!\nComments\nLeave a comment\nAll Comments (107)\nMost Helpful (2)\nErin!\nI was looking for a cashew chicken recipe and was checking this out when my wife said, “Hey! We had dinner with her and her husband in Paris at Table 24!” It was the Verjus alternate at Jardin du Palais Royal.\nCrazy coincidence!\nFantastic night that night. Can wait to try this!\nReply\nTrevon! Wow, such a small world and yes it was! So glad you found the recipe and we hope you enjoy it!\nReply\nAmazing!! My husband said it’s the best cashew chicken he’s ever had, from anywhere. We will definitely be making this again. I used chicken thighs and added a little sliced celery.\nReply\nSo glad to hear, Skyarr!\nReply\nThis recipe was easy to make and delicious. The perfect amount of spice. My husband loves stir frys and is very particular. He said it was the best one I have made in a long time. He added, “make sure you save the recipe”. We highly recommend making this.\nReply\nYay! So glad to hear, Kim! Thank you!\nReply\nThis cashew chicken recipe was a nice change from the usual meals I make during the week. The sauce had a light but flavorful taste, and I liked that it wasn’t too salty or overpowering. I served it with some jasmine rice, and it felt like a takeout meal but fresher and healthier. It’s a good recipe to have on hand for when you’re short on time. Thanks so much!\nReply\nThis was a solid dish that didn’t take too long to make. I liked that it used simple ingredients I already had at home. The sauce wasn’t overly sweet, which I appreciated, and the cashews added a nice texture. I might use a bit more soy sauce next time to enhance the flavor, but overall it’s a good recipe.\nReply\nSo glad to hear you enjoyed it, Shiela! Thank you!\nReply\nMade this for dinner this evening. I’ve cooked and love Chinese dishes for many years and this is seriously one of the best I’ve ever made. I doubled the sauce as I love lots of sauce and so glad I have leftovers for tomorrow. Thank you for another great recipe.\nReply\nSo glad to hear you enjoyed it, Nancy! Thank you!\nReply\nMade this many times and enjoy it every time. I usually buy the broccoli crowns and I use three of them. So it’s probably a little more broccoli than the one head.\nReply\nGreat to hear, Conni! Thank you!\nReply\nDelicious! 2nd time I’ve made it. The sauce is sooooooo good!\nReply\nSo happy to hear, thank you Julie!\nReply\nExcellent! My husband and I loved it! I had all the ingredients, except I substituted green pepper for red, but it was good regardless. I served it on Thai rice noodles. Will definitely make this again!\nReply\nGreat to hear, thank you Margaret!\nReply\nThis was so delicious! I cooked my chicken with just olive oil, salt and pepper and added edamame to the veggies and it turned out amazing!\nReply\nGlad you enjoyed it, Brigid!\nReply\nDoubled the veggies to clear out the bits and bobs from the fridge, so ended up doubling the sauce too. Great way to batch prep for the week!\nReply\nGreat to hear, thank you Sabina!\nReply\nAwesome. Thanks a lot .\nReply\nHope you enjoy it Carla!\nReply\nI love this recipe! And they do serve it in Thailand:) I am talking about 30 years ago…..it was one of my husbands favorite dish!\nReply\nHi Barbara! So glad you enjoyed the recipe! Thank you for this kind review!\nReply\nHello, can I sub coconut aminos for the soy sauce and honey?\nReply\nHi Debbi! I’ve only tested the recipe as written. If you decide to experiment with coconut aminos, let me know how it goes!\nReply\nBy far the best cashew recipe I’ve ever made – or eaten! It was super easy and we loved the delicious, fresh flavors! My husband requested that I work this into the weekly dinner rotation!\n1\nReply\nHi Adora! So glad you enjoyed the chicken! Thank you for this kind review!\nReply\nI had a little chicken left over after my daughter did her meal prepping for the week, so I looked for something easy to do with it. OMG! I used sesame oil instead of canola and next time I’ll use a little less rice vinegar. I was hoping to have leftovers, but my husband had other ideas. I think this will be on our menu every week. Thank you!!!\n2\nReply\nHi Sharon! So glad you enjoyed the chicken! Thank you for this kind review!\nReply\nLoad More Comments\nBy far the best cashew recipe I’ve ever made – or eaten! It was super easy and we loved the delicious, fresh flavors! My husband requested that I work this into the weekly dinner rotation!\n1\nI had a little chicken left over after my daughter did her meal prepping for the week, so I looked for something easy to do with it. OMG! I used sesame oil instead of canola and next time I’ll use a little less rice vinegar. I was hoping to have leftovers, but my husband had other ideas. I think this will be on our menu every week. Thank you!!!\n2",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://www.wellplated.com/thai-cashew-chicken/"
+}

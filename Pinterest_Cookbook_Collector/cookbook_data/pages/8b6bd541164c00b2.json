@@ -1,0 +1,17 @@
+{
+  "recipe_id": "8b6bd541164c00b2",
+  "source_url": "http://www.kitchenmeetsgirl.com/uncategorized/honey-lime-chicken-skewers/",
+  "boards": [
+    "Food"
+  ],
+  "pins": [
+    {
+      "board": "Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909814961203/",
+      "pin_title": "This may contain: a white plate topped with meat covered in cilantro"
+    }
+  ],
+  "collected_at": "2026-12-19T06:21:19.876684+00:00",
+  "status": "fetch_error",
+  "error": "Publisher returned HTTP 404"
+}

@@ -1,0 +1,119 @@
+{
+  "recipe_id": "fb521342618eb55d",
+  "source_url": "https://www.modernhoney.com/creme-brulee/",
+  "boards": [
+    "Desserts"
+  ],
+  "pins": [
+    {
+      "board": "Desserts",
+      "pin_url": "https://www.pinterest.com/pin/183169909833481916/",
+      "pin_title": "Creme Brulee"
+    }
+  ],
+  "collected_at": "2026-12-19T05:56:31.186504+00:00",
+  "page_title": "Creme Brulee – Modern Honey",
+  "publisher": "Modern Honey",
+  "canonical_hint": "https://www.modernhoney.com/creme-brulee/",
+  "recipe_data": [
+    {
+      "name": "Creme Brulee",
+      "description": "Tips and tricks for making silky smooth, creamy creme brulee",
+      "author": {
+        "@id": "https://www.modernhoney.com/#/schema/person/e9281d2a99a21419a26e8bc267796471"
+      },
+      "recipeIngredient": [
+        "4 cups Heavy Cream ((divided))",
+        "1 Vanilla Bean ((scraped or 2 teaspoons vanilla extract or vanilla bean paste))",
+        "3/4 cup Sugar ((plus more for top))",
+        "9 large Egg Yolks",
+        "pinch Salt"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "In a medium saucepan, add 2 cups of heavy cream, vanilla bean, extract, or paste, and sugar.&nbsp; Bring mixture to a boil over medium heat, stirring often to dissolve sugar.&nbsp; Take off heat, cover with lid, and let steep for 15 minutes.&nbsp;",
+          "name": "In a medium saucepan, add 2 cups of heavy cream, vanilla bean, extract, or paste, and sugar.&nbsp; Bring mixture to a boil over medium heat, stirring often to dissolve sugar.&nbsp; Take off heat, cover with lid, and let steep for 15 minutes.&nbsp;",
+          "url": "https://www.modernhoney.com/creme-brulee/#wprm-recipe-14697-step-0-0"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Place eight 4 or 5-inch ramekins in a&nbsp;large baking dish or roasting pan.&nbsp; Bring some water to a boil (this will be to put around the ramekins to slowly cook them).",
+          "name": "Place eight 4 or 5-inch ramekins in a&nbsp;large baking dish or roasting pan.&nbsp; Bring some water to a boil (this will be to put around the ramekins to slowly cook them).",
+          "url": "https://www.modernhoney.com/creme-brulee/#wprm-recipe-14697-step-0-1"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "After the cream has steeped, stir in remaining 2 cups of heavy cream.&nbsp; In a small bowl, whisk egg yolks together.&nbsp; Slowly add small amounts of cream to the egg yolks and keep whisking.&nbsp; Add remaining cream and stir.&nbsp; &nbsp;Strain mixture through fine-mesh strainer.&nbsp; Preheat oven to 300 degrees.&nbsp;",
+          "name": "After the cream has steeped, stir in remaining 2 cups of heavy cream.&nbsp; In a small bowl, whisk egg yolks together.&nbsp; Slowly add small amounts of cream to the egg yolks and keep whisking.&nbsp; Add remaining cream and stir.&nbsp; &nbsp;Strain mixture through fine-mesh strainer.&nbsp; Preheat oven to 300 degrees.&nbsp;",
+          "url": "https://www.modernhoney.com/creme-brulee/#wprm-recipe-14697-step-0-2"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Divide mixture evenly among ramekins. Carefully pour hot water into the baking dish making sure not to get any water into the ramekins.&nbsp; Pour enough water into large baking dish to reach two-thirds up the sides of the ramekins.&nbsp;",
+          "name": "Divide mixture evenly among ramekins. Carefully pour hot water into the baking dish making sure not to get any water into the ramekins.&nbsp; Pour enough water into large baking dish to reach two-thirds up the sides of the ramekins.&nbsp;",
+          "url": "https://www.modernhoney.com/creme-brulee/#wprm-recipe-14697-step-0-3"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Bake for 33-40 minutes or until temperature reaches 175 degrees.&nbsp; The centers will be barely set.&nbsp;&nbsp;",
+          "name": "Bake for 33-40 minutes or until temperature reaches 175 degrees.&nbsp; The centers will be barely set.&nbsp;&nbsp;",
+          "url": "https://www.modernhoney.com/creme-brulee/#wprm-recipe-14697-step-0-4"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Let cool for 2 hours at room temperature.&nbsp; After cooled, cover with plastic wrap and refrigerate until chilled, about 4 hours.&nbsp;&nbsp;",
+          "name": "Let cool for 2 hours at room temperature.&nbsp; After cooled, cover with plastic wrap and refrigerate until chilled, about 4 hours.&nbsp;&nbsp;",
+          "url": "https://www.modernhoney.com/creme-brulee/#wprm-recipe-14697-step-0-5"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "When almost ready to serve, sprinkled chilled creme brulees with about 2 teaspoons of sugar, evenly covering the tops.&nbsp; Using a kitchen torch, let the heat dissolve the sugars and create an outer sugar shell. Once complete, return to refrigerator to chill for 30-40 minutes.&nbsp;",
+          "name": "When almost ready to serve, sprinkled chilled creme brulees with about 2 teaspoons of sugar, evenly covering the tops.&nbsp; Using a kitchen torch, let the heat dissolve the sugars and create an outer sugar shell. Once complete, return to refrigerator to chill for 30-40 minutes.&nbsp;",
+          "url": "https://www.modernhoney.com/creme-brulee/#wprm-recipe-14697-step-0-6"
+        }
+      ],
+      "prepTime": "PT25M",
+      "cookTime": "PT35M",
+      "totalTime": "PT60M",
+      "recipeYield": [
+        "8"
+      ],
+      "recipeCategory": [
+        "Dessert"
+      ],
+      "recipeCuisine": [
+        "French"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "calories": "540 kcal",
+        "carbohydrateContent": "23 g",
+        "proteinContent": "6 g",
+        "fatContent": "48 g",
+        "saturatedFatContent": "29 g",
+        "cholesterolContent": "341 mg",
+        "sodiumContent": "41 mg",
+        "sugarContent": "22 g",
+        "unsaturatedFatContent": "16 g",
+        "servingSize": "1 serving"
+      },
+      "image": [
+        "https://www.modernhoney.com/wp-content/uploads/2024/12/Creme-Brulee-10-scaled.jpg",
+        "https://www.modernhoney.com/wp-content/uploads/2024/12/Creme-Brulee-10-500x500.jpg",
+        "https://www.modernhoney.com/wp-content/uploads/2024/12/Creme-Brulee-10-500x375.jpg",
+        "https://www.modernhoney.com/wp-content/uploads/2024/12/Creme-Brulee-10-480x270.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://www.modernhoney.com/wp-content/uploads/2024/12/Creme-Brulee-10-scaled.jpg",
+    "https://www.modernhoney.com/wp-content/uploads/2024/12/Creme-Brulee-10-500x500.jpg",
+    "https://www.modernhoney.com/wp-content/uploads/2024/12/Creme-Brulee-10-500x375.jpg",
+    "https://www.modernhoney.com/wp-content/uploads/2024/12/Creme-Brulee-10-480x270.jpg"
+  ],
+  "page_text": "Jump to Recipe Rate Recipe\nThis post may contain affiliate links. Please read our disclosure policy .\nA creamy, silky vanilla custard topped with crisp sugar crust is one of the most popular desserts at restaurants for good reason. With its silky custard base and crackly caramelized sugar topping, it’s a showstopper that’s surprisingly easy to make at home.\nHomemade Creme Brulee\nIt’s almost Valentine’s Day so I am sharing how to make a restaurant-quality creme brulee at home. You are going to WOW your special someone with this dessert. It is a silky smooth, vanilla custard topped with a sugar crust. It is the richest, creamiest, luxurious dessert!\nI hear many people tell me they are intimidated by making homemade creme brulee. It is actually much easier than you would think! Just set aside the time to let the custard chill and that may be the hardest part.\nI will break down all of the steps to help you be successful in the kitchen. You are going to fall in love with this creme brulee!\nWhat is Creme Brulee?\nCrème brûlée is a French dessert that translates to “burnt cream.” It features a creamy custard base topped with a layer of caramelized sugar. When you tap the sugar with a spoon, it shatters into delicious shards, contrasting beautifully with the smooth custard beneath.\nCreme Brulee Ingredients:\nThe beauty of creme brulee is the simplicity of the ingredients. You only need heavy cream, sugar, vanilla, egg yolks, and a pinch of salt. The sugar crust on top is the best part!\nHeavy Cream : Provides the rich, creamy texture. Avoid substitutes like milk or half-and-half for the creamiest result.\nVanilla Bean, Vanilla Extract or Vanilla Bean Paste\nSugar : Sweetens the custard and is sprinkled on the top and caramelized with a kitchen torch.\nEgg Yolks : Helps to thicken the custard. Too many yolks can make the custard dense, while too few can make it runny.\nSalt : Enhances the flavor and balances the sweetness.\nHow to make the best Creme Brulee:\nBring to a boil heavy cream, sugar, vanilla bean, and a pinch of salt. This is an important step as it helps to dissolve the sugar, which is imperative for a silky smooth custard. Take off the heat, cover, and let steep for 15 minutes.\nAfter the cream has steeped, stir in the remaining heavy cream . This recipe calls for only egg yolks, instead of just eggs. This creates a rich creme brulee. Add small amounts of the heavy cream to the egg yolk mixture in order to temper it. If all of the cream is added at once, it may cook the egg yolks.\nPour into 4 or 5-ounce ramekins and place in a large baking dish or roasting pan. Heat water to a boil. Carefully pour the hot water into the baking dish to reach two-thirds up sides of the ramekins.\nBake until the centers of the custards are barely set . It is important to set aside enough time for the creme brulees to chill at room temperature and then in the refrigerator.\nWhen ready to serve, sprinkle with sugar . Use a kitchen torch to caramelize the sugar.\nCreme Brulee Tips:\nRoom Temperature Custard for Torching: Cold custard may crack under the heat of the torch.\nStrain the Custard: Ensures a silky-smooth texture.\nAvoid Overbaking: The custard should jiggle slightly in the center when removed from the oven. It will set further as it cools.\nCaramelize Gently: Keep the torch moving to prevent burning the sugar.\nFrequently Asked Questions (FAQ’s):\n1. Why is my custard grainy?\nGraininess occurs if the eggs are overcooked or scrambled. Always bake in a water bath and monitor the temperature closely.\n2. How can I prevent overcooking?\nUse an instant-read thermometer. The custard is done when it reaches 170 – 175 degrees.\n3. Can I make crème brûlée without a torch?\nYes! It does make it much easier if you use a torch but you can use the oven broiler. If you use the broiler, keep a close eye to prevent burning.\n4. How do I avoid burning the sugar?\nKeep the torch moving.\nStart with less sugar if you’re unsure.\nLet the sugar bubble and turn golden without charring.\nTopping Suggestions:\nWhat toppings should I put on creme brulee? While classic crème brûlée shines with just caramelized sugar, you can elevate it with:\nFresh berries (raspberries, strawberries, or blueberries)\nA dollop of whipped cream\nSalted Caramel\nA drizzle of chocolate sauce\nStorage Information:\nRefrigeration: Cover and refrigerate custards (without sugar topping) for up to 3 days.\nVanilla Cheesecake\nBest Bread Pudding\nLove at First Sight Chocolate Cake\nChocolate Pot de Creme\nI love to hear from you! If you make this recipe, please be sure to leave a comment and give this recipe a rating. Sign up for my newsletter below so you never miss a recipe. Thank you for following along! I truly do have the greatest readers. FOLLOW ME ON: INSTAGRAM — FACEBOOK — PINTEREST\nPin this now to find it later\nPin It\nSave Saved Pin Print\n5 from 4 votes\nCreme Brulee\nTips and tricks for making silky smooth, creamy creme brulee\nPrep Time: 25 minutes minutes\nCook Time: 35 minutes minutes\nTotal Time: 1 hour hour\nServings: 8\nEquipment\nramekins\nemile henry 9 x 13 baking dish\nmeasuring cups and spoons\nIngredients\n1x 2x 3x\n▢ 4 cups Heavy Cream (divided)\n▢ 1 Vanilla Bean (scraped or 2 teaspoons vanilla extract or vanilla bean paste)\n▢ 3/4 cup Sugar (plus more for top)\n▢ 9 large Egg Yolks\n▢ pinch Salt\nInstructions\nIn a medium saucepan, add 2 cups of heavy cream, vanilla bean, extract, or paste, and sugar. Bring mixture to a boil over medium heat, stirring often to dissolve sugar. Take off heat, cover with lid, and let steep for 15 minutes.\nPlace eight 4 or 5-inch ramekins in a large baking dish or roasting pan. Bring some water to a boil (this will be to put around the ramekins to slowly cook them).\nAfter the cream has steeped, stir in remaining 2 cups of heavy cream. In a small bowl, whisk egg yolks together. Slowly add small amounts of cream to the egg yolks and keep whisking. Add remaining cream and stir. Strain mixture through fine-mesh strainer. Preheat oven to 300 degrees.\nDivide mixture evenly among ramekins. Carefully pour hot water into the baking dish making sure not to get any water into the ramekins. Pour enough water into large baking dish to reach two-thirds up the sides of the ramekins.\nBake for 33-40 minutes or until temperature reaches 175 degrees. The centers will be barely set.\nLet cool for 2 hours at room temperature. After cooled, cover with plastic wrap and refrigerate until chilled, about 4 hours.\nWhen almost ready to serve, sprinkled chilled creme brulees with about 2 teaspoons of sugar, evenly covering the tops. Using a kitchen torch, let the heat dissolve the sugars and create an outer sugar shell. Once complete, return to refrigerator to chill for 30-40 minutes.\nNotes\nRecipe adapted from America’s Test Kitchen. I changed the egg yolks from 10 to 9, gave an option of vanilla bean paste, added more sugar, and upped the baking time.\nNutrition\nCalories: 540 kcal , Carbohydrates: 23 g , Protein: 6 g , Fat: 48 g , Saturated Fat: 29 g , Polyunsaturated Fat: 3 g , Monounsaturated Fat: 13 g , Cholesterol: 341 mg , Sodium: 41 mg , Potassium: 134 mg , Sugar: 22 g , Vitamin A: 2025 IU , Vitamin C: 1 mg , Calcium: 103 mg , Iron: 1 mg\nNutrition information is automatically calculated, so should only be used as an approximation.\nAdditional Info\nCourse: Dessert\nCuisine: French\nServings: 8\nCalories: 540\nKeyword: creme brulee\nLike this? Leave a comment below! Jump to Comments\nIf you want to find ideas on how to make Valentine’s Day special for kids click HERE .\nLike this recipe? Share it with friends!\nPin Facebook Tweet Yummly Email\nChristmas Dessert Recipes Valentine's Day\nHi, I'm Melissa Stadler!\nI am an Award-Winning Recipe Creator. Cover of Food Network Magazine. Two-Time Pillsbury Bake-Off Finalist. I am passionate about sharing the best recipes so you have success in the kitchen!\nMore about Me\nHomemade Toffee Chocolate Chip Cookies\nBest White Chocolate Chip Cookies\nButter Pecan Cookies with Maple Frosting\nWhite Chocolate Toffee Pretzel Christmas Crack\n5 from 4 votes ( 2 ratings without comment )\nLeave a comment Cancel reply\n8 Comments\nDo you put 2 teaspoons of sugar on top of each individual creme brulee?\nReply\nHi Teri! Yes we use 2 teaspoons of sugar for each creme brulee. This ensures each has a great even sugar shell topping!\nReply\nActually so easy to make at home and so yummy!!!\nReply\nI am so glad you loved this recipe, Rachel! Thank you so much for making it.\nReply\nThanks for all the tips and tricks! Made it so easy!\nReply\nThis is truly the best recipe, thanks for sharing it! Once you take them out of the oven do you leave them in the pan with the water bath for 2 hours or take them out?\nReply\nHello, I don’t have ramekins or a torch. Could I use a baking dish and broil the custard to brown it? Would you know what size?\nthanks\nReply\nBroiling it would absolutely work! You could easily use a deep dish tart or regular pie dish instead of the ramekins. With the pin on Pinterest there’s a photo and review from someone who used a ten inch tart dish and it came out beautifully 🙂 I was planning on making this for Christmas and I have an 11 inch tart dish that I was going to make it in because I don’t have ramekins either.\nReply",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://www.modernhoney.com/creme-brulee/"
+}

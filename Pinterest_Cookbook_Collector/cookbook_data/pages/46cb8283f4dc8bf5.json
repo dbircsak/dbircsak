@@ -1,0 +1,155 @@
+{
+  "recipe_id": "46cb8283f4dc8bf5",
+  "source_url": "https://www.thefedupfoodie.com/oven-roasted-tri-tip/",
+  "boards": [
+    "Food"
+  ],
+  "pins": [
+    {
+      "board": "Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909841909960/",
+      "pin_title": "This may contain: steak on a cutting board with parsley in the middle and text overlay that reads melt - in - hour oven oven oven oven oven oven oven oven oven oven oven oven oven"
+    }
+  ],
+  "collected_at": "2026-12-19T05:54:10.633777+00:00",
+  "page_title": "Easy, Juicy, and Flavorful Oven Roasted Tri-Tip: Ultimate GuidePinterestYouTubeExpandSearchToggle MenuSearchHomePreviousContinueFacebookTwitterInstagramPinterestYouTubeScroll to topScroll to topExpandFacebookTwitterInstagramPinterestToggle Menu CloseSearch",
+  "publisher": "The Fed Up Foodie",
+  "canonical_hint": "https://www.thefedupfoodie.com/oven-roasted-tri-tip/",
+  "recipe_data": [
+    {
+      "name": "Oven Roasted Tri-Tip",
+      "description": "Oven Roasted Tri-Tip recipe is very easy to make and creates juicy, flavorful and tender slices of beef that are great for sandwiches, tacos, salads, rice bowls, etc. Included are multiple dry rub recipes to cater to a variety of taste preferences or options for customized dinners.",
+      "author": {
+        "@id": "https://www.thefedupfoodie.com/#/schema/person/7a8cca899dbe858ca6fb62b48d305c09"
+      },
+      "recipeIngredient": [
+        "2 1/2 pound tri-tip roast (*see Note #1 below)",
+        "2 tablespoons oil",
+        "1 teaspoon salt (*see Note #2 below)",
+        "1 teaspoon black pepper",
+        "1 tablespoon smoked paprika",
+        "1 teaspoon garlic powder",
+        "1 teaspoon onion powder",
+        "1 heaping tablespoon ground rosemary (*see Note #3 below)"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToSection",
+          "name": "Prepare the Dry Rub",
+          "itemListElement": [
+            {
+              "@type": "HowToStep",
+              "text": "In a small bowl, combine salt, black pepper, smoked paprika, garlic powder, onion powder, and ground rosemary. Mix well and set aside. See Note #4 below for more rub recipes.",
+              "name": "In a small bowl, combine salt, black pepper, smoked paprika, garlic powder, onion powder, and ground rosemary. Mix well and set aside. See Note #4 below for more rub recipes.",
+              "url": "https://www.thefedupfoodie.com/oven-roasted-tri-tip/#wprm-recipe-48885-step-0-0"
+            }
+          ]
+        },
+        {
+          "@type": "HowToSection",
+          "name": "Prepare Tri-Tip Roast",
+          "itemListElement": [
+            {
+              "@type": "HowToStep",
+              "text": "Preheat oven to 500℉.",
+              "name": "Preheat oven to 500℉.",
+              "url": "https://www.thefedupfoodie.com/oven-roasted-tri-tip/#wprm-recipe-48885-step-1-0"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Line a large roasting pan with aluminum foil. Pat the tri-tip roast dry with paper towels. Rub the oil all over the surface of the meat. Sprinkle the dry rub generously over the entire roast, pressing the spices into the meat to adhere.",
+              "name": "Line a large roasting pan with aluminum foil. Pat the tri-tip roast dry with paper towels. Rub the oil all over the surface of the meat. Sprinkle the dry rub generously over the entire roast, pressing the spices into the meat to adhere.",
+              "url": "https://www.thefedupfoodie.com/oven-roasted-tri-tip/#wprm-recipe-48885-step-1-1"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Let the seasoned roast sit at room temperature in the roasting pan for about 30 minutes. This allows the flavors to penetrate the meat.",
+              "name": "Let the seasoned roast sit at room temperature in the roasting pan for about 30 minutes. This allows the flavors to penetrate the meat.",
+              "url": "https://www.thefedupfoodie.com/oven-roasted-tri-tip/#wprm-recipe-48885-step-1-2"
+            }
+          ]
+        },
+        {
+          "@type": "HowToSection",
+          "name": "Roasting the Tri-Tip",
+          "itemListElement": [
+            {
+              "@type": "HowToStep",
+              "text": "Roast the tri-tip in the preheated oven at 500°F for the first 15 minutes to sear the outside and lock in the juices.",
+              "name": "Roast the tri-tip in the preheated oven at 500°F for the first 15 minutes to sear the outside and lock in the juices.",
+              "url": "https://www.thefedupfoodie.com/oven-roasted-tri-tip/#wprm-recipe-48885-step-2-0"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Reduce the oven temperature to 350°F. Continue roasting for another 25-30 minutes or until the internal temperature reaches your desired level of doneness. (135°F for medium-rare, 145°F for medium, 150°F for medium-well, 160℉ for well-done.) Use a meat thermometer to check the internal temperature.",
+              "name": "Reduce the oven temperature to 350°F. Continue roasting for another 25-30 minutes or until the internal temperature reaches your desired level of doneness. (135°F for medium-rare, 145°F for medium, 150°F for medium-well, 160℉ for well-done.) Use a meat thermometer to check the internal temperature.",
+              "url": "https://www.thefedupfoodie.com/oven-roasted-tri-tip/#wprm-recipe-48885-step-2-1"
+            }
+          ]
+        },
+        {
+          "@type": "HowToSection",
+          "name": "Rest Tri-Tip",
+          "itemListElement": [
+            {
+              "@type": "HowToStep",
+              "text": "Remove the tri-tip from the oven. Tent the roasting pan loosely with foil and let it rest for about 10-15 minutes. This allows the juices to redistribute throughout the meat. See Note #5 below.",
+              "name": "Remove the tri-tip from the oven. Tent the roasting pan loosely with foil and let it rest for about 10-15 minutes. This allows the juices to redistribute throughout the meat. See Note #5 below.",
+              "url": "https://www.thefedupfoodie.com/oven-roasted-tri-tip/#wprm-recipe-48885-step-3-0"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "After resting, transfer the roast to a cutting board. Slice against the grain into thin slices.",
+              "name": "After resting, transfer the roast to a cutting board. Slice against the grain into thin slices.",
+              "url": "https://www.thefedupfoodie.com/oven-roasted-tri-tip/#wprm-recipe-48885-step-3-1"
+            }
+          ]
+        }
+      ],
+      "prepTime": "PT10M",
+      "cookTime": "PT40M",
+      "recipeYield": [
+        "6",
+        "6 servings"
+      ],
+      "recipeCategory": [
+        "Dinner"
+      ],
+      "recipeCuisine": [
+        "American"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "calories": "346 kcal",
+        "carbohydrateContent": "2 g",
+        "proteinContent": "39 g",
+        "fatContent": "19 g",
+        "saturatedFatContent": "6 g",
+        "transFatContent": "0.02 g",
+        "cholesterolContent": "123 mg",
+        "sodiumContent": "489 mg",
+        "fiberContent": "1 g",
+        "sugarContent": "0.2 g",
+        "unsaturatedFatContent": "12 g",
+        "servingSize": "1 serving"
+      },
+      "image": [
+        "https://www.thefedupfoodie.com/wp-content/uploads/2023/10/Dry-Rubbed-Tri-Tip.jpg",
+        "https://www.thefedupfoodie.com/wp-content/uploads/2023/10/Dry-Rubbed-Tri-Tip-500x500.jpg",
+        "https://www.thefedupfoodie.com/wp-content/uploads/2023/10/Dry-Rubbed-Tri-Tip-500x375.jpg",
+        "https://www.thefedupfoodie.com/wp-content/uploads/2023/10/Dry-Rubbed-Tri-Tip-480x270.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://www.thefedupfoodie.com/wp-content/uploads/2023/10/Dry-Rubbed-Tri-Tip.jpg",
+    "https://www.thefedupfoodie.com/wp-content/uploads/2023/10/Dry-Rubbed-Tri-Tip-500x500.jpg",
+    "https://www.thefedupfoodie.com/wp-content/uploads/2023/10/Dry-Rubbed-Tri-Tip-500x375.jpg",
+    "https://www.thefedupfoodie.com/wp-content/uploads/2023/10/Dry-Rubbed-Tri-Tip-480x270.jpg",
+    "https://www.thefedupfoodie.com/wp-content/uploads/2023/10/Oven-Roasted-Tri-Tip.jpg"
+  ],
+  "page_text": "16.7k Pinterest Email Facebook\n16.7k\nSHARES\nJump to Recipe\nOven Roasted Tri-Tip recipe is very easy to make and creates juicy, flavorful and tender slices of beef that are great for sandwiches, tacos, salads, rice bowls, etc. Included are multiple dry rub recipes to cater to a variety of taste preferences or options for customized dinners.\nThis post may contain affiliate links which I earn a small portion in sales if a purchase is made. Rest assured though, it is never at any additional cost to you.\nOrigin and Popularity of Tri-Tip Roast\nTri-tip is a cut of beef from the bottom sirloin, known for its triangular shape. It became popular in California due to its affordability, tenderness, and rich flavor. In the 1950s, a Santa Maria, California, chef popularized it by grilling it over red oak wood, creating a unique smoky flavor. Tri-tip gained further recognition through outdoor barbecues and community events, becoming a staple in California’s barbecue culture. Its popularity also stems from its versatility, as it can be marinated, smoked, grilled, or roasted, making it a favorite choice for gatherings and events.\nSelecting the Perfect Tri-Tip\nWhen it comes to choosing the ideal tri-tip for your dinner, a few key considerations can make all the difference in taste and tenderness. Here’s how to select the perfect tri-tip:\nLook for Marbling – Marbling, the small streaks of fat within the meat, contributes to flavor and tenderness. Opt for a tri-tip with visible marbling, as it indicates a flavorful cut.\nConsider Size and Thickness – Tri-tips can vary in size and thickness. For even cooking, look for a roast that is uniform in thickness, ensuring consistent doneness across the meat. A thickness of about 1.5 to 2 inches is often ideal.\nCheck the Color – The color of the tri-tip can provide clues about its freshness. Look for a deep red hue; avoid meat that appears grayish or has brown spots, as these may indicate aging or spoilage.\nEvaluate Texture – A good tri-tip should feel firm to the touch and slightly springy. Mushy tri-tip feels overly soft and lacks firmness, suggesting spoilage. Overly tough meat can be hard to chew, often indicating lower quality meat.\nTools Needed\nAluminum Foil (for easy clean up)\nRoasting Pan (allows ideal air flow around roast)\nMeat Thermometer\nLong handled tongs\nCutting Board\nKnife\nDry Rub Recipes for Oven Roasted Tri-Tip\nSavory Rosemary Spice Rub\nMy absolute favorite rub for sandwiches and is included on the recipe card at the bottom of the post and within the video. This rub also works for salads, pasta or wraps.\n1 teaspoon salt\n1 teaspoon black pepper\n1 tablespoon smoked paprika\n1 teaspoon garlic powder\n1 teaspoon onion powder\n1 heaping tablespoon ground rosemary\nClassic Steakhouse Rub\nDelicious for sandwiches, served in a wrap with Creamy Tahini Dressing or along side Heirloom Tomato Salad .\n1 tablespoon smoked paprika\n1 teaspoon black pepper\n1 teaspoon salt\n1 teaspoon garlic powder\n1 teaspoon onion powder\n1 1/2 teaspoons dried thyme\n1 1/2 teaspoons dried oregano\nSmokey Chipotle Rub\nWonderful alongside all kinds of summer dishes such as Summer Pasta Salad , Strawberry Walnut Salad or Roasted Asparagus . Additionally, this rub is phenomenal with autumn and winter dishes such as Creamy Mac and Cheese , Roasted Butternut Squash and Arugula Pear Salad .\n3 tablespoons light or dark brown sugar\n1 teaspoon salt\n2 teaspoons onion powder\n2 teaspoons smoked paprika\n1 teaspoon chipotle powder Note: Reduce to 1/4 teaspoon and increase smoked paprika to a full tablespoon for anyone with delicate taste buds.\n1 teaspoon garlic powder\n1 teaspoon black pepper\nCoffee Chili Rub\nDelicious on a Southwest type salad with black beans, corn , Pico de Gallo and Cilantro Lime Salad Dressing . Other tasty options are in tacos, burrito bowls or with Mexican street corn.\n2 tablespoons ground coffee\n1 tablespoon brown sugar\n1 tablespoon chili powder\n1 teaspoon smoked paprika\n1 teaspoon cayenne pepper (adjust to taste for spiciness)\n1 teaspoon ground cumin\n1 teaspoon black pepper\n1 teaspoon salt\nCitrus Herb Rub\nThis rub on Tri-Tip Roast pairs beautifully with lighter and more refreshing recipes such as Italian Potato Salad , Tabouli Salad or Marinated Grilled Shrimp Kabobs .\nZest of 1 large lemon\nZest of 1 orange\n2 tablespoons fresh thyme leaves\n1 tablespoon fresh rosemary, chopped\n1 tablespoon fresh Italian parsley, chopped\n1 teaspoon black pepper\n1 teaspoon salt\nFajita Spice Rub\nGreat for fajitas, quesadillas, tacos or simply served alongside Mexican Coleslaw with Cilantro Lime Dressing as a delicious low-carb dinner.\n1 tablespoon chili powder\n1 tablespoon ground cumin\n2 teaspoons coriander\n1 teaspoon garlic powder\n1 teaspoon onion powder\n1 teaspoon salt\n1 teaspoon black pepper\n1/2 teaspoon cayenne pepper (adjust to taste for spiciness)\nHow To Make Oven Roasted Tri-Tip\nPreparing the Tri-Tip\nIn a small bowl, combine salt, black pepper, smoked paprika, garlic powder, onion powder, and ground rosemary. Mix well and set aside.\nPreheat oven to 500℉.\nLine a large roasting pan with aluminum foil. Pat the tri-tip roast dry with paper towels. Rub the oil all over the surface of the meat. Sprinkle the dry rub generously over the entire roast, pressing the spices into the meat to adhere.\nLet the seasoned roast sit at room temperature in the roasting pan for about 30 minutes. This allows the flavors to penetrate the meat.\nRoasting the Tri-Tip\nRoast the tri-tip in the preheated oven at 500°F for the first 15 minutes to sear the outside and lock in the juices.\nReduce the oven temperature to 350°F. Continue roasting for another 25-30 minutes or until the internal temperature reaches your desired level of doneness. (135°F for medium-rare, 145°F for medium, 150°F for medium-well, 160℉ for well-done.) Use a meat thermometer to check the internal temperature.\nResting and Carving\nRemove the tri-tip from the oven. Tent the roasting pan loosely with foil and let it rest for about 10-15 minutes. This allows the juices to redistribute throughout the meat.\nAfter resting, transfer the roast to a cutting board. Slice against the grain into thin slices.\nInternal Temperatures of Beef: Determining Desired Doneness\nAchieving the perfect doneness for your beef is essential for individual taste preferences. Here are the key internal temperatures to aim for:\nRare: 120-130°F (49-54°C)\nMedium Rare: 130-135°F (54-57°C)\nMedium: 135-145°F (57-63°C)\nMedium Well: 145-155°F (63-68°C)\nWell Done: 160°F and above (71°C+)\nUse a meat thermometer to ensure accuracy, guaranteeing your tri-tip is cooked to your preferred level of doneness.\nBest Ways to Enjoy Oven Roasted Tri-Tip\nOven Roasted Tri-Tip is delicious on its own served next to multiple side dishes. However, it is also incredibly versatile and can be used in various dishes. Here are several ways to enjoy sliced tri-tip:\nSandwiches – Sliced tri-tip makes excellent sandwiches. Layer it in a bun or between slices of bread with your favorite condiments and vegetables for a delicious and hearty meal.\nTacos – Create flavorful tacos by placing sliced tri-tip in corn or flour tortillas . Add salsa , guacamole , onions, and cilantro for a tasty dinner.\nSalads – Top your salads with slices of tri-tip for a protein boost. Tri-tip pairs well with mixed greens, tomatoes, avocados, and a variety of dressings.\nPasta Dishes – Add sliced tri-tip to pasta dishes. It can elevate simple tomato based pasta or Alfredo sauce , providing a hearty and meaty component.\nPizza – Use sliced tri-tip as a pizza topping. Combine it with your favorite cheese, veggies, and sauce for a unique and flavorful pizza experience.\nBurrito Bowls – Use rice , black beans, salsa , avocado and roasted corn for a fun, healthy and satisfying meal option.\nWraps – Roll sliced tri-tip with vegetables and sauces in a flour tortilla for a convenient and filling meal.\nStorage {Refrigerating or Freezing}\nPlace leftovers in an airtight container in the refrigerator within 2 hours of cooking. When properly stored, the Tri-Tip roast will remain fresh for 3-4 days.\nFor longer storage, wrap the tri-tip tightly in plastic wrap and then aluminum foil or place it in a heavy-duty freezer bag. Squeeze out excess air from the bag to prevent freezer burn. Label the package with the date to ensure you use it within recommended time frames. Frozen Tri-Tip maintains its best quality when eaten within 2 to 3 months.\nCooking FAQ’s and Troubleshooting\nWhat is so special about smoked paprika?\nSmoked paprika stands out for its unique smoky flavor, derived from peppers dried over open flame. This distinctive taste enhances various dishes, adding depth and complexity.\nShould I sear Tri-Tip before roasting in the oven?\nThe act of cooking the Tri-Tip roast at 500℉ for the first 15 minutes in the oven takes the place of searing on the stovetop. Doing this simplifies the recipe.\nIs it better to cook Tri-Tip on a rack or directly on the roasting pan?\nCooking the Tri-Tip roast on a rack allows heat to circulate evenly, ensuring that the tri-tip cooks uniformly. The rack elevates the meat, allowing any excess fat to drip away, which can lead to a crisper crust. It also prevents the meat from sitting in its juices, promoting better browning and reducing the chances of the bottom part becoming soggy.\nIf you don’t have a rack, you can still cook tri-tip directly on a larger roasting pan, which allows for better air flow.\nMore Delicious Beef Recipes\nRed Wine Braised Short Ribs\nCrispy Sesame Beef\nPeposo {Tuscan Black Pepper Red Wine Stew}\nCarne Asada\nBeef and Dumplings\nOven Roasted Tri-Tip\nOven Roasted Tri-Tip recipe is very easy to make and creates juicy, flavorful and tender slices of beef that are great for sandwiches, tacos, salads, rice bowls, etc. Included are multiple dry rub recipes to cater to a variety of taste preferences or options for customized dinners.\n5 from 10 votes\nPrint Pin Rate\nCourse: Dinner\nCuisine: American\nKeyword: Dry Rubbed Tri-Tip, Oven Roasted Tri-Tip, Tri-Tip in Oven\nPrep Time: 10 minutes minutes\nCook Time: 40 minutes minutes\nResting: 40 minutes minutes\nServings: 6 servings\nCalories: 346 kcal\nAuthor: Heather\nIngredients\n2 1/2 pound tri-tip roast *see Note #1 below\n2 tablespoons oil\n1 teaspoon salt *see Note #2 below\n1 teaspoon black pepper\n1 tablespoon smoked paprika\n1 teaspoon garlic powder\n1 teaspoon onion powder\n1 heaping tablespoon ground rosemary *see Note #3 below\nInstructions\nPrepare the Dry Rub\nIn a small bowl, combine salt, black pepper, smoked paprika, garlic powder, onion powder, and ground rosemary. Mix well and set aside.\nSee Note #4 below for more rub recipes.\nPrepare Tri-Tip Roast\nPreheat oven to 500℉.\nLine a large roasting pan with aluminum foil. Pat the tri-tip roast dry with paper towels. Rub the oil all over the surface of the meat. Sprinkle the dry rub generously over the entire roast, pressing the spices into the meat to adhere.\nLet the seasoned roast sit at room temperature in the roasting pan for about 30 minutes. This allows the flavors to penetrate the meat.\nRoasting the Tri-Tip\nRoast the tri-tip in the preheated oven at 500°F for the first 15 minutes to sear the outside and lock in the juices.\nReduce the oven temperature to 350°F. Continue roasting for another 25-30 minutes or until the internal temperature reaches your desired level of doneness. (135°F for medium-rare, 145°F for medium, 150°F for medium-well, 160℉ for well-done.) Use a meat thermometer to check the internal temperature.\nRest Tri-Tip\nRemove the tri-tip from the oven. Tent the roasting pan loosely with foil and let it rest for about 10-15 minutes. This allows the juices to redistribute throughout the meat. See Note #5 below.\nAfter resting, transfer the roast to a cutting board. Slice against the grain into thin slices.\nVideo\nNotes\nRecipe Notes\nNote #1 – Choose tri-tip with visible marbling for flavor and tenderness. Opt for uniform thickness (1.5-2 inches) for even cooking. Freshness is indicated by a deep red color; avoid gray or brown spots. Look for firm, slightly springy texture; avoid mushy or tough meat.\nNote #2 – For a saltier rub use up to 2 teaspoons of salt.\nNote #3 – The best way to grind dried rosemary is in small coffee grinder designated just for herbs.\nNote #4 –\nClassic Steakhouse Rub\n1 tablespoon smoked paprika\n1 teaspoon black pepper\n1 teaspoon salt\n1 teaspoon garlic powder\n1 teaspoon onion powder\n1 1/2 teaspoons dried thyme\n1 1/2 teaspoons dried oregano\nSmokey Chipotle Rub\n3 tablespoons light or dark brown sugar\n1 teaspoon salt\n2 teaspoons onion powder\n2 teaspoons smoked paprika\n1 teaspoon chipotle powder Note: Reduce to 1/4 teaspoon and increase smoked paprika to a full tablespoon for anyone with delicate taste buds.\n1 teaspoon garlic powder\n1 teaspoon black pepper\nCoffee Chili Rub\n2 tablespoons ground coffee\n1 tablespoon brown sugar\n1 tablespoon chili powder\n1 teaspoon smoked paprika\n1 teaspoon cayenne pepper (adjust to taste for spiciness)\n1 teaspoon ground cumin\n1 teaspoon black pepper\n1 teaspoon salt\nCitrus Herb Rub\nZest of 1 large lemon\nZest of 1 orange\n2 tablespoons fresh thyme leaves\n1 tablespoon fresh rosemary, chopped\n1 tablespoon fresh Italian parsley, chopped\n1 teaspoon black pepper\n1 teaspoon salt\nFajita Spice Rub\n1 tablespoon chili powder\n1 tablespoon ground cumin\n2 teaspoons coriander\n1 teaspoon garlic powder\n1 teaspoon onion powder\n1 teaspoon salt\n1 teaspoon black pepper\n1/2 teaspoon cayenne pepper (adjust to taste for spiciness)\nNote #5- To tent the roast gently drape a sheet of foil over the cooked roast without sealing the edges, allowing air to circulate while covering the meat loosely.\nNutrition\nCalories: 346 kcal | Carbohydrates: 2 g | Protein: 39 g | Fat: 19 g | Saturated Fat: 6 g | Polyunsaturated Fat: 2 g | Monounsaturated Fat: 10 g | Trans Fat: 0.02 g | Cholesterol: 123 mg | Sodium: 489 mg | Potassium: 650 mg | Fiber: 1 g | Sugar: 0.2 g | Vitamin A: 587 IU | Vitamin C: 0.3 mg | Calcium: 56 mg | Iron: 3 mg\n16.7k Pinterest Email Facebook\n16.7k\nSHARES\nSimilar Posts\n17 Comments\nUsed recipe for last nights dinner, so good! Definitely making again!\nReply\nThat is wonderful to hear! Thank you so much Paola for taking the time to make the recipe and for coming back to comment and rate it!\nI followed the recipe to the letter as I’ve never prepared tritip steak before. It turned out so GOOD! I will definitely be using this recipe again and again!\nReply\nThank you so much, Karolyn! You made my day. By the way, I’m completely hooked on using this as lunch meat the next day, sliced thinly. It’s such a versatile dish!\nThis turned out delicious. I used the steakhouse rub, and let the meat set at room temperature for about an hour. I was amazed at how quickly this baked in the oven. I followed the instructions, cooking it at 500 degrees for 15 minutes. Then lowered the temp to 350, and continued baking for 30 minutes. I was pleasantly surprised. ❤️❤️❤️ I will definitely make this again.\nReply\nThank you Michelle for your wonderful feedback! I’m thrilled to hear that you enjoyed the recipe and that it turned out so well for you. Letting the meat come to room temperature is a great tip. I am very happy to hear that you’ll be making it again!\nI made this. Love the variety of rubs. Turned out beautifully,\nThank you.\nReply\nHi Becca! Thank you so much for trying the tri-tip recipe and for your kind words! I’m thrilled to hear it turned out beautifully and that you enjoyed the variety of rubs. It’s always so rewarding to hear when a recipe is a success for others.\nIt was easy and meat was cooked perfectly. GREAT recipe!\nReply\nThis makes me so happy to hear! Thank you so much Leslie!\nTurned out sooo well! Absolutely delicious. This is a restaurant quality recipe. Easy to use for entertaining, special occasion or just for the family. It doesn’t leave you stuck in the kitchen or by the bbq. I roasted some broccolini on the same pan. Added garlic roasted mashed potatoes, spinach salad and you’ve got a steakhouse meal without the high price tag!\nReply\nWow, thank you so much! I love how you paired it with broccolini, garlic mashed potatoes and spinach salad. That really does sound like a steakhouse meal at home. I really appreciate you taking the time to make the recipes and coming back to comment and rate them. Thank you again!\nCooking time was perfect. Seared on the outside and juicy on the inside. Warm pink center. Thank you.\nReply\nI am so happy to hear that! Thank you so much for giving the tri-tip a try and for taking the time to comment and rate it. I very much appreciate it!\nI cooked it a little longer than I should have. Still it was so tender and good. Can’t wait to try another rub.\nReply\nHi Teena! That is wonderful to hear and tri tip is thankfully very forgiving. I’m glad it still turned out tender and I think you’ll have fun trying different rubs. I appreciate you being here and thank you so much for taking the time to make the recipe and coming back to comment and rate it!\nHi Heather! I made this last weekend and it came out so good! I had to pull it about 5 min. early as the temperature was already at medium (my oven cooks hot). It was really, really good. Another winner! Thank you so much for such a great recipe. Talk about easy and delicious!!! Take good care!\nReply\n5 from 10 votes ( 1 rating without comment )\nLeave a Reply Cancel reply",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://www.thefedupfoodie.com/oven-roasted-tri-tip/"
+}

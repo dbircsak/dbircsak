@@ -1,0 +1,104 @@
+{
+  "page_title": "Mocha Chocolate Icebox Cake",
+  "publisher": "Food Network",
+  "canonical_hint": "https://www.foodnetwork.com/recipes/ina-garten/mocha-chocolate-icebox-cake-recipe-1923360",
+  "recipe_data": [
+    {
+      "name": "Mocha Chocolate Icebox Cake",
+      "description": "This Mocha Chocolate Icebox Cake recipe is the perfect homemade sweet treat for any occasion. Easy to follow and guaranteed to impress. Get the recipe.",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "Ina Garten",
+          "url": "https://www.foodnetwork.com/profiles/talent/ina-garten"
+        }
+      ],
+      "recipeIngredient": [
+        "2 cups cold heavy cream",
+        "12 ounces Italian mascarpone cheese",
+        "1/2 cup sugar",
+        "1/4 cup coffee liqueur, such as Kahlua",
+        "2 tablespoons unsweetened cocoa powder, such as Pernigotti",
+        "1 teaspoon instant espresso powder",
+        "1 teaspoon pure vanilla extract",
+        "3 (8-ounce) packages chocolate chip cookies, such as Tate's Bake Shop",
+        "Shaved semisweet chocolate, for garnish"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "In the bowl of an electric mixer fitted with the whisk attachment, combine the heavy cream, mascarpone, sugar, coffee liqueur, cocoa powder, espresso powder, and vanilla. Mix on low speed to combine and then slowly raise the speed, until it forms firm peaks."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "To assemble the cake, arrange chocolate chip cookies flat in an 8-inch springform pan, covering the bottom as much as possible. (I break some cookies to fill in the spaces.) Spread a fifth of the mocha whipped cream evenly over the cookies. Place another layer of cookies on top, lying flat and touching, followed by another fifth of the cream. Continue layering cookies and cream until there are 5 layers of each, ending with a layer of cream. Smooth the top, cover with plastic wrap, and refrigerate overnight."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Run a small sharp knife around the outside of the cake and remove the sides of the pan. Sprinkle the top with the chocolate, cut in wedges, and serve cold."
+        }
+      ],
+      "prepTime": "P0Y0M0DT0H20M0.000S",
+      "totalTime": "P0Y0M0DT12H20M0.000S",
+      "recipeYield": "8 servings",
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "servingSize": "1 of 8 servings",
+        "calories": "848",
+        "fatContent": "60g",
+        "saturatedFatContent": "34g",
+        "carbohydrateContent": "71g",
+        "fiberContent": "0g",
+        "sugarContent": "19g",
+        "proteinContent": "9g",
+        "cholesterolContent": "170mg",
+        "sodiumContent": "441mg"
+      },
+      "image": [
+        {
+          "@type": "ImageObject",
+          "url": "https://food.fnr.sndimg.com/content/dam/images/food/fullset/2014/3/11/1/BX0909_Mocha-Chocolate-Icebox-Cake_s4x3.jpg.rend.hgtvcom.1280.1280.suffix/1396383069733.webp",
+          "height": "1280",
+          "width": "1280"
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://food.fnr.sndimg.com/content/dam/images/food/fullset/2014/3/11/1/BX0909_Mocha-Chocolate-Icebox-Cake_s4x3.jpg.rend.hgtvcom.1280.960.suffix/1396383069733.webp",
+          "height": "960",
+          "width": "1280"
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://food.fnr.sndimg.com/content/dam/images/food/fullset/2014/3/11/1/BX0909_Mocha-Chocolate-Icebox-Cake_s4x3.jpg.rend.hgtvcom.1280.720.suffix/1396383069733.webp",
+          "height": "720",
+          "width": "1280"
+        }
+      ],
+      "url": "https://www.foodnetwork.com/recipes/ina-garten/mocha-chocolate-icebox-cake-recipe-1923360"
+    }
+  ],
+  "photo_urls": [
+    "https://food.fnr.sndimg.com/content/dam/images/food/fullset/2014/3/11/1/BX0909_Mocha-Chocolate-Icebox-Cake_s4x3.jpg.rend.hgtvcom.1280.1280.suffix/1396383069733.webp",
+    "https://food.fnr.sndimg.com/content/dam/images/food/fullset/2014/3/11/1/BX0909_Mocha-Chocolate-Icebox-Cake_s4x3.jpg.rend.hgtvcom.1280.960.suffix/1396383069733.webp",
+    "https://food.fnr.sndimg.com/content/dam/images/food/fullset/2014/3/11/1/BX0909_Mocha-Chocolate-Icebox-Cake_s4x3.jpg.rend.hgtvcom.1280.720.suffix/1396383069733.webp",
+    "https://food.fnr.sndimg.com/content/dam/images/food/fullset/2014/3/11/1/BX0909_Mocha-Chocolate-Icebox-Cake_s4x3.jpg.rend.hgtvcom.616.462.suffix/1396383069733.webp"
+  ],
+  "page_text": "",
+  "text_truncated": false,
+  "recipe_id": "7ba7598c1c1c13da",
+  "source_url": "https://www.foodnetwork.com/recipes/ina-garten/mocha-chocolate-icebox-cake-recipe-1923360?soc=sharepin",
+  "boards": [
+    "Desserts"
+  ],
+  "pins": [
+    {
+      "board": "Desserts",
+      "pin_url": "https://www.pinterest.com/pin/183169909839928806/",
+      "pin_title": "This may contain: there is a piece of cake on the plate with a fork in front of it"
+    }
+  ],
+  "final_url": "https://www.foodnetwork.com/recipes/ina-garten/mocha-chocolate-icebox-cake-recipe-1923360",
+  "status": "collected",
+  "manual_import": true,
+  "collected_at": "2026-12-19T06:39:18.305218+00:00"
+}

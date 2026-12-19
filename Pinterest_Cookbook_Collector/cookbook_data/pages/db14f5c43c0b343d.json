@@ -1,0 +1,109 @@
+{
+  "recipe_id": "db14f5c43c0b343d",
+  "source_url": "https://www.savorynothings.com/oven-baked-chicken-breast/",
+  "boards": [
+    "Food"
+  ],
+  "pins": [
+    {
+      "board": "Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909838092493/",
+      "pin_title": "This may contain: the best baked chicken breast recipe is easy and quick to make, perfect for busy nights"
+    }
+  ],
+  "collected_at": "2026-12-19T05:54:53.687384+00:00",
+  "page_title": "Oven Baked Chicken Breast Recipe - Savory Nothingsmenu iconsubscribesearch icon",
+  "publisher": "Savory Nothings",
+  "canonical_hint": "https://www.savorynothings.com/oven-baked-chicken-breast/",
+  "recipe_data": [
+    {
+      "name": "Oven Baked Chicken Breast",
+      "description": "This is the best way to make oven baked chicken breast: The chicken is generously seasoned, then bakes to juicy perfection!",
+      "author": {
+        "@id": "https://www.savorynothings.com/#/schema/person/1e27b79ca7587384c2aa5b1a9ae13c9e"
+      },
+      "recipeIngredient": [
+        "2 pounds chicken breast (boneless and skinless)",
+        "1 tablespoon olive oil",
+        "1 tablespoon light brown sugar",
+        "2 teaspoons garlic powder",
+        "2 teaspoons onion powder",
+        "1 teaspoon ground paprika",
+        "1 teaspoon Italian seasoning",
+        "1 teaspoon salt",
+        "1/4 teaspoon ground black pepper",
+        "1 tablespoon butter (diced)"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Prep: Heat oven to 400°F. Lightly grease a 9x13 inch casserole dish.",
+          "name": "Prep: Heat oven to 400°F. Lightly grease a 9x13 inch casserole dish.",
+          "url": "https://www.savorynothings.com/oven-baked-chicken-breast/#wprm-recipe-44824-step-0-0"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Flatten: Place chicken between two pieces of plastic wrap. Using a rolling pin or the flat side of a mallet, pound chicken to about 0.5 - 0.75 inch thickness. Rub olive oil all over flattened chicken breasts.",
+          "name": "Flatten: Place chicken between two pieces of plastic wrap. Using a rolling pin or the flat side of a mallet, pound chicken to about 0.5 - 0.75 inch thickness. Rub olive oil all over flattened chicken breasts.",
+          "url": "https://www.savorynothings.com/oven-baked-chicken-breast/#wprm-recipe-44824-step-0-1"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Season: Combine all remaining ingredients EXCEPT for butter in a small bowl. Sprinkle all over chicken, then lightly rub it in.",
+          "name": "Season: Combine all remaining ingredients EXCEPT for butter in a small bowl. Sprinkle all over chicken, then lightly rub it in.",
+          "url": "https://www.savorynothings.com/oven-baked-chicken-breast/#wprm-recipe-44824-step-0-2"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Bake: Place seasoned chicken in prepared casserole dish. Top each chicken breast with a slice of butter. Bake at 400°F until internal temperature reaches 165°F, about 18-20 minutes. Finish chicken under broiler for 1-3 minutes, until nicely browned. Serve immediately.",
+          "name": "Bake: Place seasoned chicken in prepared casserole dish. Top each chicken breast with a slice of butter. Bake at 400°F until internal temperature reaches 165°F, about 18-20 minutes. Finish chicken under broiler for 1-3 minutes, until nicely browned. Serve immediately.",
+          "url": "https://www.savorynothings.com/oven-baked-chicken-breast/#wprm-recipe-44824-step-0-3"
+        }
+      ],
+      "prepTime": "PT10M",
+      "cookTime": "PT20M",
+      "totalTime": "PT30M",
+      "recipeYield": [
+        "6",
+        "6 servings"
+      ],
+      "recipeCategory": [
+        "Main Course"
+      ],
+      "recipeCuisine": [
+        "American"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "servingSize": "1 serving",
+        "calories": "225 kcal",
+        "carbohydrateContent": "4 g",
+        "proteinContent": "32 g",
+        "fatContent": "8 g",
+        "saturatedFatContent": "2 g",
+        "transFatContent": "1 g",
+        "cholesterolContent": "102 mg",
+        "sodiumContent": "582 mg",
+        "fiberContent": "1 g",
+        "sugarContent": "2 g",
+        "unsaturatedFatContent": "4 g"
+      },
+      "image": [
+        "https://www.savorynothings.com/wp-content/uploads/2022/01/baked-chicken-breast-recipe-image-sq.jpg",
+        "https://www.savorynothings.com/wp-content/uploads/2022/01/baked-chicken-breast-recipe-image-sq-500x500.jpg",
+        "https://www.savorynothings.com/wp-content/uploads/2022/01/baked-chicken-breast-recipe-image-sq-500x375.jpg",
+        "https://www.savorynothings.com/wp-content/uploads/2022/01/baked-chicken-breast-recipe-image-sq-480x270.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://www.savorynothings.com/wp-content/uploads/2022/01/baked-chicken-breast-recipe-image-sq.jpg",
+    "https://www.savorynothings.com/wp-content/uploads/2022/01/baked-chicken-breast-recipe-image-sq-500x500.jpg",
+    "https://www.savorynothings.com/wp-content/uploads/2022/01/baked-chicken-breast-recipe-image-sq-500x375.jpg",
+    "https://www.savorynothings.com/wp-content/uploads/2022/01/baked-chicken-breast-recipe-image-sq-480x270.jpg"
+  ],
+  "page_text": "This is the best way to make oven baked chicken breast: The chicken is generously seasoned, then bakes to juicy perfection! Perfect for meal prep or to whip up an easy and healthy entrée without a lot of work.\nEver since I shared my Oven Baked Chicken Thighs , they’ve been a favorite here on the blog. Same with my Air Fryer Chicken Breast recipe… So I figured it was about time to share an easy and tasty recipe for baked chicken breast.\nI know chicken can be really bland a boring, but not if you make it like this! It turns out juicy and flavorful, and it can really stand as an entrée all by itself.\nThere’s also a delicious pan sauce that forms while the chicken bakes, and it tastes great tossed with rice, pasta or over mashed potatoes . A real weeknight dinner winner!\nIngredients you’ll need\nHere is a visual overview of the ingredients in the recipe. Scroll down to the printable recipe card at the bottom of this post for quantities!\nIngredients for Oven Baked Chicken Breast: Chicken breast, olive oil, butter, brow sugar, onion powder, garlic powder, ground paprika, Italian seasoning, salt and pepper.\nIngredient notes\nChicken: I used boneless, skinless chicken breast. If you choose to use any other cut, the baking time will be different from the recipe.\nButter: You can skip this ingredient if you really want to avoid butter. Either replace it with olive oil or skip it altogether. I will say that the chicken is a little less juicy and the seasoning isn’t quite the same without it. But it does still comes out well.\nBrown sugar: Feel free to use regular sugar if you don’t have any brown sugar on hand. I prefer light brown over dark brown here. You can skip it if you absolutely want to, but it does really make quite a difference to the taste of the chicken.\nSeasonings: The seasoning is my favorite the way I wrote it down in the recipe. But you’re absolutely free to skip anything you don’t like, or experiment with your own ideas.\nHow to bake chicken breast in the oven\n1. Place the chicken breasts between two pieces of plastic wrap. Using a rolling pin or the flat side of a mallet, gently pound them to even thickness, about 0.5 – 0.75 inches.\npound chicken to even thickness\n2. Rub the chicken breasts all over with olive oil. Combine all of the seasoning and the brown sugar in a small bowl and sprinkle on both sides of the chicken.\nrub with oil\ncombine seasoning\nseason chicken breasts\n3. Place the chicken in a 9×13 inch casserole dish (we’re waiting for a kitchen remodel and my 9×13 inch dishes were all packed up when I took these photos… so I divided my chicken between two 7×11 inch dishes and it worked just fine).\nTop each chicken breast with a dab of butter, then bake for 18-20 minutes, until the internal temperature reads 165°F. I like to turn on the broiler for the last 2-3 minutes to add some nice browning, just watch closely so it doesn’t burn!\ntop with butter\nbake\nserve!\nIf you’re not making the chicken ahead to store for later, I highly recommend serving it immediately. That’s when it’s the absolute juiciest and tastiest!\nRecipe tips\nI know the flattening/pouding seems like an unnecessary extra step, but I promise it DOES make a difference, so I highly recommend you stick to it.\nMake sure to season the chicken all over, front and back. That’s how you get the most flavor into every bite.\nDo not overbake the chicken. I highly recommend a meat thermometer to check for an internal temperature of 165°F, it’s the most accurate way to cook any kind of meat.\nRecommended internal temperature for chicken\nWondering when your chicken is done and safe to be eaten? I highly recommend investing in (the following is an affiliate link an I earn a commission for purchases made through it) a meat thermometer . I check pretty much everything I cook and bake with mine to make sure I’m at the accurate temperature.\nThe US government’s food safety website recommends cooking all poultry to an internal temperature of at least 165°F (74°C) for safe consumption.\nMake ahead/leftover tips\nThis recipe is ideal for meal prep, you can store the baked chicken in the fridge for up to 3 days in an airtight container. The same goes for leftovers.\nTo use, either dice them up or shred to use in a casserole, in any dish that calls for leftover chicken/turkey/rotisserie chicken or in a soup; or slice them to serve over a salad. Here are some great ideas to use up leftover chicken:\nChicken Taco Salad\nChicken Quesadillas\nChicken Enchiladas\nChicken Pot Pie\nChicken, Broccoli and Rice Casserole\nServing ideas\nThe beauty of this recipe is how versatile it is! You can serve it with many different starch and vegetable combinations. Here are some of our favorites:\nMashed potatoes\nInstant Pot Mushroom Risotto\nBacon Pea Pasta\nRoasted Broccoli or Air Fryer Broccoli\nRoasted Asparagus or Air Fryer Asparagus\nSautéed Zucchini\nMore easy chicken recipes\nInstant Pot Chicken Thighs\nHow to Make Shredded Chicken\nWhole Roasted Chicken\nCrispy Oven Fried Chicken\nAir Fryer Chicken Wings\nBalsamic Chicken Marinade\nPS If you try this recipe, please leave a review in the comment section and add a star rating in the recipe card – I appreciate your feedback! Follow along on Pinterest , Facebook or Instagram .\nPrintable Recipe Card\nSave Recipe Saved!\nOven Baked Chicken Breast\nThis is the best way to make oven baked chicken breast: The chicken is generously seasoned, then bakes to juicy perfection!\nRecipe by Nora from Savory Nothings\nmade it? tap the stars to add your rating!\n4.97 from 332 votes\nPrint Add Review\nRecipe details\nPrep 10 minutes mins\nCook 20 minutes mins\nTotal 30 minutes mins\nServings 6 servings\nDifficulty Easy\nIngredients\n1x 2x 3x\n▢ 2 pounds chicken breast boneless and skinless\n▢ 1 tablespoon olive oil\n▢ 1 tablespoon light brown sugar\n▢ 2 teaspoons garlic powder\n▢ 2 teaspoons onion powder\n▢ 1 teaspoon ground paprika\n▢ 1 teaspoon Italian seasoning\n▢ 1 teaspoon salt\n▢ ¼ teaspoon ground black pepper\n▢ 1 tablespoon butter diced\nInstructions\nPrep: Heat oven to 400°F. Lightly grease a 9×13 inch casserole dish.\nFlatten: Place chicken between two pieces of plastic wrap. Using a rolling pin or the flat side of a mallet, pound chicken to about 0.5 – 0.75 inch thickness. Rub olive oil all over flattened chicken breasts.\nSeason: Combine all remaining ingredients EXCEPT for butter in a small bowl. Sprinkle all over chicken, then lightly rub it in.\nBake: Place seasoned chicken in prepared casserole dish. Top each chicken breast with a slice of butter. Bake at 400°F until internal temperature reaches 165°F, about 18-20 minutes. Finish chicken under broiler for 1-3 minutes, until nicely browned. Serve immediately.\nNotes\nIngredient notes\nChicken: If you choose to use any other cut than specified, the baking time will be different from the recipe.\nButter: Feel free to replace with olive oil or skip altogether at the expense of some juiciness and flavor.\nBrown sugar: Feel free to use regular sugar if you don’t have any brown sugar on hand. You can skip it if you absolutely want to, but it does really make quite a difference to the taste of the chicken.\nSeasonings: The seasoning is my favorite the way I wrote it down in the recipe. But you’re absolutely free to skip anything you don’t like, or experiment with your own ideas.\nRecipe tips\nI highly recommend you don’t skip the flattening, it makes a big difference to the end result.\nDo not overbake the chicken. I highly recommend a meat thermometer to check for an internal temperature of 165°F, it’s the most accurate way to cook any kind of meat.\nNutrition\nServing: 1 serving Calories: 225 kcal Carbohydrates: 4 g Protein: 32 g Fat: 8 g Saturated Fat: 2 g Polyunsaturated Fat: 1 g Monounsaturated Fat: 3 g Trans Fat: 1 g Cholesterol: 102 mg Sodium: 582 mg Potassium: 594 mg Fiber: 1 g Sugar: 2 g Vitamin A: 274 IU Vitamin C: 2 mg Calcium: 20 mg Iron: 1 mg\nNutrition is an estimate.\nMore recipe information\nCourse: Main Course\nCuisine: American\nAbout Nora\nI married a chef and learned to cook for both comfort and quality. Now I share our favorite family recipes – simple, reliable, and a little bit special.\nReader Interactions\n< Previous Post\nNext Post >\n4.97 from 332 votes ( 199 ratings without comment )\nAdd a Review or Ask a Question Cancel reply\nComments\nI’ve used this recipe so many times and it’s the best baked chicken I’ve ever made. The flavor is amazing, and it’s tender and juicy every time!\nReply\nTruly delicious and so easy to make!! The chicken was also very juicy!! Thank you so much for sharing!!\nReply\nOMG Absolutely delicious! I would have never thought brown sugar belonged on chicken. The flavors are great.\nReply\nThank you for sharing this recipe. My partner, who rarely shows much enthusiasm for my cooking, said he really enjoyed this recipe – high praise!!\nReply\nDelicious!! So moist and flavourful. This is a keeper 😋\nReply\nThe MOST delicious baked chicken EVER!! The spices are a wonderful, flavorful combination (I actually doubled the spice ingredients so I would have plenty). It’s a keeper! Thank you\nReply\nAlthough I wanted to rub the chicken with mustard. But I didn’t, I stuck to the exact recipe and my family loves it! It’s always nice to be able to add a new recipe to the mix. Thank you\nReply\nThis is my new – favorite baked chicken breast recipe. Followed directions precisely and it was the most tender chicken breasts I’ve ever made. Great flavor and so juicy!\nReply\nThe most juicy, delicious chicken breast I have ever tried! Thank you!\nReply\nTurned out perfectly and everyone loved it. Served with broccoli cheese rice, broccoli & croissants. Will make again\nReply\nFast and easy!! But really good! Kids loved it.\nReply\nI swear I am the worst when it comes to chicken breast dry dry dry. to night my son says mom what did you do to the chicken its moist. so thanks great flavor, moist, and easy recipe Thanks\nReply\nI have the same problem with boneless chicken breast being dry. This was perfect.\nReply\n« Older Comments",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://www.savorynothings.com/oven-baked-chicken-breast/"
+}

@@ -1,0 +1,87 @@
+{
+  "recipe_id": "554a218936a06989",
+  "source_url": "https://www.halfbakedharvest.com/brown-butter-oatmeal-chocolate-chip-cookies/",
+  "boards": [
+    "Desserts"
+  ],
+  "pins": [
+    {
+      "board": "Desserts",
+      "pin_url": "https://www.pinterest.com/pin/183169909837612486/",
+      "pin_title": "Brown Butter Oatmeal Chocolate Chip Cookies."
+    },
+    {
+      "board": "Desserts",
+      "pin_url": "https://www.pinterest.com/pin/183169909836904945/",
+      "pin_title": "Brown Butter Oatmeal Chocolate Chip Cookies."
+    }
+  ],
+  "collected_at": "2026-12-19T05:57:00.148135+00:00",
+  "page_title": "Brown Butter Oatmeal Chocolate Chip Cookies",
+  "publisher": "Half Baked Harvest",
+  "canonical_hint": "https://www.halfbakedharvest.com/brown-butter-oatmeal-chocolate-chip-cookies/",
+  "recipe_data": [
+    {
+      "name": "Brown Butter Oatmeal Chocolate Chip Cookies",
+      "description": "A classic cookie made better with the addition of brown butter and plenty of melty chocolate! ",
+      "author": {
+        "@id": "https://www.halfbakedharvest.com/#/schema/person/9b2904ad2a2c76cbcd62517659d460f7"
+      },
+      "recipeIngredient": [
+        "2 sticks (1 cup) salted butter",
+        "1 1/4 cup brown sugar",
+        "2 large eggs",
+        "1 tablespoon vanilla extract",
+        "2 cups all-purpose flour",
+        "2 cups old fashioned oats",
+        "1 teaspoon baking soda",
+        "1/2 teaspoon kosher salt",
+        "2 cups chocolate chunks or chips",
+        "flaky sea salt, for sprinkling ((optional))"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "1. Preheat the oven to 350° F. Line a baking sheet with parchment paper.2. Add the butter to a skillet set over medium heat. Cook until the butter begins to brown, about 3-4 minutes. Remove from the heat and transfer to a heatproof bowl. Let cool 5 minutes or so.3. To the brown butter, mix in the brown sugar, eggs, and vanilla, mixing until smooth. Add the flour, oats, baking soda, and salt. Gently fold in the chocolate. 4. Roll the dough into rounded tablespoon size balls and place 2 inches apart on the prepared baking sheet. Gently flatten the dough down. Bake 8 minutes. Remove from the oven, rotate and tap the baking sheet on the counter 1-2 times to flatten. Bake another 2-3 minutes or until the cookies are just beginning to set on the edges.5. Let the cookies cool on the baking sheet. They will continue to cook slightly as they sit on the baking sheet. Sprinkle with flaky salt (if desired). Eat warm (highly recommended) or let cool and store in an airtight container for up to 4 days. ",
+          "name": "1. Preheat the oven to 350° F. Line a baking sheet with parchment paper.2. Add the butter to a skillet set over medium heat. Cook until the butter begins to brown, about 3-4 minutes. Remove from the heat and transfer to a heatproof bowl. Let cool 5 minutes or so.3. To the brown butter, mix in the brown sugar, eggs, and vanilla, mixing until smooth. Add the flour, oats, baking soda, and salt. Gently fold in the chocolate. 4. Roll the dough into rounded tablespoon size balls and place 2 inches apart on the prepared baking sheet. Gently flatten the dough down. Bake 8 minutes. Remove from the oven, rotate and tap the baking sheet on the counter 1-2 times to flatten. Bake another 2-3 minutes or until the cookies are just beginning to set on the edges.5. Let the cookies cool on the baking sheet. They will continue to cook slightly as they sit on the baking sheet. Sprinkle with flaky salt (if desired). Eat warm (highly recommended) or let cool and store in an airtight container for up to 4 days. ",
+          "url": "https://www.halfbakedharvest.com/brown-butter-oatmeal-chocolate-chip-cookies/#wprm-recipe-128395-step-0-0"
+        }
+      ],
+      "prepTime": "PT15M",
+      "cookTime": "PT15M",
+      "totalTime": "PT30M",
+      "recipeYield": [
+        "24",
+        "24 cookies"
+      ],
+      "recipeCategory": [
+        "cookies",
+        "Dessert"
+      ],
+      "recipeCuisine": [
+        "American"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "calories": "279 kcal",
+        "servingSize": "1 serving"
+      },
+      "image": [
+        "https://www.halfbakedharvest.com/wp-content/uploads/2022/08/Brown-Butter-Oatmeal-Chocolate-Chip-Cookies-1.jpg",
+        "https://www.halfbakedharvest.com/wp-content/uploads/2022/08/Brown-Butter-Oatmeal-Chocolate-Chip-Cookies-1-500x500.jpg",
+        "https://www.halfbakedharvest.com/wp-content/uploads/2022/08/Brown-Butter-Oatmeal-Chocolate-Chip-Cookies-1-500x375.jpg",
+        "https://www.halfbakedharvest.com/wp-content/uploads/2022/08/Brown-Butter-Oatmeal-Chocolate-Chip-Cookies-1-480x270.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://www.halfbakedharvest.com/wp-content/uploads/2022/08/Brown-Butter-Oatmeal-Chocolate-Chip-Cookies-1.jpg",
+    "https://www.halfbakedharvest.com/wp-content/uploads/2022/08/Brown-Butter-Oatmeal-Chocolate-Chip-Cookies-1-500x500.jpg",
+    "https://www.halfbakedharvest.com/wp-content/uploads/2022/08/Brown-Butter-Oatmeal-Chocolate-Chip-Cookies-1-500x375.jpg",
+    "https://www.halfbakedharvest.com/wp-content/uploads/2022/08/Brown-Butter-Oatmeal-Chocolate-Chip-Cookies-1-480x270.jpg"
+  ],
+  "page_text": "This post may contain affiliate links, please see our privacy policy for details.\n(Kind of like) Mom’s Brown Butter Oatmeal Chocolate Chip Cookies. Homemade chocolate chip cookies made with browned butter, sweet brown sugar, and oats. A classic cookie made better with the addition of brown butter and, of course, plenty of melty chocolate. These cookies can be lightly sprinkled with sea salt for a salty-sweet cookie bite. Sometimes you just need to bite into the classic oatmeal chocolate chip cookie we all know and love.\nLatest Cookbook\nHalf Baked Harvest At Home\n20+ new recipes for wholesome comfort food made with everyday ingredients. Pre-order today! HBH At Home will be released on Tuesday, February 23rd!\nPre-Order FOR 50% OFF AT B&N\nPre-Order a Signed Cookbook FROM B&N\nI have so many memories of baking my mom’s oatmeal chocolate chip cookies. She’d make them once a week and even became a little famous for them. She certainly knew the recipe by heart! Oats, flour, baking soda, salt, sugar, brown sugar, vanilla, canola oil, and a ton of chocolate chips.\nHer recipe called for canola oil, which I prefer not to use. So basically what I’ve done with these cookies is replace the canola oil with browned butter.\nI mean, brown butter? Canola oil? I’m going to pick brown butter 100% of the time!!\nThe details are simple\nAs with a lot of my cookie recipes, start with browning the butter.\nI like to use a medium skillet and brown both sticks of butter over medium heat. Then simply let the butter cook until it bubbles up and foams on top. This is when I turn the heat off and continue to allow the butter to cook in the pan.\nLittle brown bits will form on the bottom of the pan. Those are the nutty little bits that will make your recipes extra delicious. Especially with the oats. I found the pairing to be really special.\nWhen the butter has browned, the rest goes pretty much as you would think. I don’t use a mixer for these, just a good old-fashioned spatula will do the trick. Mix the butter with brown sugar, eggs, and vanilla. The only difference from my mom’s recipe is that I nixed the granulated sugar completely.\nI don’t think it’s needed for sweetness and I love the flavor brown sugar adds over granulated sugar. I will say that if you love a traditional really sweet cookie, you might want to add 1/2 cup of granulated sugar. It’s up to you, but we think the cookies are sweet enough as written!\nSo after you’ve got your wet ingredients (+ brown sugar) together, then add the dry. Flour, oats, baking soda, and a small pinch of salt.\nMix in the chocolate chips. Or do it like me and mix chocolate chunks with chocolate chips. I usually use 1 1/2 cups of chocolate chunks and 1/2 cup of semi-sweet chocolate chips.\nEither way, it will be delish!\nWe love a flatter cookie, so I gently press the dough balls down, then bake.\nWhile the cookies bake, you’ll smell the wonderful scents of rich butter and vanilla. All the scents we love most. I highly recommend enjoying a cookie straight off the pan with a sprinkle of sea salt.\nHoly freaking yummm! So simple, so delicious, and the classics never go out of style!\nLooking for back-to-school recipes? Here are a few ideas:\nCookies n’ Cream Chocolate Chip Cookies\nVegan Double Chocolate Chunk Cookies\nHealthier Homemade Nutter Butter Cookies\nLavender Lemon Sugar Cookies\nLastly, if you make these Brown Butter Oatmeal Chocolate Chip Cookies. be sure to leave a comment and/or give this recipe a rating! Above all, I love to hear from you guys and always do my best to respond to each and every comment. And of course, if you do make this recipe, don’t forget to tag me on Instagram! Looking through the photos of recipes you all have made is my favorite!\nBrown Butter Oatmeal Chocolate Chip Cookies\n4.84 from 459 votes\n24 cookies\nby Tieghan Gerard\ncalories 279 kcal\nPrint Email\nSee More HBH on Google\nPrep 15 minutes mins\nCook 15 minutes mins\nTotal 30 minutes mins\nA classic cookie made better with the addition of brown butter and plenty of melty chocolate!\nIngredients\n1x 2x 3x\n▢ 2 sticks (1 cup) salted butter\n▢ 1 1/4 cup brown sugar\n▢ 2 large eggs\n▢ 1 tablespoon vanilla extract\n▢ 2 cups all-purpose flour\n▢ 2 cups old fashioned oats\n▢ 1 teaspoon baking soda\n▢ 1/2 teaspoon kosher salt\n▢ 2 cups chocolate chunks or chips\n▢ flaky sea salt, for sprinkling , (optional)\nInstructions\n1. Preheat the oven to 350° F. Line a baking sheet with parchment paper.\n2. Add the butter to a skillet set over medium heat. Cook until the butter begins to brown, about 3-4 minutes. Remove from the heat and transfer to a heatproof bowl. Let cool 5 minutes or so.\n3. To the brown butter, mix in the brown sugar, eggs, and vanilla, mixing until smooth. Add the flour, oats, baking soda, and salt. Gently fold in the chocolate.\n4. Roll the dough into rounded tablespoon size balls and place 2 inches apart on the prepared baking sheet. Gently flatten the dough down. Bake 8 minutes. Remove from the oven, rotate and tap the baking sheet on the counter 1-2 times to flatten. Bake another 2-3 minutes or until the cookies are just beginning to set on the edges.\n5. Let the cookies cool on the baking sheet. They will continue to cook slightly as they sit on the baking sheet. Sprinkle with flaky salt (if desired). Eat warm (highly recommended) or let cool and store in an airtight container for up to 4 days.\nNutrition\nCalories: 279 kcal\nNutritional information is only an estimate. The accuracy of the nutritional information for any recipe on this site is not guaranteed.\nDid you make this recipe? Please rate & comment below.\nMeet Tieghan Gerard\nI'm Tieghan, the recipes you'll find here are inspired by the people and places I love most. I try to live simply, eat seasonally, and cook with whole foods. My hope is to inspire a love for amazing food, as well as the courage to try something new!\nRead more about Tieghan\nRecipes\nGrinchmas Cookie Blossoms.\nRecipes\nFestive Holiday Appetizers and Cocktails (+mocktails).\nRecipes\nEasy Pesto Ricotta Holiday Lasagna.\nRecipes\nHomemade Holidays: North Pole Hot Chocolate Mugs.\n4.84 from 459 votes ( 206 ratings without comment )\nAdd a Comment Cancel reply\nThis site uses Akismet to reduce spam. Learn how your comment data is processed.\n843 Comments\nHow many calories are these cookies. It says 279k calories. Does that mean 279,000 calories? 🤣\nReply\nHi Patricia,\nOh gosh, no! It’s just 279 calories per cookie. Please let me know if I can help in any other way!\nReply\nThese are in my oven right now and they smell fabulous!!!!!!! CAN NOT WAIT to taste them!!! After years of baking the same cookies…I’m incorporating more and more of your recipes into my rotation. Especially for Christmas!!\nReply\nHi Kristine,\nThere’s nothing better than the smell of fresh cookies baking, especially this time of year! I love that you’re adding some new recipes to your longtime favorites. Christmas cookie baking is one of my favorite traditions, and it makes me so happy that my recipes are becoming part of yours, too. I hope these taste every bit as good as they smell! You’ll have to let me know how they turn out! ❤️\nReply\nI love this recipe making it over and over again 👏\nReply\nHey Kristina,\nAmazing!! I always love hearing how a recipe turns out in someone else’s kitchen! Thanks for giving it a try.\nReply",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://www.halfbakedharvest.com/brown-butter-oatmeal-chocolate-chip-cookies/"
+}

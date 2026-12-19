@@ -1,0 +1,115 @@
+{
+  "recipe_id": "6cbd744e20db7f3b",
+  "source_url": "https://www.veggieinspired.com/sugar-free-apple-pie-bars/",
+  "boards": [
+    "Healthy Food"
+  ],
+  "pins": [
+    {
+      "board": "Healthy Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909840548459/",
+      "pin_title": "Apple Oat Date Bars — Veggie Inspired"
+    }
+  ],
+  "collected_at": "2026-12-19T05:55:33.499126+00:00",
+  "page_title": "Apple Oat Date Bars — Veggie Inspiredmenu iconFacebookInstagramPinterestsubscribesearch iconFacebookInstagramPinterest",
+  "publisher": "Veggie Inspired",
+  "canonical_hint": "https://www.veggieinspired.com/sugar-free-apple-pie-bars/",
+  "recipe_data": [
+    {
+      "name": "Apple Oat Date Bars",
+      "description": "These Oat Date Bars are soft, chewy bars with the flavors of apple pie. With just 6 ingredients, they&#039;re gluten-free and vegan with no added sugar. Perfect for breakfast, snacks, or dessert!",
+      "author": {
+        "@id": "https://www.veggieinspired.com/#/schema/person/73c408be910794daef9c53f7572da201"
+      },
+      "recipeIngredient": [
+        "3 cups pitted dates (soaked in warm water for 20 minutes, if they are dry, and drained)",
+        "2 cups old-fashioned rolled oats (divided)",
+        "1 cup raw, unsalted walnuts",
+        "1 teaspoon ground cinnamon",
+        "1/2 teaspoon ground ginger",
+        "1/4 teaspoon salt",
+        "1 cup diced apples"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Preheat oven to 350°F. Line an 8x8 baking dish with parchment paper - let the ends hang over the dish so you can use them as handles later to easily pull the bars out of the pan. Set aside.",
+          "name": "Preheat oven to 350°F. Line an 8x8 baking dish with parchment paper - let the ends hang over the dish so you can use them as handles later to easily pull the bars out of the pan. Set aside.",
+          "url": "https://www.veggieinspired.com/sugar-free-apple-pie-bars/#wprm-recipe-11884-step-0-0"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "In a food processor, pulse the dates, 1 cup of oats, walnuts, cinnamon, and ginger just until a pasty dough is formed. The mixture should be sticky, but still have texture. Don&#39;t over process.",
+          "name": "In a food processor, pulse the dates, 1 cup of oats, walnuts, cinnamon, and ginger just until a pasty dough is formed. The mixture should be sticky, but still have texture. Don&#39;t over process.",
+          "url": "https://www.veggieinspired.com/sugar-free-apple-pie-bars/#wprm-recipe-11884-step-0-1"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Add in the remaining 1 cup of oats and the apples and pulse a few times just to mix. You do NOT want to overmix. If the oats and apples don&#39;t incorporate easily, turn the dough out into a mixing bowl and mix everything with a wooden spoon (or your clean hands) just until incorporated.",
+          "name": "Add in the remaining 1 cup of oats and the apples and pulse a few times just to mix. You do NOT want to overmix. If the oats and apples don&#39;t incorporate easily, turn the dough out into a mixing bowl and mix everything with a wooden spoon (or your clean hands) just until incorporated.",
+          "url": "https://www.veggieinspired.com/sugar-free-apple-pie-bars/#wprm-recipe-11884-step-0-2"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Slightly dampen your hands so the batter doesn&#39;t stick and press the batter into the prepared baking dish.",
+          "name": "Slightly dampen your hands so the batter doesn&#39;t stick and press the batter into the prepared baking dish.",
+          "url": "https://www.veggieinspired.com/sugar-free-apple-pie-bars/#wprm-recipe-11884-step-0-3"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Bake for 20 minutes until the mixture has turned about a shade darker.",
+          "name": "Bake for 20 minutes until the mixture has turned about a shade darker.",
+          "url": "https://www.veggieinspired.com/sugar-free-apple-pie-bars/#wprm-recipe-11884-step-0-4"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Let cool in the pan on a cooling rack before removing the whole square of bars from the pan. Cut into 16 small squares.",
+          "name": "Let cool in the pan on a cooling rack before removing the whole square of bars from the pan. Cut into 16 small squares.",
+          "url": "https://www.veggieinspired.com/sugar-free-apple-pie-bars/#wprm-recipe-11884-step-0-5"
+        }
+      ],
+      "prepTime": "PT10M",
+      "cookTime": "PT20M",
+      "totalTime": "PT30M",
+      "recipeYield": [
+        "16"
+      ],
+      "recipeCategory": [
+        "Breakfast and Brunch",
+        "Desserts &amp; Sweet Treats",
+        "Snacks"
+      ],
+      "recipeCuisine": [
+        "American"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "calories": "174 kcal",
+        "carbohydrateContent": "32 g",
+        "proteinContent": "4 g",
+        "fatContent": "5 g",
+        "sodiumContent": "37 mg",
+        "fiberContent": "4 g",
+        "sugarContent": "21 g",
+        "servingSize": "1 serving"
+      },
+      "image": [
+        "https://www.veggieinspired.com/wp-content/uploads/2017/10/apple-oat-date-bars-featured.jpg",
+        "https://www.veggieinspired.com/wp-content/uploads/2017/10/apple-oat-date-bars-featured-500x500.jpg",
+        "https://www.veggieinspired.com/wp-content/uploads/2017/10/apple-oat-date-bars-featured-500x375.jpg",
+        "https://www.veggieinspired.com/wp-content/uploads/2017/10/apple-oat-date-bars-featured-480x270.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://www.veggieinspired.com/wp-content/uploads/2017/10/apple-oat-date-bars-featured.jpg",
+    "https://www.veggieinspired.com/wp-content/uploads/2017/10/apple-oat-date-bars-featured-500x500.jpg",
+    "https://www.veggieinspired.com/wp-content/uploads/2017/10/apple-oat-date-bars-featured-500x375.jpg",
+    "https://www.veggieinspired.com/wp-content/uploads/2017/10/apple-oat-date-bars-featured-480x270.jpg"
+  ],
+  "page_text": "This page may contain affiliate links. As an Amazon Associate I earn from qualifying purchases. Please see my Privacy Policy for more details. Advertisements displayed do not reflect endorsements or recommendations made by Veggie Inspired.\nJump to Recipe Print Recipe\nThese Oat Date Bars are soft, chewy bars with the flavors of apple pie. With just 6 ingredients, they’re gluten-free, oil-free, and vegan with no added sugar. Perfect for breakfast, snacks, or dessert!\nSave this Post!\nWe'll email this post to you, so you can come back to it later!\nThese apple oat date bars are like a cross between baked oatmeal and Larabars .\nI love Larabars, but I definitely prefer the texture of these date bars!\nThe addition of the oats (hello, fiber!) gives them more staying power making them a great breakfast choice in addition to being a healthy snack anytime of day.\nSoft, moist, chewy, sweet, and full of delicious fall spices and flavors – these healthy sweet treats are sure to be one of your favorites!\nTable of Contents hide\n1 Ingredients you need\n2 How to make the recipe\n3 Storage and freezing\n4 Pro tips and tricks\n5 More vegan snack bars\n6 Apple Oat Date Bars\nIngredients you need\nIngredient notes and substitutions\nDates ~ I typically use Deglet Noor or Medjool dates. Any variety will work. I always buy pitted dates to save time. If the dates are very dry, soak them in hot water for 20 minutes, then drain before adding them to the recipe.\nThe dates will provide plenty of sweetness – no need to add sugar or maple syrup.\nLove dates? You must try my Vegan Date Bread and Lemon Coconut Date Balls !\nEven if you buy pitted dates, I always suggest you break open the dates and check to ensure there are no leftover pieces of pits inside. Dates are generally machined pitted and I often find remnants left behind. Date pits are incredibly hard and you don’t want to risk breaking your food processor blades or, even worse, your tooth!\nOats ~ I have made these oat date bars with both quick-cook oats and old fashioned rolled oats. We prefer the chunkier texture of rolled oats, but both are delicious. Do not use steel cut oats! Choose certified gluten-free oats if needed.\nWalnuts ~ Walnuts offer a lovely crunch in an otherwise soft bar. Pecans or almonds would also work. For a nut-free version, try sunflower seeds.\nApples ~ I’ve seen a lot of recipes for date bars that call for dried fruit, like dried apples, but I much prefer to use fresh apples. They provide a freshness that I think take these bars over the top. No need to peel the apples, but do make sure to chop them finely or even shred them.\nIf you’re a chocoholic like my daughter, you may prefer these with chocolate chips instead of apples.\nSpices ~ Cinnamon and ginger bring home that cozy autumn spice. A dash of salt balances the flavors.\nHow to make the recipe\nPlease scroll down to the recipe card for exact ingredient measurements and instructions.\nStep 1: Add the dates, walnuts, spices, and half of the oats to a food processor.\nStep 2: Pulse until a sticky dough is formed, but some texture remains.\nStep 3: Finely dice the apples. Alternately, you can shred the apples if you prefer.\nStep 4: Add the diced apples and remaining oats to the food processor and pulse just a few times to combine.\nStep 5: If the apple and extra oats don’t incorporate easily, turn out the mixture into a large bowl and stir with a wooden spoon (or clean hands).\nStep 6: Press the oat mixture into an 8×8 prepared baking dish.\nStep 7: Bake for 20 minutes until a shade darker.\nStep 8: Allow to cool, then cut into equal size squares.\nStorage and freezing\nFridge : Store these apple oat date bars in an airtight container in the fridge for up to 5 days.\nFreezer : You can also freeze these bars. I suggest placing them on a large plate or baking sheet and placing in the freezer until frozen. Once frozen, wrap each bar individually in parchment paper then transfer them to a freezer-safe container or plastic zip-top bag. This makes them easy to grab-n-go and pop into lunchboxes. They should keep well for up to 2 months.\nThaw : From frozen, these date bars should thaw within a couple of hours at room temperature. Or allow them to thaw overnight in the fridge.\nPro tips and tricks\nCheck the dates for any pit fragments , even if you buy pitted dates. They often don’t get them all out!\nPulse the mixture until a sticky dough forms, but some texture still remains . It should easily stick together when pressed with your fingers.\nYou may need to use your clean hands to mix in the diced apples and remaining oats, especially if your food processor is on the smaller side. It might seem like they won’t mix well, but if you keep “kneading”/pressing the mixture in your hands, it will all come together.\nLine the baking dish with parchment paper to easily remove the bars after baking . I like to spritz a light coating of cooking spray on the bottom of the pan before adding the parchment paper. This allows the parchment to “stick” to the pan so it doesn’t move around when you press the batter in.\nPress the mixture firmly into the prepared baking dish . The more compact you can press the mixture, the better the bars will hold together.\nWhile these date bars can be eaten raw , I prefer the texture after baking them for a bit.\nAllow the bars to cool completely before cutting into squares.\nMore vegan snack bars\nNo-Bake Peanut Butter Oatmeal Bars\nAncient Grains Breakfast Bars\nVegan Pumpkin Fudge Bars\nVegan Cranberry Oat Crumble Bars\nI hope you love this recipe as much as we do! If you tried it, please use the star rating system in the recipe card and leave a comment with your feedback. ⭐️⭐️⭐️⭐️⭐️\nFor even more easy family recipes , be sure to check out my cookbook, The Meatless Monday Family Cookbook !\nApple Oat Date Bars\nThese Oat Date Bars are soft, chewy bars with the flavors of apple pie. With just 6 ingredients, they're gluten-free and vegan with no added sugar. Perfect for breakfast, snacks, or dessert!\n4.91 from 11 votes\nPrint Pin Rate\nCourse: Breakfast and Brunch, Desserts & Sweet Treats, Snacks\nCuisine: American\nDiet: Gluten Free, Vegan\nPrep Time: 10 minutes minutes\nCook Time: 20 minutes minutes\nTotal Time: 30 minutes minutes\nServings: 16\nCalories: 174 kcal\nAuthor: Jenn Sebestyen\nRecommended Equipment\n▢\nFood Processor\n▢\nLarge mixing bowl\n▢\nWooden spoon\nIngredients\n▢ 3 cups pitted dates soaked in warm water for 20 minutes, if they are dry, and drained\n▢ 2 cups old-fashioned rolled oats divided\n▢ 1 cup raw, unsalted walnuts\n▢ 1 teaspoon ground cinnamon\n▢ ½ teaspoon ground ginger\n▢ ¼ teaspoon salt\n▢ 1 cup diced apples\nInstructions\nPreheat oven to 350°F. Line an 8×8 baking dish with parchment paper – let the ends hang over the dish so you can use them as handles later to easily pull the bars out of the pan. Set aside.\nIn a food processor, pulse the dates, 1 cup of oats, walnuts, cinnamon, and ginger just until a pasty dough is formed. The mixture should be sticky, but still have texture. Don't over process.\nAdd in the remaining 1 cup of oats and the apples and pulse a few times just to mix. You do NOT want to overmix. If the oats and apples don't incorporate easily, turn the dough out into a mixing bowl and mix everything with a wooden spoon (or your clean hands) just until incorporated.\nSlightly dampen your hands so the batter doesn't stick and press the batter into the prepared baking dish.\nBake for 20 minutes until the mixture has turned about a shade darker.\nLet cool in the pan on a cooling rack before removing the whole square of bars from the pan. Cut into 16 small squares.\nNotes\nCheck the dates for any pit fragments , even if you buy pitted dates. They often don’t get them all out!\nPulse the mixture until a sticky dough forms, but some texture still remains . It should easily stick together when pressed with your fingers.\nYou may need to use your clean hands to mix in the diced apples and remaining oats, especially if your food processor is on the smaller side. It might seem like they won’t mix well, but if you keep “kneading”/pressing the mixture in your hands, it will all come together.\nLine the baking dish with parchment paper to easily remove the bars after baking . I like to spritz a light coating of cooking spray on the bottom of the pan before adding the parchment paper. This allows the parchment to “stick” to the pan so it doesn’t move around when you press the batter in.\nPress the mixture firmly into the prepared baking dish . The more compact you can press the mixture, the better the bars will hold together.\nAllow the bars to cool completely before cutting into squares.\nNutrition\nCalories: 174 kcal | Carbohydrates: 32 g | Protein: 4 g | Fat: 5 g | Sodium: 37 mg | Potassium: 211 mg | Fiber: 4 g | Sugar: 21 g\nNutrition values are calculated using online calculators and are estimates only. Please verify using your own data.\nTried this Recipe? Tag me Today! Mention @Veggie_Inspired or tag #VeggieInspired !\nMore Snacks\nVegan Lemon Summer Squash Muffins\nMediterranean Hummus Veggie Flatbread (with Store-Bought Flatbread)\nCreamy Mushroom Toast\nEasy Hummus Toast Ideas\n17.7K shares\nShare\nTweet\nPin\nReader Interactions\nComments\nSo glad I found this recipe:) So tasty. I halved the amounts just for 1st time. Thats plenty for my need. Easy recipe, added raisins as well. Will definitely do again. Love it.\nReply\nI’m so happy you love them. Thank you for your comment!\nReply\nHi, thank you for sharing this recipe. I halved it and used almonds instead of walnuts. Baked the doigh for about 20 minutes on 180° celsius. After I cutting the baked dough, I put the bars back in the oven for another 20 minutes, because I wanted them to be more crunchy than chewy. I see myself making it again. One little things: I wish the recipe was available in metrics too.\nReply\nGlad you enjoyed them. Thank you for your comment and feedback!\nReply\nI just made these, and yummm. Thank you for the recipe. I made them for my granddaughter and I had to substitute pumpkin seeds for the walnuts due to a family members allergies, but if she doesn’t like them, then I won’t have any trouble at all eating them:)\nReply\nI’m so glad you love them. Pumpkin seeds sound like a great substitution! I hope your family loved them, too!\nReply\nI don’t own a food processor. Could I use a blender instead?\nReply\nI don’t think it would work in a blender. The mixture is much too thick.\nReply\nThese are perfect! I was just told my cholesterol is high and I need to watch what I eat. These satisfy the sweet craving while making me feel good about eating something healthy as a treat!\nReply\nI’m so glad you love them! Thank you so much for your comment and feedback.\nReply\nI made these yesterday for my mother in laws lunch for a lady who cannot have lactose or any added sugar, and they went down a storm. I made individual ones in a muffin tin and served with fresh strawberries. They are perfect for a morning or pre workout snack too! I’m off to make some more. 😆\nReply\nThis is wonderful to hear. Thank you for your comment and feedback, Karen!\nReply\nI made exactly as descriped (half a batch) and they turned out well and were tasty. Thanks!\nReply\nI’m so glad you enjoyed them. Thank you, Carly!\nReply\nThis recipe is very good. While there is no sugar added to the recipe, it is not sugar free. The dates and apples contribute a significant amount of sugar. Those with sugar restrictions should be made aware of that and “sugar free” should probably be removed from the title of the recipe.\nReply\nI’m so glad you like them. There is a huge difference between eating whole foods with natural sugars and adding granulated sugar to a recipe. Pretty much everything has natural sugar in some amount. But, I understand your point. Thanks for your comment.\nReply\nI have a severe nut allergy, so walnuts are a no-go. I don’t have a ton of experience with them, obviously, so am wondering – do you think a cup of raw pumpkin seeds would have a similar impact/work with the recipe?\nYes, pumpkin seeds or sunflower seeds should work just fine. Let me know how they turn out. Enjoy!\nYou say not to over bend but I’m looking for a recipe naturally sweetened for a friend who has esophageal problems. What happens if I blend til smooth? Thanks. Looks delicious. I’m making it for mysel as written.\nReply\nThe texture is best if it’s a bit chunky, but it will still work if you blend until smooth. You could even add a little bit of water in the batch you make for your friend if you need to smooth it out even more. They may not hold together quite as well, but will still be delicious. Let me know how they turn out!\nReply\n4.91 from 11 votes ( 4 ratings without comment )\nLeave a Reply Cancel reply",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://www.veggieinspired.com/sugar-free-apple-pie-bars/"
+}

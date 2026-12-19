@@ -1,0 +1,125 @@
+{
+  "recipe_id": "c3488166b38909d9",
+  "source_url": "https://www.twopeasandtheirpod.com/chocolate-zucchini-bread/",
+  "boards": [
+    "Desserts"
+  ],
+  "pins": [
+    {
+      "board": "Desserts",
+      "pin_url": "https://www.pinterest.com/pin/183169909839591163/",
+      "pin_title": "Chocolate Zucchini Bread"
+    }
+  ],
+  "collected_at": "2026-12-19T05:57:14.150283+00:00",
+  "page_title": "Chocolate Zucchini Bread Recipe",
+  "publisher": "Two Peas & Their Pod",
+  "canonical_hint": "https://www.twopeasandtheirpod.com/chocolate-zucchini-bread/",
+  "recipe_data": [
+    {
+      "name": "Chocolate Zucchini Bread",
+      "description": "This easy chocolate zucchini bread will remind you of your favorite chocolate cake!",
+      "author": {
+        "@id": "https://www.twopeasandtheirpod.com/#/schema/person/6e69dc5468cedba1a1dbba42c05e2501"
+      },
+      "recipeIngredient": [
+        "1 cup all-purpose flour",
+        "1/2 cup Dutch process cocoa or unsweetened cocoa",
+        "1 teaspoon baking soda",
+        "1/2 teaspoon sea salt",
+        "2 large eggs, (at room temperature)",
+        "1/4 cup unsalted butter (melted and slightly cooled)",
+        "1/4 cup canola, (vegetable oil, or melted coconut oil)",
+        "3/4 cup packed light brown sugar",
+        "1 teaspoon pure vanilla extract",
+        "1 1/2 cups packed shredded zucchini",
+        "1 cup semisweet chocolate chips, (divided)"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Preheat your oven to 350°F. Grease a 9-by-5-inch loaf pan with nonstick cooking spray and set aside.",
+          "name": "Preheat your oven to 350°F. Grease a 9-by-5-inch loaf pan with nonstick cooking spray and set aside.",
+          "url": "https://www.twopeasandtheirpod.com/chocolate-zucchini-bread/#wprm-recipe-39959-step-0-0"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "In a medium bowl, whisk together the flour, cocoa powder, baking soda, and sea salt. Set aside.",
+          "name": "In a medium bowl, whisk together the flour, cocoa powder, baking soda, and sea salt. Set aside.",
+          "url": "https://www.twopeasandtheirpod.com/chocolate-zucchini-bread/#wprm-recipe-39959-step-0-1"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "In a large bowl, add the eggs, melted butter, oil, vanilla extract, and brown sugar. Stir until smooth. You might have a few small brown sugar clumps and that is fine.",
+          "name": "In a large bowl, add the eggs, melted butter, oil, vanilla extract, and brown sugar. Stir until smooth. You might have a few small brown sugar clumps and that is fine.",
+          "url": "https://www.twopeasandtheirpod.com/chocolate-zucchini-bread/#wprm-recipe-39959-step-0-2"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Stir the dry ingredients into the wet ingredients, don’t overmix. Stir in the shredded zucchini until just combined. Stir in 3/4 cup of the chocolate chips.",
+          "name": "Stir the dry ingredients into the wet ingredients, don’t overmix. Stir in the shredded zucchini until just combined. Stir in 3/4 cup of the chocolate chips.",
+          "url": "https://www.twopeasandtheirpod.com/chocolate-zucchini-bread/#wprm-recipe-39959-step-0-3"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Pour batter into prepared pan. Sprinkle the remaining 1/4 cup of chocolate chips over the top of the bread. Bake for 50-60 minutes, or until a toothpick inserted into the center of the bread comes out mostly clean, you might have some melted chocolate chips on the toothpick and that is fine. You just don’t want a lot of gooey batter.",
+          "name": "Pour batter into prepared pan. Sprinkle the remaining 1/4 cup of chocolate chips over the top of the bread. Bake for 50-60 minutes, or until a toothpick inserted into the center of the bread comes out mostly clean, you might have some melted chocolate chips on the toothpick and that is fine. You just don’t want a lot of gooey batter.",
+          "url": "https://www.twopeasandtheirpod.com/chocolate-zucchini-bread/#wprm-recipe-39959-step-0-4"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Remove the pan from the oven and set on a wire cooling rack. Let the bread cool in the pan for 15 minutes. Run a knife around the edges of the bread and carefully remove from the pan. Let the bread cool on the wire cooling rack until slightly warm. Cut into slices and serve.",
+          "name": "Remove the pan from the oven and set on a wire cooling rack. Let the bread cool in the pan for 15 minutes. Run a knife around the edges of the bread and carefully remove from the pan. Let the bread cool on the wire cooling rack until slightly warm. Cut into slices and serve.",
+          "url": "https://www.twopeasandtheirpod.com/chocolate-zucchini-bread/#wprm-recipe-39959-step-0-5"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Note-if you use coconut oil, make sure it is melted and slightly cooled. The bread will keep on the counter, wrapped in plastic wrap, for up to 4 days. This bread also freezes well. To freeze, cool the bread completely and wrap in plastic wrap and aluminum foil. Freeze for up to 1 month. Defrost before slicing.",
+          "name": "Note-if you use coconut oil, make sure it is melted and slightly cooled. The bread will keep on the counter, wrapped in plastic wrap, for up to 4 days. This bread also freezes well. To freeze, cool the bread completely and wrap in plastic wrap and aluminum foil. Freeze for up to 1 month. Defrost before slicing.",
+          "url": "https://www.twopeasandtheirpod.com/chocolate-zucchini-bread/#wprm-recipe-39959-step-0-6"
+        }
+      ],
+      "prepTime": "PT15M",
+      "cookTime": "PT50M",
+      "totalTime": "PT65M",
+      "recipeYield": [
+        "12"
+      ],
+      "recipeCategory": [
+        "Snack"
+      ],
+      "recipeCuisine": [
+        "American"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "calories": "305 kcal",
+        "carbohydrateContent": "35 g",
+        "proteinContent": "4 g",
+        "fatContent": "17 g",
+        "saturatedFatContent": "7 g",
+        "cholesterolContent": "38 mg",
+        "sodiumContent": "207 mg",
+        "fiberContent": "3 g",
+        "sugarContent": "22 g",
+        "servingSize": "1 serving"
+      },
+      "image": [
+        "https://www.twopeasandtheirpod.com/wp-content/uploads/2017/06/Chocolate-Zucchini-Bread-10.jpg",
+        "https://www.twopeasandtheirpod.com/wp-content/uploads/2017/06/Chocolate-Zucchini-Bread-10-500x500.jpg",
+        "https://www.twopeasandtheirpod.com/wp-content/uploads/2017/06/Chocolate-Zucchini-Bread-10-500x375.jpg",
+        "https://www.twopeasandtheirpod.com/wp-content/uploads/2017/06/Chocolate-Zucchini-Bread-10-480x270.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://www.twopeasandtheirpod.com/wp-content/uploads/2017/06/Chocolate-Zucchini-Bread-10.jpg",
+    "https://www.twopeasandtheirpod.com/wp-content/uploads/2017/06/Chocolate-Zucchini-Bread-10-500x500.jpg",
+    "https://www.twopeasandtheirpod.com/wp-content/uploads/2017/06/Chocolate-Zucchini-Bread-10-500x375.jpg",
+    "https://www.twopeasandtheirpod.com/wp-content/uploads/2017/06/Chocolate-Zucchini-Bread-10-480x270.jpg"
+  ],
+  "page_text": "Chocolate Zucchini Bread\nBy Maria Lichty\nUpdated April 09, 2020\nJump to Recipe Pin Recipe 4.67 1283\nThis post may contain affiliate links. Read my disclosure policy .\nAdd as a Google Trusted Source\nThis easy Chocolate Zucchini Bread recipe is moist, chocolaty, and will remind you of your favorite chocolate cake. You will never know it is made with a vegetable!\nTis the season for lots and lots of ZUCCHINI! This is my favorite time of year because I LOVE zucchini, it is one of my favorite vegetables. I love zoodles , eating zucchini in salads , grilling it, and baking with zucchini . You can find my favorite zucchini recipes here .\nI recently made the most epic Chocolate Zucchini Bread and it’s definitely going on the favorite list. It is the BEST! It will remind you of my Chocolate Banana Bread …if you’ve made it, you know it is AMAZING. This version is made with zucchini and it is just as good!\nI don’t know who invented baking with zucchini, but they deserve a medal. If I could meet them, I would give them a giant hug. Zucchini in baked goods is genius! Baking with zucchini is probably my favorite way to enjoy zucchini because you all know I have a major sweet tooth. BUT you don’t have to feel guilty about eating a sweet treat when zucchini is involved because you are eating a vegetable!\nI love sneaking zucchini into all of my baked goods, especially during the summer months when it is exploding in the garden and on everyone’s front porch:)\nThis Chocolate Zucchini Bread is guaranteed to be your new favorite zucchini recipe. You will be begging your neighbors for more zucchini so you can make multiple loaves of this bread. It is crazy good!\nSo what makes this Chocolate Zucchini Bread so good?\nIt is made with cocoa powder AND chocolate chips. Double the chocolate, double the fun! There are chocolate chips in the bread and on top!\nThe bread is super moist. I use eggs, melted butter, oil, and zucchini. All of the ingredients come together to create a flavorful and moist bread.\nThe zucchini bread is easy to make. You don’t need a mixer and can have it in the oven in no time.\nYour house will smell amazing while it is baking.\nThis easy chocolate zucchini bread will remind you of your favorite chocolate cake. Don’t be afraid to eat a slice with ice cream. You can thank me later for that tip:)\nYou are going to fall in love with this Chocolate Chocolate Chip Zucchini Bread! Even if you think you don’t like zucchini, make this bread. It will change your mind. Zucchini has never tasted so good!\nIf you like this Chocolate Zucchini Bread, you might also like:\nChocolate Chip Zucchini Bread\nClassic Zucchini Bread\nZucchini Brownies\nZucchini Muffins\nLemon Zucchini Bread\nZucchini Banana Bread\nZucchini Coconut Bread\nQuick Breads\nChocolate Zucchini Bread\nThis easy chocolate zucchini bread will remind you of your favorite chocolate cake!\n4.67 from 1279 votes\nPrint Save Recipe Review\nPrep Time 15 minutes mins\nCook Time 50 minutes mins\nTotal Time 1 hour hr 5 minutes mins\nCuisine American\nServings 12\nEquipment\n9 x 5 Loaf Pan (This Le Crueset one is so pretty!)\nWire Cooling Rack\nIngredients\n1x 2x 3x\n1 cup all-purpose flour\n1/2 cup Dutch process cocoa or unsweetened cocoa\n1 teaspoon baking soda\n1/2 teaspoon sea salt\n2 large eggs, at room temperature\n1/4 cup unsalted butter melted and slightly cooled\n1/4 cup canola, vegetable oil, or melted coconut oil\n3/4 cup packed light brown sugar\n1 teaspoon pure vanilla extract\n1 1/2 cups packed shredded zucchini\n1 cup semisweet chocolate chips, divided\nInstructions\nPreheat your oven to 350°F. Grease a 9-by-5-inch loaf pan with nonstick cooking spray and set aside.\nIn a medium bowl , whisk together the flour, cocoa powder, baking soda, and sea salt. Set aside.\nIn a large bowl, add the eggs, melted butter, oil, vanilla extract, and brown sugar. Stir until smooth. You might have a few small brown sugar clumps and that is fine.\nStir the dry ingredients into the wet ingredients, don’t overmix. Stir in the shredded zucchini until just combined. Stir in ¾ cup of the chocolate chips.\nPour batter into prepared pan. Sprinkle the remaining ¼ cup of chocolate chips over the top of the bread. Bake for 50-60 minutes, or until a toothpick inserted into the center of the bread comes out mostly clean, you might have some melted chocolate chips on the toothpick and that is fine. You just don’t want a lot of gooey batter.\nRemove the pan from the oven and set on a wire cooling rack . Let the bread cool in the pan for 15 minutes. Run a knife around the edges of the bread and carefully remove from the pan. Let the bread cool on the wire cooling rack until slightly warm. Cut into slices and serve.\nNote-if you use coconut oil, make sure it is melted and slightly cooled. The bread will keep on the counter, wrapped in plastic wrap , for up to 4 days. This bread also freezes well. To freeze, cool the bread completely and wrap in plastic wrap and aluminum foil. Freeze for up to 1 month. Defrost before slicing.\nNutrition\nCalories: 305 kcal , Carbohydrates: 35 g , Protein: 4 g , Fat: 17 g , Saturated Fat: 7 g , Cholesterol: 38 mg , Sodium: 207 mg , Potassium: 247 mg , Fiber: 3 g , Sugar: 22 g , Vitamin A: 200 IU , Vitamin C: 2.8 mg , Calcium: 38 mg , Iron: 2.5 mg\nKeywords chocolate zucchini bread, zucchini bread\nHave you tried this recipe?\nLeave a comment below and share a photo on Instagram. Tag @twopeasandpod and hashtag it with #twopeasandtheirpod\nHome » Recipes » Quick Breads\nShare this Post\nShare on Facebook Share on Pinterest\nMaria\nI’m Maria Lichty, creator of Two Peas and Their Pod and two-time cookbook author.\nOn Two Peas & Their Pod, you will find recipes that are family friendly, affordable, approachable, and most importantly DELICIOUS. I share everyday recipes for everyone!\nVegetarian Summer Fall Desserts 4th of July\n4.67 from 1279 votes ( 825 ratings without comment )\nLeave a Reply Cancel reply\nComments\nLeave a comment\nthis is absolutely the best chocolate zucchini bread! chocolate lovers beware ❤️❤️\nReply\nToo good, ha!\nFollowed to a T and it is soooo good. My zucchini was large and was a 1/4c more than what the recipe called for but I strained it some (just manually in a cup) and boy oh boy did it come out so moist and delicious. Even my husband who is weary of “healthy” desserts said he couldn’t stop eating it. It was rich but not heavy. I never write reviews but this was too good not to give it praise. Just make it already\nReply\nI am so glad you loved it. It is my favorite!\nDelicious! I added about 5 extra minutes of bake time, the knife came out a little tacky but not full of batter. It was perfect!\nReply\nYay!\nthis is the best chocolate cake I have ever hard and it isn’t even a darn chocolate cake. I will make this bread again and again and again.\nReply\nIt’s SO good!\nI only have a 8×8 brownie pan would the cook times be the same?\nReply\nYou should reduce the baking time. Check at 25 minutes to be safe, it might take longer.\nDo you strain the zucchini and press out the moisture? I am wondering h for this and the lemon zucchini bread recipe.\nReply\nI usually don’t unless I have a huge zucchini that is extra watery. You want the moisture!\nIn the summertime when I get zucchini from the garden, I love to make this recipe. I’ve made it a couple dozen times and the recipe is perfect as long s. The only chance I make is adding more chocolate chips on top. The recipe is so easy! My teenage boys love it!\nReply\nMy boys love it too!\nAwesome recipe and easy/quick to make with everyday ingredients. You know it’s delicious when your 5 year old grandson asks for zucchini “cake.” I always remind him it is bread, but he is quick sure it is cake! Thank you for sharing.\nReply\nI LOVE this! Thanks for sharing!\nvery dry good flavor cannot taste the zucchini live chocolate so I had to try it.\nReply\nThis recipe was great. Soooo chocolaty definitely for a real chocolate lover.\nNot real sweet just Extreme Chocolate\nI did press excess moisture out of the home grown zucchini and it was perfect.\nHowever, did not see that step in the recipe was it necessary ?\nReply\nI don’t squeeze the liquid out unless the zucchini is super big and watery. If that is the case, I will give it a little squeeze, but you want the moisture from the zucchini to keep the bread moist.\nCould I use unbleached flour for this recipe as I dont eat bleached four?\nReply\nYes, I always use unbleached flour.\ncan I use olive oil instead of canola oil\nReply\nYes!\nFantastic!!! I live in a senior center in central New York. We’ve been hard hit by weather and the zucchini is one crop that avoided disaster. I made four huge double recipes in angel cake pans tonight for my neighbors.\nThank you!!\nReply\nI am glad your zucchini survived! This is my favorite way to use it up!\nso good\nReply\nI think so too!\nVery good. Very Chocolatey, which I loved!\nReply\nYay!\nHow long would I bake if I made these into cupcakes?\nReply\nCheck at 18 minutes to be safe. Could be 18-24 minutes. Test with a toothpick!\nI make these into cupcakes and they turn out great! Makes 1 dozen cupcakes and I bake at 350 for 22 min.\nFun! Thanks for sharing!\nCan I use all white sugar?\nReply\nI haven’t tried it. The brown sugar adds moisture to the bread and flavor.\nThis is my go to whenever I make chocolate zucchini bread and it is delicious\nReply\nThe very best!\nMaria, this is a wonderful recipe!! I just tried it yesterday and followed your instructions to the letter. Turned out so beautifully and it is sooo chocolatey. I hope it is as nice once frozen seeing as I still have a lot of zucchini to use up in the next couple of days. Thanks so much!!\nReply\nI need to make another loaf!\nOvens vary so much! Mine burned at 40 minutes. I would advise checking at 30 minutes. Otherwise, lovely recipe.\nReply\nOh wow, your oven cooks really fast! Yes, check early!\nLight, chocolatey and delicious!!\nReply\nThe very best!\nExcellent!\nReply\nYes, my favorite!\nWhat cooking times do you sugest for cupcakes, mini cupcakes and small foil loaf?\nThank you\nReply\n18-24 minutes for cupcakes, probably 8-10 for mini, and maybe 24-30 for a mini loaf. Check early to be safe!\nDelicious!!!! How many calories is in a piece if recipe is doubled and makes 24 pieces?\nNeed to know for weight watchers ?\nReply\nThis recipe is makes the moist and delicious zucchini bread! I totally recommend you try it.\nReply\nIt’s the best! Thanks!\nWow, this is absolutely delicious. Super moist and soo chocolate-y.\nReply\nMy favorite!\nI have a daughter that can’t have milk. Can you use margarine instead of butter?\nReply\nI haven’t tried it. Let me know if you try it. Vegan butter or vegetable oil or avocado oil might be fine too. The taste and texture will just be a little different.\nLove this recipe! Quick question – have you made it as a bundt cake? If so, what adjustments need to be made?\nReply\nI haven’t tried a bundt cake.\nThis bread is utterly delicious! I added 1/2 tsp of cinnamon, and 1 tsp of espresso powder for a richer chocolate base. I am baking my third loaf!\nReply\nNice!\nThis is a delicious treat and should be called a cake! Made it for at least 3 years and told dozens of friends about it. I don’t change a think. PERFECT\nReply\nIt is like a cake! So good!\nAwesome recipe I made two loaves, one I added coconut nuts and almond extract, both delicious\nReply\nNice!\nvery dry.. not for me.\nReply\nyou must have messed up something with your dry ingredients or not enough zucchini, I’ve made this a ton of times an never had it come out dry\nI have been making these for years, and they never disappoint. Not straining the zucchini makes them super moist, and I never measure the zucchini (I put in A LOT)—it just melts right into the batter. It’s amazing hot out of the oven but even better after a night in the fridge.\nReply\nSo glad you love the recipe!\nThis is now my go-to zucchini bread recipe! My mom said it’s heavenly!\nReply\nHeavenly indeed!\ngreat recipe\ni use peanut butter chips instead, so good.\nI wish I knew cooking directions to make them into cupcakes as an option\nReply\nGreat idea to use pb chips!\nLet me qualify my rating. I love the flavor and that this recipe uses 1 1/2 cups of zucchini. That’s a 5.\nI used the melted butter and coconut oil.\nI grated my zucchini in the food processor and squeezed out the excess liquid. it seems that some recipes need it squeezed and some don’t. None of the recipes seem to have a nice loaf texture. They all turn out dense. Any thoughts?\nReply\nSo delicious, reminds me of lava cake. Thank you!\nReply\nYes!\nSee More Comments",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://www.twopeasandtheirpod.com/chocolate-zucchini-bread/"
+}

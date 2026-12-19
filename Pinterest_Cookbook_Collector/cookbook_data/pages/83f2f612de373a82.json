@@ -1,0 +1,113 @@
+{
+  "recipe_id": "83f2f612de373a82",
+  "source_url": "http://rasamalaysia.com/sweet-spicy-sriracha-glazed-salmon",
+  "boards": [
+    "Food"
+  ],
+  "pins": [
+    {
+      "board": "Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909828716530/",
+      "pin_title": "This may contain: salmon is served on rice and garnished with sesame seeds"
+    }
+  ],
+  "collected_at": "2026-12-19T06:02:14.408520+00:00",
+  "page_title": "Easy Honey Sriracha Salmon - Rasa Malaysia",
+  "publisher": "Rasa Malaysia",
+  "canonical_hint": "https://rasamalaysia.com/honey-sriracha-salmon/",
+  "recipe_data": [
+    {
+      "name": "Honey Sriracha Salmon",
+      "description": "Honey Sriracha Salmon from The Skinnytaste Cookbook. This honey glazed salmon recipe is delicious with a sweet, spicy, and sour salmon glaze, so good!",
+      "author": {
+        "@id": "https://rasamalaysia.com/#/schema/person/1c0fb0838e847ec9b5685f100d997407"
+      },
+      "recipeIngredient": [
+        "8 oz (230g) salmon fillet (cut into 2 pieces)",
+        "1 teaspoon sesame oil (or cooking oil)",
+        "1 tablespoon chopped parsley (for garnishing)",
+        "1 tablespoon soy sauce",
+        "2 tablespoons honey",
+        "1 teaspoon apple cider vinegar (or rice vinegar)",
+        "1 teaspoon Sriracha sauce (or to taste)",
+        "1 tablespoon fresh ginger (grated)",
+        "1 tablespoon garlic (minced)"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Mix all the Salmon Glaze ingredients in a bowl.",
+          "name": "Mix all the Salmon Glaze ingredients in a bowl.",
+          "url": "https://rasamalaysia.com/honey-sriracha-salmon/#wprm-recipe-760151-step-0-0"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Marinate the salmon with the Salmon Glaze for 30 minutes, or preferably overnight.",
+          "name": "Marinate the salmon with the Salmon Glaze for 30 minutes, or preferably overnight.",
+          "url": "https://rasamalaysia.com/honey-sriracha-salmon/#wprm-recipe-760151-step-0-1"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Remove the salmon from the container, reserving the marinade. Heat a skillet over medium heat and add the sesame oil. Rotate the pan to coat the bottom evenly, then add the salmon, skin side down.",
+          "name": "Remove the salmon from the container, reserving the marinade. Heat a skillet over medium heat and add the sesame oil. Rotate the pan to coat the bottom evenly, then add the salmon, skin side down.",
+          "url": "https://rasamalaysia.com/honey-sriracha-salmon/#wprm-recipe-760151-step-0-2"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Cook the salmon until browned on one side, about 2 minutes. Flip the salmon and cook until the other side is browned, about 2 minutes. Reduce the heat to low and pour in the reserved marinade. Cover and cook until the fish is cooked through, about 3 minutes.",
+          "name": "Cook the salmon until browned on one side, about 2 minutes. Flip the salmon and cook until the other side is browned, about 2 minutes. Reduce the heat to low and pour in the reserved marinade. Cover and cook until the fish is cooked through, about 3 minutes.",
+          "url": "https://rasamalaysia.com/honey-sriracha-salmon/#wprm-recipe-760151-step-0-3"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Dish out the salmon and garnish with chopped parsley. Serve immediately with steamed rice or noodles.",
+          "name": "Dish out the salmon and garnish with chopped parsley. Serve immediately with steamed rice or noodles.",
+          "url": "https://rasamalaysia.com/honey-sriracha-salmon/#wprm-recipe-760151-step-0-4"
+        }
+      ],
+      "prepTime": "PT10M",
+      "cookTime": "PT10M",
+      "totalTime": "PT20M",
+      "recipeYield": [
+        "4",
+        "4 people"
+      ],
+      "recipeCategory": [
+        "Salmon"
+      ],
+      "recipeCuisine": [
+        "American Recipes"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "servingSize": "2 people",
+        "calories": "258 kcal",
+        "carbohydrateContent": "10 g",
+        "proteinContent": "12 g",
+        "fatContent": "5 g",
+        "saturatedFatContent": "1 g",
+        "cholesterolContent": "31 mg",
+        "sodiumContent": "304 mg",
+        "sugarContent": "9 g",
+        "fiberContent": "0.2 g",
+        "unsaturatedFatContent": "4 g"
+      },
+      "image": [
+        "https://rasamalaysia.com/wp-content/uploads/2021/04/honey-sriracha-salmon-thumb.jpg",
+        "https://rasamalaysia.com/wp-content/uploads/2021/04/honey-sriracha-salmon-thumb-500x500.jpg",
+        "https://rasamalaysia.com/wp-content/uploads/2021/04/honey-sriracha-salmon-thumb-500x375.jpg",
+        "https://rasamalaysia.com/wp-content/uploads/2021/04/honey-sriracha-salmon-thumb-480x270.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://rasamalaysia.com/wp-content/uploads/2021/04/honey-sriracha-salmon-thumb.jpg",
+    "https://rasamalaysia.com/wp-content/uploads/2021/04/honey-sriracha-salmon-thumb-500x500.jpg",
+    "https://rasamalaysia.com/wp-content/uploads/2021/04/honey-sriracha-salmon-thumb-500x375.jpg",
+    "https://rasamalaysia.com/wp-content/uploads/2021/04/honey-sriracha-salmon-thumb-480x270.jpg"
+  ],
+  "page_text": "Home / Recipes / American Recipes\nHoney Sriracha Salmon\nBy Bee Yinn Low\n4.63 from 48 votes\nPublished Apr 15, 2021\nUpdated Jan 02, 2025\nRecipe\nThis post may contain affiliate links. Please read my privacy policy .\nHoney Sriracha Salmon from The Skinnytaste Cookbook. This honey glazed salmon recipe is delicious with a sweet, spicy, and sour salmon glaze, so good!\nTable of Contents\nHoney Glazed Salmon\nIngredients\nHow To Make This Recipe\nCooking Tips\nFrequently Asked Questions\nWhat To Serve With This Recipe\nOther Recipes You Might Like\nHoney Sriracha Salmon Recipe\nHoney Glazed Salmon\nThis honey sriracha salmon recipe is adapted from The Skinnytaste Cookbook: Light on Calories, Big on Flavor.\nHoney sriracha is the one of my favorite salmon glaze ever, another one is honey garlic salmon . the salmon is moist, juicy, with the perfect balance of sweetness and heat. It’s absolutely delicious!\nIngredients\nSalmon fillet\nSesame oil\nParsley\nIngredients for Salmon Glaze:\nApple cider vinegar\nGarlic\nGinger\nHoney\nSoy sauce\nSriracha sauce\nSee the recipe card for full information on ingredients.\nHow To Make This Recipe\nStep 1: Mix all the Salmon Glaze ingredients in a bowl.\nS tep 2: Marinate the salmon with the Salmon Glaze for 30 mins, or best overnight.\nStep 3: Remove the salmon from the container, reserving the marinade. Heat a skillet over medium heat, add the sesame oil. Rotate the pan to coat the bottom evenly before adding the salmon, skin side down.\nStep 4: Cook until the fish is browned, about 2 minutes. Flip the salmon and cook until the other side browns, about 2 minutes. Reduce the heat to low and pour in the reserved marinade. Cover and cook until the fish is cooked through, about 3 minutes.\nStep 5: Dish out and garnish with the chopped parsley. Serve immediately with steamed rice or noodles.\nCooking Tips\nFor the best flavors, it’s best to keep the salmon and the glaze in the refrigerator overnight.\nAll you have to do is mix all the glaze ingredients above, stir well and marinate the salmon in a container or a plastic bag.\nAfter cooking, the glaze yields sticky, sweet, savory, sour and spicy flavors. It also coats the salmon with a smooth, shiny coating or finish!\nFrequently Asked Questions\nCan I use maple syrup instead of honey as glaze?\nYes, you can use maple syrup as a substitute to make maple glazed salmon. Just add Sriracha or any hot sauce you like for a different recipe variation.\nCan I bake the salmon in oven?\nYes, you sure can. To avoid the honey being burnt in the oven, I recommend baking the salmon using parchment paper or aluminum foil.\nJust wrap the salmon before baking. For a shiny glaze, you can quickly broil the salmon for 30 – 60 seconds for a glossy finish.\nHow many calories per serving?\nThis recipe is only 258 calories per serving.\nWhat To Serve With This Recipe\nFor a wholesome meal and easy weeknight dinner, I recommend the following recipes.\nGarlic Noodles\nCilantro Lime Rice\nAsian Cucumber Salad\nSauteed Asparagus\nI hope you enjoy this post as much as I do. If you try my recipe, please leave a comment and consider giving it a 5-star rating. For more easy and delicious recipes, explore my Recipe Index , and stay updated by subscribing to my newsletter and following me on Facebook , Pinterest , and Instagram for new updates.\nOther Recipes You Might Like\nHoney Garlic Salmon\nSweet Chili Salmon\nHoney Garlic Butter Salmon\nSoy Glazed Salmon\nSave Saved Pin Print\n4.63 from 48 votes\nHoney Sriracha Salmon\nBy: Bee Yinn Low\nHoney Sriracha Salmon from The Skinnytaste Cookbook. This honey glazed salmon recipe is delicious with a sweet, spicy, and sour salmon glaze, so good!\nPrep Time: 10 minutes minutes\nCook Time: 10 minutes minutes\nTotal Time: 20 minutes minutes\nServings: 4 people\nIngredients\n1x 2x 3x\n▢ 8 oz (230g) salmon fillet , cut into 2 pieces\n▢ 1 teaspoon sesame oil , or cooking oil\n▢ 1 tablespoon chopped parsley , for garnishing\nSalmon Glaze:\n▢ 1 tablespoon soy sauce\n▢ 2 tablespoons honey\n▢ 1 teaspoon apple cider vinegar , or rice vinegar\n▢ 1 teaspoon Sriracha sauce , or to taste\n▢ 1 tablespoon fresh ginger , grated\n▢ 1 tablespoon garlic , minced\nCook Mode Prevent your screen from going dark\nInstructions\nMix all the Salmon Glaze ingredients in a bowl.\nMarinate the salmon with the Salmon Glaze for 30 minutes, or preferably overnight.\nRemove the salmon from the container, reserving the marinade. Heat a skillet over medium heat and add the sesame oil. Rotate the pan to coat the bottom evenly, then add the salmon, skin side down.\nCook the salmon until browned on one side, about 2 minutes. Flip the salmon and cook until the other side is browned, about 2 minutes. Reduce the heat to low and pour in the reserved marinade. Cover and cook until the fish is cooked through, about 3 minutes.\nDish out the salmon and garnish with chopped parsley. Serve immediately with steamed rice or noodles.\nVideo\nNotes\nFor the best flavors, it’s best to keep the salmon and the glaze in the refrigerator overnight.\nAll you have to do is mix all the glaze ingredients above, stir well and marinate the salmon in a container or a plastic bag.\nAfter cooking, the glaze yields sticky, sweet, savory, sour and spicy flavors. It also coats the salmon with a smooth, shiny coating or finish!\nNutrition\nServing: 2 people , Calories: 258 kcal , Carbohydrates: 10 g , Protein: 12 g , Fat: 5 g , Saturated Fat: 1 g , Polyunsaturated Fat: 2 g , Monounsaturated Fat: 2 g , Cholesterol: 31 mg , Sodium: 304 mg , Potassium: 316 mg , Fiber: 0.2 g , Sugar: 9 g , Vitamin A: 109 IU , Vitamin C: 3 mg , Calcium: 14 mg , Iron: 1 mg\nNutrition information is automatically calculated, so should only be used as an approximation.\nPlease rate and comment below!\nShare:\nPin Facebook Tweet Email\nAbout Bee Yinn Low\nBee is a recipe developer and best-selling cookbook author, sharing easy, quick, and delicious Asian and American recipes since 2006. With a strong following of almost 2 million fans online, her expertise has been featured in major publications, TV and radio programs, and live cooking demos throughout the United States and Asia.\nRead More\nLeave a comment Cancel reply\n44 Comments\nThis was by far the best salmon recipe. If I was doing the 8oz of salmon I would follow the recipe exactly. I quadrupled the recipe because I had two pounds of fresh salmon . I was careful on the ginger,garlic and sriracha for the two pounds of salmon. Maybe used a triple amount from the original . The rest I did 4x the original amount. Because of quadrupling the recipe, for the oil I did one sesame and three avacado oil. I can’t wait to make it again.\nReply\nAwesome! :)\nReply\nSuch a delicious recipe! I double the sauce and buy a thick piece of salmon and it turns out super moist! Thanks for the recipe!\nReply\nGoing to try this recipe in my air fryer !\nReply\nI have made this recipe several times in the past, I noticed that the ingredient measurements have changed. Do you have the original measurements? We prefer more sauce, not just a glaze. Thank you.\nReply\nSorry I no longer have it. You can just double the sauce.\nReply\nMe and my wife have a dinner date tomorrow and this one will be an addition to our table. Thank you for sharing the recipe! Looks yummy!\nReply\nThanks.\nReply\nYour words are tasty than Pics. HaHa… Great stuff!\nReply\nwe love salmon but i always get stumped on what to do with it. this glaze looks amazing so will definitely try this ! love your recipes!\nReply\nThis is absolutely spectacular. I roasted at 425 for 10 minutes and then drizzled with a little sesame oil. I served it with coconut lime risotto and now I wish I could start eating it all over again.\nReply\nHi Emilie, I am so glad that you like this honey sriracha salmon recipe.\nReply",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://rasamalaysia.com/honey-sriracha-salmon/"
+}

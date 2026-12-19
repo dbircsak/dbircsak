@@ -1,0 +1,194 @@
+{
+  "recipe_id": "571db5851f8cfbec",
+  "source_url": "http://allrecipes.com/recipe/10813/best-chocolate-chip-cookies/",
+  "boards": [
+    "Desserts"
+  ],
+  "pins": [
+    {
+      "board": "Desserts",
+      "pin_url": "https://www.pinterest.com/pin/183169909833429866/",
+      "pin_title": "This may contain: chocolate chip cookies stacked on top of each other in a blue and green striped plate"
+    }
+  ],
+  "collected_at": "2026-12-19T06:05:52.285987+00:00",
+  "page_title": "Best Chocolate Chip Cookies Recipe (with Video)",
+  "publisher": "Allrecipes",
+  "canonical_hint": "https://www.allrecipes.com/recipe/10813/best-chocolate-chip-cookies/",
+  "recipe_data": [
+    {
+      "name": "Best Chocolate Chip Cookies",
+      "description": "This classic chocolate chip cookie recipe makes deliciously buttery cookies with crisp edges, chewy middles, and gooey chocolate chips in every bite.",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "Dora"
+        }
+      ],
+      "recipeIngredient": [
+        "1 cup butter, softened",
+        "1 cup white sugar",
+        "1 cup packed brown sugar",
+        "2 eggs",
+        "2 teaspoons vanilla extract",
+        "1 teaspoon baking soda",
+        "2 teaspoons hot water",
+        "0.5 teaspoon salt",
+        "3 cups all-purpose flour",
+        "2 cups semisweet chocolate chips",
+        "1 cup chopped walnuts"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "image": [
+            {
+              "@type": "ImageObject",
+              "url": "https://www.allrecipes.com/thmb/ikAh8YlzsTfWmVA6G6MRHlq7xtU=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/10813-best-chocolate-chip-cookies-ddmfs-3188-4x3-step-01-61fd6c03b33f40e0a8bd756cb56ecac1.jpg",
+              "contentUrl": "https://www.allrecipes.com/thmb/ikAh8YlzsTfWmVA6G6MRHlq7xtU=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/10813-best-chocolate-chip-cookies-ddmfs-3188-4x3-step-01-61fd6c03b33f40e0a8bd756cb56ecac1.jpg",
+              "creditText": "Dotdash Meredith Food Studios"
+            }
+          ],
+          "text": "Gather your ingredients, making sure your butter is softened, and your eggs are room temperature."
+        },
+        {
+          "@type": "HowToStep",
+          "image": [
+            {
+              "@type": "ImageObject",
+              "url": "https://www.allrecipes.com/thmb/HZVO7UCA4f6YjwRUxMm2bo5Wz2U=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/10813-best-chocolate-chip-cookies-mfs-step-2-1191-1b57f642a52849ce84a25c48363c4013.jpg",
+              "contentUrl": "https://www.allrecipes.com/thmb/HZVO7UCA4f6YjwRUxMm2bo5Wz2U=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/10813-best-chocolate-chip-cookies-mfs-step-2-1191-1b57f642a52849ce84a25c48363c4013.jpg",
+              "creditText": "Dotdash Meredith Food Studios"
+            }
+          ],
+          "text": "Preheat the oven to 350 degrees F (175 degrees C). Beat butter, white sugar, and brown sugar together in a large bowl with an electric mixer until light and creamy, about 4 minutes."
+        },
+        {
+          "@type": "HowToStep",
+          "image": [
+            {
+              "@type": "ImageObject",
+              "url": "https://www.allrecipes.com/thmb/vb_CS6Q-CEf0cZySd5HgkUV-T_Y=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/10813-best-chocolate-chip-cookies-mfs-step-3-121-f73dc5abc3454dfab534d8efc0e966e6.jpg",
+              "contentUrl": "https://www.allrecipes.com/thmb/vb_CS6Q-CEf0cZySd5HgkUV-T_Y=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/10813-best-chocolate-chip-cookies-mfs-step-3-121-f73dc5abc3454dfab534d8efc0e966e6.jpg",
+              "creditText": "Dotdash Meredith Food Studios"
+            }
+          ],
+          "text": "Beat in eggs, one at a time, then stir in vanilla."
+        },
+        {
+          "@type": "HowToStep",
+          "image": [
+            {
+              "@type": "ImageObject",
+              "url": "https://www.allrecipes.com/thmb/EHPMpRCIHiCbzy9a3hGDZn0Tgyc=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/10813-best-chocolate-chip-cookies-mfs-step-4-123-abd5290df87f47668cbc8eef6587c292.jpg",
+              "contentUrl": "https://www.allrecipes.com/thmb/EHPMpRCIHiCbzy9a3hGDZn0Tgyc=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/10813-best-chocolate-chip-cookies-mfs-step-4-123-abd5290df87f47668cbc8eef6587c292.jpg",
+              "creditText": "Dotdash Meredith Food Studios"
+            }
+          ],
+          "text": "Dissolve baking soda in hot water; add to batter along with salt and mix until combined."
+        },
+        {
+          "@type": "HowToStep",
+          "image": [
+            {
+              "@type": "ImageObject",
+              "url": "https://www.allrecipes.com/thmb/4cwC_GLPXQVWlqI2KH0GUbC1-V4=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/10813-best-chocolate-chip-cookies-mfs-step-5-125-b755dee648e949129ad022d8b019b405.jpg",
+              "contentUrl": "https://www.allrecipes.com/thmb/4cwC_GLPXQVWlqI2KH0GUbC1-V4=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/10813-best-chocolate-chip-cookies-mfs-step-5-125-b755dee648e949129ad022d8b019b405.jpg",
+              "creditText": "Dotdash Meredith Food Studios"
+            }
+          ],
+          "text": "Stir in flour just until no dry streaks remain. Fold in chocolate chips and walnuts, if using, until evenly distributed."
+        },
+        {
+          "@type": "HowToStep",
+          "image": [
+            {
+              "@type": "ImageObject",
+              "url": "https://www.allrecipes.com/thmb/A63M4EgkpKCDtqT1qWgMciQ3-hI=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/10813-best-chocolate-chip-cookies-mfs-step-6-128-44e1d4355a6a4441a3ba993e2a2b74fa.jpg",
+              "contentUrl": "https://www.allrecipes.com/thmb/A63M4EgkpKCDtqT1qWgMciQ3-hI=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/10813-best-chocolate-chip-cookies-mfs-step-6-128-44e1d4355a6a4441a3ba993e2a2b74fa.jpg",
+              "creditText": "Dotdash Meredith Food Studios"
+            }
+          ],
+          "text": "Drop rounded 1 ½-tablespoon portions of dough 2 inches apart onto ungreased baking sheets, using a medium cookie scoop if desired."
+        },
+        {
+          "@type": "HowToStep",
+          "image": [
+            {
+              "@type": "ImageObject",
+              "url": "https://www.allrecipes.com/thmb/NFy1pucQzBWKkvRGRvcQgFcmu9E=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/10813-best-chocolate-chip-cookies-mfs-step-7-134-e0952f5171a2434dbb2b3bb53b18648a.jpg",
+              "contentUrl": "https://www.allrecipes.com/thmb/NFy1pucQzBWKkvRGRvcQgFcmu9E=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/10813-best-chocolate-chip-cookies-mfs-step-7-134-e0952f5171a2434dbb2b3bb53b18648a.jpg",
+              "creditText": "Dotdash Meredith Food Studios"
+            }
+          ],
+          "text": "Bake in the preheated oven until the edges are lightly browned and the centers are just set, about 10 minutes."
+        },
+        {
+          "@type": "HowToStep",
+          "image": [
+            {
+              "@type": "ImageObject",
+              "url": "https://www.allrecipes.com/thmb/5tMxJUaTaqQNYD3O-56aG4L9t00=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/10813-best-chocolate-chip-cookies-mfs-step-8-138-d4f25b55db5c417b9d6ece8cf98700f3.jpg",
+              "contentUrl": "https://www.allrecipes.com/thmb/5tMxJUaTaqQNYD3O-56aG4L9t00=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/10813-best-chocolate-chip-cookies-mfs-step-8-138-d4f25b55db5c417b9d6ece8cf98700f3.jpg",
+              "creditText": "Dotdash Meredith Food Studios"
+            }
+          ],
+          "text": "Let the cookies cool briefly on the baking sheets, then transfer them to a wire rack to cool completely."
+        },
+        {
+          "@type": "HowToStep",
+          "image": [
+            {
+              "@type": "ImageObject",
+              "url": "https://www.allrecipes.com/thmb/8xwaWAHtl_QLij6D-G0Z4B1HDVA=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/10813-best-chocolate-chip-cookies-mfs-146-4x3-b108aceffa6043a1ac81c3c5a9b034c8.jpg",
+              "contentUrl": "https://www.allrecipes.com/thmb/8xwaWAHtl_QLij6D-G0Z4B1HDVA=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/10813-best-chocolate-chip-cookies-mfs-146-4x3-b108aceffa6043a1ac81c3c5a9b034c8.jpg",
+              "creditText": "Dotdash Meredith Food Studio"
+            }
+          ],
+          "text": "Serve or store cooled cookies in an airtight container."
+        }
+      ],
+      "prepTime": "PT20M",
+      "cookTime": "PT10M",
+      "totalTime": "PT30M",
+      "recipeYield": [
+        "48",
+        "4 dozen cookies"
+      ],
+      "recipeCategory": [
+        "Dessert"
+      ],
+      "recipeCuisine": [
+        "American"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "calories": "146 kcal",
+        "carbohydrateContent": "19 g",
+        "cholesterolContent": "10 mg",
+        "fiberContent": "1 g",
+        "proteinContent": "2 g",
+        "saturatedFatContent": "4 g",
+        "sodiumContent": "76 mg",
+        "fatContent": "8 g",
+        "unsaturatedFatContent": "0 g"
+      },
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://www.allrecipes.com/thmb/8xwaWAHtl_QLij6D-G0Z4B1HDVA=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/10813-best-chocolate-chip-cookies-mfs-146-4x3-b108aceffa6043a1ac81c3c5a9b034c8.jpg",
+        "contentUrl": "https://www.allrecipes.com/thmb/8xwaWAHtl_QLij6D-G0Z4B1HDVA=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/10813-best-chocolate-chip-cookies-mfs-146-4x3-b108aceffa6043a1ac81c3c5a9b034c8.jpg",
+        "creditText": "Dotdash Meredith Food Studio",
+        "height": 1125,
+        "width": 1500
+      }
+    }
+  ],
+  "photo_urls": [
+    "https://www.allrecipes.com/thmb/8xwaWAHtl_QLij6D-G0Z4B1HDVA=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/10813-best-chocolate-chip-cookies-mfs-146-4x3-b108aceffa6043a1ac81c3c5a9b034c8.jpg",
+    "https://www.allrecipes.com/thmb/tE0hu3yYOGBJpQ9X_govmxWcTGY=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/4462051_Best-Chocolate-Chip-Cookies-2x1-1-b196424f3d6c441c94e22c5cd58303c0.jpg"
+  ],
+  "page_text": "Recipes\nDesserts\nCookies\nChocolate Chip Cookie Recipes\nBest Chocolate Chip Cookies\n4.6\n(19,360)\n14,939 Reviews\n4,930 Photos\nJump to Recipe\nThis chocolate chip cookie recipe makes dozens of delicious cookies with crisp edges, chewy centers, and plenty of chocolate chips.\nSubmitted by Dora\nUpdated on October 5, 2026\nTested by\nAllrecipes Test Kitchen\nTested by Allrecipes Test Kitchen\nThe Allrecipes Test Kitchen staff is a team of culinary pros who make and vet recipes using only equipment you’d find in a home kitchen. Staff credentials vary but include training at the Culinary Institute of America; kitchen stints in fine dining restaurants; and countless hours in the test kitchen itself.\nMeet the Allrecipes Test Kitchen\nSave\nRate\nShare\nAdd Photo 4,930\n4,930\n4,930\n4,930\nPrep Time:\n20 mins\nCook Time:\n10 mins\nTotal Time:\n30 mins\nServings:\n48\nYield:\n4 dozen cookies\nJump to Nutrition Facts\nWhy You’ll Love This Recipe\nA generous batch makes this recipe perfect for parties, cookie swaps, and holiday trays.\nHome cooks love customizing them with walnuts, pecans, or different chocolate chips.\nFreeze baked cookies or portioned dough to enjoy fresh-baked treats anytime.\nThis chocolate chip cookie recipe makes dozens of cookies with crisp edges, chewy centers, and melty chocolate chips. It is truly the best! With more than 14,000 rave reviews from the Allrecipes community, this top-rated chocolate chip cookie recipe will quickly become your go-to for every occasion.\nChocolate Chip Cookies Ingredients\nHere’s what you’ll need to make the best chocolate chip cookies:\nButter: Softened butter blends easily with the sugars and creates a smooth dough. Salted or unsalted butter will work.\nSugars: A combination of white and brown sugar gives the cookies their balanced flavor and texture.\nEggs and vanilla: Eggs bind the dough, while vanilla adds flavor.\nBaking soda, hot water, and salt: These pantry staples help the cookies bake properly and balance the sweetness.\nFlour: Use all-purpose flour and measure it carefully to avoid dry cookies.\nChocolate chips: Semisweet chocolate chips provide classic flavor, but milk or dark chocolate chips also work.\nWalnuts: The nuts are optional. Substitute chopped pecans, if preferred.\nAllrecipes Video\nTest Kitchen Tips\n“Everyone needs a good chocolate chip cookie recipe,” says culinary producer Nicole McLaughlin (a.k.a. NicoleMcMom ). Here are a few of her expert tips and tricks for making perfect chocolate chip cookies every time:\nBeating the butter and sugar is the most important part of the chocolate chip cookie-making process, according to Nicole. It takes a lot longer than you might think: She recommends beating the ingredients together for about four minutes.\nNicole suggests chilling the dough before baking to prevent spreading. This is essential if you want a cookie that’s still a little gooey in the middle, she says.\nRemove the cookies when the edges are lightly browned and the centers are just set. They will continue to firm up on the baking sheet. Let them rest briefly before moving them to a wire rack so they don’t break apart.\nHow to Store Chocolate Chip Cookies\nStore the cooled chocolate chip cookies in an airtight container at room temperature for up to a week. If you want to go the extra mile, throw a piece of white bread into the container — it’ll absorb the dry air and keep the cookies soft for longer.\nLearn more : How to Store Cookies So They Stay Fresh\nCan You Freeze Chocolate Chip Cookies?\nYes! You can freeze baked chocolate chip cookies and chocolate chip cookie dough.\nTo freeze baked cookies : Allow the baked cookies to cool completely. Arrange them in a single layer on a baking sheet, cover, and freeze for about three hours or up to overnight. Transfer the now-frozen cookies to a resealable plastic freezer bag or freezer-safe container. Wrap in at least one layer of aluminum foil for extra protection. Freeze for up to two months.\nTo freeze cookie dough : Drop balls of dough onto a parchment-lined baking sheet. Cover and freeze for about three hours or up to overnight. Transfer the frozen cookie dough balls to a resealable plastic freezer bag or freezer-safe container. Wrap in at least one layer of aluminum foil for extra protection. Freeze for up to two months.\nLearn more : How to Freeze Cookies and Cookie Dough for Easy Baking\nAllrecipes Community Tips and Praise\n“My go-to recipe,” says Andrea Howard . “I sometimes add oatmeal, nuts, raisins, etc. but they are also fantastic without. Crunchy and chewy in every bite!”\n“This is hands down the best chocolate chip cookie recipe!” raves Baybos the baker man. “So good that we want to quadruple the recipe and freeze a few batches.”\n“I decided to give this recipe a try,” says another reviewer. “I have been making chocolate chip cookies for my family for years and this recipe turned out to be the best for cookies ever! I usually add about 2 and a half cups of chocolate chips because it gives it that gooey, chocolatey taste that I think chocolate chip cookies need.”\nKeep Screen Awake\nIngredients\n1/2x\n1x\n2x\nOops! Something went wrong. Our team is working on it.\nThis recipe was developed at its original yield. Ingredient amounts are automatically adjusted, but cooking times and steps remain unchanged. Note that not all recipes scale perfectly. Original recipe (1X) yields 48 servings\n1 cup butter, softened\n1 cup white sugar\n1 cup packed brown sugar\n2 large eggs\n2 teaspoons vanilla extract\n1 teaspoon baking soda\n2 teaspoons hot water\n½ teaspoon salt\n3 cups all-purpose flour\n2 cups semisweet chocolate chips\n1 cup chopped walnuts\nDirections\nGather your ingredients, making sure your butter is softened, and your eggs are room temperature.\nDotdash Meredith Food Studios\nPreheat the oven to 350 degrees F (175 degrees C). Beat butter, white sugar, and brown sugar together in a large bowl with an electric mixer until light and creamy, about 4 minutes.\nDotdash Meredith Food Studios\nBeat in eggs, one at a time, then stir in vanilla.\nDotdash Meredith Food Studios\nDissolve baking soda in hot water; add to batter along with salt and mix until combined.\nDotdash Meredith Food Studios\nStir in flour just until no dry streaks remain. Fold in chocolate chips and walnuts, if using, until evenly distributed.\nDotdash Meredith Food Studios\nDrop rounded 1 ½-tablespoon portions of dough 2 inches apart onto ungreased baking sheets, using a medium cookie scoop if desired.\nDotdash Meredith Food Studios\nBake in the preheated oven until the edges are lightly browned and the centers are just set, about 10 minutes.\nDotdash Meredith Food Studios\nLet the cookies cool briefly on the baking sheets, then transfer them to a wire rack to cool completely.\nDotdash Meredith Food Studios\nServe or store cooled cookies in an airtight container.\nDotdash Meredith Food Studio\nTips\nThe walnuts are optional. You can leave them out or substitute chopped pecans.\nIf the dough feels very soft or the first batch spreads too much, chill the remaining dough until it is firm enough to scoop.\nTo get ahead, scoop the dough onto a baking sheet and freeze until firm. Transfer the portions to a freezer-safe container and freeze for up to two months. Thaw in the refrigerator before baking as directed.\nNutrition Facts (per serving)\n146 Calories\n8g Fat\n19g Carbs\n2g Protein\nShow Full Nutrition Label Hide Full Nutrition Label\nNutrition Facts\nServings Per Recipe 48\nCalories 146\n% Daily Value *\nTotal Carbohydrate 19g 7%\nDietary Fiber 1g 3%\nProtein 2g 3%\nTotal Fat 8g 10%\nSaturated Fat 4g 19%\nCholesterol 10mg 3%\nSodium 76mg 3%\nCalcium 11mg 1%\nIron 1mg 4%\nPotassium 52mg 1%\n* Percent Daily Values are based on a 2,000 calorie diet. Your daily values may be higher or lower depending on your calorie needs.\n** Nutrient information is not available for all ingredients. Amount is based on available nutrient data.\n(-) Information is not currently available for this nutrient. If you are following a medically restrictive diet, please consult your doctor or registered dietitian before preparing this recipe for personal consumption.\n** Nutrient information is not available for all ingredients. Amount is based on available nutrient data.\n(-) Information is not currently available for this nutrient. If you are following a medically restrictive diet, please consult your doctor or registered dietitian before preparing this recipe for personal consumption.\nCook this recipe and more in the MyRecipes app. Get the App\nSave\nRate\n40,284 home cooks made it!\nI Made It\nSomething went wrong. Please reload and try again.\nAdd Your Photo\nPhotos of Best Chocolate Chip Cookies\n01 of 4,930\nPhoto by Dotdash Meredith Food Studios\n02 of 4,930\nPhoto by Kjeffries\n12/10/2026\nTaste is good but softened butter was a poor choice because the dough should be cold, they clearly baked up like a blob\n03 of 4,930\nPhoto by Wendy Switzer\n12/06/2026\nEasy to follow\nI followed this recipe exactly as written and they turned out so perfectly that I deleted all other choc chip cookie recipes! Thank you!\n04 of 4,930\nPhoto by MyRecipes Member\n11/24/2026\nA keeper!\nThis recipe makes perfect chocolate chip cookies. The only thing I did is add about a half a teaspoon of baking powder to give it a little crunchy outside, but still turned outtender and gooey inside. I also had to cook them a little longer, about 12 minutes. We made these in the KitchenAid mixer from start to finish and it worked perfectly.\n05 of 4,930\nPhoto by sophie\n11/07/2026\nA keeper!\nAmazing !\n06 of 4,930\nPhoto by Katerina\n10/31/2026\nA keeper! Easy to follow Worth the effort Great flavors Crowd-pleaser Family favorite\neasy but tooo much flour\n07 of 4,930\nPhoto by mary elizabeth\n09/09/2026\nA keeper! Crowd-pleaser Easy to follow\nLove these cookies! Half a batch is perfect for a weekend treat!\n08 of 4,930\nPhoto by Allison\n08/15/2026\nA keeper! Great flavors Easy to follow Crowd-pleaser\nSo good did half recipe exactly as told then did half with no chips and the other half with chips I’m trying not to make myself sick before I put them away didn’t think they were ready at 10 but pulled and they were perfect!!!! Love them will do again soon gonna do butterscotch chips in half next time. Chilled for about 60 min so much easier to handle and used level scoops will absolutely make again again and again\n09 of 4,930\nPhoto by Cookiemonsters\n07/19/2026\nA keeper! Easy to follow\nCookies turned out really good, we didn’t use any nuts and they were crispy on the outside and gooey on the inside. We don’t use chocolate chips and instead chopped a bar of chocolate. They were splendid!\n10 of 4,930\nPhoto by Lucy\n05/27/2026\nEasy to follow A keeper!\nDelicious. Baked for 12 minutes.\n1\n2\n3\n4\n5\nNext\nMost-Saved Recipes Like This\nThe Best Chocolate Chip Cookies Ever\n24 Ratings\n45 mins\nSave\nThin and Crispy Chocolate Chip Cookies\n10 Ratings\n1 hr\nSave\nSoft Milk Chocolate Chip Cookies\n13 Ratings\n20 mins\nSave\nChocolate Chocolate Chip Cookies\n4,277 Ratings\n25 mins\nSave\nEasy Soft Chocolate Chip Cookies\n1,004 Ratings\n25 mins\nSave\nAnna’s Chocolate Chip Cookies\n1,575 Ratings\n25 mins\nSave\nBest Big, Fat, Chewy Chocolate Chip Cookie\n12,675 Ratings\n30 mins\nSave\nDouble Chocolate Chip Cookies\n326 Ratings\n25 mins\nSave\nUltimate High-Altitude Chocolate Chip Cookies\n372 Ratings\n30 mins\nSave\nAllison's Supreme Chocolate Chip Cookies\n55 Ratings\n40 mins\nSave\nYou’ll Also Love\nBest Big, Fat, Chewy Chocolate Chip Cookie\n12,675 Ratings\nBrookies (Brownie Cookies)\n391 Ratings\nNutella Cookies\n106 Ratings\nChocolate Chocolate Chip Cookies\n4,277 Ratings\nAnna’s Chocolate Chip Cookies\n1,575 Ratings\nDouble Chocolate Cranberry Cookies\n1 Rating\nChocolate-Cinnamon Cookies\n1 Rating\nOriginal Nestle Toll House Chocolate Chip Cookies\n605 Ratings\nOrange Chocolate Chip Cookies\n67 Ratings\nPeppermint Chocolate Chip Cookies\nHalf and Halfs\n119 Ratings\nVegan Chocolate Chip Cookies\n60 Ratings\nSalted Chocolate Cookies\n34 Ratings\nChocolate Pile-Up Cookies\n40 Ratings\nMint Chocolate Chip Snowball Cookies\n1 Rating\nChocolate Chip Shortbread Cookies\n512 Ratings",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://www.allrecipes.com/recipe/10813/best-chocolate-chip-cookies/"
+}

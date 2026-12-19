@@ -1,0 +1,213 @@
+{
+  "recipe_id": "14398c52fec49cc7",
+  "source_url": "http://www.thechunkychef.com/white-chocolate-macadamia-nut-cookies/",
+  "boards": [
+    "Desserts"
+  ],
+  "pins": [
+    {
+      "board": "Desserts",
+      "pin_url": "https://www.pinterest.com/pin/183169909828716164/",
+      "pin_title": "This may contain: white chocolate macadamia nut cookies are stacked on top of each other with the words,"
+    }
+  ],
+  "collected_at": "2026-12-19T06:05:10.744389+00:00",
+  "page_title": "White Chocolate Macadamia Nut Cookies - The Chunky Chef",
+  "publisher": "The Chunky Chef",
+  "canonical_hint": "https://www.thechunkychef.com/white-chocolate-macadamia-nut-cookies/",
+  "recipe_data": [
+    {
+      "name": "White Chocolate Macadamia Nut Cookies",
+      "description": "The ultimate white chocolate macadamia nut cookies... baked to soft and chewy perfection!",
+      "author": {
+        "@id": "https://www.thechunkychef.com/#/schema/person/f035b2e4119e88a9b7167960b705023f"
+      },
+      "recipeIngredient": [
+        "2 cups + 2 tablespoons all-purpose flour",
+        "1/2 tsp baking soda",
+        "1/4 tsp salt",
+        "3/4 cup butter (softened (1 1/2 sticks))",
+        "1 cup packed light brown sugar",
+        "1/2 cup granulated sugar",
+        "1 egg (at room temperature)",
+        "1 egg yolk (at room temperature)",
+        "2 tsp vanilla extract",
+        "3/4 cup white chocolate chips",
+        "3/4 cup chopped macadamia nuts"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToSection",
+          "name": "Combine dry ingredients",
+          "itemListElement": [
+            {
+              "@type": "HowToStep",
+              "text": "In a medium bowl, whisk together the flour, baking soda and salt, then set aside.",
+              "name": "In a medium bowl, whisk together the flour, baking soda and salt, then set aside.",
+              "url": "https://www.thechunkychef.com/white-chocolate-macadamia-nut-cookies/#wprm-recipe-8639-step-0-0"
+            }
+          ]
+        },
+        {
+          "@type": "HowToSection",
+          "name": "Combine wet ingredients",
+          "itemListElement": [
+            {
+              "@type": "HowToStep",
+              "text": "In a separate mixing bowl (or the bowl of a stand mixer) add the butter, brown sugar, and granulated sugar, and beat together with a mixer (stand or hand-held) until combined and smooth.",
+              "name": "In a separate mixing bowl (or the bowl of a stand mixer) add the butter, brown sugar, and granulated sugar, and beat together with a mixer (stand or hand-held) until combined and smooth.",
+              "url": "https://www.thechunkychef.com/white-chocolate-macadamia-nut-cookies/#wprm-recipe-8639-step-1-0"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Add the egg, egg yolk, and vanilla and mix well until combined.",
+              "name": "Add the egg, egg yolk, and vanilla and mix well until combined.",
+              "url": "https://www.thechunkychef.com/white-chocolate-macadamia-nut-cookies/#wprm-recipe-8639-step-1-1"
+            }
+          ]
+        },
+        {
+          "@type": "HowToSection",
+          "name": "Combine dry and wet",
+          "itemListElement": [
+            {
+              "@type": "HowToStep",
+              "text": "To the mixing bowl with the wet ingredients, add half of the flour mixture, mixing until just combined. Repeat with the remaining flour mixture.",
+              "name": "To the mixing bowl with the wet ingredients, add half of the flour mixture, mixing until just combined. Repeat with the remaining flour mixture.",
+              "url": "https://www.thechunkychef.com/white-chocolate-macadamia-nut-cookies/#wprm-recipe-8639-step-2-0"
+            }
+          ]
+        },
+        {
+          "@type": "HowToSection",
+          "name": "Stir in add-ins",
+          "itemListElement": [
+            {
+              "@type": "HowToStep",
+              "text": "Add the white chocolate chips and macadamia nuts, and stir together with a rubber spatula or wooden spoon.",
+              "name": "Add the white chocolate chips and macadamia nuts, and stir together with a rubber spatula or wooden spoon.",
+              "url": "https://www.thechunkychef.com/white-chocolate-macadamia-nut-cookies/#wprm-recipe-8639-step-3-0"
+            }
+          ]
+        },
+        {
+          "@type": "HowToSection",
+          "name": "Chill",
+          "itemListElement": [
+            {
+              "@type": "HowToStep",
+              "text": "Cover the mixing bowl with plastic wrap (or a tight fitting lid) and chill dough for at least an hour.",
+              "name": "Cover the mixing bowl with plastic wrap (or a tight fitting lid) and chill dough for at least an hour.",
+              "url": "https://www.thechunkychef.com/white-chocolate-macadamia-nut-cookies/#wprm-recipe-8639-step-4-0"
+            }
+          ]
+        },
+        {
+          "@type": "HowToSection",
+          "name": "Prepare to bake",
+          "itemListElement": [
+            {
+              "@type": "HowToStep",
+              "text": "Preheat oven to 325°F, and line a baking sheet with parchment paper.",
+              "name": "Preheat oven to 325°F, and line a baking sheet with parchment paper.",
+              "url": "https://www.thechunkychef.com/white-chocolate-macadamia-nut-cookies/#wprm-recipe-8639-step-5-0"
+            }
+          ]
+        },
+        {
+          "@type": "HowToSection",
+          "name": "Scoop",
+          "itemListElement": [
+            {
+              "@type": "HowToStep",
+              "text": "Scoop about 1 - 1.5&quot; tablespoons of dough, and roll in between your hands until it forms a ball. The balls of dough should be about 1 inch in diameter. Add to prepared baking sheet, about 1.5 inches apart (you&#39;ll have to bake the cookies in batches, as they all won&#39;t fit on one baking sheet).",
+              "name": "Scoop about 1 - 1.5&quot; tablespoons of dough, and roll in between your hands until it forms a ball. The balls of dough should be about 1 inch in diameter. Add to prepared baking sheet, about 1.5 inches apart (you&#39;ll have to bake the cookies in batches, as they all won&#39;t fit on one baking sheet).",
+              "url": "https://www.thechunkychef.com/white-chocolate-macadamia-nut-cookies/#wprm-recipe-8639-step-6-0"
+            }
+          ]
+        },
+        {
+          "@type": "HowToSection",
+          "name": "** optional step for bakery-style cookies **",
+          "itemListElement": [
+            {
+              "@type": "HowToStep",
+              "text": "Gently press a few extra white chocolate chips and macadamia nut pieces onto the tops of the balls of dough.",
+              "name": "Gently press a few extra white chocolate chips and macadamia nut pieces onto the tops of the balls of dough.",
+              "url": "https://www.thechunkychef.com/white-chocolate-macadamia-nut-cookies/#wprm-recipe-8639-step-7-0"
+            }
+          ]
+        },
+        {
+          "@type": "HowToSection",
+          "name": "Bake",
+          "itemListElement": [
+            {
+              "@type": "HowToStep",
+              "text": "Bake for 8-10 minutes or until edges are lightly browned. The centers of the cookies will look soft and a little puffy.",
+              "name": "Bake for 8-10 minutes or until edges are lightly browned. The centers of the cookies will look soft and a little puffy.",
+              "url": "https://www.thechunkychef.com/white-chocolate-macadamia-nut-cookies/#wprm-recipe-8639-step-8-0"
+            }
+          ]
+        },
+        {
+          "@type": "HowToSection",
+          "name": "Cool",
+          "itemListElement": [
+            {
+              "@type": "HowToStep",
+              "text": "Leave the cookies on the baking sheet for a few minutes, then transfer to a wire cooling rack. The cookies will sort of sink down a bit as they cool, creating that craggy texture.",
+              "name": "Leave the cookies on the baking sheet for a few minutes, then transfer to a wire cooling rack. The cookies will sort of sink down a bit as they cool, creating that craggy texture.",
+              "url": "https://www.thechunkychef.com/white-chocolate-macadamia-nut-cookies/#wprm-recipe-8639-step-9-0"
+            }
+          ]
+        }
+      ],
+      "prepTime": "PT15M",
+      "cookTime": "PT9M",
+      "totalTime": "PT84M",
+      "recipeYield": [
+        "30",
+        "30 cookies"
+      ],
+      "recipeCategory": [
+        "Dessert"
+      ],
+      "recipeCuisine": [
+        "American"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "calories": "165 kcal",
+        "carbohydrateContent": "20 g",
+        "proteinContent": "2 g",
+        "fatContent": "9 g",
+        "saturatedFatContent": "4 g",
+        "transFatContent": "0.2 g",
+        "cholesterolContent": "25 mg",
+        "sodiumContent": "83 mg",
+        "fiberContent": "1 g",
+        "sugarContent": "13 g",
+        "unsaturatedFatContent": "4.4 g",
+        "servingSize": "1 serving"
+      },
+      "image": [
+        "https://www.thechunkychef.com/wp-content/uploads/2024/02/White-Chocolate-Macadamia-Nut-Cookies-recipe-card.jpg",
+        "https://www.thechunkychef.com/wp-content/uploads/2024/02/White-Chocolate-Macadamia-Nut-Cookies-recipe-card-500x500.jpg",
+        "https://www.thechunkychef.com/wp-content/uploads/2024/02/White-Chocolate-Macadamia-Nut-Cookies-recipe-card-500x375.jpg",
+        "https://www.thechunkychef.com/wp-content/uploads/2024/02/White-Chocolate-Macadamia-Nut-Cookies-recipe-card-480x270.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://www.thechunkychef.com/wp-content/uploads/2024/02/White-Chocolate-Macadamia-Nut-Cookies-recipe-card.jpg",
+    "https://www.thechunkychef.com/wp-content/uploads/2024/02/White-Chocolate-Macadamia-Nut-Cookies-recipe-card-500x500.jpg",
+    "https://www.thechunkychef.com/wp-content/uploads/2024/02/White-Chocolate-Macadamia-Nut-Cookies-recipe-card-500x375.jpg",
+    "https://www.thechunkychef.com/wp-content/uploads/2024/02/White-Chocolate-Macadamia-Nut-Cookies-recipe-card-480x270.jpg",
+    "https://www.thechunkychef.com/wp-content/uploads/2024/02/White-Chocolate-Macadamia-Nut-Cookies-feat.jpg"
+  ],
+  "page_text": "Home / Dessert\nThese bakery-style white chocolate macadamia nut cookies are soft and chewy, and oh so delicious! Perfect for cookie exchanges, dessert trays, or a fun afternoon treat.\nThis is one of my Cookie recipes I know you’ll want to keep on hand!\nPin this recipe for later!\nWhen most people think of their favorite cookie, they tend to go for a classic, like chocolate chip cookies.\nFor me though, it’s these white chocolate macadamia nut cookies!\nThey’re so easy to make and they taste like they came from a bakery!!\nWhen it comes to cookies, what is your preference… thin and crispy or thick and chewy? For me, it’s definitely thick and chewy…. like practically dough.\nNot much makes me happier than a freshly baked, warm from the oven cookie that is so soft, thick and chewy that it just about melts in your mouth!!\nSo let’s go over how to make them, so you can have a warm and gooey cookie on your plate in no time.\nHow to make white chocolate macadamia nut cookies?\nThis is just an overview; the full ingredients and directions are in the recipe card toward the bottom of this post.\nCombine dry ingredients. I like to use a whisk or fork, and doing this helps the ingredients blend into the wet ingredients better.\nCream butter and sugars. The name of this is a bit of a misnomer, as there’s no actual cream in this recipe. Creaming the butter and sugars together is just a term that means that the butter and sugars are fully incorporated.\nAdd other wet ingredients. In this recipe that’s the egg, egg yolk, and vanilla. Then just mix until combined.\nAdd flour mixture. I find it’s best to do this in batches, about a cup at a time, mixing in between each addition.\nStir in chocolate and nuts. At first, it may seem like there’s too much of these, compared to the amount of dough, but trust me and keep mixing (I find this is best done with a rubber spatula).\nChill. Cover and refrigerate for at least an hour. This helps prevent any spreading and yields a thick and chewy cookie.\nScoop dough. I’ve linked to the cookie scoop that I use below, but you’re looking for balls of dough around an inch or so in diameter.\nPress. Press a couple of extra chocolate chips and macadamia nuts into the top of each dough ball (don’t press down enough to flatten them though).\nBake. You’re just looking for the edges to be very lightly browned, and the centers will still look puffy and soft.\nCool. Let them cool on the baking sheet for a few minutes, then transfer them to a cooling rack. The cookies will sort of deflate a little, which is totally normal.\nHelpful Tip!\nUsing a cookie scoop is the best way to make uniform looking cookies. I like to use this scoop . Once you scoop some dough, just a quick roll in between your palms should give you a great looking cookie.\nVariations of this recipe\nMixer – if you don’t have a stand mixer, or would rather not clean it afterwards, you can use a hand-mixer. I do recommend using a mixer of some kind to make sure the ingredients are properly mixed. However, you can use a sturdy whisk and your good ol’ arm muscles to mix the ingredients if that’s all you have available.\nMore chilled – if you would like an even chewier cookie, feel free to chill the dough for longer than the 2 hours mentioned in the recipe.\nChocolate – for a fun presentation and flavor, try drizzling the cookies in melted white or even milk chocolate. You could also dip half the cookie in the chocolate as well, and add some fun sprinkles.\nSalt – to finish these cookies off with a bit of decadence, when the cookies are fresh out of the oven, try sprinkling them with a bit of flaky sea salt. Maldon is my favorite brand. The salt brings out all the flavors of the cookie!\nFAQ’s\nDo you have to use a mixer for these cookies?\nWhile it’s not required, I do highly recommend it. Using a mixer (stand mixer or hand-held) allows the butter and sugars to really mix together well, as well as the other ingredients.\nHow soft should the butter be for this recipe?\nThe butter should be softened to room temperature, but not melted or overly warm. A good trick is to gently press your finger into the stick of butter. It should indent, but not completely smush under the gentle pressure.\nMaking macadamia nut cookies ahead of time\nThese cookies are so easy, but you can even make them easier by mixing up the dough ahead of time!\nThe dough needs to be chilled for at least 1 hour, but can be refrigerated for up to 3 days.\nThat way when the baking mood strikes, all you have to do it pull out the pre-made dough and bake!\nFreezing\nThe dough can also be frozen into individual balls.\nBake from frozen, as directed, adding an additional minute or two to the cook time.\nStorage\nLeftover cookies will keep at room temperature (in an airtight container) for about a week.\nMore Cookie Recipes:\nDouble Chocolate Chip Cookies\nSalted Chocolate Chip Cookies\nClassic Peanut Butter Cookies\nChewy Cowboy Cookies\nTips for Cookie Success\nMixer – if you don’t have a stand mixer, or would rather not clean it afterwards, you can use a hand-mixer. I do recommend using a mixer of some kind to make sure the ingredients are properly mixed. You can use a sturdy whisk and your good ol’ arm muscles to mix the ingredients if that’s all you have available.\nCookie scoop – I find using a cookie scoop (or old fashioned ice cream scoop) makes scooping the dough a breeze. This is the one I use.\nRoom temperature ingredients – typically, for the best results when baking cookies, your cold ingredients (like the butter and eggs) should be at room temperature so it can easily be whipped and creamed.\nUse real butter – this isn’t the time to use shortening or margarine. Those perform differently in baking recipes, and this recipe was only tested using real butter.\nUse fresh ingredients – did you know using older baking soda/baking powder can affect the way your cookies bake? Over time, leavening agents, (which is what baking soda and powder are) lose their efficacy, and won’t give your cookies that classic texture.\nIf you’re unsure if your baking soda or powder are still good, drop a pinch in some hot water. If it fizzes, it’s still good! If not, then you’re in need of some new ingredients.\nMy Favorite Cookie Scoop!\nCookie scoops are the most versatile kitchen tool… you can use them for cookies, meatballs, ice cream, and more! This scoop is the exact size you’ll need for these cookies!\nGet on amazon\nThis recipe was originally published in June 2015, and has been updated in February 2024 with new photos and additional information.\nDid you make this? Be sure to leave a review below and tag me @the_chunky_chef on Facebook and Instagram!\nWhite Chocolate Macadamia Nut Cookies\n4.60 from 88 votes\nAuthor: The Chunky Chef\nPrep Time: 15 minutes minutes\nCook Time: 9 minutes minutes\nChill Time: 1 hour hour\nTotal Time: 1 hour hour 24 minutes minutes\nCalories: 165\nServings: 30 cookies\n(hover over # to adjust)\nPrint Rate Pin\nThe ultimate white chocolate macadamia nut cookies… baked to soft and chewy perfection!\nIngredients\n▢ 2 cups + 2 tablespoons all-purpose flour\n▢ 1/2 tsp baking soda\n▢ 1/4 tsp salt\n▢ 3/4 cup butter softened (1 1/2 sticks)\n▢ 1 cup packed light brown sugar\n▢ 1/2 cup granulated sugar\n▢ 1 egg at room temperature\n▢ 1 egg yolk at room temperature\n▢ 2 tsp vanilla extract\n▢ 3/4 cup white chocolate chips\n▢ 3/4 cup chopped macadamia nuts\nInstructions\nCombine dry ingredients\nIn a medium bowl, whisk together the flour, baking soda and salt, then set aside.\nCombine wet ingredients\nIn a separate mixing bowl (or the bowl of a stand mixer) add the butter, brown sugar, and granulated sugar, and beat together with a mixer (stand or hand-held) until combined and smooth.\nAdd the egg, egg yolk, and vanilla and mix well until combined.\nCombine dry and wet\nTo the mixing bowl with the wet ingredients, add half of the flour mixture, mixing until just combined. Repeat with the remaining flour mixture.\nStir in add-ins\nAdd the white chocolate chips and macadamia nuts, and stir together with a rubber spatula or wooden spoon.\nChill\nCover the mixing bowl with plastic wrap (or a tight fitting lid) and chill dough for at least an hour.\nPrepare to bake\nPreheat oven to 325°F, and line a baking sheet with parchment paper.\nScoop\nScoop about 1 – 1.5\" tablespoons of dough, and roll in between your hands until it forms a ball. The balls of dough should be about 1 inch in diameter. Add to prepared baking sheet, about 1.5 inches apart (you'll have to bake the cookies in batches, as they all won't fit on one baking sheet).\n** optional step for bakery-style cookies **\nGently press a few extra white chocolate chips and macadamia nut pieces onto the tops of the balls of dough.\nBake\nBake for 8-10 minutes or until edges are lightly browned. The centers of the cookies will look soft and a little puffy.\nCool\nLeave the cookies on the baking sheet for a few minutes, then transfer to a wire cooling rack. The cookies will sort of sink down a bit as they cool, creating that craggy texture.\nWant to save this recipe for later? Click the heart in the bottom right corner to save to your own recipe box!\nChef Tips\nThis recipe should yield about 30 cookies, which you’re free to divide up into as many servings as you’d like.\nIn between batches, the dough should be kept cold to prevent spreading.\nIf you’d like to use salted butter, omit the salt from the recipe.\nNutrition Disclaimer\nThe Chunky Chef is not a dietician or nutritionist, and any nutritional information shared is an estimate. If calorie count and other nutritional values are important to you, we recommend running the ingredients through whichever online nutritional calculator you prefer. Calories can vary quite a bit depending on which brands were used.\nDid You Make This? Tag @the_chunky_chef on Instagram and hashtag it #thechunkychef so I can see what you made!\nTag on Insta! Leave a Rating Save for Later Saved!\nRecipe adapted from Sally’s Baking Addiction\nYou May Also Like...\nDouble Chocolate Chip Cookies\nSalted Kitchen Sink Cookies\nChewy Cowboy Cookies\nPeanut Butter Candy Double Chocolate Cookies\nPrevious Post\nNext Post\nMeet The Chunky Chef\nHey there! I'm Amanda. Wife, mother, photography nerd, and bacon lover! I believe that delicious meals should be easy to make. Now that you’re here, stay a bit, browse a few recipes, and let’s get cookin’!\nLearn More\nReader Interactions\n4.60 from 88 votes ( 34 ratings without comment )\nLeave a Comment Cancel reply\nHome run, Amanda! The 1 inch dough balls made a perfect sized cookie. I think keeping the dough chilled is also an important step. I made these for a Valentine’s Day gift and the recipient couldn’t have been happier.\nReply\nThis is one of my favorite cookies! Absolutely delicious.\nReply\nOne of my favorite cookies. Your recipe was so delicious. I’m already thinking about when i can make them again!\nReply\nAbsolutely yummy! Can’t wait to make a batch of this again!\nReply\nThese are my new favorite cookies to make from now on! Soo soo good!\nReply\nThese are just like the cookies I get at our local bakery. I love that soft, chewy texture.\nReply\nI use this as my base cookie recipe, sans the white chocolate and nuts … just add what ever sounds tasty that day … Today was Reese’s Pieces 🧡\nReply\nHands down – my favorite cookie! So buttery, chewy, and delicious!\nReply\ncan you freeze these\nReply\nYes, they freeze well.\nReply\nLegit the best cookie recipe I’ve found. They turn out SO good. Everyone loves them and asks me to make them and bring them to every get together.\nReply\nGreat recipe! my only critique is that mine were a bit too sweet…maybe it was due to the chocolate i used but I’ll definitely use less sugar next time <3\nReply\nI absolutely love these cookies. So easy to make and they go fast around my house! I gave as gifts at Christmas and my friends now beg me to make more. I have a batch in the oven right now. Thank you for the recipe. Delicious!\nReply\nThis is my go to cookie recipe. I’ll use it for regular chocolate chip cookies or change up the ingredients I add, but this dough is the best. Soft and chewy!\nReply\nThis is my go to cookie recipe. The best. This and her salted chocolate chip recipe. All you need\nReply\nMuch too sugary in my opinion. I would suggest 1/2 cup brown sugar and 1/2 cup white sugar. But I do love the texture, thick and soft\nReply\nOlder Comments",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://www.thechunkychef.com/white-chocolate-macadamia-nut-cookies/"
+}

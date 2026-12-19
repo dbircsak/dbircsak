@@ -1,0 +1,156 @@
+{
+  "recipe_id": "e6149a96d181651c",
+  "source_url": "https://theviewfromgreatisland.com/dark-chocolate-truffle-tart-recipe/",
+  "boards": [
+    "Desserts"
+  ],
+  "pins": [
+    {
+      "board": "Desserts",
+      "pin_url": "https://www.pinterest.com/pin/183169909839777921/",
+      "pin_title": "Dark Chocolate Truffle Tart"
+    }
+  ],
+  "collected_at": "2026-12-19T05:56:03.108264+00:00",
+  "page_title": "Chocolate Ganache Tart ~ easy convert to gf, vegan, or keto!",
+  "publisher": "The View from Great Island",
+  "canonical_hint": "https://theviewfromgreatisland.com/dark-chocolate-truffle-tart-recipe/",
+  "recipe_data": [
+    {
+      "name": "Chocolate Ganache Tart",
+      "description": "My decadent Chocolate Ganache Tart is the perfect chocolate dessert for any occasion!",
+      "author": {
+        "@id": "https://theviewfromgreatisland.com/#/schema/person/6d5f9abf4e9dab0da6135bcf2c0a4350"
+      },
+      "recipeIngredient": [
+        "1 1/2 cups chocolate wafer crumbs (you can make your own from any plain chocolate cookie. Even Oreos will work.)",
+        "4 tbsp butter, melted",
+        "1 1/2 cups heavy cream",
+        "12 ounces dark chocolate, roughly chopped (I used 8 ounces bittersweet and 4 ounces semisweet, but feel free to use whatever you like)",
+        "4 tbsp butter, room temperature, cut into 1 tablespoon-ish pieces.",
+        "1 tbsp flaky sea salt",
+        "1 1/2 cups heavy whipping cream",
+        "1/2 tsp vanilla bean paste",
+        "1 pinch salt",
+        "granulated sugar or powdered sugar, to taste (I used about 1 tsp granulated sugar)"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Preheat oven to 350F.",
+          "name": "Preheat oven to 350F.",
+          "url": "https://theviewfromgreatisland.com/dark-chocolate-truffle-tart-recipe/#wprm-recipe-89328-step-0-0"
+        },
+        {
+          "@type": "HowToSection",
+          "name": "crust",
+          "itemListElement": [
+            {
+              "@type": "HowToStep",
+              "text": "If making your own crumbs, grind the chocolate cookies or wafers in a food processor and measure out 1 1/2 cups. Combine with the melted butter until everything is evenly moistened and the mixture feels like wet sand.",
+              "name": "If making your own crumbs, grind the chocolate cookies or wafers in a food processor and measure out 1 1/2 cups. Combine with the melted butter until everything is evenly moistened and the mixture feels like wet sand.",
+              "url": "https://theviewfromgreatisland.com/dark-chocolate-truffle-tart-recipe/#wprm-recipe-89328-step-1-0"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Press the crust into a 10-inch tart pan with a removeable bottom, and up the sides, making sure it is well packed in and even. Using the bottom of a flat measuring cup helps.",
+              "name": "Press the crust into a 10-inch tart pan with a removeable bottom, and up the sides, making sure it is well packed in and even. Using the bottom of a flat measuring cup helps.",
+              "url": "https://theviewfromgreatisland.com/dark-chocolate-truffle-tart-recipe/#wprm-recipe-89328-step-1-1"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Bake the crust for 10-12 minutes. Set side to cool.",
+              "name": "Bake the crust for 10-12 minutes. Set side to cool.",
+              "url": "https://theviewfromgreatisland.com/dark-chocolate-truffle-tart-recipe/#wprm-recipe-89328-step-1-2"
+            }
+          ]
+        },
+        {
+          "@type": "HowToSection",
+          "name": "tart",
+          "itemListElement": [
+            {
+              "@type": "HowToStep",
+              "text": "To make the ganache, heat the heavy cream in a saucepan until it is just starting to simmer. Don&#039;t let it get too hot, remove when you see those first tiny bubbles.",
+              "name": "To make the ganache, heat the heavy cream in a saucepan until it is just starting to simmer. Don&#039;t let it get too hot, remove when you see those first tiny bubbles.",
+              "url": "https://theviewfromgreatisland.com/dark-chocolate-truffle-tart-recipe/#wprm-recipe-89328-step-2-0"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Remove from the heat and add the chopped chocolate, and let sit for a few minutes. (Exactly how long will depend on how big your chocolate pieces are. The smaller the pieces, the more quickly they will melt. You want to err on the side of not letting the cream cool down too much so that the ganache is still warm and will pour smoothly.)",
+              "name": "Remove from the heat and add the chopped chocolate, and let sit for a few minutes. (Exactly how long will depend on how big your chocolate pieces are. The smaller the pieces, the more quickly they will melt. You want to err on the side of not letting the cream cool down too much so that the ganache is still warm and will pour smoothly.)",
+              "url": "https://theviewfromgreatisland.com/dark-chocolate-truffle-tart-recipe/#wprm-recipe-89328-step-2-1"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Whisk the ganache mixture until it is smooth and shiny. Add the butter, a couple pieces at a time, whisking well.",
+              "name": "Whisk the ganache mixture until it is smooth and shiny. Add the butter, a couple pieces at a time, whisking well.",
+              "url": "https://theviewfromgreatisland.com/dark-chocolate-truffle-tart-recipe/#wprm-recipe-89328-step-2-2"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Pour the ganache into the prepared tart shell. Carefully place the tart in the refrigerator to set for at least 2 hours before slicing. Scatter the sea salt over the top of the tart when it has set so that it doesn&#x27;t sink in to the chocolate.",
+              "name": "Pour the ganache into the prepared tart shell. Carefully place the tart in the refrigerator to set for at least 2 hours before slicing. Scatter the sea salt over the top of the tart when it has set so that it doesn&#x27;t sink in to the chocolate.",
+              "url": "https://theviewfromgreatisland.com/dark-chocolate-truffle-tart-recipe/#wprm-recipe-89328-step-2-3"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Tip: if you&#x27;re worried about your knife sticking to the fudgey chocolate filling while slicing, running your knife under hot water and wiping it clean just before slicing will help get a nice clean slice.",
+              "name": "Tip: if you&#x27;re worried about your knife sticking to the fudgey chocolate filling while slicing, running your knife under hot water and wiping it clean just before slicing will help get a nice clean slice.",
+              "url": "https://theviewfromgreatisland.com/dark-chocolate-truffle-tart-recipe/#wprm-recipe-89328-step-2-4"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "To make the whipped cream, whip the cream, vanilla paste, salt and sugar together until it forms soft peaks.",
+              "name": "To make the whipped cream, whip the cream, vanilla paste, salt and sugar together until it forms soft peaks.",
+              "url": "https://theviewfromgreatisland.com/dark-chocolate-truffle-tart-recipe/#wprm-recipe-89328-step-2-5"
+            }
+          ]
+        }
+      ],
+      "prepTime": "PT15M",
+      "cookTime": "PT10M",
+      "totalTime": "PT25M",
+      "recipeYield": [
+        "12"
+      ],
+      "recipeCategory": [
+        "Dessert"
+      ],
+      "recipeCuisine": [
+        "American"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "calories": "398 kcal",
+        "carbohydrateContent": "24 g",
+        "proteinContent": "4 g",
+        "fatContent": "32 g",
+        "saturatedFatContent": "19 g",
+        "transFatContent": "0.3 g",
+        "cholesterolContent": "55 mg",
+        "sodiumContent": "736 mg",
+        "fiberContent": "4 g",
+        "sugarContent": "13 g",
+        "unsaturatedFatContent": "11 g",
+        "servingSize": "1 serving"
+      },
+      "image": [
+        "https://theviewfromgreatisland.com/wp-content/uploads/2019/12/chocolate-ganache-tart-30.jpg",
+        "https://theviewfromgreatisland.com/wp-content/uploads/2019/12/chocolate-ganache-tart-30-500x500.jpg",
+        "https://theviewfromgreatisland.com/wp-content/uploads/2019/12/chocolate-ganache-tart-30-500x375.jpg",
+        "https://theviewfromgreatisland.com/wp-content/uploads/2019/12/chocolate-ganache-tart-30-480x270.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://theviewfromgreatisland.com/wp-content/uploads/2019/12/chocolate-ganache-tart-30.jpg",
+    "https://theviewfromgreatisland.com/wp-content/uploads/2019/12/chocolate-ganache-tart-30-500x500.jpg",
+    "https://theviewfromgreatisland.com/wp-content/uploads/2019/12/chocolate-ganache-tart-30-500x375.jpg",
+    "https://theviewfromgreatisland.com/wp-content/uploads/2019/12/chocolate-ganache-tart-30-480x270.jpg"
+  ],
+  "page_text": "This post may contain affiliate links. Read my disclosure policy .\nThis is my kind of dessert ~ minimal ingredients, maximum payoff. A classic chocolate ganache tart delivers deep flavor and a silky texture that never fails to impress.\nDon't Lose This Recipe!\nEnter your email and I'll send it to you!\nIf you’re a chocolate lover, (and who isn’t? ) you know that nothing can beat a ganache for pure chocolate decadence. This chocolate ganache tart is served up with a some textural interest and flaky salt to bring out the flavor.\nChocolate is, of course, appropriate year round, but there’s something I especially love about a decadent chocolate dessert in cooler months. It’s a perfect way to celebrate the holidays (who says you can’t do chocolate for Thanksgiving?) the New Year, or the love of your life on Valentine’s Day.\nJust 5 ingredients!\nThe chocolate ganache filling is a simple combination of chocolate and cream, but the addition of a few tablespoons of butter doubles down on that famous silky mouthfeel.\ndark chocolate\nI used a combination of bittersweet and semisweet bar chocolate here, I like Ghirardelli or Lindt , but use what you love.\nheavy cream\nbutter\nchocolate cookie crumbs\nthe classic Nabisco Famous Wafers are sadly now discontinued, but you can use any plain chocolate cookie like Dewey’s , for instance. Oreo’s work too, with or without the filling.\nsea salt\nHow ganache works (and how to control it)\nGanache is all about the balance between chocolate and cream ~ change the ratio and you completely change the texture.Here are the basic ratios to know:\n1:1 (equal parts cream + chocolate) ~ classic ganache\nSmooth and sliceable, perfect for tarts, fillings, and thick glazes\n2:1 (more chocolate than cream) ~ firm ganache\nDense and fudgy ~ ideal for truffles or anything you want to scoop and roll\n1:2 (more cream than chocolate) ~ soft ganache\nLight, pourable, and perfect for drizzling or a silky sauce\nThink of it as a sliding scale ~ more chocolate = firmer, more cream = softer.\na chocolate cookie crumb crust helps make a seamless chocolate statement\nI chose a simple press in cookie crust for this tart. It’s crumbly and crunchy, and provides a really nice textural contrast to the silky, creamy ganache. I’ve used this same crust in my Brown Sugar Bourbon Icebox Pie , and my Easy Cold Brew Icebox Pie . My dark chocolate wafers from Nabisco have been discontinued, but there are many plain chocolate wafers or cookies on the market you can use. Just break them up, add them to your food processor, and pulse into crumbs.\nYou could of course do a regular pre-baked pastry crust for this recipe, but the crumb crust keeps it casual and do-able.\nMaldon salt * makes the perfect garnish\nJust look at the cool crystal structure on that Maldon salt! If you’re hesitant about pieces of salt that big, the flakes are super delicate and add a really nice balance to the sweetness and richness of the chocolate in this ganache tart. If you don’t have Maldon salt, use sea salt or kosher salt.\n*Malden salt is fancy English sea salt with a delicate flavor and a large crystal. Look for it with the regular salt in your supermarket.\na chocolate ganache tart needs no garnish but…\nHonestly the sprinkle of sea salt is really the chicest way to serve it, but no judgement here if you want to take it further!\nLightly sweetened whipped cream is always a good choice with a rich chocolate dessert ~ I added a little vanilla bean paste to mine, and just enough sugar to barely sweeten it since the tart is so rich already. A little almond extract would be delicious, too.\nTry lightly spiking your whipped cream to bring another dimension to this dessert, bourbon , Frangelico, or Amaretto are my faves.\nFor the holidays, why not whip up a batch of cranberry whipped cream to plop on top ~ it’s gorgeous and has a lovely tart flavor which plays well with the rich chocolate.\nSweeten your whipped cream with a little maple syrup for Thanksgiving.\nFor a lighter version of whipped cream try my whipped Yogurt .\nA simple, tart berry sauce also goes great with chocolate and offsets the intensity of the ganache. Most stores carry fresh berries year round, and it’s worth the splurge for a special occasion. I especially love a fresh raspberry sauce with dark chocolate. Use frozen berries if you like.\nA drizzle of caramel sauce really takes this chocolate ganache tart over the top.\nAmarena cherries would be awesome.\nCover the top with chocolate curls.\nSimple fresh berries are always appropriate! Try sugared cranberries for the holidays.\nAdd The View from Great Island as a Trusted Google Source\nChocolate Ganache Tart\n4.67 from 131 votes\nMy decadent Chocolate Ganache Tart is the perfect chocolate dessert for any occasion!\nPrint Recipe Pin Recipe Rate Recipe\nPrep Time: 15 minutes minutes\nCook Time: 10 minutes minutes\nchilling: 2 hours hours\nTotal Time: 25 minutes minutes\nServings: 12\nVideo\nEquipment\n10 inch tart pan with removeable bottom like this one\nIngredients\nUS Customary Metric\nFor the crust\n1 1/2 cups chocolate wafer crumbs (you can make your own from any plain chocolate cookie. Even Oreos will work.)\n4 tbsp butter, melted\nFor the ganache\n1 1/2 cups heavy cream\n12 ounces dark chocolate, roughly chopped (I used 8 ounces bittersweet and 4 ounces semisweet, but feel free to use whatever you like)\n4 tbsp butter, room temperature, cut into 1 tablespoon-ish pieces.\n1 tbsp flaky sea salt\nFor the whipped cream, optional\n1 1/2 cups heavy whipping cream\n1/2 tsp vanilla bean paste\n1 pinch salt\ngranulated sugar or powdered sugar, to taste (I used about 1 tsp granulated sugar)\nInstructions\nPreheat oven to 350F.\ncrust\nIf making your own crumbs, grind the chocolate cookies or wafers in a food processor and measure out 1 1/2 cups. Combine with the melted butter until everything is evenly moistened and the mixture feels like wet sand.\nPress the crust into a 10-inch tart pan with a removeable bottom, and up the sides, making sure it is well packed in and even. Using the bottom of a flat measuring cup helps.\nBake the crust for 10-12 minutes. Set side to cool.\ntart\nTo make the ganache, heat the heavy cream in a saucepan until it is just starting to simmer. Don't let it get too hot, remove when you see those first tiny bubbles.\nRemove from the heat and add the chopped chocolate, and let sit for a few minutes. (Exactly how long will depend on how big your chocolate pieces are. The smaller the pieces, the more quickly they will melt. You want to err on the side of not letting the cream cool down too much so that the ganache is still warm and will pour smoothly.)\nWhisk the ganache mixture until it is smooth and shiny. Add the butter, a couple pieces at a time, whisking well.\nPour the ganache into the prepared tart shell. Carefully place the tart in the refrigerator to set for at least 2 hours before slicing. Scatter the sea salt over the top of the tart when it has set so that it doesn't sink in to the chocolate.\nTip: if you're worried about your knife sticking to the fudgey chocolate filling while slicing, running your knife under hot water and wiping it clean just before slicing will help get a nice clean slice.\nTo make the whipped cream, whip the cream, vanilla paste, salt and sugar together until it forms soft peaks.\nNotes\n* Several readers have asked whether there is a top layer of chocolate pictured on this tart. That is actually just a feature of how the ganache naturally sets – with a slightly shiny layer on top, no extra steps required.\nFor a gluten free version of this tart\nuse your favorite gluten free cookie to make the crust.\nFor a keto ganache tart\nUse a keto-friendly chocolate like Lily’s Semi-Sweet or Dark Chocolate Chips .\nFor the crust use a keto-friendly chocolate cookie like Rip Van Dark Chocolate Wafer Cookies .\nNOTES ~ Click here to add your own private notes.\nCourse: Dessert\nCuisine: American\nAuthor: Sue Moran\nKeyword: baking, chocolate, dessert, New Year’s Eve, tart, Thanksgiving\nNutrition\nCalories: 398 kcal · Carbohydrates: 24 g · Protein: 4 g · Fat: 32 g · Saturated Fat: 19 g · Polyunsaturated Fat: 2 g · Monounsaturated Fat: 9 g · Trans Fat: 0.3 g · Cholesterol: 55 mg · Sodium: 736 mg · Potassium: 263 mg · Fiber: 4 g · Sugar: 13 g · Vitamin A: 683 IU · Vitamin C: 0.2 mg · Calcium: 47 mg · Iron: 4 mg\nNutritional information is provided as a courtesy and is an estimate only. This information comes from online calculators. Although The View from Great Island attempts to provide accurate nutritional information, these figures are only estimates.\nDid You Make This? We love seeing what you’ve made! Tag us on social media at @theviewfromgreatisland for a chance to be featured.\nMore of my chocolatiest desserts\nDark Chocolate Hazelnut Cake\nThis chocolate hazelnut cake leans into deep cocoa flavor and finely ground nuts for a soft, balanced cake that’s not overly sweet.\n43\nMake it!\nEspresso Ganache Tart\nDeep chocolate meets dark roast espresso in this silky ganache tart ~ dense, glossy, and unapologetically rich.\n45\nMake it!\nDouble Chocolate Banana Bread\nDouble Chocolate Banana Bread ~ This easy recipe is the ultimate pairing of chocolate and banana ~ so rich we probably should call it a cake!\n17\nMake it!\nChocolate Sheet Cake\nMy rich chocolate sheet cake comes together quick and easy with a whisk and one bowl. The glossy chocolate ganache makes it decadently delish!\n24\nMake it!\nIna Garten’s Chocolate Cake Recipe\nIna Garten's famous chocolate cake is incredibly moist with rich chocolate flavor. This easy recipe uses coffee to enhance the chocolate and creates a tender crumb that stays soft for days.\n608\nMake it!\nDouble Chocolate Thin and Crispy Cookies\nDouble chocolate thin and crispy cookies are just like the Tate’s cookies you love (but hate to pay for!)\n36\nMake it!\nPinterest\nFacebook\nX\nEmail\nPrint\nMore holiday worthy desserts\nBûche de Noël Cake\n11\nreviews\nChocolate Hazelnut Torrone ~ 3 ingredients!\n35\nreviews\nChocolate Hazelnut Madeleines\n4\nreviews\nCranberry Crumble Tart with Cranberry Whipped Cream\n8\nreviews\nExplore Similar Articles in:\nBaking\nChristmas\nPies & Tarts\nThanksgiving\nValentine's Day\nVegetarian\nWinter\nChocolate\n4.67 from 131 votes ( 90 ratings without comment )\nLeave a Review! Cancel Reply\nQuestions and Reviews\nEllen says:\ncan I use mini cup cake muffin pans to also make the chocolate ganache tart?\nReply\nSue Moran says:\nSure, that would be amazing. the only issue with crumb crusts is that they can be hard to remove from muffin pans. You might use paper liners.\nReply\nM kersey says:\nHow did you get it out of the tart pan?\nReply\nSue Moran says:\nThe tart pan has a removeable bottom, so after the tart has cooled a bit you can lift up on the bottom and the tart slips out. To get it off the bottom, which is optional, I use a “cake lifter” which is like a very thin large metal spatula. I slide it between the tart and the bottom of the pan to move it. You can see an example of the pan here (affiliate link)\nReply\nTiffany H. says:\nThis looks great, excited to try it! Two questions, 1. Do you use salted or unsalted butter? 2. If you use Oreos for the crust do you remove the cream filling first? Thanks!\nReply\nSue Moran says:\nUse unsalted butter in the ganache, because there is added salt. But you can use salted butter, just omit the extra. For the crust you don’t have to remove the filling, it works just fine with the whole crushed cookies. And both salted or unsalted butter works there.\nReply\nLinda W says:\nLooks beautiful, however, if the ganache is the filling, why does the “filling” look different than the than the darker ganache layer on top?\nReply\nSue Moran says:\nThat’s just the way it sets up! Looks like a different layer but it’s just the top of the ganache. I’m sure the look of the ganache will vary a bit depending on the type of chocolate you use.\nReply\nDonna says:\nDid miss the recipe for the filling?\nReply\nSue Moran says:\nThe “ganache” is the filling.\nReply\nPrevious 1 2 3 4 5 6 7 8\nBanana Cake with Spiced Mascarpone Frosting\n89\nreviews\nAuthentic Irish Apple Cake\n1173\nreviews\nMushroom Bruschetta with Gruyere\n140\nreviews\nBest Bourbon Meatballs Ever!\n678\nreviews\nPeanut Butter Chocolate Chip Cookies\n670\nreviews\nCornmeal Biscuits\n88\nreviews\nThai Spaghetti Salad\n622\nreviews\nEasy Rhubarb Cake\n1191\nreviews\nMom’s Creamy Potato Salad Recipe\n48\nreviews\nGlazed Old Fashioned Doughnut Cake\n597\nreviews\nFresh Blueberry Lemon Cake\n268\nreviews\nMediterranean Sheet Pan Salmon\n153\nreviews",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://theviewfromgreatisland.com/dark-chocolate-truffle-tart-recipe/"
+}

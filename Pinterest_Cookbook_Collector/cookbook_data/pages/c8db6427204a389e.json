@@ -1,0 +1,201 @@
+{
+  "recipe_id": "c8db6427204a389e",
+  "source_url": "https://joyfoodsunshine.com/burrata-salad/",
+  "boards": [
+    "Healthy Food"
+  ],
+  "pins": [
+    {
+      "board": "Healthy Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909839800467/",
+      "pin_title": "This may contain: the best burrata salad recipe with chicken, tomatoes and lettuce in a white bowl"
+    }
+  ],
+  "collected_at": "2026-12-19T05:56:48.882960+00:00",
+  "page_title": "Burrata Salad Recipe - JoyFoodSunshine",
+  "publisher": "JoyFoodSunshine",
+  "canonical_hint": "https://joyfoodsunshine.com/burrata-salad/",
+  "recipe_data": [
+    {
+      "name": "Burrata Salad Recipe",
+      "description": "This burrata salad recipe is my go-to summer salad. Spring mix is topped with homemade croutons, veggies, herbs &amp; a drizzle of homemade dressing and lots of burrata cheese for a fresh and delicious, show-stopping salad!",
+      "author": {
+        "@id": "https://joyfoodsunshine.com/#/schema/person/26aa1eec196fcfdeab13ab7a9999d220"
+      },
+      "recipeIngredient": [
+        "5 ounces spring mix",
+        "1 pint baby tomatoes",
+        "½ cup fresh basil",
+        "1 avocado ((diced))",
+        "8 ounces Burrata cheese",
+        "½ cup green onions ((sliced))",
+        "¼ cup balsamic vinegar",
+        "¼ cup olive oil",
+        "1 Tablespoon honey",
+        "1 teaspoon Dijon mustard",
+        "pinch salt and pepper",
+        "6 cups French bread ((or ciabatta, sourdough, etc))",
+        "¼ cup Olive oil",
+        "½ teaspoon fine sea salt",
+        "½ teaspoon garlic powder"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToSection",
+          "name": "Make the Croutons",
+          "itemListElement": [
+            {
+              "@type": "HowToStep",
+              "text": "Preheat oven to 350 degrees Fahrenheit (177 degrees Celsius).",
+              "name": "Preheat oven to 350 degrees Fahrenheit (177 degrees Celsius).",
+              "url": "https://joyfoodsunshine.com/burrata-salad/#wprm-recipe-16665-step-0-0"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Cut French bread into ½ “ cubes (about half a loaf of French bread), or tear it into bite-size pieces for a more rustic look.",
+              "name": "Cut French bread into ½ “ cubes (about half a loaf of French bread), or tear it into bite-size pieces for a more rustic look.",
+              "url": "https://joyfoodsunshine.com/burrata-salad/#wprm-recipe-16665-step-0-1"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Drizzle with olive oil, stir to combine.",
+              "name": "Drizzle with olive oil, stir to combine.",
+              "url": "https://joyfoodsunshine.com/burrata-salad/#wprm-recipe-16665-step-0-2"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Combine sea salt and garlic powder in a small bowl.",
+              "name": "Combine sea salt and garlic powder in a small bowl.",
+              "url": "https://joyfoodsunshine.com/burrata-salad/#wprm-recipe-16665-step-0-3"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Sprinkle half the salt mixture over the oiled bread and stir. Then, sprinkle the remaining salt mixture and  stir until evenly distributed.",
+              "name": "Sprinkle half the salt mixture over the oiled bread and stir. Then, sprinkle the remaining salt mixture and  stir until evenly distributed.",
+              "url": "https://joyfoodsunshine.com/burrata-salad/#wprm-recipe-16665-step-0-4"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Spread the seasoned bread cubes in one layer on a greased baking sheet.",
+              "name": "Spread the seasoned bread cubes in one layer on a greased baking sheet.",
+              "url": "https://joyfoodsunshine.com/burrata-salad/#wprm-recipe-16665-step-0-5"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Bake 8-10 minutes, stirring once halfway through, until the bread is toasted but still slightly soft (or longer if you prefer crunchier croutons)/",
+              "name": "Bake 8-10 minutes, stirring once halfway through, until the bread is toasted but still slightly soft (or longer if you prefer crunchier croutons)/",
+              "url": "https://joyfoodsunshine.com/burrata-salad/#wprm-recipe-16665-step-0-6"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Set aside to cool.",
+              "name": "Set aside to cool.",
+              "url": "https://joyfoodsunshine.com/burrata-salad/#wprm-recipe-16665-step-0-7"
+            }
+          ]
+        },
+        {
+          "@type": "HowToSection",
+          "name": "Make the Dressing",
+          "itemListElement": [
+            {
+              "@type": "HowToStep",
+              "text": "Put all the ingredients in a small bowl and whisk to combine. Set aside but do not chill.",
+              "name": "Put all the ingredients in a small bowl and whisk to combine. Set aside but do not chill.",
+              "url": "https://joyfoodsunshine.com/burrata-salad/#wprm-recipe-16665-step-1-0"
+            }
+          ]
+        },
+        {
+          "@type": "HowToSection",
+          "name": "Assemble &amp; Serve",
+          "itemListElement": [
+            {
+              "@type": "HowToStep",
+              "text": "Place spring mix in a serving bowl.",
+              "name": "Place spring mix in a serving bowl.",
+              "url": "https://joyfoodsunshine.com/burrata-salad/#wprm-recipe-16665-step-2-0"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Arrange tomatoes and burrata cheese on top of the spring mix.",
+              "name": "Arrange tomatoes and burrata cheese on top of the spring mix.",
+              "url": "https://joyfoodsunshine.com/burrata-salad/#wprm-recipe-16665-step-2-1"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Add croutons, green onions, fresh basil and avocado.",
+              "name": "Add croutons, green onions, fresh basil and avocado.",
+              "url": "https://joyfoodsunshine.com/burrata-salad/#wprm-recipe-16665-step-2-2"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Sprinkle sea salt and fresh black pepper on top of each burrata cheese round.",
+              "name": "Sprinkle sea salt and fresh black pepper on top of each burrata cheese round.",
+              "url": "https://joyfoodsunshine.com/burrata-salad/#wprm-recipe-16665-step-2-3"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Drizzle with your desired amount of dressing, or serve dressing on the side.",
+              "name": "Drizzle with your desired amount of dressing, or serve dressing on the side.",
+              "url": "https://joyfoodsunshine.com/burrata-salad/#wprm-recipe-16665-step-2-4"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Serve immediately.",
+              "name": "Serve immediately.",
+              "url": "https://joyfoodsunshine.com/burrata-salad/#wprm-recipe-16665-step-2-5"
+            }
+          ]
+        }
+      ],
+      "prepTime": "PT20M",
+      "cookTime": "PT10M",
+      "totalTime": "PT20M",
+      "recipeYield": [
+        "10",
+        "10 people"
+      ],
+      "recipeCategory": [
+        "Appetizer",
+        "Main Course",
+        "Salad"
+      ],
+      "recipeCuisine": [
+        "American",
+        "Italian"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "calories": "243.3 kcal",
+        "carbohydrateContent": "15.2 g",
+        "proteinContent": "6.1 g",
+        "fatContent": "17.4 g",
+        "saturatedFatContent": "4.9 g",
+        "cholesterolContent": "16 mg",
+        "sodiumContent": "246.4 mg",
+        "fiberContent": "0.8 g",
+        "sugarContent": "3.6 g",
+        "servingSize": "1 cup",
+        "unsaturatedFatContent": "9.5 g"
+      },
+      "image": [
+        "https://joyfoodsunshine.com/wp-content/uploads/2019/06/burrata-salad-recipe-1x1-4.jpg",
+        "https://joyfoodsunshine.com/wp-content/uploads/2019/06/burrata-salad-recipe-1x1-4-500x500.jpg",
+        "https://joyfoodsunshine.com/wp-content/uploads/2019/06/burrata-salad-recipe-1x1-4-500x375.jpg",
+        "https://joyfoodsunshine.com/wp-content/uploads/2019/06/burrata-salad-recipe-1x1-4-480x270.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://joyfoodsunshine.com/wp-content/uploads/2019/06/burrata-salad-recipe-1x1-4.jpg",
+    "https://joyfoodsunshine.com/wp-content/uploads/2019/06/burrata-salad-recipe-1x1-4-500x500.jpg",
+    "https://joyfoodsunshine.com/wp-content/uploads/2019/06/burrata-salad-recipe-1x1-4-500x375.jpg",
+    "https://joyfoodsunshine.com/wp-content/uploads/2019/06/burrata-salad-recipe-1x1-4-480x270.jpg",
+    "https://joyfoodsunshine.com/wp-content/uploads/2019/06/burrata-salad-recipe-16x9-2.jpg"
+  ],
+  "page_text": "Burrata Salad Recipe\nBy Laura Sandford\nUpdated Jul 19, 2026\n5 from 17 votes\n11 Comments\nJump to Recipe\nPin Recipe Share Save to Favorites\nThis post may contain affiliate links. Please read our disclosure policy .\nThis burrata salad recipe is my go-to summer salad. Spring mix is topped with homemade croutons, tomatoes, herbs, a drizzle of homemade dressing and lots of burrata cheese for a fresh and delicious, show-stopping salad!\nOne of my most sincere culinary obsession is burrata cheese. I seriously can’t get enough of it. When we go out to eat, if there is a menu item with the word “burrata” in the title, it’s basically guaranteed that I will order it. So, I created this recipe for the best burrata salad.\nI make this burrata salad recipe weekly in the summer. It’s an unforgettable combination of ingredients far above and beyond an ordinary salad – making it perfect for entertaining and serving to guests. Also try my burrata pasta recipe!\nIf you’re looking for the best burrata salad recipe, this version has it all—sweet tomatoes, creamy avocado, homemade croutons, a flavorful dressing and plenty of creamy burrata cheese. It’s impressive enough for entertaining but simple enough for weeknight dinners.\nWhy You’ll Love This Burrata Salad\nEasy to make in 30 minutes\nPerfect for summer entertaining or weeknight dinner\nLeveled up with homemade croutons and dressing\nEasy to customize with your favorite veggies or dressing\nI’ve made this recipe (without modifications) five times for different guests over the past few months to rave reviews. This has become one of our favorite salads. Thank you for this simple and delicious recipe!\n– angie\nView More Comments\nWhat Is Burrata Cheese?\nBurrata is a type of mozzarella cheese that’s formed into a pouch and then filled with soft, stringy curd (called stracciatella) and cream. In other words, it’s like a little pillow of cheesy goodness sent from up above.\nBurrata vs. Mozzarella\nMozzarella is an Italian cheese made from cow’s milk or buffalo milk. Burrata starts as fresh mozzarella, so it has an outer layer of mozzarella, but it is formed into a pouch and filled with cream and stracciatella so it is a creamier, richer cheese than mozzarella.\nBurrata Salad: Ingredients & Substitutions\nIf you’d prefer to use store-bought croutons and dressing to save time, choose your favorites and enjoy! Check out these cornbread croutons too, yum.\nFrench bread . Use your favorite bread – sourdough, Italian, etc. I have an entire post on how to make homemade croutons that’s worth checking out if you need more guidance!\nOlive oil. avocado oil is a good substitute.\nBalsamic vinegar. High quality balsamic vinegar should thick and naturally sweet. It should not be thin, watery, or sour-tasting. (this is my all-time favorite balsamic vinegar ).\nMustard. Any mustard variety works well in this recipe – dijon, honey mustard, yellow, etc.\nHoney. Maple syrup can be used in place of honey for another delicious variety!\nGreens: Spring mix is the best – but you can use your favorite greens such as: arugula, Romaine, baby spinach, butter lettuce, kale, etc.\nGreen onions – I’ve made this countless times times posting this recipe and always add green onions, although they aren’t pictured they are so good!\nSalad Add-ins. You can include your favorite vegetables or salad fixing like fresh corn, bacon, etc.\nHow to Make Burrata Salad\nSince burrata is such a special cheese, it’s only fitting to serve it on top of an extraordinary salad. That’s why we make both the croutons and dressing from scratch for this burrata salad recipe.\nMake the Homemade Croutons\nThese homemade croutons transform this burrata salad from good to great. They’re also easy to make in 15 minutes.\nStart by cutting a half a loaf of french bread into ½ to 1″ cubes.\nThen, drizzle the olive oil over the bread and stir to combine.\nNext, add the garlic powder and salt in two additions, stirring after each one.\nThen, evenly spread the seasoned bread in a single layer on a baking sheet.\nBake for 8 to 10 minutes, stirring once halfway through. You may need to adjust baking time depending on your oven and your preferences (very crunchy or slightly soft).\nTest at 8 minutes and adjust accordingly. They won’t really brown, but they will get crispy. Then set them aside to cool while you make the rest of the burrata salad.\nNote\nThis might make more croutons than necessary for this burrata salad recipe, however you can serve extras on the side or store them in an airtight container for another salad on a different day. I like to be sure to have plenty in case guests want a lot of croutons.\nMake the Dressing\nWhile the croutons are baking, whisk up the balsamic vinaigrette .\nEither whisk the ingredients together in a medium bowl, or combine the ingredients in a glass jar, secure the lid and shake.\nAssemble the Burrata Salad\nArrange the greens on a large serving platter or in a large salad bowl . I personally prefer a shallow serving bowl for this burrata salad so that every serving has a little bit of everything (cheese, croutons, tomatoes, etc.). I use this oval serving platter with handles (or this similar one with a little texture but still with handles ) and it’s my absolute favorite.\nThen, add the tomatoes & any other vegetables you’d like to add to the salad.\nPlace the burrata cheese evenly on top of the bed of greens & tomatoes. Make sure that the burrata cheese is evenly spaced out when it’s cut open to serve.\nI know it is shown in full “balls” in these photos. But, for easy serving I always slice each burrata ball into 4 or 6 pieces (depending on the size) and spread them out around the salad.\nNext, add the croutons and avocado around the cheese, and save the rest to serve on the side in case anyone would like a double dose of homemade croutons.\nThen, sprinkle the entire salad with salt and pepper, chopped fresh basil and green onions.\nNext, evenly drizzle the dressing over the entire salad. Or, you can serve the dressing on the side if you think your guests would prefer it.\nTo Prepare in Advance\nYou can assemble the entire salad up to 1 hour in advance – except for the avocado and dressing.\nThen when you are ready to serve, add the avocado and dressing.\nWhat to Serve with Burrata\nSprinkle some chopped fresh basil on top and serve up this burrata salad! Serve any extra croutons and dressing on the side so your guests can adjust their portions to their individual tastes! I love this wooden serving set ! We love serving this burrata salad alongside our favorite Italian recipes like:\nStuffed manicotti or stuffed shells\nBruschetta chicken\nSpaghetti and meatballs , and more!\nPesto chicken or pesto pasta\nSpinach tortellini\nBaked Ziti or Baked Mostaccioli\nHow to Store Burrata Salad\nThis salad only lasts for up to 2 days in the fridge, one if it has already been dressed. Store it on the serving dish covered in plastic wrap, or in an airtight container in the refrigerator. You cannot freeze this salad.\nMore Delicious Salad Recipes\nYou’ll love all of these!\nStrawberry spinach salad\nPear salad t hat’s so easy and so good\nApple salad with fresh greens, perfect for fall\nPanzanella salad is perfect\nThis hearty kale salad is perfect for meal prep\nWatermelon feta salad is summer perfection and super easy\nBurrata Salad Recipe FAQs\nWhat is the difference between fresh mozzarella and burrata?\nFresh mozzarella cheese is a soft Italian cheese made from cow or water buffalo milk. Burrata cheese is mozzarella that’s formed into a pouch and then filled with soft curd (called stracciatella) and cream.\nWhat is inside burrata?\nThe inside of burrata cheese is made of stracciatella (shreds of cheese) and cream.\nDo you eat the skin of burrata?\nYes! The “skin” of burrata cheese is mozzarella, and totally safe to eat (and delicious)!\nShould burrata be served cold or at room temperature?\nYou can serve burrata cold or at room temperature! It all depends on your own personal preferences! But for this salad, it should be cold. For burrata pasta , it should be warm.\nHow do you serve burrata?\nI recommend cutting the burrata into fourths for easy serving! Serve this burrata salad with grilled chicken, pasta dishes, etc.\nCan burrata salad be served as a meal?\nAbsolutely, you can serve it as a vegetarian meal, or add protein like grilled chicken, shrimp or steak!\nIf you make and love my recipes, it would mean so much to me if you would leave a comment and rating! And don’t forget to follow along on Instagram , Pinterest , Facebook , TikTok and Youtube – be sure to tag @joyfoodsunshine and use the hashtag #joyfoodsunshine so I can see your creations!\nSave Saved Pin Print\nBurrata Salad Recipe\nLaura Sandford\nThis burrata salad recipe is my go-to summer salad. Spring mix is topped with homemade croutons, veggies, herbs & a drizzle of homemade dressing and lots of burrata cheese for a fresh and delicious, show-stopping salad!\n5 from 17 votes\nAdd as Google preferred source\nCourse Appetizer, Main Course, Salad\nCuisine American, Italian\nServings 10 people\nCalories 243.3\nPrep Time 20 minutes minutes\nCook Time 10 minutes minutes\nTotal Time 20 minutes minutes\nVideo\nEquipment\nmeasuring spoons\nmeasuring cups\nwhisk\nbaking sheet\nSalad Dressing Bottle\nserving platter (with handles)\nIngredients\nUS Customary Metric\n1x 2x 3x\nSalad\n▢ 5 ounces spring mix\n▢ 1 pint baby tomatoes\n▢ ½ cup fresh basil\n▢ 1 avocado (diced)\n▢ 8 ounces Burrata cheese\n▢ ½ cup green onions (sliced)\nBalsamic Vinaigrette Dressing\n▢ ¼ cup balsamic vinegar\n▢ ¼ cup olive oil\n▢ 1 Tablespoon honey\n▢ 1 teaspoon Dijon mustard\n▢ pinch salt and pepper\nHomemade Croutons\n▢ 6 cups French bread (or ciabatta, sourdough, etc)\n▢ ¼ cup Olive oil\n▢ ½ teaspoon fine sea salt\n▢ ½ teaspoon garlic powder\nInstructions\nMake the Croutons\nPreheat oven to 350 degrees Fahrenheit (177 degrees Celsius).\nCut French bread into ½ “ cubes (about half a loaf of French bread), or tear it into bite-size pieces for a more rustic look.\nDrizzle with olive oil, stir to combine.\nCombine sea salt and garlic powder in a small bowl.\nSprinkle half the salt mixture over the oiled bread and stir. Then, sprinkle the remaining salt mixture and stir until evenly distributed.\nSpread the seasoned bread cubes in one layer on a greased baking sheet.\nBake 8-10 minutes, stirring once halfway through, until the bread is toasted but still slightly soft (or longer if you prefer crunchier croutons)/\nSet aside to cool.\nMake the Dressing\nPut all the ingredients in a small bowl and whisk to combine. Set aside but do not chill.\nAssemble & Serve\nPlace spring mix in a serving bowl.\nArrange tomatoes and burrata cheese on top of the spring mix.\nAdd croutons, green onions, fresh basil and avocado.\nSprinkle sea salt and fresh black pepper on top of each burrata cheese round.\nDrizzle with your desired amount of dressing, or serve dressing on the side.\nServe immediately.\nNotes\nIngredient Notes\nFrench bread . Use your favorite bread – sourdough, Italian, etc. I have an entire post on how to make homemade croutons that’s worth checking out if you need more guidance!\nOlive oil. avocado oil is a good substitute.\nBalsamic vinegar. High quality balsamic vinegar should thick and naturally sweet. It should not be thin, watery, or sour-tasting. (this is my all-time favorite balsamic vinegar ).\nMustard. Any mustard variety works well in this recipe – dijon, honey mustard, yellow, etc.\nHoney. Maple syrup can be used in place of honey for another delicious variety!\nGreens: Spring mix is the best – but you can use your favorite greens such as: arugula, Romaine, baby spinach, butter lettuce, kale, etc.\nGreen onions – I’ve made this countless times times posting this recipe and always add green onions, although they aren’t pictured they are so good!\nSalad Add-ins. You can include your favorite vegetables or salad fixing like fresh corn, bacon, etc.\nTo Prepare in Advance\nYou can assemble the entire salad up to 1 hour in advance – except for the avocado and dressing.\nThen when you are ready to serve, add the avocado and dressing.\nStore\nLeftovers keep relatively well for a day or two, especially if you choose not to dress the salad all at once (let people individually dress their own portions).\nNutrition\nServing: 1 cup | Calories: 243.3 kcal | Carbohydrates: 15.2 g | Protein: 6.1 g | Fat: 17.4 g | Saturated Fat: 4.9 g | Polyunsaturated Fat: 1.3 g | Monounsaturated Fat: 8.2 g | Cholesterol: 16 mg | Sodium: 246.4 mg | Potassium: 24.3 mg | Fiber: 0.8 g | Sugar: 3.6 g | Vitamin A: 980 IU | Vitamin C: 14.5 mg | Calcium: 148 mg | Iron: 0.8 mg\nNutrition information is automatically calculated, so should only be used as an approximation.\nDid you enjoy this recipe? Have a question? Leave a comment below!\nPanzanella Salad Recipe\nWaldorf Salad\nStrawberry Spinach Salad\nKale Salad Recipe\nBest Pasta Salad Recipe\nLemon Orzo Salad\nMini Chocolate Chip Cookies\nCookie Dough Bites\nCinnamon Sugar Cookies\nHot Cocoa Cookies\n5 from 17 votes ( 9 ratings without comment )\nPost a Comment or Ask a Question! Cancel reply\n11 Comments\nMade this tonight and it was a huge hit ! We will be having it frequently this Summer -soooo delicious!\nReply\nI’m so glad you love it, Marcy! I’ll be making it frequently right along with you!\nReply\nI love this website.\nCan’t wait to try all of these recipes.\nReply\nThank you, Mary Ann!\nReply\nThis salad was AMAZING. Thank you!\nReply\nI’m so glad you love it Emma! It’s my absolute favorite! 🙂\nReply\nI love this recipe! It’s the best one ever.\nReply\nI’ve made this recipe (without modifications) five times for different guests over the past few months to rave reviews. This has become one of our favorite salads. Thank you for this simple and delicious recipe!\nReply\nGreat recipe. Simple yet delicious. I let people put their own dressing on (served in individual bowls) but prepped everything else. The recipe just calls for mustard.\nI wasn’t sure what type but I used dijon and it tasted perfect. Definitely will make again!\nReply\nIncredible! I made this for my picky family and they all LOVED it!\nReply\nThis was so delicious! I followed the directions exactly while adding other veggies. Avocado went well with this! Instead of baby tomatoes I used heirloom. The dressing perfectly compliments the salad. You talked about finding high quality olive oil and balsamic vinegar. How do we go about finding those and making sure they are high quality?\nReply",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://joyfoodsunshine.com/burrata-salad/"
+}

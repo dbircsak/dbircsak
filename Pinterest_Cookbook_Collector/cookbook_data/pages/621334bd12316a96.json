@@ -1,0 +1,17 @@
+{
+  "recipe_id": "621334bd12316a96",
+  "source_url": "https://www.myrecipemagic.com/the-best-twice-baked-potatoes-2622910586.html",
+  "boards": [
+    "Food"
+  ],
+  "pins": [
+    {
+      "board": "Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909833251484/",
+      "pin_title": "The Best Twice Baked Potatoes"
+    }
+  ],
+  "collected_at": "2026-12-19T06:43:41.928741+00:00",
+  "status": "fetch_error",
+  "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.myrecipemagic.com'. (_ssl.c:1032)>"
+}

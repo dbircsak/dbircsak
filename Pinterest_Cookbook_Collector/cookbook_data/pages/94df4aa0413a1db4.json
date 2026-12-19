@@ -1,0 +1,159 @@
+{
+  "recipe_id": "94df4aa0413a1db4",
+  "source_url": "https://diethood.com/salsa-verde-chicken-rice-casserole/",
+  "boards": [
+    "Food"
+  ],
+  "pins": [
+    {
+      "board": "Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909840865845/",
+      "pin_title": "Salsa Verde Chicken and Rice"
+    }
+  ],
+  "collected_at": "2026-12-19T05:54:17.262668+00:00",
+  "page_title": "Salsa Verde Chicken | Diethood",
+  "publisher": "Diethood",
+  "canonical_hint": "https://diethood.com/salsa-verde-chicken-rice-casserole/",
+  "recipe_data": [
+    {
+      "name": "Salsa Verde Chicken",
+      "description": "This salsa verde chicken is an easy and delicious casserole with juicy chicken, tender rice, beans, and corn cooked in a smooth salsa verde sauce with cheese.",
+      "author": {
+        "@id": "https://diethood.com/#/schema/person/3a0d7cc37a4e786622e4a759d0f6126b"
+      },
+      "recipeIngredient": [
+        "3 tablespoons olive oil (divided)",
+        "1 pound boneless, skinless chicken breasts (cut into bite-sized cubes)",
+        "½ teaspoon garlic powder",
+        "½ teaspoon paprika",
+        "½ teaspoon dried oregano",
+        "½ teaspoon ground cumin",
+        "salt and freshly ground black pepper (to taste)",
+        "1 small yellow onion (finely diced)",
+        "3 cloves garlic (minced)",
+        "¾ cup uncooked long-grain white rice",
+        "1 15-ounce can black beans (well-rinsed and drained)",
+        "1 cup frozen corn kernels (thawed (you can also use canned corn))",
+        "¾ teaspoon salt",
+        "1¼ cups low sodium chicken broth",
+        "1 cup tomatillo salsa",
+        "2 cups shredded cheddar cheese (divided)",
+        "salsa",
+        "fresh cilantro",
+        "lime wedges",
+        "diced avocado"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Preheat oven to 375˚F.",
+          "name": "Preheat oven to 375˚F.",
+          "url": "https://diethood.com/salsa-verde-chicken-rice-casserole/#wprm-recipe-189752-step-0-0"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Heat 2 tablespoons olive oil in a large oven-safe pan or skillet set over medium-high heat. I use this 3-quart pan with a lid.",
+          "name": "Heat 2 tablespoons olive oil in a large oven-safe pan or skillet set over medium-high heat. I use this 3-quart pan with a lid.",
+          "url": "https://diethood.com/salsa-verde-chicken-rice-casserole/#wprm-recipe-189752-step-0-1"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Season chicken pieces with garlic powder, paprika, oregano, cumin, salt, and pepper. Add chicken pieces to the hot oil and cook for 5 minutes, or until browned on all sides. Remove chicken from skillet and set aside.",
+          "name": "Season chicken pieces with garlic powder, paprika, oregano, cumin, salt, and pepper. Add chicken pieces to the hot oil and cook for 5 minutes, or until browned on all sides. Remove chicken from skillet and set aside.",
+          "url": "https://diethood.com/salsa-verde-chicken-rice-casserole/#wprm-recipe-189752-step-0-2"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Add remaining oil to the hot skillet and set over medium-high heat.",
+          "name": "Add remaining oil to the hot skillet and set over medium-high heat.",
+          "url": "https://diethood.com/salsa-verde-chicken-rice-casserole/#wprm-recipe-189752-step-0-3"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Stir in the onions and cook for 2 minutes, or until just softened. Stir in garlic and cook for 20 seconds.",
+          "name": "Stir in the onions and cook for 2 minutes, or until just softened. Stir in garlic and cook for 20 seconds.",
+          "url": "https://diethood.com/salsa-verde-chicken-rice-casserole/#wprm-recipe-189752-step-0-4"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Add rice and continue to cook, stirring frequently, for 1 minute, or until rice is lightly toasted. Stir in beans and corn; season with salt.",
+          "name": "Add rice and continue to cook, stirring frequently, for 1 minute, or until rice is lightly toasted. Stir in beans and corn; season with salt.",
+          "url": "https://diethood.com/salsa-verde-chicken-rice-casserole/#wprm-recipe-189752-step-0-5"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Add chicken broth and salsa; bring mixture to a simmer. Stir in 1 cup of shredded cheese until melted. Stir in previously cooked chicken.",
+          "name": "Add chicken broth and salsa; bring mixture to a simmer. Stir in 1 cup of shredded cheese until melted. Stir in previously cooked chicken.",
+          "url": "https://diethood.com/salsa-verde-chicken-rice-casserole/#wprm-recipe-189752-step-0-6"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Remove from heat. Tightly cover with foil or a lid and bake for 45 minutes.",
+          "name": "Remove from heat. Tightly cover with foil or a lid and bake for 45 minutes.",
+          "url": "https://diethood.com/salsa-verde-chicken-rice-casserole/#wprm-recipe-189752-step-0-7"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Remove the skillet from the oven and set the oven to BROIL.",
+          "name": "Remove the skillet from the oven and set the oven to BROIL.",
+          "url": "https://diethood.com/salsa-verde-chicken-rice-casserole/#wprm-recipe-189752-step-0-8"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Remove foil from skillet; stir the casserole, then sprinkle the top with remaining shredded cheese. Broil until cheese is melted and lightly browned on top, about 2 to 3 minutes.",
+          "name": "Remove foil from skillet; stir the casserole, then sprinkle the top with remaining shredded cheese. Broil until cheese is melted and lightly browned on top, about 2 to 3 minutes.",
+          "url": "https://diethood.com/salsa-verde-chicken-rice-casserole/#wprm-recipe-189752-step-0-9"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Remove the salsa verde chicken from the oven, top it with salsa, cilantro, lime wedges, diced avocado, etc, and serve.",
+          "name": "Remove the salsa verde chicken from the oven, top it with salsa, cilantro, lime wedges, diced avocado, etc, and serve.",
+          "url": "https://diethood.com/salsa-verde-chicken-rice-casserole/#wprm-recipe-189752-step-0-10"
+        }
+      ],
+      "prepTime": "PT10M",
+      "cookTime": "PT50M",
+      "totalTime": "PT60M",
+      "recipeYield": [
+        "6"
+      ],
+      "recipeCategory": [
+        "Dinner"
+      ],
+      "recipeCuisine": [
+        "Mexican/Southwest"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "calories": "508 kcal",
+        "carbohydrateContent": "41 g",
+        "proteinContent": "33 g",
+        "fatContent": "23 g",
+        "saturatedFatContent": "10 g",
+        "cholesterolContent": "88 mg",
+        "sodiumContent": "1224 mg",
+        "fiberContent": "6 g",
+        "sugarContent": "4 g",
+        "servingSize": "1 serving"
+      },
+      "image": [
+        "https://diethood.com/wp-content/uploads/2020/11/salsa-verde-chicken-rice-casserole-6.jpg",
+        "https://diethood.com/wp-content/uploads/2020/11/salsa-verde-chicken-rice-casserole-6-500x500.jpg",
+        "https://diethood.com/wp-content/uploads/2020/11/salsa-verde-chicken-rice-casserole-6-500x375.jpg",
+        "https://diethood.com/wp-content/uploads/2020/11/salsa-verde-chicken-rice-casserole-6-480x270.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://diethood.com/wp-content/uploads/2020/11/salsa-verde-chicken-rice-casserole-6.jpg",
+    "https://diethood.com/wp-content/uploads/2020/11/salsa-verde-chicken-rice-casserole-6-500x500.jpg",
+    "https://diethood.com/wp-content/uploads/2020/11/salsa-verde-chicken-rice-casserole-6-500x375.jpg",
+    "https://diethood.com/wp-content/uploads/2020/11/salsa-verde-chicken-rice-casserole-6-480x270.jpg",
+    "https://diethood.com/wp-content/uploads/2020/11/salsa-verde-chicken-rice-casserole-4.jpg"
+  ],
+  "page_text": "Home • Recipe Finder • Dinner Recipes • Chicken Recipes\nSalsa Verde Chicken\nby Katerina Petrovska\n4.77 from 93 votes\nUpdated May 21, 2024\nPin Recipe Jump to Recipe Comments Add us as a Google Trusted Source\nThis post may contain affiliate links. Please read our disclosure policy .\nThis Southwest-inspired Salsa Verde Chicken is a delicious casserole packed with bite-sized chunks of juicy chicken, black beans, sweet corn, and tender rice, all smothered in a cheesy salsa verde sauce. If you’re a fan of arroz con pollo or pozole , you’ll absolutely love this recipe!\nSalsa verde chicken is not just another chicken casserole. It is a fantastic fusion of flavors and textures, combining juicy chicken with rice, black beans, cheese, and corn, making it a perfect combo that is both hearty and delicious.\nReasons To Love Salsa Verde Chicken Casserole\nA Flavor-Packed Twist on Casserole – This isn’t just another chicken casserole. Taking a page from my salsa chicken and king ranch chicken casserole , I loaded it with juicy chicken, rice, black beans, cheese, and corn, creating a hearty and delicious dish with the best textures.\nThe Magic of Salsa Verde – Traditionally used to complement various Mexican dishes, like green chili chicken enchiladas , salsa verde brings a slightly tart, refreshing contrast to the creamy cheese.\nA Tex-Mex Favorite – This casserole is a fusion of spice, heartiness, and comfort, setting it apart from classic chicken and rice recipes.\nVersatile and Easy – Salsa verde chicken casserole is simple to prepare and works as a cozy family meal, a meal prep option, or even a potluck dish that everyone will love.\nWhat Is Salsa Verde?\nSalsa verde is a tangy and delicious Mexican sauce that goes well with almost everything! It’s similar to red, tomato-based salsas, but it uses green tomatillos as the base instead of tomatoes. This salsa variation usually includes green chilies, as well. In this salsa verde chicken recipe, those flavors of the sauce turn this dinner into a cozy tex-mex meal!\nRecipe Tips\nSpice it up . Want more of a spicy kick? Try adding a bit of cayenne, a spoonful of canned green chilies, or a touch of your favorite hot sauce!\nChicken options . If you have boneless, skinless chicken thighs instead of chicken breasts, feel free to substitute! Chicken thighs are dark meat, which means that they are tender and full of flavor.\nAdd veggies . If you like, feel free to sauté some extra vegetables to add to this casserole. Bell peppers, sliced mushrooms, and even zucchini can make great additions!\nRice options . If you’d like to use brown rice , cook it in the oven, covered, for 45 minutes, then bake uncovered for about 15 minutes, or until rice is cooked. Stir, top with cheese, and broil for few more minutes, or until cheese is melted.\nPin this now to find it later\nPin It\nSave Saved Pin Print\n4.77 from 93 votes\nSalsa Verde Chicken\nby Katerina Petrovska\nThis salsa verde chicken is an easy and delicious casserole with juicy chicken, tender rice, beans, and corn cooked in a smooth salsa verde sauce with cheese.\nPrep Time: 10 minutes minutes\nCook Time: 50 minutes minutes\nTotal Time: 1 hour hour\nServings: 6\nIngredients\n1x 2x 3x\nFor The Casserole\n▢ 3 tablespoons olive oil , divided\n▢ 1 pound boneless, skinless chicken breasts , cut into bite-sized cubes\n▢ ½ teaspoon garlic powder\n▢ ½ teaspoon paprika\n▢ ½ teaspoon dried oregano\n▢ ½ teaspoon ground cumin\n▢ salt and freshly ground black pepper , to taste\n▢ 1 small yellow onion , finely diced\n▢ 3 cloves garlic , minced\n▢ ¾ cup uncooked long-grain white rice\n▢ 1 15-ounce can black beans , well-rinsed and drained\n▢ 1 cup frozen corn kernels , thawed (you can also use canned corn)\n▢ ¾ teaspoon salt\n▢ 1¼ cups low sodium chicken broth\n▢ 1 cup tomatillo salsa\n▢ 2 cups shredded cheddar cheese , divided\nFor Garnish, Optional\n▢ salsa\n▢ fresh cilantro\n▢ lime wedges\n▢ diced avocado\nInstructions\nPreheat oven to 375˚F.\nHeat 2 tablespoons olive oil in a large oven-safe pan or skillet set over medium-high heat. I use this 3-quart pan with a lid .\nSeason chicken pieces with garlic powder, paprika, oregano, cumin, salt, and pepper. Add chicken pieces to the hot oil and cook for 5 minutes, or until browned on all sides. Remove chicken from skillet and set aside.\nAdd remaining oil to the hot skillet and set over medium-high heat.\nStir in the onions and cook for 2 minutes, or until just softened. Stir in garlic and cook for 20 seconds.\nAdd rice and continue to cook, stirring frequently, for 1 minute, or until rice is lightly toasted. Stir in beans and corn; season with salt.\nAdd chicken broth and salsa; bring mixture to a simmer. Stir in 1 cup of shredded cheese until melted. Stir in previously cooked chicken.\nRemove from heat. Tightly cover with foil or a lid and bake for 45 minutes.\nRemove the skillet from the oven and set the oven to BROIL.\nRemove foil from skillet; stir the casserole, then sprinkle the top with remaining shredded cheese. Broil until cheese is melted and lightly browned on top, about 2 to 3 minutes.\nRemove the salsa verde chicken from the oven, top it with salsa, cilantro, lime wedges, diced avocado, etc, and serve.\nEquipment\nPan With Lid\nMeasuring Cups and Spoons\nWooden Spoons\nNotes\nKick Up the Heat: For extra spice, add cayenne, green chilies, or a dash of hot sauce.\nUse Chicken Thighs: Boneless chicken thighs are a flavorful substitute for chicken breasts.\nVeggie Boost: Toss in sautéed veggies like bell peppers, mushrooms, or zucchini for added texture.\nIf using brown rice: You will need to add 1-1/2 cups of chicken broth instead of 1-1/4 cups. You will also need to cook the casserole for 45 minutes, covered, then uncover and continue to cook at 375˚F for 15 more minutes. Remove from oven; stir, top with cheese, and broil for 2 to 3 minutes or until cheese is melted.\nNutrition\nCalories: 508 kcal | Carbohydrates: 41 g | Protein: 33 g | Fat: 23 g | Saturated Fat: 10 g | Cholesterol: 88 mg | Sodium: 1224 mg | Potassium: 751 mg | Fiber: 6 g | Sugar: 4 g | Vitamin A: 730 IU | Vitamin C: 7 mg | Calcium: 318 mg | Iron: 3 mg\nNutritional info is an estimate and provided as courtesy. Values may vary according to the ingredients and tools used. Please use your preferred nutritional calculator for more detailed info.\nDid you make a recipe? Leave a rating\nIngredients You’ll Need\nTo create this easy salsa verde chicken recipe, you’ll need some simple ingredients, including basic seasonings, chicken breasts, veggies, and rice. I’ve included some notes here below about the ingredients and possible substitutions, but for the full recipe, please scroll down to the recipe card.\nOlive Oil: For sautéing. You can also substitute avocado oil , coconut oil, or other high-temp oils.\nBoneless, Skinless Chicken Breasts: You’ll need to cut the chicken breast into bite-sized pieces.\nGarlic Powder, Paprika, Oregano, and Cumin: These dried spices intensify the flavors.\nSalt and Black Pepper: To season the chicken.\nOnion: You’ll need one small yellow onion, finely diced. White, red, or sweet onions may be substituted.\nFresh Garlic: Mince the garlic, or use a garlic press. You can also use a tablespoon of garlic paste.\nRice: This recipe uses ¾ cup uncooked long-grain white rice.\nCanned Black Beans: Rinse and drain one can of black beans.\nCorn: I use frozen corn for the best flavor and texture. Canned corn is perfectly fine to use.\nChicken Broth: I use low-sodium chicken broth; you can also substitute homemade chicken broth, vegetable broth, etc.\nSalsa Verde: You’ll need 1 cup of tomatillo salsa.\nCheese: This recipe uses 1 ½ cups of shredded cheddar.\nGarnishes: Add color and flavor by garnishing the finished casserole with restaurant style salsa , fresh cilantro, lime wedges, and diced avocado.\nHow To Make Salsa Verde Chicken\nThis easy-to-follow recipe will help you make a delicious, hearty chicken and rice casserole that everyone will love, I promise.\nSauté the chicken. Add remaining ingredients and bake.\nSauté the Chicken. Heat olive oil in a large oven-safe skillet. Season the chicken with garlic powder, paprika, oregano, cumin, salt, and pepper. Then add the chicken pieces to the hot oil and cook for 5 minutes or until browned on all sides. Remove from the skillet and set aside.\nSauté the Aromatics and Rice. Add the remaining oil to the hot skillet and set over medium-high heat. Stir in the onions and cook until just softened. Stir in the garlic. Add the rice and continue to cook, stirring frequently for 1 minute or until lightly toasted.\nAdd the Remaining Ingredients. Stir the beans and corn into the onion mixture. Season with salt. Then add the chicken broth and salsa; bring mixture to a simmer. Stir in the previously cooked chicken and 1 cup of shredded cheese until melted.\nBake. Remove the skillet from heat. Cover the skillet with foil, and bake for 45 minutes at 375˚F.\nTop with Cheese and Broil. Remove the skillet from the oven. Set the oven to BROIL. Remove the foil from the skillet, and sprinkle the casserole with the remaining shredded cheese. Broil until the cheese is melted and lightly browned on top, about 2 to 3 minutes.\nServe. To serve this salsa verde chicken recipe, set out the desired toppings and allow people to choose their own!\nServing Suggestions\nI love to add several garnishes to our salsa verde chicken, like sour cream, cilantro, sliced black olives, pico de gallo, guacamole , tortilla chips, etc. My avocado tomatillo salsa is also a great choice.\nA fresh and cool helping of cilantro vinaigrette coleslaw adds a tangy balance to the comfort-food goodness of salsa verde chicken. I also like a crisp contrast with a creamy baked casserole, so these healthy baked Parmesan zucchini chips are a great option.\nFor dessert, you have got to try my white chocolate chip cookies paired with a warm cup of Mexican coffee for an easy (and amazing) treat that doesn’t require a lot of time to make!\nProper Storage\nRefrigerator: Store leftovers in airtight containers in the refrigerator for up to 3 days. To reheat, transfer leftovers to a covered ovenproof dish, add a splash of water, and bake at 375˚F until heated through.\nTo freeze and reheat: Let the chicken and rice cool completely, then transfer to an airtight container and store in the freezer for 2-3 months. Thaw it completely in the fridge overnight and reheat it with a splash of broth or water to keep the rice from drying out.\nMore Chicken Recipes To Try\nNo Peek Chicken\nBaked Chicken Pieces\nCrack Chicken Soup\nGrilled Chicken Cordon Bleu\nJalapeno Popper Baked Chicken Breasts\nChicken Vegetables Skillet\n4.77 from 93 votes ( 53 ratings without comment )\nLeave a comment Cancel reply\n94 Comments\nEasy, hearty, kid friendly!\nReply\nTaste was good, consistency was not good…. it turned to complete mush. I followed recipe exactly! Bummer\nReply\nThis is a delicious dish, my husband loved it. I added jalapeno peppers and yellow squash to the dish as I didn’t have corn in my freezer. I like using fresh vegetables, especially in the summer.\nReply\nSo glad you enjoyed it! 😍 Love your fresh summer additions! Thank YOU!💛\nReply\nThis turned out delicious! I have a convection oven, so I’m working on the kinks of adjusting the timing/temperature. If you have a confection oven, I would recommend doing the same temperature but checking at 30 minutes if it’s already done.\nReply\nSo glad it turned out delicious! 😊 Great tip on the convection oven—checking early is definitely the way to go. Thank YOU! 💛\nReply\nDo you cook the rice before adding it?\nReply\nHi!\nNo, the rice goes in uncooked. It cooks in the oven with the chicken broth and salsa. That’s what gives it so much flavor as it absorbs the liquid while it bakes.\nReply\nVery good! I went with the veggie boost recommendation and added mushrooms, green peppers and zucchini. I will make this again.\nReply\nAbsolutely delicious….and so easy. This will definitely go to my “go to list”.\nThank you for sharing such a wonderful Mexican dish😋\nReply\nThat’s great! I’m very glad you enjoyed it! Thank YOU! 🙂\nReply\nWe really enjoyed this simple but tasty one pot meal! Ate it with a green salad and some home made Colombian arepas con queso.\nReply\nThat’s great! I’m thrilled you and your family enjoyed it! Thank YOU! 🙂\nReply\nDelicious! I used left over rotisserie chicken that I had on hand. The family loved it and I have already shared the recipe! Left overs were just as yummy.\nReply\nI’m so happy you and your family enjoyed it! Thank you so much! 🙂\nReply\nCooking too long. The rice turn to mush.\nReply",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://diethood.com/salsa-verde-chicken-rice-casserole/"
+}

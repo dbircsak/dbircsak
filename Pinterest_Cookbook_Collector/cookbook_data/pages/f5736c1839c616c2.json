@@ -1,0 +1,268 @@
+{
+  "recipe_id": "f5736c1839c616c2",
+  "source_url": "https://joyfoodsunshine.com/cinnamon-rolls-recipe/",
+  "boards": [
+    "Desserts"
+  ],
+  "pins": [
+    {
+      "board": "Desserts",
+      "pin_url": "https://www.pinterest.com/pin/183169909833179928/",
+      "pin_title": "This may contain: homemade cinnamon rolls with white frosting in a box"
+    }
+  ],
+  "collected_at": "2026-12-19T05:57:15.225231+00:00",
+  "page_title": "Best Cinnamon Rolls Recipe (Better than Cinnabon) - JoyFoodSunshine",
+  "publisher": "JoyFoodSunshine",
+  "canonical_hint": "https://joyfoodsunshine.com/cinnamon-rolls-recipe/",
+  "recipe_data": [
+    {
+      "name": "Best Cinnamon Rolls Recipe (Better than Cinnabon)!",
+      "description": "This is the Best Homemade Cinnamon Rolls Recipe you will ever eat! These gooey cinnamon rolls are even better than Cinnabon cinnamon rolls, and are topped with a delicious cream cheese frosting! They&#039;re easy to make and can be prepared the day before and left to rise overnight in the refrigerator.",
+      "author": {
+        "@id": "https://joyfoodsunshine.com/#/schema/person/26aa1eec196fcfdeab13ab7a9999d220"
+      },
+      "recipeIngredient": [
+        "1 cup whole milk ((warm, 105 degrees F))",
+        "½ cup + 1 Tablespoon granulated sugar ((divided))",
+        "1 Tablespoon Active dry yeast",
+        "2 large eggs ((room temperature))",
+        "6 Tablespoons salted butter ((melted))",
+        "1 teaspoon pure vanilla extract",
+        "4 ½ cups all-purpose flour",
+        "1 teaspoon fine sea salt",
+        "1 teaspoon ground cinnamon",
+        "1 cup brown sugar ((packed))",
+        "2 ½ Tablespoons ground cinnamon",
+        "6 Tablespoons salted butter ((softened))",
+        "8 ounces cream cheese ((softened))",
+        "¼ cup salted butter ((softened))",
+        "2 cups powdered sugar",
+        "½ teaspoon pure vanilla extract",
+        "⅛ teaspoon fine sea salt"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToSection",
+          "name": "Make the Cinnamon Roll Dough:",
+          "itemListElement": [
+            {
+              "@type": "HowToStep",
+              "text": "Warm milk in the microwave milk for 45-60 seconds. It should be warm but not hot to the touch (about 105 degrees Fahrenheit, 40 degrees Celsius).",
+              "name": "Warm milk in the microwave milk for 45-60 seconds. It should be warm but not hot to the touch (about 105 degrees Fahrenheit, 40 degrees Celsius).",
+              "url": "https://joyfoodsunshine.com/cinnamon-rolls-recipe/#wprm-recipe-13774-step-0-0"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Place milk into the bowl of your standing mixer, then add 1 Tablespoon sugar and 1 Tablespoon yeast to the warm milk. Stir and let it sit (proof) for five minutes or until it becomes foamy.",
+              "name": "Place milk into the bowl of your standing mixer, then add 1 Tablespoon sugar and 1 Tablespoon yeast to the warm milk. Stir and let it sit (proof) for five minutes or until it becomes foamy.",
+              "url": "https://joyfoodsunshine.com/cinnamon-rolls-recipe/#wprm-recipe-13774-step-0-1"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Add the ½ cup sugar, butter, eggs, and vanilla to the mixture in the bowl of your standing mixer. Use a dough hook to stir until combined",
+              "name": "Add the ½ cup sugar, butter, eggs, and vanilla to the mixture in the bowl of your standing mixer. Use a dough hook to stir until combined",
+              "url": "https://joyfoodsunshine.com/cinnamon-rolls-recipe/#wprm-recipe-13774-step-0-2"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Add 4 cups flour, salt and cinnamon and stir the dough hook, starting on low and increasing to high.",
+              "name": "Add 4 cups flour, salt and cinnamon and stir the dough hook, starting on low and increasing to high.",
+              "url": "https://joyfoodsunshine.com/cinnamon-rolls-recipe/#wprm-recipe-13774-step-0-3"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Knead dough in the standing mixer until a large ball is formed. The dough should be smooth and only slightly tacky to the touch. If the dough seems too sticky and is not forming a ball, add more flour 1 TBS at a time until a smooth ball is formed.",
+              "name": "Knead dough in the standing mixer until a large ball is formed. The dough should be smooth and only slightly tacky to the touch. If the dough seems too sticky and is not forming a ball, add more flour 1 TBS at a time until a smooth ball is formed.",
+              "url": "https://joyfoodsunshine.com/cinnamon-rolls-recipe/#wprm-recipe-13774-step-0-4"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Transfer dough to a floured surface and knead with your hands until it is smooth and elastic (about 3-5 minutes). Form it into a ball.",
+              "name": "Transfer dough to a floured surface and knead with your hands until it is smooth and elastic (about 3-5 minutes). Form it into a ball.",
+              "url": "https://joyfoodsunshine.com/cinnamon-rolls-recipe/#wprm-recipe-13774-step-0-5"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Grease a large bowl and place the dough inside.",
+              "name": "Grease a large bowl and place the dough inside.",
+              "url": "https://joyfoodsunshine.com/cinnamon-rolls-recipe/#wprm-recipe-13774-step-0-6"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Cover the bowl with a warm, damp towel and put the bowl in a warm place to rise.",
+              "name": "Cover the bowl with a warm, damp towel and put the bowl in a warm place to rise.",
+              "url": "https://joyfoodsunshine.com/cinnamon-rolls-recipe/#wprm-recipe-13774-step-0-7"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Let the dough rise in a warm place about 1 hour or until dough has doubled in size.",
+              "name": "Let the dough rise in a warm place about 1 hour or until dough has doubled in size.",
+              "url": "https://joyfoodsunshine.com/cinnamon-rolls-recipe/#wprm-recipe-13774-step-0-8"
+            }
+          ]
+        },
+        {
+          "@type": "HowToSection",
+          "name": "Make the Filling",
+          "itemListElement": [
+            {
+              "@type": "HowToStep",
+              "text": "While the dough is rising, make the filing. In a small bowl, combine butter, brown sugar and cinnamon until mixture is homogenous (uniform throughout).  Set aside.",
+              "name": "While the dough is rising, make the filing. In a small bowl, combine butter, brown sugar and cinnamon until mixture is homogenous (uniform throughout).  Set aside.",
+              "url": "https://joyfoodsunshine.com/cinnamon-rolls-recipe/#wprm-recipe-13774-step-1-0"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Alternately, you can combine the cinnamon and sugar. Then melt the butter and brush it on the rolled dough, then sprinkle the cinnamon sugar on the butter-brushed dough. (I think this way is easier)!",
+              "name": "Alternately, you can combine the cinnamon and sugar. Then melt the butter and brush it on the rolled dough, then sprinkle the cinnamon sugar on the butter-brushed dough. (I think this way is easier)!",
+              "url": "https://joyfoodsunshine.com/cinnamon-rolls-recipe/#wprm-recipe-13774-step-1-1"
+            }
+          ]
+        },
+        {
+          "@type": "HowToSection",
+          "name": "Assemble the Cinnamon Rolls",
+          "itemListElement": [
+            {
+              "@type": "HowToStep",
+              "text": "Sprinkle a large work surface with flour.",
+              "name": "Sprinkle a large work surface with flour.",
+              "url": "https://joyfoodsunshine.com/cinnamon-rolls-recipe/#wprm-recipe-13774-step-2-0"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Gently press the gas out of the dough and form it into a rectangle.",
+              "name": "Gently press the gas out of the dough and form it into a rectangle.",
+              "url": "https://joyfoodsunshine.com/cinnamon-rolls-recipe/#wprm-recipe-13774-step-2-1"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Roll the dough into a 24x12” rectangle (use a measuring tape to get it exact)",
+              "name": "Roll the dough into a 24x12” rectangle (use a measuring tape to get it exact)",
+              "url": "https://joyfoodsunshine.com/cinnamon-rolls-recipe/#wprm-recipe-13774-step-2-2"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Spread the filling all over the dough using greased hands or a greased spatula. This process can seem difficult but it gets easier as you spread it. (Alternately: if you only combined the cinnamon and sugar, then melt the butter and use a pastry brush to spread the melted butter all over the dough. Then sprinkle the dough with cinnamon sugar and pat it down gently to insure it sticks).",
+              "name": "Spread the filling all over the dough using greased hands or a greased spatula. This process can seem difficult but it gets easier as you spread it. (Alternately: if you only combined the cinnamon and sugar, then melt the butter and use a pastry brush to spread the melted butter all over the dough. Then sprinkle the dough with cinnamon sugar and pat it down gently to insure it sticks).",
+              "url": "https://joyfoodsunshine.com/cinnamon-rolls-recipe/#wprm-recipe-13774-step-2-3"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Roll up dough cut into 12 equal sized rolls (feel free to measure and cut each roll to be 2” long).",
+              "name": "Roll up dough cut into 12 equal sized rolls (feel free to measure and cut each roll to be 2” long).",
+              "url": "https://joyfoodsunshine.com/cinnamon-rolls-recipe/#wprm-recipe-13774-step-2-4"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Line a 9x13 inch glass baking dish with parchment paper and lightly grease. Then place rolls in 4 rows of three, evenly spaced.",
+              "name": "Line a 9x13 inch glass baking dish with parchment paper and lightly grease. Then place rolls in 4 rows of three, evenly spaced.",
+              "url": "https://joyfoodsunshine.com/cinnamon-rolls-recipe/#wprm-recipe-13774-step-2-5"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Cover and let rise until nearly doubled, about 30 minutes.",
+              "name": "Cover and let rise until nearly doubled, about 30 minutes.",
+              "url": "https://joyfoodsunshine.com/cinnamon-rolls-recipe/#wprm-recipe-13774-step-2-6"
+            }
+          ]
+        },
+        {
+          "@type": "HowToSection",
+          "name": "Bake",
+          "itemListElement": [
+            {
+              "@type": "HowToStep",
+              "text": "Preheat the oven to 350 degrees Fahrenheit (177 degrees Celsius).",
+              "name": "Preheat the oven to 350 degrees Fahrenheit (177 degrees Celsius).",
+              "url": "https://joyfoodsunshine.com/cinnamon-rolls-recipe/#wprm-recipe-13774-step-3-0"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Once rolls are doubled in size, bake them in the preheated oven until golden brown, about 20-25 minutes. They will rise more in the oven. (NOTE: Check the center cinnamon rolls and make sure they are baked through. If your oven bakes cool or unevenly you may need to increase the baking time up to 10 minutes longer. If the top starts to brown before the center is baked, tent the baking pan with foil to prevent further browning).",
+              "name": "Once rolls are doubled in size, bake them in the preheated oven until golden brown, about 20-25 minutes. They will rise more in the oven. (NOTE: Check the center cinnamon rolls and make sure they are baked through. If your oven bakes cool or unevenly you may need to increase the baking time up to 10 minutes longer. If the top starts to brown before the center is baked, tent the baking pan with foil to prevent further browning).",
+              "url": "https://joyfoodsunshine.com/cinnamon-rolls-recipe/#wprm-recipe-13774-step-3-1"
+            }
+          ]
+        },
+        {
+          "@type": "HowToSection",
+          "name": "Make the Cream Cheese Frosting",
+          "itemListElement": [
+            {
+              "@type": "HowToStep",
+              "text": "While rolls are baking, beat together cream cheese, butter, powdered sugar, vanilla extract and salt. Do not chill the frosting. Keep it at room temperature until the cinnamon rolls are baked.",
+              "name": "While rolls are baking, beat together cream cheese, butter, powdered sugar, vanilla extract and salt. Do not chill the frosting. Keep it at room temperature until the cinnamon rolls are baked.",
+              "url": "https://joyfoodsunshine.com/cinnamon-rolls-recipe/#wprm-recipe-13774-step-4-0"
+            }
+          ]
+        },
+        {
+          "@type": "HowToSection",
+          "name": "Frost &amp; Serve",
+          "itemListElement": [
+            {
+              "@type": "HowToStep",
+              "text": "Once the cinnamon rolls have bene removed from the oven, spread the cream cheese frosting on them while they are still warm (immediately).",
+              "name": "Once the cinnamon rolls have bene removed from the oven, spread the cream cheese frosting on them while they are still warm (immediately).",
+              "url": "https://joyfoodsunshine.com/cinnamon-rolls-recipe/#wprm-recipe-13774-step-5-0"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Let cool slightly and serve warm.",
+              "name": "Let cool slightly and serve warm.",
+              "url": "https://joyfoodsunshine.com/cinnamon-rolls-recipe/#wprm-recipe-13774-step-5-1"
+            }
+          ]
+        }
+      ],
+      "prepTime": "PT20M",
+      "cookTime": "PT20M",
+      "totalTime": "PT160M",
+      "recipeYield": [
+        "12",
+        "12 Cinnamon Rolls"
+      ],
+      "recipeCategory": [
+        "Breakfast",
+        "Dessert"
+      ],
+      "recipeCuisine": [
+        "American"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "servingSize": "1 cinnamon roll",
+        "calories": "591 kcal",
+        "carbohydrateContent": "88 g",
+        "proteinContent": "8 g",
+        "fatContent": "24 g",
+        "saturatedFatContent": "14 g",
+        "cholesterolContent": "89 mg",
+        "sodiumContent": "423 mg",
+        "fiberContent": "2 g",
+        "sugarContent": "50 g",
+        "transFatContent": "1 g",
+        "unsaturatedFatContent": "7 g"
+      },
+      "image": [
+        "https://joyfoodsunshine.com/wp-content/uploads/2021/12/best-cinnamon-rolls-recipe-square.jpg",
+        "https://joyfoodsunshine.com/wp-content/uploads/2021/12/best-cinnamon-rolls-recipe-square-500x500.jpg",
+        "https://joyfoodsunshine.com/wp-content/uploads/2021/12/best-cinnamon-rolls-recipe-square-500x375.jpg",
+        "https://joyfoodsunshine.com/wp-content/uploads/2021/12/best-cinnamon-rolls-recipe-square-480x270.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://joyfoodsunshine.com/wp-content/uploads/2021/12/best-cinnamon-rolls-recipe-square.jpg",
+    "https://joyfoodsunshine.com/wp-content/uploads/2021/12/best-cinnamon-rolls-recipe-square-500x500.jpg",
+    "https://joyfoodsunshine.com/wp-content/uploads/2021/12/best-cinnamon-rolls-recipe-square-500x375.jpg",
+    "https://joyfoodsunshine.com/wp-content/uploads/2021/12/best-cinnamon-rolls-recipe-square-480x270.jpg",
+    "https://joyfoodsunshine.com/wp-content/uploads/2018/11/best-cinnamon-rolls-recipe-16x9-1-scaled.jpg"
+  ],
+  "page_text": "Best Cinnamon Rolls Recipe (Better than Cinnabon)\nBy Laura Sandford\nUpdated Aug 11, 2026\n4.99 from 782 votes\n1,403 Comments\nJump to Recipe\nPin Recipe Share Save to Favorites\nThis post may contain affiliate links. Please read our disclosure policy .\nThis is the best homemade cinnamon rolls recipe you will ever make! These gooey cinnamon rolls are even better than Cinnabon, and are topped with the most delicious, from-scratch cream cheese frosting. They’re easy to make and can be prepared the day before and left to rise overnight in the refrigerator.\nThis is the best cinnamon rolls recipe you’ll ever make! These homemade cinnamon rolls are sof and fluffy with a gooey cinnamon-sugar filling, and the most delicious homemade cream cheese frosting.\nI’ve been making this cinnamon rolls recipe for over 20 years. I’ve made countless batches for Christmas mornings, birthdays & brunches and I’ve learned exactly what makes them turn out soft and gooey every time. I’ve included all of those tips in this post so your cinnamon rolls turn out perfectly, too.\nMy secret is to add vanilla and cinnamon into the dough for tons of flavor in every bite. Plus, the rolls can be assembled the night before and refrigerated overnight, or frozen for an easy make-ahead breakfast.\nThey truly are better than Cinnabon – this cinnamon rolls recipe has over 700 5-star reviews and thousands have made it part of their family traditions, too. See what Megan says:\n“I’m sitting at my computer struggling to put into words how phenomenal these cinnamon rolls are! They are just unbelievably delicious – I have been making them for about five years for birthday celebrations, Christmas mornings and random weekends that need a little cheering up. They are ALWAYS a hit!! I know I will be coming back to this recipe for a long, long time. Thank you, Laura for putting together such a delicious and easy-to-follow recipe!”\n– Megan\nView More Comments\nWhy You’ll Love This Cinnamon Rolls Recipe\nThere are a million reasons to love these homemade cinnamon rolls – here are a few!\nSoft and irresistibly gooey thanks to my frosting method!\nTried-and-true. With over 700 5-star reviews, you know these are good.\nBetter than Cinnabon. From the soft vanilla & cinnamon-infused dough to the rich cream cheese frosting, these homemade cinnamon rolls are even better than other famous cinnamon rolls.\nMake ahead. Assemble the rolls the night before, refrigerate them overnight and bake them fresh in the morning for a stress-free holiday or weekend brunch.\nFreezer-friendly. You can freeze the unbaked cinnamon rolls and bake from frozen!\nCinnamon Rolls Recipe: Ingredients and Substitutions\nThis recipe took me years to perfect, and as such I do not recommend making any substitutions. This cinnamon rolls recipe contains only a few, common ingredients that most of us always have on hand!\nWhat makes this cinnamon roll recipe stand out among the rest is that there is both vanilla extract and cinnamon in the cinnamon roll dough. These two additions take these cinnamon rolls from good, the best you’ve ever had.\nMilk. I recommend using whole milk, but 2% milk works well too. I do not recommend going lower than 2% because the fat content really matters to making rich, moist cinnamon rolls.\nAll-purpose flour. bread flour is a great substitution. Or, use all-purpose gluten-free flour to make these cinnamon rolls gluten-free.\nButter. both salted and unsalted butter work well.\nLight brown suga r. If you love a stronger molasses taste, use dark brown sugar.\nGround Cinnamon. choose a high-quality cinnamon for the best results.\nCream cheese. Full fat or light cream cheese both work well in this recipe. Obviously, the higher the fat content, the richer the taste.\nVanilla Extract. Use pure vanilla extract.\nHow to Make Cinnamon Rolls\nLet’s walk through how to make cinnamon rolls, and don’t forget to watch the video here, or in the recipe card. Begin by making the dough.\nMake the Dough\nStart by proofing the yeast until it is foamy.\nThen add the rest of the wet ingredients stir until they are just combined.\nCombine the dry ingredients then add them to the wet ingredients, then stir to combine. You can do this two ways:\nUse a Standing Mixe r\nI recommend using a standing mixer fitted with the dough hook to make the dough for these best cinnamon rolls. Add a about 1/3 of the dry ingredients at a time, mixing after each addition, to avoid making a mess!\nMix the Dough By Hand\nMixing the dough by hand is also very easy to do. The only difference will be that mixing the dough requires more kneading by hand than using the standing mixer.\nKnead the Dough\nOnce a firm but slightly tacky dough ball has formed in the standing mixer (as pictured below), turn the dough out onto a well-floured surface and knead by hand, adding more flour if necessary.\nKnead the dough for 2-5 minutes, or until it is smooth and elastic, but still a little sticky.\nFirst Rise\nOnce the dough is smooth and elastic, place it in a lightly greased bowl to rise. I recommend covering it with a warm, damp towel and putting the bowl in a warm place to rise (for about 1 hour).\nHow to Speed up Rise Time\nTo help the dough rise faster, boil some water and put it in a bowl or measuring dish next to the bread that’s rising.\nCover the bread and the vessel containing the boiling water with a damp towel. This creates a warm, moist environment that yeast loves.\nI also recommend putting the dough/boiling water/damp cloth apparatus in your oven with the lights turned on. This creates a warm moist environment, which speeds up the rising process.\nMake the Cinnamon Sugar Filling\nWhile the homemade cinnamon roll dough is rising, make the cinnamon sugar filling. This is very easy to do, however there are two different methods :\nMethod 1: Combine all ingredients and then spread onto the dough. For this method, add softened butter, brown sugar and cinnamon to a medium-sized bowl and combine with a fork until the mixture in homogenous. Then spread this mixture on the dough with your hands and a greased spatula.\nMethod 2: Combine dry ingredients, but melt butter and brush it on the dough. For this method, combine the cinnamon and sugar in a bowl and mix well. Then, melt the butter and use a pastry brush to brush it on the rolled out dough. Next, sprinkle the cinnamon sugar mixture over the melted butter and roll it out.\nThe second method is easier (in my opinion), because spreading the butter/brown sugar/cinnamon mixture is a little bit difficult. However the first method (mixing all the ingredients together) is my preferred method.\nI prefer this method because the filling doesn’t leak to the bottom of the pan (and out of the cinnamon rolls) as much it does with method #2. There is virtually no filling leakage when all the ingredients are combined and spread onto the dough, but there is some leakage with the melted butter method.\nAssemble the Cinnamon Rolls\nAfter the dough has risen, press it down to release the air from it and form it into a rectangle. This step is important because it makes it easier to roll the dough into the desired shape (which is a large rectangle).\nRoll out the Dough\nNext, roll the dough into a rectangle that is 24×12” and about 1/4″ thick. This dough is so easy to work with that this step should be very easy.\nIf you find the dough is sticking to the rolling surface, add a light dusting of flour.\nI use this marble rolling pin in every recipe that requires rolling and I absolutely love it. The weight is perfect to get a nice even roll, especially for yeasted dough.\nAdd the Filling\nOnce the dough has been rolled out into the desired shape and size, add the cinnamon sugar filling. As I mentioned above, spreading the filling can be a little tricky, but here are a few tips to make it easier:\nStart by sprinkling most (but not all) of the filling evenly over the dough. It will look like there isn’t enough, but do not worry there definitely is.\nTake a greased spatula and spread the filling evenly over the dough. While this cinnamon roll dough is hearty, you still need to be careful not to tear it while you are spreading the filling.\nAdd the rest of the filling where needed, and spread until it’s evenly distributed.\nWhen the filling is evenly spread, it will look like the photo below. Be sure to leave a 1/4″ border around the edges without filling so that it doesn’t leak during baking.\nRoll Lengthwise\nIt is very important to get a tight roll on the dough. I recommend pulling the dough towards you and gently pressing down as you roll it.\nOnce you have finished tightly rolling the best cinnamon roll dough, it should look like the photo below. Be sure to pinch together the dough where the end meets the roll, to prevent the filling from leaking.\nCut Into 12 Rolls (Measure, Mark & Cut)\nNow it’s time to cut these gooey cinnamon rolls into individual pieces. Use a very sharp knife or unflavored dental floss to cut the log into 12 equal rolls without squishing the dough. For perfectly even cinnamon rolls, measure the 24-inch log and make a mark every 2 inches before cutting.\nSecond Rise\nArrange the cinnamon rolls into four rows of three in a 9×13″ baking dish. They will rise and touch each other, but this is a good thing , because it makes them extra gooey.\nI recommend lining the baking sheet with parchment paper to prevent the cinnabon cinnamon rolls from sticking to the pan.\nOnce the homemade cinnamon rolls are arranged in the baking sheet, cover them with a warm damp towel and let them rise until doubled in size. Be very careful not to let the towel touch the tops of the cinnamon rolls.\nDuring this rise, preheat the oven to 350 degrees F so the oven is ready to go once the dough has risen (which takes between 30 and 60 minutes). After they have risen, they should look like the photo below.\nBake the Cinnamon Rolls\nAfter the rolls have doubled in size, it’s time to put them in that oven and bake. Something important to note is that this cinnamon rolls recipe will rise more in the oven. So do not be surprised if you see the rolls start to puff up even more as they bake.\nBake them for 20-25 minutes. You will know the rolls are done when:\nThey are golden brown on top\nThey sound hollow when gently hit with a wooden spoon.\nThe outside of the rolls feel firm (and not doughy) to the touch.\nA thermometer inserted inside the middle roll reads 185 degrees Fahrenheit (85 degrees Celsius).\nMake the Cream Cheese Icing\nIn my opinion, there is no other way to top a cinnamon roll than with a delicious, homemade cream cheese frosting. I recommend making the frosting while the cinnamon rolls are baking. Maple glaze and vanilla icing are also delicious choices.\nBegin by beating together the butter and cream cheese until smooth. You want to ensure there are no lumps.\nThen add the vanilla and beat until combined.\nNext, carefully add the powdered sugar. I recommend adding half at a time and beating the frosting after each addition.\nFinally, beat the cream cheese icing until silky smooth. Make sure to fully incorporate the powdered sugar so there are no lumps! Again, you can either use a standing mixer or a hand mixer!\nKeep the cream cheese frosting at room temperature. The frosting incorporates into this cinnamon rolls recipe the best when it is at room temperature. If you are making the rolls right away, do not refrigerate the frosting.\nWhen making in advance: if you are making the recipe the night before to bake in the morning, remove the cream cheese frosting from the refrigerator and place it on the counter to come to room temperature as the cinnamon rolls rise and bake.\nFrost the Baked Cinnamon Rolls\nFrost the cinnamon rolls as soon as you remove them from the oven. I cannot stress this enough!\nAdding the cream cheese frosting to the warm cinnamon rolls causes the icing to melt into the cracks of the rolls, is one of the factors that makes them gooey – just like Cinnabon.\nServe\nFinally, it is time to dig in and enjoy these soft and gooey cinnamon rolls! I recommend letting them cool for 10 or so minutes before serving. But eating them warm is definitely the best way to enjoy them.\nServe them alongside your favorite breakfast recipes!\nHow to Make Cinnamon Rolls Ahead of Time\nI receive many questions about making these in advance. There are many ways to do this, here are my suggestions:\nOvernight Cinnamon Rolls\nMy preferred method: Assemble and cut the cinnamon rolls, place them in the baking dish before the second rise , cover tightly and refrigerate overnight. In the morning, let them come to room temperature and rise until doubled, then bake according to the recipe.\nFreeze Assembled Cinnamon Rolls to Bake Later\nTo freeze cinnamon rolls to bake later, tightly wrap the assembled, unrisen rolls with plastic wrap, then cover the baking dish with aluminum foil or a lid. Freeze for up to 1 month. When you’re ready to bake them, remove the cinnamon rolls from the freezer and let them thaw overnight at room temperature and complete their second rise. Once the rolls have doubled in size, bake according to the recipe instructions.\nMy Top Tips For The BEST Cinnamon Rolls\nDon’t add too much flour. The dough should form a smooth ball but still be slightly tacky. Adding too much flour is one of the easiest ways to end up with dry cinnamon rolls. Start with 4 cups of flour and slowly add no more than 1/2 cup.\nLet the dough rise until doubled – don’t rely only on the clock. Rise times vary depending on the temperature of your kitchen. Use the appearance of the dough as your guide.\nLet the rolls touch. Arrange all 12 rolls in a 9×13-inch baking dish. As they rise, they’ll touch one another, which helps keep the centers soft and gooey.\nDon’t overbake the cinnamon rolls. Bake until they’re lightly golden and the center roll reaches about 185°F .\nFrost them while they’re warm. Spread the cream cheese frosting on the cinnamon rolls right out of the oven so some of it melts into the warm swirls. That’s one of the secrets to making them extra gooey.\nCinnamon Rolls Recipe FAQS\nI want to take a moment and answer many of the questions about this cinnamon roll recipe that I’ve been asked over the years.\nCan I make cinnamon rolls the night before?\nYes, form the rolls, cover tightly with plastic wrap and store in the fridge overnight. Then let them come to room temperature and rise before baking in the morning.\nWhy aren’t my cinnamon rolls fluffy?\nThe most likely reasons for this are 1) you used too much flour or 2) you didn’t let them rise long enough before baking.\nHow do you know when cinnamon rolls are done?\nThey are golden brown on top\nThey sound hollow when gently hit with a wooden spoon.\nThe outside of the rolls feel firm (and not doughy) to the touch.\nA thermometer inserted inside the middle roll reads 185 degrees Fahrenheit (85 degrees Celsius).\nWhat temperature should cinnamon rolls be when they’re done?\n185 degrees Fahrenheit (85 degrees Celsius).\nCan you use instant yeast instead of active dry yeast?\nYes, you can use instant yeast. I still proof it and just follow the recipe!\nCan I make cinnamon rolls without a stand mixer?\nYes, mix the dough by hand with a wooden spoon, then knead by hand for 5 minutes.\nCan you freeze baked and frosted cinnamon rolls?\nYes. Flash-freeze the cinnamon rolls on a pan. Once they are frozen, wrap them tightly with plastic wrap and store them in an airtight container int he freezer for up to 1 month.\nCan you bake cinnamon rolls from frozen?\nI do not recommend baking these directly from frozen for one very important reason: The dough needs to rise.\nTo bake cinnamon rolls after the dough has been frozen:\nRemove the frozen cinnamon roll dough from the freezer the night before you would like to bake them.\nLeave the dough on the counter to come to room temperature and rise until doubled in size.\nAfter the dough has risen, bake and frost according to the recipe instructions.\nWhy did my cinnamon roll filling leak out?\nCinnamon roll filling usually leaks out when the butter gets too warm, the dough is rolled too loosely, or the rolls rise or bake in a warm environment that causes the butter to melt before the dough sets. Mixing the softened butter, brown sugar and cinnamon together before spreading the filling helps keep it evenly distributed and inside the rolls.\nHow do you re-incorporate the filling if it leaks out?\nSometimes things happen during the baking process and the filling leaks out. To get it back into the rolls simply cover the pan of warm rolls with a lid or another baking sheet and invert the baking sheet.\nThis will cause the filling to drip back into the cinnamon rolls and become nice and gooey again!\nDo you pour heavy cream over cinnamon rolls before baking?\nYou don’t need to pour heavy cream over these cinnamon rolls to make them soft and gooey. But if you want to, you can pour up to ½ cup (120 mL) over the rolls before baking.\nIf you make and love my recipes, it would mean so much to me if you would leave a comment and rating! And don’t forget to follow along on Instagram , Pinterest , Facebook , TikTok and Youtube – be sure to tag @joyfoodsunshine and use the hashtag #joyfoodsunshine so I can see your creations!\nSave Saved Pin Print\nBest Cinnamon Rolls Recipe (Better than Cinnabon)!\nLaura Sandford\nThis is the Best Homemade Cinnamon Rolls Recipe you will ever eat! These gooey cinnamon rolls are even better than Cinnabon cinnamon rolls, and are topped with a delicious cream cheese frosting! They're easy to make and can be prepared the day before and left to rise overnight in the refrigerator.\n4.99 from 782 votes\nAdd as Google preferred source\nCourse Breakfast, Dessert\nCuisine American\nServings 12 Cinnamon Rolls\nCalories 591\nPrep Time 20 minutes minutes\nCook Time 20 minutes minutes\nRising time 2 hours hours\nTotal Time 2 hours hours 40 minutes minutes\nVideo\nEquipment\nKitchenAid Mixer\nmeasuring cups\nmeasuring spoons\nrolling pin\n9×13″ baking dish\nIngredients\nUS Customary Metric\n1x 2x 3x\nCinnamon Roll Dough:\n▢ 1 cup whole milk (warm, 105 degrees F)\n▢ ½ cup + 1 Tablespoon granulated sugar (divided)\n▢ 1 Tablespoon Active dry yeast\n▢ 2 large eggs (room temperature)\n▢ 6 Tablespoons salted butter (melted)\n▢ 1 teaspoon pure vanilla extract\n▢ 4 ½ cups all-purpose flour\n▢ 1 teaspoon fine sea salt\n▢ 1 teaspoon ground cinnamon\nCinnamon Sugar Filling:\n▢ 1 cup brown sugar (packed)\n▢ 2 ½ Tablespoons ground cinnamon\n▢ 6 Tablespoons salted butter (softened)\nCream Cheese Frosting:\n▢ 8 ounces cream cheese (softened)\n▢ ¼ cup salted butter (softened)\n▢ 2 cups powdered sugar\n▢ ½ teaspoon pure vanilla extract\n▢ ⅛ teaspoon fine sea salt\nInstructions\nMake the Cinnamon Roll Dough:\nWarm milk in the microwave milk for 45-60 seconds. It should be warm but not hot to the touch (about 105 degrees Fahrenheit, 40 degrees Celsius).\nPlace milk into the bowl of your standing mixer, then add 1 Tablespoon sugar and 1 Tablespoon yeast to the warm milk. Stir and let it sit (proof) for five minutes or until it becomes foamy.\nAdd the ½ cup sugar, butter, eggs, and vanilla to the mixture in the bowl of your standing mixer. Use a dough hook to stir until combined\nAdd 4 cups flour, salt and cinnamon and stir the dough hook, starting on low and increasing to high.\nKnead dough in the standing mixer until a large ball is formed. The dough should be smooth and only slightly tacky to the touch. If the dough seems too sticky and is not forming a ball, add more flour 1 TBS at a time until a smooth ball is formed.\nTransfer dough to a floured surface and knead with your hands until it is smooth and elastic (about 3-5 minutes). Form it into a ball.\nGrease a large bowl and place the dough inside.\nCover the bowl with a warm, damp towel and put the bowl in a warm place to rise.\nLet the dough rise in a warm place about 1 hour or until dough has doubled in size.\nMake the Filling\nWhile the dough is rising, make the filing. In a small bowl, combine butter, brown sugar and cinnamon until mixture is homogenous (uniform throughout). Set aside.\nAlternately, you can combine the cinnamon and sugar. Then melt the butter and brush it on the rolled dough, then sprinkle the cinnamon sugar on the butter-brushed dough. (I think this way is easier)!\nAssemble the Cinnamon Rolls\nSprinkle a large work surface with flour.\nGently press the gas out of the dough and form it into a rectangle.\nRoll the dough into a 24×12” rectangle (use a measuring tape to get it exact)\nSpread the filling all over the dough using greased hands or a greased spatula. This process can seem difficult but it gets easier as you spread it. (Alternately: if you only combined the cinnamon and sugar, then melt the butter and use a pastry brush to spread the melted butter all over the dough. Then sprinkle the dough with cinnamon sugar and pat it down gently to insure it sticks).\nRoll up dough cut into 12 equal sized rolls (feel free to measure and cut each roll to be 2” long).\nLine a 9×13 inch glass baking dish with parchment paper and lightly grease. Then place rolls in 4 rows of three, evenly spaced.\nCover and let rise until nearly doubled, about 30 minutes.\nBake\nPreheat the oven to 350 degrees Fahrenheit (177 degrees Celsius).\nOnce rolls are doubled in size, bake them in the preheated oven until golden brown, about 20-25 minutes. They will rise more in the oven. (NOTE: Check the center cinnamon rolls and make sure they are baked through. If your oven bakes cool or unevenly you may need to increase the baking time up to 10 minutes longer. If the top starts to brown before the center is baked, tent the baking pan with foil to prevent further browning).\nMake the Cream Cheese Frosting\nWhile rolls are baking, beat together cream cheese, butter, powdered sugar, vanilla extract and salt. Do not chill the frosting. Keep it at room temperature until the cinnamon rolls are baked.\nFrost & Serve\nOnce the cinnamon rolls have bene removed from the oven, spread the cream cheese frosting on them while they are still warm (immediately).\nLet cool slightly and serve warm.\nNotes\nNote on doneness: To ensure the cinnamon rolls are baked properly, measure the internal temperature of the middle of the cinnamon rolls. If it reads 190 degrees F (87 degrees C) they are done!\nTo Make Ahead:\nAfter the cinnamon rolls have been assembled in a baking dish, wrap tightly with plastic wrap and cover with a tea towel or aluminum foil and place them in the refrigerator.\nIn the morning, remove the baking dish from the refrigerator and let them come to room temperature and finish rising (this takes about 30-40 minutes).\nThen bake according to recipe instructions.\nTo Freeze:\nAssemble the cinnamon rolls in the baking pan.\ntightly cover with plastic wrap and then with aluminum foil or a lid.\nfreeze for up to 1 month.\nTo bake, remove cinnamon rolls from the freezer the night before you’d like to bake them.\nLet them come to room temperature and rise overnight, then bake according to the recipe instructions.\nIf filling “oozes out”\nIf you find some of the cinnamon/sugar filling at the bottom of your baking pan when you pull them out of the oven, immediately place a lid or a baking sheet over the top of the cinnamon rolls and flip them upside down (invert them). This will cause the filling to reincorporate into the rolls!\nIngredient Substitution Notes\nMilk. I recommend using whole milk, but 2% milk works well too. I do not recommend going lower than 2% because the fat content really matters to making rich, moist, cinnamon rolls.\nAll-purpose flour. bread flour is a great substitution. Or, use all-purpose gluten-free flour to make these cinnamon rolls gluten-free.\nButter. both salted and unsalted butter work well.\nLight brown suga r. If you love a stronger molasses taste, use dark brown sugar.\nGround Cinnamon. choose a high-quality cinnamon for the best results.\nCream cheese. Full fat or light cream cheese both work well in this recipe. Obviously, the higher the fat content, the richer the taste.\nVanilla Extract. Use pure vanilla extract.\nNutrition\nServing: 1 cinnamon roll | Calories: 591 kcal | Carbohydrates: 88 g | Protein: 8 g | Fat: 24 g | Saturated Fat: 14 g | Polyunsaturated Fat: 1 g | Monounsaturated Fat: 6 g | Trans Fat: 1 g | Cholesterol: 89 mg | Sodium: 423 mg | Potassium: 157 mg | Fiber: 2 g | Sugar: 50 g | Vitamin A: 800 IU | Vitamin C: 0.1 mg | Calcium: 93 mg | Iron: 3 mg\nNutrition information is automatically calculated, so should only be used as an approximation.\nDid you enjoy this recipe? Have a question? Leave a comment below!\nCinnamon Swirl Bread\nOmelette Recipe\nPumpkin Cinnamon Rolls\nChocolate Cinnamon Rolls\nCream Cheese Frosting\nEgg Casserole (Egg Bake)\nMini Chocolate Chip Cookies\nCookie Dough Bites\nCinnamon Sugar Cookies\nHot Cocoa Cookies\n4.99 from 782 votes ( 198 ratings without comment )\nPost a Comment or Ask a Question! Cancel reply\n1,403 Comments\nI love this recipe and make these rolls every year to send home with each of my family members to bake and enjoy on Christmas morning! However, I live out of town, and my stand mixer doesn’t travel with me. Is there a way to prepare the dough ahead of time and either freeze or refrigerate it until Christmas Eve? This would be so much easier than making three batches of dough by hand!\nI’ve also had an issue with the tails of the rolls coming unrolled during baking. Could this be from using too much flour when rolling out the dough, or perhaps taking too long to assemble the rolls and allowing the dough to dry out a bit? I’d love any suggestions!\nReply\nYes you can absolutely make the dough and chill it in the refrigerator or freezer. Both work great. You can brush some heavy cream onto the dough and press the “tail” into it to get it to stick better.\nReply\nI’ve made this recipe twice. Good flavor, but I found the dough to be a bit dry both times I’ve made them.\nReply\nIt sounds like you might be adding too much flour. The dough should be a little sticky/tacky at first.\nReply\nThese are everything!\nReply\nSo glad you love them Amanda!\nReply\nThis turned out so good, my family and I loved it. I definitely will make it again. Thanks for sharing the recipe.\nReply\nI’m so happy you love them Kathy!\nReply\nHello!\nRecipe calls for 4.5 cups of flour, but in the instructions, it states to use only 4 cups. Is that 1/2 cup difference only used if I find the dough to be too tacky to handle?\nReply\nYes!\nReply\nLove these and make them ALL the time!!! Have you ever tried baking them in muffin tins with cup liners or parchment? Thinking of bringing some to a function…but would be a lot easier if they were individual rolls you could just pick up and eat. I could just cut them ahead of time, just wanted to know if anyone has tried and how they came out. 🙂\nReply\nI haven’t tried that – just because I really love how gooey they are as they bake together (does that make sense)! But it would work!\nReply\nCan I make these mini size?\nReply\nYes! You will just have to shorten baking time!\nReply\nThese sound amazing!\nAllergic to dairy. Which non dairy milk would work best? I guess plain icing instead of cream cheese or do you have a better suggestion?\nReply",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://joyfoodsunshine.com/cinnamon-rolls-recipe/"
+}

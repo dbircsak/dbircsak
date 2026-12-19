@@ -1,0 +1,127 @@
+{
+  "recipe_id": "a17ce6caaadd451e",
+  "source_url": "http://anitalianinmykitchen.com/brown-sugar-pinwheel-cookies/",
+  "boards": [
+    "Desserts"
+  ],
+  "pins": [
+    {
+      "board": "Desserts",
+      "pin_url": "https://www.pinterest.com/pin/183169909828828177/",
+      "pin_title": "This may contain: brown sugar pinwheel cookies on a cutting board with text overlay that reads, brown sugar pinwheel cookies fast easy and delicious"
+    }
+  ],
+  "collected_at": "2026-12-19T06:05:04.663093+00:00",
+  "page_title": "Brown Sugar Pinwheel CookiesSearchExpandExpandExpandToggle MenuExpandExpandExpandSearch",
+  "publisher": "An Italian in my Kitchen",
+  "canonical_hint": "https://anitalianinmykitchen.com/brown-sugar-pinwheel-cookies/",
+  "recipe_data": [
+    {
+      "name": "Brown Sugar Pinwheel Cookies",
+      "description": "Brown Sugar Pinwheel Cookies, a delicious fast and easy pastry dough cookie recipe,with a yummy butter and brown sugar filling.",
+      "author": {
+        "@id": "https://anitalianinmykitchen.com/#/schema/person/12a664a6fe2b48209637ae4c3a3458da"
+      },
+      "recipeIngredient": [
+        "2 cups all purpose flour",
+        "2 teaspoons baking powder",
+        "¼ teaspoon salt*",
+        "¼ cup butter softened*",
+        "½ cup + 3-4 tablespoons milk",
+        "¼ cup brown sugar (packed)",
+        "¼ cup granulated sugar",
+        "½-¾ tablespoon cinnamon (optional)",
+        "¼ cup butter softened"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "This dough can be made by hand, in a food processor or even with a standup or hand mixer on low.",
+          "name": "This dough can be made by hand, in a food processor or even with a standup or hand mixer on low.",
+          "url": "https://anitalianinmykitchen.com/brown-sugar-pinwheel-cookies/#wprm-recipe-14224-step-0-0"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "In a large mixing bowl with a whisk together the flour, baking powder and salt, add the butter and mix until it resembles coarse crumbs. Add the milk and mix until it becomes a soft dough turn onto a lightly floured flat surface and gently knead to bring the dough together.",
+          "name": "In a large mixing bowl with a whisk together the flour, baking powder and salt, add the butter and mix until it resembles coarse crumbs. Add the milk and mix until it becomes a soft dough turn onto a lightly floured flat surface and gently knead to bring the dough together.",
+          "url": "https://anitalianinmykitchen.com/brown-sugar-pinwheel-cookies/#wprm-recipe-14224-step-0-1"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Roll the dough out to 1/8 inch thickness, spread the filling on top. Starting with the long side, roll up tightly into a log, wrap the log in plastic wrap or parchment paper and chill for 30-60 minutes or until very firm.",
+          "name": "Roll the dough out to 1/8 inch thickness, spread the filling on top. Starting with the long side, roll up tightly into a log, wrap the log in plastic wrap or parchment paper and chill for 30-60 minutes or until very firm.",
+          "url": "https://anitalianinmykitchen.com/brown-sugar-pinwheel-cookies/#wprm-recipe-14224-step-0-2"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Pre- heat oven to 350 degrees (180 degrees). Line 1-2 cookie sheets with parchment paper.",
+          "name": "Pre- heat oven to 350 degrees (180 degrees). Line 1-2 cookie sheets with parchment paper.",
+          "url": "https://anitalianinmykitchen.com/brown-sugar-pinwheel-cookies/#wprm-recipe-14224-step-0-3"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Remove from the fridge and cut into 1/4 or less inch slices. (You can reshape the cookie dough to form a proper circle, sometimes the roll will flatten in the fridge). Place on the prepared cookie sheets and bake for approximately 15 minutes or until golden. Enjoy!",
+          "name": "Remove from the fridge and cut into 1/4 or less inch slices. (You can reshape the cookie dough to form a proper circle, sometimes the roll will flatten in the fridge). Place on the prepared cookie sheets and bake for approximately 15 minutes or until golden. Enjoy!",
+          "url": "https://anitalianinmykitchen.com/brown-sugar-pinwheel-cookies/#wprm-recipe-14224-step-0-4"
+        },
+        {
+          "@type": "HowToSection",
+          "name": "FOR THE FILLING",
+          "itemListElement": [
+            {
+              "@type": "HowToStep",
+              "text": "In a medium bowl mix together the sugars and cinnamon, then add the soft butter to create a paste.",
+              "name": "In a medium bowl mix together the sugars and cinnamon, then add the soft butter to create a paste.",
+              "url": "https://anitalianinmykitchen.com/brown-sugar-pinwheel-cookies/#wprm-recipe-14224-step-1-0"
+            }
+          ]
+        }
+      ],
+      "prepTime": "PT15M",
+      "cookTime": "PT15M",
+      "totalTime": "PT90M",
+      "recipeYield": [
+        "26",
+        "26 cookies"
+      ],
+      "recipeCategory": [
+        "Dessert"
+      ],
+      "recipeCuisine": [
+        "American"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "calories": "85 kcal",
+        "carbohydrateContent": "12 g",
+        "proteinContent": "1 g",
+        "fatContent": "4 g",
+        "saturatedFatContent": "2 g",
+        "cholesterolContent": "10 mg",
+        "sodiumContent": "53 mg",
+        "sugarContent": "4 g",
+        "transFatContent": "0.1 g",
+        "fiberContent": "0.3 g",
+        "unsaturatedFatContent": "1.2 g",
+        "servingSize": "1 serving"
+      },
+      "image": [
+        "https://anitalianinmykitchen.com/wp-content/uploads/2018/01/pinwheel-cookies-sq-1-of-1.jpg",
+        "https://anitalianinmykitchen.com/wp-content/uploads/2018/01/pinwheel-cookies-sq-1-of-1-500x500.jpg",
+        "https://anitalianinmykitchen.com/wp-content/uploads/2018/01/pinwheel-cookies-sq-1-of-1-500x375.jpg",
+        "https://anitalianinmykitchen.com/wp-content/uploads/2018/01/pinwheel-cookies-sq-1-of-1-480x270.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://anitalianinmykitchen.com/wp-content/uploads/2018/01/pinwheel-cookies-sq-1-of-1.jpg",
+    "https://anitalianinmykitchen.com/wp-content/uploads/2018/01/pinwheel-cookies-sq-1-of-1-500x500.jpg",
+    "https://anitalianinmykitchen.com/wp-content/uploads/2018/01/pinwheel-cookies-sq-1-of-1-500x375.jpg",
+    "https://anitalianinmykitchen.com/wp-content/uploads/2018/01/pinwheel-cookies-sq-1-of-1-480x270.jpg",
+    "https://anitalianinmykitchen.com/wp-content/uploads/2018/01/pinwheel-cookies-blog2-1-of-1.jpg"
+  ],
+  "page_text": "4.93 from 14 votes\nJump to Recipe\nShare\nPin\nEmail\nShare\nThese easy and delicious Pinwheel Cookies are made with brown sugar and cinnamon. A cookie that is perfect as a snack, or even dessert served with a scoop of ice cream. They make a delicious addition to your Holiday Cookie plate too!\nWhen it comes to Fall there is nothing better than a cinnamon and brown sugar sweet treat, and these Brown Sugar Pinwheel cookies are just that, they also make a perfect Christmas Cookie.\nRecipe Ingredients\nFlour – all purpose flour\nBaking powder\nSalt\nButter\nMilk\nFilling\nBrown sugar\nSugar\nCinnamon\nButter\nHow to keep cookies from spreading\nBe sure to use a higher protein flour with at least 11.5- 12% protein count this keeps the cookies from spreading while baking.\nIt’s also important to chill the dough for at least 1 hour and again the cut out cookies before baking while the oven is pre-heating. Using these will help produce the perfect cookies.\nHow to make this Pinwheel Cookie recipe\nThis dough can be made by hand, in a food processor or even with a standup or hand mixer on low.\nIn a large mixing bowl with a whisk together the flour, baking powder and salt, add the butter and mix until it resembles coarse crumbs.\nAdd the milk and mix until it becomes a soft dough turn onto a lightly floured flat surface and gently knead to bring the dough together.\nRoll dough out to 1/8 inch thickness.\nIn a medium bowl mix together the sugars and cinnamon, then add the soft butter to create a paste.\nSpread the filling on top. Starting with the long side, roll up tightly into a log, wrap the log in plastic wrap or parchment paper and chill for 30-60 minutes or until very firm.\nPre- heat oven to 350 degrees (180 degrees).\nRemove from the fridge and cut into 1/4 or less inch slices. Place on 1-2 parchment paper lined baking sheets.\nBake for approximately 15 minutes or until golden. Let cool for 5-10 minutes then move to a wire rack to cool completely.\nCan the dough be made with a stand mixer?\nYes it can using the paddle attachment on low speed, do not over mix the dough though. It can also be made with a food processor.\nHow to store the cookies\nThe cookies should be stored in an airtight container, they can be stored at room temperature for a day or two. If stored in the fridge they will keep for up to 6-7 days.\nHow to freeze them\nTo freeze the completely cooled baked cookies, freeze them in a freezer safe bag or container. They will keep for up to 3 months in the freezer.\nCan you freeze the cookie dough?\nYou can freeze the unbaked dough. Wrap the dough first in plastic wrap then in foil, and place in a freezer safe bag. The dough will keep for up to 3 months, let it thaw in the fridge before slicing and baking.\nSo when you are looking for an easy cookie, why not try these Brown Sugar Pinwheel Cookies. Enjoy!\nMore Easy Cookies\nEasy Cranberry Shortbread Cookies\nEasy Italian Pistachio Cookies\nLemon Drop Cookies\nBrown Sugar Pinwheel Cookies\nRosemary Molloy\n4.93 from 14 votes\nBrown Sugar Pinwheel Cookies, a delicious fast and easy pastry dough cookie recipe,with a yummy butter and brown sugar filling.\nPrep Time 15 minutes mins\nCook Time 15 minutes mins\nChilling Time 1 hour hr\nTotal Time 1 hour hr 30 minutes mins\nCourse Dessert\nCuisine American\nServings 26 cookies\nCalories 85 kcal\nUS Customary Metric\n1/2X 1x 2x 3x\nPrint Recipe Save Saved!\nIngredients\n2 cups all purpose flour\n2 teaspoons baking powder\n¼ teaspoon salt*\n¼ cup butter softened*\n½ cup + 3-4 tablespoons milk\nIf using unsalted butter then add ½ teaspoon of salt.\nFILLING\n¼ cup brown sugar (packed)\n¼ cup granulated sugar\n½-¾ tablespoon cinnamon (optional)\n¼ cup butter softened\nInstructions\nThis dough can be made by hand, in a food processor or even with a standup or hand mixer on low.\nIn a large mixing bowl with a whisk together the flour, baking powder and salt, add the butter and mix until it resembles coarse crumbs. Add the milk and mix until it becomes a soft dough turn onto a lightly floured flat surface and gently knead to bring the dough together.\nRoll the dough out to 1/8 inch thickness, spread the filling on top. Starting with the long side, roll up tightly into a log, wrap the log in plastic wrap or parchment paper and chill for 30-60 minutes or until very firm.\nPre- heat oven to 350 degrees (180 degrees). Line 1-2 cookie sheets with parchment paper.\nRemove from the fridge and cut into 1/4 or less inch slices. (You can reshape the cookie dough to form a proper circle, sometimes the roll will flatten in the fridge). Place on the prepared cookie sheets and bake for approximately 15 minutes or until golden. Enjoy!\nFOR THE FILLING\nIn a medium bowl mix together the sugars and cinnamon, then add the soft butter to create a paste.\nNotes\nThe cookies should be stored in an airtight container, they can be stored at room temperature for a day or two. If stored in the fridge they will keep for up to 6-7 days.\nTo freeze the completely cooled baked cookies, freeze them in a freezer safe bag or container. They will keep for up to 3 months in the freezer.\nYou can freeze the unbaked dough. Wrap the dough first in plastic wrap then in foil, and place in a freezer safe bag. The dough will keep for up to 3 months, let it thaw in the fridge before slicing and baking.\nNutrition\nCalories: 85 kcal | Carbohydrates: 12 g | Protein: 1 g | Fat: 4 g | Saturated Fat: 2 g | Polyunsaturated Fat: 0.2 g | Monounsaturated Fat: 1 g | Trans Fat: 0.1 g | Cholesterol: 10 mg | Sodium: 53 mg | Potassium: 53 mg | Fiber: 0.3 g | Sugar: 4 g | Vitamin A: 117 IU | Vitamin C: 0.01 mg | Calcium: 25 mg | Iron: 1 mg\nDid You Make This Recipe? Please leave a comment below or pin it to your Pinterest account!\nUpdated from January 5, 2018.\nShare\nPin\nEmail\nShare\nRelated\nIt’s All About Pasta\nAmazing pasta recipes to make your mouth water!\nGet the EBook\nAuthentic Italian Desserts\n75 Traditional Desserts Made Easy\nBuy on Amazon\n17 Comments\nI divided my dough into thirds, leaving one plain and adding walnuts and pecans to the other two. The ones I left plain unrolled. Both nut rolls stayed tight and sealed. All refrigerated the same length of time, sealed the same, same size, etc. Any thoughts on why that happened? Still delicious, just not party platter.\nReply\nHi Susan, wet the ends so that it seals shut that should help keep them together. I hope that helps. Take care!\nReply\nHow many cookies would you get out of a batch?\nReply\nHi Kim, I got 26 cookies, of course it depends on how thick or thin you cut them. I hope you enjoy them. Take care!\nReply\nDo you know if these would “keep” well enough for 3 days in order to be mailed with a batch of assorted cookies? They look yummy! Now I know I could make some & just wait several days to try them but Im just that disciplined!!! LOL!\nReply\nHi Dorothy, you could always make them and freeze them then mail them. 🙂\nReply\nI made these for my family and everyone loved them, thanks so much for a great recipe.\nReply\nThanks Beth, so glad everyone loved them. Have a great weekend.\nReply\nPinwheel cookies are always fun! These look delish\nReply\nThanks so much Maria.\nReply\nOh these look so pretty and delicious! I am definitely going to be trying this recipe! Thank you for linking up at the Simply Sundays link party!\nReply\nHi Mandi, thank you, have a great day.\nReply\nMy mother would do this with her left over pie dough. She used cinnamon and sugar. I’m definitely trying this recipe. Hope you’re enjoying your weekend.\nReply\nYes…I member doing this as a kid. Some things you just don’t forget. I would add raisins to mine and sometimes chopped walnuts. As an adult I generally use T Biscuit dough.\nReply\nI love a good pinwheel cookie.. and these look pretty delicious. Craving one now!\nReply\nThanks Thalia, hope you enjoy them.\nReply\nThey certainly look yummy! Yesterday hubby made bagels because we were out and it was hot in the kitchen — thank heavens for air-conditioning. I’ll have to make the cookies once we get some cooler weather. This week I have to make the Tiramisu cake for my daughter, as I promised. Those cookies look like sweet rolls — hey I could have them for breakfast. Thank you for sharing. Have a nice weekend!\nReply\n4.93 from 14 votes ( 9 ratings without comment )\nLeave a Reply Cancel reply\nThis site uses Akismet to reduce spam. Learn how your comment data is processed.",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://anitalianinmykitchen.com/brown-sugar-pinwheel-cookies/"
+}

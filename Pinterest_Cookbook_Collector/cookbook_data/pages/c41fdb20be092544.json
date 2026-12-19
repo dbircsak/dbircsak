@@ -1,0 +1,17 @@
+{
+  "recipe_id": "c41fdb20be092544",
+  "source_url": "https://clarerecipes.com/grilled-zucchini/",
+  "boards": [
+    "Healthy Food"
+  ],
+  "pins": [
+    {
+      "board": "Healthy Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909840812443/",
+      "pin_title": "The Best Grilled Zucchini Recipe for a Quick & Healthy Side"
+    }
+  ],
+  "collected_at": "2026-12-19T06:21:22.097435+00:00",
+  "status": "fetch_error",
+  "error": "Publisher returned HTTP 404"
+}

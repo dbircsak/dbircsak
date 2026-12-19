@@ -1,0 +1,17 @@
+{
+  "recipe_id": "e6c122e81bc5e7dc",
+  "source_url": "http://www.yummly.com/recipe/White-Chocolate-Lemon-Coconut-Cookies-574279",
+  "boards": [
+    "Desserts"
+  ],
+  "pins": [
+    {
+      "board": "Desserts",
+      "pin_url": "https://www.pinterest.com/pin/183169909832383701/",
+      "pin_title": "All recipes | KitchenAid US"
+    }
+  ],
+  "collected_at": "2026-12-19T06:43:53.668326+00:00",
+  "status": "fetch_error",
+  "error": "robots.txt inaccessible (HTTP 403); not fetching"
+}

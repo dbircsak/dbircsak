@@ -1,0 +1,17 @@
+{
+  "recipe_id": "5c6f9c014a06d019",
+  "source_url": "http://www.stonefiregrill.com/daily-news/",
+  "boards": [
+    "Food"
+  ],
+  "pins": [
+    {
+      "board": "Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909823187392/",
+      "pin_title": "Daily News – Best American Cuisine"
+    }
+  ],
+  "collected_at": "2026-12-19T06:21:03.708825+00:00",
+  "status": "fetch_error",
+  "error": "Publisher returned HTTP 404"
+}

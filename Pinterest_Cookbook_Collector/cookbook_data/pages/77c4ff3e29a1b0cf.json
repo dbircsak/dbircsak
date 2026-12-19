@@ -1,0 +1,17 @@
+{
+  "recipe_id": "77c4ff3e29a1b0cf",
+  "source_url": "http://amandeleine.com/2013/05/08/strawberry-rhubarb-bars/",
+  "boards": [
+    "Desserts"
+  ],
+  "pins": [
+    {
+      "board": "Desserts",
+      "pin_url": "https://www.pinterest.com/pin/183169909821434724/",
+      "pin_title": "This may contain: two slices of strawberry cheesecake on a plate with strawberries"
+    }
+  ],
+  "collected_at": "2026-12-19T06:43:54.160037+00:00",
+  "status": "fetch_error",
+  "error": "Publisher robots.txt disallows access"
+}

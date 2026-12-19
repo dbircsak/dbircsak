@@ -1,0 +1,22 @@
+{
+  "recipe_id": "e687710afbbc5d65",
+  "source_url": "http://www.foodnetwork.com/recipes/paula-deen/baked-french-toast-casserole-with-maple-syrup-recipe2/index.html",
+  "boards": [
+    "Food"
+  ],
+  "pins": [
+    {
+      "board": "Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909821434708/",
+      "pin_title": "This may contain: a casserole dish with meat and vegetables in it sitting on a counter top"
+    },
+    {
+      "board": "Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909820451797/",
+      "pin_title": "This may contain: a casserole dish with meat and vegetables in it sitting on a counter top"
+    }
+  ],
+  "collected_at": "2026-12-19T06:44:06.459920+00:00",
+  "status": "fetch_error",
+  "error": "robots.txt inaccessible (HTTP 403); not fetching"
+}

@@ -1,0 +1,144 @@
+{
+  "recipe_id": "99d7c2c19a3e6bb5",
+  "source_url": "http://happymoneysaver.com/the-chocolate-chip-cookie-recipe-my-dreams-are-made-of/",
+  "boards": [
+    "Desserts"
+  ],
+  "pins": [
+    {
+      "board": "Desserts",
+      "pin_url": "https://www.pinterest.com/pin/183169909828144743/",
+      "pin_title": "This may contain: three chocolate chip cookies on a white plate"
+    }
+  ],
+  "collected_at": "2026-12-19T06:05:16.206977+00:00",
+  "page_title": "The Master Chocolate Chip Cookie Recipe - Happy Money Saversearchsearchsearch",
+  "publisher": "Happy Money Saver",
+  "canonical_hint": "https://happymoneysaver.com/the-chocolate-chip-cookie-recipe-my-dreams-are-made-of/",
+  "recipe_data": [
+    {
+      "name": "Master Chocolate Chip Cookie Recipe",
+      "description": "The world's perfect chocolate chip cookie recipe.",
+      "author": {
+        "@id": "https://happymoneysaver.com/#/schema/person/a3b613ca5cba0f824d96de1b3d93e07c"
+      },
+      "recipeIngredient": [
+        "3 1/2 cups flour",
+        "1 1/4 tsp baking soda",
+        "1 1/2 tsp baking powder",
+        "3/4 tsp salt",
+        "1 1/4 cups real unsalted butter",
+        "1 1/4 cups dark brown sugar",
+        "1 cup plus 2 Tbsp sugar",
+        "2 large eggs",
+        "2 tsp vanilla extract",
+        "12 oz Ghiradelli milk chocolate chips (or other quality chocolate chips, 11.5 .)"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Preheat the oven to 350 degrees.",
+          "name": "Preheat the oven to 350 degrees.",
+          "url": "https://happymoneysaver.com/the-chocolate-chip-cookie-recipe-my-dreams-are-made-of/#wprm-recipe-91527-step-0-0"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Combine flour, baking soda, baking powder and salt. Mix to combine and set aside.",
+          "name": "Combine flour, baking soda, baking powder and salt. Mix to combine and set aside.",
+          "url": "https://happymoneysaver.com/the-chocolate-chip-cookie-recipe-my-dreams-are-made-of/#wprm-recipe-91527-step-0-1"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Using paddle attachment on mixer, cream butter and sugars together just until blended.",
+          "name": "Using paddle attachment on mixer, cream butter and sugars together just until blended.",
+          "url": "https://happymoneysaver.com/the-chocolate-chip-cookie-recipe-my-dreams-are-made-of/#wprm-recipe-91527-step-0-2"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Add eggs, one a time, mixing well after each addition.",
+          "name": "Add eggs, one a time, mixing well after each addition.",
+          "url": "https://happymoneysaver.com/the-chocolate-chip-cookie-recipe-my-dreams-are-made-of/#wprm-recipe-91527-step-0-3"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Add the vanilla.",
+          "name": "Add the vanilla.",
+          "url": "https://happymoneysaver.com/the-chocolate-chip-cookie-recipe-my-dreams-are-made-of/#wprm-recipe-91527-step-0-4"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Put mixer on low speed, and add in dry ingredients.",
+          "name": "Put mixer on low speed, and add in dry ingredients.",
+          "url": "https://happymoneysaver.com/the-chocolate-chip-cookie-recipe-my-dreams-are-made-of/#wprm-recipe-91527-step-0-5"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Mix until just combined. Do not overmix.",
+          "name": "Mix until just combined. Do not overmix.",
+          "url": "https://happymoneysaver.com/the-chocolate-chip-cookie-recipe-my-dreams-are-made-of/#wprm-recipe-91527-step-0-6"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Stir in chocolate chips by hand gently.",
+          "name": "Stir in chocolate chips by hand gently.",
+          "url": "https://happymoneysaver.com/the-chocolate-chip-cookie-recipe-my-dreams-are-made-of/#wprm-recipe-91527-step-0-7"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "It's best to make bigger cookies for the right texture - so I would recommend using a 4 Tablespoon size scoop to form your cookies.",
+          "name": "It's best to make bigger cookies for the right texture - so I would recommend using a 4 Tablespoon size scoop to form your cookies.",
+          "url": "https://happymoneysaver.com/the-chocolate-chip-cookie-recipe-my-dreams-are-made-of/#wprm-recipe-91527-step-0-8"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Place on cookie sheet and bake for 15-17 minutes. I like mine to look a little undercooked in the middle, then let them finish cooking on the cookie sheet for a few minutes while they cool. Then move them to a cookie rack or plate to keep cooling.",
+          "name": "Place on cookie sheet and bake for 15-17 minutes. I like mine to look a little undercooked in the middle, then let them finish cooking on the cookie sheet for a few minutes while they cool. Then move them to a cookie rack or plate to keep cooling.",
+          "url": "https://happymoneysaver.com/the-chocolate-chip-cookie-recipe-my-dreams-are-made-of/#wprm-recipe-91527-step-0-9"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "If you are freezing these cookies: Form into balls, and freeze on a cookie sheet. After frozen remove and add to a Ziploc freezer bag. They will last for about a month in the freezer. To bake just take out and bake as directed, adding a few extra minutes of baking time.",
+          "name": "If you are freezing these cookies: Form into balls, and freeze on a cookie sheet. After frozen remove and add to a Ziploc freezer bag. They will last for about a month in the freezer. To bake just take out and bake as directed, adding a few extra minutes of baking time.",
+          "url": "https://happymoneysaver.com/the-chocolate-chip-cookie-recipe-my-dreams-are-made-of/#wprm-recipe-91527-step-0-10"
+        }
+      ],
+      "prepTime": "PT10M",
+      "cookTime": "PT17M",
+      "totalTime": "PT27M",
+      "recipeYield": [
+        "32",
+        "32 cookies"
+      ],
+      "recipeCategory": [
+        "Dessert",
+        "Snack"
+      ],
+      "recipeCuisine": [
+        "American"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "calories": "228 kcal",
+        "carbohydrateContent": "32 g",
+        "proteinContent": "2 g",
+        "fatContent": "10 g",
+        "saturatedFatContent": "6 g",
+        "cholesterolContent": "30 mg",
+        "sodiumContent": "118 mg",
+        "sugarContent": "21 g",
+        "servingSize": "1 serving"
+      },
+      "image": [
+        "https://happymoneysaver.com/wp-content/uploads/2013/07/MasterChip3.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://happymoneysaver.com/wp-content/uploads/2013/07/MasterChip3.jpg",
+    "https://happymoneysaver.com/wp-content/uploads/2017/04/chocolate-chip-cookie-recipe.jpg"
+  ],
+  "page_text": "224.0K shares\nPIN THIS!\nFACEBOOK\nYUMMLY\nEMAIL THIS!\nIf you’re looking for the best chocolate chip cookie recipe in the whole world… I have it right here!\nI have made Nestle Tollhouse, Cook’s Illustrated, Paula Deen’s and many other chocolate chip cookie recipes in my life. And while they have all added to my weight gain over the years (ahem), none of them were the absolute perfect chocolate chip cookie recipe. Some came darn close – but never 100% perfect.\nBut I finally have found it.\nThe Master Chocolate Chip Cookie Recipe.\nThe recipe that out-does all other chocolate chip cookie recipes. The chocolate chip cookie recipe that meets all my tests, one that turns out perfectly for me every time. One that I can freeze into balls and that would bake up just as good as if you baked them without freezing since I love freezer cooking .\nAs I have been getting more into cooking more from scratch, finding a recipe that used real butter instead of shortening was a must. But it was hard to get a cookie that didn’t fall flat, or turn out nice and soft in the middle using butter. That was until now. These real ingredient chocolate chip cookies are soft in the middle and a little chewy and crispy on the outside.\nBasically the perfect cookie.\nThis one tops them all. Seriously, my search is over! It’s FINALLY over.\nMy criteria for the perfect chocolate chip cookie was:\nMust use “real” butter, not shortening\nMust use “real” vanilla, not imitation\nMust taste amazing. Even the next day.\nNeeded to be soft and not flat\nNeeded to use quality chocolate chips (I love milk chocolate Ghirardelli )\nNeeded to be able to be frozen, baked later and turn out perfectly since I am a huge freezer meal gal.\nThis recipe met all these tests 100% perfectly.\nIn fact, I will let the pictures show you how good these are.\nYou can see how beautiful this cookie looks on the inside – a perfect blend of chewy and soft melty goodness.\nMy personal secret: make sure your cookies are a nice big size. I usually roll mine into 1/4 cup or 4 Tablespoon sized balls. In fact, I use this cookie scoop which is the perfect size.\nIf you want that gooey center with a bit of chewy outside…make them big.\nI love that this chocolate chip cookie recipe is not too flat, and the flavor is to die for. I was given this recipe by a friend who got it from hereistherecipe .com.\nIf you want to freeze this cookie dough, just form into balls and freeze individually. Then place into a ziploc freezer bag until you are ready to bake. Add a few extra minutes to your baking time and enjoy.\nThese cookies are pretty much the best thing ever, especially after a big freezer meal cooking marathon…. ……totally hits the spot.\nHere is the Master Chocolate Chip Cookie recipe that you can print out!\nRecipe Card\n4.67 from 187 votes\nlove it? rate it!\nMaster Chocolate Chip Cookie Recipe\nPublished By Karrie\nCourse Dessert, Snack\nCuisine American\nKeyword chocolate chip cookies, cookies\nServings 32 cookies\nPrint\nPin\nRate\nPrep Time 10 minutes mins\nCook Time 17 minutes mins\nTotal Time 27 minutes mins\nThe world's perfect chocolate chip cookie recipe.\nCook Mode Prevent your screen from going to sleep\nIngredients\nUS Customary Metric\n▢ 3 1/2 cups flour\n▢ 1 1/4 tsp baking soda\n▢ 1 1/2 tsp baking powder\n▢ 3/4 tsp salt\n▢ 1 1/4 cups real unsalted butter\n▢ 1 1/4 cups dark brown sugar\n▢ 1 cup plus 2 Tbsp sugar\n▢ 2 large eggs\n▢ 2 tsp vanilla extract\n▢ 12 oz Ghiradelli milk chocolate chips or other quality chocolate chips, 11.5 .\nInstructions\nPreheat the oven to 350 degrees.\nCombine flour, baking soda, baking powder and salt. Mix to combine and set aside.\nUsing paddle attachment on mixer, cream butter and sugars together just until blended.\nAdd eggs, one a time, mixing well after each addition.\nAdd the vanilla.\nPut mixer on low speed, and add in dry ingredients.\nMix until just combined. Do not overmix.\nStir in chocolate chips by hand gently.\nIt's best to make bigger cookies for the right texture - so I would recommend using a 4 Tablespoon size scoop to form your cookies.\nPlace on cookie sheet and bake for 15-17 minutes. I like mine to look a little undercooked in the middle, then let them finish cooking on the cookie sheet for a few minutes while they cool. Then move them to a cookie rack or plate to keep cooling.\nIf you are freezing these cookies: Form into balls, and freeze on a cookie sheet. After frozen remove and add to a Ziploc freezer bag. They will last for about a month in the freezer. To bake just take out and bake as directed, adding a few extra minutes of baking time.\nNutrition\nCalories: 228 kcal | Carbohydrates: 32 g | Protein: 2 g | Fat: 10 g | Saturated Fat: 6 g | Cholesterol: 30 mg | Sodium: 118 mg | Potassium: 55 mg | Sugar: 21 g | Vitamin A: 260 IU | Vitamin C: 0.1 mg | Calcium: 35 mg | Iron: 0.9 mg\nLoved this recipe?\nMake sure to follow on Instagram @happymoneysaver and on Pinterest @happymoneysaver for more money savin' recipes!\nI want you to bake these cookies and tell me what you think!\nCome back to this post and give me your honest opinions. I think it’s the best chocolate chip cookie recipe ever and I hope you do, too.\n—> See ALL of my Freezer Meals recipes here.\nIf you love to cook, try these out!\nKarrie’s Favorite Inexpensive Kitchen Gadgets\nMaking 50 Freezer Meals in one Day\nFreezer Meal Tips for Beginners\n10 Easy and Cheap Camping Meals\nUnique and Cool Camping Equipment For the Whole Family\nAbout Karrie\nFood is my love language. But so is saving money. So I like to combine the two a lot and make thrifty make ahead and freeze meals to save time. Because life is busy, and freezer meals can come to the rescue for all of us. And yes, they actually CAN taste good. Read more...\n224.0K shares\nPIN THIS!\nFACEBOOK\nYUMMLY\nEMAIL THIS!\nReader Interactions\nPsssst…\nMake sure to follow along with @HappyMoneySaver on Instagram , connect with me on Facebook and pin along with me on Pinterest! .\n4.67 from 187 votes ( 46 ratings without comment )\nLeave A Reply! Cancel reply\nThis site uses Akismet to reduce spam. Learn how your comment data is processed.\nComments & Reviews\nBest cookies ever\nReply\nThese cookies are delicious and will be my go to recipe from now on.\nReply\n« Older Comments",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://happymoneysaver.com/the-chocolate-chip-cookie-recipe-my-dreams-are-made-of/"
+}

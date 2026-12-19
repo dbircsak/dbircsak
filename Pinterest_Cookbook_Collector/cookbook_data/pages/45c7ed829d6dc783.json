@@ -1,0 +1,147 @@
+{
+  "recipe_id": "45c7ed829d6dc783",
+  "source_url": "https://stateofdinner.com/cardamom-shortbread-cookies-recipe/",
+  "boards": [
+    "Desserts"
+  ],
+  "pins": [
+    {
+      "board": "Desserts",
+      "pin_url": "https://www.pinterest.com/pin/183169909837606386/",
+      "pin_title": "Cardamom Shortbread Cookies"
+    }
+  ],
+  "collected_at": "2026-12-19T05:56:14.825963+00:00",
+  "page_title": "Cardamom Shortbread Cookies with Orange Glaze Recipemenu iconFacebookInstagramPinterestTwittersearch iconFacebookInstagramPinterestTwitter",
+  "publisher": "State of Dinner",
+  "canonical_hint": "https://stateofdinner.com/cardamom-shortbread-cookies-recipe/",
+  "recipe_data": [
+    {
+      "name": "Cardamom Shortbread Cookies with Orange Glaze",
+      "description": "Tender, buttery cookies are accented with the exotic spice of cardamom. An orange glaze balances these cookies with bright citrus.",
+      "author": {
+        "@id": "https://stateofdinner.com/#/schema/person/ea8d74722f785420f6b15d821e4e8d8c"
+      },
+      "recipeIngredient": [
+        "1 cup salted butter (softened)",
+        "1/2 cup powdered (confectioners) sugar",
+        "1 teaspoons freshly ground cardamom",
+        "1 3/4 cups all-purpose flour",
+        "1 cup powdered (confectioners) sugar",
+        "1 tablespoon orange juice",
+        "1 tablespoon milk",
+        "orange zest, to decorate (optional)"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToSection",
+          "name": "Making the Shortbread",
+          "itemListElement": [
+            {
+              "@type": "HowToStep",
+              "text": "If using fresh cardamom, grind pods into a fine powder.",
+              "name": "If using fresh cardamom, grind pods into a fine powder.",
+              "url": "https://stateofdinner.com/cardamom-shortbread-cookies-recipe/#wprm-recipe-5107-step-0-0"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Beat butter, sugar, on low speed until the sugar is incorporated, and then increase to medium speed and continue to beat until creamed, about 30 seconds. Scrape the sides.",
+              "name": "Beat butter, sugar, on low speed until the sugar is incorporated, and then increase to medium speed and continue to beat until creamed, about 30 seconds. Scrape the sides.",
+              "url": "https://stateofdinner.com/cardamom-shortbread-cookies-recipe/#wprm-recipe-5107-step-0-1"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Add the flour and cardamom and mix on low speed until the dough comes together in medium-sized chunks and you do not see any flour streaks in the bowl. Do not overmix.",
+              "name": "Add the flour and cardamom and mix on low speed until the dough comes together in medium-sized chunks and you do not see any flour streaks in the bowl. Do not overmix.",
+              "url": "https://stateofdinner.com/cardamom-shortbread-cookies-recipe/#wprm-recipe-5107-step-0-2"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Press the dough together using a spatula or your hands, then turn onto a sheet of plastic wrap. Use the plastic wrap to help shape the dough into a disk. Wrap tightly with the plastic wrap and refrigerate for 30 minutes.",
+              "name": "Press the dough together using a spatula or your hands, then turn onto a sheet of plastic wrap. Use the plastic wrap to help shape the dough into a disk. Wrap tightly with the plastic wrap and refrigerate for 30 minutes.",
+              "url": "https://stateofdinner.com/cardamom-shortbread-cookies-recipe/#wprm-recipe-5107-step-0-3"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Preheat oven to 325 and line a baking sheet with parchment paper.",
+              "name": "Preheat oven to 325 and line a baking sheet with parchment paper.",
+              "url": "https://stateofdinner.com/cardamom-shortbread-cookies-recipe/#wprm-recipe-5107-step-0-4"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Remove dough from the refrigerator. Unwrap the dough and place it between two sheets of parchment paper. Roll about 1/3-inch thick, then cut out with cookie cutters. Place the cookies onto a parchment-lined plate and put in the freezer for 10-15 minutes.",
+              "name": "Remove dough from the refrigerator. Unwrap the dough and place it between two sheets of parchment paper. Roll about 1/3-inch thick, then cut out with cookie cutters. Place the cookies onto a parchment-lined plate and put in the freezer for 10-15 minutes.",
+              "url": "https://stateofdinner.com/cardamom-shortbread-cookies-recipe/#wprm-recipe-5107-step-0-5"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Transfer the dough onto your baking sheet and bake for 20-22 minutes, or until very lightly golden. Remove from the oven and cool for 5 minutes in the pan, then remove to a cooling rack to cool completely.",
+              "name": "Transfer the dough onto your baking sheet and bake for 20-22 minutes, or until very lightly golden. Remove from the oven and cool for 5 minutes in the pan, then remove to a cooling rack to cool completely.",
+              "url": "https://stateofdinner.com/cardamom-shortbread-cookies-recipe/#wprm-recipe-5107-step-0-6"
+            }
+          ]
+        },
+        {
+          "@type": "HowToSection",
+          "name": "Making the Glaze",
+          "itemListElement": [
+            {
+              "@type": "HowToStep",
+              "text": "Once the cookies have cooled, mix together 1 cup of powdered confectioner&#039;s sugar along with the orange juice and milk, until smooth.",
+              "name": "Once the cookies have cooled, mix together 1 cup of powdered confectioner&#039;s sugar along with the orange juice and milk, until smooth.",
+              "url": "https://stateofdinner.com/cardamom-shortbread-cookies-recipe/#wprm-recipe-5107-step-1-0"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Dip the cookies, top side-down, into the glaze. Then remove and turn top-side up. Sprinkle with zest, if desired. Set on a plate or cooling rack until the glaze has set.",
+              "name": "Dip the cookies, top side-down, into the glaze. Then remove and turn top-side up. Sprinkle with zest, if desired. Set on a plate or cooling rack until the glaze has set.",
+              "url": "https://stateofdinner.com/cardamom-shortbread-cookies-recipe/#wprm-recipe-5107-step-1-1"
+            }
+          ]
+        }
+      ],
+      "prepTime": "PT15M",
+      "cookTime": "PT20M",
+      "totalTime": "PT105M",
+      "recipeYield": [
+        "15"
+      ],
+      "recipeCategory": [
+        "Dessert"
+      ],
+      "recipeCuisine": [
+        "American",
+        "International"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "calories": "179 kcal",
+        "carbohydrateContent": "24 g",
+        "proteinContent": "2 g",
+        "fatContent": "12 g",
+        "saturatedFatContent": "8 g",
+        "cholesterolContent": "33 mg",
+        "sodiumContent": "109 mg",
+        "fiberContent": "1 g",
+        "sugarContent": "4 g",
+        "servingSize": "1 serving"
+      },
+      "image": [
+        "https://stateofdinner.com/wp-content/uploads/2020/12/cardamom-cookies-recipe-1-of-1.jpg",
+        "https://stateofdinner.com/wp-content/uploads/2020/12/cardamom-cookies-recipe-1-of-1-500x500.jpg",
+        "https://stateofdinner.com/wp-content/uploads/2020/12/cardamom-cookies-recipe-1-of-1-500x375.jpg",
+        "https://stateofdinner.com/wp-content/uploads/2020/12/cardamom-cookies-recipe-1-of-1-480x270.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://stateofdinner.com/wp-content/uploads/2020/12/cardamom-cookies-recipe-1-of-1.jpg",
+    "https://stateofdinner.com/wp-content/uploads/2020/12/cardamom-cookies-recipe-1-of-1-500x500.jpg",
+    "https://stateofdinner.com/wp-content/uploads/2020/12/cardamom-cookies-recipe-1-of-1-500x375.jpg",
+    "https://stateofdinner.com/wp-content/uploads/2020/12/cardamom-cookies-recipe-1-of-1-480x270.jpg"
+  ],
+  "page_text": "Share\nPin\nCardamom shortbread cookies boast an exotic warm flavor, balanced with a sweet, citrusy orange glaze. The cookies are buttery, tender, and melt-in-your-mouth delicious!\n★★★★★\n\"Best shortbread cookies I’ve tasted so far. They just crumble in the most delicate way in my mouth, so delicious.\"\n-Susy\nCardamom shortbread cookies are excellent when you want something a little extra special. They make a delicious addition to an assorted cookie tray, and are perfect for a wedding or baby shower!\nNote from Erin\nMy family was a little suspicious of these cookies at first, but after one bite, my husband exclaimed, \"These cookies are crave-worthy!\"\nOnce you taste them, I am sure you will agree! My kids would eat a whole tray of these cookies if I let them!\nIf you are adding these to a Christmas cookie tray, consider these other delightful cookies as well:\nIced Thumbprint Cookies\nBrown Butter Toffeedoodle Cookies\nSalted Caramel Brownie Cookies\nMarshmallow Chocolate Chip Cookies\nWhat is Cardamom?\nCardamom is a warm spice, with a strong, sweet flavor. It has a hint of citrus and herbs. The seed pods come from a plant closely related to the ginger and turmeric families. This spice is the main ingredient in chai, so if you like chai tea, you will love these cookies!\nCardamom can be found already ground, but I like to use freshly ground cardamom for the best flavor. Once it is ground, the oils start to dissipate, which weakens the flavor of the cardamom.\nI found cardamom pods in the spice section of my local grocery store, but if you have trouble locating them they can also be ordered through Amazon .\nIngredient Insights\nThe recipe card at the bottom of this post includes the complete list of ingredients, measurements, and instructions.\nThis recipe follows very closely with the formula for traditional shortbread cookies, which crumble as you bite into them, and then almost melt in your mouth.\nThe addition of the cardamom brings an unexpected warmth, and the orange glaze balances the cookie with a bright sweetness. Plus, it looks gorgeous!\nCardamom: Freshly grind your cardamom for the best flavor. You can use just the seeds inside the pod or grind the whole pod. There isn't a flavor difference with either method.\nConfectioner's Sugar: We use confectioner's sugar (also known as powdered sugar or icing sugar) versus granulated sugar in this recipe because it has cornstarch in it. This makes the cookies less crisp and more tender.\nButter: Soften your butter to room temperature so that it creams with the sugar! I use salted butter , but if you prefer to use unsalted then just add ½ teaspoon of salt to your recipe.\nAll-Purpose Flour: This flour is the ideal choice for shortbread cookies because it gives them their delicate crumbs without being too dense or too crumbly.\nStep-by-Step Instructions\nCream Butter\nUse butter that is softened, but not melted.\nCream the butter with the powdered sugar until it is smooth.\nPro Tip: The butter should be fully incorporated without chunks, but you do not want it as fluffy as when you make other types of cookies. Minimizing the air pockets helps produce a classic, dense shortbread.\nStir in Flour and Cardamom\nOnce the flour and cardamom are added, mix on low speed until the dough starts to come together. The mixture will still be crumbly, but in large chunks rather than small crumbs.\nPro Tip: It is important to mix the flour and cardamom in gently without adding too much air to the dough.\nRefrigerate\nForm the dough into a disk and refrigerate it for 30 minutes before rolling it out. If it gets too soft while you are rolling it out, stick it back in the refrigerator for a little bit.\nPro Tip: Think about your dough like butter (after all, that is a large part of what this dough is made of). If you touch soft butter then it will stick all over your hands. But you cannot roll out a stick of hard butter. The same is true for this dough. You want it to be cold enough that it isn't sticky, but not too cold.\nRoll and Cut\nRoll the dough ½-inch thick, then cut using your favorite dough cutter.\nGather the remaining dough and roll it out again until all of the dough has been used. Remember, you can refrigerate your dough again if it gets too warm.\nUse a small spatula to transfer the cut dough onto a parchment-lined plate and freeze for 10-15 minutes before baking.\nPro Tip: Freezing before baking allows the butter to harden so that the sugar and flour begin to bake before the butter melts. This keeps the dough from spreading too much.\nBake\nShortbread is cooked at 325°F which is a lower temperature than most other cookies.\nThis low temperature helps the cookies to cook all of the way through without browning too much. You want the cookies to just begin to turn golden.\nThis lower temperature also helps contribute to the wonderful shortbread texture, as it controls how the butter melts into the starch.\nGlaze (Optional)\nOnce the cookies have cooled completely, whisk together powdered sugar, orange juice, and milk.\nThe glaze can be drizzled over the top of the cookies, but I like to cover the entire top surface of the cookies by dipping them.\nGently place a cookie top-down into the glaze, then remove the cookie and let it drip. Turn the cookie over and set it on a plate or cooling rack.\nPro Tip: Wait to stack the cookies until the glaze has completely dried. Otherwise, they will stick together.\nKeep It Simple 🍃\nYou can also slice the dough instead of rolling and cutting! Simply roll the dough into a log. Refrigerate the log for at least an hour. When you are ready to bake, slice the dough into ½-inch disks.\nWANT TO SAVE THIS RECIPE?\nI’ll email it to you for later, and periodically send recipes and updates.\nRecipe\nCardamom Shortbread Cookies with Orange Glaze\nRecipe by: Erin Gierhart\nTender, buttery cookies are accented with the exotic spice of cardamom. An orange glaze balances these cookies with bright citrus.\n4.94 from 102 votes\nPrint Recipe Pin Recipe\nPrep Time 15 minutes mins\nCook Time 20 minutes mins\nRefrigeration Time 1 hour hr 10 minutes mins\nTotal Time 1 hour hr 45 minutes mins\nIngredients\n1x 2x 3x\nCardamom Shortbread\n▢ 1 cup ( 226 grams ) salted butter softened\n▢ ½ cup ( 60 grams ) powdered (confectioners) sugar\n▢ 1 teaspoons ( 2 grams ) freshly ground cardamom\n▢ 1 ¾ cups ( 219 grams ) all-purpose flour\nOrange Glaze\n▢ 1 cup ( 120 grams ) powdered (confectioners) sugar\n▢ 1 tablespoon ( 15 ml ) orange juice\n▢ 1 tablespoon ( 15 ml ) milk\n▢ orange zest, to decorate optional\nInstructions\nMaking the Shortbread\nIf using fresh cardamom, grind pods into a fine powder.\nBeat butter, sugar, on low speed until the sugar is incorporated, and then increase to medium speed and continue to beat until creamed, about 30 seconds. Scrape the sides.\n1 cup salted butter, ½ cup powdered (confectioners) sugar\nAdd the flour and cardamom and mix on low speed until the dough comes together in medium-sized chunks and you do not see any flour streaks in the bowl. Do not overmix.\n1 teaspoons freshly ground cardamom , 1 ¾ cups all-purpose flour\nPress the dough together using a spatula or your hands, then turn onto a sheet of plastic wrap. Use the plastic wrap to help shape the dough into a disk. Wrap tightly with the plastic wrap and refrigerate for 30 minutes.\nPreheat oven to 325 and line a baking sheet with parchment paper.\nRemove dough from the refrigerator. Unwrap the dough and place it between two sheets of parchment paper. Roll about ⅓-inch thick, then cut out with cookie cutters. Place the cookies onto a parchment-lined plate and put in the freezer for 10-15 minutes.\nTransfer the dough onto your baking sheet and bake for 20-22 minutes, or until very lightly golden. Remove from the oven and cool for 5 minutes in the pan, then remove to a cooling rack to cool completely.\nMaking the Glaze\nOnce the cookies have cooled, mix together 1 cup of powdered confectioner's sugar along with the orange juice and milk, until smooth.\n1 cup powdered (confectioners) sugar, 1 tablespoon orange juice, 1 tablespoon milk\nDip the cookies, top side-down, into the glaze. Then remove and turn top-side up. Sprinkle with zest, if desired. Set on a plate or cooling rack until the glaze has set.\norange zest, to decorate\nNotes\nShortbread cookies can be stored in an airtight container at room temperature for 7 days, in the refrigerator for 10 days, or in the freezer for up to 4 months.\nCourse Dessert\nCuisine American, International\nServings 15\nCalories 179 kcal\nNutrition\nCalories: 179 kcal | Carbohydrates: 24 g | Protein: 2 g | Fat: 12 g | Saturated Fat: 8 g | Cholesterol: 33 mg | Sodium: 109 mg | Potassium: 23 mg | Fiber: 1 g | Sugar: 4 g | Vitamin A: 378 IU | Vitamin C: 1 mg | Calcium: 8 mg | Iron: 1 mg\nThe nutritional facts provided are only estimates. The accuracy of the nutritional information for any recipe on this site is not guaranteed.\nTried this recipe? Leave a review! We love hearing your feedback!\nRecommended Recipes\nSoft Snickerdoodle Cookies Without Cream of Tartar\nButtermilk Spice Muffins Recipe\nCranberry Cream Cheese Bread (Loaf Style)\nBrioche French Toast Casserole with Bourbon Caramel Sauce\nComments\n4.94 from 102 votes ( 68 ratings without comment )\nLeave a Reply Cancel reply\nI made these yesterday and they were delicious! I ground cardomom pods and added a little cinnamon, allspice, nutmeg and ground ginger. For the glaze, I used Silk whipping cream and added about a tablespoon of ginger paste. They were so good. This recipe is a keeper!\nReply\nThanks for sharing, Dianne! Your additions sound amazing—such a warm and flavorful twist. I’m thrilled the recipe is a keeper for you. Happy baking!\nReply\nWonderful recipe, easy to follow 😊\nReply\nI’m so glad you enjoyed the recipe, Sylvia! Thank you for trying it and sharing your kind words.\nReply\nutterly delicious. thank you!\nReply\nI'm so glad you loved them, Michelle! Thank you for taking the time to share your feedback. It means a lot!\nReply\nBest shortbread cookies I’ve tasted so far. They melt in your mouth. The only thing I did differently was to add the orange zest to the glaze in lieu of sprinkling on top. They just crumble in the most delicate way in my mouth, so delicious.\nReply\nSuch a compliment, thank you so much, Susy!\nReply\nCan this dough be rolled into logs and turned into slice and bake cookies, instead of rolled and cut with cookie cutters? Or would that change the consistency? Thank you!\nReply\nYes, it sure can!\nReply\nLoved these! Definitely could have added more cardamom though. I couldn’t really taste it.\nReply\nIf your fresh caradamom is a coarser grind you'll need more than a teaspoon. Try measuring by weight instead of volume.\nReply\nthese cookies are FABULOUS!\nReply\nI’m so glad you loved them. Thanks for sharing!\nReply\nKiller shortbread cookie. For my freezer needed more like 20 minutes, 18 minutes in my oven. Used all orange juice and added the zest to the glaze. Frosted versus dipping. Made about 20-ish cookies for me. I'll make a square next time instead of a disc to facilitate cutting. Soooo good. Thank you. Great combination, cardamom and orange.\nReply\nLisa, I’m so glad you loved them and really appreciate you sharing what worked for you.\nReply\nThese were so delicious, I only wish I made a double batch!\nI used cardamom chips, as that’s what I had. I ground them up.\nIf using pods, do you use entire pod or just seeds?\nThanks for a great recipe!\nReply\nHi Virginia! I’m so happy you loved them. I usually grind the whole pod, because it's quick and the flavor difference is subtle. For the most concentrated cardamom flavor, use just the seeds.\nReply\nThese are fabulous. I did add a tablespoon of orange zest to the cookie dough for more orange flavor. Some of the best cookies I have ever made.\nReply\nThat's wonderful, Kathy! Thank you so much for sharing your experience!\nReply\nWonderful recipe, very exotic but sweet. I made them once and would like to make them again but want to freeze the dough one month ahead, can I do this?\nReply\nYes, you sure can!\nReply\nThese look delicious! Do you think they would do well in a cookie box that is being mailed?\nReply\nYes, provided it has sufficient package cushioning. The icing dries so they are fine being stacked, and the cookie is not crumbly, so they are a good option for shipping.\nReply\nThese are a lovely cookie. I rolled the dough and sliced it once chilled. I did not have fresh cardamom, so I think I'd have like a bit more... Next time!\nReply\nThanks, Shelly! I'm so glad you enjoyed them!\nReply\n« Older Comments",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://stateofdinner.com/cardamom-shortbread-cookies-recipe/"
+}

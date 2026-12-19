@@ -1,0 +1,127 @@
+{
+  "recipe_id": "763dd740355141dc",
+  "source_url": "https://thewholecook.com/healthy-chocolate-chip-oat-bars/",
+  "boards": [
+    "Healthy Food"
+  ],
+  "pins": [
+    {
+      "board": "Healthy Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909840387415/",
+      "pin_title": "This may contain: healthy chocolate chip oatmeal bars stacked on top of each other with text overlay"
+    }
+  ],
+  "collected_at": "2026-12-19T05:55:36.561261+00:00",
+  "page_title": "Healthy Chocolate Chip Oatmeal Bars - The Whole Cook",
+  "publisher": "The Whole Cook",
+  "canonical_hint": "https://thewholecook.com/healthy-chocolate-chip-oat-bars/",
+  "recipe_data": [
+    {
+      "name": "Healthy Chocolate Chip Oatmeal Bars",
+      "description": "These chocolate chip oatmeal bars are thick, chewy, and made with surprisingly healthy ingredients. You&#39;ll love every chocolatey bite of this sweet dessert or snack!",
+      "author": {
+        "@id": "https://thewholecook.com/#/schema/person/7cab29cb1b2145ee8e72f723fb65317f"
+      },
+      "recipeIngredient": [
+        "2 cups quick cooking oats",
+        "1 teaspoon baking powder",
+        "1 egg",
+        "¾ cup any nut butter (Almond, peanut, or cashew butter are all great options. I use almond butter made with only almonds.)",
+        "¾ cup pure maple syrup or honey (I use pure maple syrup.)",
+        "1 teaspoon vanilla extract",
+        "¾ cup dark chocolate or semi sweet chocolate chips",
+        "To top: flaky salt (I use Maldon Sea Salt Flakes.)"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Preheat oven to 350 degrees.",
+          "name": "Preheat oven to 350 degrees.",
+          "url": "https://thewholecook.com/healthy-chocolate-chip-oat-bars/#wprm-recipe-34031-step-0-0"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Line an 8 x 8 baking dish with parchment paper.",
+          "name": "Line an 8 x 8 baking dish with parchment paper.",
+          "url": "https://thewholecook.com/healthy-chocolate-chip-oat-bars/#wprm-recipe-34031-step-0-1"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "In a large bowl stir together the oats and baking powder.",
+          "name": "In a large bowl stir together the oats and baking powder.",
+          "url": "https://thewholecook.com/healthy-chocolate-chip-oat-bars/#wprm-recipe-34031-step-0-2"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "In a separate bowl whisk the egg. Then stir in the nut butter, pure maple syrup or honey, and vanilla.",
+          "name": "In a separate bowl whisk the egg. Then stir in the nut butter, pure maple syrup or honey, and vanilla.",
+          "url": "https://thewholecook.com/healthy-chocolate-chip-oat-bars/#wprm-recipe-34031-step-0-3"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Add wet ingredients to the bowl with the dry ingredients and stir until well combined. Stir in ½ cup of the chocolate chips.",
+          "name": "Add wet ingredients to the bowl with the dry ingredients and stir until well combined. Stir in ½ cup of the chocolate chips.",
+          "url": "https://thewholecook.com/healthy-chocolate-chip-oat-bars/#wprm-recipe-34031-step-0-4"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Spread the mixture in the parchment paper lined baking dish. Press the remaining ¼ cup chocolate chips into the top of the bars.",
+          "name": "Spread the mixture in the parchment paper lined baking dish. Press the remaining ¼ cup chocolate chips into the top of the bars.",
+          "url": "https://thewholecook.com/healthy-chocolate-chip-oat-bars/#wprm-recipe-34031-step-0-5"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Bake for 30 min. Remove from the oven and top with flaky salt immediately. Allow to cool completely before slicing into 9 squares. Enjoy or refrigerate to serve later!",
+          "name": "Bake for 30 min. Remove from the oven and top with flaky salt immediately. Allow to cool completely before slicing into 9 squares. Enjoy or refrigerate to serve later!",
+          "url": "https://thewholecook.com/healthy-chocolate-chip-oat-bars/#wprm-recipe-34031-step-0-6"
+        }
+      ],
+      "prepTime": "PT10M",
+      "cookTime": "PT30M",
+      "totalTime": "PT40M",
+      "recipeYield": [
+        "9",
+        "9 bars"
+      ],
+      "recipeCategory": [
+        "Dessert",
+        "Snack"
+      ],
+      "recipeCuisine": [
+        "Sugar Free",
+        "Vegetarian"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "servingSize": "1 bar",
+        "calories": "356 kcal",
+        "carbohydrateContent": "43 g",
+        "proteinContent": "9 g",
+        "fatContent": "18 g",
+        "saturatedFatContent": "6 g",
+        "transFatContent": "0.002 g",
+        "cholesterolContent": "18 mg",
+        "sodiumContent": "75 mg",
+        "fiberContent": "4 g",
+        "sugarContent": "22 g",
+        "unsaturatedFatContent": "10 g"
+      },
+      "image": [
+        "https://thewholecook.com/wp-content/uploads/2023/07/Healthy-Chocolate-Chip-Oat-Bars-8.jpg",
+        "https://thewholecook.com/wp-content/uploads/2023/07/Healthy-Chocolate-Chip-Oat-Bars-8-500x500.jpg",
+        "https://thewholecook.com/wp-content/uploads/2023/07/Healthy-Chocolate-Chip-Oat-Bars-8-500x375.jpg",
+        "https://thewholecook.com/wp-content/uploads/2023/07/Healthy-Chocolate-Chip-Oat-Bars-8-480x270.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://thewholecook.com/wp-content/uploads/2023/07/Healthy-Chocolate-Chip-Oat-Bars-8.jpg",
+    "https://thewholecook.com/wp-content/uploads/2023/07/Healthy-Chocolate-Chip-Oat-Bars-8-500x500.jpg",
+    "https://thewholecook.com/wp-content/uploads/2023/07/Healthy-Chocolate-Chip-Oat-Bars-8-500x375.jpg",
+    "https://thewholecook.com/wp-content/uploads/2023/07/Healthy-Chocolate-Chip-Oat-Bars-8-480x270.jpg"
+  ],
+  "page_text": "Jump to Recipe Rate Recipe\nThis post may contain affiliate links. Please read our disclosure policy .\nThese chocolate chip oatmeal bars are thick, chewy, and made with wholesome ingredients. You’ll love every chocolatey bite of this sweet dessert or healthy snack!\nChocolate lovers, get excited. These Healthy Chocolate Chip Oatmeal Bars are truly obsession worthy and I’m officially the president of their fan club. As the president it’s my duty to make sure you know how incredibly rich and yummy these are. Plus they’re so incredibly easy to make.\nWe’re using quick cooking oats in these bars to achieve the perfect chewy bite. Don’t you worry, there are also lots of gooey chocolate chips. The key to that balance of sweet and savory is a sprinkle of flaky salt on top as soon as these beauties come out of the oven.\nYou won’t need to use a food processor or stand mixer to create these healthy oatmeal bars. Just a few ingredients and a large mixing bowl will do the job. In fact this is a great way to get your children involved in cooking. My 9 year old loves making this healthy dessert with me.\nMake these delicious bars for parties, potlucks, or just a special treat for the family. Or make them just for you. That’s also highly encouraged. Fair warning: These bars disappear fast so if you’re sharing, snag a few for yourself immediately. You can even serve these up as a quick breakfast because the ingredients are so good! The whole family will get excited for that on busy mornings!\nIngredients for Healthy Chocolate Chip Oatmeal Bars\nQuick cooking oats: Quick cooking oats are steamed for longer than old fashioned oats (also called rolled oats) when processed and they’re smaller. This means they get softer faster and create a chewy texture that’s so satisfying in these oatmeal bars.\nBaking powder: Baking powder helps to create air bubbles during the baking process which gives us a lighter finished texture.\nEgg: The egg helps keep the chocolate chip oatmeal bars moist.\nNut butter: You can use whatever nut butter you prefer in these bars. Almond butter, peanut butter, and cashew butter are great options. I personally use an almond butter that’s made with just almonds. Whichever nut butter you include, be sure to stir it well before incorporating it into the recipe.\nPure maple syrup or honey: Both pure maple syrup or honey can be used to sweeten these bars. No refined sugar (like white sugar, brown sugar, or coconut sugar) is used at all! You can find more information on why I recommend pure maple syrup or honey below.\nVanilla extract: Vanilla extract is a must in so many desserts. It doesn’t take much to make a big difference!\nDark chocolate or semi sweet chocolate chips: Feel free to use dark chocolate or semi sweet chocolate chips. Both work beautifully here.\nFlaky salt for topping: Don’t skimp on the salt! A sprinkle of flaky salt balances out the sweetness of these bars perfectly. Maldon is the brand I buy and use to top baked goods like these bars.\nHow to Make Healthy Chocolate Chip Oatmeal Bars\nTo make these bars, we’ll start by stirring together the dry ingredients in a large bowl. Then stir in the wet ingredients (whisked egg, nut butter, pure maple syrup or honey, and vanilla). Stir in 1/2 cup of the chocolate chips.\nSpread the mixture in an even layer in a parchment paper lined baking dish. Press the remaining 1/4 cup chocolate chips into the top of the bars.\nBake and top with flaky sea salt. Cut into bars and enjoy!\nCan You Use Rolled Oats Instead of Quick Cooking Oats?\nI’ve tested these bars with both old fashioned rolled oats and quick cooking oats. There’s a definite difference in the texture of the finished bars.\nQuick oats have been steamed for longer and are smaller. This means they can break down faster when you cook with them so they meld with the nut butter to create a really satisfying chewy texture. When testing this recipe with rolled oats I felt the finished bars were just a little too crunchy for my liking. I recommend sticking with quick cooking oats for this particular recipe.\nPure Maple Syrup vs Pancake Syrup\nPure maple syrup is made from 100% maple sap that’s been boiled down to a thicker consistency. Regular pancake syrup (often called maple syrup too) is usually some combination of corn syrup, maple flavoring, sugar, and other artificial flavorings.\nI love pure maple syrup as my sweetener of choice in lots of baked goods. It adds just the right amount of sweetness, doesn’t overpower the dish, and is made with just that one ingredient (maple syrup)!\nPure Maple Syrup vs Honey as a Sweetener\nYou can use pure maple syrup or honey in these chocolate chip oatmeal bars and lots of other sweet treats. But let’s discuss the differences between the two:\nPure maple syrup has a teeny tiny edge over honey when it comes to nutrition (but not much). It’s lower in calories (52 vs 64 calories in each tablespoon) and sugar. Pure maple syrup also has more micronutrients (including calcium, manganese, zinc, and riboflavin) and possesses antioxidants.\nHoney has less fat and sodium than pure maple syrup. Honey is also thought to have antibacterial properties.\nBoth pure maple syrup and honey have anti-inflammatory properties. Both have a lower glycemic index than sugar which means they won’t spike your blood sugar levels as quickly.\nUltimately these are two deliciously great natural options to use for sweetening baked goods, savory dishes, and drinks. Of course, it’s recommended to incorporate any sweetener into your diet in moderation.\nHow to Store These Oat Bars\nFor the perfect texture and chewiness I recommend storing these in an airtight container in the refrigerator. They’ll remain good for up to 7 days. I do not recommend storing these baked oatmeal bars at room temperature.\nYou can also freeze these bars if you like. Once cooled completely, cut into squares and then store in a freezer-safe container in the freezer for up to 2 months. Thaw when you’re ready to enjoy!\nMore recipes like this:\nGluten Free Chocolate Chip Mug Cake\nGluten Free Chocolate Mug Cake\nCookie Dough Bars (Grain + Egg Free)\nEasy 4-Ingredient Almond Butter Cups\nGrain Free Cookie Dough Bites\nGrain Free One Bowl Brownies\nGrain Free Chocolate Chip Banana Bread\n5 from 4 votes\nHealthy Chocolate Chip Oatmeal Bars\nBy Christina\nThese chocolate chip oatmeal bars are thick, chewy, and made with surprisingly healthy ingredients. You'll love every chocolatey bite of this sweet dessert or snack!\nPrep: 10 minutes mins\nCook: 30 minutes mins\nTotal: 40 minutes mins\nServings: 9 bars\nSave Recipe Saved Print Recipe Pin Recipe Rate Recipe\nIngredients\n1x 2x 3x\n▢ 2 cups quick cooking oats\n▢ 1 teaspoon baking powder\n▢ 1 egg\n▢ ¾ cup any nut butter , Almond, peanut, or cashew butter are all great options. I use almond butter made with only almonds.\n▢ ¾ cup pure maple syrup or honey , I use pure maple syrup.\n▢ 1 teaspoon vanilla extract\n▢ ¾ cup dark chocolate or semi sweet chocolate chips\n▢ To top: flaky salt , I use Maldon Sea Salt Flakes.\nInstructions\nPreheat oven to 350 degrees.\nLine an 8 x 8 baking dish with parchment paper.\nIn a large bowl stir together the oats and baking powder.\nIn a separate bowl whisk the egg. Then stir in the nut butter, pure maple syrup or honey, and vanilla.\nAdd wet ingredients to the bowl with the dry ingredients and stir until well combined. Stir in ½ cup of the chocolate chips.\nSpread the mixture in the parchment paper lined baking dish. Press the remaining ¼ cup chocolate chips into the top of the bars.\nBake for 30 min. Remove from the oven and top with flaky salt immediately. Allow to cool completely before slicing into 9 squares. Enjoy or refrigerate to serve later!\nVideo\nNutrition\nServing: 1 bar , Calories: 356 kcal , Carbohydrates: 43 g , Protein: 9 g , Fat: 18 g , Saturated Fat: 6 g , Polyunsaturated Fat: 3 g , Monounsaturated Fat: 7 g , Trans Fat: 0.002 g , Cholesterol: 18 mg , Sodium: 75 mg , Potassium: 382 mg , Fiber: 4 g , Sugar: 22 g , Vitamin A: 28 IU , Vitamin C: 0.1 mg , Calcium: 184 mg , Iron: 2 mg\nNutrition information is automatically calculated, so should only be used as an approximation.\nLike this? Leave a comment below!\nShare the Love:\nDF Dairy Free GF Gluten Free LC Low Carb W Whole30 Q Quick P Paleo\nEasy Homemade Italian Dressing\nDF Dairy Free GF Gluten Free W Whole30 Q Quick\nGround Turkey and Potato Skillet\nDF Dairy Free GF Gluten Free LC Low Carb W Whole30 Q Quick P Paleo\nNo Bean 30 Minute Chili\nDF Dairy Free GF Gluten Free LC Low Carb W Whole30 Q Quick P Paleo\nEasy Ground Turkey and Zucchini Skillet\n5 from 4 votes\nLeave a comment Cancel reply\n4 Comments\nThese bars are sooo delicious! I made two batches today, one for me using espresso chocolate chips and a second batch using semi-sweet for a family member on bedrest. I hope she and her family enjoys them as much as I do!!!\nReply\nI used 2 spoonfuls of vanilla whole milk yogurt bc I didn’t have vanilla extract\nThey came out wonderful\nAlso added toasted coconut and cashews alongside the chocolate chips\nIf I make them again I’d press them down in my baking dish a little more as they were taller and crumbly than I expected I think I didn’t pat them down enough\nFlavor was wonderful\nReply\nI used old fashion oats, peanut butter and honey. Melt in your mouth delicious!! I didn’t feel that the old fashioned oats made any difference in this recipe with the ingredients I used. Thank you for posting and I look forward to experimenting but I have to admit, I really don’t want to make any changes since they were so good.\nReply\nIf you are trying to eat healthy and just need some thing every once in a while these are perfect. I still have to watch myself because they’re so addicting. I think I like them better cold even! I made them for friends and they loved them too!\nReply",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://thewholecook.com/healthy-chocolate-chip-oat-bars/"
+}

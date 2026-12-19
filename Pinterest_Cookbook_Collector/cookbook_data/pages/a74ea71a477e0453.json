@@ -1,0 +1,146 @@
+{
+  "recipe_id": "a74ea71a477e0453",
+  "source_url": "https://www.theovenlight.net/2019/01/healthy-chicken-rice-bake-weeknight-meal/",
+  "boards": [
+    "Food"
+  ],
+  "pins": [
+    {
+      "board": "Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909840841530/",
+      "pin_title": "This may contain: two images showing how to make salsa verde chicken and rice bake"
+    }
+  ],
+  "collected_at": "2026-12-19T05:54:19.198687+00:00",
+  "page_title": "Healthy Chicken and Rice Bake with Salsa Verdemenu iconsearch icon",
+  "publisher": "",
+  "canonical_hint": "https://www.theovenlight.net/2019/01/healthy-chicken-rice-bake-weeknight-meal/",
+  "recipe_data": [
+    {
+      "name": "Salsa Verde Chicken and Rice Bake",
+      "description": "Make this the night before and put it in the fridge for a super easy weeknight meal.",
+      "author": {
+        "@type": "Person",
+        "name": "Amy",
+        "url": "http://www.theovenlight.net"
+      },
+      "recipeIngredient": [
+        "2-3 chicken breasts or chicken thighs (About 1.5 pounds)",
+        "2 1/2 cups uncooked brown rice",
+        "1 cup salsa verde (divided)",
+        "4 ounces cream cheese (or plain yogurt)",
+        "2 tablespoons taco seasoning",
+        "1 15 ounce can black beans (or pinto beans)",
+        "1 16 ounce bag of shredded Mexican cheese blend",
+        "salt and pepper to taste",
+        "garnish with cilantro, avocado and more salsa verde"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Cook brown rice according to package instructions.&nbsp;",
+          "name": "Cook brown rice according to package instructions.&nbsp;",
+          "url": "https://www.theovenlight.net/2019/01/healthy-chicken-rice-bake-weeknight-meal/#wprm-recipe-1175-step-0-0"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Preheat oven to 350 degrees F. Place chicken breasts in baking pan and pour 1/2 C of salsa verde over chicken",
+          "name": "Preheat oven to 350 degrees F. Place chicken breasts in baking pan and pour 1/2 C of salsa verde over chicken",
+          "url": "https://www.theovenlight.net/2019/01/healthy-chicken-rice-bake-weeknight-meal/#wprm-recipe-1175-step-0-1"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Bake chicken until center reads 165 degrees F, or about 25 minutes. Once done, remove chicken from oven and let rest 10 minutes. With 2 forks, shred the chicken then set aside. Leave oven on.",
+          "name": "Bake chicken until center reads 165 degrees F, or about 25 minutes. Once done, remove chicken from oven and let rest 10 minutes. With 2 forks, shred the chicken then set aside. Leave oven on.",
+          "url": "https://www.theovenlight.net/2019/01/healthy-chicken-rice-bake-weeknight-meal/#wprm-recipe-1175-step-0-2"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Lightly spray bottom and sides of a 9\"x13\" casserole dish and set aside",
+          "name": "Lightly spray bottom and sides of a 9\"x13\" casserole dish and set aside",
+          "url": "https://www.theovenlight.net/2019/01/healthy-chicken-rice-bake-weeknight-meal/#wprm-recipe-1175-step-0-3"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "To the rice add: 1/2 C salsa verde, cream cheese, taco seasoning, black beans and shredded chicken. Taste, add salt and pepper if needed.",
+          "name": "To the rice add: 1/2 C salsa verde, cream cheese, taco seasoning, black beans and shredded chicken. Taste, add salt and pepper if needed.",
+          "url": "https://www.theovenlight.net/2019/01/healthy-chicken-rice-bake-weeknight-meal/#wprm-recipe-1175-step-0-4"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Place rice mixture into greased casserole dish and evenly spread cheese over top.&nbsp;",
+          "name": "Place rice mixture into greased casserole dish and evenly spread cheese over top.&nbsp;",
+          "url": "https://www.theovenlight.net/2019/01/healthy-chicken-rice-bake-weeknight-meal/#wprm-recipe-1175-step-0-5"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Place in oven for 20 minutes or until cheese is fully melted and dish is heated through.",
+          "name": "Place in oven for 20 minutes or until cheese is fully melted and dish is heated through.",
+          "url": "https://www.theovenlight.net/2019/01/healthy-chicken-rice-bake-weeknight-meal/#wprm-recipe-1175-step-0-6"
+        },
+        {
+          "@type": "HowToSection",
+          "name": "Make Ahead",
+          "itemListElement": [
+            {
+              "@type": "HowToStep",
+              "text": "If you want to make this ahead of time, prepare completely, just don't bake. Cover with foil and place in the fridge until ready to bake.&nbsp;",
+              "name": "If you want to make this ahead of time, prepare completely, just don't bake. Cover with foil and place in the fridge until ready to bake.&nbsp;",
+              "url": "https://www.theovenlight.net/2019/01/healthy-chicken-rice-bake-weeknight-meal/#wprm-recipe-1175-step-1-0"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Preheat oven to 350°. Keep casserole covered in foil and bake 25 minutes. Remove foil and bake an additional 20 minutes until cheese is melted and dish is heated through.",
+              "name": "Preheat oven to 350°. Keep casserole covered in foil and bake 25 minutes. Remove foil and bake an additional 20 minutes until cheese is melted and dish is heated through.",
+              "url": "https://www.theovenlight.net/2019/01/healthy-chicken-rice-bake-weeknight-meal/#wprm-recipe-1175-step-1-1"
+            }
+          ]
+        }
+      ],
+      "prepTime": "PT40M",
+      "cookTime": "PT20M",
+      "totalTime": "PT60M",
+      "recipeYield": [
+        "8",
+        "8 servings"
+      ],
+      "recipeCategory": [
+        "Main Course"
+      ],
+      "recipeCuisine": [
+        "Mexican"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "carbohydrateContent": "48 g",
+        "proteinContent": "17 g",
+        "fatContent": "8 g",
+        "saturatedFatContent": "4 g",
+        "transFatContent": "0.01 g",
+        "cholesterolContent": "51 mg",
+        "sodiumContent": "658 mg",
+        "fiberContent": "2 g",
+        "sugarContent": "2 g",
+        "calories": "344 kcal",
+        "unsaturatedFatContent": "3 g",
+        "servingSize": "1 serving"
+      },
+      "image": [
+        "https://www.theovenlight.net/wp-content/uploads/2019/01/DSC_0001.jpg",
+        "https://www.theovenlight.net/wp-content/uploads/2019/01/DSC_0001-500x500.jpg",
+        "https://www.theovenlight.net/wp-content/uploads/2019/01/DSC_0001-500x375.jpg",
+        "https://www.theovenlight.net/wp-content/uploads/2019/01/DSC_0001-480x270.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://www.theovenlight.net/wp-content/uploads/2019/01/DSC_0001.jpg",
+    "https://www.theovenlight.net/wp-content/uploads/2019/01/DSC_0001-500x500.jpg",
+    "https://www.theovenlight.net/wp-content/uploads/2019/01/DSC_0001-500x375.jpg",
+    "https://www.theovenlight.net/wp-content/uploads/2019/01/DSC_0001-480x270.jpg"
+  ],
+  "page_text": "Necessity is the mother of invention... and also great new recipes! I avoid taking my kids to the store with me like the plague (anyone else?), so over Christmas break, I threw together this healthy chicken and rice bake with what I could find in my freezer and cupboards. And oh my goodness, it came out so delicious! The whole family loved it, and I've already made it many many more times! And the best part is that you probably already have the ingredients in your pantry too!\nJump to Recipe\nIngredients for chicken and rice casserole\nChicken Breasts — Baked and shredded. Or my favorite shortcut is to use a baked whole chicken from the deli section of the grocery store or Costco. Feel free to use chicken thighs if you prefer.\nUncooked Brown Rice — Brown rice adds a lovely texture and flavor, but white rice can be substituted as well.\nSalsa Verde — This is where a lot of flavor comes from, so choose your favorite salsa verde, or try your hand at homemade salsa verde !\nCream Cheese — Adds a great tartness to balance the salsa. But yogurt or sour cream can be used as well.\nTaco Seasoning — I like to pick up a big container of this seasoning mix, but it's really easy to make your own taco seasoning too!\nBlack Beans — Pinto or white beans would be delicious in this recipe too.\nShredded Mexican Cheese Blend — Tastes great with whatever cheese you have on hand. I especially like Monterey Jack.\nHow to make salsa verde rice bake\nCook the brown rice according to package directions. Set aside.\nIf you're baking your own chicken, preheat oven to 350°F. Place breasts in baking dish and cover with ½ cup salsa verde.\nBake chicken until cooked through (165°F in the center). Remove and allow to rest for 10 minutes. Once cooled, shred the chicken with 2 forks.\nLightly spray a 9\"x13\" baking dish with nonstick spray. Set aside.\nTo the rice, add ½ cup salsa verde, cream cheese, taco seasoning, black beans and shredded chicken. Taste and add salt and pepper if needed.\nPour mixture into baking dish and then generously cover with shredded cheese.\nBake for 20-25 minutes until heated through and cheese is fully melted.\nRemove and add cilantro, avocado, sour cream or hot sauce if you'd like! I love lots of toppings on this recipe. So amazing and so simple!\nThe best part of this recipe is that you can make this entire recipe ahead of time and just cover with foil before baking.\nsimplicity is king for weeknight dinner\nI'm not typically a big fan of casseroles (which is why I cleverly call it a \"bake\"). But I willingly jump on board when it means I can make it ahead of time, it's really inexpensive, it tastes this good, it's healthy AND it's super easy!\nThat's the ultimate recipe for me. And who doesn't love chicken and rice? Especially with some salsa verde, YUM!\nYou can completely prepare this recipe the night before and just cover with foil and throw in the fridge. That way, when you get home from a long day at the office (or a long day taking care of the kids), this meal is ready to go after just a few minutes in the oven.\nBy far, this is the easiest way to prepare a delicious weeknight meal!\ntry this recipe with other add-ins & toppings\nWhen you throw this recipe together, consider using a roast chicken to make it even quicker. And I think it would also be amazing with roasted vegetables or go the other way with a lean chopped steak.\nBest Mexican Casserole Toppings\nAvocado or Guacamole — I am the only avocado lover in my family (blasphemy, I know), so I buy the individual servings of mashed avocado from the grocery store or Costco so I can add it whenever I want without wasting a whole avocado or a large container of guacamole.\nCilantro — I LOVE cilantro, but I'm empathetic to those who dislike it, so I like to serve this on the side, rather than IN the casserole.\nSour Cream — I recently found a lactose free sour cream at the grocery store and I'm putting it on everything! Great way to cut back on the lactose if you're sensitive, like me.\nChopped Tomatoes — Add more of the healthy stuff!\nBlack Olives — I keep a can of sliced black olives on hand to throw on top of recipes like this.\nMore Salsa — Use any flavor you like on top.\nTapatio — If you love hot sauce, you're probably familiar with Tapatio. It happens to be one of our family favorites, however, use your favorite hot sauce to kick up the heat.\nHow to store mexican chicken casserole\nRefrigerate any leftovers in the refrigerator in an airtight container for up to 4 days. According to the USDA , chicken will keep fresh in the refrigerator for 3-4 days after cooked.\nCan I freeze this rice bake?\nYes! This casserole can be assembled ahead of time and frozen. Simply use a foil baking dish. Or line a 9x13 baking dish with foil, leaving an overhang around the edges to easily remove casserole after frozen.\nDairy products do not freeze well in a casserole. So DO NOT INCLUDE CREAM CHEESE AND CHEESE BLEND if freezing . Once thawed, the cream cheese can be added before baking. All other ingredients will freeze well. For more information on freezing casseroles, check out this in-depth article from All Recipes .\nMake recipe through step 6 (omitting dairy ingredients), then instead of baking the casserole, cover tightly with saran wrap and foil. Casserole will stay fresh for up to 6 months, but will taste best after 3 months.\nTo cook from frozen, allow to safely thaw overnight in the refrigerator, then add cream cheese or dairy substitute, cover with cheese and bake as directed below.\nSalsa Verde Chicken and Rice Bake\nMake this the night before and put it in the fridge for a super easy weeknight meal.\nTotal Time: 1 hour hour\nServings: 8 servings\nPRINT RECIPE PIN RECIPE\nIngredients\n2-3 chicken breasts or chicken thighs About 1.5 pounds\n2 ½ cups uncooked brown rice\n1 cup salsa verde divided\n4 ounces cream cheese or plain yogurt\n2 tablespoons taco seasoning\n1 15 ounce can black beans or pinto beans\n1 16 ounce bag of shredded Mexican cheese blend\nsalt and pepper to taste\ngarnish with cilantro, avocado and more salsa verde\nInstructions\nCook brown rice according to package instructions.\nPreheat oven to 350 degrees F. Place chicken breasts in baking pan and pour ½ C of salsa verde over chicken\nBake chicken until center reads 165 degrees F, or about 25 minutes. Once done, remove chicken from oven and let rest 10 minutes. With 2 forks, shred the chicken then set aside. Leave oven on.\nLightly spray bottom and sides of a 9\"x13\" casserole dish and set aside\nTo the rice add: ½ C salsa verde, cream cheese, taco seasoning, black beans and shredded chicken. Taste, add salt and pepper if needed.\nPlace rice mixture into greased casserole dish and evenly spread cheese over top.\nPlace in oven for 20 minutes or until cheese is fully melted and dish is heated through.\nMake Ahead\nIf you want to make this ahead of time, prepare completely, just don't bake. Cover with foil and place in the fridge until ready to bake.\nPreheat oven to 350°. Keep casserole covered in foil and bake 25 minutes. Remove foil and bake an additional 20 minutes until cheese is melted and dish is heated through.\nNutrition\nServing: 0 g | Calories: 344 kcal | Carbohydrates: 48 g | Protein: 17 g | Fat: 8 g | Saturated Fat: 4 g | Polyunsaturated Fat: 1 g | Monounsaturated Fat: 2 g | Trans Fat: 0.01 g | Cholesterol: 51 mg | Sodium: 658 mg | Potassium: 445 mg | Fiber: 2 g | Sugar: 2 g | Vitamin A: 443 IU | Vitamin C: 2 mg | Calcium: 38 mg | Iron: 1 mg\nMore Dinner Recipes\nMediterranean Vegetable Pie | Make Ahead Recipe\nSuper Greens Pesto | Kale, Spinach and Basil\nGluten Free Potato Soup\nDouble Decker Tacos\nReader Interactions\nComments\nCan you use rotisserie chicken to cut down on the cooking time/ length instead of cooking the chicken yourself?\nReply\nAbsolutely! Simply shred the rotisserie chicken and mix it in about ½ cup of salsa verde and then continue on with the recipe. Enjoy!\nReply\nI made this for my family last night and it was easy to make and delicious!! Thanks for the recipe!\nReply\nCan I use white rice instead of brown? That’s all I have on hand. Thanks!\nReply\nYes! Enjoy!\nReply\nHow many pounds is two chicken breasts? One or two pounds? They come in all sizes depending on the brand.\nReply\nGreat question! A chicken breast from the butcher is typically 8oz or 1/2 lb. This recipe is based on that measurement, so about 1 pound of chicken would be the right amount. Enjoy!\nReply\nCan this be a freezer meal as well?\nReply\nI haven't tried this as a freezer meal, but I don't see any reason why not. I wouldn't freeze any longer than one month, as rice does not taste as good in the freezer beyond 30 days. Let me know if you try it!\nReply\nJust to be clear..we are NOT fulling making the rice?\nReply\nThe rice should be fully cooked before using in the recipe. The measurement is done in uncooked rice just so its clear how much to cook. Cheers!\nReply\nJust canned some salsa verde. This was prepped Sunday and tasted great after a hard Monday.\nReply\nHow spicy is Salsa Verde? This looks great to me, but my husband can t eat a lot of spicy things. I ve never tried Salsa Verde before. Thanks for all the great recipes!\nReply\nSalsa verde is usually very mild. I don't like a lot of spice either, and this is more smoky sweet, no real spice to it. My husband pours lots of tapatio on top because he likes to add spice to this meal. I hope you both enjoy!\nReply\nI decreased rice by half, added 1/4 c more salsa and 1 T more taco seasoning.\nReply\nSounds great! Thank you for trying my recipe!\nReply\nDo you drain the can of black beans??? Thanks 🙂\nReply\nYes!\nReply\n4.56 from 38 votes ( 38 ratings without comment )\nLeave a Reply Cancel reply\nThis site uses Akismet to reduce spam. Learn how your comment data is processed.",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://www.theovenlight.net/2019/01/healthy-chicken-rice-bake-weeknight-meal/"
+}

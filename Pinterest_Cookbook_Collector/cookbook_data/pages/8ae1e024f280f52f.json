@@ -1,0 +1,128 @@
+{
+  "recipe_id": "8ae1e024f280f52f",
+  "source_url": "https://www.recipetineats.com/spiral-sweet-potato-bake/",
+  "boards": [
+    "Food"
+  ],
+  "pins": [
+    {
+      "board": "Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909839666843/",
+      "pin_title": "This may contain: baked sweet potatoes in a cast iron skillet with rosemary sprigs on top"
+    }
+  ],
+  "collected_at": "2026-12-19T05:54:36.378022+00:00",
+  "page_title": "Spiral Sweet Potato Bake - RecipeTin Eats",
+  "publisher": "RecipeTin Eats",
+  "canonical_hint": "https://www.recipetineats.com/spiral-sweet-potato-bake/",
+  "recipe_data": [
+    {
+      "name": "Sweet Potato Bake",
+      "description": "Recipe video above. Meet your new favourite sweet potato recipe! Set in a mesmerising ringed pattern, this Sweet Potato Bake is simple to make, eye-catching and tastes even better than it looks. Here&#039;s an excellent, special occasion-worthy side dish that&#039;s still easy enough for dinner tonight!",
+      "author": {
+        "@id": "https://www.recipetineats.com/#/schema/person/1684e6a75e9f91ae2e33ca2de95b47e2"
+      },
+      "recipeIngredient": [
+        "1.25 kg / 2.5 lb  4 -5 sweet potatoes",
+        "30g / 2 tbsp   unsalted butter (, melted)",
+        "2  garlic cloves (, finely minced)",
+        "2 tbsp olive oil (, plus a little extra for brushing the skillet)",
+        "3/4 tsp kosher / cooking salt",
+        "1/4 tsp black pepper",
+        "1 tbsp rosemary leaves, finely chopped (, plus more for garnish / serving)"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Preheat oven to 180°C/350°F (all oven types). Brush skillet base and sides with a little olive oil.",
+          "name": "Preheat oven to 180°C/350°F (all oven types). Brush skillet base and sides with a little olive oil.",
+          "url": "https://www.recipetineats.com/spiral-sweet-potato-bake/#wprm-recipe-64514-step-0-0"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Slice potatoes: Slice potatoes 3-4mm thick. A mandoline will make short work of this.",
+          "name": "Slice potatoes: Slice potatoes 3-4mm thick. A mandoline will make short work of this.",
+          "url": "https://www.recipetineats.com/spiral-sweet-potato-bake/#wprm-recipe-64514-step-0-1"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Toss: Place in large bowl, pour in all butter plus 1 tbsp olive oil, garlic, rosemary, salt and pepper. Toss well with hands, separating the slices so they are all coated with oil.",
+          "name": "Toss: Place in large bowl, pour in all butter plus 1 tbsp olive oil, garlic, rosemary, salt and pepper. Toss well with hands, separating the slices so they are all coated with oil.",
+          "url": "https://www.recipetineats.com/spiral-sweet-potato-bake/#wprm-recipe-64514-step-0-2"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Layer in skillet: Layer potato in skillet in a circular pattern, overlapping the slices. (See post for details)",
+          "name": "Layer in skillet: Layer potato in skillet in a circular pattern, overlapping the slices. (See post for details)",
+          "url": "https://www.recipetineats.com/spiral-sweet-potato-bake/#wprm-recipe-64514-step-0-3"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Bake covered 30 minutes: Cover with foil, bake for 30 minutes until potato is quite soft (almost fully cooked).",
+          "name": "Bake covered 30 minutes: Cover with foil, bake for 30 minutes until potato is quite soft (almost fully cooked).",
+          "url": "https://www.recipetineats.com/spiral-sweet-potato-bake/#wprm-recipe-64514-step-0-4"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Brush with oil: Remove from oven, turn up to 220°C/430°F (200°C fan-forced). Remove foil, brush potato with remaining 1 tbsp oil.",
+          "name": "Brush with oil: Remove from oven, turn up to 220°C/430°F (200°C fan-forced). Remove foil, brush potato with remaining 1 tbsp oil.",
+          "url": "https://www.recipetineats.com/spiral-sweet-potato-bake/#wprm-recipe-64514-step-0-5"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Bake uncovered 20 minutes: Bake 20 minutes until tops are golden and slightly crisp, and potato is cooked through (check with a knife or skewer).",
+          "name": "Bake uncovered 20 minutes: Bake 20 minutes until tops are golden and slightly crisp, and potato is cooked through (check with a knife or skewer).",
+          "url": "https://www.recipetineats.com/spiral-sweet-potato-bake/#wprm-recipe-64514-step-0-6"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Serve: Scatter with more rosemary leaves, a whole sprig of rosemary and pinch of sea salt flakes if desired. Serve immediately! Sweet potato loses crispiness as it cools.",
+          "name": "Serve: Scatter with more rosemary leaves, a whole sprig of rosemary and pinch of sea salt flakes if desired. Serve immediately! Sweet potato loses crispiness as it cools.",
+          "url": "https://www.recipetineats.com/spiral-sweet-potato-bake/#wprm-recipe-64514-step-0-7"
+        }
+      ],
+      "prepTime": "PT15M",
+      "cookTime": "PT50M",
+      "totalTime": "PT65M",
+      "recipeYield": [
+        "6"
+      ],
+      "recipeCategory": [
+        "Side Dish"
+      ],
+      "recipeCuisine": [
+        "Western"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "calories": "239 kcal",
+        "carbohydrateContent": "38 g",
+        "proteinContent": "3 g",
+        "fatContent": "9 g",
+        "saturatedFatContent": "3 g",
+        "transFatContent": "1 g",
+        "cholesterolContent": "10 mg",
+        "sodiumContent": "395 mg",
+        "fiberContent": "6 g",
+        "sugarContent": "8 g",
+        "servingSize": "1 serving"
+      },
+      "image": [
+        "https://www.recipetineats.com/tachyon/2021/06/Sweet-Potato-Bake_4.jpg",
+        "https://www.recipetineats.com/tachyon/2021/06/Sweet-Potato-Bake_4.jpg?resize=500%2C500",
+        "https://www.recipetineats.com/tachyon/2021/06/Sweet-Potato-Bake_4.jpg?resize=500%2C375",
+        "https://www.recipetineats.com/tachyon/2021/06/Sweet-Potato-Bake_4.jpg?resize=480%2C270"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://www.recipetineats.com/tachyon/2021/06/Sweet-Potato-Bake_4.jpg",
+    "https://www.recipetineats.com/tachyon/2021/06/Sweet-Potato-Bake_4.jpg?resize=500%2C500",
+    "https://www.recipetineats.com/tachyon/2021/06/Sweet-Potato-Bake_4.jpg?resize=500%2C375",
+    "https://www.recipetineats.com/tachyon/2021/06/Sweet-Potato-Bake_4.jpg?resize=480%2C270"
+  ],
+  "page_text": "Meet your new favourite sweet potato recipe! Set in a mesmerising ringed pattern, this Sweet Potato Bake is simple to make, eye-catching and tastes even better than it looks. Here’s an excellent, special occasion-worthy side dish that’s still easy enough for dinner tonight!\nA sweet potato side dish to impress!\nI actually don’t have that many sweet potato side dishes in my repertoire. I think it’s because when I think of potato side dishes, I tend to think crispy (like Duck Fat Potatoes ) or creamy and cheesy (like Potato Dauphinoise ). So sweet potatoes are never my natural choice. For one, cream + cheese + sweet potato sounds like an odd combination to me (perhaps someone can prove me wrong here). Secondly, sweet potato just doesn’t properly bake up to be crispy like regular potatoes do.\nSo I decided it was time to expand my sweet potato collection. This spiral Sweet Potato Bake is what I’ve come up, to put an eye-catching spin on an otherwise straightforward bake!\nWhat you need to make this Sweet Potato Bake\nHere’s what you need to make this dish:\nSweet potatoes – To make this dish look neat, look for long, evenly-shaped ones so the slices will be as similar size as possible. But really, if the sweet potato you find aren’t exactly shaped like the above, don’t let that stop you from making this!\nRosemary – I often pair rosemary with sweet potato. The strong, woody flavour and aroma goes so well, and as a hardy herb it can also stand up to the 50 minutes it takes to bake. Dried herbs would also work here: rosemary, thyme, oregano or a herb mix all come to mind;\nGarlic – For flavour. Not many savoury dishes happen around here without garlic!\nButter and oil – Butter for flavour, oil to promote some nice crispy edges.\nDid you know? Butter is ~20% water and dairy solids. This is enough to stops things from baking up to be crispy. Oil on the other hand is 100% fat and makes things truly crispy. We love butter for flavour, though. So to get the best of both worlds, I use a combination of both!\nSalt and pepper\nHow to make a spiral Sweet Potato Bake\nSlice sweet potato – Leave the skin on and slice the potatoes 3-4mm thick. You can make short work of this if you have a mandoline that can slice them to this thickness. We don’t want them too thin or they’ll flop over when you try to arrange them;\nToss – In a large bowl, toss the sweet potato slices with butter, oil, salt, pepper, garlic and rosemary. It’s best to use your hands. Separate the slices as you do this because they tend to stick together. We want each slice nicely coated!\nArrange in skillet – Arrange the sweet potato slices in an ovenproof skillet (mine is 26cm / 11″) in circles. (Yep, you got me, it’s not a true spiral! But rings actually make more sense here to fill the skillet properly.) To do this, gather a stack at a time (photo 3) and place them in the skillet on its side (photo 4). Continue placing end to end until you’re three quarters of the way around the skillet. Then push them over so they overlap each other. As they spread out, they should fill the perimeter of the skillet.\nOther shapes : It doesn’t have to be round and it doesn’t have to be a skillet. I used my cast iron skillet because it looks great against the orange potato plus it retains heat so well. You can use a baking dish – round, oval or a 25cm/10″ square one. For square or rectangle dishes, I suggest arranging them in lines rather than spiral;\nArranging in skillet (continued) – As described in step 3 above;\nFill centre – Now do a small overlapping circle in the centre of the skillet, to fill the space as best you can;\nBake covered – Cover with foil and bake for 30 minutes at 180°C/350°F (all oven types). In this step, the potatoes should cook most of the way through but not completely;\nBake uncovered – Remove from the oven then crank up the oven to 220°C/430°F (200°C fan) to brown the top of the potatoes. Remove the foil, drizzle with olive oil (just to give the potatoes a little helping hand for the browning), and pop it back into the oven for 20 minutes or until the tops are a nicely coloured and a bit crispy.\nCrispy facts: Sweet potato just doesn’t go truly crispy, unlike regular potato. It’s just a plain fact of life, sadly. We will get some nice edges, but actually they’re more chewy caramelised edges rather than crispy. Still, the caramelised bits are delicious and everyone’s favourite part!\nFinally, garnish if desired with a little sprinkle of fresh, finely chopped rosemary, maybe also a little whole sprig or two, and a pinch of sea salt flakes.\nNow serve your dazzling sweet potato side dish with anything and everything! The only catch is that those edges do soften over time so it’s not the best to keep. As sweet potato already struggles to get real crispiness, it’s at its peak fresh out of the oven. As it cools, the crispy edges soften and they can’t be resurrected.\nAfter leaving it in the fridge overnight, you’ll find it’s completely soft. But that’s not to say it’s not tasty! It still is, with the lovely rosemary-garlic-butter flavour. I’ve been known to give it a freshening by pan-frying slabs of it until golden and crispy. SO GOOD! – Nagi x\nWatch how to make it\nHungry for more? Subscribe to my newsletter and follow along on Facebook , Pinterest and Instagram for all of the latest updates.\nSweet Potato Bake\nAuthor: Nagi\nPrep: 15 minutes mins\nCook: 50 minutes mins\nTotal: 1 hour hr 5 minutes mins\nSide Dish\nWestern\n4.97 from 27 votes\nServings 6\nTap or hover to scale\nPrint\n9929\nRecipe video above. Meet your new favourite sweet potato recipe! Set in a mesmerising ringed pattern, this Sweet Potato Bake is simple to make, eye-catching and tastes even better than it looks. Here's an excellent, special occasion-worthy side dish that's still easy enough for dinner tonight!\nIngredients\n▢ 1.25 kg / 2.5 lb 4 -5 sweet potatoes (each 6cm / 2.5\" wide, 20cm / 8\" long, as evenly shaped as possible); finely sliced, skin on; (Note 1)\n▢ 30g / 2 tbsp unsalted butter , melted\n▢ 2 garlic cloves , finely minced\n▢ 2 tbsp olive oil , plus a little extra for brushing the skillet\n▢ 3/4 tsp kosher / cooking salt\n▢ 1/4 tsp black pepper\n▢ 1 tbsp rosemary leaves, finely chopped , plus more for garnish / serving\nCook Mode Prevent screen from sleeping\nInstructions\nPreheat oven to 180°C/350°F (all oven types). Brush skillet base and sides with a little olive oil.\nSlice potatoes: Slice potatoes 3-4mm thick. A mandoline will make short work of this.\nToss: Place in large bowl, pour in all butter plus 1 tbsp olive oil, garlic, rosemary, salt and pepper. Toss well with hands, separating the slices so they are all coated with oil.\nLayer in skillet: Layer potato in skillet in a circular pattern, overlapping the slices. (See post for details)\nBake covered 30 minutes: Cover with foil, bake for 30 minutes until potato is quite soft (almost fully cooked).\nBrush with oil: Remove from oven, turn up to 220°C/430°F (200°C fan-forced). Remove foil, brush potato with remaining 1 tbsp oil.\nBake uncovered 20 minutes: Bake 20 minutes until tops are golden and slightly crisp, and potato is cooked through (check with a knife or skewer).\nServe: Scatter with more rosemary leaves, a whole sprig of rosemary and pinch of sea salt flakes if desired. Serve immediately! Sweet potato loses crispiness as it cools.\nRecipe Notes:\n1. Sweet potatoes – To fill a 26cm / 11.5″ cast iron skillet as pictured in post, you will need 1kg / 2lb of potato slices. Recipe calls for 1.25kg / 2.5lb to factor in peeling and trimming. For a neat spiral, we want to use rounds that are as similar size as possible.\n2. Storage – Best made and eaten fresh when you have lovely little crispy edges. Leftovers won’t have those crispy edges, but are still tasty!\n3. Nutrition per serving, assuming 6 servings.\nNutrition Information:\nCalories: 239 cal (12%) Carbohydrates: 38 g (13%) Protein: 3 g (6%) Fat: 9 g (14%) Saturated Fat: 3 g (19%) Trans Fat: 1 g Cholesterol: 10 mg (3%) Sodium: 395 mg (17%) Potassium: 643 mg (18%) Fiber: 6 g (25%) Sugar: 8 g (9%) Vitamin A: 26932 IU (539%) Vitamin C: 5 mg (6%) Calcium: 60 mg (6%) Iron: 1 mg (6%)\nKeywords: sweet potato bake, Sweet potato casserole, sweet potato side\nDid you make this recipe? I love hearing how you went with my recipes! Tag me on Instagram at @recipe_tin .\nMore sweet potato love\nBrowned Butter Savoury Sweet Potato Casserole\nWickedly Delish Sweet Potato Salad\nRoasted Sweet Potato Salad with Honey Lemon Dressing\nRoasted Sweet Potato Stacks\nFondant Sweet Potatoes (slow roasted)\nSweet Potato\nLife of Dozer\nPhoto from the Golden Retriever boarder while I’m in Tasmania – this is what surrounds her every morning when she’s munching on dry toast. (That’s Dozer’s big face at the front there, shoving his way to the front of the pack!).\nPrevious Post\nMalfatti (Italian spinach ricotta dumplings)\nNext Post\nMiso-Glazed Eggplant\nHi, I'm Nagi !\nI believe you can make great food with everyday ingredients even if you’re short on time and cost conscious. You just need to cook clever and get creative!\nRead More\nFree Recipe eBooks\nJoin my free email list to receive THREE free cookbooks!\nReader Interactions\nLeave a Comment Cancel reply\n119 Comments\nSort by: Newest\nNewest\nMost helpful\nI am making this for the 4th time this arvo to go with a lamb on the spit. It is always such a crowd pleaser, visually impressive; peeps go WOW!! Thank you Nagi !\nIs this helpful? 0 likes\nReply\nCould this be frozen after the first 30 mins of cooking?\nIs this helpful? 0 likes\nReply\nThis savory sweet potato side dish tastes great and looks amazing! It is gonna be on my thanksgiving table this year!\nIs this helpful? 0 likes\nReply\nAbsolutely stunning! I made 1/2 the recipe in a small cake tin and it turned out gorgeous! I will definitely have this in regular rotation in the future and I’m going to do this with regular potatoes as well. Thank you for a great recipe!\nIs this helpful? 0 likes\nReply\nHi Nagi\nI want to cook this as I’m entertaining some family. One of them is Dairy free. Will this still b3 scrumptious without the butter, just using more oil? Love your recipes. Thanks for making me a better cook xxx\nIs this helpful? 0 likes\nReply\nYes. However, you can use butter flavoured, dairy free “butter” (margarine) and it will be tasty.\nIs this helpful? 0 likes\nReply\nDecided to try this now we have a mandoline. So easy and punches above it’s weight in presentation and flavour.\nTook a bit longer to cook than expected (an extra 10 mins at each stage).\nLeftovers were so so good… intense and delicious sweet potato flavours!\nIs this helpful? 0 likes\nReply\nWow, these were super good – even way better than I anticipated! My sweet potato was huge, bulky, uneven in shape with thick skin, so I peeled it and had to cut each slice in half. It wasn’t nearly as pretty as Nagi’s presentation but the taste was delicious! I loved how the edges of the potatoes got caramelized and almost chewy. My husband also raved. This one is a keeper (as are pretty much all Nagi recipes that I’ve tried, which is a lot!)\nIs this helpful? 0 likes\nReply\nThis turned out sooooo good! After I pulled it from the oven, I crumbled some bougie blue cheese over it. A-mazing!\nIs this helpful? 0 likes\nReply\nThese were incredible. I prepped them a few hours ahead of time and then into the oven they went. Everyone enjoyed them. The next day we fried the leftovers for breakfast. I will be making these again.\nIs this helpful? 0 likes\nReply\nTook this to a potluck and everyone raved. Great flavor, great presentation! Opened the window to get parking directions and the guy commented on how great my car smelled!\nIs this helpful? 0 likes\nReply\nNeeds more time than stated. Delicious though.\nIs this helpful? 0 likes\nReply\none of my favourite recipes\nIs this helpful? 0 likes\nReply\nCould this be done with regular (russet) potatoes?\nIs this helpful? 0 likes\nReply\nDelicious and appealing! I added a very finely chopped chipotle to it and served it with my holiday meal of smoked turkey and roasted greens with braised shallots. A real keeper! Thank you!\nIs this helpful? 0 likes\nReply\nI added a very finely chopped chipotle pepper to the mix. It was a hit! Served it with smoked turkey and roasted green beans with braised shallots. Perfect addition to the holiday meal! It’s beautiful to the eyes, too! Thanks!\nIs this helpful? 0 likes\nReply\nAnother winner, Nagi. Made exactly as specified and turned out perfectly. Who knew sweet potato and rosemary were such a great match?! Thanks for sharing.\nIs this helpful? 0 likes\nReply\nThis is so good that it’s now my go-to recipe for making sweet potatoes.\nIs this helpful? 0 likes\nReply\nOh my gosh this was delicious! I made this a couple days ago as a trial for Thanksgiving and it was a winner. For Thanksgiving I may add a little thyme and sage too. I bought a few purple sweet potatoes to mix in as well. Do you think that would work?\nIs this helpful? 0 likes\nReply\nI want to make for Thanksgiving this year. Do you think that I can prepare this the day before and then put in the oven to bake on Thanksgiving?\nIs this helpful? 0 likes\nReply\nDid you try this? How did it turn out?\nIs this helpful? 0 likes\nReply\nI made these sweet potatoes for a clambake and they were delicious! I did peel the sweet potatoes and crinkle cut them for aesthetics. They were a hit!\nIs this helpful? 0 likes\nReply\nI didn’t have enough sweet potato so I alternated with normal potato slices (conveniently had some potatoes relatively round and the same size!). Looked spectacular and tasted great.\nIs this helpful? 0 likes\nReply\nHi Nagi..\nAmazing recipe as always 😊\nHowever there’s no mention of garlic in steps. At what point is it added?\nIs this helpful? 0 likes\nReply\nSorry Zenia that’s my typo! Add it ti the oil when you toss the potatoes! N x\nIs this helpful? 0 likes\nReply\nOlder Comments\nLoad more comments\nLoading more comments…\nBack to top of comments",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://www.recipetineats.com/spiral-sweet-potato-bake/"
+}

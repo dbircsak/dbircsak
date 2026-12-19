@@ -1,0 +1,17 @@
+{
+  "recipe_id": "70c29eb0daa4ff5d",
+  "source_url": "http://sallysbakingaddiction.com/2016/06/09/raspberry-almond-buttermilk-scones/",
+  "boards": [
+    "Desserts"
+  ],
+  "pins": [
+    {
+      "board": "Desserts",
+      "pin_url": "https://www.pinterest.com/pin/183169909828883269/",
+      "pin_title": "This may contain: strawberry scones with almonds and drizzled in icing on parchment paper"
+    }
+  ],
+  "collected_at": "2026-12-19T06:21:59.031416+00:00",
+  "status": "fetch_error",
+  "error": "Publisher returned HTTP 404"
+}

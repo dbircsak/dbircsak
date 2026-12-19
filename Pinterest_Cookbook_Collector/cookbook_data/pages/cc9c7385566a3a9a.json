@@ -1,0 +1,17 @@
+{
+  "recipe_id": "cc9c7385566a3a9a",
+  "source_url": "http://www.giadadelaurentiis.com/recipes/139/twice-baked-potatoes",
+  "boards": [
+    "Food"
+  ],
+  "pins": [
+    {
+      "board": "Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909822610329/",
+      "pin_title": "Twice Baked Potatoes - Giadzy"
+    }
+  ],
+  "collected_at": "2026-12-19T06:21:04.200067+00:00",
+  "status": "fetch_error",
+  "error": "Publisher returned HTTP 404"
+}

@@ -1,0 +1,140 @@
+{
+  "recipe_id": "3b6299e147e6d5de",
+  "source_url": "http://www.rachelcooks.com/2015/10/12/slow-cooker-creamy-chicken-and-wild-rice-soup/",
+  "boards": [
+    "Food"
+  ],
+  "pins": [
+    {
+      "board": "Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909830712556/",
+      "pin_title": "This may contain: slow cooker creamy chicken and wild rice soup"
+    }
+  ],
+  "collected_at": "2026-12-19T06:01:57.882597+00:00",
+  "page_title": "Crockpot Chicken Wild Rice Soup Recipe - Rachel Cooks®",
+  "publisher": "Rachel Cooks®",
+  "canonical_hint": "https://www.rachelcooks.com/slow-cooker-creamy-chicken-and-wild-rice-soup/",
+  "recipe_data": [
+    {
+      "name": "Crockpot Chicken Wild Rice Soup",
+      "description": "This slow cooker creamy chicken and wild rice soup will be the star of your winter cuisine! It&#039;s perfect for chilly days.",
+      "author": {
+        "@id": "https://www.rachelcooks.com/#/schema/person/b08b7c469e15207cfbac8d568a0f6e67"
+      },
+      "recipeIngredient": [
+        "¾ cup uncooked wild and brown rice blend ((see note))",
+        "1 ½ pounds boneless skinless chicken thighs",
+        "1 cup diced onion ((1 medium onion))",
+        "2 cups diced celery ((4 to 5 stalks))",
+        "2 cups diced carrots ((6 to 7 medium carrots))",
+        "2 bay leaves",
+        "2 teaspoons dried parsley",
+        "1 teaspoon kosher salt, more to taste",
+        "½ teaspoon dried thyme",
+        "½ teaspoon rubbed sage",
+        "½ teaspoon garlic powder",
+        "½ teaspoon ground black pepper, more to taste",
+        "4 cups no-salt-added chicken stock ((see note))",
+        "2 cups water ((see note))",
+        "¼ cup butter",
+        "½ cup all-purpose flour",
+        "2 cups milk",
+        "minced fresh parsley for garnish, optional"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "If desired, spray inside of slow cooker with nonstick cooking spray for easier clean-up.",
+          "name": "Prep Slow Cooker",
+          "url": "https://www.rachelcooks.com/slow-cooker-creamy-chicken-and-wild-rice-soup/#wprm-recipe-31162-step-0-0"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "To the slow cooker, add rice, chicken thighs, diced onion, diced celery, diced carrots, bay leaves, parsley, salt, thyme, sage, garlic powder, black pepper, chicken stock, and water (everything EXCEPT butter, flour, milk, fresh parsley).",
+          "name": "Add Ingredients",
+          "url": "https://www.rachelcooks.com/slow-cooker-creamy-chicken-and-wild-rice-soup/#wprm-recipe-31162-step-0-1"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Cover, and cook on high for 3 to 4 hours, or on low for 6 to 8 hours.",
+          "name": "Cook",
+          "url": "https://www.rachelcooks.com/slow-cooker-creamy-chicken-and-wild-rice-soup/#wprm-recipe-31162-step-0-2"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Remove bay leaves and discard.  Remove chicken thighs, shred and return to slow cooker.",
+          "name": "Remove Chicken",
+          "url": "https://www.rachelcooks.com/slow-cooker-creamy-chicken-and-wild-rice-soup/#wprm-recipe-31162-step-0-3"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "In a small saucepan over medium heat, melt butter. Stir in flour and stir until blended. Cook for 1 to 2 minutes, stirring constantly. Slowly stir in milk, whisking to eliminate clumps. Cook, stirring until mixture comes to a simmer and thickens. It will be quite thick.",
+          "name": "Make White Sauce",
+          "url": "https://www.rachelcooks.com/slow-cooker-creamy-chicken-and-wild-rice-soup/#wprm-recipe-31162-step-0-4"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Gradually stir white sauce into the soup until blended.",
+          "name": "Stir Into Soup",
+          "url": "https://www.rachelcooks.com/slow-cooker-creamy-chicken-and-wild-rice-soup/#wprm-recipe-31162-step-0-5"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Taste and season with more salt or pepper if needed. If you used unsalted stock, you will likely need to add salt.",
+          "name": "Season Soup",
+          "url": "https://www.rachelcooks.com/slow-cooker-creamy-chicken-and-wild-rice-soup/#wprm-recipe-31162-step-0-6"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Keep soup on warm setting until ready to serve. Garnish with fresh parsley, if desired.",
+          "name": "Keep Warm",
+          "url": "https://www.rachelcooks.com/slow-cooker-creamy-chicken-and-wild-rice-soup/#wprm-recipe-31162-step-0-7"
+        }
+      ],
+      "prepTime": "PT20M",
+      "cookTime": "PT180M",
+      "totalTime": "PT200M",
+      "recipeYield": [
+        "8"
+      ],
+      "recipeCategory": [
+        "Soups and Stews"
+      ],
+      "recipeCuisine": [
+        "American"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "servingSize": "1.5 cups",
+        "calories": "315 kcal",
+        "carbohydrateContent": "27 g",
+        "proteinContent": "25 g",
+        "fatContent": "12 g",
+        "saturatedFatContent": "6 g",
+        "cholesterolContent": "103 mg",
+        "sodiumContent": "518 mg",
+        "fiberContent": "3 g",
+        "sugarContent": "6 g",
+        "transFatContent": "0.2 g",
+        "unsaturatedFatContent": "4 g"
+      },
+      "image": [
+        "https://www.rachelcooks.com/wp-content/uploads/2024/09/Crockpot-Chicken-Wild-Rice-Soup026-web-square.jpg",
+        "https://www.rachelcooks.com/wp-content/uploads/2024/09/Crockpot-Chicken-Wild-Rice-Soup026-web-square-500x500.jpg",
+        "https://www.rachelcooks.com/wp-content/uploads/2024/09/Crockpot-Chicken-Wild-Rice-Soup026-web-square-500x375.jpg",
+        "https://www.rachelcooks.com/wp-content/uploads/2024/09/Crockpot-Chicken-Wild-Rice-Soup026-web-square-480x270.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://www.rachelcooks.com/wp-content/uploads/2024/09/Crockpot-Chicken-Wild-Rice-Soup026-web-square.jpg",
+    "https://www.rachelcooks.com/wp-content/uploads/2024/09/Crockpot-Chicken-Wild-Rice-Soup026-web-square-500x500.jpg",
+    "https://www.rachelcooks.com/wp-content/uploads/2024/09/Crockpot-Chicken-Wild-Rice-Soup026-web-square-500x375.jpg",
+    "https://www.rachelcooks.com/wp-content/uploads/2024/09/Crockpot-Chicken-Wild-Rice-Soup026-web-square-480x270.jpg"
+  ],
+  "page_text": "Recipe Overview\nWhy you’ll love it: This crockpot chicken wild rice soup is the kind of easy, cozy recipe we all crave on chilly days! It’s hearty enough to be a full meal and it’s fantastically creamy even without heavy cream.\nHow long it takes: 3 to 4 hours, 20 minutes\nEquipment you’ll need: slow cooker\nServings: 8\nWhen school starts again and the weather starts to turn, I find myself using my slow cooker more often. Actually, a slow cooker is ideal for cooking all year round. In the winter, it creates irresistible comfort foods—hat tip to slow cooker white chicken chili . In the summer, it cooks dinner without heating up your house—looking at you, crockpot Buffalo chicken sandwiches . Winner, winner, chicken slow cooker dinner.\nSpeaking of chicken slow cooker dinners, this crockpot chicken wild rice soup is exactly the kind of recipe I find myself turning to again and again in the fall. It couldn’t be easier to make—the slow cooker does most of the work!—and by the time dinnertime rolls around, you have a creamy delicious soup. The rice is tender and the chicken is ready to be shredded.\nCreamy Crockpot Chicken Wild Rice Soup\nEarthy wild rice . I love the unique flavor and chewy texture of wild rice, and it’s absolutely fantastic in this creamy slow cooker soup. Because wild rice can be quite expensive, I’ve opted for a wild and brown rice blend, which is more budget-friendly.\nEasy to make . This isn’t quite a dump-and-go slow cooker recipe, but it’s pretty darn close. You’ll add most of the ingredients at the beginning and then at the end, you’ll just need to shred the chicken and thicken the soup. Creamy chicken soup is perfect for football Saturdays, Sunday dinners, or busy weeknights when you want to come home to a hot meal already made.\nHearty and filling . Crockpot chicken wild rice soup is satisfying enough to be a complete meal on its own without adding anything else to round things out. (But if you do want to stretch the soup a little bit further, I share some pairing ideas below!)\nIngredient Notes\nUncooked wild and brown rice blend: Don’t substitute quick cooking, parboiled, or instant rice (such as Uncle Ben’s); this recipe was developed for the regular kind. Long grain white rice or brown rice can be swapped in for the wild rice blend, if you prefer.\nBoneless skinless chicken thighs: You can use boneless skinless chicken breasts if you prefer but I highly recommend sticking with chicken thighs. They’re more flavorful and less likely to get tough.\nMirepoix (Onion, Carrots, Celery): Mirepoix is the French word for the combination of onion, celery, and carrots. They form the backbone of flavor for this crockpot chicken wild rice soup, and many other recipes.\nSeasonings: Bay leaves, dried parsley, salt, dried thyme, rubbed sage, garlic powder, and black pepper—all pantry staples you likely have on hand.\nNo-salt-added chicken stock: Homemade chicken stock is fantastic if you have it but a high-quality store-bought stock works too. If you use regular chicken broth, which is often seasoned with salt, skip the added salt in the recipe.\nWater: If you have extra stock, you can use that instead of the water.\nAll-purpose flour: This is a little trick I often use. I make a white sauce using flour, milk, and butter to make a creamy soup without resorting to heavy cream. (If you like that idea, try my cheeseburger soup , too.)\nMilk: Whole milk will give you the richest soup but you can use any milk you have on hand. I often use 2%.\nButter: You can use salted or unsalted (sweet butter). If you use salted butter, I recommend cutting back on the added salt and simply seasoning to taste at the end of the cooking time.\nFresh parsley: A handful of fresh chopped herbs is a perfect garnish for soup. It adds a burst of bright color and flavor.\nRecipe Tip\nDon’t throw out the celery leaves! They add wonderful flavor to this crockpot chicken wild rice soup, and to other recipes too.\nHow to Make Crockpot Chicken wild Rice Soup\nMake the mirepoix. Chop the onions, carrots, and celery into fairly small pieces (about ¼ inch) to make the mirepoix. If they are chunky, the vegetables may remain too crisp after cooking.\nCombine the ingredients. Add the rice, chicken, mirepoix, seasonings, chicken stock, and water to the slow cooker and stir to combine. (The only items you aren’t adding to the crockpot is the flour, butter, and milk.)\nCook . Cover the crockpot. Cook the soup on high for 3 to 4 hours, or on low for 6 to 8 hours. Toward the end of the cooking time, check the vegetables and rice to see if they’re tender. Because we’re using chicken thighs and not breasts, you don’t have to worry about babysitting them to make sure they don’t overcook.\nShred the chicken . Discard the bay leaves (if you can find them!), then carefully remove the chicken thighs and place them on a plate. Use two forks to shred the chicken. If you prefer chunks of chicken in your soup, you can coarsely chop them instead. Put the chicken back into the crockpot and give the soup a stir.\nMake the white sauce . I found that this soup has the best creamy texture if you make a simple white sauce to stir into the broth after the soup has cooked. We tested other methods, such as adding heavy cream, but the cream tends to curdle at high heat and the soup didn’t have the best texture. To make a white sauce, melt the butter in a medium-sized saucepan set over medium heat. Stir in the flour, cooking for a minute or two while continuing to stir. Once the mixture darkens a bit, pour in a splash of milk, stir it in, and then slowly stream in the rest while whisking constantly. Continue to cook, stirring, until the mixture is steaming hot and thickened.\nFinish . Stir the white sauce into the crockpot chicken wild rice soup. Season to taste and serve. If you’re not quite ready to serve the soup, keep it on the warm setting.\nTips for Making This Recipe\nMake cleanup easier . You can coat the inside of your crockpot with nonstick cooking spray to prevent anything from getting stuck on the insert. This is an optional step but I usually do it. I like easy cleanups!\nPrep your ingredients ahead of time . If your mornings are busy, consider prepping your mirepoix and measuring the herbs and spices in advance. Store them all together in an airtight container in the fridge so everything is ready to go when it’s time to start your crockpot chicken wild rice soup.\nWatch closely if you’re using chicken breasts . If you do swap chicken breasts for thighs, check them 30 minutes earlier than the low end of the time range; they’ll be done when they reach 165ºF on an instant read thermometer. If the chicken is done before the vegetables and rice are fully cooked, just take it out anyways, shred it, and add it back in when the soup is ready.\nAdjust the thickness . For a brothier soup, add a bit more water or chicken stock.\nAdd more vegetables . Feel free to sneak in additional vegetables, such as mushrooms, corn, peas, green beans, etc. If they are a quick-cooking, canned, or frozen vegetable, add them at the end when you put the chicken back in. Greens (chopped spinach or kale) can be added at the end, too, since they just need to wilt.\nServing Ideas\nBread. A crusty baguette, Dutch oven bread , or Parker House rolls are perfect for soaking up this creamy chicken soup. My kids love cheesy bread, which is simply homemade pizza dough with cheese, butter, and a bit of garlic.\nMuffins. I often serve muffins with homemade soup. Apple cider muffins or carrot raisin muffins would go well; cornbread muffins with herbs are always a good match, too.\nSide salad . A light green salad will help you work some extra veggies into your dinner. This classic arugula salad or house salad would be great!\nStorage & Reheating\nRefrigerate . Transfer leftover crockpot chicken wild rice soup to an airtight container and store it in the refrigerator for up to 4 days.\nFreeze. Leftover creamy wild rice soup doesn’t freeze well. When reheated, the soup may separate and the rice doesn’t have the best texture.\nTo reheat : Warm up crockpot chicken wild rice soup in a saucepan set over medium-low heat, stirring frequently. You can add a splash of water or broth to loosen it up if needed, as the soup will thicken during storage. Individual portions can be reheated in the microwave.\nCrockpot Tomato Soup with Cheese Tortellini\nSlow Cooker Chicken Kale Soup – healthy & flavorful!\nCrockpot Pumpkin Soup (5 Ingredients!)\nCrockpot Minestrone Soup With Quinoa\nBrowse All →\nPin this now to find it later\nPin It\nRecipe\nCrockpot Chicken Wild Rice Soup\n4.39 from 95 votes\nBy Rachel Gurk\nPrep Time: 20 minutes mins\nCook Time: 3 hours hrs\nTotal Time: 3 hours hrs 20 minutes mins\nServings: 8\nSave Saved Pin Print\nAdd As A Trusted Google Source\nThis slow cooker creamy chicken and wild rice soup will be the star of your winter cuisine! It's perfect for chilly days.\nIngredients\n1x 2x 3x\n▢ ¾ cup uncooked wild and brown rice blend (see note)\n▢ 1 ½ pounds boneless skinless chicken thighs\n▢ 1 cup diced onion ( 1 medium onion)\n▢ 2 cups diced celery ( 4 to 5 stalks)\n▢ 2 cups diced carrots ( 6 to 7 medium carrots)\n▢ 2 bay leaves\n▢ 2 teaspoons dried parsley\n▢ 1 teaspoon kosher salt, more to taste\n▢ ½ teaspoon dried thyme\n▢ ½ teaspoon rubbed sage\n▢ ½ teaspoon garlic powder\n▢ ½ teaspoon ground black pepper, more to taste\n▢ 4 cups no-salt-added chicken stock (see note)\n▢ 2 cups water (see note)\n▢ ¼ cup butter\n▢ ½ cup all-purpose flour\n▢ 2 cups milk\n▢ minced fresh parsley for garnish, optional\nInstructions\nIf desired, spray inside of slow cooker with nonstick cooking spray for easier clean-up.\nTo the slow cooker, add rice, chicken thighs, diced onion, diced celery, diced carrots, bay leaves, parsley, salt, thyme, sage, garlic powder, black pepper, chicken stock, and water (everything EXCEPT butter, flour, milk, fresh parsley).\n¾ cup uncooked wild and brown rice blend, 1 ½ pounds boneless skinless chicken thighs, 1 cup diced onion, 2 cups diced celery, 2 cups diced carrots , 2 bay leaves, 2 teaspoons dried parsley, 1 teaspoon kosher salt, more to taste, ½ teaspoon dried thyme, ½ teaspoon rubbed sage, ½ teaspoon garlic powder, ½ teaspoon ground black pepper, more to taste, 4 cups no-salt-added chicken stock, 2 cups water\nCover, and cook on high for 3 to 4 hours, or on low for 6 to 8 hours.\nRemove bay leaves and discard. Remove chicken thighs, shred and return to slow cooker.\nIn a small saucepan over medium heat, melt butter. Stir in flour and stir until blended. Cook for 1 to 2 minutes, stirring constantly. Slowly stir in milk, whisking to eliminate clumps. Cook, stirring until mixture comes to a simmer and thickens. It will be quite thick.\n¼ cup butter, ½ cup all-purpose flour, 2 cups milk\nGradually stir white sauce into the soup until blended.\nTaste and season with more salt or pepper if needed. If you used unsalted stock, you will likely need to add salt.\nKeep soup on warm setting until ready to serve. Garnish with fresh parsley, if desired.\nminced fresh parsley for garnish, optional\nNotes\nRice notes: Do NOT use quick-cooking, parboiled, or instant rice. If you prefer, uncooked long grain white rice or brown rice can be substituted.\nBroth notes: If you use a broth that is not low/no sodium, you may need to add less salt. If desired, you can use all broth (instead of the 2 cups of water). The recipe is written this way so you only have to purchase one carton of broth and don’t have an odd amount leftover. If you prefer to omit the water and use all broth, that will definitely work well.\nStorage: Leftover soup can be refrigerated for up to 4 days. It does not freeze well.\nVideo\nNutrition\nServing: 1.5 cups , Calories: 315 kcal , Carbohydrates: 27 g , Protein: 25 g , Fat: 12 g , Saturated Fat: 6 g , Polyunsaturated Fat: 1 g , Monounsaturated Fat: 3 g , Trans Fat: 0.2 g , Cholesterol: 103 mg , Sodium: 518 mg , Potassium: 678 mg , Fiber: 3 g , Sugar: 6 g , Vitamin A: 5765 IU , Vitamin C: 4 mg , Calcium: 123 mg , Iron: 2 mg\nNutrition information is automatically calculated, so should only be used as an approximation.\nDid You Make This? Share a comment and rating below! I love hearing what you think!\nSheet Pan Greek Shrimp with Chickpeas & Feta\nCreamy Tomato Basil Gnocchi Soup\nCreamy Tuscan Chicken\nStuffed Pepper Soup\n4.39 from 95 votes ( 87 ratings without comment )\nLeave a comment Cancel reply\n146 Comments\nVersatile recipe. I also added some sun dried tomatoes.\nReply\nSo glad you liked it! Thank you for leaving a review!\nReply\nOk this soup is amazing it’s so delicious and easy to make!! The thickening white sauce is easy to make and holy cow it makes a difference! So tasty very good recipe thank you!!\nReply\nSo glad you liked it! Thank you for leaving a review!\nReply\nThis sounds amazing, and I plan to make it with 1 substitution. I will use actual Wild Rice, not a wild rice blend! And probably just 1 cup. There is very little actual Wild Rice in the rice blends. This should also take care of the mushy rice issue since wild rice takes longer to cook. I know authentic wild rice can be difficult to find in certain areas, but maybe check health food stores or co-ops, or grocery stores with bulk bins. Oh, and I love mushrooms, so I will add those as well, oops, guess that’s 2 changes\nReply\nMushrooms would be a great addition! How did it turn out?\nReply\nThis is one of my go-to recipes in the winter. It is so tasty and filling. It is definitely bland if you follow the recipe but I use tablespoons where it says teaspoons and it is perfect. If you use brown and wild rice it is not mushy- get the kind that normally takes 45 minutes to cook on the stovetop.\nReply\nThank you so much for this helpful comment and feedback!\nReply\nCan I ask what brand/where you got the rice? I thought I had the non instant stuff, but it ended up a gross mushy mess anyway. Thanks!\nReply\nI honestly don’t remember, sorry. We tested and published this one so long ago. I think I’m going to put it on my list to retest with a few different types of rice to see what truly works best.\nReply\nSo……..we also have a porridge like consistency. Congee almost. But with the wild rice. So bizarre. But tasty.\nReply\nGlad it’s still tasty. Did you try adding more liquid?\nReply\nTurned out to be a gross gruel-like consistency. Definitely do not put the rice in step 1 as the recipe says, maybe if you waited to put it in an hour or so left of cook time it would be better\nReply\nWhat type of rice did you use?\nReply\nTurned out great. I did mine on low for 5 hours total. Added my rice at the halfway mark and final result was not mushy! Used all the liquid and about a cup more broth once I saw how much the rice expanded. I doubled the spices and seasoned my chicken separately prior to adding to pot….mainly because I was using less flavorful breasts vs. thighs. I think next time will add some mushrooms, but this is really nice and hearty.\nReply\nSo glad you liked it! Thanks for taking the time to leave a comment!\nReply",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://www.rachelcooks.com/slow-cooker-creamy-chicken-and-wild-rice-soup/"
+}

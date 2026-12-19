@@ -1,0 +1,127 @@
+{
+  "recipe_id": "c6d3165b65a79007",
+  "source_url": "https://www.aspicyperspective.com/best-hamburger-patty-recipe/",
+  "boards": [
+    "Food"
+  ],
+  "pins": [
+    {
+      "board": "Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909841251064/",
+      "pin_title": "This may contain: the best homemade beef burgers with lettuce and pickles"
+    }
+  ],
+  "collected_at": "2026-12-19T05:54:12.812175+00:00",
+  "page_title": "Best Hamburger Patty Recipe (Grill or Stovetop!) - A Spicy Perspective",
+  "publisher": "A Spicy Perspective",
+  "canonical_hint": "https://www.aspicyperspective.com/best-hamburger-patty-recipe/",
+  "recipe_data": [
+    {
+      "name": "Best Hamburger Patty Recipe (Grilled or Stovetop)",
+      "description": "Best Hamburger Patty Recipe - Thick or thin, made on the grill or stovetop, this is the best and easiest all-purpose recipe for perfect hamburger patties every time!",
+      "author": {
+        "@id": "https://www.aspicyperspective.com/#/schema/person/d5682f0a39b9f1105c5df5e1f6a30f84"
+      },
+      "recipeIngredient": [
+        "2 pounds ground chuck",
+        "½ cup crushed saltine crackers (or Panko breadcrumbs (only 1/4 cup for regular breadcrumbs*))",
+        "1 large egg",
+        "2 tablespoons Worcestershire sauce",
+        "2 tablespoons milk",
+        "1 teaspoon salt",
+        "1 teaspoon garlic powder",
+        "1 teaspoon onion powder",
+        "½ teaspoon black pepper"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Set out a large mixing bowl. Add in the ground beef, crushed crackers, egg, Worcestershire sauce, milk, salt, garlic powder, onion powder, and pepper. Mix by hand until the meat mixture is smooth, but stop once the mixture looks even. (Overmixing can create a dense heavy texture.)",
+          "name": "Set out a large mixing bowl. Add in the ground beef, crushed crackers, egg, Worcestershire sauce, milk, salt, garlic powder, onion powder, and pepper. Mix by hand until the meat mixture is smooth, but stop once the mixture looks even. (Overmixing can create a dense heavy texture.)",
+          "url": "https://www.aspicyperspective.com/best-hamburger-patty-recipe/#wprm-recipe-92495-step-0-0"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Press the meat down in the bowl, into an even disk. Use a knife to cut and divide the hamburger patty mixture into 6 - 1/3 pound grill or skillet patties, or 12 thin griddle patties.",
+          "name": "Press the meat down in the bowl, into an even disk. Use a knife to cut and divide the hamburger patty mixture into 6 - 1/3 pound grill or skillet patties, or 12 thin griddle patties.",
+          "url": "https://www.aspicyperspective.com/best-hamburger-patty-recipe/#wprm-recipe-92495-step-0-1"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Set out a baking sheet, lined with wax paper or foil, to hold the patties. One at a time, gather the patty mix and press firmly into patties. Shape them just slightly larger than the buns you plan to use, to account for shrinkage during cooking. Set the patties on the baking sheet. Use a spoon to press a dent in the center of each patty so they don&#39;t puff up as they cook. If you need to stack the patties separate them with a sheet of wax paper.",
+          "name": "Set out a baking sheet, lined with wax paper or foil, to hold the patties. One at a time, gather the patty mix and press firmly into patties. Shape them just slightly larger than the buns you plan to use, to account for shrinkage during cooking. Set the patties on the baking sheet. Use a spoon to press a dent in the center of each patty so they don&#39;t puff up as they cook. If you need to stack the patties separate them with a sheet of wax paper.",
+          "url": "https://www.aspicyperspective.com/best-hamburger-patty-recipe/#wprm-recipe-92495-step-0-2"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Preheat the grill or a skillet to medium heat. (Approximately 350-400 degrees F.)",
+          "name": "Preheat the grill or a skillet to medium heat. (Approximately 350-400 degrees F.)",
+          "url": "https://www.aspicyperspective.com/best-hamburger-patty-recipe/#wprm-recipe-92495-step-0-3"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "For thick patties: Grill or fry the patties for 3-4 minutes per side.",
+          "name": "For thick patties: Grill or fry the patties for 3-4 minutes per side.",
+          "url": "https://www.aspicyperspective.com/best-hamburger-patty-recipe/#wprm-recipe-92495-step-0-4"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "For thin patties: Cook on the griddle for 2 minutes per side.",
+          "name": "For thin patties: Cook on the griddle for 2 minutes per side.",
+          "url": "https://www.aspicyperspective.com/best-hamburger-patty-recipe/#wprm-recipe-92495-step-0-5"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Stack the hot patties on hamburgers buns, and top with your favorite hamburgers toppings. Serve warm.",
+          "name": "Stack the hot patties on hamburgers buns, and top with your favorite hamburgers toppings. Serve warm.",
+          "url": "https://www.aspicyperspective.com/best-hamburger-patty-recipe/#wprm-recipe-92495-step-0-6"
+        }
+      ],
+      "prepTime": "PT15M",
+      "cookTime": "PT8M",
+      "totalTime": "PT23M",
+      "recipeYield": [
+        "6",
+        "6 patties"
+      ],
+      "recipeCategory": [
+        "dinner",
+        "Main",
+        "Main Course"
+      ],
+      "recipeCuisine": [
+        "American"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "servingSize": "1 hamburger",
+        "calories": "430 kcal",
+        "carbohydrateContent": "6 g",
+        "proteinContent": "28 g",
+        "fatContent": "32 g",
+        "saturatedFatContent": "12 g",
+        "cholesterolContent": "135 mg",
+        "sodiumContent": "617 mg",
+        "fiberContent": "1 g",
+        "sugarContent": "1 g"
+      },
+      "image": [
+        "https://www.aspicyperspective.com/wp-content/uploads/2020/07/best-hamburger-patties-1.jpg",
+        "https://www.aspicyperspective.com/wp-content/uploads/2020/07/best-hamburger-patties-1-500x500.jpg",
+        "https://www.aspicyperspective.com/wp-content/uploads/2020/07/best-hamburger-patties-1-500x375.jpg",
+        "https://www.aspicyperspective.com/wp-content/uploads/2020/07/best-hamburger-patties-1-480x270.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://www.aspicyperspective.com/wp-content/uploads/2020/07/best-hamburger-patties-1.jpg",
+    "https://www.aspicyperspective.com/wp-content/uploads/2020/07/best-hamburger-patties-1-500x500.jpg",
+    "https://www.aspicyperspective.com/wp-content/uploads/2020/07/best-hamburger-patties-1-500x375.jpg",
+    "https://www.aspicyperspective.com/wp-content/uploads/2020/07/best-hamburger-patties-1-480x270.jpg",
+    "https://www.aspicyperspective.com/wp-content/uploads/2020/05/Best-Hamburger-Patty-Recipe-14.jpg"
+  ],
+  "page_text": "Home » Main Dish\nBest Hamburger Patty Recipe\nby Sommer Collier — last updated on Oct 20, 2025\nJump to Recipe Jump to Video\n4.95 stars ( 421 reviews)\n23 minutes mins\nThis post may contain affiliate links. If you make a purchase through links on our site, we may earn a commission.\nBest Hamburger Patty Recipe – Thick or thin, made on the grill or stovetop, this is the best and easiest all-purpose recipe for perfect burger patties every time! These juicy, delicious homemade hamburgers are ready in less than 30 minutes and are a must-make for your next cookout.\nWhy We Love This Best Hamburger Recipe\nClose your eyes, and picture the perfect hamburger.\nIs it a thin diner-style hamburger patty, or a thick steakhouse-sized burger? Seared to the peak of juiciness on a grill or in a flat griddle? With or without cheese?!\nMake burgers your way and have them come out flawless every time with what I consider the Best Hamburger Patty Recipe, in my humble opinion.\nIt’s a classic all-American recipe for mouthwatering burgers that can be cooked on the grill, on the stovetop, as thick 1/3 pound patties, or as ultra-thin griddle patties.\nWhat makes this absolutely the Best Hamburger Patty Recipe?\nThese homemade burgers offer a rich and meaty taste, with a punch of zesty herbs that can be customized with your preferred flavors. A few simple key ingredients help to consistently create juicy hamburger patties, no matter which cooking method you prefer.\nAnd while you’ll love the terrific savoriness of these homemade hamburgers on their own, they are excellent for loading with your favorite toppings to create truly one helluva great burger. This is sure to be your go-to recipe for easy burger patties from scratch!\nIngredients You Need\nThe secret to incredibly juicy burger patties is the addition of crushed crackers or panko breadcrumbs to hold in the natural fat and juices.\nWe recommend using crackers if you have them. Adding crushed crackers is an old-school method to add more flavor than plain breadcrumbs. Plus, it’s super handy for using up that package of crackers you’ve had sitting in the pantry for weeks.\nHere is everything you need to make the best homemade burger patty recipe :\nGround chuck – We prefer an 80 lean/20 fat ratio for the juiciest burgers.\nCrushed crackers or Panko bread crumbs – The best binders for juicy hamburgers. (Could be gluten-free!)\nWorcestershire sauce – Adds a deep beefy, smoky flavor.\nEgg – To bind all of the ingredients together without drying.\nMilk – The enzymes help to soften and tenderize the ground beef.\nSeasonings: Salt, Garlic Powder, Onion powder, Pepper, or other spices of choice.\nGet the Full Hamburger Recipe Below with Exact Measurements and Detailed Instructions.\nIt’s helpful to save prep time and add lots of flavor to your patties by adding dried spices rather than fresh herbs to the hamburger mix. For instance, you can incorporate red pepper flakes for a spicier burger, a bit of cumin and chili powder for a Southwestern-inspired bite, or parsley and dill to create a Mediterranean taste.\nTell us your favorite hamburger seasonings in the comments below!\nHow To Make The Perfect Burger Every Time\nIt seriously only takes mere minutes to make restaurant-quality homemade burgers from scratch. Prep your workspace and ingredients before getting started and you’ll be whipping out hot plates from your home kitchen (or backyard) in no time!\nHere’s how …\nFirst , set out a large mixing bowl and add in the ground beef, crushed crackers, egg, Worcestershire sauce, milk, and spices.\nUse your hands to combine until the mixture is thoroughly smooth.\nNext , press the meat down in the bowl into an even disk. Use a knife to cut and divide the hamburger patty mixture into 6 – 1/3 pound grill or skillet patties or 12 thin griddle patties. Like so:\nSet out a baking sheet lined with wax paper or foil to hold the patties. One at a time, gather the patty mix and press firmly into patties of your desired thickness. You typically want hamburger patties to be slightly larger than the buns they’ll be served on since they’ll shrink slightly during in the cooking process.\nPlace the formed patties on the baking sheet. With thick patties, press an indentation in the center of each patty, so they don’t puff up while cooking.\nYou can stack the patties with sheets of wax paper between layers if needed.\nThen , preheat the grill or a skillet to medium heat, approximately 350-400 degrees F. I love using a cast-iron skillet for getting that drool-worthy caramelized sear on the burgers.\nFor thick patties: Grill or fry the patties for 3-4 minutes per side for a medium burger.\nFor thin patties: Cook on the griddle for 2 minutes per side.\nIdeally, you only want to flip your burgers once or twice during cooking.\nPro Tip: Homemade cooked hamburger patties will keep well tightly wrapped in plastic wrap, or in an airtight container, in the fridge for up to 3 days, or in the freezer for up to 3 months.\nGet the Complete (Printable) Best Hamburger Patty Recipe + Video Below. Enjoy!\nHow to Serve Homemade Hamburgers\nStack the hot patties on hamburger buns, and dress up with your favorite hamburger toppings and condiments. One of my favorite condiments is Big Mac Sauce !\nYou can try making your homemade burgers into a thick backyard barbecue classic with lettuce, tomato, pickles, and a bit of mayo and mustard.\nOr my personal, gotta-have burger offers two thin patties , each covered by a slice of melted American cheese, and all loaded with tomato, pickles, crispy fried onions, and bbq sauce.\nOther great toppings you can use are red onions, ketchup, and butter-grilled buns. Serve with either onion rings or sweet potato fries .\nAt least we can agree that the best homemade hamburgers are served with a heaping side of cajun fries , shoestring fries , or chili cheese fries !\nFrequently Asked Questions\nHow Do You Make Beef Burgers Taste Better?\nThis simple, terrifically basic recipe for Easy Homemade Hamburger Patties is great for customizing with your favorite spices.\nTry incorporating some punches of flavor by adding any of the following ingredients to the raw hamburger mix, or putting them right on top of your cooked burgers:\nCrushed red pepper\nShaved serrano ( spicy! ) or jalapeno ( milder ) peppers\nChopped fresh scallions or cilantro\nBarbecue sauce\nSoy sauce\nDiced red or white onion\nShredded or crumbled cheeses like cheddar, gouda, mozzarella, or blue cheese\nHow Can I Make the Best Gluten-Free Burger Patties?\nAlthough this particular recipe is not gluten-free, it can be easily adjusted using GF-friendly Panko breadcrumbs and gluten-free buns.\nCan You Bake Them In The Oven?\nWhen you bake homemade burgers, you must use high heat so an exterior crust forms. Set the oven to 450 degrees F and place a baking sheet in the oven so it gets hot like a griddle. Once hot, transfer the patties to the hot pan. If making thin patties, bake/roast for 2-3 minutes per side. If making thick patties, bake/roast for 5-6 minutes per side.\nLooking for More Delicious Burger Recipes? Be Sure to Try:\nBurger Seasoning Recipe\nSpicy Cowboy Burger\nZesty Italian Burgers\nShrimp Burgers\nEasy Sesame Chicken Burgers\nSmash Burger Recipe\nAhi Tuna Burger Recipe\nGreek Burgers\nCheck the printable recipe card below for the nutritional information including calories, carbohydrates, protein, saturated fat, cholesterol, sodium, potassium, fiber, vitamin c, and calcium percentages.\nPrint Recipe\n4.95 stars ( 421 reviews)\nLeave a Review »\nCook Mode\nBest Hamburger Patty Recipe (Grilled or Stovetop)\nPrep Time: 15 minutes minutes\nCook Time: 8 minutes minutes\nTotal Time: 23 minutes minutes\nBest Hamburger Patty Recipe – Thick or thin, made on the grill or stovetop, this is the best and easiest all-purpose recipe for perfect hamburger patties every time!\nServings: 6 patties\nIngredients\nUS Customary – Metric\n2 pounds ground chuck\n½ cup crushed saltine crackers or Panko breadcrumbs (only 1/4 cup for regular breadcrumbs*)\n1 large egg\n2 tablespoons Worcestershire sauce\n2 tablespoons milk\n1 teaspoon salt\n1 teaspoon garlic powder\n1 teaspoon onion powder\n½ teaspoon black pepper\nInstructions\nSet out a large mixing bowl. Add in the ground beef, crushed crackers, egg, Worcestershire sauce, milk, salt, garlic powder, onion powder, and pepper. Mix by hand until the meat mixture is smooth, but stop once the mixture looks even. (Overmixing can create a dense heavy texture.)\nPress the meat down in the bowl, into an even disk. Use a knife to cut and divide the hamburger patty mixture into 6 – 1/3 pound grill or skillet patties, or 12 thin griddle patties.\nSet out a baking sheet , lined with wax paper or foil, to hold the patties. One at a time, gather the patty mix and press firmly into patties. Shape them just slightly larger than the buns you plan to use, to account for shrinkage during cooking. Set the patties on the baking sheet. Use a spoon to press a dent in the center of each patty so they don't puff up as they cook. If you need to stack the patties separate them with a sheet of wax paper.\nPreheat the grill or a skillet to medium heat. (Approximately 350-400 degrees F.)\nFor thick patties: Grill or fry the patties for 3-4 minutes per side.\nFor thin patties: Cook on the griddle for 2 minutes per side.\nStack the hot patties on hamburgers buns, and top with your favorite hamburgers toppings. Serve warm.\nNotes\n*If you substitute regular dried breadcrumbs for the crackers or panko, reduce to 1/4 cup . They are denser and will create a “meatloaf texture” if you add the regular amount.\nHomemade hamburger patties will keep well tightly wrapped in plastic wrap or in an airtight container in the fridge for up to 3 days, or in the freezer for up to 3 months.\nNutrition\nServing: 1 hamburger , Calories: 430 kcal , Carbohydrates: 6 g , Protein: 28 g , Fat: 32 g , Saturated Fat: 12 g , Cholesterol: 135 mg , Sodium: 617 mg , Potassium: 486 mg , Fiber: 1 g , Sugar: 1 g , Vitamin A: 40 IU , Vitamin C: 1 mg , Calcium: 43 mg , Iron: 4 mg\nCourse: dinner, Main, Main Course\nCuisine: American\nCook It? Love It? Rate It! YOU can help this recipe RANK on Google – TAP 5 STARS so other hungry people can find it. Thank you!\nBBQ & Grilling Beef Burgers Burgers & Sandwiches Home Cooking Main Dish Quick and Easy barbecue burger cheeseburger hamburger\n604 comments Leave a comment »",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://www.aspicyperspective.com/best-hamburger-patty-recipe/"
+}

@@ -1,0 +1,127 @@
+{
+  "recipe_id": "52d440bc78ea8adf",
+  "source_url": "https://joyfoodsunshine.com/kale-salad-recipe/",
+  "boards": [
+    "Healthy Food"
+  ],
+  "pins": [
+    {
+      "board": "Healthy Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909839800438/",
+      "pin_title": "This may contain: a salad with carrots, lettuce, cucumbers and other vegetables"
+    }
+  ],
+  "collected_at": "2026-12-19T05:57:00.546142+00:00",
+  "page_title": "Kale Salad Recipe - JoyFoodSunshine",
+  "publisher": "JoyFoodSunshine",
+  "canonical_hint": "https://joyfoodsunshine.com/kale-salad-recipe/",
+  "recipe_data": [
+    {
+      "name": "Kale Salad Recipe",
+      "description": "This kale salad recipe is loaded with colorful vegetables, sweet cranberries, crunchy pecans, creamy cheddar cheese and the best homemade dressing ever! It’s a hearty salad that holds up well and will impress even kale skeptics.",
+      "author": {
+        "@id": "https://joyfoodsunshine.com/#/schema/person/26aa1eec196fcfdeab13ab7a9999d220"
+      },
+      "recipeIngredient": [
+        "1 bunch kale (stems removed, chopped thin (8 cups))",
+        "½ Tablespoon olive oil",
+        "2 carrots (shredded)",
+        "½ cucumber (julienned)",
+        "1 red pepper (julienned)",
+        "1 avocado (diced)",
+        "¼ cup dried cranberries",
+        "½ cup cinnamon roasted pecans",
+        "1 ounce sharp cheddar cheese (cubed)",
+        "3 Tablespoons olive oil",
+        "1 Tablespoon apple cider vinegar",
+        "1 Tablespoon lemon juice",
+        "2 Tablespoons honey",
+        "1 teaspoon mustard",
+        "1 teaspoon minced garlic",
+        "Salt and pepper to taste"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "In a small bowl, mix together dressing ingredients, adjust salt and pepper to taste. Set aside.",
+          "name": "In a small bowl, mix together dressing ingredients, adjust salt and pepper to taste. Set aside.",
+          "url": "https://joyfoodsunshine.com/kale-salad-recipe/#wprm-recipe-28666-step-0-0"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Put chopped kale in a bowl, massage the kale with ½ TBS olive oil.",
+          "name": "Put chopped kale in a bowl, massage the kale with ½ TBS olive oil.",
+          "url": "https://joyfoodsunshine.com/kale-salad-recipe/#wprm-recipe-28666-step-0-1"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Add carrot, cucumber, red pepper, avocado, dried cranberries, nuts and seeds – saving about 1-2 TBS of each ingredient to add to the top of the salad for presentation. Stir to combine.",
+          "name": "Add carrot, cucumber, red pepper, avocado, dried cranberries, nuts and seeds – saving about 1-2 TBS of each ingredient to add to the top of the salad for presentation. Stir to combine.",
+          "url": "https://joyfoodsunshine.com/kale-salad-recipe/#wprm-recipe-28666-step-0-2"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Add dressing and stir to combine.",
+          "name": "Add dressing and stir to combine.",
+          "url": "https://joyfoodsunshine.com/kale-salad-recipe/#wprm-recipe-28666-step-0-3"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Add the rest of the ingredients to the top of the salad. Cover with plastic wrap and chill for 1 hour (although it can be served immediately, if desired).",
+          "name": "Add the rest of the ingredients to the top of the salad. Cover with plastic wrap and chill for 1 hour (although it can be served immediately, if desired).",
+          "url": "https://joyfoodsunshine.com/kale-salad-recipe/#wprm-recipe-28666-step-0-4"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Serve!",
+          "name": "Serve!",
+          "url": "https://joyfoodsunshine.com/kale-salad-recipe/#wprm-recipe-28666-step-0-5"
+        }
+      ],
+      "prepTime": "PT15M",
+      "totalTime": "PT75M",
+      "recipeYield": [
+        "12",
+        "12 Servings"
+      ],
+      "recipeCategory": [
+        "Main Course",
+        "Salad",
+        "Side Dish"
+      ],
+      "recipeCuisine": [
+        "American"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "servingSize": "0.5 cup",
+        "calories": "135 kcal",
+        "carbohydrateContent": "10 g",
+        "proteinContent": "2 g",
+        "fatContent": "11 g",
+        "saturatedFatContent": "2 g",
+        "cholesterolContent": "2 mg",
+        "sodiumContent": "33 mg",
+        "fiberContent": "2 g",
+        "sugarContent": "6 g"
+      },
+      "image": [
+        "https://joyfoodsunshine.com/wp-content/uploads/2021/05/kale-salad-recipe-3.jpg",
+        "https://joyfoodsunshine.com/wp-content/uploads/2021/05/kale-salad-recipe-3-500x500.jpg",
+        "https://joyfoodsunshine.com/wp-content/uploads/2021/05/kale-salad-recipe-3-500x375.jpg",
+        "https://joyfoodsunshine.com/wp-content/uploads/2021/05/kale-salad-recipe-3-480x270.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://joyfoodsunshine.com/wp-content/uploads/2021/05/kale-salad-recipe-3.jpg",
+    "https://joyfoodsunshine.com/wp-content/uploads/2021/05/kale-salad-recipe-3-500x500.jpg",
+    "https://joyfoodsunshine.com/wp-content/uploads/2021/05/kale-salad-recipe-3-500x375.jpg",
+    "https://joyfoodsunshine.com/wp-content/uploads/2021/05/kale-salad-recipe-3-480x270.jpg",
+    "https://joyfoodsunshine.com/wp-content/uploads/2021/05/kale-salad-recipe-16x9-2.jpg"
+  ],
+  "page_text": "Kale Salad Recipe\nBy Laura Sandford\nUpdated Jul 19, 2026\n5 from 1 vote\nNo Comments\nJump to Recipe\nPin Recipe Share Save to Favorites\nThis post may contain affiliate links. Please read our disclosure policy .\nThis kale salad recipe is loaded with colorful vegetables, sweet cranberries, crunchy pecans, creamy cheddar cheese and the best homemade dressing ever! It’s a hearty salad that holds up well and will even impress kale skeptics.\nSay hello to your new favorite summer salad recipe – the best kale salad ever! This recipe is made with a homemade dressing and is a combination of so many different flavors and textures.\nThis kale salad recipe is loaded with colorful vegetables, sweet cranberries, crunchy pecans, creamy cheddar cheese and the best homemade dressing ever! It’s a hearty salad that holds up well and will impress even kale skeptics. Also try this beet salad , yum!\nKale Salad Recipe: Ingredients and Substitutions\nYou can easily make this kale salad your own with a few substitutions! Here are some suggestions!\nOlive oil. Any neutral oil works well, however olive oil is my favorite, followed closely by avocado oil.\nVegetables. You can mix up the veggies in this salad. We use carrots, cucumber and bell pepper but you can add your favorites (chopped zucchini, broccoli, onion, etc.)\nAvocado. The creaminess of the avocado really takes this kale salad to the next level, I don’t recommend omitting it.\nCranberries. Any dried fruit works in this recipe, you can even substitute fresh strawberries if you prefer.\nCinnamon pecans . I always have these homemade cinnamon pecans on hand in my freezer to use on salads. You can use store bought, or choose a different nut like cinnamon almonds or candied walnuts .\nCheddar cheese. I use the unexpected cheddar from Trader Joe’s. It’s aged and sharp and so delicious. In my experience the sharper the better when it comes to cheddar. You can substitute feta, goat cheese, etc. if you prefer.\nApple cider vinegar. Any vinegar works in this dressing, balsamic, white whine, etc.\nLemon juice. No substitutes here! You can use bottled or fresh.\nHoney. maple syrup can be used in place of honey.\nMustard. Any variety of mustard works well. I prefer Dijon.\nMinced garlic. Garlic powder can be used in place of minced garlic, I recommend using 1/2 tsp garlic powder instead of 1 full tsp minced garlic if you make this substitution.\nHow to Make Kale Salad\nThis kale salad recipe is so easy to make. As always, we’ll walk through the steps together and don’t forget to watch the video.\nMake the Dressing\nIn a small bowl, mix together dressing ingredients, adjust salt and pepper to taste. Set aside. You can also mix this kale salad dressing in a blender, or in a jar with a lid and shake to combine the ingredients.\nMassage the Kale\nThis step is critical to ensure your kale is tender and easy to enjoy. Put chopped kale in a bowl, massage the kale with ½ TBS olive oil.\nAssemble\nAdd carrot, cucumber, red pepper, avocado, dried cranberries, nuts and seeds – saving about 1-2 Tablespoons of each ingredient to add to the top of the salad for presentation. Then, add the dressing and stir to combine.\nNext, arrange the rest of the ingredients to the top of the salad. Cover with plastic wrap and chill for at least 1 hour.\nServe\nAfter chilling for 1 hour, serve with your favorite recipes or as a main dish. Here are some serving suggestions:\nServe this kale salad recipe as a side dish to this balsamic pot roast.\nAdd some homemade no knead bread or pretzel bread.\nServe alongside this egg bake or crustless quiche.\nStore\nStore this kale salad in an airtight container in the refrigerator for up to 3 days.\nMore Delicious Salad Recipes\nYou’ll love all of these!\nStrawberry spinach salad\nPear salad t hat’s so easy and so good\nApple salad with fresh greens, perfect for fall\nBurrata salad i s an all-time fave of ours\nPanzanella salad is perfect\nWatermelon feta salad is summer perfection and super easy\nKale Salad FAQs\nCan you eat raw kale in salads?\nYes. Make sure to massage the raw kale in olive oil in order to make it tender and more delicious when consumed raw.\nHow do you make kale less bitter for salad?\nMassaging the kale in oil and using a delicious dressing (like in this recipe), makes the kale less bitter and more enjoyable. Also, tuscan kale is known to be less bitter than curly leafed kale.\nHow do you wash kale for a salad?\nTo was the kale, place the leaves in a strainer and rinse with cool water. Shake out excess water then let dry before using in this kale salad recipe.\nCan I eat kale stems?\nNo, I do not recommend eating the kale stems. They are tough and fibrous and difficult to eat. I suggest removing the kale leaves from the stems to use in this recipe.\nIf you make and love my recipes, it would mean so much to me if you would leave a comment and rating! And don’t forget to follow along on Instagram , Pinterest , Facebook , TikTok and Youtube – be sure to tag @joyfoodsunshine and use the hashtag #joyfoodsunshine so I can see your creations!\nSave Saved Pin Print\nKale Salad Recipe\nLaura Sandford\nThis kale salad recipe is loaded with colorful vegetables, sweet cranberries, crunchy pecans, creamy cheddar cheese and the best homemade dressing ever! It’s a hearty salad that holds up well and will impress even kale skeptics.\n5 from 1 vote\nAdd as Google preferred source\nCourse Main Course, Salad, Side Dish\nCuisine American\nServings 12 Servings\nCalories 135\nPrep Time 15 minutes minutes\nChilling (optional) 1 hour hour\nTotal Time 1 hour hour 15 minutes minutes\nVideo\nEquipment\nmeasuring spoons\nmeasuring cups\nmixing bowls\nwhisk\nIngredients\nUS Customary Metric\n1x 2x 3x\nKale Salad:\n▢ 1 bunch kale stems removed, chopped thin (8 cups)\n▢ ½ Tablespoon olive oil\n▢ 2 carrots shredded\n▢ ½ cucumber julienned\n▢ 1 red pepper julienned\n▢ 1 avocado diced\n▢ ¼ cup dried cranberries\n▢ ½ cup cinnamon roasted pecans\n▢ 1 ounce sharp cheddar cheese cubed\nDressing:\n▢ 3 Tablespoons olive oil\n▢ 1 Tablespoon apple cider vinegar\n▢ 1 Tablespoon lemon juice\n▢ 2 Tablespoons honey\n▢ 1 teaspoon mustard\n▢ 1 teaspoon minced garlic\n▢ Salt and pepper to taste\nInstructions\nIn a small bowl, mix together dressing ingredients, adjust salt and pepper to taste. Set aside.\nPut chopped kale in a bowl, massage the kale with ½ TBS olive oil.\nAdd carrot, cucumber, red pepper, avocado, dried cranberries, nuts and seeds – saving about 1-2 TBS of each ingredient to add to the top of the salad for presentation. Stir to combine.\nAdd dressing and stir to combine.\nAdd the rest of the ingredients to the top of the salad. Cover with plastic wrap and chill for 1 hour (although it can be served immediately, if desired).\nServe!\nNotes\nIngredient Substitutions\nOlive oil. Any neutral oil works well, however olive oil is my favorite, followed closely by avocado oil.\nVegetables. You can mix up the veggies in this salad. We use carrots, cucumber and bell pepper but you can add your favorites (chopped zucchini, broccoli, onion, etc.)\nCranberries. Any dried fruit works in this recipe, you can even substitute fresh strawberries if you prefer.\nCinnamon pecans . I always have these homemade cinnamon pecans on hand in my freezer to use on salads. You can use store bought, or choose a different nut like cinnamon almonds.\nCheddar cheese. I use the unexpected cheddar from Trader Joe’s. It’s aged and sharp and so delicious. In my experience the sharper the better when it comes to cheddar. You can substitute feta, goat cheese, etc. if you prefer.\nApple cider vinegar. Any vinegar works in this dressing, balsamic, white whine, etc.\nHoney. maple syrup can be used in place of honey.\nMustard. Any variety of mustard works well. I prefer Dijon.\nMinced garlic. Garlic powder can be used in place of minced garlic, I recommend using 1/2 tsp garlic powder instead of 1 full tsp minced garlic if you make this substitution.\nStore\nStore this kale salad in an airtight container in the refrigerator for up to 3 days.\nNutrition\nServing: 0.5 cup | Calories: 135 kcal | Carbohydrates: 10 g | Protein: 2 g | Fat: 11 g | Saturated Fat: 2 g | Cholesterol: 2 mg | Sodium: 33 mg | Potassium: 231 mg | Fiber: 2 g | Sugar: 6 g | Vitamin A: 3151 IU | Vitamin C: 29 mg | Calcium: 46 mg | Iron: 1 mg\nNutrition information is automatically calculated, so should only be used as an approximation.\nDid you enjoy this recipe? Have a question? Leave a comment below!\nBurrata Salad Recipe\nPanzanella Salad Recipe\nBrussel Sprout Salad\nLemon Orzo Salad\nBest Greek Salad Recipe\nFeta Watermelon Salad\nMini Chocolate Chip Cookies\nCookie Dough Bites\nCinnamon Sugar Cookies\nHot Cocoa Cookies\n5 from 1 vote ( 1 rating without comment )\nPost a Comment or Ask a Question! Cancel reply",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://joyfoodsunshine.com/kale-salad-recipe/"
+}

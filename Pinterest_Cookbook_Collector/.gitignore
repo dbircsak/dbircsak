@@ -1,5 +1,11 @@
-# Local Pinterest exports, recipe data, and personal review notes
-/cookbook_data/
+# Keep recipe work and cached source records; other cookbook data stays local.
+/cookbook_data/*
+!/cookbook_data/recipe_drafts.json
+!/cookbook_data/ignored_recipes.json
+!/cookbook_data/pages/
+!/cookbook_data/summaries/
+
+# Local Pinterest exports and personal review notes
 /manual_imports/
 /*.csv
 /*.json

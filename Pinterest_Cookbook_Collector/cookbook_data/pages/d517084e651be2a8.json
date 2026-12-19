@@ -1,0 +1,111 @@
+{
+  "recipe_id": "d517084e651be2a8",
+  "source_url": "http://natashaskitchen.com/2017/07/28/avocado-chicken-salad-recipe/",
+  "boards": [
+    "Healthy Food"
+  ],
+  "pins": [
+    {
+      "board": "Healthy Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909827973394/",
+      "pin_title": "Avocado Chicken Salad"
+    }
+  ],
+  "collected_at": "2026-12-19T06:03:35.338553+00:00",
+  "page_title": "Avocado Chicken Salad - NatashasKitchen.comToggle SearchToggle MenuToggle dropdownToggle dropdownFavoritesToggle SearchClose MenuSearchInstagramFacebookPinterestYouTubeTikTokFind us on Google SearchClose SearchSearchShare on FacebookSave to PinterestShare by emailInstagramFacebookPinterestYouTubeTikTokFind us on Google SearchInstagramFacebookPinterestYouTubeTikTokFind us on Google Search",
+  "publisher": "NatashasKitchen.com",
+  "canonical_hint": "https://natashaskitchen.com/avocado-chicken-salad-recipe/",
+  "recipe_data": [
+    {
+      "name": "Avocado Chicken Salad",
+      "description": "This Avocado Chicken Salad recipe is a keeper! It&#039;s beyond easy, since we use rotisserie chicken. The simple lemon dressing perfectly complements the creamy avocado, and the irresistible bites of bacon and corn add the crunchy crew we all love. The boiled egg is optional but adds extra protein! Each serving of this salad is about 1 cup (perfect for a side dish).",
+      "author": {
+        "@id": "https://natashaskitchen.com/#/schema/person/1a021db2549d0f8816d974eb82d2b76f"
+      },
+      "recipeIngredient": [
+        "2 large cooked chicken breasts (shredded or chopped)",
+        "2 large avocados",
+        "1 cup corn (from 1 cooked cob)",
+        "6 oz lean bacon (cooked and chopped)",
+        "1/4 cup Chives ((or green onion), chopped)",
+        "2 Tbsp Dill (chopped, or to taste)",
+        "2 hard-boiled eggs (Optional, halved or quartered)",
+        "3 Tbsp lemon juice (freshly squeezed)",
+        "3 Tbsp extra virgin olive oil",
+        "1 tsp sea salt (or to taste)",
+        "1/8 tsp black pepper"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Dice or shred the 2 large cooked chicken breasts and place them into a large mixing bowl.",
+          "name": "Dice or shred the 2 large cooked chicken breasts and place them into a large mixing bowl.",
+          "url": "https://natashaskitchen.com/avocado-chicken-salad-recipe/#wprm-recipe-53295-step-0-0"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Peel and pit 2 large avocados, slice into bite-sized pieces and add to the mixing bowl.",
+          "name": "Peel and pit 2 large avocados, slice into bite-sized pieces and add to the mixing bowl.",
+          "url": "https://natashaskitchen.com/avocado-chicken-salad-recipe/#wprm-recipe-53295-step-0-1"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Add 1 cup of cooked corn (freshly cooked corn is best), toss in chopped green onion, chopped bacon, and fresh Dill.",
+          "name": "Add 1 cup of cooked corn (freshly cooked corn is best), toss in chopped green onion, chopped bacon, and fresh Dill.",
+          "url": "https://natashaskitchen.com/avocado-chicken-salad-recipe/#wprm-recipe-53295-step-0-2"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Make the dressing - add the ingredients in a small bowl and stir to combine. Drizzle the dressing over your salad and toss to combine. Serve with slices of hard-boiled egg if desired.",
+          "name": "Make the dressing - add the ingredients in a small bowl and stir to combine. Drizzle the dressing over your salad and toss to combine. Serve with slices of hard-boiled egg if desired.",
+          "url": "https://natashaskitchen.com/avocado-chicken-salad-recipe/#wprm-recipe-53295-step-0-3"
+        }
+      ],
+      "prepTime": "PT15M",
+      "totalTime": "PT15M",
+      "recipeYield": [
+        "6",
+        "6 servings"
+      ],
+      "recipeCategory": [
+        "Main Course",
+        "Salad",
+        "Side Dish"
+      ],
+      "recipeCuisine": [
+        "American"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "calories": "324 kcal",
+        "carbohydrateContent": "12 g",
+        "proteinContent": "26 g",
+        "fatContent": "20 g",
+        "saturatedFatContent": "4 g",
+        "cholesterolContent": "49 mg",
+        "sodiumContent": "1002 mg",
+        "fiberContent": "5 g",
+        "sugarContent": "2 g",
+        "unsaturatedFatContent": "15 g",
+        "servingSize": "1 serving"
+      },
+      "image": [
+        "https://natashaskitchen.com/wp-content/uploads/2025/03/Avocado-Chicken-Salad-6.jpg",
+        "https://natashaskitchen.com/wp-content/uploads/2025/03/Avocado-Chicken-Salad-6-500x500.jpg",
+        "https://natashaskitchen.com/wp-content/uploads/2025/03/Avocado-Chicken-Salad-6-500x375.jpg",
+        "https://natashaskitchen.com/wp-content/uploads/2025/03/Avocado-Chicken-Salad-6-480x270.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://natashaskitchen.com/wp-content/uploads/2025/03/Avocado-Chicken-Salad-6.jpg",
+    "https://natashaskitchen.com/wp-content/uploads/2025/03/Avocado-Chicken-Salad-6-500x500.jpg",
+    "https://natashaskitchen.com/wp-content/uploads/2025/03/Avocado-Chicken-Salad-6-500x375.jpg",
+    "https://natashaskitchen.com/wp-content/uploads/2025/03/Avocado-Chicken-Salad-6-480x270.jpg",
+    "https://natashaskitchen.com/wp-content/uploads/2025/03/Avocado-Chicken-Salad-5.jpg"
+  ],
+  "page_text": "Home Recipes Salad\nThis Avocado Chicken Salad Recipe has so much flavor and the perfect texture! We swap mayonnaise for fresh avocado, so it’s creamy but light and satisfying. I know, I know classic chicken salad recipes usually have mayo, but you will never miss it!\nThis post may contain affiliate links. Read my disclosure policy .\nHelpful Reader Review\n“ This salad is always on rotation, my son asks for it and he loves the leftovers for lunch the next day. It really is hearty and yummy! “ – Eva ★★★★★\nAvocado Chicken Salad Video\nYou’ll love my lighter chicken salad with avocado. It’s just as creamy, flavorful, and filling as using mayo, but this is a dish you’ll feel great about eating often! If you’re lucky enough to have leftovers, this chicken salad tastes just as good the next day – perfect for a to-go lunch.\nEasy Avocado Chicken Salad Recipe\nThis avocado chicken salad recipe is a winner, and it is well-loved by adults and children. Since I first posted the video, it went viral with over 50 million views, making it one of the most popular recipes on my blog. Funny enough, this recipe came about from a craving I had driving home from my night shift back when I worked as a Registered Nurse!\nIt’s quite a bit different than our classic Chicken Salad , but everything about this is good, from the tender bites of chicken, creamy avocado, sweet corn, and crunchy bacon. Plus, you’ll want that fresh lemon dressing on all of your salads.\nMy son is particularly smitten with this chicken avocado salad and requests it for his birthday. It was in his top 3 requests, so you can imagine I made it for his birthday and as often as I can throughout the year. By the way, his other two requests were my hot Shrimp Dip and Caesar Salad . I love this kid.\nIngredients for Avocado Chicken Salad\nThis Avocado Chicken Salad has such simple ingredients, and you may already have everything you need to make it (I just love it when that happens)!\nChicken – shredded or cubed. I use rotisserie or Roast Chicken to make prep easier, but you can also use well-drained canned chicken or Bake Chicken Breasts before shredding or cutting them into bite-sized pieces.\nAvocados – I use two avocados. Use avocados that are ripe but not mushy.\nCorn – You’ll need 1 cup, or 1 ear of corn. You can rinse canned corn, cook frozen corn, use Grilled Corn , Microwave Corn on the Cob , or Boiled Corn . You can also microwave unshucked corn for 3-4 minutes. If you want to keep this salad Paleo, just omit the corn.\nBacon – I prefer lean cuts of bacon (see how to cook bacon without a mess). If you’re looking to cut fat, I use turkey bacon instead.\nHerbs – Dill and Chives – You can substitute with cilantro or green onion.\nDressing ingredients – lemon juice, olive oil, salt, and pepper\nHard-boiled eggs – Optional, but these add great protein to the salad.\nSubstitutions and Variations\nProtein – omit the chicken or swap with hard-boiled eggs, leftover shrimp, or chickpeas\nVeggies – swap the corn or add other seasonal veggies like tomatoes, cucumbers, or red peppers\nPasta – Try mixing in a cup of bowtie pasta or any small-shaped pasta.\nAdd heat – chop jalapeno or add a shake of red pepper flakes to the dressing.\nHow to Make Avocado Chicken Salad\nDice or shred two chicken breasts or 2 cups of rotisserie chicken into a mixing bowl.\nPeel and dice avocado into bite-sized pieces. Careful! I’ve met too many people with avocado-cutting injuries. Add the pieces to the bowl.\nAdd the corn, onion, bacon, and dill to the bowl.\nMix the dressing ingredients in a small bowl and then pour over the salad ingredients. Toss to combine. Add the hard-boiled egg if using, but don’t stir too vigorously after adding them.\nHow to Serve Avocado Chicken Salad\nThis avocado chicken salad is deliciously versatile. It is a protein-packed salad so it’s perfect for work lunch or meal prep and the lemon keeps it fresh and vibrant. Serve this chicken salad:\nAs a main course salad alongside crusty Sourdough Bread\nIn Croissants , Pita Bread , Hamburger Buns , Tortillas , or Sourdough Dinner Rolls\nOr scooped up with Pita Chips or Sourdough Crackers\nIn lettuce cups for chicken salad lettuce wraps\nMake-Ahead and Storage Tips\nThis is a great salad to make ahead because it tastes even better once the flavors meld the next day.\nMake-Ahead: If you know you won’t be serving it immediately, wait to cut and add the avocado until right before serving. Mix the salad and cover. Refrigerate overnight or until ready to serve.\nTo Refrigerate : Cover leftovers with plastic wrap directly over the surface of the salad. This will help to slow the browning of the avocados. Refrigerate for up to 3-4 days.\nThis Avocado Chicken Salad recipe is one of my (and my son’s) very favorite salad recipes; seriously tasty and easy, hearty but feel-good food at the same time. It’s a win-win-win! Try this easy chicken salad today.\n4.93 from 537 votes\nAvocado Chicken Salad\nPrep Time: 15 minutes mins\nTotal Time: 15 minutes mins\nThis Avocado Chicken Salad recipe is a keeper! It's beyond easy, since we use rotisserie chicken. The simple lemon dressing perfectly complements the creamy avocado, and the irresistible bites of bacon and corn add the crunchy crew we all love. The boiled egg is optional but adds extra protein! Each serving of this salad is about 1 cup (perfect for a side dish).\nSave Saved\nRate\nPrint\nShare\nIngredients\nUS Customary Metric\nServings: 6 servings\nAvocado Chicken Salad Ingredients:\n2 large cooked chicken breasts , shredded or chopped\n2 large avocados\n1 cup corn , from 1 cooked cob\n6 oz lean bacon , cooked and chopped\n1/4 cup Chives , (or green onion), chopped\n2 Tbsp Dill , chopped, or to taste\n2 hard-boiled eggs , Optional, halved or quartered\nLemon Dressing:\n3 Tbsp lemon juice , freshly squeezed\n3 Tbsp extra virgin olive oil\n1 tsp sea salt , or to taste\n1/8 tsp black pepper\nInstructions\nDice or shred the 2 large cooked chicken breasts and place them into a large mixing bowl.\nPeel and pit 2 large avocados, slice into bite-sized pieces and add to the mixing bowl.\nAdd 1 cup of cooked corn (freshly cooked corn is best), toss in chopped green onion, chopped bacon, and fresh Dill.\nMake the dressing – add the ingredients in a small bowl and stir to combine. Drizzle the dressing over your salad and toss to combine. Serve with slices of hard-boiled egg if desired.\nNotes\n*Use rotisserie chicken, cook your own chicken breast seasoned with salt and pepper, or use well-drained canned chicken.\n**For a healthier salad, you can use uncured turkey bacon which tastes amazing but has less fat.\nMake-ahead – Mix all the ingredients except the avocado and hard-boiled egg. Cover and refrigerate until ready to serve. Add the avocado and egg just before serving.\nStorage – To store leftovers, cover the dish with plastic wrap, ensuring the wrap is touching to top of the salad to slow the browning of the avocado pieces. Store in the fridge for 3-4 days.\nNutrition Per Serving\n324 kcal Calories 12 g Carbs 26 g Protein 20 g Fat 4 g Saturated Fat 3 g Polyunsaturated Fat 12 g Monounsaturated Fat 49 mg Cholesterol 1002 mg Sodium 542 mg Potassium 5 g Fiber 2 g Sugar 261 IU Vitamin A 12 mg Vitamin C 20 mg Calcium 1 mg Iron\nShow Hide Full Nutrition Label\nNutrition Disclosure\nNutrition Facts\nAvocado Chicken Salad\nAmount per Serving\nCalories\n324\n% Daily Value*\nFat\n20\ng\n31\n%\nSaturated Fat\n4\ng\n25\n%\nPolyunsaturated Fat\n3\ng\nMonounsaturated Fat\n12\ng\nCholesterol\n49\nmg\n16\n%\nSodium\n1002\nmg\n44\n%\nPotassium\n542\nmg\n15\n%\nCarbohydrates\n12\ng\n4\n%\nFiber\n5\ng\n21\n%\nSugar\n2\ng\n2\n%\nProtein\n26\ng\n52\n%\nVitamin A\n261\nIU\n5\n%\nVitamin C\n12\nmg\n15\n%\nCalcium\n20\nmg\n2\n%\nIron\n1\nmg\n6\n%\n* Percent Daily Values are based on a 2000 calorie diet.\nAuthor: Natasha Kravchuk\nCourse: Main Course, Salad, Side Dish\nCuisine: American\nKeyword: Avocado Chicken Salad, avocado chicken salad recipe\nSkill Level: Easy\nCost to Make: $$\nMore Easy Salad Recipes\nAsian Chopped Salad\nMaroulosalata – Greek Lettuce Salad\nCucumber Tomato Avocado Salad\nTaco Salad\nClassic Tuna Salad\nCaesar Salad\nCreamy Cucumber Salad\nGreek Cobb Salad",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://natashaskitchen.com/avocado-chicken-salad-recipe/"
+}

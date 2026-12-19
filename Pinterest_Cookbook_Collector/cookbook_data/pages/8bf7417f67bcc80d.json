@@ -1,0 +1,167 @@
+{
+  "recipe_id": "8bf7417f67bcc80d",
+  "source_url": "https://www.simplyrecipes.com/recipes/peppermint_ice_cream/",
+  "boards": [
+    "Desserts"
+  ],
+  "pins": [
+    {
+      "board": "Desserts",
+      "pin_url": "https://www.pinterest.com/pin/183169909838484611/",
+      "pin_title": "This may contain: a red bowl filled with ice cream on top of a white tablecloth and the words peppermint ice cream above it"
+    }
+  ],
+  "collected_at": "2026-12-19T05:56:05.612670+00:00",
+  "page_title": "Peppermint Ice Cream Recipe",
+  "publisher": "Simply Recipes",
+  "canonical_hint": "https://www.simplyrecipes.com/recipes/peppermint_ice_cream/",
+  "recipe_data": [
+    {
+      "name": "Peppermint Ice Cream",
+      "description": "Churn up a frosty batch of homemade peppermint ice cream with crushed candy canes. This peppermint ice cream recipe may be cold, but it will warm your heart.",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "Elise Bauer",
+          "url": "https://www.simplyrecipes.com/elise-bauer-5091824"
+        }
+      ],
+      "recipeIngredient": [
+        "2 1/2 cups heavy cream",
+        "1 1/2 cups whole milk",
+        "8 large egg yolks",
+        "3/4 cup sugar",
+        "1/4 teaspoon salt",
+        "2 teaspoons peppermint extract",
+        "1/2 cup crushed candy canes or hard peppermint candy"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "name": "Warm the milk, sugar, and salt:",
+          "text": "In a medium saucepan, warm the milk, sugar and salt. Make sure the sugar and salt completely dissolve."
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Prepare an ice bath:",
+          "image": [
+            {
+              "@type": "ImageObject",
+              "url": "https://www.simplyrecipes.com/thmb/JvyEiLULhmu8zzDr1s1iha9L5jY=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/__opt__aboutcom__coeus__resources__content_migration__simply_recipes__uploads__2006__12__peppermint-ice-cream-ice-bath-f49376d1424f4945a3bfd45066368898.jpg",
+              "contentUrl": "https://www.simplyrecipes.com/thmb/JvyEiLULhmu8zzDr1s1iha9L5jY=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/__opt__aboutcom__coeus__resources__content_migration__simply_recipes__uploads__2006__12__peppermint-ice-cream-ice-bath-f49376d1424f4945a3bfd45066368898.jpg",
+              "creditText": "Elise Bauer"
+            }
+          ],
+          "text": "Pour the cream into a metal bowl set in a larger bowl of ice, and set a medium-mesh sieve on top."
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Temper the egg yolks:",
+          "image": [
+            {
+              "@type": "ImageObject",
+              "url": "https://www.simplyrecipes.com/thmb/e5txiDj4MjPFv7NSjWbg23-ZAOU=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/__opt__aboutcom__coeus__resources__content_migration__simply_recipes__uploads__2006__12__peppermint-ice-cream-temper-eggs-3c25a4f798c24ca980346e4a5ccab521.jpg",
+              "contentUrl": "https://www.simplyrecipes.com/thmb/e5txiDj4MjPFv7NSjWbg23-ZAOU=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/__opt__aboutcom__coeus__resources__content_migration__simply_recipes__uploads__2006__12__peppermint-ice-cream-temper-eggs-3c25a4f798c24ca980346e4a5ccab521.jpg",
+              "creditText": "Elise Bauer"
+            }
+          ],
+          "text": "In a separate bowl, whisk together the egg yolks. Slowly pour the warm milk into the egg yolks, whisking constantly, then scrape the warmed egg yolks back into the saucepan."
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Heat custard until thick:",
+          "image": [
+            {
+              "@type": "ImageObject",
+              "url": "https://www.simplyrecipes.com/thmb/1CXtmeQ1SS1z_pIWDuLItYxMJeQ=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/__opt__aboutcom__coeus__resources__content_migration__simply_recipes__uploads__2006__12__peppermint-ice-cream-thicken-custard-ef686fbfd1074aa3b41f565a54cf7ffb.jpg",
+              "contentUrl": "https://www.simplyrecipes.com/thmb/1CXtmeQ1SS1z_pIWDuLItYxMJeQ=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/__opt__aboutcom__coeus__resources__content_migration__simply_recipes__uploads__2006__12__peppermint-ice-cream-thicken-custard-ef686fbfd1074aa3b41f565a54cf7ffb.jpg",
+              "creditText": "Elise Bauer"
+            }
+          ],
+          "text": "Over medium heat, stir the mixture constantly with a wooden spoon or heatproof rubber spatula. Scrape the bottom as you stir until the mixture thickens and coats the spoon, about 5 to 7 minutes."
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Strain over the ice bath and chill:",
+          "image": [
+            {
+              "@type": "ImageObject",
+              "url": "https://www.simplyrecipes.com/thmb/cB9-VtYGKgHQChtVFCPeSb28s-E=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/__opt__aboutcom__coeus__resources__content_migration__simply_recipes__uploads__2006__12__peppermint-ice-cream-chill-custard-4da6b6731e2946d9b1c011e5b60bc469.jpg",
+              "contentUrl": "https://www.simplyrecipes.com/thmb/cB9-VtYGKgHQChtVFCPeSb28s-E=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/__opt__aboutcom__coeus__resources__content_migration__simply_recipes__uploads__2006__12__peppermint-ice-cream-chill-custard-4da6b6731e2946d9b1c011e5b60bc469.jpg",
+              "creditText": "Elise Bauer"
+            }
+          ],
+          "text": "Pour the custard through the strainer and stir it into the cream. Then stir until cool over the ice bath. Chill the mixture thoroughly in the refrigerator."
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Add peppermint extract:",
+          "text": "One the mixture is thoroughly chilled, add the peppermint extract , a 1/4 teaspoon at a time, tasting the mixture after each addition, until you reach the desired level of pepperminty-ness. Different peppermint extracts vary in strength. I used 2 teaspoons of McCormick peppermint extract, which was just the right amount for our tastes."
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Process in an ice cream maker:",
+          "text": "Once chilled, process in your ice cream maker according to the manufacturer&#39;s instructions."
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Fold in crushed peppermint candy:",
+          "image": [
+            {
+              "@type": "ImageObject",
+              "url": "https://www.simplyrecipes.com/thmb/2jlX3fUva96Q8YSL_I8YfmOsYQM=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/__opt__aboutcom__coeus__resources__content_migration__simply_recipes__uploads__2006__12__peppermint-ice-cream-add-crushed-peppermints-82727313d9a24ad28e553c589c001b92.jpg",
+              "contentUrl": "https://www.simplyrecipes.com/thmb/2jlX3fUva96Q8YSL_I8YfmOsYQM=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/__opt__aboutcom__coeus__resources__content_migration__simply_recipes__uploads__2006__12__peppermint-ice-cream-add-crushed-peppermints-82727313d9a24ad28e553c589c001b92.jpg",
+              "creditText": "Elise Bauer"
+            }
+          ],
+          "text": "Once the ice cream has been formed in the ice cream maker, it will be fairly soft. Fold in the crushed peppermint candy. Put in an airtight plastic container and place in the freezer for at least an hour, preferably several hours. If it has been frozen for more than a day, you may need to let it sit at room temperature for a few minutes to soften it before serving."
+        }
+      ],
+      "prepTime": "PT10M",
+      "cookTime": "PT7M",
+      "totalTime": "PT77M",
+      "recipeYield": [
+        "12",
+        "1 1/2 quarts"
+      ],
+      "recipeCategory": [
+        "Dessert",
+        "Ice Cream",
+        "Peppermint"
+      ],
+      "recipeCuisine": [
+        "American"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "calories": "323 kcal",
+        "carbohydrateContent": "24 g",
+        "cholesterolContent": "198 mg",
+        "fiberContent": "0 g",
+        "proteinContent": "7 g",
+        "saturatedFatContent": "13 g",
+        "sodiumContent": "122 mg",
+        "sugarContent": "21 g",
+        "fatContent": "22 g",
+        "transFatContent": "1 g",
+        "servingSize": "Makes 1 1/2 quarts",
+        "unsaturatedFatContent": "8 g"
+      },
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://www.simplyrecipes.com/thmb/yCVnLOZI2exxwO_bVfYBqFaZeSw=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/__opt__aboutcom__coeus__resources__content_migration__simply_recipes__uploads__2006__12__peppermint-ice-cream-800-a83923003d874d84b8fe7e5b96f4c099.jpg",
+        "contentUrl": "https://www.simplyrecipes.com/thmb/yCVnLOZI2exxwO_bVfYBqFaZeSw=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/__opt__aboutcom__coeus__resources__content_migration__simply_recipes__uploads__2006__12__peppermint-ice-cream-800-a83923003d874d84b8fe7e5b96f4c099.jpg",
+        "creditText": "Elise Bauer",
+        "height": 533,
+        "width": 800
+      }
+    }
+  ],
+  "photo_urls": [
+    "https://www.simplyrecipes.com/thmb/yCVnLOZI2exxwO_bVfYBqFaZeSw=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/__opt__aboutcom__coeus__resources__content_migration__simply_recipes__uploads__2006__12__peppermint-ice-cream-800-a83923003d874d84b8fe7e5b96f4c099.jpg"
+  ],
+  "page_text": "Peppermint Ice Cream\n4.8\n(10)\n40 Reviews\nMade with crushed candy canes, this ice cream may be cold, but it will warm your heart.\nBy\nElise Bauer\nElise Bauer\nElise founded Simply Recipes in 2003 and led the site until 2019. She has an MA in Food Research from Stanford University.\nEditorial Process\nUpdated on June 16, 2026\nSave\nRate\nShare\nClose\nCredit: Elise Bauer\nJump to recipe\nWhy Make This\nA cooked egg yolk custard keeps the texture creamy instead of icy.\nCrushed candy canes give each scoop a fun, festive finish.\nYou can fine-tune the mint flavor by adding extract and tasting as you go.\nI love peppermint ice cream! Too bad the grocery stores around here only stock it during the holiday season.\nThis week, I decided to make my own and got some great advice from the king of desserts himself, David Lebovitz on just how to go about it. David is the author of a fantastic book on ice cream , so he should know!\nI fudged a bit with the ingredient proportions that David gave me, but the method is all his. Thank you David.\nWhat Makes This Peppermint Ice Cream Special\nAs with vanilla ice cream , this method requires cooking a custard to add to the cream. It's a little more work, but the egg yolks are what makes the homemade ice cream divinely creamy. Otherwise, without all the emulsifiers that typically go into store-bought versions, homemade ice cream can be a bit icy.\nIf I'm going to go to the trouble to make something from scratch, I want it to taste better than what I can buy from a store. And this does.\nElise Bauer\nOther Add-Ins for Peppermint Ice Cream\nAdd chunks of dark or white chocolate\nAdd chocolate sprinkles\nToss in some crushed cinnamon red hots\nTop with hot fudge sauce\nHow To Store Peppermint Ice Cream\nKeep your homemade ice cream tightly covered in the freezer for up to a week. Homemade ice cream does not last as long as commercial ice cream; it starts to get icy after 7 days. To keep the iciness down, cover it with plastic wrap or waxed paper before sealing to prevent ice crystals from forming on top. Store it in the back of the freezer to avoid temperature fluctuations.\nTo serve, let the hardened ice cream soften up for 5 or 10 minutes before scooping.\nMore Sweet Ice Cream Treats!\nMexican Chocolate Ice Cream\nCoffee Heath Bar Ice Cream\nClassic Ice Cream Sandwiches\nButter Pecan Ice Cream\nStrawberry Ice Cream\nFrom the Editors\nPeppermint Ice Cream\nPrep Time:\n10 mins\nCook Time:\n7 mins\nFreezing Time:\n1 hr\nTotal Time:\n1 hr 17 mins\nServings:\n12 servings\nYield:\n1 1/2 quarts\nJump to Nutrition Facts\nKeep Screen Awake\nIngredients\n2 1/2 cups heavy cream\n1 1/2 cups whole milk\n8 large egg yolks\n3/4 cup sugar\n1/4 teaspoon salt\n2 teaspoons peppermint extract\n1/2 cup ( 100 g ) crushed candy canes or hard peppermint candy\nDirections\nWarm the milk, sugar, and salt:\nIn a medium saucepan, warm the milk, sugar and salt. Make sure the sugar and salt completely dissolve.\nPrepare an ice bath:\nPour the cream into a metal bowl set in a larger bowl of ice, and set a medium-mesh sieve on top.\nElise Bauer\nTemper the egg yolks:\nIn a separate bowl, whisk together the egg yolks. Slowly pour the warm milk into the egg yolks, whisking constantly, then scrape the warmed egg yolks back into the saucepan.\nElise Bauer\nHeat custard until thick:\nOver medium heat, stir the mixture constantly with a wooden spoon or heatproof rubber spatula. Scrape the bottom as you stir until the mixture thickens and coats the spoon, about 5 to 7 minutes.\nElise Bauer\nStrain over the ice bath and chill:\nPour the custard through the strainer and stir it into the cream. Then stir until cool over the ice bath. Chill the mixture thoroughly in the refrigerator.\nElise Bauer\nAdd peppermint extract:\nOne the mixture is thoroughly chilled, add the peppermint extract , a 1/4 teaspoon at a time, tasting the mixture after each addition, until you reach the desired level of pepperminty-ness.\nDifferent peppermint extracts vary in strength. I used 2 teaspoons of McCormick peppermint extract, which was just the right amount for our tastes.\nProcess in an ice cream maker:\nOnce chilled, process in your ice cream maker according to the manufacturer's instructions.\nFold in crushed peppermint candy:\nOnce the ice cream has been formed in the ice cream maker, it will be fairly soft. Fold in the crushed peppermint candy. Put in an airtight plastic container and place in the freezer for at least an hour, preferably several hours.\nIf it has been frozen for more than a day, you may need to let it sit at room temperature for a few minutes to soften it before serving.\nElise Bauer\nCook this recipe and more in the MyRecipes app. Get the App\nSave\nRate\nNutrition Facts (per serving)\n323 Calories\n22g Fat\n24g Carbs\n7g Protein\nShow Full Nutrition Label Hide Full Nutrition Label\nNutrition Facts\nServings Per Recipe 12\nCalories 323\n% Daily Value *\nTotal Carbohydrate 24g 9%\nDietary Fiber 0g 0%\nTotal Sugars 21g\nProtein 7g 14%\nTotal Fat 22g 29%\nSaturated Fat 13g 66%\nCholesterol 198mg 66%\nVitamin A 277mcg 31%\nVitamin C 0mg 0%\nVitamin D 2mcg 10%\nVitamin E 1mg 6%\nFolate 21mcg 5%\nVitamin K 2mcg 1%\nSodium 122mg 5%\nCalcium 88mg 7%\nIron 1mg 4%\nMagnesium 11mg 3%\nPotassium 137mg 3%\nZinc 1mg 6%\nVitamin B12 1mcg 23%\nOmega 3 0g\n* Percent Daily Values are based on a 2,000 calorie diet. Your daily values may be higher or lower depending on your calorie needs.\nLoading shell for RecipesUgcThreaded1 Vue component in Globe.\nExplore more:\nDesserts\nDesserts By Type\nFrozen Desserts\nIce Creams\nRelated Articles\nEggnog Ice Cream\n13 hrs\nHomemade Vanilla Ice Cream\n4 hrs 15 mins\nHomemade Coffee Ice Cream\n1 hr 40 mins\nButter Pecan Ice Cream\n1 day 6 hrs 50 mins\nMint Chocolate Chip Ice Cream\n4 hrs 50 mins\nStrawberry Ice Cream\n6 hrs 25 mins\nMango Sorbet\n7 hrs 55 mins\nNo-Churn Pumpkin Spice Ice Cream\n6 hrs 20 mins\nChai Ice Cream\nIce Cream Cake\n9 hrs 40 mins\nMexican Chocolate Ice Cream\n3 hrs 5 mins\nClassic Ice Cream Sandwiches\n35 mins\nCinnamon Ice Cream\n48 mins\nPeppermint Meringue Cookies\n3 hrs 21 mins\nCoffee Oreo Ice Cream\n15 hrs 45 mins\nChocolate Ice Cream\n55 mins",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://www.simplyrecipes.com/recipes/peppermint_ice_cream/"
+}

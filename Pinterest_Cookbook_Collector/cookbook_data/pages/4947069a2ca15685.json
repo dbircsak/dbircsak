@@ -1,0 +1,121 @@
+{
+  "recipe_id": "4947069a2ca15685",
+  "source_url": "https://www.feastingathome.com/thai-noodle-salad-with-peanut-sauce/",
+  "boards": [
+    "Food"
+  ],
+  "pins": [
+    {
+      "board": "Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909838950955/",
+      "pin_title": "Thai Noodle Salad with the BEST Thai Peanut Sauce"
+    }
+  ],
+  "collected_at": "2026-12-19T05:54:45.685628+00:00",
+  "page_title": "Thai Noodle Salad Recipe – Feasting At Homeclockcutleryflagfolder<a class=\"tasty-link\" rel=\"nofollow noopener\" target=\"_blank\" data-tasty-links-append-disclosure href=\"https://www.instagram.com/feastingathome/%20\">instagram</a>pinterestfacebookprintsquaresheartheart solidCopy to clipboard",
+  "publisher": "Feasting At Home",
+  "canonical_hint": "https://www.feastingathome.com/thai-noodle-salad-with-peanut-sauce/",
+  "recipe_data": [
+    {
+      "name": "Thai Noodle Salad with Thai Peanut Sauce",
+      "description": "A simple delicious recipe for Thai Noodle Salad with Peanut Sauce, loaded up with healthy veggies. Vegan and Gluten free, this make-ahead salad is perfect for midweek lunches or large gatherings.  Add Sesame Ginger Tofu for added protein! Watch the video. ",
+      "author": {
+        "@type": "Person",
+        "name": "Sylvia Fountaine | Feasting at Home ",
+        "url": "http://Feasting%20at%20Home"
+      },
+      "recipeIngredient": [
+        "6 ounces dry noodles (brown rice noodles, pad thai style rice noodles, soba noodles, linguini)",
+        "4 cups mix of red cabbage, carrots and radish, shredded, or thinly sliced",
+        "1 red bell pepper, finely sliced",
+        "3 scallions, sliced",
+        "½ bunch cilantro, chopped (or sub basil and mint)",
+        "1 tablespoon (or less, or more) jalapeño, finely chopped",
+        "¼-½ cup roasted, crushed peanuts (optional garnish)",
+        "5 thin slices ginger- cut across the grain, about the size of a quarter.",
+        "2 cloves garlic",
+        "1/2 cup peanut butter (or sub almond butter!)",
+        "1/2 cup fresh orange juice ( roughly 1 large orange)",
+        "1/3 cup fresh lime juice ( roughly 2 limes)",
+        "1/4 cup  soy sauce or GF Braggs Liquid Amino Acids (Note: Tamari will turn this unpleasantly dark)",
+        "1/3 cup  honey, agave, or maple syrup",
+        "1/4 cup toasted sesame oil",
+        "1 &#8211; 1 1/2 teaspoons cayenne pepper ( or a squirt of sriracha sauce)",
+        "1 teaspoon salt"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "  *See notes for rice noodles. Cook pasta according to directions on the package. Drain and chill under cold running water, drain. ",
+          "name": "Cook Noodles",
+          "url": "https://www.feastingathome.com/thai-noodle-salad-with-peanut-sauce/#instruction-step-1"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "While noodles are cooking, add all the peanut sauce ingredients to a blender and blend until smooth. (You can do this up to 3 days ahead and refrigerate.)",
+          "name": "Peanut Sauce",
+          "url": "https://www.feastingathome.com/thai-noodle-salad-with-peanut-sauce/#instruction-step-2"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Slice, grate, and chop. ",
+          "name": "Prep your veggies",
+          "url": "https://www.feastingathome.com/thai-noodle-salad-with-peanut-sauce/#instruction-step-3"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Place shredded veggies, bell pepper, scallions, cilantro and jalapeño into a serving bowl. Toss. Add the cold noodles to the serving bowl and toss again. Pour some peanut sauce over top and toss well to combine- no need to use all, just use enough to coat it well, generously. (Save any extra sauce for any leftover salad, as it can soak up the sauce overnight.)",
+          "name": "Combine",
+          "url": "https://www.feastingathome.com/thai-noodle-salad-with-peanut-sauce/#instruction-step-4"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Adjust the salt (to your liking), add chili flakes if you want, or more lime, and serve, garnishing with roasted peanuts and cilantro and a lime wedge.",
+          "name": "Taste",
+          "url": "https://www.feastingathome.com/thai-noodle-salad-with-peanut-sauce/#instruction-step-5"
+        }
+      ],
+      "prepTime": "PT15M",
+      "cookTime": "PT15M",
+      "totalTime": "PT30M",
+      "recipeYield": [
+        "6",
+        "6-8"
+      ],
+      "recipeCategory": "Vegan",
+      "recipeCuisine": "Thai",
+      "nutrition": {
+        "servingSize": "1 cup",
+        "calories": "214 calories",
+        "sugarContent": "10 g",
+        "sodiumContent": "280.5 mg",
+        "fatContent": "9.8 g",
+        "saturatedFatContent": "1.6 g",
+        "transFatContent": "0 g",
+        "carbohydrateContent": "29.9 g",
+        "fiberContent": "2 g",
+        "proteinContent": "2.9 g",
+        "cholesterolContent": "0 mg",
+        "@type": "nutritionInformation"
+      },
+      "image": [
+        "https://www.feastingathome.com/wp-content/uploads/2017/08/Thai-Noodle-Salad-with-Peanut-Sauce-100-7-225x225.jpg",
+        "https://www.feastingathome.com/wp-content/uploads/2017/08/Thai-Noodle-Salad-with-Peanut-Sauce-100-7-260x195.jpg",
+        "https://www.feastingathome.com/wp-content/uploads/2017/08/Thai-Noodle-Salad-with-Peanut-Sauce-100-7-320x180.jpg",
+        "https://www.feastingathome.com/wp-content/uploads/2017/08/Thai-Noodle-Salad-with-Peanut-Sauce-100-7.jpg"
+      ],
+      "url": "https://www.feastingathome.com/thai-noodle-salad-with-peanut-sauce/"
+    }
+  ],
+  "photo_urls": [
+    "https://www.feastingathome.com/wp-content/uploads/2017/08/Thai-Noodle-Salad-with-Peanut-Sauce-100-7-225x225.jpg",
+    "https://www.feastingathome.com/wp-content/uploads/2017/08/Thai-Noodle-Salad-with-Peanut-Sauce-100-7-260x195.jpg",
+    "https://www.feastingathome.com/wp-content/uploads/2017/08/Thai-Noodle-Salad-with-Peanut-Sauce-100-7-320x180.jpg",
+    "https://www.feastingathome.com/wp-content/uploads/2017/08/Thai-Noodle-Salad-with-Peanut-Sauce-100-7.jpg",
+    "https://www.feastingathome.com/wp-content/uploads/2017/08/Thai-Noodle-Salad-with-Peanut-Sauce-100-3.jpg"
+  ],
+  "page_text": "Thai Noodle Salad with the BEST EVER Peanut Sauce, loaded up with healthy veggies! This vegan salad is great for potlucks and Sunday meal prep and lasts up to 5 days in the fridge. Watch the video!\nKeep some room in your heart for the unimaginable. ~Mary Oliver~\nThe other day I got a hankering for an old standby we used to have on the Mizuna menu, the vegetarian restaurant my friend Tonia and I started together way back when. Thai Noodle Salad with Peanut Sauce. Here it’s made with rice noodles and a boatload of crunchy veggies- cabbage, carrots, bell pepper and radish, then tossed in the most flavorful, balanced Peanut Sauce ever!\nThis vegan Thai Noodle Salad is great made-ahead salad, and keeps well for 3-4 days in the fridge -perfect for midweek meals and lunches, or potlucks and gatherings. Top this with flavorful Sesame Ginger Tofu or baked chicken for added protein if you prefer. So delicious!\nYes, I may be biased – I’ve had many versions of Thai peanut sauce, here and throughout Thailand, but this Thai Peanut Sauce is still hands-down my all-time very favorite! Not too sweet, and perfectly balanced.\nWhy You’ll Love This Thai Noodle Salad\nAs a chef, I've made countless variations of Thai noodle salads, both in my own kitchen and back when I co-owned Mizuna, a vegetarian restaurant where this dish was a customer favorite. Over the years, I've tasted many peanut sauce variations across Thailand and beyond, but this one remains my go-to.\nThe peanut sauce: This is hands-down my favorite peanut sauce recipe. It's balanced, flavorful, and not overly sweet. It ties the whole salad together.\nLoaded with veggies: Crunchy cabbage, carrots, bell pepper, and radish bring color, texture, and nutrition to every bite.\nVersatile & make-ahead: Perfect for meal prep, potlucks, or easy midweek lunches. It keeps beautifully in the fridge for 3-4 days.\nAdaptable: Enjoy as-is for a hearty vegan salad, or top with tofu, chicken, or shrimp for added protein.\nIngredients for Thai Peanut\nNoodles: Use rice noodles , pad thai-style rice noodles , soba noodles, or linguine.\nPeanut sauce: Fresh ginger, garlic cloves, peanut butter (or almond butter), fresh orange juice and lime juice, soy sauce (or gluten-free liquid aminos), honey (or agave or maple syrup), toasted sesame oil, cayenne (or sriracha), and salt. Avoid using tamari as it will turn the sauce unpleasantly dark.\nShredded veggies: I prefer a mix of cabbage, carrots, and radish. If you can't find them or shred them, you can slice them too!\nRed bell pepper: Adds even more crisp texture and a hint of sweetness.\nScallions and cilantro: Add aromatic, herby flavor. You can sub basil and mint for the cilantro if desired.\nJalapeño: Add to your desired preference for a kick of heat.\nPeanuts: Add roasted, crushed peanuts for a garnish if you'd like.\nExpert TipS\nThe secret ingredient in this recipe is fresh orange juice , giving it a delicious brightness. I highly recommend making a double batch of the Thai Peanut Sauce to use with spring rolls or buddha bowls . If you are like me, you will be eating it by the spoonful. It’s that good! (Also know that this works with almond butter too!)\nIf short on time, it is perfectly acceptable to use store-bought shredded veggies or cabbage.\nHow to make Thai Noodle Salad\nCook the noodles . It starts with 6 ounces of dry noodles. So here again, the salad is actually, by volume, more veggies than noodles- my kind of salad! Use linguine, soba noodles, Pad Thai-style rice noodles , brown rice noodles or seriously any pasta you have in your pantry. I personally love rice noodles here.\nPrep the veggies and herbs. You’ll need 4 cups of shredded veggies- red cabbage, carrots, bell pepper, radishes, plus green onions, jalapeño, and cilantro (or basil) and place in a large bowl.\nMake the Peanut Sauce. Just blend the sauce ingredeints together in a blender.\nCombine the noodles, veggies, herbs and peanut sauce in the mixing bowl.\nGarnish with toasted, crushed peanuts if you like! Or try this Peanut Chili Crunch !\nAdd protein if you like: shredded or baked chicken , baked tofu , crispy tofu , or shrimp.\nThe light and creamy peanut sauce is a nice contrast and can be made ahead.\nMake this as spicy as you want. I love adding fresh, finely chopped jalapeño to the salad for a little added heat. Toss it up and serve it in a serving bowl.\nAdd texture! Garnish with the roasted, crushed peanuts and chopped scallions at the end- so they stay fresh and crunchy.\nThai Noodle Salad FAQs\nPeanut Allergy? Substitute almond butter and toasted slivered almonds!\nMaking it ahead? Feel free to keep the noodles and veggies separate from the dressing, along with crushed peanuts and herbs, until ready to serve!\nStorage: This salad will keep 4-5 days in the refrigerator.\nServing Suggestions\nHere is the Thai Noodle Salad topped with the Baked Sesame Ginger Tofu. My absolute favorite. It would also be good with chicken or shrimp.\nStorage\nLeftovers will keep up to 4 days in an airtight container in the refrigerator!\nHope you enjoy this vegan Thai Noodle Salad with Peanut Dressing. Make a batch on Sunday and have it throughout the week- you’ll love yourself for it- I promise.\nMore Asian Salads You’ll Love\nAsian Cucumber Salad\nEasy Crunchy Asian Slaw\nCrunchy Thai Salad with Peanut Dressing\nKorean Cucumber Salad\nThai Quinoa Salad\nAsian Carrot Salad\n40 delicious vegan salads\nVietnamese Noodle Salad\nAsian Noodle Salad\nSoba Noodle Salad\nHope you enjoy this one – please rate and share your comments below! Pinning and sharing are always appreciated, too! xoxo~ Sylvia\nWatch how to make it\nPrint\nDescription\nA simple delicious recipe for Thai Noodle Salad with Peanut Sauce, loaded up with healthy veggies. Vegan and Gluten free, this make-ahead salad is perfect for midweek lunches or large gatherings. Add Sesame Ginger Tofu for added protein! Watch the video.\nIngredients\nUnits US M Scale 1/2x 1x 2x\n6 ounces dry noodles (brown rice noodles, pad thai style rice noodles, soba noodles, linguini)\n4 cups mix of red cabbage , carrots and radish, shredded, or thinly sliced\n1 red bell pepper, finely sliced\n3 scallions, sliced\n1/2 bunch cilantro, chopped (or sub basil and mint)\n1 tablespoon (or less, or more) jalapeño, finely chopped\n1/4 – 1/2 cup roasted, crushed peanuts (optional garnish)\nThai Peanut Sauce (You may not need all- so save extras for another use.)\n5 thin slices ginger- cut across the grain, about the size of a quarter.\n2 cloves garlic\n1/2 cup peanut butter (or sub almond butter!)\n1/2 cup fresh orange juice ( roughly 1 large orange)\n1/3 cup fresh lime juice ( roughly 2 limes)\n1/4 cup soy sauce or GF Braggs Liquid Amino Acids (Note: Tamari will turn this unpleasantly dark)\n1/3 cup honey, agave, or maple syrup\n1/4 cup toasted sesame oil\n1 – 1 1/2 teaspoons cayenne pepper ( or a squirt of sriracha sauce)\n1 teaspoon salt\nAdd this Baked Sesame Ginger Tofu (Optional)\nInstructions\nCook Noodles. *See notes for rice noodles. Cook pasta according to directions on the package. Drain and chill under cold running water, drain.\nPeanut Sauce. While noodles are cooking, add all the peanut sauce ingredients to a blender and blend until smooth. (You can do this up to 3 days ahead and refrigerate.)\nPrep your veggies. Slice, grate, and chop.\nCombine. Place shredded veggies, bell pepper, scallions, cilantro and jalapeño into a serving bowl. Toss. Add the cold noodles to the serving bowl and toss again. Pour some peanut sauce over top and toss well to combine- no need to use all, just use enough to coat it well, generously. (Save any extra sauce for any leftover salad, as it can soak up the sauce overnight.)\nTaste. Adjust the salt (to your liking), add chili flakes if you want, or more lime, and serve, garnishing with roasted peanuts and cilantro and a lime wedge.\nNotes\nRice Noodles: If cooking pad thai style rice noodles, pour boiling water over the noodles in a baking dish, let soak until softened, drain.\nSalad will keep 4 days in the fridge.\nNutrition\nServing Size: 1 cup\nCalories: 214\nSugar: 10 g\nSodium: 280.5 mg\nFat: 9.8 g\nSaturated Fat: 1.6 g\nCarbohydrates: 29.9 g\nFiber: 2 g\nProtein: 2.9 g\nCholesterol: 0 mg\n33+ Easy Thai Recipes with Authentic Flavor!\nCrunchy Thai Salad with Peanut Dressing\nPad See Ew\nThai Drunken Noodles (Pad Kee Mao)\nShare this with the world!\nFacebook Pin Email Tweet\nLeave a rating Cancel reply\nComments\nAbsolutely outstanding!! Pure perfection! Thanks a lot!\nReply\nGlad you gave it a try Marta!\nReply\nDelicious salad!! Best peanut sauce recipe I have ever had and so easy to make. Everyone loved it:)\nReply\nHappy to hear this Sherri! Thanks for taking time to let us know.\nReply\nI have made this salad for so many gatherings and it is always a hit! LOVE IT! Everyone asks for the recipe.\nReply\nPerfect, glad to hear this! Thanks for taking time to leave a review.\nReply\nLooking to make this later today but have a question on the rice noodles. I want to cook them a few hours ahead but don’t want them sticking together. Using the stir fry ones you mentioned you like. Any suggestions? Thanks!\nReply\nHi Jane, toss with a little oil to prevent sticking. 🙂\nReply\nI added a little of the peanut sauce on cooked rinsed noodles and tossed them and put in conditioner in fridge then added the noodles to the slaw later\nReply\nI can’t even tell you how many times I’ve made this salad… always a giant winner!\nSo good, so satisfying and so easy!!!\nReply\nGreat to hear Georgette!\nReply\nWould you suggest adding the dressing at the last minute in case I’m making this ahead of time, or does it hold well with the dressing mixed in? Can’t wait to try this recipe.\nReply\nHi Geetha, It actually absorbs more flavor mixed ahead of time.\nReply\nI followed your advice and prepared it the night before. What a fabulous lunch it turned out to be! And I have some extra dressing left in the fridge to make a vegetable fried rice tomorrow. Thank you!\nReply\nPerfect Geetha! Glad you enjoyed. The dressing is a good one to freeze as well.\nReply\nThis recipe is so good! Nice to add whatever veggies you have on hand.\nReply\nYes, it’s perfect for cleaning out the fridge- glad you enjoyed!\nReply\nMade this as a nice summer dinner with grilled chicken. So good and refreshing in our heat.\nThank you for all your amazing recipes- they are all spot on for flavor.\nReply\nSo happy you enjoyed this Carol! Yes, so refreshing and light!\nReply\nAbsolutely the best Thai peanut sauce I’ve ever made! Added about 1/4 cup more of peanut butter to thicken a bit and wrapped the salad in rice paper for spring rolls. It was delicious!\nReply\nI am so glad you enjoyed this Catherine! Sounds delish!\nReply\nWay too sweet for our taste. Fixed it but not one of your best. IMHO.\nReply\nShoot! Feel free to cut back on the sweetener next time.\nReply\nOriginally Posted\nAugust 17, 2017\nLast Updated\nJune 11, 2026\nCategories\nAdaptable Recipes\nAsian Recipes\nClean-Eating Recipes\nDinner\nEasy Weeknight Dinners\nEnergizing Recipes\nEntertaining\nFAST AND FRESH\nGluten-Free\nHealthy Recipes\nMeal-Prep Recipes\nMost Popular Recipes\nPotluck Recipes\nSalads\nSide Dishes\nSpring Recipes\nSummer Recipes\nVegan Recipes (or vegan-adaptable)\nVegetable Recipes\nVegetarian & Vegan Mains\nVegetarian Recipes\nVideo Recipes\nYear Round\nBaked French Toast\nDutch Oven Pot Roast\nLasagna Soup\nThai Sheet Pan Chicken\nBraised Lentils with Beets\nMashed Cauliflower (Creamy & Fluffy)",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://www.feastingathome.com/thai-noodle-salad-with-peanut-sauce/"
+}

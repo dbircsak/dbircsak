@@ -1,0 +1,17 @@
+{
+  "recipe_id": "cea24e76594853ee",
+  "source_url": "http://www.confessionsofacookbookqueen.com/pumpkin-churro-layer-cake/",
+  "boards": [
+    "Desserts"
+  ],
+  "pins": [
+    {
+      "board": "Desserts",
+      "pin_url": "https://www.pinterest.com/pin/183169909828147686/",
+      "pin_title": "This may contain: there is a cake with white frosting on the top and brown icing on the bottom"
+    }
+  ],
+  "collected_at": "2026-12-19T06:21:37.968804+00:00",
+  "status": "fetch_error",
+  "error": "Publisher returned HTTP 404"
+}

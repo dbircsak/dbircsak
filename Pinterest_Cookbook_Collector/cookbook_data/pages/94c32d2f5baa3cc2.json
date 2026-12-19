@@ -1,0 +1,120 @@
+{
+  "recipe_id": "94c32d2f5baa3cc2",
+  "source_url": "https://cafedelites.com/slow-cooker-creamy-tortellini-soup/",
+  "boards": [
+    "Food"
+  ],
+  "pins": [
+    {
+      "board": "Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909830628506/",
+      "pin_title": "This may contain: two pictures showing different types of tortellini soup"
+    }
+  ],
+  "collected_at": "2026-12-19T05:55:17.658038+00:00",
+  "page_title": "Tortellini Soup (Slow Cooker) - Cafe Delites",
+  "publisher": "Cafe Delites",
+  "canonical_hint": "https://cafedelites.com/slow-cooker-creamy-tortellini-soup/",
+  "recipe_data": [
+    {
+      "name": "Slow Cooker Creamy Tortellini Soup",
+      "description": "Slow Cooker Creamy Tortellini Soup is pure comfort food, loaded with vegetables, Italian sausage and cheese tortellini! NO flour and NO heavy cream!",
+      "author": {
+        "@id": "https://cafedelites.com/#/schema/person/41fb006b06c4b8e6baf2d320ebc85292"
+      },
+      "recipeIngredient": [
+        "1 pound ground Italian sausage (or ground chicken, turkey or beef, browned)",
+        "1 onion (chopped)",
+        "2 large carrots (chopped)",
+        "2 celery stalks (chopped)",
+        "4 cloves garlic (minced)",
+        "1 tablespoon Italian seasoning",
+        "2 teaspoon beef bouillon powder (or chicken)",
+        "1/2 teaspoon salt",
+        "4 cups beef broth (or chicken or vegetable broth -- I use low sodium)",
+        "1/4 cup cornstarch (mixed and dissolved in 1/4 cup water)",
+        "36 ounces evaporated milk ( or half and half)",
+        "12 ounce packet three cheese tortellini (I used dried not fresh; choose any flavour you like)",
+        "5 cups fresh baby spinach",
+        "1 cup milk"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Place the browned sausage, onion, carrots, celery, garlic, Italian seasoning, beef bouillon powder, salt, and broth in a 6-quart / litre slow cooker bowl. Cover and cook on high for 4 hours or low for 7 hours.",
+          "name": "Place the browned sausage, onion, carrots, celery, garlic, Italian seasoning, beef bouillon powder, salt, and broth in a 6-quart / litre slow cooker bowl. Cover and cook on high for 4 hours or low for 7 hours.",
+          "url": "https://cafedelites.com/slow-cooker-creamy-tortellini-soup/#wprm-recipe-40295-step-0-0"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Uncover and skim any fat that is sitting on the top of the soup with a spoon; discard. Stir in the cornstarch mixture with the evaporated milk (or half and half or cream). Add the tortellini and mix well. Cover again and cook on HIGH heat setting for a further 45 minutes until the soup has thickened, and the tortellini is soft and cooked through.",
+          "name": "Uncover and skim any fat that is sitting on the top of the soup with a spoon; discard. Stir in the cornstarch mixture with the evaporated milk (or half and half or cream). Add the tortellini and mix well. Cover again and cook on HIGH heat setting for a further 45 minutes until the soup has thickened, and the tortellini is soft and cooked through.",
+          "url": "https://cafedelites.com/slow-cooker-creamy-tortellini-soup/#wprm-recipe-40295-step-0-1"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Add in the spinach, pressing the leaves down to completely submerse into the liquid. Cover again for a further 5-10 minutes until the leaves have wilted.",
+          "name": "Add in the spinach, pressing the leaves down to completely submerse into the liquid. Cover again for a further 5-10 minutes until the leaves have wilted.",
+          "url": "https://cafedelites.com/slow-cooker-creamy-tortellini-soup/#wprm-recipe-40295-step-0-2"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Pour in milk in 1/3 cup increments, as needed, to reach your desired thickness and consistency (I needed 1 cup); taste test and season with extra salt ONLY if needed, and pepper to suit your tastes.",
+          "name": "Pour in milk in 1/3 cup increments, as needed, to reach your desired thickness and consistency (I needed 1 cup); taste test and season with extra salt ONLY if needed, and pepper to suit your tastes.",
+          "url": "https://cafedelites.com/slow-cooker-creamy-tortellini-soup/#wprm-recipe-40295-step-0-3"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Serve with crusty warmed bread",
+          "name": "Serve with crusty warmed bread",
+          "url": "https://cafedelites.com/slow-cooker-creamy-tortellini-soup/#wprm-recipe-40295-step-0-4"
+        }
+      ],
+      "prepTime": "PT15M",
+      "cookTime": "PT240M",
+      "totalTime": "PT255M",
+      "recipeYield": [
+        "10",
+        "10 people"
+      ],
+      "recipeCategory": [
+        "Appetizer",
+        "Main Course"
+      ],
+      "recipeCuisine": [
+        "American"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "calories": "485 kcal",
+        "carbohydrateContent": "38 g",
+        "proteinContent": "21 g",
+        "fatContent": "28 g",
+        "saturatedFatContent": "12 g",
+        "cholesterolContent": "88 mg",
+        "sodiumContent": "1.352 mg",
+        "fiberContent": "3 g",
+        "sugarContent": "14 g",
+        "unsaturatedFatContent": "11 g",
+        "servingSize": "1 serving"
+      },
+      "image": [
+        "https://cafedelites.com/wp-content/uploads/2016/11/Slow-Cooker-Creamy-Tortellini-Soup-Spinach-28-1.jpg",
+        "https://cafedelites.com/wp-content/uploads/2016/11/Slow-Cooker-Creamy-Tortellini-Soup-Spinach-28-1-500x500.jpg",
+        "https://cafedelites.com/wp-content/uploads/2016/11/Slow-Cooker-Creamy-Tortellini-Soup-Spinach-28-1-500x375.jpg",
+        "https://cafedelites.com/wp-content/uploads/2016/11/Slow-Cooker-Creamy-Tortellini-Soup-Spinach-28-1-480x270.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://cafedelites.com/wp-content/uploads/2016/11/Slow-Cooker-Creamy-Tortellini-Soup-Spinach-28-1.jpg",
+    "https://cafedelites.com/wp-content/uploads/2016/11/Slow-Cooker-Creamy-Tortellini-Soup-Spinach-28-1-500x500.jpg",
+    "https://cafedelites.com/wp-content/uploads/2016/11/Slow-Cooker-Creamy-Tortellini-Soup-Spinach-28-1-500x375.jpg",
+    "https://cafedelites.com/wp-content/uploads/2016/11/Slow-Cooker-Creamy-Tortellini-Soup-Spinach-28-1-480x270.jpg",
+    "https://cafedelites.com/wp-content/uploads/2018/06/Slow-Cooker-Creamy-Tortellini-Soup-14.jpg"
+  ],
+  "page_text": "Jump to Recipe Rate Recipe\nThis post may contain affiliate links. Please read our disclosure policy .\nImagine a bowl of Slow Cooker Creamy Tortellini Soup . As you lift the lid of the slow cooker, a wave of savory aromas fills the air—rich Italian sausage, mingling with the earthy scent of sautéed vegetables like carrots, celery, and spinach. This Broccoli And Cheese are pure comfort in a bowl, perfect for warming up on a chilly day or enjoying as a satisfying meal any time of the year. Surprisingly, this tortellini soup is thick and creamy and it uses NO flour, NO heavy cream, and NO roux. How did I do that? Follow along to find out more.\nTable of Contents\nWhat Sets This Tortellini Soup Apart?\nSlow Cooker Tortellini: Key Ingredients\nAdditions And Substitutions\nMaking Perfect Tortellini Soup: Step-By-Step\nRecipe FAQ’s\nVideo\nSlow Cooker Creamy Tortellini Soup Recipe\nWhat Sets This Tortellini Soup Apart?\nAnother day, another Slow Cooker masterpiece—and this one’s all about tortellini soup. I’ve poured a little extra creativity into this recipe, combining my love for turning indulgent, heavy cream-based dishes into lighter, healthier versions without losing the flavor punch you crave. No compromises here , just pure, delicious comfort in every spoonful of tortellini soup. And that’s not all—our recipes always prioritize ease and simplicity while delivering restaurant-quality results.\nThis is one of those magical, set-it-and-forget-it creations. Toss your ingredients into the slow cooker before heading out, and by the time you’re back, your home will be filled with the mouthwatering aroma of something extraordinary. No extra steps, no fuss—just grab your bowls, and dinner is ready!\nSlow Cooker Tortellini: Key Ingredients\nThe magic of this tortellini soup lies in its key ingredients . Savory Italian sausage, tender cheese tortellini, fresh vegetables, and a hint of garlic come together to create a comforting, flavor-packed bowl.\nGround Italian Sausage : This is the flavor powerhouse of the dish. It adds a rich, savory depth and a touch of spice that perfectly complements the creamy broth. For those looking for alternative options, ground chicken or turkey works well while keeping it lighter.\nThree-Cheese Tortellini : The star ingredient used in both this recipe and Minestrone ! These little cheese-filled pockets not only provide a touch of indulgence but also make the soup hearty and satisfying. Using dried tortellini ensures a longer cooking time without them falling apart, though any flavor choice can add a unique twist.\nEvaporated Milk or Half-and-Half : A brilliant alternative to heavy cream, it creates a luscious, creamy texture without overloading the dish with calories. This is key to achieving that signature creamy broth that feels indulgent yet light.\nCornstarch Slurry : The secret weapon for thickening the soup! This simple combination of cornstarch and water creates a smooth, velvety broth without the need for flour or roux, making the recipe lighter while maintaining that creamy consistency.\n* Note: Please see Recipe Card at the bottom for a full list of ingredients and measurements.\nAdditions And Substitutions\nWhen it comes to Slow Cooker Creamy Tortellini Soup, versatility is everything . Don’t have every ingredient in your pantry? No problem—this recipe is forgiving and packed with alternatives to keep the flavors bold, comforting, and just as delicious.\nItalian Sausage : The flavor powerhouse! It adds a savory, bold depth with a touch of spice that enhances the creamy broth. Prefer something lighter? Ground chicken, turkey, or beef works beautifully, or skip it entirely for a vegetarian option.\nThree-Cheese Tortellini : The undeniable star of tortellini soup! These cheese-filled pockets make the dish hearty and indulgent. Dried tortellini is ideal for longer cooking times, but fresh works too—just keep an eye on it as it cooks faster. Any flavor will do!\nEvaporated Milk or Half-and-Half : This is what gives the tortellini soup its luscious, creamy texture without the heaviness of traditional cream. Want something richer? Feel free to swap it for heavy cream for an indulgent touch.\nCornstarch Slurry : The secret to a velvety, thick broth. This simple mix of cornstarch and water lightens the soup while still delivering a silky texture—no flour or roux needed!\nMaking Perfect Tortellini Soup: Step-By-Step\nReady to whip up a comforting and creamy Slow Cooker Tortellini Soup? Follow these easy steps , complete with images to guide you along the way. You’ll create a hearty, flavor-packed tortellini soup featuring savory Italian sausage, tender tortellini, and fresh vegetables that’s guaranteed to warm hearts and impress everyone at the table.\nCombine Ingredients : Place the browned sausage, onion, carrots, celery, garlic, Italian seasoning, bouillon powder, salt, and broth into a slow cooker. Cover and cook on high for 4 hours or low for 7 hours.\nSkim Fat : Uncover the soup and gently skim any fat off the surface using a spoon. Discard the fat before continuing.\nAdd Creaminess : Stir the cornstarch mixture into the soup along with evaporated milk or your preferred cream substitute.\nCook Tortellini : Add the tortellini and stir to combine. Cover and cook on high for 45 minutes until the soup thickens and the tortellini is tender.\nAdd Spinach : Stir in the spinach, pressing the leaves into the liquid. Cover again and cook for 5-10 minutes until wilted.\nAdjust Consistency : If needed, pour in milk gradually to reach your desired thickness. Taste and season with extra salt and pepper, if necessary.\nAnd there you have it—your Slow Cooker Creamy Tortellini Soup is ready to serve! It’s everything you could want in a comfort meal: savory, creamy, and packed with flavor. If you loved this comforting bowl, why not explore even more soul-warming options?\nTake your soup game to the next level with our collection of cozy favorites. Try our Creamy Roaste Tomato Basil Soup for a tangy twist that’s both comforting and timeless, perfect for pairing with a crusty piece of bread or grilled cheese. Craving something indulgent? The Easy Broccoli Cheese Soup is a velvety, cheesy delight that’s sure to satisfy or my delectable Lobster Tails that will bring you to cloud nine. For a hearty, protein-packed option, our Ham and Bean Soup is a must-try, combining rich flavors with nourishing ingredients. And if you’re short on time, the 10-Minute White Parmesan Spinach Soup is a lifesaver—it’s creamy, flavorful, and comes together faster than you can set the table.\nRecipe FAQ’s\nCAN I MAKE THIS TORTELLINI SOUP WITHOUT MEAT?\nAbsolutely! You can leave out the meat entirely for a vegetarian version. The soup will still be hearty and flavorful, thanks to the tortellini and vegetables.\nCAN I USE FRESH TORTELLINI INSTEAD OF DRIED?\nYes, you can! Just keep in mind that fresh tortellini cooks faster, so you’ll need to adjust the cooking time to prevent it from getting too soft.\nCAN I MAKE TORTELLINI SOUP IN A POT INSTEAD OF A SLOW COOKER?\nYes, you can! Simply cook everything on the stovetop over medium heat. Reduce the heat to a simmer once the ingredients are combined, and adjust cooking times as needed.\nHOW DO I REHEAT LEFTOVERS WITHOUT CURDLING THE CREAM?\nReheat the soup gently over low heat, stirring frequently. Avoid boiling it, as that can cause the cream to separate.\nVideo\nFrench Onion Pasta in One Pot\nEasy Cauliflower Soup\nChicken Tortilla Soup (Sopa Azteca)\nTomato Soup Mac And Cheese\nGet a free eBook!\nSubscribe to Cafe Delites FOR FREE and receive recipes straight into your inbox!\nSave Saved Pin Print\n4.58 from 157 votes\nSlow Cooker Creamy Tortellini Soup\nBy Karina Carrel\nPrep Time: 15 minutes mins\nCook Time: 4 hours hrs\nTotal Time: 4 hours hrs 15 minutes mins\nServings: 10 people\nSlow Cooker Creamy Tortellini Soup is pure comfort food, loaded with vegetables, Italian sausage and cheese tortellini! NO flour and NO heavy cream!\nIngredients\nUS Metric\n1x 2x 3x\n▢ 1 pound ground Italian sausage or ground chicken, turkey or beef, browned\n▢ 1 onion chopped\n▢ 2 large carrots chopped\n▢ 2 celery stalks chopped\n▢ 4 cloves garlic minced\n▢ 1 tablespoon Italian seasoning\n▢ 2 teaspoon beef bouillon powder or chicken\n▢ 1/2 teaspoon salt\n▢ 4 cups beef broth or chicken or vegetable broth — I use low sodium\n▢ 1/4 cup cornstarch mixed and dissolved in 1/4 cup water\n▢ 36 ounces evaporated milk or half and half\n▢ 12 ounce packet three cheese tortellini I used dried not fresh; choose any flavour you like\n▢ 5 cups fresh baby spinach\n▢ 1 cup milk\nInstructions\nPlace the browned sausage, onion, carrots, celery, garlic, Italian seasoning, beef bouillon powder, salt, and broth in a 6-quart / litre slow cooker bowl. Cover and cook on high for 4 hours or low for 7 hours.\nUncover and skim any fat that is sitting on the top of the soup with a spoon; discard. Stir in the cornstarch mixture with the evaporated milk (or half and half or cream). Add the tortellini and mix well. Cover again and cook on HIGH heat setting for a further 45 minutes until the soup has thickened, and the tortellini is soft and cooked through.\nAdd in the spinach, pressing the leaves down to completely submerse into the liquid. Cover again for a further 5-10 minutes until the leaves have wilted.\nPour in milk in 1/3 cup increments, as needed, to reach your desired thickness and consistency (I needed 1 cup); taste test and season with extra salt ONLY if needed, and pepper to suit your tastes.\nServe with crusty warmed bread\nNotes\n*Italian sausage gives this soup an amazing flavour, but you can substitute it with ground chicken, turkey or beef sausage. OR use plain ground meats if you don’t like sausage. For vegetarian options, leave the meat out all together.\nThe soup thickens as it cools and absorbs quite a lot of liquid. Extra milk may be needed when reheating leftovers to reach your desired level of creaminess.\nNutrition\nCalories: 485 kcal | Carbohydrates: 38 g | Protein: 21 g | Fat: 28 g | Saturated Fat: 12 g | Polyunsaturated Fat: 2 g | Monounsaturated Fat: 9 g | Cholesterol: 88 mg | Sodium: 1.352 mg | Potassium: 666 mg | Fiber: 3 g | Sugar: 14 g | Vitamin A: 3.801 IU | Vitamin C: 9 mg | Calcium: 391 mg | Iron: 2 mg\nNutrition information is automatically calculated, so should only be used as an approximation.\nTried this? Leave a comment below!\nLike this recipe? Share it with friends!\nPin Facebook Tweet Yummly Email\nHey Good Food Lovers! It’s nice to see you! My name is Karina. Welcome to Cafe Delites, my beloved space for the last 10 years where my passion for food has flourished and connected millions!\nRead more about me\n4.58 from 157 votes ( 57 ratings without comment )\nLeave a comment Cancel reply\nThis site uses Akismet to reduce spam. Learn how your comment data is processed.\n266 Comments\nDelicious! Our favorite go-to soup, during harvest.\nReply\nThis recipe is my favorite soup recipe. It is the first soup I make in the fall. Thank you for a great recipe.\nReply\nExcellent recipe – I used frozen meatballs (diced) – and it was perfect (no additional grease/fact to skim off the top. Finished with freshly grated pecorino cheese. Thank you!\nReply\nCan I add cannellini beans\nReply\nHi Cindy, Yes! That sounds delicious. You can definitely add drained and rinsed cannellini beans to bulk it up or even replace the sausage. I’d recommend stirring them in during the last 45 minutes of cooking, at the same time you add the tortellini, so they warm through without getting mushy. Enjoy! Xx\nReply\nWhat is the size of a serving? 1 cup???\nReply\nHi Marilyn, It works out to be about 1.5 cups each serve and you will have 10 serves. Enjoy Xx\nReply\nCan you freeze this? Will it taste just as good? I’ve heard when you freeze certain recipes with milk, cream or cheese, it doesn’t reheat as well. What are your thoughts? Thanks\nReply\nHI Marty, to be honest with you, I wouldn’t recommend freezing this one fully assembled. You are spot on about the dairy! If you absolutely have to freeze it make the soup base (sausage, veggies, broth) and freeze that. When you are ready to eat, thaw the base, heat it up, and then add your milk/cream and tortellini fresh. Enjoy Xx\nReply\nIve freezed it in vacuum sealed bags. 2 cups per bag. And it taste exactly the same after 4 months of freezing. Just makesure you get all the air out\nReply\nIf using fresh tortellini, when would I add that?\nReply\nHi Kym, You add them at the same time as the dried ones—right after the main cook when you stir in the milk and cornstarch. Just keep a close eye on them! Since they’re fresh, they will cook much faster than the 45 minutes listed for dried pasta, so check them early so they don’t get mushy. Xx\nReply\nThis soup is delicious! I made it with hot sausage and followed the recipe for the other ingredients. I made it on the stove. I also added a large can of petite diced tomatoes which had added color and flavor. It was a hit.\nReply",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://cafedelites.com/slow-cooker-creamy-tortellini-soup/"
+}

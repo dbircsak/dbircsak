@@ -1,0 +1,125 @@
+{
+  "recipe_id": "c9edf43c19b37028",
+  "source_url": "https://fedandfit.com/healing-chicken-soup-with-ginger-and-turmeric/",
+  "boards": [
+    "Healthy Food"
+  ],
+  "pins": [
+    {
+      "board": "Healthy Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909837845058/",
+      "pin_title": "This may contain: chicken soup with spinach and carrots in a white bowl on a marble table"
+    }
+  ],
+  "collected_at": "2026-12-19T05:55:48.325436+00:00",
+  "page_title": "Ginger-Turmeric Chicken Soup Recipe - Fed & Fit",
+  "publisher": "Fed & Fit",
+  "canonical_hint": "https://fedandfit.com/healing-chicken-soup-with-ginger-and-turmeric/",
+  "recipe_data": [
+    {
+      "name": "Ginger Chicken Soup Recipe with Turmeric",
+      "description": "This chicken soup is packed with nutrient-dense, immune-boosting veggies and herbs to help you feel better faster!",
+      "author": {
+        "@type": "Person",
+        "name": "Cassy Joy Garcia"
+      },
+      "recipeIngredient": [
+        "2 tablespoons butter or olive oil",
+        "1 small onion (diced)",
+        "3 stalks of celery (diced)",
+        "3 cloves of garlic (minced)",
+        "1 tablespoon fresh grated ginger",
+        "2 medium sweet potatoes (about 1 pound) (cut into 1-inch cubes)",
+        "2 pounds boneless, skinless chicken breast",
+        "5 cups chicken broth or bone broth",
+        "1 teaspoon fresh thyme (chopped)",
+        "½ teaspoon coarse sea salt",
+        "¼ teaspoon black pepper",
+        "1 bay leaf",
+        "2 teaspoons ground turmeric",
+        "1 cup full-fat coconut milk",
+        "1 head lacinato kale (de-stemmed and roughly chopped)",
+        "2 tablespoons lemon juice (about 1 lemon)"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Melt the butter in a large, heavy-bottomed pot over medium-high heat. Once the butter is melted, add the chicken. Cook for 3-5 minutes per side until browned, then remove from the pan and set aside.",
+          "name": "Melt the butter in a large, heavy-bottomed pot over medium-high heat. Once the butter is melted, add the chicken. Cook for 3-5 minutes per side until browned, then remove from the pan and set aside.",
+          "url": "https://fedandfit.com/healing-chicken-soup-with-ginger-and-turmeric/#wprm-recipe-27939-step-0-0"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Add the onion and celery to the pot and cook for 5-7 minutes, until both are browned and the onion is translucent, then add the garlic and ginger and saute for about 1 minute, until fragrant.",
+          "name": "Add the onion and celery to the pot and cook for 5-7 minutes, until both are browned and the onion is translucent, then add the garlic and ginger and saute for about 1 minute, until fragrant.",
+          "url": "https://fedandfit.com/healing-chicken-soup-with-ginger-and-turmeric/#wprm-recipe-27939-step-0-1"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Return the chicken to the pot along with the sweet potatoes, then stir in the chicken broth, thyme, salt, pepper, bay leaf, and turmeric.",
+          "name": "Return the chicken to the pot along with the sweet potatoes, then stir in the chicken broth, thyme, salt, pepper, bay leaf, and turmeric.",
+          "url": "https://fedandfit.com/healing-chicken-soup-with-ginger-and-turmeric/#wprm-recipe-27939-step-0-2"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Cover and simmer over medium-low heat for 30-40 minutes, until the chicken can be easily pulled apart with a fork.",
+          "name": "Cover and simmer over medium-low heat for 30-40 minutes, until the chicken can be easily pulled apart with a fork.",
+          "url": "https://fedandfit.com/healing-chicken-soup-with-ginger-and-turmeric/#wprm-recipe-27939-step-0-3"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Pull the chicken from the pot and shred with two forks or with the paddle attachment of a stand mixer. Add the chicken back to the pot then stir in the coconut milk and kale. Cook for 2-3 minutes until kale is fully wilted.",
+          "name": "Pull the chicken from the pot and shred with two forks or with the paddle attachment of a stand mixer. Add the chicken back to the pot then stir in the coconut milk and kale. Cook for 2-3 minutes until kale is fully wilted.",
+          "url": "https://fedandfit.com/healing-chicken-soup-with-ginger-and-turmeric/#wprm-recipe-27939-step-0-4"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Add the lemon juice and then taste the soup for seasoning, adding additional salt and pepper if needed. Spoon into individual bowls and serve!",
+          "name": "Add the lemon juice and then taste the soup for seasoning, adding additional salt and pepper if needed. Spoon into individual bowls and serve!",
+          "url": "https://fedandfit.com/healing-chicken-soup-with-ginger-and-turmeric/#wprm-recipe-27939-step-0-5"
+        }
+      ],
+      "prepTime": "PT15M",
+      "cookTime": "PT50M",
+      "recipeYield": [
+        "6",
+        "6 Servings"
+      ],
+      "recipeCategory": [
+        "Dinner"
+      ],
+      "recipeCuisine": [
+        "American"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "calories": "402 kcal",
+        "sugarContent": "5 g",
+        "sodiumContent": "336.7 mg",
+        "fatContent": "16.9 g",
+        "saturatedFatContent": "8.7 g",
+        "carbohydrateContent": "23.5 g",
+        "fiberContent": "3.7 g",
+        "proteinContent": "40.2 g",
+        "cholesterolContent": "110.3 mg",
+        "servingSize": "1 serving"
+      },
+      "image": [
+        "https://fedandfit.com/wp-content/uploads/2020/02/healing-chicken-soup-3.jpg",
+        "https://fedandfit.com/wp-content/uploads/2020/02/healing-chicken-soup-3-500x500.jpg",
+        "https://fedandfit.com/wp-content/uploads/2020/02/healing-chicken-soup-3-500x375.jpg",
+        "https://fedandfit.com/wp-content/uploads/2020/02/healing-chicken-soup-3-480x270.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://fedandfit.com/wp-content/uploads/2020/02/healing-chicken-soup-3.jpg",
+    "https://fedandfit.com/wp-content/uploads/2020/02/healing-chicken-soup-3-500x500.jpg",
+    "https://fedandfit.com/wp-content/uploads/2020/02/healing-chicken-soup-3-500x375.jpg",
+    "https://fedandfit.com/wp-content/uploads/2020/02/healing-chicken-soup-3-480x270.jpg"
+  ],
+  "page_text": "I earn commissions from purchases through links in this post. Disclosure policy.\nMacros\n402 Calories\n16.9 g Fat\n23.5 g Carbs\n40.2 g Protein\n3.7 g Fiber\nWhether you’re trying to get over your latest cold or you just want to give your body a little extra nourishment, this healing chicken soup loaded with nutrient-dense foods like turmeric, ginger, and kale is sure to have you feeling better in no time.\nTable of Contents\nThis recipe is…\nIngredients for Healing Chicken Soup\nHow To Make Healing Ginger Chicken Soup\nChicken Soup Frequently Asked Questions\nVideo\nMore Favorite Soup Recipes\nGinger Chicken Soup Recipe with Turmeric Recipe\nThis recipe is…\nGF Gluten Free DF Dairy Free P Paleo\nIt’s that time of year again when the cold and flu seems to be getting everyone, which means it is the perfect time to make a big batch of cozy, nutritious soup! There’s nothing like Mom’s homemade chicken soup to cure a cold, and today we’re taking classic chicken soup and upping the ante with loads of immune-boosting ingredients. With its rich turmeric-ginger broth, shredded chicken, sweet potatoes, kale, and bright lemon juice, this soup is also completely crave-worthy. We recommend making a double batch – one to eat now, and one to freeze for later, just in case!\nIf you’re looking for more incredible, nourishing soup recipes, we’ve got you. Our creamy chicken wild rice soup is definitely a must-try!\nIngredients for Healing Chicken Soup\nThe nutritionist in me is SO pumped to talk about the magical healing properties of the ingredients in this soup! The anti-inflammatory and antioxidant powers of food are truly incredible.\nBone Broth – The base of this soup starts with bone broth. Why bone broth over traditional broth? Bone broth is filled with vitamins, minerals, and collagen that can help support a healthy immune system. Whether you make it or buy it, bone broth is great to have in your cold-fighting arsenal!\nTurmeric – Turmeric is a potent anti-inflammatory and antioxidant spice that gives this soup its beautiful yellow color. Turmeric has also been shown to have antiviral properties( 1 ), which is great for fighting off the cold and flu.\nGinger – Ginger is another spice that has antiviral and antibacterial properties in addition to anti-inflammatory and antioxidant compounds that can be helpful in healing the cold and flu, and has been shown to be especially good for digestive issues( 2 ). Ginger has also been shown to be helpful for sore throats, and sipping on ginger tea can often provide immediate relief.\nOnion & Garlic – While they may not exactly be trendy veggies, did you know that they actually have strong antibacterial, antiviral, and antioxidant properties? In addition, onion has a wealth of vitamins and minerals that are great for your overall health and for flu-fighting. Garlic contains a compound called allicin that is thought to give it its powerful antiviral and anti-fungal properties( 3 ), in addition to other benefits.\nCelery – Lately celery has become popular thanks to the touted benefits of celery juice, but here we’re using it in its whole form! Celery is rich in vitamins and minerals, including antioxidants like Vitamin C.\nSweet Potatoes – Sweet potatoes are highly nutritious, rich in antioxidants, and a great source of vitamins, including Vitamins A, C, and B6, and healthy carbohydrates, which can help keep your energy up when you’re feeling under the weather!\nLacinato Kale – Kale is widely known for being a nutritional powerhouse. It is rich in vitamins A, K, and C, as well as antioxidants. We use lacinato kale here because we love the flavor over curly kale.\nFresh Thyme – Did you know that many herbs actually have incredibly powerful properties? In this recipe, we chose thyme because we love the flavor. Thyme is antimicrobial, so it is a great option for fighting the cold and flu, and it also has expectorant properties, which can help clear mucus and fight cold and congestion.\nChicken – You can use either chicken breast or thighs for this recipe, and feel free to save yourself some extra work by buying rotisserie chicken at the store! The chicken will cook in the soup, and then you will simply shred it with two forks.\nCoconut Milk – Coconut milk pairs perfectly with the flavors in this soup, adds a slightly creamy consistency and provides a source of healthy fats.\nLemon Juice – The juice of one lemon stirred in at the end of cooking helps lend a bright, light flavor to the soup, plus lemon is known to be great for supporting detoxification, as well as being high in Vitamin C.\nHow To Make Healing Ginger Chicken Soup\nThis chicken soup is super simple to make! For the stovetop version, just follow the steps below:\nBrown the chicken. First, you’ll brown your chicken breasts or thighs in the same pot that you’ll be making the soup in. You don’t want to cook them all the way through, but searing will help you build flavor.\nSaute the onions, garlic, and celery. Once you remove the chicken, you’ll saute the onions, garlic, and celery until they are just tender.\nAdd the remaining ingredients and simmer. Next, you’ll quickly saute the ginger, then add the chicken back to the pot along with the sweet potatoes, broth, and seasonings. Simmer for 30-40 minutes, until the chicken shreds easily with a fork and the sweet potatoes are fully cooked.\nStir in the coconut milk and kale. Stir in the coconut milk and the kale and let it cook for 2-3 minutes, until the kale turns bright green, then turn off the heat.\nSqueeze in the lemon juice and taste for seasoning. Finally, squeeze in the juice of a lemon and then taste for seasoning, and enjoy!\nChicken Soup Frequently Asked Questions\nCan I freeze this soup?\nYes! This soup freezes great. Just pack it into airtight containers, or, if you need to save room in your freezer, ladle it into Ziplock bags then lay the bags flat in the freezer. Once they’re frozen, you can pack them together and stand them up. To reheat, simply microwave a serving for 3-4 minutes, stirring halfway through, or simmer on the stove over medium heat for about 10 minutes.\nCan I make this in the Instant Pot or Crockpot?\nThis soup will work in either the Instant Pot or Crockpot. We recommend cooking it on high pressure for 15 minutes in the Instant Pot and either 4 hours on high or 6-8 hours on low in the Crockpot. Whichever way you make it, we hope this healing chicken soup helps boost you through this cold and flu season! For more nourishing Instant Pot soup recipes check these out: creamy pumpkin , chicken noodle , chicken tortilla , or cauliflower with leek .\nWhat to Serve with Ginger Chicken Soup?\nWhile this soup is totally a meal all on its own (it’s got all of the goods – healthy fats, energizing carbohydrates, and filling protein), feel free to add your favorite crunchy bread as a yummy starchy side or even enjoy this soup overtop white or brown rice! If you’re a soup + salad person, this really simple arugula salad would be a great veggie side.\nVideo\nMore Favorite Soup Recipes\nInstant Pot Loaded Potato Soup Creamy Sausage Kale Soup (Zuppa Toscana) Instant Pot Creamy Chicken Tortilla Soup Thai-Inspired Carrot Ginger Soup\nGinger Chicken Soup Recipe with Turmeric\n4.70 — Votes 229 votes\nBy Cassy Joy Garcia\nPrep: 15 minutes mins\nCook: 50 minutes mins\nServings: 6 Servings\nSave Recipe Pin Print\nThis chicken soup is packed with nutrient-dense, immune-boosting veggies and herbs to help you feel better faster!\nIngredients\n1x 2x 3x\n▢ 2 tablespoons butter or olive oil\n▢ 1 small onion diced\n▢ 3 stalks of celery diced\n▢ 3 cloves of garlic minced\n▢ 1 tablespoon fresh grated ginger\n▢ 2 medium sweet potatoes (about 1 pound) cut into 1-inch cubes\n▢ 2 pounds boneless, skinless chicken breast\n▢ 5 cups chicken broth or bone broth\n▢ 1 teaspoon fresh thyme chopped\n▢ ½ teaspoon coarse sea salt\n▢ ¼ teaspoon black pepper\n▢ 1 bay leaf\n▢ 2 teaspoons ground turmeric\n▢ 1 cup full-fat coconut milk\n▢ 1 head lacinato kale de-stemmed and roughly chopped\n▢ 2 tablespoons lemon juice (about 1 lemon)\nInstructions\nMelt the butter in a large, heavy-bottomed pot over medium-high heat. Once the butter is melted, add the chicken. Cook for 3-5 minutes per side until browned, then remove from the pan and set aside.\nAdd the onion and celery to the pot and cook for 5-7 minutes, until both are browned and the onion is translucent, then add the garlic and ginger and saute for about 1 minute, until fragrant.\nReturn the chicken to the pot along with the sweet potatoes, then stir in the chicken broth, thyme, salt, pepper, bay leaf, and turmeric.\nCover and simmer over medium-low heat for 30-40 minutes, until the chicken can be easily pulled apart with a fork.\nPull the chicken from the pot and shred with two forks or with the paddle attachment of a stand mixer. Add the chicken back to the pot then stir in the coconut milk and kale. Cook for 2-3 minutes until kale is fully wilted.\nAdd the lemon juice and then taste the soup for seasoning, adding additional salt and pepper if needed. Spoon into individual bowls and serve!\nRecipe Notes\nInstant Pot Method\nTo make this recipe in your Instant Pot, reduce the amount of broth by 1 cup and complete steps 1 and 2 in your Instant Pot on ‘saute’ mode. Then, add the chicken broth, thyme, salt, pepper, bay leaf, and turmeric. Seal the Instant Pot and set to cook on ‘manual’ for 15 minutes. Once the timer goes off, you can either release the pressure immediately or let it release manually, then remove the lid, set the pot to ‘saute’ mode and continue with steps 5 and 6.\nCrockpot Instructions\nTo make this recipe in your Crockpot, complete steps 1 and 2 on the stove, then transfer everything to your slow cooker. Cook on high for 4 hours or on low for 6-8 hours, then continue with steps 5 and 6.\nNutrition\nCalories: 402 kcal | Carbohydrates: 23.5 g | Protein: 40.2 g | Fat: 16.9 g | Saturated Fat: 8.7 g | Cholesterol: 110.3 mg | Sodium: 336.7 mg | Fiber: 3.7 g | Sugar: 5 g\nAdditional Info\nCourse: Dinner\nCuisine: American\nServings: 6 Servings\nCalories: 402\nKeyword: ginger, healing, homemade, kale, lemon, nourishing, sweet potato, turmeric\nLike this recipe?\nLeave a comment\nChicken Recipes Dairy Free Dinner Food Gluten Free Instant Pot Recipes One-Pot Meals Paleo Slow Cooker Recipes Soups & Stews Stovetop\nShare\nPin Facebook Tweet Yummly Email\nAbout the Author\nCassy Joy Garcia, NC\nCassy Joy Garcia, a New York Times best-selling author, of Cook Once Dinner Fix, Cook Once Eat All Week, and Fed and Fit as well as the creative force behind the popular food blog Fed & Fit.\nRead More About Me\nAppetizers & Snacks\nPeaches & Cream Frozen Yogurt Bark\n4 hrs 10 mins\nDinner Bowls\nQuick and Easy Salmon Poke Bowls\n19 mins\nTacos\nSmash Burger Tacos\n30 mins\nSauce Recipes\nBest Ever Burger Sauce (Easy, Tangy, & Totally Crave-Worthy)\n10 mins\n4.70 from 229 votes ( 142 ratings without comment )\nLeave a comment Cancel reply\n243 Comments\nI made this in the crockpot after prepping it frozen for postpartum. We used heavy cream instead of coconut milk (I’m allergic to coconut) and added a lot more salt. It was delicious! My husband was nervous about the kale, but was pleasantly surprised by how it cooked down. We look forward to making again!\nReply\nSo comforting! And heartier (though still lite) than the traditional chicken soup. I had to swap the kale out for mustard greens because that’s what I had, but it worked really well!\nReply\nI love this soup and make it regularly. It’s really tasty and great for cold-fighting, but is also helpful if you need a detox. During a holiday season full of rich foods, cookies, wine, and overindulgence, this soup gets me back on track!\nReply\nreally tasty soup!\nI’d like to know what a serving size is though…\nReply\nI really liked it!\nI made a few modifications – I used a Costco rotisserie chicken instead of chicken breast. I didn’t put salt in because of my high blood pressure, and I added a teaspoon of cumin to make up for the salt, it worked.\nReply\nThis soup is so much better than you can imagine! Little tip: don’t forget the coconut milk goes in AFTER the cooking…. coconut milk in the IP makes cheese. lol Was still amazing even with my inability to read directions. Thanks for an amazing recipe! I’m getting ready to freezer prep a few more to get ready for a busy back to school season!\nReply\nWe’re so glad you love this one, Lauren! Thank you for the tip!!\nI am allergic to coconuts and tree nuts. What can I sub for coconut milk?\nReply\nif dairy or soy are OK you could try heavy cream, whisk in greek yogurt at the end, or silken tofu could be an alternative? full disclosre, i haven’t tried them as substitutes for this soup but worth exploring!\nthis soup is absolutely incredible. my favort to make for the family and gift new mommas!\nExcellent recipe, loved the soup, thank you!!\nReply\nWe’re so glad to hear that, Rhonwen! Thank you for taking the time to share this with us!\nI always come back to this soup whenever I am sick! I serve it with vermicelli noodles and it’s my favourite!!!\nReply\nWe’re so glad you love this recipe, Ahlia!\nSo delicious!\nReply\nLove, love, love this soup. A friend shared the recipe and I cannot stop making it! I crave it….so good!\nReply\nThis was delicious. Don’t skimp on that lemon juice it really brings it all together. Whenever I read reviews where people made like a thousand changes then say it’s great, my eyes roll. So it’s with some humor that I admit I didn’t use sweet potatoes and I roasted chicken thighs, removed the skin, then put them into the broth. I don’t think that was huge change from the recipe and I will definitely be keeping this one for later\nReply\nThis is my go to soup for giving to people who just had a baby or are sick. I always make extra for myself! Delicious!\nCan you freeze this soup?\nReply",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://fedandfit.com/healing-chicken-soup-with-ginger-and-turmeric/"
+}

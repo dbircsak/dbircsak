@@ -1,0 +1,17 @@
+{
+  "recipe_id": "0fb43c378fd5f6d8",
+  "source_url": "http://www.jamesfarmer.com/jamesfarmer/2014/07/peach-buttermilk-pound-cake.html",
+  "boards": [
+    "Desserts"
+  ],
+  "pins": [
+    {
+      "board": "Desserts",
+      "pin_url": "https://www.pinterest.com/pin/183169909836722687/",
+      "pin_title": "Peach Buttermilk Pound Cake — James Farmer"
+    }
+  ],
+  "collected_at": "2026-12-19T06:21:29.560720+00:00",
+  "status": "fetch_error",
+  "error": "Publisher returned HTTP 404"
+}

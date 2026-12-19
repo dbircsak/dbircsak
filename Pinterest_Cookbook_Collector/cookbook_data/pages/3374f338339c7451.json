@@ -1,0 +1,17 @@
+{
+  "recipe_id": "3374f338339c7451",
+  "source_url": "http://m.foodnetwork.com/recipes/recipe/26774",
+  "boards": [
+    "Food"
+  ],
+  "pins": [
+    {
+      "board": "Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909816156025/",
+      "pin_title": "This may contain: a blue casserole dish filled with food sitting on top of a cooling rack"
+    }
+  ],
+  "collected_at": "2026-12-19T06:39:46.015511+00:00",
+  "status": "fetch_error",
+  "error": "[Errno 11001] getaddrinfo failed"
+}

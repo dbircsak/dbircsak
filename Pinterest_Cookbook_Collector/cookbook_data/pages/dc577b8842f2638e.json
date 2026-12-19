@@ -1,0 +1,131 @@
+{
+  "recipe_id": "dc577b8842f2638e",
+  "source_url": "http://platedcravings.com/recipe-easy-scones-with-clotted-cream-and-jam/",
+  "boards": [
+    "Food"
+  ],
+  "pins": [
+    {
+      "board": "Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909828585547/",
+      "pin_title": "This may contain: easy and quick british scones recipe on a baking sheet with jam in the middle"
+    }
+  ],
+  "collected_at": "2026-12-19T06:02:18.060676+00:00",
+  "page_title": "Easy English Scones Recipe with Jam & Clotted Cream",
+  "publisher": "Plated Cravings",
+  "canonical_hint": "https://platedcravings.com/recipe-easy-scones-with-clotted-cream-and-jam/",
+  "recipe_data": [
+    {
+      "name": "English Scones Recipe",
+      "description": "Easy English Scones Recipe - perfect for entertaining guests and super fast and easy to make! You can make the scones in advance and freeze them.",
+      "author": {
+        "@id": "https://platedcravings.com/#/schema/person/0a5662b157b1e5cfce44311cdc321f58"
+      },
+      "recipeIngredient": [
+        "2 ½ cups all-purpose flour",
+        "¼ teaspoon salt",
+        "3 ½ teaspoons baking powder",
+        "3 tablespoons granulated sugar",
+        "6 tablespoons unsalted butter (cold and cut into cubes)",
+        "¾ cup milk",
+        "1 teaspoon lemon juice",
+        "1 teaspoon vanilla extract",
+        "1 large egg (beaten for egg wash)"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Preheat the oven to 400°F (200°C). Line a baking sheet with a silicone baking mat and put it in the oven while it is preheating.",
+          "name": "Preheat the oven to 400°F (200°C). Line a baking sheet with a silicone baking mat and put it in the oven while it is preheating.",
+          "url": "https://platedcravings.com/recipe-easy-scones-with-clotted-cream-and-jam/#wprm-recipe-4481-step-0-0"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "In a large bowl, combine flour, salt, baking powder, and sugar. Add the butter and use a pastry cutter, a fork, or your fingers to work it in until the mixture looks like fine crumbs.",
+          "name": "In a large bowl, combine flour, salt, baking powder, and sugar. Add the butter and use a pastry cutter, a fork, or your fingers to work it in until the mixture looks like fine crumbs.",
+          "url": "https://platedcravings.com/recipe-easy-scones-with-clotted-cream-and-jam/#wprm-recipe-4481-step-0-1"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Heat up the milk on the stove or the microwave until warm, but not hot. Add the vanilla and lemon juice, then set aside for a moment.",
+          "name": "Heat up the milk on the stove or the microwave until warm, but not hot. Add the vanilla and lemon juice, then set aside for a moment.",
+          "url": "https://platedcravings.com/recipe-easy-scones-with-clotted-cream-and-jam/#wprm-recipe-4481-step-0-2"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Add the milk mixture to the dry mixture and combine them quickly with a fork. ",
+          "name": "Add the milk mixture to the dry mixture and combine them quickly with a fork. ",
+          "url": "https://platedcravings.com/recipe-easy-scones-with-clotted-cream-and-jam/#wprm-recipe-4481-step-0-3"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Pour the dough onto a lightly floured surface. Sprinkle the dough with flour, then fold the dough over a few times until smooth. Don&#39;t overwork the dough. Pat into a round disc about 1.5-inch (4cm) high.",
+          "name": "Pour the dough onto a lightly floured surface. Sprinkle the dough with flour, then fold the dough over a few times until smooth. Don&#39;t overwork the dough. Pat into a round disc about 1.5-inch (4cm) high.",
+          "url": "https://platedcravings.com/recipe-easy-scones-with-clotted-cream-and-jam/#wprm-recipe-4481-step-0-4"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Use a 2-inch round biscuit cutter to cut out scones. Press scraps together into a round and repeat until all the dough is used. You should get 6–8 scones.",
+          "name": "Use a 2-inch round biscuit cutter to cut out scones. Press scraps together into a round and repeat until all the dough is used. You should get 6–8 scones.",
+          "url": "https://platedcravings.com/recipe-easy-scones-with-clotted-cream-and-jam/#wprm-recipe-4481-step-0-5"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Brush the tops of the scones with egg wash, then carefully place them onto the hot baking sheet.",
+          "name": "Brush the tops of the scones with egg wash, then carefully place them onto the hot baking sheet.",
+          "url": "https://platedcravings.com/recipe-easy-scones-with-clotted-cream-and-jam/#wprm-recipe-4481-step-0-6"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Bake for 10–15 mins until golden on top. Serve topped with jam and clotted cream.",
+          "name": "Bake for 10–15 mins until golden on top. Serve topped with jam and clotted cream.",
+          "url": "https://platedcravings.com/recipe-easy-scones-with-clotted-cream-and-jam/#wprm-recipe-4481-step-0-7"
+        }
+      ],
+      "prepTime": "PT10M",
+      "cookTime": "PT15M",
+      "totalTime": "PT25M",
+      "recipeYield": [
+        "8"
+      ],
+      "recipeCategory": [
+        "Dessert"
+      ],
+      "recipeCuisine": [
+        "British"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "calories": "260 kcal",
+        "carbohydrateContent": "36 g",
+        "proteinContent": "6 g",
+        "fatContent": "10 g",
+        "saturatedFatContent": "6 g",
+        "transFatContent": "0.3 g",
+        "cholesterolContent": "46 mg",
+        "sodiumContent": "93 mg",
+        "fiberContent": "1 g",
+        "sugarContent": "6 g",
+        "unsaturatedFatContent": "4 g",
+        "servingSize": "1 serving"
+      },
+      "image": [
+        "https://platedcravings.com/wp-content/uploads/2015/07/Easy-British-Afternoon-Tea-Scones-Image.jpg",
+        "https://platedcravings.com/wp-content/uploads/2015/07/Easy-British-Afternoon-Tea-Scones-Image-500x500.jpg",
+        "https://platedcravings.com/wp-content/uploads/2015/07/Easy-British-Afternoon-Tea-Scones-Image-500x375.jpg",
+        "https://platedcravings.com/wp-content/uploads/2015/07/Easy-British-Afternoon-Tea-Scones-Image-480x270.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://platedcravings.com/wp-content/uploads/2015/07/Easy-British-Afternoon-Tea-Scones-Image.jpg",
+    "https://platedcravings.com/wp-content/uploads/2015/07/Easy-British-Afternoon-Tea-Scones-Image-500x500.jpg",
+    "https://platedcravings.com/wp-content/uploads/2015/07/Easy-British-Afternoon-Tea-Scones-Image-500x375.jpg",
+    "https://platedcravings.com/wp-content/uploads/2015/07/Easy-British-Afternoon-Tea-Scones-Image-480x270.jpg"
+  ],
+  "page_text": "Jump to Recipe Rate Recipe\nThis post may contain affiliate links.Please read our disclosure policy .\nThis easy English Scones Recipe is perfect for entertaining guests! A traditional tasty English teatime treat that’s so easy to make at home.\nToday’s recipe has a special place in my heart! These easy British Scones remind me of one my favorite vacation destinations: London. My husband and I love everything British: the accent, the weather, and especially the food. Yes, I’m serious, I love British food.\nLondon is a great city for foodies. Even if you’re a student and don’t have much money (like we did on our first trip, where we stayed in a hotel room without windows to save money) you can experience Michelin starred cuisine (choose the lunch menu), eat the finest sandwiches from Harrods (go there just before they close), and taste traditional Afternoon Tea (get the cream tea instead of the whole Afternoon Tea).\nScones with clotted cream and jam are definitely one of my favorite treats and they’re so easy to make at home!\nThese scones are so simple to make! I like to make the whole recipe and freeze most of them. Then when I want one I defrost it, most times I use my toaster oven or just let them sit on the counter for a few hours, and they taste like fresh out of the oven!\nLike my Easy Lemon Raspberry Cake or my Banana Muffins with Cinnamon Streusel, British-style scones are a great addition to a brunch or special-occasion breakfast like Mother’s day, Easter or Christmas. (Have a look at my Breakfast & Brunch category for more brunch inspirations!)\nWhat is the difference between American Scones and English Scones?\nBritish scones are different from American scones! British ones have less butter and sugar in them because you slather clotted cream (which is kind of a butter) and sweet jam on them when you eat them. They are flaky, fluffy, and so delicious!\nEnglish scones contain more leavening agent than you would normally use for this amount of flour but you want them to rise high in a short time. And you don’t really add add-ins into the dough like in the US version. British scones are preferred plain, sometimes a few raisins are added but that’s very rare.\nClotted Cream is really hard to find outside the UK. You can find it on Amazon or make your own ( here is a great tutorial from Cupcake Project). But be prepared that it’s expensive to buy real clotted cream outside the UK, but you should definitely try it.\nIf you can’t find clotted cream you can use butter, whipped cream, or mascarpone which is a great alternative I often use and available at most big grocery stores in the deli section.\nThis English Scones Recipe is really easy and fast to make, using ingredients you probably have at home anyway. Scones are traditionally served in the afternoon at teatime with a cup of tea but they’re also perfect for brunch!\n– Julia\nLooking for more Brunch Recipes?\nBaked Oatmeal Recipe\nSpinach Tomato Quiche\nHam and Cheese Breakfast Casserole\nBanana Muffins with Cinnamon Streusel\n[social_warfare buttons=”Pinterest, Facebook”]\nSave Saved Pin Print\n4.97 from 116 votes\nEnglish Scones Recipe\nBy: Julia Foerster\nEasy English Scones Recipe - perfect for entertaining guests and super fast and easy to make! You can make the scones in advance and freeze them.\nPrep Time: 10 minutes minutes\nCook Time: 15 minutes minutes\nTotal Time: 25 minutes minutes\nServings: 8\nIngredients\n1x 2x 3x\n▢ 2 ½ cups all-purpose flour\n▢ ¼ teaspoon salt\n▢ 3 ½ teaspoons baking powder\n▢ 3 tablespoons granulated sugar\n▢ 6 tablespoons unsalted butter , cold and cut into cubes\n▢ ¾ cup milk\n▢ 1 teaspoon lemon juice\n▢ 1 teaspoon vanilla extract\n▢ 1 large egg , beaten for egg wash\nCups - Metric\nInstructions\nPreheat the oven to 400°F (200°C). Line a baking sheet with a silicone baking mat and put it in the oven while it is preheating.\nIn a large bowl, combine flour, salt, baking powder, and sugar. Add the butter and use a pastry cutter, a fork, or your fingers to work it in until the mixture looks like fine crumbs.\nHeat up the milk on the stove or the microwave until warm, but not hot. Add the vanilla and lemon juice, then set aside for a moment.\nAdd the milk mixture to the dry mixture and combine them quickly with a fork.\nPour the dough onto a lightly floured surface. Sprinkle the dough with flour, then fold the dough over a few times until smooth. Don't overwork the dough. Pat into a round disc about 1.5-inch (4cm) high.\nUse a 2-inch round biscuit cutter to cut out scones. Press scraps together into a round and repeat until all the dough is used. You should get 6–8 scones.\nBrush the tops of the scones with egg wash, then carefully place them onto the hot baking sheet.\nBake for 10–15 mins until golden on top. Serve topped with jam and clotted cream.\nVideo\nNotes\nIf freezing, freeze once cool. Defrost, then put in a low oven for a few minutes until warm.\nNutrition\nCalories: 260 kcal | Carbohydrates: 36 g | Protein: 6 g | Fat: 10 g | Saturated Fat: 6 g | Polyunsaturated Fat: 1 g | Monounsaturated Fat: 3 g | Trans Fat: 0.3 g | Cholesterol: 46 mg | Sodium: 93 mg | Potassium: 264 mg | Fiber: 1 g | Sugar: 6 g | Vitamin A: 329 IU | Vitamin C: 0.2 mg | Calcium: 116 mg | Iron: 2 mg\nLike this recipe? Rate and comment below!\nLike this recipe? Share it with friends!\nPin Facebook Tweet Yummly Email\nCategorized as:\nBread & Muffins , Breakfast & Brunch\nAbout Julia Foerster\nHi, I'm Julia! Born in Germany, I call Canada now my home and love to share my favorite dishes with you! Here you'll find hundreds of recipes, all made from scratch, with lots of tips and detailed step-by-step instructions.\nRead More About Me\nGerman Recipes\nPfannkuchen\nAir Fryer\nAir Fryer Toast\nBreakfast & Brunch\nDutch Baby Pancake\nBreakfast & Brunch\nEasy French Crepes\n4.97 from 116 votes ( 52 ratings without comment )\nLeave a comment Cancel reply\nThis site uses Akismet to reduce spam. Learn how your comment data is processed.\n162 Comments\nCan the dough be made ahead of time and left in the fridge overnight?\nReply\nHi Isabel! You can mix the dry ingredients ahead of time, though it’s best to cut in the cold butter and add the liquid right before baking so the leavening stays active and the scones rise nicely. You could bake the scones the day before and then just reheat them a little just before serving.\nReply\nLove this recipe. Have made these a few times now with no modifications & they come out great every time. Everyone I’ve made them for loves them. They freeze really well too. Making a batch tomorrow to bring with us on our Thanksgiving trip\nReply\nThank you so much, Jennifer! I’m thrilled these scones have become a repeat favorite for you and safe travels on your Thanksgiving trip!\nReply\nWow sooo soft the best iv made yet\nReply",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://platedcravings.com/recipe-easy-scones-with-clotted-cream-and-jam/"
+}

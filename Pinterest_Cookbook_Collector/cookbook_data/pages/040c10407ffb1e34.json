@@ -1,0 +1,17 @@
+{
+  "recipe_id": "040c10407ffb1e34",
+  "source_url": "http://www.averiecooks.com/2015/02/apple-white-cheddar-spinach-salad-honey-apple-cider-vinaigrette.html",
+  "boards": [
+    "Healthy Food"
+  ],
+  "pins": [
+    {
+      "board": "Healthy Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909828873039/",
+      "pin_title": "This may contain: apple white cheddar and spinach salad with honey - apple cider vinaigrette dressing"
+    }
+  ],
+  "collected_at": "2026-12-19T06:43:49.502727+00:00",
+  "status": "fetch_error",
+  "error": "Publisher robots.txt disallows access"
+}

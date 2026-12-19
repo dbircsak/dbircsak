@@ -1,0 +1,116 @@
+{
+  "recipe_id": "031c9d9097067673",
+  "source_url": "https://www.tastesoflizzyt.com/sourdough-pancakes/",
+  "boards": [
+    "Healthy Food"
+  ],
+  "pins": [
+    {
+      "board": "Healthy Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909833976744/",
+      "pin_title": "The BEST Sourdough Pancakes {Uses Sourdough Discard!}"
+    }
+  ],
+  "collected_at": "2026-12-19T05:55:50.536708+00:00",
+  "page_title": "Sourdough Pancakes (For the Absolutely Fluffiest Pancakes Ever!)",
+  "publisher": "Tastes of Lizzy T",
+  "canonical_hint": "https://www.tastesoflizzyt.com/sourdough-pancakes/",
+  "recipe_data": [
+    {
+      "name": "Sourdough Pancakes (Great for Sourdough Discard)",
+      "description": "Sourdough pancakes have a delicious flavor &amp; fluffy texture that you'll fall in love with! These will become your family's favorite breakfast.",
+      "author": {
+        "@id": "https://tastesoflizzyt.com/#/schema/person/7f893b8885ebfb9b2ab33a070edbf80e"
+      },
+      "recipeIngredient": [
+        "2 cups all-purpose flour",
+        "2 teaspoons baking powder",
+        "1 teaspoon baking soda",
+        "2 tablespoons granulated sugar",
+        "1 teaspoon salt",
+        "1 cup sourdough discard (at room temperature)",
+        "1 1/2 cups 2% milk (at room temperature)",
+        "1 large egg, beaten (at room temperature)",
+        "2 tablespoons vegetable oil"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "In a large bowl, whisk together the flour, baking powder and soda, sugar and salt. 2 cups all-purpose flour, 2 teaspoons baking powder, 1 teaspoon baking soda, 2 tablespoons granulated sugar, 1 teaspoon salt",
+          "name": "In a large bowl, whisk together the flour, baking powder and soda, sugar and salt. 2 cups all-purpose flour, 2 teaspoons baking powder, 1 teaspoon baking soda, 2 tablespoons granulated sugar, 1 teaspoon salt",
+          "url": "https://www.tastesoflizzyt.com/sourdough-pancakes/#wprm-recipe-16158-step-0-0"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Add the sourdough starter, milk, egg and oil to the top of the dry ingredients. Mix well just until combined. It&#39;s ok if there are a couple of lumps in the batter. It&#39;s important not to overmix. 1 cup sourdough discard, 1 1/2 cups 2% milk, 1 large  egg, beaten, 2 tablespoons vegetable oil",
+          "name": "Add the sourdough starter, milk, egg and oil to the top of the dry ingredients. Mix well just until combined. It&#39;s ok if there are a couple of lumps in the batter. It&#39;s important not to overmix. 1 cup sourdough discard, 1 1/2 cups 2% milk, 1 large  egg, beaten, 2 tablespoons vegetable oil",
+          "url": "https://www.tastesoflizzyt.com/sourdough-pancakes/#wprm-recipe-16158-step-0-1"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Grease a pancake griddle or cast iron skillet with melted butter or oil. Heat the skillet over medium-low heat.",
+          "name": "Grease a pancake griddle or cast iron skillet with melted butter or oil. Heat the skillet over medium-low heat.",
+          "url": "https://www.tastesoflizzyt.com/sourdough-pancakes/#wprm-recipe-16158-step-0-2"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Ladle 1/3 cup of batter on the hot griddle. Cook until the batter starts bubbling on top*, then gently flip the pancake.",
+          "name": "Ladle 1/3 cup of batter on the hot griddle. Cook until the batter starts bubbling on top*, then gently flip the pancake.",
+          "url": "https://www.tastesoflizzyt.com/sourdough-pancakes/#wprm-recipe-16158-step-0-3"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Cook for an additional 1-2 minutes on the second side or until the pancake is cooked through and golden brown. Serve warm with butter and maple syrup.",
+          "name": "Cook for an additional 1-2 minutes on the second side or until the pancake is cooked through and golden brown. Serve warm with butter and maple syrup.",
+          "url": "https://www.tastesoflizzyt.com/sourdough-pancakes/#wprm-recipe-16158-step-0-4"
+        }
+      ],
+      "prepTime": "PT10M",
+      "cookTime": "PT10M",
+      "totalTime": "PT20M",
+      "recipeYield": [
+        "12"
+      ],
+      "recipeCategory": [
+        "Breakfast",
+        "Brunch",
+        "Dessert"
+      ],
+      "recipeCuisine": [
+        "American"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "calories": "144 kcal",
+        "carbohydrateContent": "24 g",
+        "proteinContent": "4 g",
+        "fatContent": "4 g",
+        "saturatedFatContent": "1 g",
+        "cholesterolContent": "18 mg",
+        "sodiumContent": "306 mg",
+        "sugarContent": "4 g",
+        "transFatContent": "0.04 g",
+        "fiberContent": "1 g",
+        "unsaturatedFatContent": "2 g",
+        "servingSize": "1 serving"
+      },
+      "image": [
+        "https://www.tastesoflizzyt.com/wp-content/uploads/2023/12/sourdough-pancakes-23.jpg",
+        "https://www.tastesoflizzyt.com/wp-content/uploads/2023/12/sourdough-pancakes-23-500x500.jpg",
+        "https://www.tastesoflizzyt.com/wp-content/uploads/2023/12/sourdough-pancakes-23-500x375.jpg",
+        "https://www.tastesoflizzyt.com/wp-content/uploads/2023/12/sourdough-pancakes-23-480x270.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://www.tastesoflizzyt.com/wp-content/uploads/2023/12/sourdough-pancakes-23.jpg",
+    "https://www.tastesoflizzyt.com/wp-content/uploads/2023/12/sourdough-pancakes-23-500x500.jpg",
+    "https://www.tastesoflizzyt.com/wp-content/uploads/2023/12/sourdough-pancakes-23-500x375.jpg",
+    "https://www.tastesoflizzyt.com/wp-content/uploads/2023/12/sourdough-pancakes-23-480x270.jpg",
+    "https://www.tastesoflizzyt.com/wp-content/uploads/2023/12/sourdough-pancakes-social.jpg"
+  ],
+  "page_text": "Home | Recipes | Breakfast Recipes | Pancakes\nMay contain affiliate links. Terms of Use Policy .\nMake fluffy sourdough pancakes with this easy, one bowl recipe. Perfect for using sourdough discard, these pancakes with tangy flavor are a delicious twist on regular pancakes.\nYou’ll love our sourdough waffles and sourdough focaccia , too!\nFluffy sourdough pancakes made from discard.\nSaturday morning pancakes are one of our family’s favorite traditions. Our traditional scratch pancake recipe is in our cookbook, At the Family Table , and readers love it! But if you keep a jar of homemade sourdough starter in the fridge, this recipe is for you!\nOur fluffy Sourdough Pancakes Recipe uses sourdough starter discard to make homemade pancakes with a tangy flavor and irresistibly fluffy texture.\nSo if you tire of making sourdough bread , sourdough discard cinnamon rolls or whole wheat sandwich bread , make these fluffy pancakes. They are the best sourdough pancakes and our favorite way to use up sourdough discard.\nWhat readers are saying:\n⭐️ ⭐️ ⭐️ ⭐️ ⭐️ Rosemarie says, “Had discard from my sourdough to use up and I hate wasting things. Originally I was going to do the King Arthur Flours recipe for the pancakes but that required more down time than I was wanting. Happen to do a search and clicked on this recipe and woohoo for me I was able to just make it and not wait another day. The cakes were nice and fluffy and tasted great! My new go to for sourdough discard pancakes.”\n⭐️ ⭐️ ⭐️ ⭐️ ⭐️ Charlotte says , “Lizzy, these are amazing pancakes. I wanted them to be digestible for a friend who is gluten intolerant, so I mixed the milk, flour, and starter the day before and let it ferment for 8 hours on the counter and another 12 in the refrigerator. The next day, I added the remaining ingredients, including an extra egg (mine are small). She LOVED them! Thank you!\nIngredients in Sourdough Pancakes\nA few notes about basic ingredients:\nAll-purpose flour . I’ve also used all-purpose gluten free flour and it works well.\nBaking powder . Use aluminum free baking powder. Our favorite brand is Bob’s Red Mill.\nSourdough discard . Many readers have left comments about using active sourdough starter, but I make the pancakes with sourdough discard from my fridge. Is isn’t airy or bubbly and is “runnier” than active sourdough.\nSee the recipe card for for complete ingredients and amounts.\nWhat is sourdough discard?\nWhen you start making sourdough, you either have to bake with it or discard part of the start or it will keep growing. In order to not be wasteful, you can make recipes with the sourdough discard (or “leftover sourdough starter”).\nThese sourdough discard recipes use other leavening agents (baking powder, baking soda or yeast) to get a rise in the baked good. Try our sourdough pumpkin pancakes , sourdough rolls , sourdough discard pumpkin bread and whole wheat sourdough pancakes .\nTips for the Best Pancakes\nGetting your homemade sourdough pancakes just right might seem tricky, but with these 4 tips , you’ll be flipping perfect pancakes in no time.\nUse room temperature ingredients . This will create a smoother batter and allow the leaving agents to do their job well. It will also help the pancakes cook more evenly.\nDo not overmix the batter . Overmixing develops the gluten in pancakes and can make them gummy or “tough”. Mix the wet ingredients into the dry ingredients just until they are combined.\nThe consistency of your batter is key . It should be thick enough to hold its shape but thin enough to pour easily. If it’s too thick, just add a bit more milk until you get it just right.\nWhen it comes to cooking, a medium-low heat works best. You’re aiming for a golden brown color on each side, so patience is your friend here. Wait until you see bubbles forming on the surface before flipping them. This is your secret to perfectly cooked, fluffy pancakes every time!\nHow to Make Sourdough Pancakes\nMake the pancakes in just 4 steps:\nIn a large bowl, whisk together the flour, baking powder and soda, sugar and salt.\nAdd the sourdough starter, milk, egg and oil to the top of the dry ingredients. Mix well just until combined. It’s ok if there are a couple of lumps in the batter. It’s important not to overmix.\nGrease a pancake griddle or cast iron skillet with melted butter or oil. Heat the skillet over medium-low heat. Ladle ¼ cup of batter on the hot griddle. Cook until the batter starts bubbling on top, then gently flip the pancake.\nCook for an additional 1-2 minutes on the second side or until the pancake is cooked through and golden brown.\nPancake Toppings\nThese quick sourdough pancakes are so versatile, they go with just about anything. Here are a few ideas:\nFresh berries, a dollop of yogurt, or a drizzle of maple syrup are classic choices.\nFor a special treat, try a sprinkle of powdered sugar or caramelized bananas .\nA spoonful of homemade jam or a scoop of nut butter can add a wonderful twist.\nRaspberry sauce or strawberry sauce makes an excellent fruit syrup.\nTry savory toppings such as scrambled eggs, crumbled bacon or ground sausage . Drizzle homemade sausage gravy over the top.\nSourdough Pancakes (Great for Sourdough Discard)\n4.80 from 1416 votes\nSourdough pancakes have a delicious flavor & fluffy texture that you’ll fall in love with! These will become your family’s favorite breakfast.\nServings 12\nPrep Time 10 minutes minutes\nCook Time 10 minutes minutes\nTotal Time 20 minutes minutes\nPrint Recipe Pin Recipe Save Recipe Saved Recipe\nIngredients\nUS Customary – Metric\n2 cups all-purpose flour\n2 teaspoons baking powder\n1 teaspoon baking soda\n2 tablespoons granulated sugar\n1 teaspoon salt\n1 cup sourdough discard at room temperature\n1 1/2 cups 2% milk at room temperature\n1 large egg, beaten at room temperature\n2 tablespoons vegetable oil\nInstructions\nIn a large bowl, whisk together the flour, baking powder and soda, sugar and salt. 2 cups all-purpose flour , 2 teaspoons baking powder , 1 teaspoon baking soda , 2 tablespoons granulated sugar , 1 teaspoon salt\nAdd the sourdough starter, milk, egg and oil to the top of the dry ingredients. Mix well just until combined. It's ok if there are a couple of lumps in the batter. It's important not to overmix. 1 cup sourdough discard , 1 ½ cups 2% milk , 1 large egg, beaten , 2 tablespoons vegetable oil\nGrease a pancake griddle or cast iron skillet with melted butter or oil. Heat the skillet over medium-low heat.\nLadle ⅓ cup of batter on the hot griddle. Cook until the batter starts bubbling on top*, then gently flip the pancake.\nCook for an additional 1-2 minutes on the second side or until the pancake is cooked through and golden brown. Serve warm with butter and maple syrup.\nVideo\nNotes\nI highly recommend sourdough discard for this recipe. It shouldn’t be bubbly and stretchy like active starter, but rather dense and thick, but “runny” in texture.\nThe first side will take 2-3 minutes, depending on the temperature of the skillet.\nFor buttermilk pancakes, replace the milk with buttermilk. This will make extra tangy pancakes.\nAdd chocolate chips or chopped fresh fruit for a fun twist on traditional pancakes. Coconut oil is great for cooking pancakes! It gives them lightly crispy edges.\nTo make half a recipe, halve of all the ingredients, but still use a whole egg.\nThis batter doubles as a fantastic waffle mix! Many readers have made this recipe as is and cooked it in a waffle iron for sourdough waffles. You can also add an extra egg, which will help the waffle crisp up and be a little sturdier. Preheat your waffle iron and give it a good coat of non-stick spray. Pour in the batter and cook according to your waffle iron’s instructions.\nMany have made the pancake batter the night before and stored it in the fridge to allow the flavors to develop overnight. Some readers say they wait until the morning to add the baking powder and baking soda so it does not de-active overnight.\nRefer to the article above for more tips and tricks.\nThe calories shown are based on the recipe making 12 pancakes with 1 serving being 1 pancake. Since different brands of ingredients have different nutritional information, the calories shown are just an estimate. **We are not dietitians and recommend you seek a nutritionist for exact nutritional information. The information in the nutrition box are calculated through a program and there is room for error. If you need an accurate count, I recommend running the ingredients through your favorite nutrition calculator.**\nNutrition\nCalories: 144 kcal | Carbohydrates: 24 g | Protein: 4 g | Fat: 4 g | Saturated Fat: 1 g | Polyunsaturated Fat: 1 g | Monounsaturated Fat: 1 g | Trans Fat: 0.04 g | Cholesterol: 18 mg | Sodium: 306 mg | Potassium: 137 mg | Fiber: 1 g | Sugar: 4 g | Vitamin A: 53 IU | Vitamin C: 0.1 mg | Calcium: 70 mg | Iron: 1 mg\nAuthor Julie Clark\nCourse Breakfast, Brunch, Dessert\nCuisine American\nCalories 144\nKeyword brunch recipes, easy, easy breakfast, fluffy, kid-friendly, sourdough, sourdough recipes\nHave you tried this recipe?\nShare a review below or share on Instagram with the tag #tastesoflizzyt .\nSourdough Pancakes\nAbout Julie Clark\nI'm Julie Clark, CEO and recipe developer of Tastes of Lizzy T. With my B.A. in Education and over 30 years of cooking and baking, I want to teach YOU the best of our family recipes.\nRead More\nPancakes\nCottage Cheese Protein Pancakes\nBreakfast Recipes\nRed Velvet Crepes\nPancakes\nBuckwheat Pancakes\nPancakes\nGriddle Cakes\nJoin the Discussion\n4.80 from 1416 votes ( 810 ratings without comment )\nSubscribe\nLogin\n1K Comments\n« Previous 1 … 46 47 48",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://www.tastesoflizzyt.com/sourdough-pancakes/"
+}

@@ -1,0 +1,203 @@
+{
+  "recipe_id": "d9ddd4b812374b8c",
+  "source_url": "https://joyfoodsunshine.com/soft-gingerbread-cookies/",
+  "boards": [
+    "Desserts"
+  ],
+  "pins": [
+    {
+      "board": "Desserts",
+      "pin_url": "https://www.pinterest.com/pin/183169909838635435/",
+      "pin_title": "This may contain: the best soft and chewy gingerbread cookies are stacked on top of each other"
+    }
+  ],
+  "collected_at": "2026-12-19T05:57:11.602198+00:00",
+  "page_title": "Best Soft Gingerbread Cookies Ever - JoyFoodSunshine",
+  "publisher": "JoyFoodSunshine",
+  "canonical_hint": "https://joyfoodsunshine.com/soft-gingerbread-cookies/",
+  "recipe_data": [
+    {
+      "name": "Soft Gingerbread Cookies",
+      "description": "These Soft Gingerbread Cookies have crispy edges with soft and chewy centers and are perfectly spiced!  Plus they are easy to make - no rolling or cutting-out necessary to enjoy this rich &amp; nostalgic gingerbread recipe! Roll them in sugar, add a simple gingerbread glaze or serve them plain.",
+      "author": {
+        "@id": "https://joyfoodsunshine.com/#/schema/person/26aa1eec196fcfdeab13ab7a9999d220"
+      },
+      "recipeIngredient": [
+        "1 ¾ cups all-purpose flour",
+        "1 teaspoon baking soda",
+        "1 teaspoon ground cinnamon",
+        "¾ teaspoon ground ginger",
+        "¼ teaspoon ground cloves",
+        "½ teaspoon sea salt",
+        "½ cup butter (softened)",
+        "¾ cup brown sugar (packed)",
+        "3 Tablespoons molasses",
+        "1 large egg (room temperature)",
+        "1 teaspoon pure vanilla extract",
+        "1 cup powdered sugar",
+        "1 Tablespoon whole milk ((more if required))",
+        "1 teaspoon pure vanilla extract"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToSection",
+          "name": "Make the Dough",
+          "itemListElement": [
+            {
+              "@type": "HowToStep",
+              "text": "In a small bowl, mix together flour, baking soda, cinnamon, ginger, cloves and sea salt.  Set aside.",
+              "name": "In a small bowl, mix together flour, baking soda, cinnamon, ginger, cloves and sea salt.  Set aside.",
+              "url": "https://joyfoodsunshine.com/soft-gingerbread-cookies/#wprm-recipe-19391-step-0-0"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "In the bowl of a standing mixer fitted with the paddle attachment, cream together the butter and brown sugar for 1-2 minutes, until the mixture is light and fluffy.",
+              "name": "In the bowl of a standing mixer fitted with the paddle attachment, cream together the butter and brown sugar for 1-2 minutes, until the mixture is light and fluffy.",
+              "url": "https://joyfoodsunshine.com/soft-gingerbread-cookies/#wprm-recipe-19391-step-0-1"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Add molasses, egg and vanilla and beat for 60-90 seconds or until mixture is smooth.",
+              "name": "Add molasses, egg and vanilla and beat for 60-90 seconds or until mixture is smooth.",
+              "url": "https://joyfoodsunshine.com/soft-gingerbread-cookies/#wprm-recipe-19391-step-0-2"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Add dry ingredients and beat on low speed until combined.",
+              "name": "Add dry ingredients and beat on low speed until combined.",
+              "url": "https://joyfoodsunshine.com/soft-gingerbread-cookies/#wprm-recipe-19391-step-0-3"
+            }
+          ]
+        },
+        {
+          "@type": "HowToSection",
+          "name": "Chill the Dough",
+          "itemListElement": [
+            {
+              "@type": "HowToStep",
+              "text": "Transfer dough to an airtight container, place it in the refrigerator to chill for at least 2 hours, or overnight.",
+              "name": "Transfer dough to an airtight container, place it in the refrigerator to chill for at least 2 hours, or overnight.",
+              "url": "https://joyfoodsunshine.com/soft-gingerbread-cookies/#wprm-recipe-19391-step-1-0"
+            }
+          ]
+        },
+        {
+          "@type": "HowToSection",
+          "name": "Bake  &amp; Cool",
+          "itemListElement": [
+            {
+              "@type": "HowToStep",
+              "text": "Preheat oven to 350 degrees Fahrenheit (177 degrees Celsius)",
+              "name": "Preheat oven to 350 degrees Fahrenheit (177 degrees Celsius)",
+              "url": "https://joyfoodsunshine.com/soft-gingerbread-cookies/#wprm-recipe-19391-step-2-0"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Line a large baking sheet with parchment paper, set aside.",
+              "name": "Line a large baking sheet with parchment paper, set aside.",
+              "url": "https://joyfoodsunshine.com/soft-gingerbread-cookies/#wprm-recipe-19391-step-2-1"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Use a small cookie scoop to measure 2 Tablespoon portions of dough and roll them into balls.",
+              "name": "Use a small cookie scoop to measure 2 Tablespoon portions of dough and roll them into balls.",
+              "url": "https://joyfoodsunshine.com/soft-gingerbread-cookies/#wprm-recipe-19391-step-2-2"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Place on prepared cookie sheet about 2 inches apart.",
+              "name": "Place on prepared cookie sheet about 2 inches apart.",
+              "url": "https://joyfoodsunshine.com/soft-gingerbread-cookies/#wprm-recipe-19391-step-2-3"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Bake for 9-11 minutes in preheated oven until tops look just set. (See notes for baking tips)",
+              "name": "Bake for 9-11 minutes in preheated oven until tops look just set. (See notes for baking tips)",
+              "url": "https://joyfoodsunshine.com/soft-gingerbread-cookies/#wprm-recipe-19391-step-2-4"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Let the cookie sit on the cookie sheet for 5 minutes, then transfer to a wire rack to cool!",
+              "name": "Let the cookie sit on the cookie sheet for 5 minutes, then transfer to a wire rack to cool!",
+              "url": "https://joyfoodsunshine.com/soft-gingerbread-cookies/#wprm-recipe-19391-step-2-5"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Enjoy!",
+              "name": "Enjoy!",
+              "url": "https://joyfoodsunshine.com/soft-gingerbread-cookies/#wprm-recipe-19391-step-2-6"
+            }
+          ]
+        },
+        {
+          "@type": "HowToSection",
+          "name": "Make the Glaze",
+          "itemListElement": [
+            {
+              "@type": "HowToStep",
+              "text": "Whisk together powdered sugar and 1 Tablespoon milk.",
+              "name": "Whisk together powdered sugar and 1 Tablespoon milk.",
+              "url": "https://joyfoodsunshine.com/soft-gingerbread-cookies/#wprm-recipe-19391-step-3-0"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Slowly add more milk if need (up to ½ Tablespoon) until you reach a thick but pourable consistency.",
+              "name": "Slowly add more milk if need (up to ½ Tablespoon) until you reach a thick but pourable consistency.",
+              "url": "https://joyfoodsunshine.com/soft-gingerbread-cookies/#wprm-recipe-19391-step-3-1"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Drizzle over cooled cookies. Let harden (either at room temperature or in the refrigerator).",
+              "name": "Drizzle over cooled cookies. Let harden (either at room temperature or in the refrigerator).",
+              "url": "https://joyfoodsunshine.com/soft-gingerbread-cookies/#wprm-recipe-19391-step-3-2"
+            }
+          ]
+        }
+      ],
+      "prepTime": "PT10M",
+      "cookTime": "PT10M",
+      "totalTime": "PT80M",
+      "recipeYield": [
+        "12",
+        "12 Cookies"
+      ],
+      "recipeCategory": [
+        "cookies",
+        "Dessert"
+      ],
+      "recipeCuisine": [
+        "American"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "servingSize": "1 cookie",
+        "calories": "199 kcal",
+        "carbohydrateContent": "29 g",
+        "proteinContent": "2 g",
+        "fatContent": "8 g",
+        "saturatedFatContent": "5 g",
+        "cholesterolContent": "34 mg",
+        "sodiumContent": "267 mg",
+        "fiberContent": "1 g",
+        "sugarContent": "17 g"
+      },
+      "image": [
+        "https://joyfoodsunshine.com/wp-content/uploads/2019/12/best-soft-gingerbread-cookies-recipe-9.jpg",
+        "https://joyfoodsunshine.com/wp-content/uploads/2019/12/best-soft-gingerbread-cookies-recipe-9-500x500.jpg",
+        "https://joyfoodsunshine.com/wp-content/uploads/2019/12/best-soft-gingerbread-cookies-recipe-9-500x375.jpg",
+        "https://joyfoodsunshine.com/wp-content/uploads/2019/12/best-soft-gingerbread-cookies-recipe-9-480x270.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://joyfoodsunshine.com/wp-content/uploads/2019/12/best-soft-gingerbread-cookies-recipe-9.jpg",
+    "https://joyfoodsunshine.com/wp-content/uploads/2019/12/best-soft-gingerbread-cookies-recipe-9-500x500.jpg",
+    "https://joyfoodsunshine.com/wp-content/uploads/2019/12/best-soft-gingerbread-cookies-recipe-9-500x375.jpg",
+    "https://joyfoodsunshine.com/wp-content/uploads/2019/12/best-soft-gingerbread-cookies-recipe-9-480x270.jpg",
+    "https://joyfoodsunshine.com/wp-content/uploads/2019/12/best-soft-gingerbread-cookies-recipe-16x9-1.jpg"
+  ],
+  "page_text": "Best Soft Gingerbread Cookies Ever\nBy Laura Sandford\nUpdated Nov 28, 2026\n4.92 from 97 votes\n103 Comments\nJump to Recipe\nPin Recipe Share Save to Favorites\nThis post may contain affiliate links. Please read our disclosure policy .\nThese soft gingerbread cookies are perfectly spiced and sweet with crispy edges and soft, chewy centers. They’re an easy alternative to traditional gingerbread man cookies because there’s no rolling or cookie cutters required!\nIs it even Christmas if you don’t make soft and chewy gingerbread cookies? I’d have to say no, because no other cookie in our repertoire smells and tastes like the holidays quite as much as these soft gingerbread cookies! Plus, they are legitimately the best gingerbread cookies you’ll ever eat!\nI created this recipe for anyone who loves gingerbread but would prefer a drop cookie over a roll, cut into shapes and bake project (although my gingerbread man cookies are also so good) . The dough is easy to make, can be chilled overnight (so they’re easy to prep and bake fresh) then simply scooped and baked.\nYou can make these soft gingerbread cookies three ways: plain, rolled in sugar or drizzled with a delicious glaze (or my sugar cookie icing ). No matter how you serve them, they’re irresistibly soft, perfectly spiced and one of our family’s favorite Christmas cookies.\nGreat recipe, definitely adding it ro my recipes book! Absolutely do NOT hesitate and make them now!\n– Hala\nView More Comments\nWhy You’ll Love These Easy Gingerbread Cookies\nPerfectly spiced. Cinnamon, ginger and cloves combine with molasses for the perfect gingerbread flavor.\nSoft & chewy. They have slightly crisp edges with irresistibly soft and chewy centers.\nNo rolling or cutting. Unlike traditional gingerbread men, simply scoop the dough, roll it into balls and bake.\nGreat for Christmas. These soft gingerbread cookies are the perfect addition to your Christmas cookie tray.\nMake them your own. Enjoy them plain, roll them in sugar before baking or drizzle them with vanilla glaze.\nGingerbread Cookies Ingredients & Substitutions\nLet’s start by discussing the ingredients in this soft gingerbread cookie recipe. Since we bake so many cookies (like these cut-out sugar cookies , chocolate chip cookies , snickerdoodle cookies , peanut butter blossoms , etc. etc.) this recipe yields 1 dozen gingerbread cookies. You absolutely can double the ingredients to make more!\nSalted Butter. unsalted butter or vegan butter are good substitutes.\nLight Brown Sugar. dark brown sugar is a great substitute and adds to the molasses taste.\nMolasses. Use unsulphured molasses or light molasses to make these gingerbread cookies. Do not use blackstrap molasses , which is significantly more bitter and will change the flavor of the cookies.\nAll-purpose flour. Use an all-purpose gluten-free flour blend to make these cookies gluten-free.\nSpices (ginger, cinnamon & cloves). The quality and freshness of the spices you use will matter in the final outcome of these soft gingerbread cookies. I believe I have worked out the perfect ratio of sweet and spicy, but you can adjust them to your liking.\nHow to Make Soft Gingerbread Cookies\nI love this soft gingerbread cookie recipe because it’s so easy to make – there’s no rolling or cutting required. It’s very important to chill the dough for at least 2 hours, so the cookies hold their shape when they bake. But I love that because I usually make the dough the day before I want to bake the cookies! Which on a busy day of Christmas cookie making helps check one more batch of dough off the list!\nStart by mixing the dry ingredients together, then set them aside! This ensures they are evenly distributed in the dough!\nNext, cream together the butter and brown sugar. Make sure the butter is at room temperature so it combines easily.\nThen, add the rest of the wet ingredients and beat until combined and the mixture is smooth.\nThen, add the dry ingredients and mix on low speed until the flour is just incorporated into the wet ingredients (so it doesn’t splatter out o the bowl). Then increase the speed to medium until everything is evenly combined.\nChill\nPlace the gingerbread cookie dough into an airtight container and chill for at least 2 hours, or overnight. You can also wrap it in plastic wrap if you will be chilling it for longer, to ensure it won’t dry out.\nPortion & Roll in Sugar (Optional)\nWhen you’re ready to bake the gingerbread cookies, use a cookie scoop and roll each portion into a smooth ball. Using a scoop or measuring spoon is important to ensure the cookies are the same size and bake evenly!\nIf desired, you can roll each gingerbread cookie in granulated sugar before baking, but this is optional! I like them both with and without sugar equally!\nBake & Cool\nBake in the preheated oven for 9-11 minutes. Do NOT over-bake. The soft gingerbread cookies should be just puffed and set around the edges. Remember they will continue cooking as they sit on the baking sheet. If you like a more doughy cookie, bake for closer to 9 minutes, if you like them a bit firmer (but still soft) bake for closer to 11 minutes.\nThey puff up in the oven and deflate a they cool.\nLet the gingerbread cookies set up on the baking sheet for 5 minutes before transferring them to a wire rack to cool completely.\nTips for the Best Soft Gingerbread Cookies\nHere are a few tips for the very best chewy gingerbread cookies.\nDo not overbake! This is the most important tip I can give you. Bake until the cookies are puffed and the edges are just set, even if the centers still look slightly soft.\nCool on the Baking sheet. Let them cool on the baking sheet for 5 to 10 minutes before transferring them to a wire rack. They continue to bake and set as they cool, which creates the perfect chewy texture.\nMeasure flour correctly. Use the scoop and level method, or better yet – use the metric measurements in the recipe card and measure in grams.\nDon’t skip chilling. 2 hours is not a suggestion, it’s required for perfect cookies.\nMake the Glaze\nIf desired, make the optional gingerbread cookie glaze and drizzle it on top of the cooled gingerbread cookies. It’s a breeze to make and tastes amazing! Also try my sugar cookie icing that hardens with a shiny finish!\nYou can also dip the soft gingerbread cookies in white chocolate and sprinkle with some festive sprinkles for an extra special touch! Be sure to let the glaze or drizzle harden completely before storing or stacking on a cookie tray.\nMore Delicious Christmas Recipes\nIf you love these cookies, you’ll love all of these recipes:\nGingerbread man cookies – if you do want to cut and roll, this is the recipe for you!\nClassic gingerbread recipe – the most delicious gingerbread and it’s so easy.\nWhite chocolate gingerbread cookies because adding white chocolate chips is always a good idea.\nCut out sugar cookies – #1 for a good reason.\nThe best snowball cookies are festive and delicious.\nMy grandma’s snickerdoodles recipe.\nPeanut butter blossoms are my all-time favorite holiday cookie.\nHow To Store & Freeze Gingerbread Cookies\nHere are my tips on storing and freezing these chewy gingerbead cookies.\nStore\nStore cooled gingerbread cookies in an airtight container at room temperature for up to 5 days – make sure the glaze is fully set if you plan on stacking them.\nFreeze Baked Gingerbread Cookies\nLet the cookies cool completely, then transfer them to an airtight container and freeze for up to 2 months. Thaw at room temperature before serving.\nFreeze Gingerbread Cookie Dough\nYou can also freeze the gingerbread cookie dough to bake later. Portion the dough into balls, arrange them in a single layer in an airtight container and freeze for up to 2 months.\nWhen you’re ready to bake the cookies, place the frozen dough balls on a parchment-lined baking sheet and let them thaw at room temperature. Once thawed, bake according to the recipe instructions.\nSoft Gingerbread Cookies Recipe FAQs\nHere are some commonly asked questions about these soft gingerbread cookies!\nHow do you make soft gingerbread cookies?\nJust follow this recipe! The most important thing is not to over-bake the cookies. Remove them from the oven when the edges are set and the centers still look slightly soft. They will continue to bake on the baking sheet as they cool.\nWhat kind of Molasses Do I use to make Gingerbread Cookies\nUse unsulphured or light molasses for the best flavor. Do not use blackstrap molasses because it is much stronger and more bitter.\nCan I freeze baked gingerbread cookies?\nYes. Freeze in an airtight container in the freezer for up to 2 months, thaw slowly at room temperature.\nHow long do gingerbread cookies last?\nThese soft gingerbread cookies last for 5 days at room temperature, 1 week in the refrigerator, and up to 2 months in the freezer (baked), if stored properly in an airtight container or plastic bag.\nCan I double this recipe?\nYes absolutely, you can double the recipe easily.\nCan I make the dough ahead of time?\nYes – I do this almost every time I make these cookies. Make the dough and store it in an airtight container in the refrigerator overnight, or for up to 3 days. Then scoop, roll and bake the cookies according to the recipe.\nCan I make these into gingerbread men?\nThis recipe is designed to be scooped and rolled into balls rather than rolled out and cut into shapes. For cut-out cookies, use my gingerbread man recipe , which I specifically created to roll and hold its shape.\nIf you make and love my recipes, it would mean so much to me if you would leave a comment and rating! And don’t forget to follow along on Instagram , Pinterest , Facebook , TikTok and Youtube – be sure to tag @joyfoodsunshine and use the hashtag #joyfoodsunshine so I can see your creations!\nSave Saved Pin Print\nSoft Gingerbread Cookies\nLaura Sandford\nThese Soft Gingerbread Cookies have crispy edges with soft and chewy centers and are perfectly spiced! Plus they are easy to make – no rolling or cutting-out necessary to enjoy this rich & nostalgic gingerbread recipe! Roll them in sugar, add a simple gingerbread glaze or serve them plain.\n4.92 from 97 votes\nAdd as Google preferred source\nCourse cookies, Dessert\nCuisine American\nServings 12 Cookies\nCalories 199\nPrep Time 10 minutes minutes\nCook Time 10 minutes minutes\nChilling time 1 hour hour\nTotal Time 1 hour hour 20 minutes minutes\nVideo\nEquipment\nmeasuring spoons\nmeasuring cups\nspatula\nbaking sheet\nKitchenAid Mixer\nglass batter bowl\ncookie scoop\nParchment Paper\nIngredients\nUS Customary Metric\n1x 2x 3x\n▢ 1 ¾ cups all-purpose flour\n▢ 1 teaspoon baking soda\n▢ 1 teaspoon ground cinnamon\n▢ ¾ teaspoon ground ginger\n▢ ¼ teaspoon ground cloves\n▢ ½ teaspoon sea salt\n▢ ½ cup butter softened\n▢ ¾ cup brown sugar packed\n▢ 3 Tablespoons molasses\n▢ 1 large egg room temperature\n▢ 1 teaspoon pure vanilla extract\nSimple Gingerbread Glaze (optional)\n▢ 1 cup powdered sugar\n▢ 1 Tablespoon whole milk (more if required)\n▢ 1 teaspoon pure vanilla extract\nInstructions\nMake the Dough\nIn a small bowl, mix together flour, baking soda, cinnamon, ginger, cloves and sea salt. Set aside.\nIn the bowl of a standing mixer fitted with the paddle attachment, cream together the butter and brown sugar for 1-2 minutes, until the mixture is light and fluffy.\nAdd molasses, egg and vanilla and beat for 60-90 seconds or until mixture is smooth.\nAdd dry ingredients and beat on low speed until combined.\nChill the Dough\nTransfer dough to an airtight container, place it in the refrigerator to chill for at least 2 hours, or overnight.\nBake & Cool\nPreheat oven to 350 degrees Fahrenheit (177 degrees Celsius)\nLine a large baking sheet with parchment paper, set aside.\nUse a small cookie scoop to measure 2 Tablespoon portions of dough and roll them into balls.\nPlace on prepared cookie sheet about 2 inches apart.\nBake for 9-11 minutes in preheated oven until tops look just set. (See notes for baking tips)\nLet the cookie sit on the cookie sheet for 5 minutes, then transfer to a wire rack to cool!\nEnjoy!\nMake the Glaze\nWhisk together powdered sugar and 1 Tablespoon milk.\nSlowly add more milk if need (up to ½ Tablespoon) until you reach a thick but pourable consistency.\nDrizzle over cooled cookies. Let harden (either at room temperature or in the refrigerator).\nNotes\nNote on baking time:\nDo not over-bake – these cookies should be just puffed and set around the edges. Remember they will continue cooking as they sit on the baking sheet. If you like a more doughy cookie, bake for closer to 9 minutes, if you like them a bit firmer (but still soft) bake for closer to 11 minutes.\nIngredient Substitutions\nSalted Butter. unsalted butter or vegan butter are good substitutes.\nLight Brown Sugar. dark brown sugar is a great substitute and adds to the molasses taste.\nMolasses. use unsulphured or light molasses – not blackstrap molasses in this recipe.\nAll-purpose flour. Use an all-purpose gluten-free flour blend to make these cookies gluten-free.\nSpices (ginger, cinnamon & cloves). The quality and freshness of the spices you use will matter in the final outcome of these soft gingerbread cookies. I believe I have worked out the perfect ratio of sweet and spicy, but you can adjust them to your liking.\nStore\nStore cooled gingerbread cookies in an airtight container at room temperature for up to 5 days – make sure the glaze is fully set if you plan on stacking them.\nFreeze Baked Gingerbread Cookies\nLet the cookies cool completely, then transfer them to an airtight container and freeze for up to 2 months. Thaw at room temperature before serving.\nFreeze Gingerbread Cookie Dough\nYou can also freeze the gingerbread cookie dough to bake later. Portion the dough into balls, arrange them in a single layer in an airtight container and freeze for up to 2 months.\nWhen you’re ready to bake the cookies, place the frozen dough balls on a parchment-lined baking sheet and let them thaw at room temperature. Once thawed, bake according to the recipe instructions.\nNutrition\nServing: 1 cookie | Calories: 199 kcal | Carbohydrates: 29 g | Protein: 2 g | Fat: 8 g | Saturated Fat: 5 g | Cholesterol: 34 mg | Sodium: 267 mg | Potassium: 113 mg | Fiber: 1 g | Sugar: 17 g | Vitamin A: 256 IU | Calcium: 30 mg | Iron: 1 mg\nNutrition information is automatically calculated, so should only be used as an approximation.\nDid you enjoy this recipe? Have a question? Leave a comment below!\nGingerbread Cookies (Gingerbread Men)\nBest Cut Out Sugar Cookies Recipe (Soft & No Spread)\nGingerbread Recipe\nChocolate Crinkle Cookies\nBest Snickerdoodles\nBest Christmas Cookie Recipes\nMini Chocolate Chip Cookies\nCookie Dough Bites\nCinnamon Sugar Cookies\nHot Cocoa Cookies\n4.92 from 97 votes ( 58 ratings without comment )\nPost a Comment or Ask a Question! Cancel reply\n103 Comments\nI clicked for the recipe for Soft Gingerbread Cookies with Chocolate chips but the ordinary Soft Gingerbread recipe keeps coming up. I already have this recipe but would appreciate the quanity of chocolate chips to be added please.\nReply\n1 cup!\nReply\nMy cookies spread a good bit so they are on the thin side. I did the spoon and level for flour. They still taste delicious. I made the glaze. My grandkids said the glaze made the cookie.\nReply\nI suggest making sure they’re fully chilled, or use the metric measurements and weigh in grams!\nReply\nsoft chewy yummy perfect for the fall and winter\nReply\nThank you Carly!\nReply\nI love this recipe! Any time I make it, it’s always a hit, and the cookies don’t last more than a day! However, my dough always comes out more like batter, where I can actually pour it from the bowl. I make sure to measure all the ingredients carefully, and my ingredients are not expired. What would you suggest?\nReply\nIt sounds like you need to add more flour. The dough does need to be chilled and firms up after it is.\nReply\nEvery other time I make these cookies they don’t puff, just turn flat and gooey. They still set, just frustrating. I’m not sure if its the lack of Backing Powder. Would recommend adding that to this recipe to make them actually soft as seen in the images on this page.\nReply\nIf you’re having success every other time – it sounds like the error might be in your flour measuring. I suggest using the metric measurements and make sure to chill the dough.\nReply\ndo I have to freeze the dough or can I just bake\nReply\nYou have to chill the dough in the refrigerator before baking.\nReply\nmy cookies spread a lot and don’t rise, how can i fix this? love the recipe have made the past 4 years but same result\nReply\nI suggest adding more flour and making sure they are fully chilled before baking.\nReply\nThese gingerbread cookies are far to good give away!!! I made a double batch best I’ve ever made (but to tell the truth, only the second recipe, the best)..thanks\nReply\nI’m SO happy you love them Jake!\nReply\nGetting ready to start first thing tomorrow morning , recipe sounds great thanks\nReply\nYou’ll have to let me know how you like them!\nReply\nYour recipes are truly so exceptional. Since discovering your blog, this page has become my go-to resource for baking inspiration. Every recipe I’ve tried has been delicious, but these soft ginger cookies rival your renowned chocolate chip cookie recipe. Thank you for sharing.\nReply\nThank you so much, Liz!\nReply",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://joyfoodsunshine.com/soft-gingerbread-cookies/"
+}

@@ -1,0 +1,128 @@
+{
+  "recipe_id": "2dfc2ad0b4a837c1",
+  "source_url": "http://wholeandheavenlyoven.com/2015/02/03/italian-wedding-soup-2/",
+  "boards": [
+    "Food"
+  ],
+  "pins": [
+    {
+      "board": "Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909830749874/",
+      "pin_title": "Italian Wedding Soup"
+    }
+  ],
+  "collected_at": "2026-12-19T06:01:42.943427+00:00",
+  "page_title": "Italian Wedding Soup",
+  "publisher": "Whole and Heavenly Oven",
+  "canonical_hint": "https://wholeandheavenlyoven.com/2015/02/03/italian-wedding-soup-2/",
+  "recipe_data": [
+    {
+      "name": "Italian Wedding Soup",
+      "description": "This hearty Italian wedding soup is packed full of juicy Italian sausage meatballs, tender pasta, and lots of veggies in a rich broth. Top bowls with lots of Parmesan and serve with thick bread slices for dipping.",
+      "author": {
+        "@id": "https://wholeandheavenlyoven.com/#/schema/person/e3d6b7ff1921a5e3f1233111058c8aa9"
+      },
+      "recipeIngredient": [
+        "1 lb ground mild Italian sausage",
+        "1/2 cup panko breadcrumbs",
+        "1 large egg",
+        "2 medium cloves garlic, minced",
+        "1/2 teaspoon dried oregano",
+        "1/2 teaspoon dried basil",
+        "1/4 teaspoon kosher salt",
+        "1/4 teaspoon ground black pepper",
+        "2 tablespoons olive oil",
+        "1 medium yellow onion, finely diced",
+        "2 medium carrots, thinly sliced",
+        "2 stalks celery, diced into 1/4-inch cubes",
+        "3 medium cloves garlic, minced",
+        "1 teaspoon dried oregano",
+        "1 teaspoon dried basil",
+        "8 cups chicken broth",
+        "1 cup dry acini de pepe pasta (or other small pasta)",
+        "2 cups firmly-packed baby spinach",
+        "Salt and pepper to taste",
+        "Grated Parmesan cheese and bread for serving"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToSection",
+          "name": "Meatballs",
+          "itemListElement": [
+            {
+              "@type": "HowToStep",
+              "text": "In a large bowl, combine ground sausage, breadcrumbs, egg, garlic, oregano, basil, salt, and pepper. Scoop mixture into 1-in meatballs and place on a baking sheet.",
+              "name": "In a large bowl, combine ground sausage, breadcrumbs, egg, garlic, oregano, basil, salt, and pepper. Scoop mixture into 1-in meatballs and place on a baking sheet.",
+              "url": "https://wholeandheavenlyoven.com/2015/02/03/italian-wedding-soup-2/#wprm-recipe-25539-step-0-0"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "In a medium pot or Dutch oven over medium-high heat, heat oil and swirl pan to evenly coat. Add meatballs to pan and sear on all sides, turning occasionally with a tongs until meatballs are golden brown. Transfer meatballs to a clean plate and set aside.",
+              "name": "In a medium pot or Dutch oven over medium-high heat, heat oil and swirl pan to evenly coat. Add meatballs to pan and sear on all sides, turning occasionally with a tongs until meatballs are golden brown. Transfer meatballs to a clean plate and set aside.",
+              "url": "https://wholeandheavenlyoven.com/2015/02/03/italian-wedding-soup-2/#wprm-recipe-25539-step-0-1"
+            }
+          ]
+        },
+        {
+          "@type": "HowToSection",
+          "name": "Italian Wedding Soup",
+          "itemListElement": [
+            {
+              "@type": "HowToStep",
+              "text": "Heat drippings in same pan you used to sear the meatballs over medium-high heat. Add onion, carrot, and celery and sauté in pan drippings 3-5 minutes until onion is translucent. Add garlic, oregano, and basil and cook 1 additional minute until fragrant.",
+              "name": "Heat drippings in same pan you used to sear the meatballs over medium-high heat. Add onion, carrot, and celery and sauté in pan drippings 3-5 minutes until onion is translucent. Add garlic, oregano, and basil and cook 1 additional minute until fragrant.",
+              "url": "https://wholeandheavenlyoven.com/2015/02/03/italian-wedding-soup-2/#wprm-recipe-25539-step-1-0"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Add seared meatballs and chicken broth to vegetable mixture and bring to a simmer over medium-high heat. Reduce heat to medium-low, add pasta and allow to cook 8-10 minutes until pasta is tender and meatballs register 165F.",
+              "name": "Add seared meatballs and chicken broth to vegetable mixture and bring to a simmer over medium-high heat. Reduce heat to medium-low, add pasta and allow to cook 8-10 minutes until pasta is tender and meatballs register 165F.",
+              "url": "https://wholeandheavenlyoven.com/2015/02/03/italian-wedding-soup-2/#wprm-recipe-25539-step-1-1"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Remove soup from heat and fold in spinach until wilted. Season soup with salt and pepper to taste and serve warm with Parmesan and bread for dipping. Enjoy!",
+              "name": "Remove soup from heat and fold in spinach until wilted. Season soup with salt and pepper to taste and serve warm with Parmesan and bread for dipping. Enjoy!",
+              "url": "https://wholeandheavenlyoven.com/2015/02/03/italian-wedding-soup-2/#wprm-recipe-25539-step-1-2"
+            }
+          ]
+        }
+      ],
+      "prepTime": "PT30M",
+      "cookTime": "PT20M",
+      "totalTime": "PT50M",
+      "recipeYield": [
+        "6",
+        "6 servings"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "servingSize": "12  oz soup",
+        "calories": "222 kcal",
+        "carbohydrateContent": "16.3 g",
+        "proteinContent": "13.1 g",
+        "fatContent": "11.3 g",
+        "saturatedFatContent": "2.9 g",
+        "cholesterolContent": "42 mg",
+        "fiberContent": "2.2 g",
+        "sugarContent": "4 g"
+      },
+      "image": [
+        "https://wholeandheavenlyoven.com/wp-content/uploads/2015/02/Italian-Wedding-Soup-Featured-Image.jpg",
+        "https://wholeandheavenlyoven.com/wp-content/uploads/2015/02/Italian-Wedding-Soup-Featured-Image-500x500.jpg",
+        "https://wholeandheavenlyoven.com/wp-content/uploads/2015/02/Italian-Wedding-Soup-Featured-Image-500x375.jpg",
+        "https://wholeandheavenlyoven.com/wp-content/uploads/2015/02/Italian-Wedding-Soup-Featured-Image-480x270.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://wholeandheavenlyoven.com/wp-content/uploads/2015/02/Italian-Wedding-Soup-Featured-Image.jpg",
+    "https://wholeandheavenlyoven.com/wp-content/uploads/2015/02/Italian-Wedding-Soup-Featured-Image-500x500.jpg",
+    "https://wholeandheavenlyoven.com/wp-content/uploads/2015/02/Italian-Wedding-Soup-Featured-Image-500x375.jpg",
+    "https://wholeandheavenlyoven.com/wp-content/uploads/2015/02/Italian-Wedding-Soup-Featured-Image-480x270.jpg"
+  ],
+  "page_text": "Jump to Recipe\nShare\nTweet\nPin\nEmail\nReddit\nThis hearty Italian wedding soup is packed full of juicy Italian sausage meatballs, tender pasta, and lots of veggies in a rich broth. Top bowls with lots of Parmesan and serve with thick bread slices for dipping.\nYou are cordially invited to the ultimate wedding. It’s conveniently in your soup pot today!\nItalian wedding soup is a staple at Italian restaurants for very good reason. This humble soup may look simple, but it’s packed full of so much aromatic goodness that’s pretty much a hug in a bowl.\nA very large bowl with lots of Parmesan on top and lots of bread nearby for dipping, please.\nYou might be wondering where the term “wedding soup” comes from. Italian wedding soup was originally known as “minestra maritata” which refers to the flavorful marriage of meat and vegetables in a rich broth.\nThere are many variations of Italian wedding soup, but my version is following more along the lines of Italian-American since we’re using tiny homemade meatballs, pasta, and a variety of vegetables.\nThis Soup features…\nJuicy Italian sausage meatballs\nSoft carrots, celery, and baby spinach\nTender pasta cooked in a rich seasoned broth\nMaking the Soup\n(scroll down to the bottom of the post for the full recipe)\nIngredients You Will Need\nItalian sausage\nPanko breadcrumbs\nEgg\nGarlic\nDried oregano\nDried basil\nOlive oil\nYellow onion\nCarrot\nCelery\nChicken broth\nPasta\nSpinach\nChoosing Your Pasta\nI recommend going with a short cut of pasta such as acini de pepe, small shells, orzo, ditalini, or elbows. A smaller shape of pasta will cook to the same size as the vegetables making this soup easy to eat.\nTips for Perfect Soup\nSear the meatballs – this will hold the meatballs together in the soup and set the flavor base.\nCut vegetables in uniform size – ideally, you want all the vegetables around the same size so they cook evenly.\nSimmer soup 8-10 minutes – this simmer time will cook the pasta and finish cooking through the meatballs.\nAdd spinach at end of cooking – adding the spinach after simmering will prevent it from getting overcooked.\nRecipe Variations\nTry these ideas for a different twist on this soup.\nUse a different meat – try using ground pork or beef in place of the Italian sausage. Be aware, you may need to use a little additional salt.\nTry different vegetables – try kale, sweet potatoes, butternut squash, mushrooms, or sweet pepper.\nUse another pasta – any small shape of pasta works great in this soup.\nStoring and Freezing Soup\nThis soup stores well in refrigerator up to 6 days. Reheat leftovers in individual servings in microwave 2-3 minutes or over medium heat on stovetop for larger portions. If after storing you find that the pasta has soaked up too much of the broth, add a few extra splashes as needed to thin soup.\nTo freeze soup, allow to cool completely then store in a freezer-safe container, leaving about an inch of open air on top, and freeze up to 2 months. Thaw completely in refrigerator before reheating or reheat from frozen over low heat on stovetop.\nEvery part of this soup just screams COZY! The meatballs cook up so freaking juicy and are the perfect compliment against the tender vegetables and tiny pasta.\nPlease do this soup up the right way and top with entirely way too much Parmesan and serve with thick bread slices. You’ve just gotta!\nSave this recipe using the ‘save to recipe box’ button below. If you make it, please let us know! Leave a comment + star rating below, or take a photo and tag it on Instagram with #wholeandheavenlyoven .\nTry these other classic soups next!\nCreamy Chicken Noodle Soup\nSweet Potato Leek Soup\nLemon Tortellini Soup\nPrint Pin\n5 from 5 votes\nItalian Wedding Soup\nThis hearty Italian wedding soup is packed full of juicy Italian sausage meatballs, tender pasta, and lots of veggies in a rich broth. Top bowls with lots of Parmesan and serve with thick bread slices for dipping.\nThis recipe may included paid links. As an Amazon Associate, I earn a commission from qualifying purchases.\nPrep Time 30 minutes minutes\nCook Time 20 minutes minutes\nTotal Time 50 minutes minutes\nServings 6 servings\nCalories 222 kcal\nIngredients\nMeatballs\n1 lb ground mild Italian sausage\n1/2 cup panko breadcrumbs\n1 large egg\n2 medium cloves garlic, minced\n1/2 teaspoon dried oregano\n1/2 teaspoon dried basil\n1/4 teaspoon kosher salt\n1/4 teaspoon ground black pepper\n2 tablespoons olive oil\nItalian Wedding Soup\n1 medium yellow onion, finely diced\n2 medium carrots, thinly sliced\n2 stalks celery, diced into 1/4-inch cubes\n3 medium cloves garlic, minced\n1 teaspoon dried oregano\n1 teaspoon dried basil\n8 cups chicken broth\n1 cup dry acini de pepe pasta (or other small pasta)\n2 cups firmly-packed baby spinach\nSalt and pepper to taste\nGrated Parmesan cheese and bread for serving\nInstructions\nMeatballs\nIn a large bowl, combine ground sausage, breadcrumbs, egg, garlic, oregano, basil, salt, and pepper. Scoop mixture into 1-in meatballs and place on a baking sheet.\nIn a medium pot or Dutch oven over medium-high heat, heat oil and swirl pan to evenly coat. Add meatballs to pan and sear on all sides, turning occasionally with a tongs until meatballs are golden brown. Transfer meatballs to a clean plate and set aside.\nItalian Wedding Soup\nHeat drippings in same pan you used to sear the meatballs over medium-high heat. Add onion, carrot, and celery and sauté in pan drippings 3-5 minutes until onion is translucent. Add garlic, oregano, and basil and cook 1 additional minute until fragrant.\nAdd seared meatballs and chicken broth to vegetable mixture and bring to a simmer over medium-high heat. Reduce heat to medium-low, add pasta and allow to cook 8-10 minutes until pasta is tender and meatballs register 165F.\nRemove soup from heat and fold in spinach until wilted. Season soup with salt and pepper to taste and serve warm with Parmesan and bread for dipping. Enjoy!\nNotes\nStoring Instructions\nStore soup in refrigerator up to 6 days. Soup may also be frozen up to 2 months.\nNutrition\nServing: 12 oz soup | Calories: 222 kcal | Carbohydrates: 16.3 g | Protein: 13.1 g | Fat: 11.3 g | Saturated Fat: 2.9 g | Cholesterol: 42 mg | Potassium: 589 mg | Fiber: 2.2 g | Sugar: 4 g | Calcium: 72 mg | Iron: 2 mg\nTried this recipe? Leave a comment and rating below. Feel free to share a picture on Instagram and tag @wholeandheavenlyoven or hashtag it #wholeandheavenlyoven\nThis post was updated with new recipe adjustments and photos on 2/6/25.\nShare\nTweet\nPin\nEmail\nReddit\nReader Interactions\nComments\nSarah, well I’m here in WI too so I’ll be eating SOUP for the next few months to stay warm . . and this italian wedding soup is gorgeous!!! I want to dive in!!! yum!!!\nReply\nHaha! You and me both, girlfriend! WI girls gotta stick together. 😉\nReply\nThis soup looks fantastic! I could eat it up right through the screen, yummmmm!\nReply\nThanks so much, Katie!\nReply\nI am such a sucker for the italian wedding soup especially this time of the year, when its this cold.\nReply\nYou’ve gotta try this soup, Kathy! It definitely warms you right up. 🙂\nReply\nThis Italian Wedding Soup looks amazing! I too thought it was served it weddings.\nStay warm!\nReply\nThanks Christin!\nReply\nPinned! I love Italian soups…Actually, I love soup, period. Definitely want to try this one….Oh, Sarah, how do you get the first few sentences of your post (and you Pinterest username) into the pin description of first photo on your posts?\nReply\nI put the text I want in my pin description into the alternate text box in my images. Hope that helps! 🙂\nReply\nOh yes, of course! Haha, don’t know WHY I didn’t think of that. Thanks!\nReply\nLove your healthy veggie version of this soup! Pinned!\nReply\nThanks for the pin, girl!\nReply\nCan I substitute sausage instead of the meatballs\nReply\nSure that would be fine!\nReply\ngreat recipe\nReply\nI just made this soup and it is wonderful! Absolutely yummy, great flavors. I was especially excited to find organic parsnips, so my soup was completely organic with grass fed beef. I did add a heaping tsp of Simply Organic Italian Seasoning because I only had regular diced tomatoes. The meatballs are fabulous on their own, my man kept sneaking them off the cookie sheet.\nI have your chocolate molasses crinkle cookies in the oven and I’ll get back to you on those, but they look and smell terrific.\nThank you!\nCan’t wait to try your other recipes.\nReply\nI’m so glad to hear that this soup was a hit! Enjoy the cookies as well! 🙂\nReply\nOne of the prettiest soups I’ve ever cooked! How can I post a pic?\nReply\nHi Brenda! If you have an Instagram, I’d love to see a picture! Just post it to your Instagram and tag @WholeHeavenly and use the hashtag #wholeandheavenlyoven\nReply\nCould I substitute potatoes for the parsnips?\nReply\nYes, that would work fine, Cate!\nReply\nHi! We love this recipe and it’s become a staple in our household. Thank you for sharing. I was about to make it today and noticed that the recipe has been updated. Any chance I could get the original? We love how it feeds so many of us and is good for leftovers. Thank you.\nReply\nHi Tara – I can certainly send you the original recipe. Is it okay if I send the original recipe in a document to the email you have provided here?\nReply\nI agree- we loved the original recipe! Why did you switch parsnips for celery? We made it tonight and swapped the celery for parsnips- we took a guess and think it was 2 or 3 parsnips- seemed to be right!\nReply\nHi Becca – I can definitely send you the original recipe if you want it! Let me know and I can send it to you via email.\nReply\nYes please!\nHi! Yes, that works great. Sorry, I just noticed this and accidentally sent another comment. Thank you so much!\nReply\nThis has become a staple in our household! We love it, thank you! Any chance you can email me the original recipe too please? Thanks!\nReply\nI am missing the original recipe as well. Could it be shared again?\nReply\nHi Beth – I can send you the original recipe via the email you have provided here if that’s okay?\nReply\nWould you mind sending me the original recipe as well please? We love this soup and I thought the link just wasn’t working anymore!\nReply\nAbsolutely! Check your inbox. 🙂\nReply\n« Older Comments\n5 from 5 votes\nLeave a Reply Cancel reply\nThis site uses Akismet to reduce spam. Learn how your comment data is processed.",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://wholeandheavenlyoven.com/2015/02/03/italian-wedding-soup-2/"
+}

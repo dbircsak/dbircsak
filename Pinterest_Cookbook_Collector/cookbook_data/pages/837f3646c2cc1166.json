@@ -1,0 +1,81 @@
+{
+  "recipe_id": "837f3646c2cc1166",
+  "source_url": "http://www.fitsugar.com/Recipe-Gluten-Free-Cheesy-Veggie-Pasta-Bake-20317594",
+  "boards": [
+    "Food"
+  ],
+  "pins": [
+    {
+      "board": "Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909818903068/",
+      "pin_title": "This may contain: a casserole dish with cheese and vegetables in it sitting on a table top"
+    }
+  ],
+  "manual_import": true,
+  "status": "collected",
+  "collected_at": "2026-12-19T06:36:08.190453+00:00",
+  "page_title": "Gluten-Free Cheesy Veggie \"Pasta\" Bake",
+  "recipe_data": [
+    {
+      "name": "Gluten-Free Cheesy Veggie &quot;Pasta&quot; Bake",
+      "description": "If you can't have gluten, you can still enjoy this cheesy pasta dish. It's not made with gluten-free pasta &mdash; oh no! It's made with spaghetti squash and",
+      "author": {
+        "@type": "Person",
+        "name": "Jenny Sugar"
+      },
+      "recipeIngredient": [
+        "1 whole spaghetti squash",
+        "2 tablespoons olive oil",
+        "1 red pepper, diced",
+        "1 zucchini, diced",
+        "1 carrot, shredded",
+        "2 cloves garlic, minced",
+        "1 tomato, diced",
+        "16 ounces tomato sauce",
+        "4 ounces shredded mozzarella cheese",
+        "1/4 cup shredded Parmesan"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Preheat oven to 350ºF."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Poke spaghetti squash all over with a knife and cook in the microwave for eight to 12 minutes until soft. If you don't have a microwave, place the poked squash on a baking pan and bake at 375ºF for 45 to 60 minutes. While that's cooking, add the oil, garlic, pepper, zucchini, and carrots to a pan, cooking over medium heat."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Cut the squash in half, scoop out the seeds, and with a fork, scrape the flesh from the peel. It should flake off easily in strings, resembling spaghetti. Place the spaghetti squash flesh in a casserole dish. Add the cooked veggies, diced tomato, sauce, and most of the cheese and mix well. Sprinkle leftover cheese on top and bake for 30 minutes or until the cheese is bubbly."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Allow to cool for five minutes, serve, and enjoy."
+        }
+      ],
+      "totalTime": "PT50M",
+      "recipeYield": "Makes four servings",
+      "recipeCategory": "Main Dishes",
+      "recipeCuisine": "North American",
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "calories": "273 per serving"
+      },
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://media1.popsugar-assets.com/files/thumbor/xnHNrdc56NeJi5TujXCLpyDzBVA/fit-in/2048xorig/filters:format_auto-!!-:strip_icc-!!-/2015/09/01/956/n/1922398/a8d7d657_spaghetti-squash-thumb.jpg",
+        "height": 2048,
+        "width": 2048
+      }
+    }
+  ],
+  "photo_urls": [
+    "https://media1.popsugar-assets.com/files/thumbor/xnHNrdc56NeJi5TujXCLpyDzBVA/fit-in/2048xorig/filters:format_auto-!!-:strip_icc-!!-/2015/09/01/956/n/1922398/a8d7d657_spaghetti-squash-thumb.jpg",
+    "https://assets3.thrillist.com/v1/image/3137068/1200x600/scale;;webp=auto;jpeg_quality=85.jpg"
+  ],
+  "publisher": "Popsugar",
+  "canonical_hint": "https://www.popsugar.com/fitness/Recipe-Gluten-Free-Cheesy-Veggie-Pasta-Bake-20317594",
+  "final_url": "https://www.popsugar.com/fitness/Recipe-Gluten-Free-Cheesy-Veggie-Pasta-Bake-20317594",
+  "page_text": "",
+  "text_truncated": false
+}

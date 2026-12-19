@@ -1,0 +1,131 @@
+{
+  "recipe_id": "4bd9286a8c109d83",
+  "source_url": "https://bakeatmidnite.com/cranberry-stuffed-pork-chops/",
+  "boards": [
+    "Healthy Food"
+  ],
+  "pins": [
+    {
+      "board": "Healthy Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909828879856/",
+      "pin_title": "This may contain: roasted chicken with fresh herbs on the side"
+    }
+  ],
+  "collected_at": "2026-12-19T05:55:53.338436+00:00",
+  "page_title": "Cranberry Stuffed Pork Chops - The Midnight BakerFacebookInstagramPinterestRSSTwitterYouTube",
+  "publisher": "The Midnight Baker",
+  "canonical_hint": "https://bakeatmidnite.com/cranberry-stuffed-pork-chops/",
+  "recipe_data": [
+    {
+      "name": "Cranberry Stuffed Pork Chops",
+      "description": "These cranberry stuffed pork chops are so good, you’ll add them to your regular rotation. They’re easy too.",
+      "author": {
+        "@id": "https://bakeatmidnite.com/#/schema/person/3b975ca5014233823db7711b7c6db03f"
+      },
+      "recipeIngredient": [
+        "6 boneless center-cut loin pork chops (at least 1-inch thick)",
+        "2 tbs olive oil",
+        "2 cups fresh soft breadcrumbs (see NOTES)",
+        "1 small onion (finely chopped)",
+        "2 tbs chopped fresh parsley (OR 1 tbsp dehydrated parsley)",
+        "4 tbs (2 oz) butter",
+        "1-2 tsp poultry seasoning",
+        "1/2 tsp salt",
+        "1/4 tsp pepper",
+        "3/4 cup whole berry cranberry sauce"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Preheat oven to 350℉",
+          "name": "Preheat oven to 350℉",
+          "url": "https://bakeatmidnite.com/cranberry-stuffed-pork-chops/#wprm-recipe-14410-step-0-0"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Cut a deep pocket in each chop.",
+          "name": "Cut a deep pocket in each chop.",
+          "url": "https://bakeatmidnite.com/cranberry-stuffed-pork-chops/#wprm-recipe-14410-step-0-1"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Mix the breadcrumbs, parsley, poultry seasoning, salt and pepper in a medium bowl.",
+          "name": "Mix the breadcrumbs, parsley, poultry seasoning, salt and pepper in a medium bowl.",
+          "url": "https://bakeatmidnite.com/cranberry-stuffed-pork-chops/#wprm-recipe-14410-step-0-2"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Melt the butter in a large heavy ovenproof skillet and saute the onion until they begin to get soft; about 3-5 minutes.",
+          "name": "Melt the butter in a large heavy ovenproof skillet and saute the onion until they begin to get soft; about 3-5 minutes.",
+          "url": "https://bakeatmidnite.com/cranberry-stuffed-pork-chops/#wprm-recipe-14410-step-0-3"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Add the entire contents of the skillet (onions &amp; butter) to the breadcrumb mixture. Toss until all the bread is coated with butter; stir in the cranberry sauce.",
+          "name": "Add the entire contents of the skillet (onions &amp; butter) to the breadcrumb mixture. Toss until all the bread is coated with butter; stir in the cranberry sauce.",
+          "url": "https://bakeatmidnite.com/cranberry-stuffed-pork-chops/#wprm-recipe-14410-step-0-4"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Stuff each chop with the stuffing (you may not use all the stuffing, but it can be frozen for future use). Secure pocket opening with toothpicks if desired.",
+          "name": "Stuff each chop with the stuffing (you may not use all the stuffing, but it can be frozen for future use). Secure pocket opening with toothpicks if desired.",
+          "url": "https://bakeatmidnite.com/cranberry-stuffed-pork-chops/#wprm-recipe-14410-step-0-5"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Heat the olive oil in the same skillet used for the onions.",
+          "name": "Heat the olive oil in the same skillet used for the onions.",
+          "url": "https://bakeatmidnite.com/cranberry-stuffed-pork-chops/#wprm-recipe-14410-step-0-6"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Brown chops well on each side, about 5 minutes each side.",
+          "name": "Brown chops well on each side, about 5 minutes each side.",
+          "url": "https://bakeatmidnite.com/cranberry-stuffed-pork-chops/#wprm-recipe-14410-step-0-7"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Place the skillet with the chops in preheated oven. Bake for 20-30 minutes.",
+          "name": "Place the skillet with the chops in preheated oven. Bake for 20-30 minutes.",
+          "url": "https://bakeatmidnite.com/cranberry-stuffed-pork-chops/#wprm-recipe-14410-step-0-8"
+        }
+      ],
+      "prepTime": "PT10M",
+      "cookTime": "PT30M",
+      "totalTime": "PT40M",
+      "recipeYield": [
+        "6"
+      ],
+      "recipeCategory": [
+        "Main",
+        "Main Course"
+      ],
+      "recipeCuisine": [
+        "American"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "servingSize": "1 g",
+        "calories": "483 kcal",
+        "carbohydrateContent": "42 g",
+        "proteinContent": "35 g",
+        "fatContent": "19 g",
+        "saturatedFatContent": "8 g",
+        "cholesterolContent": "109 mg",
+        "sodiumContent": "602 mg",
+        "fiberContent": "2 g",
+        "sugarContent": "16 g"
+      },
+      "image": [
+        "https://bakeatmidnite.com/wp-content/uploads/2017/12/cranberry-stuffed-pork-chops-pin.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://bakeatmidnite.com/wp-content/uploads/2017/12/cranberry-stuffed-pork-chops-pin.jpg"
+  ],
+  "page_text": "Home » Pork » Cranberry Stuffed Pork Chops\nAs an Amazon Associate I earn from qualifying purchases.\nFacebook Pinterest X\nJump to Recipe Print Recipe\nThese cranberry stuffed pork chops are so good, you’ll add them to your regular rotation. They’re easy too.\nCranberry Stuffed Pork Chops: Different But Delicious\nI’ve always loved stuffed pork chops because it makes them less boring. Especially when they aren’t fancied up with sauces and other ingredients.\nThis time I wanted to try something a little different than just my standard soft-bread stuffing and again, just like it was with my Mushroom Asiago Chicken , the answer literally dropped on my foot.\nThere was some whole-berry cranberry sauce left over from Thanksgiving. It probably would have ended up in the back of the fridge and forgotten if it hadn’t fallen out onto my foot. I figured I try that because then I would use it up. Also since pork and poultry can use similar herbs, I figured cranberry sauce would taste as good with pork.\nCraisins?\nI wouldn’t recommend using jellied cranberry sauce in this because it’d just melt. You need the whole-berry variety.\nHowever, you could probably substitute Craisins for the whole-berry sauce. The dried cranberries certainly would add pretty nice texture. Mind you, I haven’t tried this, but I offer it as a pretty decent substitution.\nRaisins might work as well, but you wouldn’t get the slight acidity you get with the cranberries. It’s the slight acidity that gives these chops their oomph.\nIs Baking Necessary?\nThis question could be up for debate. The chops would likely cook enough with the browning process. However, the oven offers at least a couple of pros.\nI know nowadays they say that pork is OK to eat if there’s pink in it and I don’t dispute experts. I, however, just cannot eat it that way. Even though rare pork might be safe to eat, it’s not as tender rare as it is well done. It’s a weird meat for that reason alone. So if you’re like me and just can’t do any pink, then the oven is necessary to completely cook.\nThe baking also crisps up the exposed stuffing and toasts it slightly. That’s great flavor there!\nLastly, make sure you use an oven-proof skillet. I use cast iron which is the best choice!\nThe Recipe\nPrint Recipe Add to Recipe Box Go to Collections Pin Recipe\nCranberry Stuffed Pork Chops\nThese cranberry stuffed pork chops are so good, you’ll add them to your regular rotation. They’re easy too.\nPrep Time 10 minutes mins\nCook Time 30 minutes mins\nTotal Time 40 minutes mins\nCourse: Main, Main Course\nCuisine: American\nKeyword: cranberries, pork chop recipe, stuffed pork chops\nServings: 6\nCalories: 483 kcal\nAuthor: Judith Hannemann\nIngredients\n6 boneless center-cut loin pork chops at least 1-inch thick\n2 tbs olive oil\nStuffing:\n2 cups fresh soft breadcrumbs see NOTES\n1 small onion finely chopped\n2 tbs chopped fresh parsley OR 1 tbsp dehydrated parsley\n4 tbs (2 oz) butter\n1-2 tsp poultry seasoning\n1/2 tsp salt\n1/4 tsp pepper\n3/4 cup whole berry cranberry sauce\nInstructions\nPreheat oven to 350℉\nCut a deep pocket in each chop.\nMix the breadcrumbs, parsley, poultry seasoning, salt and pepper in a medium bowl.\nMelt the butter in a large heavy ovenproof skillet and saute the onion until they begin to get soft; about 3-5 minutes.\nAdd the entire contents of the skillet (onions & butter) to the breadcrumb mixture. Toss until all the bread is coated with butter; stir in the cranberry sauce.\nStuff each chop with the stuffing (you may not use all the stuffing, but it can be frozen for future use). Secure pocket opening with toothpicks if desired.\nHeat the olive oil in the same skillet used for the onions.\nBrown chops well on each side, about 5 minutes each side.\nPlace the skillet with the chops in preheated oven. Bake for 20-30 minutes.\nNotes\nI use plain white bread--just tear it up and pulse a few times in a food processor. About 4 slices should yield approximately 2 cups of crumbs.\nNutrition\nServing: 1 g | Calories: 483 kcal | Carbohydrates: 42 g | Protein: 35 g | Fat: 19 g | Saturated Fat: 8 g | Cholesterol: 109 mg | Sodium: 602 mg | Potassium: 632 mg | Fiber: 2 g | Sugar: 16 g | Vitamin A: 360 IU | Vitamin C: 3.7 mg | Calcium: 83 mg | Iron: 2.7 mg\nTried this recipe? Mention @midnitebaker or tag #midnitebaker !\nPrevious Post: « Garlic Shrimp Alfredo\nNext Post: Merry Christmas »\nReader Interactions\nCopyright © Judith Hannemann aka The Midnight Baker 2022. All Rights Reserved. No part of this website may be reproduced without The Midnight Baker's express consent.\nComments\nThis Cranberry stuffed pork chops looks delicious. I will definitely try this recipe soon. Thanks for sharing. 🙂\nThis is so delicious. I would have to agree that this should be part of our regular rotation since it is now officially one of our family’s favorites. I have also taken note of the jellied cranberry sauce. Thank you for sharing this recipe.\nI am so glad you enjoyed this!! I just couldn’t bear throwing away that leftover cranberry sauce LOL!",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://bakeatmidnite.com/cranberry-stuffed-pork-chops/"
+}

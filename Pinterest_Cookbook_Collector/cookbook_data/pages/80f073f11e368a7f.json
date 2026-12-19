@@ -1,0 +1,107 @@
+{
+  "recipe_id": "80f073f11e368a7f",
+  "source_url": "https://www.fromvalerieskitchen.com/asian-pasta-salad/",
+  "boards": [
+    "Food"
+  ],
+  "pins": [
+    {
+      "board": "Food",
+      "pin_url": "https://www.pinterest.com/pin/183169909833682545/",
+      "pin_title": "The Asian Pasta Salad No One Can Resist"
+    }
+  ],
+  "collected_at": "2026-12-19T05:55:06.247471+00:00",
+  "page_title": "Asian Pasta Salad",
+  "publisher": "Valerie's Kitchen",
+  "canonical_hint": "https://www.fromvalerieskitchen.com/asian-pasta-salad/",
+  "recipe_data": [
+    {
+      "name": "Asian Pasta Salad",
+      "description": "This Asian Pasta Salad is loaded with tender chicken, crisp vegetables, and bow tie pasta, all tossed in an irresistible sesame-soy dressing. It&#039;s an easy make-ahead recipe that&#039;s perfect for potlucks, barbecues, meal prep, or a light lunch.",
+      "author": {
+        "@id": "https://www.fromvalerieskitchen.com/#/schema/person/c5ecfb464000e44486315a0d017dc1f2"
+      },
+      "recipeIngredient": [
+        "¼ cup vegetable oil",
+        "3 tablespoons seasoned rice vinegar",
+        "2 tablespoons brown sugar",
+        "1 tablespoon sesame oil",
+        "2 teaspoons low sodium soy sauce",
+        "2 tablespoons toasted sesame seeds",
+        "12 ounces bow tie pasta ((about 4 cups))",
+        "2 cups chopped cooked chicken breast meat (or rotisserie chicken)",
+        "1 cup shredded carrot",
+        "¾ cup roughly chopped cilantro",
+        "½ cup thinly sliced green onion",
+        "½ cup diced red bell pepper",
+        "½ cup slivered almonds or peanut pieces"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Add the dressing ingredients to a jar or bowl with tight fitting lid. Shake well and set aside.",
+          "name": "Add the dressing ingredients to a jar or bowl with tight fitting lid. Shake well and set aside.",
+          "url": "https://www.fromvalerieskitchen.com/asian-pasta-salad/#wprm-recipe-56350-step-0-0"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Boil the bow tie pasta in salted water for 10 minutes or about one minute shy of the package directions. Pour the cooked pasta into a colander and rinse with cold water to stop the cooking process and cool down the pasta. Drain well and transfer to a large bowl. ",
+          "name": "Boil the bow tie pasta in salted water for 10 minutes or about one minute shy of the package directions. Pour the cooked pasta into a colander and rinse with cold water to stop the cooking process and cool down the pasta. Drain well and transfer to a large bowl. ",
+          "url": "https://www.fromvalerieskitchen.com/asian-pasta-salad/#wprm-recipe-56350-step-0-1"
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Add the remaining salad ingredients and mix well to combine. Give the dressing a good shake, pour it over the salad, and toss to distribute it throughout. Serve immediately or cover and refrigerate until ready to serve (see notes below).",
+          "name": "Add the remaining salad ingredients and mix well to combine. Give the dressing a good shake, pour it over the salad, and toss to distribute it throughout. Serve immediately or cover and refrigerate until ready to serve (see notes below).",
+          "url": "https://www.fromvalerieskitchen.com/asian-pasta-salad/#wprm-recipe-56350-step-0-2"
+        }
+      ],
+      "prepTime": "PT20M",
+      "cookTime": "PT10M",
+      "totalTime": "PT30M",
+      "recipeYield": [
+        "8",
+        "8 servings"
+      ],
+      "recipeCategory": [
+        "Salad",
+        "Side Dish"
+      ],
+      "recipeCuisine": [
+        "American",
+        "Asian"
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "calories": "326 kcal",
+        "carbohydrateContent": "37 g",
+        "proteinContent": "17 g",
+        "fatContent": "11 g",
+        "saturatedFatContent": "6 g",
+        "cholesterolContent": "29 mg",
+        "sodiumContent": "84 mg",
+        "fiberContent": "2 g",
+        "sugarContent": "5 g",
+        "servingSize": "1 serving"
+      },
+      "image": [
+        "https://www.fromvalerieskitchen.com/wordpress/wp-content/uploads/2012/02/asian-pasta-salad-16.jpg",
+        "https://www.fromvalerieskitchen.com/wordpress/wp-content/uploads/2012/02/asian-pasta-salad-16-500x500.jpg",
+        "https://www.fromvalerieskitchen.com/wordpress/wp-content/uploads/2012/02/asian-pasta-salad-16-500x375.jpg",
+        "https://www.fromvalerieskitchen.com/wordpress/wp-content/uploads/2012/02/asian-pasta-salad-16-480x270.jpg"
+      ]
+    }
+  ],
+  "photo_urls": [
+    "https://www.fromvalerieskitchen.com/wordpress/wp-content/uploads/2012/02/asian-pasta-salad-16.jpg",
+    "https://www.fromvalerieskitchen.com/wordpress/wp-content/uploads/2012/02/asian-pasta-salad-16-500x500.jpg",
+    "https://www.fromvalerieskitchen.com/wordpress/wp-content/uploads/2012/02/asian-pasta-salad-16-500x375.jpg",
+    "https://www.fromvalerieskitchen.com/wordpress/wp-content/uploads/2012/02/asian-pasta-salad-16-480x270.jpg",
+    "https://www.fromvalerieskitchen.com/wordpress/wp-content/uploads/2012/02/asian-pasta-salad-13.jpg"
+  ],
+  "page_text": "This Asian Pasta Salad is loaded with tender chicken, crisp vegetables, and bow tie pasta, all tossed in an irresistible sesame-soy dressing. It’s an easy make-ahead recipe that’s perfect for potlucks, barbecues, meal prep, or a light lunch.\nThis post may contain affiliate links. Please read our disclosure policy .\nMINDY Said:\nI loved this recipe! I made it today for a girls lunch with my friends and everyone loved it. The dressing was so good that I’m going to make extra to keep in my fridge.\nSee More Reader Reviews\nA Note From My Kitchen\nThis Asian Pasta Salad is simple, light, and versatile. It’s been a summer menu staple in my house for so long that I can’t even remember when I first started making it.\nI knew it was a keeper as soon as I started serving it to family and friends. There’s something about the crunchy vegetables and sweet-savory sesame-soy dressing that has everyone going back for seconds. Whether I’m taking it to a potluck, serving it alongside Grilled Chicken Thighs or Classic Beef Burgers , or enjoying the leftovers for lunch, it’s a recipe I can always count on.\nTable of Contents\nA Note From My Kitchen\nIngredient Notes\nHow to Make Asian Pasta Salad\nValerie’s Tips\nStorage Tips\nAsian Pasta Salad Recipe\nIngredient Notes\nBow tie pasta: Also called farfalle , this shape holds the sesame-soy dressing beautifully. Cook it just until al dente so it keeps its texture after it’s tossed with the dressing.\nCooked chicken: Rotisserie chicken is my favorite shortcut for this recipe, but any cooked chicken breast or thighs will work.\nShredded carrots: A bag of pre-shredded carrots is a great time-saver, but freshly shredded carrots have a slightly softer texture and blend into the salad a bit better.\nSeasoned rice vinegar: Be sure to use seasoned rice vinegar, which is slightly sweet and milder than regular rice vinegar. It adds the perfect balance of tangy flavor to the dressing.\nToasted sesame oil: A small amount of toasted sesame oil gives the dressing its signature nutty, Asian-inspired flavor.\nToasted sesame seeds: Toasting the sesame seeds deepens their flavor and adds a subtle crunch. If your sesame seeds aren’t already toasted, see the tips below for an easy way to toast them at home.\nSlivered almonds: They add another layer of crunch that pairs perfectly with the crisp vegetables and tender pasta.\nPin this now to find it later\nPin It\nHow to Make Asian Pasta Salad\nCook the pasta. Cook the bow tie pasta until al dente. Drain, rinse with cold water, and let it cool completely.\nMake the dressing. Whisk or shake together the vegetable oil, toasted sesame oil, seasoned rice vinegar, soy sauce, brown sugar, and toasted sesame seeds until well combined.\nAssemble the salad. Add the cooled pasta, chicken, carrots, red bell pepper, green onions, cilantro, and almonds to a large serving bowl.\nDress and serve. Pour the dressing over the salad and toss until everything is evenly coated. Serve immediately or refrigerate for 1 to 2 hours to allow the flavors to meld before serving.\nValerie’s Tips\nToast the sesame seeds: If your sesame seeds aren’t already toasted, place them in a dry skillet over medium heat for 3 to 5 minutes, stirring frequently, until lightly golden and fragrant. You can also spread them on an ungreased baking sheet and bake at 350 degrees F for 5 to 6 minutes. Watch them closely because they can burn quickly.\nFor the best texture: Assemble the salad no more than 1 to 2 hours before serving. For maximum crunch, wait to add the slivered almonds until just before serving.\nMake ahead: Cook the pasta a day in advance, toss it with a little vegetable oil to prevent sticking, and refrigerate it in an airtight container or zip-top bag. Assemble the salad no more than an hour or two before serving for the best result and reserve the nuts to add just before serving.\nStorage Tips\nStore leftover Asian Pasta Salad in an airtight container in the refrigerator for up to 3 to 4 days. Give it a good stir before serving, and if it seems a little dry after chilling, add a splash of seasoned rice vinegar or a drizzle of vegetable oil to freshen it up.\nSign up for my free newsletter and join me on Facebook , Instagram and Pinterest for all the latest recipes and more cooking inspiration!\nAsian Pasta Salad\n4.97 from 60 votes\nAuthor: Valerie Brunmeier\nAdd as a preferred source on Google\nServings: 8 servings\nPrep Time: 20 minutes mins\nCook Time: 10 minutes mins\nTotal Time: 30 minutes mins\nPin Print\nThis Asian Pasta Salad is loaded with tender chicken, crisp vegetables, and bow tie pasta, all tossed in an irresistible sesame-soy dressing. It's an easy make-ahead recipe that's perfect for potlucks, barbecues, meal prep, or a light lunch.\nIngredients\n1x 2x 3x\nSesame-Soy Dressing\n▢ ¼ cup vegetable oil\n▢ 3 tablespoons seasoned rice vinegar\n▢ 2 tablespoons brown sugar\n▢ 1 tablespoon sesame oil\n▢ 2 teaspoons low sodium soy sauce\n▢ 2 tablespoons toasted sesame seeds\nPasta Salad\n▢ 12 ounces bow tie pasta , (about 4 cups)\n▢ 2 cups chopped cooked chicken breast meat , or rotisserie chicken\n▢ 1 cup shredded carrot\n▢ ¾ cup roughly chopped cilantro\n▢ ½ cup thinly sliced green onion\n▢ ½ cup diced red bell pepper\n▢ ½ cup slivered almonds or peanut pieces\nInstructions\nAdd the dressing ingredients to a jar or bowl with tight fitting lid. Shake well and set aside.\nBoil the bow tie pasta in salted water for 10 minutes or about one minute shy of the package directions. Pour the cooked pasta into a colander and rinse with cold water to stop the cooking process and cool down the pasta. Drain well and transfer to a large bowl.\nAdd the remaining salad ingredients and mix well to combine. Give the dressing a good shake, pour it over the salad, and toss to distribute it throughout. Serve immediately or cover and refrigerate until ready to serve (see notes below).\nNotes\nMake-Ahead Instructions: If you’d like to get some of the prep out of the way you can boil the pasta the day before. Rinse it well with cold water, drain it completely, and then toss it with a teaspoon or two of vegetable oil to prevent it from sticking. Transfer the cooked pasta to a gallon size plastic storage bag and refrigerate overnight. Assemble the salad no more than an hour or two before serving for the best result and reserve nuts to add just before serving.\nStorage: Store leftover Asian Pasta Salad in an airtight container in the refrigerator for up to 3 to 4 days. Give it a good stir before serving, and if it seems a little dry after chilling, add a splash of seasoned rice vinegar or a drizzle of vegetable oil to freshen it up.\nNutrition\nCalories: 326 kcal | Carbohydrates: 37 g | Protein: 17 g | Fat: 11 g | Saturated Fat: 6 g | Cholesterol: 29 mg | Sodium: 84 mg | Potassium: 289 mg | Fiber: 2 g | Sugar: 5 g | Vitamin A: 3135 IU | Vitamin C: 14.4 mg | Calcium: 46 mg | Iron: 1.4 mg\nNutrition information is automatically calculated using generic ingredients, and is an estimate not a guarantee. For more accurate results, please refer to the labels on your ingredients at home.\nLike this? Please rate & comment below!\nShare\nTweet\nPin\nEmail\nFiled In: Asian , Fourth of July , Make-Ahead , Salads , Side Dish , Summer\nNeed Help With Menu Planning?\nSign up for my FREE email newsletter to receive my tried and true favorites + bonus seasonal content to keep you cooking through the year.\nLooking for something else? Explore the Recipe Index →\nGet my cookbook The Foolproof Family Slow Cooker!\nLearn More\nAbout Valerie Brunmeier\nHello and welcome to my online kitchen! My focus here is to provide simple, seasonal meal solutions for busy households. I hope you find some inspiration while you’re here and visit again soon!\nRead More About Me\nSalads\nChristmas Salad\nSalads\nKale Apple Salad\nSalads\nButternut Squash Salad with Chicken and Apples\nSalads\nSouthwest Chicken Caesar Salad\n4.97 from 60 votes ( 47 ratings without comment )\nLeave a Review! Cancel reply\nQuestions & Reviews\nMade it for dinner tonight and it is delicious! Nice and light, and filling. I double the dressing based on other comments and it was a good call! I also used crockpot shredded chicken which was also perfect. Thanks for sharing!\nReply\nYou’re welcome! So glad you enjoyed it. 🙂\nReply",
+  "text_truncated": false,
+  "status": "collected",
+  "final_url": "https://www.fromvalerieskitchen.com/asian-pasta-salad/"
+}
