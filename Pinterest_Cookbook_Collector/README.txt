@@ -86,6 +86,28 @@ To include every drafted recipe instead, run
     python compare_recipes.py --all
 Both commands replace the same comparison report.
 
+To export source evidence and the final rendered cookbook recipes as JSON:
+    python compare_recipes.py --all --format json
+This writes cookbook_data/recipe_comparisons.json. It includes all structured
+source recipe candidates, the selected candidate index, cached page text,
+warnings, and the same rendered recipe data used to build the PDF. Cached page
+text is extracted from HTML and may be missing or truncated; it is not the
+original HTML. Multiple candidates and incomplete sources require review.
+The export is audit input, not an automatic verification of recipe accuracy.
+Use --offset 0 --limit 25 to export a subset; each run replaces the JSON file.
+Without --all, only drafts already needing review are exported.
+
+PREPARE AN AI AUDIT PILOT
+    python compare_recipes.py --all --format json
+    python prepare_recipe_audit.py
+This prepares cookbook_data/recipe_audit_pilot.jsonl for the OpenAI Batch API,
+selecting up to 25 reproducible examples from recipes with and without source
+warnings. It does not submit requests, estimate token costs, or generate a
+review report. The file contains publisher text and must be treated accordingly.
+Use --output to select a new path; existing files are not overwritten. Review
+the pilot and API costs before submission. An audit runner and result processing
+are not yet implemented.
+
 PREPARE PICTURES FOR THE COOKBOOK
 To inventory candidate image dimensions and estimate print resolution, run
     python inventory_images.py
