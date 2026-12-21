@@ -530,7 +530,8 @@ def create_pdf(root, output, include_family=False, with_qr=True, image_root=None
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--out', type=Path, default=Path('cookbook_data'), help='Cookbook data directory')
-    parser.add_argument('--file', type=Path, help='Output PDF path')
+    parser.add_argument('--file', type=Path, help='Output path (PDF by default, or text with --text)')
+    parser.add_argument('--text', action='store_true', help='Write a plain-text cookbook instead of creating PDFs')
     parser.add_argument('--include-family', action='store_true', help='Include saved family recipes first')
     parser.add_argument('--no-qr', action='store_true', help='Omit source QR codes')
     parser.add_argument('--no-photos', action='store_true', help='Omit photos from recipe pages')
@@ -538,7 +539,11 @@ def main():
     parser.add_argument('--lookup-file', type=Path, help='Output path for the separate picture lookup PDF')
     parser.add_argument('--cover', type=Path, default=DEFAULT_COVER, help='Cover background image')
     args = parser.parse_args()
-    create_pdf(args.out, args.file or args.out / 'cookbook.pdf', args.include_family, not args.no_qr, args.images, args.lookup_file, not args.no_photos, args.cover)
+    if args.text:
+        render_recipes.render(args.out, args.file or args.out / 'cookbook.txt', include_qr=False,
+                              output_format='text', include_family=args.include_family)
+    else:
+        create_pdf(args.out, args.file or args.out / 'cookbook.pdf', args.include_family, not args.no_qr, args.images, args.lookup_file, not args.no_photos, args.cover)
 
 
 if __name__ == '__main__':

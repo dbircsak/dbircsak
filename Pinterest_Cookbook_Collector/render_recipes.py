@@ -141,11 +141,13 @@ def render(root, output, review_only=False, include_qr=True, output_format="mark
         if review_only and not notes:
             continue
         r = dict(index[d["recipe_id"]])
-        if "total_time_override" in d:
-            override = d["total_time_override"]
-            if not isinstance(override, str) or not override.strip():
-                raise ValueError("Invalid total time override for recipe " + d["recipe_id"])
-            r["total_time"] = override
+        for field in ("prep_time", "cook_time", "total_time", "servings"):
+            key = field + "_override"
+            if key in d:
+                override = d[key]
+                if not isinstance(override, str) or not override.strip():
+                    raise ValueError("Invalid " + field + " override for recipe " + d["recipe_id"])
+                r[field] = override
         subcategory = subcategories.get(d["recipe_id"])
         nested = not review_only and assignments.get(d["recipe_id"], "Other") in sections_with_subcategories
         recipe_heading = "### " if nested else "## "

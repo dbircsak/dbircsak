@@ -13,6 +13,7 @@ class RenderTests(unittest.TestCase):
             root = Path(tmp)
             recipe = {'recipe_id': 'one', 'title': 'Salad', 'ingredients': ['oil', 'oil'], 'total_time': '1 hr'}
             draft = {'recipe_id': 'one', 'directions': ['Mix.'], 'total_time_override': 'Two days',
+                     'cook_time_override': '40-50 min', 'servings_override': '30 cookies',
                      'ingredient_headings_by_index': [{'index': 1, 'expected': 'oil', 'heading': 'Dressing'}]}
             for name, value in [('standardized_recipes.json', [recipe]), ('recipe_drafts.json', [draft])]:
                 (root / name).write_text(json.dumps(value), encoding='utf-8')
@@ -20,6 +21,8 @@ class RenderTests(unittest.TestCase):
             actual = json.loads((root / 'book.json').read_text(encoding='utf-8'))['sections'][0]['recipes'][0]
             self.assertEqual(actual['ingredients'], ['oil', '## Dressing', 'oil'])
             self.assertEqual(actual['total_time'], 'Two days')
+            self.assertEqual(actual['cook_time'], '40-50 min')
+            self.assertEqual(actual['servings'], '30 cookies')
             recipe['ingredients'][1] = 'vinegar'
             (root / 'standardized_recipes.json').write_text(json.dumps([recipe]), encoding='utf-8')
             with self.assertRaisesRegex(ValueError, 'no longer matches'):

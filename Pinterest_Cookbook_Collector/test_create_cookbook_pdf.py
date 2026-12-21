@@ -3,12 +3,31 @@ import importlib.util
 import tempfile
 import unittest
 from pathlib import Path
+from unittest.mock import patch
 from PIL import Image
 
 import create_cookbook_pdf
 
 
 class PdfTests(unittest.TestCase):
+    def test_text_flag_writes_text_without_creating_pdfs(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            recipe = {'recipe_id': 'one', 'title': 'Example Soup', 'ingredients': ['1 tsp salt']}
+            draft = {'recipe_id': 'one', 'directions': ['Mix.']}
+            for name, value in [('standardized_recipes.json', [recipe]), ('recipe_drafts.json', [draft])]:
+                (root / name).write_text(json.dumps(value), encoding='utf-8')
+            (root / 'family_recipes.txt').write_text('Family favorite\n', encoding='utf-8')
+            with patch('sys.argv', ['create_cookbook_pdf.py', '--out', str(root), '--text', '--include-family']), \
+                    patch.object(create_cookbook_pdf, 'create_pdf') as create_pdf:
+                create_cookbook_pdf.main()
+            book = (root / 'cookbook.txt').read_text(encoding='utf-8')
+            self.assertIn('Family favorite', book)
+            self.assertIn('Example Soup', book)
+            self.assertIn('1 tsp salt', book)
+            self.assertFalse(list(root.glob('*.pdf')))
+            create_pdf.assert_not_called()
+
     @unittest.skipUnless(importlib.util.find_spec('pypdf'), 'pypdf needed to inspect the PDF')
     def test_cover_preserves_dedication_and_exact_verse_text(self):
         from pypdf import PdfReader

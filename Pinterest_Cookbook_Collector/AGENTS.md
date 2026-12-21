@@ -20,8 +20,8 @@ issues fixed. Run `python recipe_audit_tracker.py status` to identify changed
 inputs, source pages, renderer changes and missing or new recipes. The initial
 fingerprints were captured after the historical audits, not at review time.
 
-For the active 100-recipe audit batch, consult
-`cookbook_data/recipe_audit_batch_005_manifest.json`. Save review findings and
+For the active 100-recipe audit batch, consult its latest
+`cookbook_data/recipe_audit_batch_*_manifest.json`. Save review findings and
 update the tracker and manifest at checkpoints, then continue with pending
 recipes within the same run. A batch is complete only when each recipe is
 reviewed or individually blocked with a reason; never mark a recipe reviewed

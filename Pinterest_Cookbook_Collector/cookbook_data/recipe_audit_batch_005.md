@@ -60,4 +60,98 @@ This report covers the first ten recipes in a planned 100-recipe batch. Comparis
 - **Iced Oatmeal Cookies (`610cd763050e2766`)**: The source separates cookies and icing, but the cookbook omits component headings. Label the icing ingredients. The oat processing, 30–60 minute chill and 11–15 minute bake match the source.
 - **Lemon Bars with Vanilla Shortbread (`f88bbfc51aa8a083`)**: The source separates crust and filling, but the cookbook lacks headings. Two different quantities of sugar and flour need those labels. The glass pan, warm-crust procedure and two baking stages match the source.
 
-An absence of identified differences is not proof of safety or success. Fifty-eight recipes in this planned batch remain pending.
+## Checkpoint: recipes 43–47
+
+- **Lemon Basil Shortbread Cookies (`d93602f6665b99b7`)**: The reserved sugar, two-hour chill, shaping dimensions, 325 F oven and 15–18 minute bake match the structured source. No material difference identified.
+- **Lemon-Blueberry Layer Cake (`14b735873f55951b`)**: Cake and frosting ingredient headings are missing, obscuring separate butter and vanilla amounts. Two frosting ingredients retain asterisks for omitted notes. The cookbook permits whole milk where the structured ingredient says buttermilk; check the original notes before accepting the substitution. Other cake-pan and baking directions match.
+- **Lemon Cheesecake Bars (`417367c19a6d58b5`)**: The cookbook omits crust, filling and cookie-dough headings, leaving repeated butter, sugar, egg and lemon-zest quantities ambiguous. Restore source-supported headings. The 350 F bake and four-hour refrigeration match.
+- **Lemon Cookies (`849d21f5db1acdfe`)**: The listed quantities distinguish the rolling sugar, and the 30–60 minute chill and 350 F bake match the structured source. No material difference identified.
+- **Lemon Cream Cheese Coffee Cake (`33571ddd5d01e0ea`)**: Missing cream-cheese layer, cake layer and crumb-topping headings make repeated sugar, egg, flour and lemon-juice amounts difficult to assign. Restore the source groupings; the 9-inch pan and 45-minute bake match.
+
+## Checkpoint: recipes 48–52
+
+- **Lemon Cream Cheese Crumb Muffins (`774164329d931ecd`)**: Muffin, crumb and glaze headings are absent, making repeated flour, sugar, butter and lemon-juice amounts ambiguous. The buttermilk refers to an omitted note. The displayed 15-minute cook time is shorter than the source and cookbook directions of 17–20 minutes. Restore headings, resolve the note and correct the time.
+- **Lemon Texas Sheet Cake (`beb870f77a577c0a`)**: Cake and glaze ingredient headings are missing, obscuring separate butter, lemon zest and lemon juice amounts. Restore headings. The 13-by-18-inch pan, 350 F oven and 18–22 minute bake match the source.
+- **Lemon White Chocolate Chip Cookies (`11100860cc0dff4e`)**: The ingredient amounts, 375 F oven, 10–12 minute bake and one-third flattening instruction match the structured source. No material difference identified.
+- **Lemon Zucchini Bread (`8e21576cb6c0425f`)**: The source lists 1 tsp salt, then uses 1/2 tsp on zucchini and says to add salt to flour without specifying how much. The cookbook assumes the remaining 1/2 tsp goes into the batter. Verify this reasonable but unsupported split against source context. The glaze is optional in the directions but its ingredient list has no optional heading.
+- **Linzer Cookies (`d8bf9e9a98f27c7b`)**: Ingredients, one-hour chill, 1/4-inch dough, 350 F oven and 18–20 minute bake agree with the structured source. No material difference identified.
+
+## Checkpoint: recipes 53–57
+
+- **Macadamia Nut and Chocolate Chip Cookies with Coconut (`8d89e68ea9460373`)**: The book correctly distinguishes one whole egg plus one yolk, and preserves the 325 F oven, 2-tbsp portions and 15-minute bake. The source lists 10 1/2 oz flour without a volume measure; retain it as a weight rather than guessing cups. No material difference identified.
+- **Maple Pecan Pie Bars (`69288be61d416b7f`)**: The shortbread base and topping ingredient headings are missing, leaving two butter and two vanilla quantities ambiguous. The ingredient list says sea salt for sprinkling, but the source directions do not specify when; the book adds “while still warm.” Confirm that timing against source context. The stated baking temperatures and stages agree.
+- **Maple Pecan Sticky Buns (`8b02df5d82c342a4`)**: Missing dough, topping and filling headings make repeated butter, sugar, milk and salt quantities ambiguous. Restore the source groupings. The divided yeast sugar, 2-hour first rise, 30–45-minute second rise and 350 F bake match the source.
+- **Master Chocolate Chip Cookies (`99d7c2c19a3e6bb5`)**: The chocolate-chip ingredient ends with “11.5.”, carried over from an incomplete source parenthetical. Resolve it against the original page or remove the fragment without changing the stated 12 oz. The 4-tbsp scoop and 15–17 minute bake match.
+- **Mexican Wedding Cookies (Snowballs) (`5dfc54322043f5b2`)**: The book distinguishes the 1/2 cup dough sugar from the 1 cup rolling sugar. Quantities, 350 F oven and 10–12 minute bake match the source. No material difference identified.
+
+## Checkpoint: recipes 58–62
+
+- **Meyer Lemon Creme Brulee (`759f8e7dd2259e35`)**: Ingredient quantities, six 6-oz ramekins, 325 F oven, 35–45 minute bake and minimum two-hour chill match the structured source. No material difference identified.
+- **Mocha Chocolate Icebox Cake (`7ba7598c1c1c13da`)**: Ingredients, five cookie and cream layers, 8-inch springform pan and overnight refrigeration match the structured source. Cached page text is unavailable; check the original page for omitted notes before closing the source gap.
+- **Carrot Cake with Cream Cheese Frosting (`5c490a3acbecc931`)**: Cake and frosting ingredient headings are missing, obscuring two vanilla quantities. Restore source-supported headings and preserve the frosting flavoring's optional status. The pan sizes and baking ranges match.
+- **Moist Lemon Cake (`de04ecee62fa0cfe`)**: Cake, syrup and icing headings are absent, leaving three lemon-juice quantities and two powdered-sugar quantities ambiguous. The buttermilk ingredient refers to a substitution note absent from the book. Restore headings and resolve the reference.
+- **Nanny's Chocolate Fudge Brownie Cake (`0964fa75815ebcb2`)**: The book's box-size examples end in “15.25.” and “17.6.” without units. Cached publisher text states 15.25 oz cake mix and 17.6 oz brownie mix. Restore the missing units; the pan size and baking instructions match.
+
+## Checkpoint: recipes 63–67
+
+- **Nutella-Stuffed Brown Butter Chocolate Chip Cookies (`b690dfd5569da242`)**: Quantities, two-hour chill, 1 tsp filling, 350 F oven and 9–11 minute bake match the structured source. No material difference identified.
+- **Oatmeal Raisin Cookies (`e66f850a75b18072`)**: Ingredient amounts, 30-minute minimum chill and 9–11 minute bake match the source. The source's 350 F (180 C) is rounded; the book uses 350 F (177 C), a compatible conversion. No material difference identified.
+- **Oatmeal, Cranberry, and Chocolate Chunk Cookies (`278034e1490ef711`)**: Cached page text is absent. The structured source and cookbook both specify a “4-ounce scoop” for twelve 2-inch cookies, an unusually large scoop worth checking against the original page. Ingredients and baking directions otherwise agree with the structured source.
+- **Orange Blossom Cookies (`03e53b8fc967d7c3`)**: The cookbook repeats the source metadata yield of “12 Dozen,” but the ingredient list calls for 24 chocolate kisses, with one per cookie. The yield is internally inconsistent and needs source verification; do not substitute a guessed yield.
+- **Orange Buttermilk Scones (`fe07633b0a63174b`)**: The cookbook omits scone and glaze ingredient headings, making the two orange-extract amounts ambiguous. Restore source-supported groupings. The 400 F oven, 15–20 minute bake and 12-scone shaping match.
+
+## Checkpoint: recipes 68–72
+
+- **Orange, Lemon, and Lime Cookies (`5614d85c5b8669eb`)**: The divided sugar and zest quantities, 350 F oven and 10–12 minute bake match the structured source. No material difference identified.
+- **Overnight Lemon-Blueberry French Toast (`21832633eda56eac`)**: The displayed 50-minute total omits the required overnight refrigeration and 20–30-minute wait before baking. Correct the elapsed time. The source's “Topping” label is printed as an ordinary ingredient rather than a heading; restore its formatting.
+- **Peanut Butter Chocolate Chip Cookies with Sea Salt (`c07af7f3c966af08`)**: The stated 15-minute total omits the 30–60-minute refrigerator chill or 20-minute freezer alternative. The cookbook explicitly uses both the egg and additional yolk listed in ingredients; the source's directions mention only “egg,” so this is a source ambiguity rather than an established cookbook error.
+- **Peanut Butter Oatmeal Energy Balls with Chocolate Chips (`519335c5714fb770`)**: The ingredient list allows additional oats in place of flaxseed, but the cookbook mixing directions name flaxseed or protein powder and omit that additional-oats option. Restore the source-supported option. Other amounts, optional water and storage instructions match.
+- **Peanut Butter Sandwich Cookies with Nutella-Marshmallow Cream (`f5a71117189e369a`)**: “For the Filling” is printed as an ingredient rather than a component heading. Format it as a heading. Quantities, 350 F oven, 8–9 minute bake and filling steps match the structured source.
+
+## Checkpoint: recipes 73–77
+
+- **Pecan Praline Pumpkin Pie (`0d72fbee10d99333`)**: Missing filling and praline headings make the two brown-sugar quantities ambiguous. Several ingredients retain asterisks for notes absent from the book. The book changes the source's cooling and storage instructions to earlier refrigeration and shorter leftover storage; record this as an intentional difference for review, rather than assuming it is a mistranslation. Par-baking and bake temperatures match the structured source.
+- **Peppermint Ice Cream (`8bf7417f67bcc80d`)**: The stated 1 hr 17 min total does not clearly include thoroughly chilling the custard, churning and freezing for at least an hour. Clarify elapsed time. Ingredient amounts and the incremental peppermint-extract instructions match the source.
+- **Peach Crisp (`9bf6a54df3159d4a`)**: Filling and topping headings are missing, obscuring separate flour and salt quantities. Restore the source groupings. Pan options and 350 F, 45–50 minute baking match.
+- **No-Chill Snickerdoodles (`da48934e0f8a08bb`)**: Dough and cinnamon-sugar coating headings are missing, making the separate cinnamon and sugar quantities ambiguous. The displayed 10-minute cook time is shorter than the source and cookbook directions of 12–15 minutes. Restore headings and correct the displayed range.
+- **No-Chill White Chocolate Macadamia Nut Cookies (`e47fd704cd74f81a`)**: Ingredient amounts, 350 F oven and 9–11 minute bake match the structured source. No material difference identified.
+
+## Checkpoint: recipes 78–82
+
+- **Pumpkin Bread with Maple Glaze (`68b65791e52650fc`)**: Streusel, loaf and glaze ingredient headings are missing, obscuring separate flour, sugar and spice amounts. The pumpkin ingredient says “SEE NOTES,” but those notes are absent. Restore headings and resolve the reference. The 325 F oven and approximately 1 hour 20 minute bake match the source.
+- **Pumpkin Cheesecake Bars (`a777df7d7c33db26`)**: Cake, cheesecake filling and pecan praline headings are missing. Separate butter, sugar, eggs, vanilla and flour amounts are ambiguous without them. Restore headings. The 9-by-13-inch pan, layering and 30–35 minute bake match the source.
+- **Raspberry Shortbread Crumble Cookies (`2d1b6e034dfbf634`)**: The ingredients, 12-cup pan, reserved crumbs, 350 F oven and approximate 20-minute bake match the structured source. The book presents chilling 1–2 hours as an instruction; the source recommends it for easier removal. Consider labeling it a recommendation rather than a mandatory step.
+- **Raspberry Streusel Bars (`31aeba08e0ec43a6`)**: Crust, fruit filling and streusel headings are missing, obscuring separate butter and flour amounts. The preserves and raspberries retain asterisks for omitted notes. Restore headings and resolve those markers. The staged 300 F and 350 F bakes and minimum two-hour chill match.
+- **Crunchy English Toffee (`9a402ff239206c41`)**: Source and book both give 300 F as the candy endpoint, but the source calls it “soft crack” while the book says “hard-crack.” Verify the stage terminology against reliable candy-making guidance; retain the explicit source temperature unless evidence supports a change. Quantities and cooling steps otherwise match.
+
+## Checkpoint: recipes 83–87
+
+- **Roasted Walnut Linzer Cookies (`6beed76875a299e9`)**: The source ingredient list says three egg yolks, while its directions say two; the book uses three. Verify the discrepancy before calling the amount correct. The source lists 1 1/2 cups walnuts plus another 1/2 cup for topping, while its directions use only the first 1 1/2 cups divided; the book removes the second entry and adds 1 tbsp sugar to the topping, which the structured directions do not mention. Verify both changes against source page text. Ganache must chill until set; total time may vary substantially if chilled overnight.
+- **Salted Caramel Apple Pie Bars (`36544ab4ebb0dca5`)**: Missing streusel, crust and apple-filling ingredient headings obscure separate butter, flour, sugar and cinnamon quantities. Restore headings. The 300 F crust bake, 350 F final bake and two-hour chill match.
+- **Salted Caramel Butter Bars (`9247f3a9c87f260c`)**: Missing dough and caramel-filling headings obscure the two vanilla quantities. Restore headings; the 325 F oven and staged bake match the structured source.
+- **Snickerdoodle Bread (`b55be7621982798c`)**: Missing loaf and cinnamon-sugar topping headings make the separate sugar and cinnamon quantities ambiguous. Restore headings. Two 5-by-9-inch pans and the 40–45 minute bake match.
+- **Soft and Chewy Chocolate Chip Cookies (`a0d7e4fae2d8941d`)**: Two ingredient lines refer to notes absent from the cookbook. The listed 11-minute cook time describes the original 375 F method but not the preferred 325 F, 18–20 minute method also included in directions; label both timings or clarify the metadata. Other quantities and chilling guidance match.
+
+## Checkpoint: recipes 88–92
+
+- **Soft and Chewy Ginger Molasses Cookies (`c4b54580de0609c3`)**: Ingredient amounts, optional chill, 375 F oven and 8–10 minute bake match the structured source. No material difference identified.
+- **Soft-Baked Gingersnap Cookies (`f88fa4e1e0af37d4`)**: Four spice ingredients retain asterisks for notes absent from the cookbook. Resolve the markers against the source notes. The two-hour chill and 8–9 minute bake match.
+- **Soft and Chewy Molasses Cookies (`5baf35baec077a9f`)**: The ingredient list marks coating sugar optional, but both the source and cookbook directions instruct rolling each ball in sugar. Clarify the optional wording; other amounts and 375 F bake match the source.
+- **Soft Cut-Out Sugar Cookies (`01d68ca7c23c807c`)**: The optional almond extract retains an asterisk for an omitted note. Resolve the marker. Quantities, two-hour minimum chill and 350 F bake match the source.
+- **Soft Glazed Gingerbread Drop Cookies (`d9ddd4b812374b8c`)**: Cookie and glaze ingredient headings are missing, obscuring separate vanilla quantities. The source's stated 1 hr 20 min total conflicts with its required two-hour minimum chill, and the cookbook repeats it. Restore headings and clarify total time. The cookbook adds listed glaze vanilla to the glaze, whereas the source's glaze directions omit it; this is a source-direction discrepancy.
+
+## Checkpoint: recipes 93–96
+
+- **Soft Cookie Butter Cookies (`a7376026d7d50dab`)**: The source metadata says three servings, which the cookbook repeats, but the source author says the dough made 13 cookies. Clarify yield against the source rather than assuming three cookies. The unusually large 1 1/2 tablespoons vanilla is explicitly stated by the source, so it is not a copying error.
+- **Sour Cream Coffee Cake with Orange and Chocolate (`b5dddd4aa7ac3c03`)**: The ingredient quantities, two loaf pans or Bundt pan, 325 F oven and 45–60 minute bake match the structured source. No material difference identified.
+- **Sticky Buns (`fb56895892e2cabf`)**: Dough, filling and sauce ingredient headings are missing, obscuring three butter amounts and two brown-sugar amounts. Restore source-supported component headings. Rise times, pan and bake instructions match.
+- **Strawberry-Rhubarb Pie (`73718d45ff65e371`)**: The structured source omits the initial oven temperature, but cached page text explicitly supports the cookbook's 400 F for the first 20 minutes. The stated seven-hour total may not accommodate the source's two-hour dough chill, approximately 70-minute bake and five-to-six-hour cooling; clarify elapsed time. Directions and ingredient quantities otherwise match the saved source.
+
+## Checkpoint: recipes 97–100
+
+- **Cinnamon Rolls (`0acac9711e500ae7`)**: DOUGH, FILLING and CREAM CHEESE FROSTING are retained as ordinary ingredient lines rather than formatted headings. Format them as headings; the yeast also retains an asterisk for an omitted note. Rise times and 350 F bake match the structured source.
+- **Molasses and Oil Gingerbread Cutout Cookies (`1af74b5a39fb2f43`)**: Ingredients, minimum three-hour chill, 1/4-inch thickness and 350 F, approximately eight-minute bake match the structured source. No material difference identified.
+- **Classic Lemon Bars (`d3bdf09bcc820f74`)**: Crust and filling ingredient headings are missing, obscuring separate sugar and flour amounts. The stated 50-minute total omits the required two-hour refrigeration, and the directions call for powdered sugar not listed among ingredients. Restore headings, clarify elapsed time and add the garnish to the shopping list.
+- **Starbucks-Style Lemon Loaf (`01d44f9500537450`)**: Loaf and glaze ingredient headings are missing; the lemon extract retains an asterisk for an omitted source note. Restore headings and resolve the marker. The source explicitly specifies 1–2 tablespoons extract, so the amount should not be silently changed to teaspoons.
+
+All 100 recipes in batch 005 have now been compared with the available saved evidence. Some findings remain open or need source verification. An absence of identified differences is not proof of safety or success.

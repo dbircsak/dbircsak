@@ -60,7 +60,7 @@
     "review_notes": [],
     "title": "Homemade Lemonade",
     "ingredient_corrections": {
-      "1 cup fresh-squeezed lemon juice\u00b9 (seeds removed, pulp may remain)": "1 cup fresh-squeezed lemon juice (seeds removed, pulp may remain)"
+      "1 cup fresh-squeezed lemon juice¹ (seeds removed, pulp may remain)": "1 cup fresh-squeezed lemon juice (seeds removed, pulp may remain)"
     }
   },
   {
@@ -77,9 +77,9 @@
       "If desired, whisk the icing ingredients and drizzle over warm or cooled muffins. Store covered at room temperature for a few days or refrigerated for up to 1 week."
     ],
     "ingredient_headings": {
-      "\u2153 cup (67g) packed light or dark brown sugar": "Crumb Topping",
-      "1 and \u00be cups (219g) all-purpose flour (spooned & leveled)": "Muffins",
-      "1 cup (120g) confectioners\u2019 sugar": "Vanilla Icing (Optional)"
+      "⅓ cup (67g) packed light or dark brown sugar": "Crumb Topping",
+      "1 and ¾ cups (219g) all-purpose flour (spooned & leveled)": "Muffins",
+      "1 cup (120g) confectioners’ sugar": "Vanilla Icing (Optional)"
     },
     "review_notes": [],
     "needs_review": false
@@ -116,7 +116,9 @@
   {
     "recipe_id": "368a370608766fd7",
     "introduction": "A pumpkin Bundt cake with raspberries, walnuts and cream cheese frosting.",
-    "ingredient_corrections": {"- red and yellow food coloring": "red and yellow food coloring"},
+    "ingredient_corrections": {
+      "- red and yellow food coloring": "red and yellow food coloring"
+    },
     "directions": [
       "Heat oven to 350 F. Grease and flour a 12 x 18-inch Bundt pan.",
       "Sift flour, baking soda, salt and cinnamon. In a large bowl, combine sugar and oil, then blend in vanilla, sour cream and pumpkin. Beat in eggs one at a time.",
@@ -172,7 +174,24 @@
     ],
     "review_notes": [],
     "needs_review": false,
-    "title": "Cinnabon-Style Cinnamon Rolls"
+    "title": "Cinnabon-Style Cinnamon Rolls",
+    "ingredient_headings_by_index": [
+      {
+        "index": 0,
+        "expected": "1 cup whole milk ((warm, 105°F))",
+        "heading": "Dough"
+      },
+      {
+        "index": 9,
+        "expected": "1 cup brown sugar ((packed))",
+        "heading": "Filling"
+      },
+      {
+        "index": 12,
+        "expected": "8 oz cream cheese ((softened))",
+        "heading": "Frosting"
+      }
+    ]
   },
   {
     "recipe_id": "45fcb03ee0dcb494",
@@ -185,7 +204,19 @@
     ],
     "review_notes": [],
     "needs_review": false,
-    "title": "Chilled-Dough Snickerdoodles"
+    "title": "Chilled-Dough Snickerdoodles",
+    "ingredient_headings_by_index": [
+      {
+        "index": 0,
+        "expected": "1 cup unsalted butter ((2 sticks) softened)",
+        "heading": "Cookies"
+      },
+      {
+        "index": 9,
+        "expected": "8 tbsp granulated sugar ((or ½ c))",
+        "heading": "Cinnamon-Sugar Coating"
+      }
+    ]
   },
   {
     "recipe_id": "7478081b23a6ed80",
@@ -214,7 +245,24 @@
       "Bake about 25 minutes, until cooked through. Cool about 10 minutes before serving; the filling will be very hot. The muffins may deflate as they cool."
     ],
     "review_notes": [],
-    "needs_review": false
+    "needs_review": false,
+    "ingredient_headings_by_index": [
+      {
+        "index": 0,
+        "expected": "¼ cup vegetable oil (you may substitute canola oil or other neutral cooking oil)",
+        "heading": "Muffins"
+      },
+      {
+        "index": 11,
+        "expected": "8 oz cream cheese (brick) (softened)",
+        "heading": "Cream Cheese Filling"
+      },
+      {
+        "index": 14,
+        "expected": "¼ cup all-purpose flour",
+        "heading": "Streusel"
+      }
+    ]
   },
   {
     "recipe_id": "cfbed3a230235e5e",
@@ -228,7 +276,19 @@
     ],
     "needs_review": false,
     "review_notes": [],
-    "title": "Blueberry-Lemon Pie Bars"
+    "title": "Blueberry-Lemon Pie Bars",
+    "ingredient_headings_by_index": [
+      {
+        "index": 0,
+        "expected": "1 cup (227g) unsalted butter (melted)",
+        "heading": "Shortbread Crust"
+      },
+      {
+        "index": 6,
+        "expected": "8 oz (225g) cream cheese (softened to room temperature)",
+        "heading": "Filling"
+      }
+    ]
   },
   {
     "recipe_id": "d82bf7fba5828143",
@@ -240,7 +300,24 @@
       "Cool in the pan 10 minutes. Loosen edges and remove pan sides. Mix glaze ingredients until smooth, drizzle over cake and serve warm or at room temperature."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "ingredient_headings_by_index": [
+      {
+        "index": 0,
+        "expected": "¾ cup granulated sugar",
+        "heading": "Crumb Topping"
+      },
+      {
+        "index": 4,
+        "expected": "2 cups all-purpose flour",
+        "heading": "Cake"
+      },
+      {
+        "index": 12,
+        "expected": "½ cup powdered sugar",
+        "heading": "Glaze"
+      }
+    ]
   },
   {
     "recipe_id": "d91e82be62080098",
@@ -253,7 +330,19 @@
       "Cool in pan 5 minutes, then transfer to a rack."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "ingredient_headings_by_index": [
+      {
+        "index": 0,
+        "expected": "½ cup all-purpose flour",
+        "heading": "Streusel"
+      },
+      {
+        "index": 4,
+        "expected": "⅓ cup oil (OR melted butter)",
+        "heading": "Muffins"
+      }
+    ]
   },
   {
     "recipe_id": "fce7149da7dd0be5",
@@ -316,7 +405,19 @@
       "Heat oven to 350 F (177 C). Line 1 to 2 cookie sheets with parchment. Cut the log into slices no thicker than 1/4 inch and place on sheets. Bake about 15 minutes until golden."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "ingredient_headings_by_index": [
+      {
+        "index": 0,
+        "expected": "2 cups all purpose flour",
+        "heading": "Dough"
+      },
+      {
+        "index": 5,
+        "expected": "¼ cup brown sugar (packed)",
+        "heading": "Filling"
+      }
+    ]
   },
   {
     "recipe_id": "272fd7ada892ee01",
@@ -362,7 +463,24 @@
       "Bake 15 minutes. Meanwhile heat glaze sugar and water until dissolved, remove from heat and add vanilla. Brush warm buns with glaze; add a second coat after they cool slightly if desired."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "ingredient_headings_by_index": [
+      {
+        "index": 0,
+        "expected": "10 tbsp unsalted butter",
+        "heading": "Dough"
+      },
+      {
+        "index": 6,
+        "expected": "10 tbsp unsalted butter, softened",
+        "heading": "Filling"
+      },
+      {
+        "index": 9,
+        "expected": "½ cup granulated sugar",
+        "heading": "Glaze"
+      }
+    ]
   },
   {
     "recipe_id": "45c7ed829d6dc783",
@@ -375,7 +493,19 @@
       "Mix 1 cup confectioners sugar with orange juice and milk until smooth. Dip cookie tops in glaze, turn upright and add orange zest if desired. Let glaze set."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "ingredient_headings_by_index": [
+      {
+        "index": 0,
+        "expected": "1 cup salted butter (softened)",
+        "heading": "Shortbread"
+      },
+      {
+        "index": 4,
+        "expected": "1 cup powdered (confectioners) sugar",
+        "heading": "Orange Glaze"
+      }
+    ]
   },
   {
     "recipe_id": "417e15a77b4bb801",
@@ -416,7 +546,24 @@
     ],
     "needs_review": false,
     "review_notes": [],
-    "title": "Carrot Bundt Cake with Cheesecake Swirl"
+    "title": "Carrot Bundt Cake with Cheesecake Swirl",
+    "ingredient_headings_by_index": [
+      {
+        "index": 0,
+        "expected": "1 cup (240 mL) vegetable oil*",
+        "heading": "Carrot Cake"
+      },
+      {
+        "index": 16,
+        "expected": "12 oz (339g) full-fat brick cream cheese, softened to room temperature*",
+        "heading": "Cheesecake Swirl"
+      },
+      {
+        "index": 20,
+        "expected": "1 cup (120g) confectioners’ sugar, sifted",
+        "heading": "Glaze"
+      }
+    ]
   },
   {
     "recipe_id": "1fcba1dab906dd80",
@@ -495,7 +642,24 @@
       "Whip remaining heavy cream with vanilla bean paste, pinch of salt and sugar to taste until soft peaks form. Serve with tart. If desired, run a knife under hot water and wipe it clean before slicing."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "ingredient_headings_by_index": [
+      {
+        "index": 0,
+        "expected": "1½ cups chocolate wafer crumbs (you can make your own from any plain chocolate cookie. Even Oreos will work.)",
+        "heading": "Crust"
+      },
+      {
+        "index": 2,
+        "expected": "1½ cups heavy cream",
+        "heading": "Ganache"
+      },
+      {
+        "index": 6,
+        "expected": "1½ cups heavy whipping cream",
+        "heading": "Whipped Cream"
+      }
+    ]
   },
   {
     "recipe_id": "e663732839a1effa",
@@ -511,7 +675,29 @@
     ],
     "needs_review": false,
     "review_notes": [],
-    "title": "Chocolate-Orange Cheesecake Layer Cake"
+    "title": "Chocolate-Orange Cheesecake Layer Cake",
+    "ingredient_headings_by_index": [
+      {
+        "index": 0,
+        "expected": "2 cups sugar",
+        "heading": "Chocolate Cake"
+      },
+      {
+        "index": 12,
+        "expected": "1½ lb Three 8 oz blocks cream cheese",
+        "heading": "Cheesecake"
+      },
+      {
+        "index": 18,
+        "expected": "4 cups icing sugar, powdered sugar",
+        "heading": "Frosting"
+      },
+      {
+        "index": 22,
+        "expected": "2 cups chocolate chips",
+        "heading": "Ganache"
+      }
+    ]
   },
   {
     "recipe_id": "c3488166b38909d9",
@@ -554,7 +740,19 @@
     ],
     "needs_review": false,
     "review_notes": [],
-    "title": "Churro Rice Krispies Treats"
+    "title": "Churro Rice Krispies Treats",
+    "ingredient_headings_by_index": [
+      {
+        "index": 0,
+        "expected": "¾ cup unsalted butter",
+        "heading": "Treats"
+      },
+      {
+        "index": 5,
+        "expected": "1 tbsp granulated sugar",
+        "heading": "Cinnamon-Sugar Topping"
+      }
+    ]
   },
   {
     "recipe_id": "7a84db52901e0a5d",
@@ -584,7 +782,24 @@
     ],
     "needs_review": false,
     "review_notes": [],
-    "title": "Copycat Cinnabon Cinnamon Rolls"
+    "title": "Copycat Cinnabon Cinnamon Rolls",
+    "ingredient_headings_by_index": [
+      {
+        "index": 0,
+        "expected": "1 packet active dry yeast OR rapid rise yeast (2 + ¼ tsp)",
+        "heading": "Dough"
+      },
+      {
+        "index": 7,
+        "expected": "⅓ cup butter, softened",
+        "heading": "Filling"
+      },
+      {
+        "index": 10,
+        "expected": "1 stick unsalted butter (8 tbsp)*",
+        "heading": "Icing"
+      }
+    ]
   },
   {
     "recipe_id": "3ee56692d39e3d5e",
@@ -613,7 +828,19 @@
       "Combine topping ingredients with a pastry cutter or your hands and spread over batter. Bake 40 to 45 minutes until no longer jiggly. Cool on a rack 10 minutes before serving."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "ingredient_headings_by_index": [
+      {
+        "index": 0,
+        "expected": "¾ stick butter, softened",
+        "heading": "Cake"
+      },
+      {
+        "index": 7,
+        "expected": "¾ stick butter, softened",
+        "heading": "Topping"
+      }
+    ]
   },
   {
     "recipe_id": "009cda7b3d203041",
@@ -755,7 +982,24 @@
     ],
     "needs_review": false,
     "review_notes": [],
-    "title": "Dutch Apple Crumble Pie"
+    "title": "Dutch Apple Crumble Pie",
+    "ingredient_headings_by_index": [
+      {
+        "index": 0,
+        "expected": "1 homemade single pie crust (1 sheet of pie dough)",
+        "heading": "Crust"
+      },
+      {
+        "index": 1,
+        "expected": "¼ tsp lemon zest",
+        "heading": "Apple Filling"
+      },
+      {
+        "index": 12,
+        "expected": "1 & ½ cups all purpose flour",
+        "heading": "Crumble"
+      }
+    ]
   },
   {
     "recipe_id": "8650e4c42c8c6fa7",
@@ -772,7 +1016,24 @@
     "review_notes": [],
     "ingredient_corrections": {
       "½ ice-cold water (chilled)": "1/2 cup ice-cold water (use 5 to 7 tbsp as needed)"
-    }
+    },
+    "ingredient_headings_by_index": [
+      {
+        "index": 0,
+        "expected": "1½ cups all-purpose flour",
+        "heading": "Crust"
+      },
+      {
+        "index": 4,
+        "expected": "1 cup all-purpose flour",
+        "heading": "Crumble"
+      },
+      {
+        "index": 12,
+        "expected": "1¼ lb granny smith apples",
+        "heading": "Apple Filling"
+      }
+    ]
   },
   {
     "recipe_id": "b81e986f9baeecc3",
@@ -786,7 +1047,24 @@
       "Heat oven to 350 F. Bake 20 to 25 minutes until golden, tent with foil and bake another 10 to 15 minutes until done. Cool in pan 5 minutes; carefully invert onto a serving dish and replace any fallen topping. Rest 10 to 15 minutes before serving."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "ingredient_headings_by_index": [
+      {
+        "index": 0,
+        "expected": "⅓ cup milk",
+        "heading": "Dough"
+      },
+      {
+        "index": 7,
+        "expected": "¾ cup brown sugar (packed)",
+        "heading": "Filling"
+      },
+      {
+        "index": 11,
+        "expected": "6 tbsp butter (melted)",
+        "heading": "Topping"
+      }
+    ]
   },
   {
     "recipe_id": "1150385dd00d9f99",
@@ -800,7 +1078,19 @@
     ],
     "needs_review": false,
     "review_notes": [],
-    "title": "Strawberry Bread"
+    "title": "Strawberry Bread",
+    "ingredient_headings_by_index": [
+      {
+        "index": 0,
+        "expected": "2 cups (250g) all-purpose flour (spooned & leveled)",
+        "heading": "Bread"
+      },
+      {
+        "index": 11,
+        "expected": "½ cup (60g) confectioners’ sugar, sifted",
+        "heading": "Icing"
+      }
+    ]
   },
   {
     "recipe_id": "5202ded4ea43771b",
@@ -813,7 +1103,19 @@
     ],
     "needs_review": false,
     "review_notes": [],
-    "title": "Soft Gingerbread Cutout Cookies"
+    "title": "Soft Gingerbread Cutout Cookies",
+    "ingredient_headings_by_index": [
+      {
+        "index": 0,
+        "expected": "1 cup brown sugar",
+        "heading": "Cookies"
+      },
+      {
+        "index": 11,
+        "expected": "2 cups powdered sugar",
+        "heading": "Glaze"
+      }
+    ]
   },
   {
     "recipe_id": "efbca96062a60559",
@@ -834,7 +1136,29 @@
     ],
     "needs_review": false,
     "review_notes": [],
-    "title": "French Croissants and Chocolate Croissants"
+    "title": "French Croissants and Chocolate Croissants",
+    "ingredient_headings_by_index": [
+      {
+        "index": 0,
+        "expected": "2 cups plus 1 tbsp. Bread Flour (10.6 oz or 300 g)",
+        "heading": "Dough"
+      },
+      {
+        "index": 8,
+        "expected": "2 sticks plus 6 tbsp. Butter (11.10 oz or 310 g)",
+        "heading": "Laminating Butter"
+      },
+      {
+        "index": 9,
+        "expected": "1 whole egg",
+        "heading": "Egg Wash"
+      },
+      {
+        "index": 13,
+        "expected": "Chocolate batons or dark chocolate bars cut into sticks",
+        "heading": "Optional Chocolate"
+      }
+    ]
   },
   {
     "recipe_id": "832c75550b7c027c",
@@ -859,7 +1183,24 @@
       "For optional frosting, beat softened butter on medium about 2 minutes. Add confectioners sugar, vanilla, cream and vanilla seeds on low, then beat on high 3 minutes. Add 1 tbsp cream if too thick and up to 1/8 tsp salt if desired. Frost cooled cookies and add leftover spice sugar if desired. Store covered at room temperature up to 1 week."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "ingredient_headings_by_index": [
+      {
+        "index": 0,
+        "expected": "2 and ¾ cups (344g) all-purpose flour (spooned & leveled)",
+        "heading": "Cookie Dough"
+      },
+      {
+        "index": 10,
+        "expected": "½ cup (100g) granulated sugar",
+        "heading": "Spice Coating"
+      },
+      {
+        "index": 15,
+        "expected": "½ cup (8 tbsp; 113g) unsalted butter, softened to room temperature",
+        "heading": "Optional Frosting"
+      }
+    ]
   },
   {
     "recipe_id": "90d679d3dd40a0c9",
@@ -899,7 +1240,19 @@
     ],
     "needs_review": false,
     "review_notes": [],
-    "title": "Gingerbread Men"
+    "title": "Gingerbread Men",
+    "ingredient_headings_by_index": [
+      {
+        "index": 0,
+        "expected": "2½ cups all-purpose flour",
+        "heading": "Cookies"
+      },
+      {
+        "index": 13,
+        "expected": "1½ cups powdered sugar",
+        "heading": "Glaze"
+      }
+    ]
   },
   {
     "recipe_id": "cfc816fa72fdcf98",
@@ -911,12 +1264,26 @@
       "Mix lemon glaze ingredients, adjusting sugar or milk as needed; drizzle over warm muffins. Store covered at room temperature 2 days, refrigerated 1 week or frozen up to 3 months."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "ingredient_headings_by_index": [
+      {
+        "index": 0,
+        "expected": "½ cup (8 tbsp; 113g) unsalted butter",
+        "heading": "Muffins"
+      },
+      {
+        "index": 13,
+        "expected": "1 cup (120g) confectioners’ sugar (or more, as needed)",
+        "heading": "Lemon Glaze"
+      }
+    ]
   },
   {
     "recipe_id": "db8ae31434a834ab",
     "introduction": "Microwave caramel apples with your choice of toppings; makes 5 to 6 apples per batch.",
-    "ingredient_headings": {"White chocolate (melted)": "Optional Toppings"},
+    "ingredient_headings": {
+      "White chocolate (melted)": "Optional Toppings"
+    },
     "directions": [
       "Wash and thoroughly dry apples; insert sticks. Line a sheet with parchment or wax paper.",
       "Melt butter in a large, tall microwave-safe bowl. Stir in both sugars, condensed milk, corn syrup and salt. Microwave without stirring; the author used 6 minutes 30 seconds, but the appropriate time depends on the microwave. Carefully remove the very hot bowl and stir in 1/4 tsp vanilla.",
@@ -991,7 +1358,19 @@
       "Whisk powdered sugar and milk, adjusting consistency as needed. Dip only the tops of the cooled cookies in the icing and let set. Store airtight at room temperature."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "ingredient_headings_by_index": [
+      {
+        "index": 0,
+        "expected": "2 cups (180g) old fashioned oats",
+        "heading": "Cookies"
+      },
+      {
+        "index": 11,
+        "expected": "1½ cups (180g) powdered sugar",
+        "heading": "Icing"
+      }
+    ]
   },
   {
     "recipe_id": "f88bbfc51aa8a083",
@@ -1005,7 +1384,19 @@
     ],
     "needs_review": false,
     "review_notes": [],
-    "title": "Lemon Bars with Vanilla Shortbread"
+    "title": "Lemon Bars with Vanilla Shortbread",
+    "ingredient_headings_by_index": [
+      {
+        "index": 0,
+        "expected": "1 cup (16 tbsp; 226g) unsalted butter, melted",
+        "heading": "Shortbread Crust"
+      },
+      {
+        "index": 5,
+        "expected": "2 cups (400g) granulated sugar",
+        "heading": "Lemon Filling"
+      }
+    ]
   },
   {
     "recipe_id": "d93602f6665b99b7",
@@ -1037,7 +1428,19 @@
     "ingredient_corrections": {
       "¾ cup (180 mL) buttermilk, at room temperature": "¾ cup (180 mL) buttermilk or whole milk, at room temperature"
     },
-    "title": "Lemon-Blueberry Layer Cake"
+    "title": "Lemon-Blueberry Layer Cake",
+    "ingredient_headings_by_index": [
+      {
+        "index": 0,
+        "expected": "½ cup (8 tbsp; 113g) unsalted butter, softened to room temperature",
+        "heading": "Cake"
+      },
+      {
+        "index": 15,
+        "expected": "8 oz (226g) full-fat brick cream cheese, softened to room temperature*",
+        "heading": "Frosting"
+      }
+    ]
   },
   {
     "recipe_id": "417367c19a6d58b5",
@@ -1051,7 +1454,24 @@
     ],
     "needs_review": false,
     "review_notes": [],
-    "title": "Lemon Cheesecake Bars"
+    "title": "Lemon Cheesecake Bars",
+    "ingredient_headings_by_index": [
+      {
+        "index": 0,
+        "expected": "2 cups Nilla Wafers (crumbs (about 60 cookies))",
+        "heading": "Crust"
+      },
+      {
+        "index": 3,
+        "expected": "2 packages cream cheese, softened (8 oz each)",
+        "heading": "Cheesecake Filling"
+      },
+      {
+        "index": 8,
+        "expected": "¾ cup unsalted butter (softened)",
+        "heading": "Cookie Dough"
+      }
+    ]
   },
   {
     "recipe_id": "849d21f5db1acdfe",
@@ -1076,7 +1496,24 @@
       "Bake 45 minutes. Cool 5 minutes before removing from pan, then cool on a rack and cut into 16 squares."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "ingredient_headings_by_index": [
+      {
+        "index": 0,
+        "expected": "8 oz cream cheese (brick-style, softened)",
+        "heading": "Cream Cheese Filling"
+      },
+      {
+        "index": 4,
+        "expected": "1½ cups all purpose flour",
+        "heading": "Cake"
+      },
+      {
+        "index": 14,
+        "expected": "½ cup all purpose flour",
+        "heading": "Crumb Topping"
+      }
+    ]
   },
   {
     "recipe_id": "774164329d931ecd",
@@ -1089,7 +1526,24 @@
       "Whisk powdered sugar with 1 tbsp lemon juice, adding more juice until thick but pourable. Drizzle over cooled muffins."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "ingredient_headings_by_index": [
+      {
+        "index": 0,
+        "expected": "1 cup all-purpose flour",
+        "heading": "Muffins"
+      },
+      {
+        "index": 12,
+        "expected": "¾ cup all-purpose flour",
+        "heading": "Crumb Topping"
+      },
+      {
+        "index": 16,
+        "expected": "1 to 3 tbsp fresh lemon juice",
+        "heading": "Glaze"
+      }
+    ]
   },
   {
     "recipe_id": "beb870f77a577c0a",
@@ -1102,7 +1556,19 @@
       "Spread glaze over hot cake and cool before cutting."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "ingredient_headings_by_index": [
+      {
+        "index": 0,
+        "expected": "1 cup salted butter",
+        "heading": "Cake"
+      },
+      {
+        "index": 12,
+        "expected": "½ cup salted butter",
+        "heading": "Glaze"
+      }
+    ]
   },
   {
     "recipe_id": "11100860cc0dff4e",
@@ -1163,7 +1629,19 @@
       "Sprinkle coarse sea salt over the bars while still warm. Cool completely before removing and cutting; chilling can make cutting easier. Store airtight in a cool place and eat within 3 days."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "ingredient_headings_by_index": [
+      {
+        "index": 0,
+        "expected": "80 g Golden caster sugar",
+        "heading": "Shortbread Base"
+      },
+      {
+        "index": 4,
+        "expected": "100 g Maple syrup",
+        "heading": "Pecan Topping"
+      }
+    ]
   },
   {
     "recipe_id": "8b02df5d82c342a4",
@@ -1177,7 +1655,24 @@
       "Heat oven to 350 F (177 C). Bake 25 to 28 minutes until golden, tenting with foil halfway through; the optional internal temperature is 195 to 200 F (91 to 93 C). Cool 5 minutes, then carefully invert onto a platter and serve warm."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "ingredient_headings_by_index": [
+      {
+        "index": 0,
+        "expected": "1 cup (240 mL) whole milk, warmed to about 100°F (38°C)",
+        "heading": "Dough"
+      },
+      {
+        "index": 8,
+        "expected": "2 cups (250g) chopped pecans",
+        "heading": "Topping"
+      },
+      {
+        "index": 14,
+        "expected": "¼ cup (4 tbsp; 56g) unsalted butter, softened to room temperature",
+        "heading": "Filling"
+      }
+    ]
   },
   {
     "recipe_id": "99d7c2c19a3e6bb5",
@@ -1239,7 +1734,19 @@
     ],
     "needs_review": false,
     "review_notes": [],
-    "title": "Carrot Cake with Cream Cheese Frosting"
+    "title": "Carrot Cake with Cream Cheese Frosting",
+    "ingredient_headings_by_index": [
+      {
+        "index": 0,
+        "expected": "1 cup granulated sugar",
+        "heading": "Cake"
+      },
+      {
+        "index": 15,
+        "expected": "1 (8 oz) block cream cheese, room temperature",
+        "heading": "Cream Cheese Frosting"
+      }
+    ]
   },
   {
     "recipe_id": "de04ecee62fa0cfe",
@@ -1254,7 +1761,24 @@
     ],
     "needs_review": false,
     "review_notes": [],
-    "title": "Moist Lemon Cake"
+    "title": "Moist Lemon Cake",
+    "ingredient_headings_by_index": [
+      {
+        "index": 0,
+        "expected": "1½ cups all-purpose flour",
+        "heading": "Cake"
+      },
+      {
+        "index": 10,
+        "expected": "¼ cup lemon juice (about 1 lemon)",
+        "heading": "Lemon Syrup"
+      },
+      {
+        "index": 12,
+        "expected": "1 cup powdered sugar (sifted)",
+        "heading": "Icing"
+      }
+    ]
   },
   {
     "recipe_id": "0964fa75815ebcb2",
@@ -1266,7 +1790,11 @@
       "Microwave half the icing tub for 30 to 45 seconds until pourable; drizzle over cake."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "ingredient_corrections": {
+      "1 box chocolate cake mix, I used Betty Crocker's Choc. Fudge 15.25.": "1 box chocolate cake mix (15.25 oz)",
+      "1 box fudge brownie mix, I used Duncan Hines Decadent Brownies 17.6.": "1 box fudge brownie mix (17.6 oz)"
+    }
   },
   {
     "recipe_id": "b690dfd5569da242",
@@ -1329,7 +1857,19 @@
     ],
     "needs_review": false,
     "review_notes": [],
-    "title": "Orange Buttermilk Scones"
+    "title": "Orange Buttermilk Scones",
+    "ingredient_headings_by_index": [
+      {
+        "index": 0,
+        "expected": "3 cups flour",
+        "heading": "Scones"
+      },
+      {
+        "index": 10,
+        "expected": "½ cup powdered sugar",
+        "heading": "Glaze"
+      }
+    ]
   },
   {
     "recipe_id": "5614d85c5b8669eb",
@@ -1405,7 +1945,24 @@
       "Cool on a rack briefly, refrigerate within 2 hours, and chill until completely cool and set. Serve cold with flaky salt and whipped cream, or let stand briefly at room temperature before serving. Cover and refrigerate leftovers for 3 to 4 days."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "ingredient_headings_by_index": [
+      {
+        "index": 0,
+        "expected": "1 unbaked Buttery Flaky Pie Crust (what I used) or All Butter Pie Crust*",
+        "heading": "Crust"
+      },
+      {
+        "index": 2,
+        "expected": "One 15 oz can (about 2 cups; 425g) pumpkin puree*",
+        "heading": "Pumpkin Filling"
+      },
+      {
+        "index": 14,
+        "expected": "1 cup (130g) finely chopped pecans",
+        "heading": "Praline Topping"
+      }
+    ]
   },
   {
     "recipe_id": "8bf7417f67bcc80d",
@@ -1430,7 +1987,19 @@
     ],
     "needs_review": false,
     "review_notes": [],
-    "title": "Peach Crisp"
+    "title": "Peach Crisp",
+    "ingredient_headings_by_index": [
+      {
+        "index": 0,
+        "expected": "5 cups (around 750–800g) sliced peaches (peeled or unpeeled)",
+        "heading": "Peach Filling"
+      },
+      {
+        "index": 6,
+        "expected": "½ cup (100g) packed light or dark brown sugar",
+        "heading": "Crisp Topping"
+      }
+    ]
   },
   {
     "recipe_id": "da48934e0f8a08bb",
@@ -1442,7 +2011,19 @@
     ],
     "needs_review": false,
     "review_notes": [],
-    "title": "No-Chill Snickerdoodles"
+    "title": "No-Chill Snickerdoodles",
+    "ingredient_headings_by_index": [
+      {
+        "index": 0,
+        "expected": "1 cup butter, room temperature",
+        "heading": "Dough"
+      },
+      {
+        "index": 10,
+        "expected": "¼ cup granulated sugar",
+        "heading": "Cinnamon-Sugar Coating"
+      }
+    ]
   },
   {
     "recipe_id": "e47fd704cd74f81a",
@@ -1466,7 +2047,24 @@
       "Mix powdered sugar and maple syrup. Pour over hot loaf, cool about 20 minutes, then remove and slice. Store airtight in the refrigerator."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "ingredient_headings_by_index": [
+      {
+        "index": 0,
+        "expected": "¼ cup (55g) unsalted butter, melted",
+        "heading": "Streusel"
+      },
+      {
+        "index": 5,
+        "expected": "1 15 oz can pure pumpkin puree *SEE NOTES",
+        "heading": "Pumpkin Loaf"
+      },
+      {
+        "index": 17,
+        "expected": "½ cup (60g) powdered sugar",
+        "heading": "Maple Glaze"
+      }
+    ]
   },
   {
     "recipe_id": "a777df7d7c33db26",
@@ -1479,7 +2077,24 @@
       "Bake 30 to 35 minutes until center is set to the touch. Cool completely on a rack and cut into bars."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "ingredient_headings_by_index": [
+      {
+        "index": 0,
+        "expected": "½ cup butter, room temperature",
+        "heading": "Pumpkin Cake"
+      },
+      {
+        "index": 10,
+        "expected": "8 oz cream cheese, room temperature",
+        "heading": "Cheesecake Filling"
+      },
+      {
+        "index": 14,
+        "expected": "¼ cup cold butter",
+        "heading": "Praline Topping"
+      }
+    ]
   },
   {
     "recipe_id": "2d1b6e034dfbf634",
@@ -1504,7 +2119,24 @@
       "Bake 30 to 35 minutes until golden and bubbling at edges. Cool at room temperature at least 20 minutes, then refrigerate at least 2 hours. Lift out and cut into 16 smaller or 12 larger bars; add optional vanilla icing. Serve cold or at room temperature."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "ingredient_headings_by_index": [
+      {
+        "index": 0,
+        "expected": "½ cup (8 tbsp; 113g) unsalted butter, melted",
+        "heading": "Crust"
+      },
+      {
+        "index": 5,
+        "expected": "¾ cup (240g) raspberry preserves*",
+        "heading": "Raspberry Filling"
+      },
+      {
+        "index": 7,
+        "expected": "½ cup (43g) old-fashioned whole rolled oats",
+        "heading": "Streusel"
+      }
+    ]
   },
   {
     "recipe_id": "9a402ff239206c41",
@@ -1546,7 +2178,24 @@
       "Cool at least 20 minutes, then refrigerate at least 2 hours. Lift out, cut and drizzle with caramel; add flaky salt if desired. Store tightly covered in refrigerator up to 3 days."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "ingredient_headings_by_index": [
+      {
+        "index": 0,
+        "expected": "½ cup (43g) old-fashioned whole rolled oats",
+        "heading": "Streusel"
+      },
+      {
+        "index": 5,
+        "expected": "½ cup (8 tbsp; 113g) unsalted butter, melted",
+        "heading": "Crust"
+      },
+      {
+        "index": 10,
+        "expected": "2 large apples, peeled and thinly sliced (about 2.5 cups or 315g; ¼-inch-thick slices)",
+        "heading": "Apple Filling"
+      }
+    ]
   },
   {
     "recipe_id": "9247f3a9c87f260c",
@@ -1558,7 +2207,19 @@
       "Pour caramel over cooled crust and add optional sea salt. Crumble chilled dough over top and bake 25 to 30 minutes until bubbly and lightly golden. Cool completely before cutting."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "ingredient_headings_by_index": [
+      {
+        "index": 0,
+        "expected": "2 cups salted butter, room temperature",
+        "heading": "Dough"
+      },
+      {
+        "index": 5,
+        "expected": "14 oz soft caramel candies (about 50 individual caramels), unwrapped",
+        "heading": "Caramel Filling"
+      }
+    ]
   },
   {
     "recipe_id": "b55be7621982798c",
@@ -1570,7 +2231,19 @@
     ],
     "needs_review": false,
     "review_notes": [],
-    "title": "Snickerdoodle Bread"
+    "title": "Snickerdoodle Bread",
+    "ingredient_headings_by_index": [
+      {
+        "index": 0,
+        "expected": "1 cup unsalted butter (softened)",
+        "heading": "Loaf"
+      },
+      {
+        "index": 10,
+        "expected": "3 tbsp sugar",
+        "heading": "Cinnamon-Sugar Topping"
+      }
+    ]
   },
   {
     "recipe_id": "a0d7e4fae2d8941d",
@@ -1643,7 +2316,19 @@
     ],
     "needs_review": false,
     "review_notes": [],
-    "title": "Soft Glazed Gingerbread Drop Cookies"
+    "title": "Soft Glazed Gingerbread Drop Cookies",
+    "ingredient_headings_by_index": [
+      {
+        "index": 0,
+        "expected": "1¾ cups all-purpose flour",
+        "heading": "Cookies"
+      },
+      {
+        "index": 11,
+        "expected": "1 cup powdered sugar",
+        "heading": "Glaze"
+      }
+    ]
   },
   {
     "recipe_id": "a7376026d7d50dab",
@@ -1684,7 +2369,24 @@
       "Remove wrap and bake 25-30 minutes until golden. Rest 5 minutes, then invert onto a serving plate."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "ingredient_headings_by_index": [
+      {
+        "index": 0,
+        "expected": "4 tbsp unsalted butter, melted & slightly cooled",
+        "heading": "Dough"
+      },
+      {
+        "index": 8,
+        "expected": "½ cup unsalted butter, melted & slightly cooled",
+        "heading": "Filling"
+      },
+      {
+        "index": 12,
+        "expected": "¼ cup unsalted butter, melted & slightly cooled",
+        "heading": "Sauce"
+      }
+    ]
   },
   {
     "recipe_id": "73718d45ff65e371",
@@ -1740,7 +2442,19 @@
     ],
     "needs_review": false,
     "review_notes": [],
-    "title": "Classic Lemon Bars"
+    "title": "Classic Lemon Bars",
+    "ingredient_headings_by_index": [
+      {
+        "index": 0,
+        "expected": "1 cup (2 sticks / 227 g) unsalted butter ( room temperature)",
+        "heading": "Crust"
+      },
+      {
+        "index": 3,
+        "expected": "4 large eggs (room temperature)",
+        "heading": "Lemon Filling"
+      }
+    ]
   },
   {
     "recipe_id": "01d44f9500537450",
@@ -1754,7 +2468,19 @@
     ],
     "needs_review": false,
     "review_notes": [],
-    "title": "Starbucks-Style Lemon Loaf"
+    "title": "Starbucks-Style Lemon Loaf",
+    "ingredient_headings_by_index": [
+      {
+        "index": 0,
+        "expected": "3 large eggs",
+        "heading": "Loaf"
+      },
+      {
+        "index": 9,
+        "expected": "1 cup confectioners’ sugar",
+        "heading": "Glaze"
+      }
+    ]
   },
   {
     "recipe_id": "8ef2455168f6940c",
@@ -1816,7 +2542,24 @@
     ],
     "needs_review": false,
     "review_notes": [],
-    "title": "French Apple Tart"
+    "title": "French Apple Tart",
+    "ingredient_headings_by_index": [
+      {
+        "index": 0,
+        "expected": "1¼ cups (160g) all-purpose flour",
+        "heading": "Pastry"
+      },
+      {
+        "index": 5,
+        "expected": "3 to 4 apples, I typically use Honey Crisp; use what you like",
+        "heading": "Apple Topping"
+      },
+      {
+        "index": 8,
+        "expected": "1 cup heavy cream",
+        "heading": "Whipped Cream"
+      }
+    ]
   },
   {
     "recipe_id": "3b8274a6b78d66b9",
@@ -1890,7 +2633,19 @@
       "Add remaining salad ingredients. Shake dressing, pour over and toss. Serve immediately or refrigerate until serving."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "ingredient_headings_by_index": [
+      {
+        "index": 0,
+        "expected": "¼ cup vegetable oil",
+        "heading": "Dressing"
+      },
+      {
+        "index": 6,
+        "expected": "12 oz bow tie pasta ((about 4 cups))",
+        "heading": "Salad"
+      }
+    ]
   },
   {
     "recipe_id": "ffe7a303f2d9a1de",
@@ -2055,7 +2810,29 @@
     ],
     "needs_review": false,
     "review_notes": [],
-    "title": "From-Scratch Chicken Pot Pie"
+    "title": "From-Scratch Chicken Pot Pie",
+    "ingredient_headings_by_index": [
+      {
+        "index": 0,
+        "expected": "2½ cups all-purpose flour",
+        "heading": "Crust"
+      },
+      {
+        "index": 5,
+        "expected": "2 chicken breasts (cooked and shredded (about 4-5 cups))",
+        "heading": "Filling"
+      },
+      {
+        "index": 16,
+        "expected": "2 cups water",
+        "heading": "Sauce"
+      },
+      {
+        "index": 24,
+        "expected": "1 tbsp heavy cream ((or whole or 2% milk))",
+        "heading": "Egg Wash"
+      }
+    ]
   },
   {
     "recipe_id": "4f46421ceab585ce",
@@ -2082,7 +2859,19 @@
       "Bake 45 to 50 minutes until biscuits are golden. Cool 5 to 10 minutes before serving. Refrigerate leftovers tightly covered for 3 to 4 days."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "ingredient_headings_by_index": [
+      {
+        "index": 0,
+        "expected": "1 and ½ cups (12 oz) cooked crumbled sausage*",
+        "heading": "Egg Mixture"
+      },
+      {
+        "index": 8,
+        "expected": "2 cups (250g) all-purpose flour (spooned & leveled)",
+        "heading": "Biscuits"
+      }
+    ]
   },
   {
     "recipe_id": "00c98298b6a3abc6",
@@ -2241,7 +3030,19 @@
       "Meanwhile mix soy sauce, rice vinegar, 2 tbsp honey, ginger, garlic and 1/4 tsp red pepper flakes. Add honey or flakes to taste. Pour over chicken and vegetables, toss and serve immediately with cooked brown rice or quinoa."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "ingredient_headings_by_index": [
+      {
+        "index": 0,
+        "expected": "1¼ lb boneless skinless chicken breasts ((about 2 large), cut into bite-sized pieces)",
+        "heading": "Chicken and Vegetables"
+      },
+      {
+        "index": 10,
+        "expected": "¼ cup reduced-sodium soy sauce",
+        "heading": "Sauce"
+      }
+    ]
   },
   {
     "recipe_id": "0c7b85c810e05062",
@@ -2270,7 +3071,19 @@
     ],
     "needs_review": false,
     "review_notes": [],
-    "title": "Chicken, Bacon, and Ranch Penne Bake"
+    "title": "Chicken, Bacon, and Ranch Penne Bake",
+    "ingredient_headings_by_index": [
+      {
+        "index": 0,
+        "expected": "2 tbsp all-purpose flour",
+        "heading": "Alfredo Sauce"
+      },
+      {
+        "index": 7,
+        "expected": "1 lb penne pasta",
+        "heading": "Pasta Bake"
+      }
+    ]
   },
   {
     "recipe_id": "7ba2234ba5c64d7d",
@@ -2474,7 +3287,19 @@
       "Spread pasta in dish and distribute meatballs among it. Pour sauce over and top with Gruyere. Bake about 20 minutes until pasta and meatballs are cooked through and cheese melts. Add parsley if desired."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "ingredient_headings_by_index": [
+      {
+        "index": 0,
+        "expected": "1 lb 90/10 ground beef",
+        "heading": "Meatballs"
+      },
+      {
+        "index": 8,
+        "expected": "1 cup beef broth",
+        "heading": "Sauce and Pasta"
+      }
+    ]
   },
   {
     "recipe_id": "ee2352059848c86d",
@@ -2535,7 +3360,19 @@
     ],
     "needs_review": false,
     "review_notes": [],
-    "title": "Slow Cooker Turkey Breast"
+    "title": "Slow Cooker Turkey Breast",
+    "ingredient_headings_by_index": [
+      {
+        "index": 0,
+        "expected": "4 lb bone in turkey breast (boneless will work, but cooks more quickly)",
+        "heading": "Turkey and Rub"
+      },
+      {
+        "index": 11,
+        "expected": "2 cups drippings from slow cooker (add broth if needed)",
+        "heading": "Gravy"
+      }
+    ]
   },
   {
     "recipe_id": "3a3d8553a0a6207a",
@@ -2688,7 +3525,19 @@
     ],
     "needs_review": false,
     "review_notes": [],
-    "title": "Spinach and Artichoke Stuffed Chicken"
+    "title": "Spinach and Artichoke Stuffed Chicken",
+    "ingredient_headings_by_index": [
+      {
+        "index": 0,
+        "expected": "4 chicken breasts (boneless, skinless)",
+        "heading": "Chicken and Seasoning"
+      },
+      {
+        "index": 7,
+        "expected": "2 oz cream cheese (softened)",
+        "heading": "Filling"
+      }
+    ]
   },
   {
     "recipe_id": "dc577b8842f2638e",
@@ -3135,7 +3984,19 @@
     ],
     "needs_review": false,
     "review_notes": [],
-    "title": "Italian Wedding Soup with Sausage Meatballs"
+    "title": "Italian Wedding Soup with Sausage Meatballs",
+    "ingredient_headings_by_index": [
+      {
+        "index": 0,
+        "expected": "1 lb ground mild Italian sausage",
+        "heading": "Meatballs"
+      },
+      {
+        "index": 8,
+        "expected": "2 tbsp olive oil",
+        "heading": "Soup"
+      }
+    ]
   },
   {
     "recipe_id": "364404997f9cc8fd",
@@ -3187,7 +4048,19 @@
       "Add sauce, chicken and cooked noodles; toss and cook 1 minute until simmering. Serve with desired toppings."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "ingredient_headings_by_index": [
+      {
+        "index": 0,
+        "expected": "8 oz (uncooked) noodles of your choice (I used linguine)",
+        "heading": "Stir-Fry"
+      },
+      {
+        "index": 9,
+        "expected": "½ cup low-sodium soy sauce",
+        "heading": "Kung Pao Sauce"
+      }
+    ]
   },
   {
     "recipe_id": "fb739dab00cba24c",
@@ -3205,15 +4078,16 @@
     "recipe_id": "2c8ac9e157d3ba12",
     "introduction": "Meatloaf baked under mashed potatoes, cheddar and bacon.",
     "directions": [
-      "Heat oven to 375 F and grease a 9 x 13-inch pan. Mix ground beef, onion, garlic, breadcrumbs, Worcestershire, egg, cottage cheese and barbecue sauce. Spread in pan and bake 30 minutes.",
+      "Heat oven to 375 F and grease a 9 x 13-inch pan. Mix ground beef or turkey, onion, garlic, breadcrumbs, Worcestershire, egg, cottage cheese and barbecue sauce. Spread in pan and bake 30 minutes.",
       "Meanwhile boil potatoes until tender and drain. Beat with butter, then sour cream, warm milk, salt and pepper.",
       "Drain excess grease from meatloaf. Spread potatoes over it and top with cheddar and bacon. Bake another 15 minutes until hot and cheese melts."
     ],
     "needs_review": false,
     "review_notes": [],
     "ingredient_corrections": {
-      "1½ lb lean ground beef or turkey": "1½ lb lean ground beef"
-    }
+      "1½ lb lean ground beef or turkey": "1 1/2 lb lean ground beef or turkey"
+    },
+    "total_time_override": "At least 45 min baking, plus preparation"
   },
   {
     "recipe_id": "0e14ce3550a732c8",
@@ -3322,9 +4196,9 @@
     "recipe_id": "0208daf3b25ad681",
     "introduction": "Oat and peanut butter bites with coconut, chocolate and honey.",
     "directions": [
-      "Mix all ingredients thoroughly in a large bowl.",
+      "Mix all ingredients except the optional flaky sea salt thoroughly in a large bowl.",
       "Cover and refrigerate for 1 to 2 hours, until chilled and easier to shape.",
-      "Roll into 1-inch balls. Serve immediately, refrigerate in a sealed container for up to 1 week, or freeze for up to 3 months."
+      "Roll into 1-inch balls. Sprinkle with flaky sea salt if desired. Serve immediately, refrigerate in a sealed container for up to 1 week, or freeze for up to 3 months."
     ],
     "needs_review": false,
     "review_notes": [],
@@ -3373,7 +4247,8 @@
     "needs_review": false,
     "review_notes": [],
     "ingredient_corrections": {
-      "½ tsp salt (or to taste)": "½ tsp salt (optional, or to taste)"
+      "½ tsp salt (or to taste)": "½ tsp salt (optional, or to taste)",
+      "¼ cup maple or pancake sryup ((I used sugar-free lite pancake syrup))": "¼ cup maple or pancake syrup ((I used sugar-free lite pancake syrup))"
     },
     "title": "Pumpkin Chocolate Chip Oatmeal Muffins"
   },
@@ -3621,7 +4496,7 @@
       "Cook brown rice as directed on the package. Heat oven to 350 F.",
       "Put chicken breasts or thighs in a baking pan with 1/2 cup salsa verde. Bake about 25 minutes, until the center reaches 165 F. Rest 10 minutes and shred; leave the oven on.",
       "Grease a 9-by-13-inch dish. Mix rice with another 1/2 cup salsa verde, cream cheese, taco seasoning, black beans or pinto beans and chicken. Season to taste and spread in the dish. Top with cheese.",
-      "Bake about 20 minutes until hot and melted. For a refrigerated make-ahead casserole, bake covered at 350 F for 25 minutes, then uncovered for another 20 minutes until heated through and melted."
+      "Bake about 20 minutes until hot and melted. For a refrigerated make-ahead casserole, bake covered at 350 F for 25 minutes, then uncovered for another 20 minutes until heated through and melted. Garnish with cilantro, avocado and additional salsa verde if desired."
     ],
     "needs_review": false,
     "review_notes": []
@@ -3697,11 +4572,14 @@
     "directions": [
       "Heat olive oil in a skillet over medium-high heat and brown sausage for 3 to 4 minutes.",
       "Transfer sausage, garlic, onion, carrots, celery, beans, oregano and bay leaves to a 6-quart slow cooker. Season with salt and pepper and add chicken broth and 2 cups water.",
-      "Cover and cook on low 7 to 8 hours or high 3 to 4 hours. Stir in spinach until wilted and serve with Parmesan."
+      "Cover and cook on low 7 to 8 hours or high 3 to 4 hours. Remove bay leaves, stir in spinach until wilted and serve with Parmesan."
     ],
     "needs_review": false,
     "review_notes": [],
-    "title": "Slow Cooker Sausage, Spinach, and White Bean Soup"
+    "title": "Slow Cooker Sausage, Spinach, and White Bean Soup",
+    "additional_ingredients": [
+      "2 cups water"
+    ]
   },
   {
     "recipe_id": "643e1fd5fceab106",
@@ -3738,7 +4616,12 @@
     "recipe_id": "c5afc68f6602389d",
     "introduction": "A three-day sourdough method with a Dutch oven bake.",
     "total_time_override": "Three days, including two overnight rests",
-    "additional_ingredients": ["## Starter Feeding (additional to dough)", "1 tbsp active starter", "50 g purified water", "50 g all-purpose flour"],
+    "additional_ingredients": [
+      "## Starter Feeding (additional to dough)",
+      "1 tbsp active starter",
+      "50 g purified water",
+      "50 g all-purpose flour"
+    ],
     "directions": [
       "Day 1: Retain 1 tablespoon active starter and discard the rest. Feed it 50 g purified water and 50 g all-purpose flour; stir, cover loosely and leave at room temperature overnight until bubbly and roughly doubled.",
       "Day 2: Mix 200 g all-purpose flour, 200 g bread flour and 50 g whole wheat flour with 350 g room-temperature purified water until no dry flour remains. Cover and rest at room temperature for 1 hour.",
@@ -3779,7 +4662,10 @@
       "Stir in Worcestershire, chicken, corn, red pepper flakes and salt. Simmer 2 to 3 minutes, then stir in heavy cream and remove from heat."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "ingredient_corrections": {
+      "1 (11-oz) pacakge frozen corn, defrosted": "1 (11-oz) package frozen corn, defrosted"
+    }
   },
   {
     "recipe_id": "6996384d26e82c46",
@@ -3889,7 +4775,19 @@
     ],
     "needs_review": false,
     "review_notes": [],
-    "title": "Thai Cashew Coconut Rice with Ginger-Peanut Sauce"
+    "title": "Thai Cashew Coconut Rice with Ginger-Peanut Sauce",
+    "ingredient_headings_by_index": [
+      {
+        "index": 0,
+        "expected": "1½ cups dry jasmine rice",
+        "heading": "Rice and Vegetables"
+      },
+      {
+        "index": 12,
+        "expected": "⅓ cup natural peanut butter",
+        "heading": "Ginger-Peanut Sauce"
+      }
+    ]
   },
   {
     "recipe_id": "4947069a2ca15685",
@@ -3902,7 +4800,19 @@
     ],
     "needs_review": false,
     "review_notes": [],
-    "title": "Thai Noodle Salad with Peanut Sauce"
+    "title": "Thai Noodle Salad with Peanut Sauce",
+    "ingredient_headings_by_index": [
+      {
+        "index": 0,
+        "expected": "6 oz dry noodles (brown rice noodles, pad thai style rice noodles, soba noodles, linguini)",
+        "heading": "Salad"
+      },
+      {
+        "index": 7,
+        "expected": "5 thin slices ginger- cut across the grain, about the size of a quarter.",
+        "heading": "Peanut Sauce"
+      }
+    ]
   },
   {
     "recipe_id": "1197bae99f3136e9",
@@ -3952,7 +4862,21 @@
     ],
     "needs_review": false,
     "review_notes": [],
-    "title": "Sweet Potato Casserole"
+    "title": "Sweet Potato Casserole",
+    "ingredient_headings_by_index": [
+      {
+        "index": 0,
+        "expected": "½ stick (4 tbsp) unsalted butter, melted, plus more for buttering the baking dish",
+        "heading": "Filling"
+      },
+      {
+        "index": 7,
+        "expected": "½ cup all-purpose flour",
+        "heading": "Pecan Topping"
+      }
+    ],
+    "cook_time_override": "40-50 min, plus time to bring water to a boil",
+    "total_time_override": "Allow time for preparation and cooling, plus 40-50 min cooking"
   },
   {
     "recipe_id": "83bd55a1099dad25",
@@ -4003,7 +4927,19 @@
       "Bake 30 to 45 minutes until tender and lightly caramelized. If desired, broil 2 to 3 minutes while watching closely. Serve warm or at room temperature with basil and flaky salt."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "ingredient_headings_by_index": [
+      {
+        "index": 0,
+        "expected": "1¼ cups (150 g) unbleached all-purpose flour",
+        "heading": "Pastry"
+      },
+      {
+        "index": 4,
+        "expected": "¼ cup (60 mL) extra virgin olive oil",
+        "heading": "Filling"
+      }
+    ]
   },
   {
     "recipe_id": "761e8d9880e808fa",
@@ -4064,7 +5000,19 @@
     ],
     "needs_review": false,
     "review_notes": [],
-    "title": "Asian Quinoa Salad"
+    "title": "Asian Quinoa Salad",
+    "ingredient_headings_by_index": [
+      {
+        "index": 0,
+        "expected": "1 cup quinoa",
+        "heading": "Salad"
+      },
+      {
+        "index": 8,
+        "expected": "¼ cup lite soy sauce or tamari sauce (low sodium)",
+        "heading": "Dressing"
+      }
+    ]
   },
   {
     "recipe_id": "4ac902c87adabbef",
@@ -4075,7 +5023,19 @@
       "Meanwhile whisk sauce ingredients in a saucepan and bring to a boil over medium heat. Reduce heat and simmer 8 to 10 minutes until thickening. Toss with meatballs and serve over brown rice with green onions and sesame seeds."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "ingredient_headings_by_index": [
+      {
+        "index": 0,
+        "expected": "2 lb lean ground turkey",
+        "heading": "Meatballs"
+      },
+      {
+        "index": 7,
+        "expected": "¼ cup Sriracha",
+        "heading": "Sauce"
+      }
+    ]
   },
   {
     "recipe_id": "91d37c019711c641",
@@ -4144,11 +5104,18 @@
     "directions": [
       "Rinse 1/2 cup uncooked quinoa. Combine with 1 cup water and bring to a boil, then reduce heat to low and simmer uncovered about 15 minutes until the water is absorbed. Remove from heat, cover and steam for 10 minutes. Fluff with a fork and let cool. Microwave edamame covered with 1/2 cup water for 5 to 7 minutes, or steam it.",
       "Shred cabbage, chop kale, grate carrot and chop scallions and cilantro. Let quinoa and edamame cool about 10 minutes.",
-      "Whisk or shake dressing ingredients until smooth and adjust seasoning. Toss quinoa, edamame and vegetables with dressing. Top with roasted cashews and red pepper flakes."
+      "Whisk or shake dressing ingredients until smooth and adjust seasoning. Toss quinoa, edamame and vegetables with dressing. Top with roasted cashews and red pepper flakes. Add crispy wonton strips if desired."
     ],
     "needs_review": false,
     "review_notes": [],
-    "title": "Asian Edamame and Peanut Crunch Salad"
+    "title": "Asian Edamame and Peanut Crunch Salad",
+    "ingredient_headings_by_index": [
+      {
+        "index": 9,
+        "expected": "3 tbsp natural creamy peanut butter (preferably unsalted)",
+        "heading": "Peanut Dressing"
+      }
+    ]
   },
   {
     "recipe_id": "58a597b94dd6bd49",
@@ -4156,28 +5123,47 @@
     "directions": [
       "Heat oven to 400 F. Mix turkey, breadcrumbs, egg, soy sauce, ginger, garlic and green onions. Shape into about 25 to 26 one-inch balls and place on a prepared sheet.",
       "Bake 13 to 15 minutes until browned and cooked through.",
-      "Meanwhile bring soy sauce, honey, beef broth, sesame oil, garlic, ginger and pepper to a boil. Reduce heat and simmer about 5 minutes. If needed, stir in a slurry of 1/2 tablespoon cornstarch and 1/2 tablespoon water; add 1/4 to 1/2 teaspoon chili flakes and turn off heat.",
+      "Meanwhile bring soy sauce, honey, beef broth, sesame oil, garlic, ginger and pepper to a boil. Reduce heat and simmer about 5 minutes. If needed, stir in a slurry of 1/2 tablespoon cornstarch and 1/2 tablespoon water; add 1/4 to 1/2 teaspoon chili flakes if desired and turn off heat.",
       "Toss meatballs with sauce. Serve over brown rice with extra sauce, green onions and sesame seeds."
     ],
     "needs_review": false,
     "review_notes": [],
-    "title": "Asian-Glazed Turkey Meatballs"
+    "title": "Asian-Glazed Turkey Meatballs",
+    "ingredient_headings_by_index": [
+      {
+        "index": 0,
+        "expected": "1 lb ground turkey (you could also use ground chicken, pork or beef)",
+        "heading": "Meatballs"
+      },
+      {
+        "index": 8,
+        "expected": "½ cup low-sodium soy sauce",
+        "heading": "Sauce"
+      }
+    ]
   },
   {
     "recipe_id": "d517084e651be2a8",
     "introduction": "Chicken and avocado salad with corn, bacon and dill.",
     "directions": [
       "Dice or shred 2 large cooked chicken breasts and place in a bowl. Peel, pit and dice 2 large avocados and add them.",
-      "Add 1 cup cooked corn, green onion, chopped bacon and fresh dill. Mix the dressing ingredients in a small bowl, drizzle over salad and toss. Serve with optional hard-boiled egg slices."
+      "Add 1 cup cooked corn, chives or green onion, chopped bacon and fresh dill. Mix the dressing ingredients in a small bowl, drizzle over salad and toss. Serve with optional hard-boiled egg slices."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "ingredient_headings_by_index": [
+      {
+        "index": 7,
+        "expected": "3 tbsp lemon juice (freshly squeezed)",
+        "heading": "Dressing"
+      }
+    ]
   },
   {
     "recipe_id": "3f4993f67fdce0b9",
     "introduction": "Sheet-pan teriyaki chicken with vegetables and optional pineapple.",
     "directions": [
-      "For sauce, whisk soy sauce, honey, vinegar, sesame oil, garlic, ginger, cornstarch and water in a saucepan over medium heat. Simmer, stirring frequently, until thick and bubbling; set aside.",
+      "For sauce, whisk coconut aminos (or tamari or soy sauce), honey, vinegar, sesame oil, garlic, ginger, tapioca starch (or the listed alternative) and water in a saucepan over medium heat. Simmer, stirring frequently, until thick and bubbling; set aside.",
       "Heat oven to 400 F and grease or line a sheet pan. Season chicken with salt and pepper. Spoon 1 to 2 spoonfuls of sauce over each breast, reserving at least half the sauce separately for serving; keep it and its utensils away from raw chicken.",
       "Bake chicken about 10 minutes. Remove, glaze and flip chicken, then glaze again. Arrange broccoli, carrots, edamame and optional pineapple around it. Season with pepper, drizzle with 1/4 teaspoon sesame oil and sauce, and toss.",
       "Bake another 15 to 20 minutes until the chicken reaches an internal temperature of 165 F. If needed, remove vegetables first and continue cooking chicken. Slice and serve over rice or quinoa with the reserved clean sauce, green onions and sesame seeds."
@@ -4266,7 +5252,24 @@
     ],
     "needs_review": false,
     "review_notes": [],
-    "title": "Burrata Salad"
+    "title": "Burrata Salad",
+    "ingredient_headings_by_index": [
+      {
+        "index": 0,
+        "expected": "5 oz spring mix",
+        "heading": "Salad"
+      },
+      {
+        "index": 6,
+        "expected": "¼ cup balsamic vinegar",
+        "heading": "Dressing"
+      },
+      {
+        "index": 11,
+        "expected": "6 cups French bread ((or ciabatta, sourdough, etc))",
+        "heading": "Croutons"
+      }
+    ]
   },
   {
     "recipe_id": "0d5d1840d06b99bb",
@@ -4302,7 +5305,8 @@
       "Cool on the sheets for 2 minutes, then transfer the parchment and cookies to wire racks to cool completely."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "servings_override": "About 30 cookies"
   },
   {
     "recipe_id": "1577832c47242b44",
@@ -4359,7 +5363,19 @@
       "Store leftovers in a sealed container in the refrigerator for up to 10 days or in the freezer for 2 months."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "ingredient_headings_by_index": [
+      {
+        "index": 0,
+        "expected": "1 cup old-fashioned rolled oats",
+        "heading": "Oat Base and Topping"
+      },
+      {
+        "index": 7,
+        "expected": "4 tbsp all-natural creamy peanut butter",
+        "heading": "Filling"
+      }
+    ]
   },
   {
     "recipe_id": "5225ea04ed3db421",
@@ -4383,7 +5399,10 @@
       "If desired, top with 1/2 cup grated mozzarella or Colby Jack and garnish with fresh cilantro or green onions."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "ingredient_corrections": {
+      "2 tsp avocado (or olive oil)": "2 tsp avocado oil (or olive oil)"
+    }
   },
   {
     "recipe_id": "ecf2f598b9810cbd",
@@ -5120,8 +6139,16 @@
   {
     "recipe_id": "23f34c5288871075",
     "introduction": "Roasted vegetables and feta over greens with maple balsamic dressing.",
-    "ingredient_headings": {"1 bell pepper, chopped": "Vegetables and Salad"},
-    "ingredient_headings_by_index": [{"index": 10, "expected": "3 tbsp olive oil", "heading": "Dressing"}],
+    "ingredient_headings": {
+      "1 bell pepper, chopped": "Vegetables and Salad"
+    },
+    "ingredient_headings_by_index": [
+      {
+        "index": 10,
+        "expected": "3 tbsp olive oil",
+        "heading": "Dressing"
+      }
+    ],
     "directions": [
       "Heat oven to 400 F. Combine all vegetables except spinach in a large bowl and toss with salad salt, pepper, oregano and olive oil. Spread on a baking sheet and bake 40 minutes.",
       "Stir dressing olive oil, balsamic vinaigrette and maple syrup together in a small bowl.",
