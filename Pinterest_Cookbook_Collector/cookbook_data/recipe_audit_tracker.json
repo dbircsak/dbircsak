@@ -176,18 +176,18 @@
       ],
       "baseline": {
         "captured_at": "2026-12-20",
-        "provenance": "Captured after manual comparison with the existing rendered export; these recipes were not changed since that export.",
-        "recipe_inputs_sha256": "d690a34cc77637dc3df96118d58d6eeb68d1f2e644970fb2f8bd7a37c633746d",
+        "provenance": "Reviewed numbered ingredient notes against cached publisher page; linked audit reports retained.",
+        "recipe_inputs_sha256": "e09b6f1cfb600dffff76322c07690fd7fb5a12da7b23e7317c69ddc4c4efc3c4",
         "source_page_sha256": "77d1b4da0c44feb3a0ea83697e079d8d431bab87ec77e1c1b013d9ce75c2b3b4"
       },
       "findings": [
         {
           "id": "92ce67b8c8a672f9-1",
-          "status": "open",
+          "status": "fixed",
           "priority": "low",
           "summary": "Remove orphaned apple and caramel footnote markers or include applicable notes.",
           "evidence_report": "cookbook_data/recipe_audit_batch_002.md",
-          "resolution": ""
+          "resolution": "2026-12-20: Restored verified publisher guidance as numbered reader notes. Manual cookbook rebuild required."
         }
       ]
     },
@@ -271,18 +271,18 @@
       ],
       "baseline": {
         "captured_at": "2026-12-20",
-        "provenance": "Captured after manual comparison with the existing rendered export; these recipes were not changed since that export.",
-        "recipe_inputs_sha256": "16915d1270f5c0471525c4fe944667b33cbbe32243b93b66451e86178796ea78",
+        "provenance": "Reviewed the specified source-supported corrections; prior audit reports remain evidence.",
+        "recipe_inputs_sha256": "2ef0bdbec2594dd9f1eb3a00519a1e4962c86c8ae6a6017ce030edeef131b62f",
         "source_page_sha256": "6ff2a83f08dfc7be4c271dcae67e328ec67512e16450d4fa39f4dbaaf1736c6a"
       },
       "findings": [
         {
           "id": "571db5851f8cfbec-1",
-          "status": "open",
+          "status": "fixed",
           "priority": "low",
           "summary": "Mark walnuts optional in the ingredient list.",
           "evidence_report": "cookbook_data/recipe_audit_batch_002.md",
-          "resolution": ""
+          "resolution": "2026-12-20: Marked walnuts optional, as indicated by the source directions. Manual cookbook rebuild required."
         }
       ]
     },
@@ -358,8 +358,8 @@
       ],
       "baseline": {
         "captured_at": "2026-12-20",
-        "provenance": "Reviewed ingredient component grouping after this correction; prior linked reports remain evidence.",
-        "recipe_inputs_sha256": "891f64d07966ef02aadeced350497e844986c3ab997e961a6a9974cc0f42b7d4",
+        "provenance": "Reviewed ingredient against cached publisher notes; prior audit reports remain evidence.",
+        "recipe_inputs_sha256": "1d0f04dc0473e85d9886bcd2b3783fe44e0cc69dae23e4c6a3b931d8123800bf",
         "source_page_sha256": "2a76088adee8389d665abd470557859121ecfadcb20c147dacc99b9e69fe4fed"
       },
       "findings": [
@@ -373,11 +373,11 @@
         },
         {
           "id": "9a3d9c621b8de578-2",
-          "status": "open",
+          "status": "fixed",
           "priority": "low",
           "summary": "Resolve omitted blueberry note reference.",
           "evidence_report": "cookbook_data/recipe_audit_batch_003.md",
-          "resolution": ""
+          "resolution": "2026-12-20: Restored frozen-berry guidance. Manual cookbook rebuild required."
         },
         {
           "id": "9a3d9c621b8de578-3",
@@ -398,8 +398,8 @@
       ],
       "baseline": {
         "captured_at": "2026-12-20",
-        "provenance": "Reviewed ingredient component grouping after this correction; prior linked reports remain evidence.",
-        "recipe_inputs_sha256": "58f6d3ba39f817391db15b5f5b6f267294ddc6252320bc1830a2d3a12bd17b78",
+        "provenance": "Reviewed ingredient against cached publisher notes; prior audit reports remain evidence.",
+        "recipe_inputs_sha256": "28dedb48d4c81fcc7bf2463f7e82e61d0d0617f1af4fa841583d808939847e57",
         "source_page_sha256": "d423f37f8cc62ec566013d74911af9ca6474fe95fdb3c8d3a2f10df3b039ecd2"
       },
       "findings": [
@@ -413,11 +413,11 @@
         },
         {
           "id": "cfbed3a230235e5e-2",
-          "status": "open",
+          "status": "fixed",
           "priority": "low",
           "summary": "Resolve orphaned sour cream footnote marker.",
           "evidence_report": "cookbook_data/recipe_audit_batch_003.md",
-          "resolution": ""
+          "resolution": "2026-12-20: Restored the source yogurt choices and removed the footnote marker. Manual cookbook rebuild required."
         },
         {
           "id": "cfbed3a230235e5e-3",
@@ -587,18 +587,18 @@
       ],
       "baseline": {
         "captured_at": "2026-12-20",
-        "provenance": "Manual comparison with cached source and existing rendered cookbook export; recipe unchanged since export.",
-        "recipe_inputs_sha256": "aab0a5f7de96882fafb3a8e8efa9373598ca877d39eaf97261e2f0a3b6f4a7cc",
+        "provenance": "Reviewed ingredient against cached publisher notes; prior audit reports remain evidence.",
+        "recipe_inputs_sha256": "e904eecd82137c15e592afc3a4d8e9053e832f2d0fbd82a9b6fcf9684482bd67",
         "source_page_sha256": "4cbe77e7e0d78bbf752cb025a4228c03db32a3f4fcb47b3a23058bd8da4434c0"
       },
       "findings": [
         {
           "id": "272fd7ada892ee01-1",
-          "status": "open",
+          "status": "fixed",
           "priority": "low",
           "summary": "Resolve buttermilk reference to omitted FAQs.",
           "evidence_report": "cookbook_data/recipe_audit_batch_004.md",
-          "resolution": ""
+          "resolution": "2026-12-20: Restored the source milk and buttermilk alternatives. Manual cookbook rebuild required."
         }
       ]
     },
@@ -699,18 +699,18 @@
       ],
       "baseline": {
         "captured_at": "2026-12-20",
-        "provenance": "Manual comparison with cached source and existing rendered cookbook export; recipe unchanged since export.",
-        "recipe_inputs_sha256": "a6e494ae70a831774266989a05aeaa9c7dd50514d51258caf22e8f6e627dbdf9",
+        "provenance": "Reviewed corrected timing against source and recipe steps; prior audit reports remain evidence.",
+        "recipe_inputs_sha256": "422aaca18acb46a273986fc18b607caf33fb90fd02c05cf867b6f97d976048b0",
         "source_page_sha256": "265c6504db50fd5f27b2515f2ab77c930586e59ad2d10b898c3d6936e03c4467"
       },
       "findings": [
         {
           "id": "417e15a77b4bb801-1",
-          "status": "open",
+          "status": "fixed",
           "priority": "medium",
           "summary": "Correct total time to account for required one-hour chill.",
           "evidence_report": "cookbook_data/recipe_audit_batch_004.md",
-          "resolution": ""
+          "resolution": "2026-12-20: Included the minimum one-hour dough chill. Manual cookbook rebuild required."
         }
       ]
     },
@@ -795,18 +795,18 @@
       ],
       "baseline": {
         "captured_at": "2026-12-20",
-        "provenance": "Manual comparison against saved source and existing rendered cookbook export.",
-        "recipe_inputs_sha256": "4867b4652455b6b24feaf7dc3365d80b4a9fabc1f25aea937fc88517e428bd6e",
+        "provenance": "Reviewed corrected timing against source and recipe steps; prior audit reports remain evidence.",
+        "recipe_inputs_sha256": "936d26b2ced72c1282e67e525af31fecd303c70abb5fea8826e4ac3f1f9073b0",
         "source_page_sha256": "b0b92d6700b6ebc9d0d6f8c18963f669b3cab0cd5a3846e68b10259ed3a10e9e"
       },
       "findings": [
         {
           "id": "1fcba1dab906dd80-1",
-          "status": "open",
+          "status": "fixed",
           "priority": "medium",
           "summary": "Correct total time to include two-hour chill.",
           "evidence_report": "cookbook_data/recipe_audit_batch_005.md",
-          "resolution": ""
+          "resolution": "2026-12-20: Included the minimum two-hour dough chill. Manual cookbook rebuild required."
         },
         {
           "id": "1fcba1dab906dd80-2",
@@ -827,18 +827,18 @@
       ],
       "baseline": {
         "captured_at": "2026-12-20",
-        "provenance": "Manual comparison against saved source and existing rendered cookbook export.",
-        "recipe_inputs_sha256": "81bd250aedf5994c178635390d1ad424e91ea4147840976e7eec6172fc748ec6",
+        "provenance": "Reviewed ingredient against cached publisher notes; prior audit reports remain evidence.",
+        "recipe_inputs_sha256": "2beda636f4a803081745e35839750dac9c470fe9ca9e9dedce7e622863b01641",
         "source_page_sha256": "ffae80902ff441f41f6b8424336c43014869488ea985c770ea65c28a5cbea031"
       },
       "findings": [
         {
           "id": "258a7267cf477b3c-1",
-          "status": "open",
+          "status": "fixed",
           "priority": "low",
           "summary": "Resolve omitted pumpkin pie spice note.",
           "evidence_report": "cookbook_data/recipe_audit_batch_005.md",
-          "resolution": ""
+          "resolution": "2026-12-20: Restored the source spice substitution in addition to the separate cinnamon. Manual cookbook rebuild required."
         }
       ]
     },
@@ -866,18 +866,18 @@
       ],
       "baseline": {
         "captured_at": "2026-12-20",
-        "provenance": "Manual comparison against saved source and existing rendered cookbook export.",
-        "recipe_inputs_sha256": "e4d77e9503c21358a7fe83f254042314065f5d9ea9026e525f8ebb4b2aaa6ce3",
+        "provenance": "Reviewed corrected timing against source and recipe steps; prior audit reports remain evidence.",
+        "recipe_inputs_sha256": "3e211d315525d6fc6821b4b7c3cef4336b5dc2cd24d0696da1f5156191eb7631",
         "source_page_sha256": "b4418e7bee4ee55902286d05ded328bffe4c23c01a0be6cc1dcd41afe8a32505"
       },
       "findings": [
         {
           "id": "fc25370e8aa6a66c-1",
-          "status": "open",
+          "status": "fixed",
           "priority": "medium",
           "summary": "Correct total time to include 30–60 minute chill.",
           "evidence_report": "cookbook_data/recipe_audit_batch_005.md",
-          "resolution": ""
+          "resolution": "2026-12-20: Included the stated dough chilling time. Manual cookbook rebuild required."
         }
       ]
     },
@@ -914,8 +914,8 @@
       ],
       "baseline": {
         "captured_at": "2026-12-20",
-        "provenance": "Reviewed ingredient component grouping after this correction; prior linked reports remain evidence.",
-        "recipe_inputs_sha256": "9add7639af1c790ab4845448f805a307c55ab13090399e8ddc678a2ee5e58e40",
+        "provenance": "Reviewed corrected timing against source and recipe steps; prior audit reports remain evidence.",
+        "recipe_inputs_sha256": "c6ded435c6069ac7e35b1a3d1875b74cc518463bf470d3b5e906630ae198e36a",
         "source_page_sha256": "bfeeb850931b7f14680687a407609e72ea7edb29332ca0fc1b789d7fb089cf8f"
       },
       "findings": [
@@ -929,11 +929,11 @@
         },
         {
           "id": "e6149a96d181651c-2",
-          "status": "open",
+          "status": "fixed",
           "priority": "medium",
           "summary": "Correct total time to include two-hour chill.",
           "evidence_report": "cookbook_data/recipe_audit_batch_005.md",
-          "resolution": ""
+          "resolution": "2026-12-20: Included the minimum ganache chilling period. Manual cookbook rebuild required."
         },
         {
           "id": "e6149a96d181651c-3",
@@ -1001,18 +1001,18 @@
       ],
       "baseline": {
         "captured_at": "2026-12-20",
-        "provenance": "Manual comparison against saved source and existing rendered cookbook export.",
-        "recipe_inputs_sha256": "e48b3777c4842f616842a3d8a705d52fe70951680a79b730c9da78b89c9cd83a",
+        "provenance": "Reviewed corrected timing against source and recipe steps; prior audit reports remain evidence.",
+        "recipe_inputs_sha256": "1d72732ccc8ee1a60fa89af947f117a9546c2d5b0e82a52a4957c6a9e6f8bbd8",
         "source_page_sha256": "60b9866855266af6d86e154877a2d8d4744987312635e1df4bfb1c51c86ee354"
       },
       "findings": [
         {
           "id": "e225a0ba44d1079a-1",
-          "status": "open",
+          "status": "fixed",
           "priority": "medium",
           "summary": "Correct zero cook time; recipe bakes 20 minutes.",
           "evidence_report": "cookbook_data/recipe_audit_batch_005.md",
-          "resolution": ""
+          "resolution": "2026-12-20: Corrected zero cook time to the stated bake. Manual cookbook rebuild required."
         },
         {
           "id": "e225a0ba44d1079a-2",
@@ -1129,18 +1129,18 @@
       ],
       "baseline": {
         "captured_at": "2026-12-20",
-        "provenance": "Manual comparison against saved source and existing rendered cookbook export.",
-        "recipe_inputs_sha256": "f611400fb2814bc2d950dbcb7bf589022d4b04450f1a82641b9f6280a353f749",
+        "provenance": "Reviewed corrected timing against source and recipe steps; prior audit reports remain evidence.",
+        "recipe_inputs_sha256": "0226e36405e169d25804d9946f24a218f8e59c4df4308f8bc8c2ffc7dcaf2e17",
         "source_page_sha256": "f44be1b02912b184171790aefbc78193309a588f73ed0ba901af1a46b71c07ab"
       },
       "findings": [
         {
           "id": "3ee56692d39e3d5e-1",
-          "status": "open",
+          "status": "fixed",
           "priority": "medium",
           "summary": "Correct total time to include overnight refrigeration.",
           "evidence_report": "cookbook_data/recipe_audit_batch_005.md",
-          "resolution": ""
+          "resolution": "2026-12-20: Included the minimum overnight refrigeration and later rises. Manual cookbook rebuild required."
         },
         {
           "id": "3ee56692d39e3d5e-2",
@@ -1208,18 +1208,18 @@
       ],
       "baseline": {
         "captured_at": "2026-12-20",
-        "provenance": "Manual comparison against saved source and existing rendered cookbook export.",
-        "recipe_inputs_sha256": "fdb2f52c89b1ad3bd9f9d15a4d17bf5367f1dac479b0ad6d3744259c89ddddf6",
+        "provenance": "Reviewed source component boundaries and specified corrections; prior audit reports remain evidence.",
+        "recipe_inputs_sha256": "bf758ec9c857d5e6c9ee76aa21de677a9cf64fdedc52ee04459338c2b5c85007",
         "source_page_sha256": "b8c780a5ba1645f2d4bafa06e166958fd9db7cb509424ba9d0fc1d36d678d75c"
       },
       "findings": [
         {
           "id": "0ec5d058b9e17025-1",
-          "status": "open",
+          "status": "fixed",
           "priority": "high",
           "summary": "Restore cookie, frosting and topping ingredient headings.",
           "evidence_report": "cookbook_data/recipe_audit_batch_005.md",
-          "resolution": ""
+          "resolution": "2026-12-20: Added checked ingredient component headings. Manual cookbook rebuild required."
         }
       ]
     },
@@ -1286,18 +1286,18 @@
       ],
       "baseline": {
         "captured_at": "2026-12-20",
-        "provenance": "Manual comparison against saved source and existing rendered cookbook export.",
-        "recipe_inputs_sha256": "0cc210326f9a2b8bfc3fdcd73fc3f05399b61dad66cf3b267028ccb63a8d5248",
+        "provenance": "Reviewed corrected timing against source and recipe steps; prior audit reports remain evidence.",
+        "recipe_inputs_sha256": "90f8997ac45f30a90d494fd9f33c1dd30625e37a06bdb7ca9b705ad38fde0c10",
         "source_page_sha256": "1b7c40dedd68f5be5aad027cccbb78a693740c2561011e3d09655b0ab1ce0600"
       },
       "findings": [
         {
           "id": "fb521342618eb55d-1",
-          "status": "open",
+          "status": "fixed",
           "priority": "medium",
           "summary": "Correct total time to include cooling and chilling.",
           "evidence_report": "cookbook_data/recipe_audit_batch_005.md",
-          "resolution": ""
+          "resolution": "2026-12-20: Included custard cooling and both refrigeration stages. Manual cookbook rebuild required."
         },
         {
           "id": "fb521342618eb55d-2",
@@ -1429,8 +1429,8 @@
       ],
       "baseline": {
         "captured_at": "2026-12-20",
-        "provenance": "Reviewed ingredient component grouping after this correction; prior linked reports remain evidence.",
-        "recipe_inputs_sha256": "af6c4116c7965edbe61b75fd1d7c42b6434f7f27ba58e569fc16654634a478ad",
+        "provenance": "Reviewed corrected timing against source and recipe steps; prior audit reports remain evidence.",
+        "recipe_inputs_sha256": "a5c183b2f88998cf27d62b67961a85579aca4e244313d99e7cbd539fd38d2c0c",
         "source_page_sha256": "55fc291e5f3ecee535a1d2ea6582639180f1f6b55c3d2a6c1dcbc0773daa60a7"
       },
       "findings": [
@@ -1452,11 +1452,11 @@
         },
         {
           "id": "8650e4c42c8c6fa7-3",
-          "status": "open",
+          "status": "fixed",
           "priority": "medium",
           "summary": "Clarify total time includes at least three-hour cooling.",
           "evidence_report": "cookbook_data/recipe_audit_batch_005.md",
-          "resolution": ""
+          "resolution": "2026-12-20: Included dough chilling and the required three-hour cooling. Manual cookbook rebuild required."
         }
       ]
     },
@@ -1493,8 +1493,8 @@
       ],
       "baseline": {
         "captured_at": "2026-12-20",
-        "provenance": "Reviewed ingredient component grouping after this correction; prior linked reports remain evidence.",
-        "recipe_inputs_sha256": "8629adb6f7792dc71fd9a98029346a78c6155150210595bf625f2cb6774c2641",
+        "provenance": "Reviewed numbered ingredient notes against cached publisher page; linked audit reports retained.",
+        "recipe_inputs_sha256": "13299073d2a4aa41333b70c121823fc65050a840c6cfc6dfa319f313367ea901",
         "source_page_sha256": "0e6dd71d6d71a691e92f912b2c121b09f0a72a1f0496974fccd9b2bce55a5cba"
       },
       "findings": [
@@ -1508,11 +1508,11 @@
         },
         {
           "id": "1150385dd00d9f99-2",
-          "status": "open",
+          "status": "fixed",
           "priority": "low",
           "summary": "Resolve omitted buttermilk note.",
           "evidence_report": "cookbook_data/recipe_audit_batch_005.md",
-          "resolution": ""
+          "resolution": "2026-12-20: Restored verified publisher guidance as numbered reader notes. Manual cookbook rebuild required."
         }
       ]
     },
@@ -1707,8 +1707,8 @@
       ],
       "baseline": {
         "captured_at": "2026-12-20",
-        "provenance": "Reviewed ingredient component grouping after this correction; prior linked reports remain evidence.",
-        "recipe_inputs_sha256": "8542d8ceadeecaa37f862a6ed29e6736918ae6239a07c2717dac85584fa07438",
+        "provenance": "Reviewed ingredient against cached publisher notes; prior audit reports remain evidence.",
+        "recipe_inputs_sha256": "d0d2d05273bbf4dc5c36286170d7162278cc63bfbec4b48f053c21c5e4f47c64",
         "source_page_sha256": "1b74f7d4ac299a6efe6982bd132c03cb3c12fdc11b5792a1c8ecbb2851996088"
       },
       "findings": [
@@ -1722,11 +1722,11 @@
         },
         {
           "id": "cfc816fa72fdcf98-2",
-          "status": "open",
+          "status": "fixed",
           "priority": "low",
           "summary": "Resolve omitted milk note.",
           "evidence_report": "cookbook_data/recipe_audit_batch_005.md",
-          "resolution": ""
+          "resolution": "2026-12-20: Restored the source milk alternatives. Manual cookbook rebuild required."
         }
       ]
     },
@@ -1834,18 +1834,18 @@
       ],
       "baseline": {
         "captured_at": "2026-12-20",
-        "provenance": "Manual comparison against cached source and existing rendered cookbook export.",
-        "recipe_inputs_sha256": "9e1eb6052c3ef727996052bf80bc2c565a983a7b7d70d74fcdfc916847e8f429",
+        "provenance": "Reviewed corrected timing against source and recipe steps; prior audit reports remain evidence.",
+        "recipe_inputs_sha256": "98dd4549caec51feeae6ab70cdc13da4bbd9ccfa04d02a50782b348e674c9104",
         "source_page_sha256": "3911817bc302b6a7075561f8a7c21b1b65114b899ac024a43f99a5cf6b453468"
       },
       "findings": [
         {
           "id": "9f51d3bb81d579be-1",
-          "status": "open",
+          "status": "fixed",
           "priority": "medium",
           "summary": "Correct total time to include both one-hour chills.",
           "evidence_report": "cookbook_data/recipe_audit_batch_005.md",
-          "resolution": ""
+          "resolution": "2026-12-20: Included both one-hour refrigeration stages; see directions for freezer alternative. Manual cookbook rebuild required."
         }
       ]
     },
@@ -1921,8 +1921,8 @@
       ],
       "baseline": {
         "captured_at": "2026-12-20",
-        "provenance": "Reviewed ingredient component grouping after this correction; prior linked reports remain evidence.",
-        "recipe_inputs_sha256": "a952f45130ed00285eac267defe9afa2542cdf21e67a380ddd5df521b673282a",
+        "provenance": "Reviewed numbered ingredient notes against cached publisher page; linked audit reports retained.",
+        "recipe_inputs_sha256": "b5d625decfda7ff0c6500b8f1578bb0b45774edb7256a865f2f7271da2c5813a",
         "source_page_sha256": "b2c2b3867e687a74c3887c373e65643f08679589646d8413f02eb8976e077984"
       },
       "findings": [
@@ -1936,11 +1936,11 @@
         },
         {
           "id": "14b735873f55951b-2",
-          "status": "open",
+          "status": "fixed",
           "priority": "low",
           "summary": "Resolve omitted frosting notes.",
           "evidence_report": "cookbook_data/recipe_audit_batch_005.md",
-          "resolution": ""
+          "resolution": "2026-12-20: Restored verified publisher guidance as numbered reader notes. Manual cookbook rebuild required."
         },
         {
           "id": "14b735873f55951b-3",
@@ -2024,8 +2024,8 @@
       ],
       "baseline": {
         "captured_at": "2026-12-20",
-        "provenance": "Reviewed ingredient component grouping after this correction; prior linked reports remain evidence.",
-        "recipe_inputs_sha256": "f7ff7715974dc983e79783edc91014b63c0a88efef0cd2e41e0c5a94e4992b01",
+        "provenance": "Reviewed ingredient against cached publisher notes; prior audit reports remain evidence.",
+        "recipe_inputs_sha256": "41e77ff94756dcf25f88c2b682c08afcc76ef6484ce9a0d9c2afa1ad12f6d56d",
         "source_page_sha256": "20e4aa7459a63e3e38f1a8ee188e0b182b029dc6dba0587bb97676b3c15cb551"
       },
       "findings": [
@@ -2039,19 +2039,19 @@
         },
         {
           "id": "774164329d931ecd-2",
-          "status": "open",
+          "status": "fixed",
           "priority": "low",
           "summary": "Resolve omitted buttermilk note.",
           "evidence_report": "cookbook_data/recipe_audit_batch_005.md",
-          "resolution": ""
+          "resolution": "2026-12-20: Restored the source buttermilk substitution. Manual cookbook rebuild required."
         },
         {
           "id": "774164329d931ecd-3",
-          "status": "open",
+          "status": "fixed",
           "priority": "medium",
           "summary": "Correct cook time to source bake range.",
           "evidence_report": "cookbook_data/recipe_audit_batch_005.md",
-          "resolution": ""
+          "resolution": "2026-12-20: Corrected cook time and total time to include the 17-20 minute bake. Manual cookbook rebuild required."
         }
       ]
     },
@@ -2323,8 +2323,8 @@
       ],
       "baseline": {
         "captured_at": "2026-12-20",
-        "provenance": "Reviewed ingredient component grouping after this correction; prior linked reports remain evidence.",
-        "recipe_inputs_sha256": "bc3818f94cadd738d74946edc08c8a46fa21228850ccd2e489bda36eff422295",
+        "provenance": "Reviewed ingredient against cached publisher notes; prior audit reports remain evidence.",
+        "recipe_inputs_sha256": "38021e59aea5af82dcc68d877cf537c9a810796b6d4449e113735ecb29c8717d",
         "source_page_sha256": "faeb26a4e7e427196ab46dc21942fcae0cdeb7117346585952adf9bae963af23"
       },
       "findings": [
@@ -2338,11 +2338,11 @@
         },
         {
           "id": "de04ecee62fa0cfe-2",
-          "status": "open",
+          "status": "fixed",
           "priority": "low",
           "summary": "Resolve omitted buttermilk substitution note.",
           "evidence_report": "cookbook_data/recipe_audit_batch_005.md",
-          "resolution": ""
+          "resolution": "2026-12-20: Restored the source buttermilk substitution. Manual cookbook rebuild required."
         }
       ]
     },
@@ -2528,18 +2528,18 @@
       ],
       "baseline": {
         "captured_at": "2026-12-20",
-        "provenance": "Manual comparison against cached source and existing rendered cookbook export.",
-        "recipe_inputs_sha256": "0407364c284776d1a6bc8bc8ee6040b5d112607a1d135c689c7f163c16012e45",
+        "provenance": "Reviewed corrected timing against source and recipe steps; prior audit reports remain evidence.",
+        "recipe_inputs_sha256": "4ca2f5db6af4016b9055ae3a6b161a7dd81655b6f88ce83526dc01b941c06748",
         "source_page_sha256": "649454c674aa40ba0c148a607ebed6520dfc0f9cfec028e1b7163b1c09782f1c"
       },
       "findings": [
         {
           "id": "c07af7f3c966af08-1",
-          "status": "open",
+          "status": "fixed",
           "priority": "medium",
           "summary": "Correct total time to include required chilling.",
           "evidence_report": "cookbook_data/recipe_audit_batch_005.md",
-          "resolution": ""
+          "resolution": "2026-12-20: Included chilling and the freezer alternative. Manual cookbook rebuild required."
         },
         {
           "id": "c07af7f3c966af08-2",
@@ -2560,18 +2560,18 @@
       ],
       "baseline": {
         "captured_at": "2026-12-20",
-        "provenance": "Manual comparison against cached source and existing rendered cookbook export.",
-        "recipe_inputs_sha256": "ee47d60f5a66ef28e580464ef30e8d5efa626a05a42f436bc4a73b1782a2aecb",
+        "provenance": "Reviewed the specified source-supported corrections; prior audit reports remain evidence.",
+        "recipe_inputs_sha256": "1fbe933ac34f030cccd027176c9bca16f5a7a62f848fcdd82a0b4e0d93c1b390",
         "source_page_sha256": "3e791d0ad7feb5a2d74ed76b2c2e9488b28582b6a2404b5f1a7cfc7474a42caa"
       },
       "findings": [
         {
           "id": "519335c5714fb770-1",
-          "status": "open",
+          "status": "fixed",
           "priority": "medium",
           "summary": "Restore additional-oats option in mixing directions.",
           "evidence_report": "cookbook_data/recipe_audit_batch_005.md",
-          "resolution": ""
+          "resolution": "2026-12-20: Included the additional-oats alternative in the mixing directions. Manual cookbook rebuild required."
         }
       ]
     },
@@ -2696,8 +2696,8 @@
       ],
       "baseline": {
         "captured_at": "2026-12-20",
-        "provenance": "Reviewed ingredient component grouping after this correction; prior linked reports remain evidence.",
-        "recipe_inputs_sha256": "3a73ecf0a22486b6672c64296ed24ee08c9c03f154ea652045d61c6085637e12",
+        "provenance": "Reviewed the specified source-supported corrections; prior audit reports remain evidence.",
+        "recipe_inputs_sha256": "5cb14dc89861d017e90d9b81e6ed85de59f96923d7a7157d8cb5e3300e0cf7fa",
         "source_page_sha256": "eb4de1e9048ef672d15041dda18a5d0efe385695e95ce3e40d3bcbb86a62fe01"
       },
       "findings": [
@@ -2711,11 +2711,11 @@
         },
         {
           "id": "da48934e0f8a08bb-2",
-          "status": "open",
+          "status": "fixed",
           "priority": "medium",
           "summary": "Correct cook time to source 12–15 minute range.",
           "evidence_report": "cookbook_data/recipe_audit_batch_005.md",
-          "resolution": ""
+          "resolution": "2026-12-20: Corrected bake time and estimated total based on source directions. Manual cookbook rebuild required."
         }
       ]
     },
@@ -2743,8 +2743,8 @@
       ],
       "baseline": {
         "captured_at": "2026-12-20",
-        "provenance": "Reviewed ingredient component grouping after this correction; prior linked reports remain evidence.",
-        "recipe_inputs_sha256": "456546412acbef9d0d58ae71ddb311822193b67a962aca1115b231ec7ed139c6",
+        "provenance": "Reviewed numbered ingredient notes against cached publisher page; linked audit reports retained.",
+        "recipe_inputs_sha256": "491f05cfdd63efed695c0cf8aa51d4ed34d94fb944151e2c1dfdbaf832da8dca",
         "source_page_sha256": "1386989521d2f569424f7a8897b1817406513097cb8cf83ff34955eda47fabac"
       },
       "findings": [
@@ -2758,11 +2758,11 @@
         },
         {
           "id": "68b65791e52650fc-2",
-          "status": "open",
+          "status": "fixed",
           "priority": "low",
           "summary": "Resolve omitted pumpkin note reference.",
           "evidence_report": "cookbook_data/recipe_audit_batch_005.md",
-          "resolution": ""
+          "resolution": "2026-12-20: Restored verified publisher guidance as numbered reader notes. Manual cookbook rebuild required."
         }
       ]
     },
@@ -2823,8 +2823,8 @@
       ],
       "baseline": {
         "captured_at": "2026-12-20",
-        "provenance": "Reviewed ingredient component grouping after this correction; prior linked reports remain evidence.",
-        "recipe_inputs_sha256": "0678df9a56edb9ca5221cdd90f28fa4c185763e36a0a4c797285c874bcad53e7",
+        "provenance": "Reviewed numbered ingredient notes against cached publisher page; linked audit reports retained.",
+        "recipe_inputs_sha256": "bf58fcb0fbc46225513ab30cc90e87c9fdc22882d6a9c022781b984061df692d",
         "source_page_sha256": "f2000ccdc315ea2f9af73ffb558d66df0bfd3616305b25d66ff41217cb82f3b3"
       },
       "findings": [
@@ -2838,11 +2838,11 @@
         },
         {
           "id": "31aeba08e0ec43a6-2",
-          "status": "open",
+          "status": "fixed",
           "priority": "low",
           "summary": "Resolve omitted fruit note markers.",
           "evidence_report": "cookbook_data/recipe_audit_batch_005.md",
-          "resolution": ""
+          "resolution": "2026-12-20: Restored verified publisher guidance as numbered reader notes. Manual cookbook rebuild required."
         }
       ]
     },
@@ -3078,18 +3078,18 @@
       ],
       "baseline": {
         "captured_at": "2026-12-20",
-        "provenance": "Manual comparison against cached source and existing rendered cookbook export.",
-        "recipe_inputs_sha256": "6a05f9ea0b2be0c92762e71713b427f8138b6bbc40c0fe815135a374672241eb",
+        "provenance": "Reviewed numbered ingredient notes against cached publisher page; linked audit reports retained.",
+        "recipe_inputs_sha256": "fb82cf5ccdcd5a16ea956cac6aa1e02a2344d4631e423b6b9fd151d8a23235f1",
         "source_page_sha256": "089f8eff4d3e86dcceff81926a575e8783692db60840fa84682fe77e362843f3"
       },
       "findings": [
         {
           "id": "01d68ca7c23c807c-1",
-          "status": "open",
+          "status": "fixed",
           "priority": "low",
           "summary": "Resolve omitted almond-extract note.",
           "evidence_report": "cookbook_data/recipe_audit_batch_005.md",
-          "resolution": ""
+          "resolution": "2026-12-20: Restored verified publisher guidance as numbered reader notes. Manual cookbook rebuild required."
         }
       ]
     },
@@ -3102,8 +3102,8 @@
       ],
       "baseline": {
         "captured_at": "2026-12-20",
-        "provenance": "Reviewed ingredient component grouping after this correction; prior linked reports remain evidence.",
-        "recipe_inputs_sha256": "9f3ac92d22ebc84a301fd94e19b0560b4f877f94c6eb6054f727b6ca20060fef",
+        "provenance": "Reviewed corrected timing against source and recipe steps; prior audit reports remain evidence.",
+        "recipe_inputs_sha256": "a523018f64c20d7667f65ee0f2ced226b95837cc7eaf779f59a760a545282d50",
         "source_page_sha256": "0cedc689a36fbae43306bd416615cbd4387aa85a9e5e68180bcb43eaa76c6a03"
       },
       "findings": [
@@ -3117,11 +3117,11 @@
         },
         {
           "id": "d9ddd4b812374b8c-2",
-          "status": "open",
+          "status": "fixed",
           "priority": "medium",
           "summary": "Correct total time to include two-hour chill.",
           "evidence_report": "cookbook_data/recipe_audit_batch_005.md",
-          "resolution": ""
+          "resolution": "2026-12-20: Included minimum dough chilling. Manual cookbook rebuild required."
         },
         {
           "id": "d9ddd4b812374b8c-3",
@@ -3276,8 +3276,8 @@
       ],
       "baseline": {
         "captured_at": "2026-12-20",
-        "provenance": "Reviewed ingredient component grouping after this correction; prior linked reports remain evidence.",
-        "recipe_inputs_sha256": "0da8e66f086890794075c3335881c2c4dea618a4427bfae5604b006af7fb109e",
+        "provenance": "Reviewed the specified source-supported corrections; prior audit reports remain evidence.",
+        "recipe_inputs_sha256": "669e7cca8c7e6666b61b8aeab8d9f4a1081cc406c515ad593ad7e9a12d072e9b",
         "source_page_sha256": "a45367cf6e0839f198fd2f9a74a17d25a869c0775add7d4e2b3ae82600160e32"
       },
       "findings": [
@@ -3291,19 +3291,19 @@
         },
         {
           "id": "d3bdf09bcc820f74-2",
-          "status": "open",
+          "status": "fixed",
           "priority": "medium",
           "summary": "Correct total time to include two-hour chill.",
           "evidence_report": "cookbook_data/recipe_audit_batch_005.md",
-          "resolution": ""
+          "resolution": "2026-12-20: Included the two-hour chill in the total time. Manual cookbook rebuild required."
         },
         {
           "id": "d3bdf09bcc820f74-3",
-          "status": "open",
+          "status": "fixed",
           "priority": "low",
           "summary": "Add powdered sugar garnish to ingredients.",
           "evidence_report": "cookbook_data/recipe_audit_batch_005.md",
-          "resolution": ""
+          "resolution": "2026-12-20: Added confectioners sugar for the garnish specified in the source directions. Manual cookbook rebuild required."
         }
       ]
     },
@@ -3638,18 +3638,18 @@
       ],
       "baseline": {
         "captured_at": "2026-12-20",
-        "provenance": "Manual comparison against cached source and existing rendered cookbook export.",
-        "recipe_inputs_sha256": "14230a8be3521d1c2e6a83d64e88bee9b9fb00761f80f97a34f151380a2816a7",
+        "provenance": "Reviewed the specified source-supported corrections; prior audit reports remain evidence.",
+        "recipe_inputs_sha256": "fd4fc4129e8c6037d4262a57321c585af690bda18f57a03c863a9c662521e2a0",
         "source_page_sha256": "21599392953849d900ddbad395508a7ce0b98483d6f0bd0bcdd4f53e7667859c"
       },
       "findings": [
         {
           "id": "f1afbb2367f3b4bf-1",
-          "status": "open",
+          "status": "fixed",
           "priority": "low",
           "summary": "List salt and pepper used in directions.",
           "evidence_report": "cookbook_data/recipe_audit_batch_006.md",
-          "resolution": ""
+          "resolution": "2026-12-20: Listed the salt and pepper used to season the salmon. Manual cookbook rebuild required."
         }
       ]
     },
@@ -3757,18 +3757,18 @@
       ],
       "baseline": {
         "captured_at": "2026-12-20",
-        "provenance": "Manual comparison against cached source and existing rendered cookbook export.",
-        "recipe_inputs_sha256": "cb7da4ef103bcf746b576dc99cf213338cd78a30b9cbb8935f75d3edcb9bf74e",
+        "provenance": "Reviewed the specified source-supported corrections; prior audit reports remain evidence.",
+        "recipe_inputs_sha256": "d004b6998c0f08facc0f1d50008569ff5c9a65a4f36ac858d56eb6aa0fa64a8d",
         "source_page_sha256": "63f1cb4e317e18fd2da2781f262dde339b16bd2563c1a666aeefa068701340a3"
       },
       "findings": [
         {
           "id": "4c52235c5b27039c-1",
-          "status": "open",
+          "status": "fixed",
           "priority": "medium",
           "summary": "Add instruction to remove bay leaves before serving.",
           "evidence_report": "cookbook_data/recipe_audit_batch_006.md",
-          "resolution": ""
+          "resolution": "2026-12-20: Added removal of the bay leaves before filling the pie. Manual cookbook rebuild required."
         }
       ]
     },
@@ -3941,8 +3941,8 @@
       ],
       "baseline": {
         "captured_at": "2026-12-20",
-        "provenance": "Reviewed ingredient component grouping after this correction; prior linked reports remain evidence.",
-        "recipe_inputs_sha256": "de867e11ea95026e51d30f0c474ae08b461fa1f769a19880ae17f2cda7e63239",
+        "provenance": "Reviewed source meat and butter notes and moved them into numbered reader-facing notes; previous reports and resolutions retained.",
+        "recipe_inputs_sha256": "82fbcd8850c20baf94a0174129f307ebe0721b2cb44e94fe16143b6d22888ba5",
         "source_page_sha256": "66633bfee14b2afa2b4d44c3ff08d59767bd6ebe2b6db5b0675dde49c303f75c"
       },
       "findings": [
@@ -3956,11 +3956,11 @@
         },
         {
           "id": "66ca76d4a37302ba-2",
-          "status": "open",
+          "status": "fixed",
           "priority": "low",
           "summary": "Resolve omitted sausage and butter notes.",
           "evidence_report": "cookbook_data/recipe_audit_batch_006.md",
-          "resolution": ""
+          "resolution": "2026-12-20: Restored the meat alternatives and pre-cooking instruction, and clarified the divided butter. Manual cookbook rebuild required."
         },
         {
           "id": "66ca76d4a37302ba-3",
@@ -4145,8 +4145,8 @@
       ],
       "baseline": {
         "captured_at": "2026-12-20",
-        "provenance": "Manual comparison against cached source and existing rendered cookbook export.",
-        "recipe_inputs_sha256": "b66f7e2e408a04890da957db3511c67b32f762d3004e97ffc067823c576d1aab",
+        "provenance": "Reviewed numbered ingredient notes against cached publisher page; linked audit reports retained.",
+        "recipe_inputs_sha256": "a296e6c7153cfa464475fb945f146200aea6a0b27d07a9b0faa31ab10adf9968",
         "source_page_sha256": "7e46a475ebd89ac9506e27f462e5d606861d384a89b3710ed31b2050154f1c2a"
       },
       "findings": [
@@ -4160,11 +4160,11 @@
         },
         {
           "id": "264701b24e4c3c18-2",
-          "status": "open",
+          "status": "fixed",
           "priority": "low",
           "summary": "Resolve omitted sausage note.",
           "evidence_report": "cookbook_data/recipe_audit_batch_006.md",
-          "resolution": ""
+          "resolution": "2026-12-20: Restored verified publisher guidance as numbered reader notes. Manual cookbook rebuild required."
         }
       ]
     },
@@ -4554,26 +4554,26 @@
       ],
       "baseline": {
         "captured_at": "2026-12-20",
-        "provenance": "Manual comparison against cached source and existing rendered cookbook export.",
-        "recipe_inputs_sha256": "be8672690b3f94d75ba013f10dee100eb35658f7aace1742f9739c3aaae69337",
+        "provenance": "Reviewed numbered ingredient notes against cached publisher page; linked audit reports retained.",
+        "recipe_inputs_sha256": "941da0f7a0b7234078c9f316dd1a361fcbd1975692392ada6af955097d69784d",
         "source_page_sha256": "05661cd19e5bdf2c746f4be7a574d8b6d58f8440d1630e7bb1d94c9f0645547e"
       },
       "findings": [
         {
           "id": "624ce3a72e5d67ac-1",
-          "status": "open",
+          "status": "fixed",
           "priority": "low",
           "summary": "Explicitly include coconut milk option in directions.",
           "evidence_report": "cookbook_data/recipe_audit_batch_006.md",
-          "resolution": ""
+          "resolution": "2026-12-20: Restored the coconut milk option in the cooking directions. Manual cookbook rebuild required."
         },
         {
           "id": "624ce3a72e5d67ac-2",
-          "status": "open",
+          "status": "fixed",
           "priority": "low",
           "summary": "Resolve omitted Italian-seasoning note.",
           "evidence_report": "cookbook_data/recipe_audit_batch_006.md",
-          "resolution": ""
+          "resolution": "2026-12-20: Restored verified publisher guidance as numbered reader notes. Manual cookbook rebuild required."
         }
       ]
     },
@@ -4634,8 +4634,8 @@
       ],
       "baseline": {
         "captured_at": "2026-12-20",
-        "provenance": "Reviewed ingredient component grouping after this correction; prior linked reports remain evidence.",
-        "recipe_inputs_sha256": "40c3dd343db406cf860407bca9252a6d9346460a03040212f0587a570a0bd614",
+        "provenance": "Reviewed the specified source-supported corrections; prior audit reports remain evidence.",
+        "recipe_inputs_sha256": "9bb0f0da3ac78c7a44782f553605e0c5099ba472338d5a81ba71081c527ecc78",
         "source_page_sha256": "8bac116eca3fdd2e0b64585056e9b552f6fcb2d09ca11c8887e5370fcedd8239"
       },
       "findings": [
@@ -4649,11 +4649,11 @@
         },
         {
           "id": "f5c16e4ed9d162f2-2",
-          "status": "open",
+          "status": "fixed",
           "priority": "low",
           "summary": "Add one tablespoon olive oil to ingredients.",
           "evidence_report": "cookbook_data/recipe_audit_batch_006.md",
-          "resolution": ""
+          "resolution": "2026-12-20: Added the olive oil used for browning the meatballs. Manual cookbook rebuild required."
         },
         {
           "id": "f5c16e4ed9d162f2-3",
@@ -4849,18 +4849,18 @@
       ],
       "baseline": {
         "captured_at": "2026-12-20",
-        "provenance": "Manual comparison against cached source and existing rendered cookbook export.",
-        "recipe_inputs_sha256": "52c7b1f970568f26b2d674d3bb9cd3dd74bd49f4798d29ec962631fa2c34e068",
+        "provenance": "Reviewed numbered ingredient notes against cached publisher page; linked audit reports retained.",
+        "recipe_inputs_sha256": "78d36207055fbb631d17cc9ea8f3099af8d9bf2ad91681a8f32e6408ddce2e96",
         "source_page_sha256": "34161ac88cb9fc604d6ceaaedbd8d6412d4e025f8051ee82e07c303db082daa8"
       },
       "findings": [
         {
           "id": "917cff44a9fb6db5-1",
-          "status": "open",
+          "status": "fixed",
           "priority": "low",
           "summary": "Resolve omitted cranberry note.",
           "evidence_report": "cookbook_data/recipe_audit_batch_006.md",
-          "resolution": ""
+          "resolution": "2026-12-20: Restored verified publisher guidance as numbered reader notes. Manual cookbook rebuild required."
         }
       ]
     },
@@ -4873,18 +4873,18 @@
       ],
       "baseline": {
         "captured_at": "2026-12-20",
-        "provenance": "Manual comparison against cached source and existing rendered cookbook export.",
-        "recipe_inputs_sha256": "a8fe74c2636c00d2b402c0c83085d48740a8a8a1180d64a83281b0065064aa1e",
+        "provenance": "Reviewed the specified source-supported corrections; prior audit reports remain evidence.",
+        "recipe_inputs_sha256": "e90d783a4d9510f9c0fccf4647b31e2b0947cd503f24030f51adaff522c62271",
         "source_page_sha256": "e04c84f1be53c0ec564b3d74b6c7dca46593904647b507c2530d5604e84b986e"
       },
       "findings": [
         {
           "id": "b734f22697629931-1",
-          "status": "open",
+          "status": "fixed",
           "priority": "medium",
           "summary": "Correct zero-minute cook time.",
           "evidence_report": "cookbook_data/recipe_audit_batch_006.md",
-          "resolution": ""
+          "resolution": "2026-12-20: Corrected zero cook time using the 40-45 minute bake, with optional broiling. Manual cookbook rebuild required."
         },
         {
           "id": "b734f22697629931-2",
@@ -5008,26 +5008,26 @@
       ],
       "baseline": {
         "captured_at": "2026-12-20",
-        "provenance": "Manual comparison against cached source and existing rendered cookbook export.",
-        "recipe_inputs_sha256": "c50c1ac78e1933109d4580d65ba7e616ed705194c442cea20ee0cb4660ed12b9",
+        "provenance": "Reviewed the specified source-supported corrections; prior audit reports remain evidence.",
+        "recipe_inputs_sha256": "788af77aa6681ca60f4e899290682c57155b93fc9b64a6aa80e8bc8f0522f146",
         "source_page_sha256": "86ca1642d02ee36e969af3faaa1ecade12424cb65dc5ba5ed4f1e49ef65849e2"
       },
       "findings": [
         {
           "id": "644ef7f608298d52-1",
-          "status": "open",
+          "status": "fixed",
           "priority": "medium",
           "summary": "Add 2 1/2 cups water to ingredient list after confirming source.",
           "evidence_report": "cookbook_data/recipe_audit_batch_006.md",
-          "resolution": ""
+          "resolution": "2026-12-20: Added the 2 1/2 cups of water specified in the source directions. Manual cookbook rebuild required."
         },
         {
           "id": "644ef7f608298d52-2",
-          "status": "open",
+          "status": "fixed",
           "priority": "medium",
           "summary": "Correct displayed cook time to 20–30 minutes.",
           "evidence_report": "cookbook_data/recipe_audit_batch_006.md",
-          "resolution": ""
+          "resolution": "2026-12-20: Corrected bake time to the source directions. Manual cookbook rebuild required."
         }
       ]
     },
@@ -5118,18 +5118,18 @@
       ],
       "baseline": {
         "captured_at": "2026-12-20",
-        "provenance": "Manual comparison against cached source and existing rendered cookbook export.",
-        "recipe_inputs_sha256": "8e1ba1e73055c12f02986089d59835f8606474b5c57bb24cf74f56dc13a34a79",
+        "provenance": "Reviewed source component boundaries and specified corrections; prior audit reports remain evidence.",
+        "recipe_inputs_sha256": "bb2fa049d5cf2b95ca62e094aedd2bf580c8cc4cf6ee9207f202d464d9a7e8b1",
         "source_page_sha256": "4f84eabd1e2bc9514d353c569c4c6cf6a36a7dc917bc26b3bfeef75a8d0192f0"
       },
       "findings": [
         {
           "id": "259608fe45ef0ab5-1",
-          "status": "open",
+          "status": "fixed",
           "priority": "medium",
           "summary": "Restore salad and dressing ingredient headings.",
           "evidence_report": "cookbook_data/recipe_audit_batch_006.md",
-          "resolution": ""
+          "resolution": "2026-12-20: Added checked ingredient component headings. Manual cookbook rebuild required."
         }
       ]
     },
@@ -5157,18 +5157,18 @@
       ],
       "baseline": {
         "captured_at": "2026-12-20",
-        "provenance": "Manual comparison against cached source and existing rendered cookbook export.",
-        "recipe_inputs_sha256": "9492bd144867fa25ca2b57ee646e5748f3357fb76f208ce3946ad7f2be169c5e",
+        "provenance": "Reviewed source component boundaries and specified corrections; prior audit reports remain evidence.",
+        "recipe_inputs_sha256": "b9e9688b10431c381d2347999039f8c30ee5e72e4395582440b4028fd934a5a8",
         "source_page_sha256": "a2fcc7bcb5eb49b687ccefbd849f92ceb72e9063655339cf2888bfd7883bd5d2"
       },
       "findings": [
         {
           "id": "9fde33587b6f4e22-1",
-          "status": "open",
+          "status": "fixed",
           "priority": "medium",
           "summary": "Restore custard and crumb-topping ingredient headings.",
           "evidence_report": "cookbook_data/recipe_audit_batch_006.md",
-          "resolution": ""
+          "resolution": "2026-12-20: Added checked ingredient component headings. Manual cookbook rebuild required."
         }
       ]
     },
@@ -5228,18 +5228,18 @@
       ],
       "baseline": {
         "captured_at": "2026-12-20",
-        "provenance": "Manual comparison against cached source and existing rendered cookbook export.",
-        "recipe_inputs_sha256": "1f5fdb92e4c4eab43c76769a8d1f3f1e30cd3654a8a89bd5daafe9e4ccfad5bb",
+        "provenance": "Reviewed source component boundaries and specified corrections; prior audit reports remain evidence.",
+        "recipe_inputs_sha256": "bc55c3b27d4f17208e0a0f95f857fc6543105251afb1aa0aa0d92db0c9bd7922",
         "source_page_sha256": "ae80f0836eb8c99c4490f4ce1b7d048dc5d93f523301ade4d3d33c10fafa7ea5"
       },
       "findings": [
         {
           "id": "f8a41f4e11ed6376-1",
-          "status": "open",
+          "status": "fixed",
           "priority": "high",
           "summary": "Restore doughnut and glaze ingredient headings.",
           "evidence_report": "cookbook_data/recipe_audit_batch_006.md",
-          "resolution": ""
+          "resolution": "2026-12-20: Added checked ingredient component headings. Manual cookbook rebuild required."
         }
       ]
     },
@@ -5379,18 +5379,18 @@
       ],
       "baseline": {
         "captured_at": "2026-12-20",
-        "provenance": "Manual comparison against cached source and existing rendered cookbook export.",
-        "recipe_inputs_sha256": "eb61fde74d4e00a069934c5b1ca6faabc90472b772ce84ae4f6a69f1e065b138",
+        "provenance": "Reviewed the specified source-supported corrections; prior audit reports remain evidence.",
+        "recipe_inputs_sha256": "ceb69e8c3cf26bf577e0647a0652807a39c7e583a79dca704123e6a4295da7b2",
         "source_page_sha256": "2660bc99a144f248bf64dfbefe7ccfec2cbf710db41ad1b001b01d0042db0f03"
       },
       "findings": [
         {
           "id": "821cfad0fc976dcf-1",
-          "status": "open",
+          "status": "fixed",
           "priority": "medium",
           "summary": "Clarify pasta quantity is measured after cooking.",
           "evidence_report": "cookbook_data/recipe_audit_batch_006.md",
-          "resolution": ""
+          "resolution": "2026-12-20: Clarified that the measured 3 cups of pasta are cooked. Manual cookbook rebuild required."
         }
       ]
     },
@@ -5427,18 +5427,18 @@
       ],
       "baseline": {
         "captured_at": "2026-12-20",
-        "provenance": "Manual comparison against cached source and existing rendered cookbook export; recovered page text checked where stated.",
-        "recipe_inputs_sha256": "f3a672ce5b5b6a4789073071320e6b7ad8f6ed1d53ef050f9fdb76b60bd53c2a",
+        "provenance": "Reviewed source component boundaries and specified corrections; prior audit reports remain evidence.",
+        "recipe_inputs_sha256": "aab51ce0c8d126650c67da26dc9709157a091ac33742b34225e72080bc2d438e",
         "source_page_sha256": "00ce233a65f6337d7fe98a9130c5522a5e2f2d79ab32f84b1afc4a80c68fd477"
       },
       "findings": [
         {
           "id": "bb761ba63f190278-1",
-          "status": "open",
+          "status": "fixed",
           "priority": "medium",
           "summary": "Restore marinade and slaw ingredient headings.",
           "evidence_report": "cookbook_data/recipe_audit_batch_006.md",
-          "resolution": ""
+          "resolution": "2026-12-20: Added checked ingredient component headings. Manual cookbook rebuild required."
         },
         {
           "id": "bb761ba63f190278-2",
@@ -5459,18 +5459,18 @@
       ],
       "baseline": {
         "captured_at": "2026-12-20",
-        "provenance": "Manual comparison against cached source and existing rendered cookbook export; recovered page text checked where stated.",
-        "recipe_inputs_sha256": "a78a543c8e81c25f25d91c3f00610a1010dc0b1145ad85b903aada0bd818a193",
+        "provenance": "Reviewed source component boundaries and specified corrections; prior audit reports remain evidence.",
+        "recipe_inputs_sha256": "b7b0a0e09fe4b0d554923097599a1b3c31a08edbda237eb52477a92d2b71015d",
         "source_page_sha256": "a2440613cd7ba6c378b79f38c5f1eab154a17bf1ec845ad8214e4a2552e9cf31"
       },
       "findings": [
         {
           "id": "e759b6612445eff9-1",
-          "status": "open",
+          "status": "fixed",
           "priority": "medium",
           "summary": "Restore chicken marinade and rice ingredient headings.",
           "evidence_report": "cookbook_data/recipe_audit_batch_006.md",
-          "resolution": ""
+          "resolution": "2026-12-20: Added checked ingredient component headings. Manual cookbook rebuild required."
         },
         {
           "id": "e759b6612445eff9-2",
@@ -5677,18 +5677,18 @@
       ],
       "baseline": {
         "captured_at": "2026-12-20",
-        "provenance": "Manual comparison against cached source and existing rendered cookbook export.",
-        "recipe_inputs_sha256": "be152138f0b260ec1f5fac8b002e902ba003aee04f7f3fdac55228a35f0654cb",
+        "provenance": "Reviewed source component boundaries and specified corrections; prior audit reports remain evidence.",
+        "recipe_inputs_sha256": "b48d6315d5726b543152809682a1e935dd569ccc22e80baadcab10e3a418ebd3",
         "source_page_sha256": "9e7e485ea26ee911ac8fdd02d98525669abf35074898937d49fe732458c6a064"
       },
       "findings": [
         {
           "id": "59efcc7fa8f404b1-1",
-          "status": "open",
+          "status": "fixed",
           "priority": "medium",
           "summary": "Restore meatball and sauce ingredient headings.",
           "evidence_report": "cookbook_data/recipe_audit_batch_006.md",
-          "resolution": ""
+          "resolution": "2026-12-20: Added checked ingredient component headings. Manual cookbook rebuild required."
         },
         {
           "id": "59efcc7fa8f404b1-2",
@@ -5781,18 +5781,18 @@
       ],
       "baseline": {
         "captured_at": "2026-12-20",
-        "provenance": "Manual comparison against cached source and existing rendered cookbook export.",
-        "recipe_inputs_sha256": "2a005d57d5483ed2eb3bafec65fc1bc3e6418b2db71172f7442c2f8f5859aec9",
+        "provenance": "Reviewed source component boundaries and specified corrections; prior audit reports remain evidence.",
+        "recipe_inputs_sha256": "63659786601ff8109a5067e491675f3beecb7baf1c1e5268de8c3378c9c3a1f0",
         "source_page_sha256": "729f5f93c2c1a08a2a824271d9a9b85a144726bc40bc6e0085103e1bc2a0901a"
       },
       "findings": [
         {
           "id": "6173a0812e9dfecc-1",
-          "status": "open",
+          "status": "fixed",
           "priority": "high",
           "summary": "Restore dough and baking-soda topping headings.",
           "evidence_report": "cookbook_data/recipe_audit_batch_007.md",
-          "resolution": ""
+          "resolution": "2026-12-20: Added checked ingredient component headings. Manual cookbook rebuild required."
         },
         {
           "id": "6173a0812e9dfecc-2",
@@ -5813,18 +5813,18 @@
       ],
       "baseline": {
         "captured_at": "2026-12-20",
-        "provenance": "Manual comparison against cached source and existing rendered cookbook export.",
-        "recipe_inputs_sha256": "3d6fc728d5de133e63527385f36aadbfbb0426e72fee94c3f50e56a1b252042f",
+        "provenance": "Reviewed source component boundaries and specified corrections; prior audit reports remain evidence.",
+        "recipe_inputs_sha256": "f63460b2217d56935bc808e6d031c861b9724ec31032521c13dfe35e9dcdf256",
         "source_page_sha256": "0a7d1ba9f1d3894ea84e58c3a3c657708e0833c7e8c85e2380d53b8fdac9eeb5"
       },
       "findings": [
         {
           "id": "21b5bde758d5959e-1",
-          "status": "open",
+          "status": "fixed",
           "priority": "high",
           "summary": "Restore poolish and dough ingredient headings.",
           "evidence_report": "cookbook_data/recipe_audit_batch_007.md",
-          "resolution": ""
+          "resolution": "2026-12-20: Added checked ingredient component headings. Manual cookbook rebuild required."
         },
         {
           "id": "21b5bde758d5959e-2",
@@ -6120,18 +6120,18 @@
       ],
       "baseline": {
         "captured_at": "2026-12-20",
-        "provenance": "Manual comparison against cached source and existing rendered cookbook export.",
-        "recipe_inputs_sha256": "5621b4edd1c66e16969d5386bb7eb6f8af9bbb9837a0b1953974d9b56e3b21c1",
+        "provenance": "Reviewed corrected timing against source and recipe steps; prior audit reports remain evidence.",
+        "recipe_inputs_sha256": "7ff87afc534bf84d1a8a345eddffed2aace9e57cf80fd93f7c6afab74d01c01b",
         "source_page_sha256": "66e725d33aa386e698eb29ce10a69755d1d83e0a90a58a564d3b0bf3ab95d814"
       },
       "findings": [
         {
           "id": "a439d9dcdfd0bae8-1",
-          "status": "open",
+          "status": "fixed",
           "priority": "medium",
           "summary": "Correct the 20-minute total time: the source and book require cooling, warming and up to 30 minutes of mixing after boiling.",
           "evidence_report": "cookbook_data/recipe_audit_batch_007.md",
-          "resolution": ""
+          "resolution": "2026-12-20: Included cooling, warming and the long mixing stage. Manual cookbook rebuild required."
         }
       ]
     },
@@ -6144,18 +6144,18 @@
       ],
       "baseline": {
         "captured_at": "2026-12-20",
-        "provenance": "Manual comparison against cached source and existing rendered cookbook export.",
-        "recipe_inputs_sha256": "7fe5400c38baf15181114a1a47dcdc95c0c17a104574579e5d2ed872509556ac",
+        "provenance": "Reviewed the specified source-supported corrections; prior audit reports remain evidence.",
+        "recipe_inputs_sha256": "49c1cfeeb0455ba433828ce77ec1ea3fc28f69e28d5ecaf2a483250911170935",
         "source_page_sha256": "0db7ab7069534d5a102cdbb00973fbed6dac008d82144dd42a1042212e8b44e8"
       },
       "findings": [
         {
           "id": "13be2d8aabe64436-1",
-          "status": "open",
+          "status": "fixed",
           "priority": "medium",
           "summary": "Correct 0-minute cook time: the recipe requires 4?6 minutes cooking filling and 25?30 minutes baking.",
           "evidence_report": "cookbook_data/recipe_audit_batch_007.md",
-          "resolution": ""
+          "resolution": "2026-12-20: Corrected cook time to include the filling simmer and pastry bake. Manual cookbook rebuild required."
         }
       ]
     },
@@ -6434,18 +6434,18 @@
       ],
       "baseline": {
         "captured_at": "2026-12-20",
-        "provenance": "Manual comparison against cached source and existing rendered cookbook export.",
-        "recipe_inputs_sha256": "683532c854462a871d0e3b343b72a14028c2d690c9b7308dcf54bbbaa9a34e57",
+        "provenance": "Reviewed source component boundaries and specified corrections; prior audit reports remain evidence.",
+        "recipe_inputs_sha256": "9ad6ed79c7a3e4fd22d07b7f1829dc9ca0e7424bcb40ea136b3f841ecab07b7b",
         "source_page_sha256": "95552d2bfb07370184ddd9c552224cc95b7f7f4630eec0cc31a3914ee4e06f28"
       },
       "findings": [
         {
           "id": "7657fa963fcef0d7-1",
-          "status": "open",
+          "status": "fixed",
           "priority": "medium",
           "summary": "Group marinade, lamb and sauce ingredients and correct the 30-minute total, which excludes the 30-minute marinade before cooking.",
           "evidence_report": "cookbook_data/recipe_audit_batch_007.md",
-          "resolution": ""
+          "resolution": "2026-12-20: Added checked ingredient component headings. Corrected elapsed-time label to include marinating. Manual cookbook rebuild required."
         },
         {
           "id": "7657fa963fcef0d7-2",
@@ -6550,18 +6550,18 @@
       ],
       "baseline": {
         "captured_at": "2026-12-20",
-        "provenance": "Manual comparison against cached source and existing rendered cookbook export.",
-        "recipe_inputs_sha256": "27afb65b454bc5a9c9b67240d93377c30be56a499af2c96ec7d376d82c24f6ee",
+        "provenance": "Reviewed source component boundaries and specified corrections; prior audit reports remain evidence.",
+        "recipe_inputs_sha256": "b3a41b082e30b21afa01223e3387d16e127a92d726e7081bee53440cef678402",
         "source_page_sha256": "0b0d22d1b38566a67ec530a73a1bf06375b9ccefa85586931b30aed0f4e087c3"
       },
       "findings": [
         {
           "id": "507ace9ed28c8f6d-1",
-          "status": "open",
+          "status": "fixed",
           "priority": "medium",
           "summary": "Add casserole and streusel ingredient headings so the pumpkin spice amounts are allocated correctly; resolve milk and cream references to absent notes.",
           "evidence_report": "cookbook_data/recipe_audit_batch_007.md",
-          "resolution": ""
+          "resolution": "2026-12-20: Added checked ingredient component headings. Restored the source dairy-substitution note. Manual cookbook rebuild required."
         }
       ]
     },
@@ -6667,18 +6667,18 @@
       ],
       "baseline": {
         "captured_at": "2026-12-20",
-        "provenance": "Manual comparison against cached source and existing rendered cookbook export.",
-        "recipe_inputs_sha256": "140fee931ad4e0b5ee12e1c659b7e4e5a01826f4ade83fcbfa5f52e74c8ef6a7",
+        "provenance": "Reviewed corrected timing against source and recipe steps; prior audit reports remain evidence.",
+        "recipe_inputs_sha256": "7ddd65cfee543cd7431600a87a0b81779693f4270bce1545deea7eed984f4fff",
         "source_page_sha256": "2ff1f08f1689ef0218a9774e1a4b4be53929729dc2f0e08aff3cc3f353d44dbd"
       },
       "findings": [
         {
           "id": "94df4aa0413a1db4-1",
-          "status": "open",
+          "status": "fixed",
           "priority": "medium",
           "summary": "Review cook time: browning chicken, cooking aromatics, 45 minutes baking and broiling exceed the listed 50 minutes.",
           "evidence_report": "cookbook_data/recipe_audit_batch_007.md",
-          "resolution": ""
+          "resolution": "2026-12-20: Included initial skillet cooking, the 45-minute bake and broiling. Manual cookbook rebuild required."
         }
       ]
     },
@@ -6818,18 +6818,18 @@
       ],
       "baseline": {
         "captured_at": "2026-12-20",
-        "provenance": "Manual comparison against cached source and existing rendered cookbook export.",
-        "recipe_inputs_sha256": "359d886a51896aeb40e9cde59e4fc7a67b686e4fbb576c2c5460e73b50a4b746",
+        "provenance": "Reviewed the specified source-supported corrections; prior audit reports remain evidence.",
+        "recipe_inputs_sha256": "41acd7a28a7442e969a19f4413551ce5a6ecdf65f6da0a8cb454a642428e71ea",
         "source_page_sha256": "69774250935ea10d11a1be20c0a85bc929a90b816d377352b7f4acd3d1709bd4"
       },
       "findings": [
         {
           "id": "94c32d2f5baa3cc2-1",
-          "status": "open",
+          "status": "fixed",
           "priority": "medium",
           "summary": "Correct cook and total times: after 4 hours high or 7 hours low, the instructions require another 45 minutes plus 5?10 minutes.",
           "evidence_report": "cookbook_data/recipe_audit_batch_007.md",
-          "resolution": ""
+          "resolution": "2026-12-20: Included the tortellini and spinach stages in both slow-cooker time options. Manual cookbook rebuild required."
         }
       ]
     },
@@ -7018,18 +7018,18 @@
       ],
       "baseline": {
         "captured_at": "2026-12-20",
-        "provenance": "Manual comparison against cached source and existing rendered cookbook export.",
-        "recipe_inputs_sha256": "bdaef4d81e0c2c3696644d8b0dbd3526b90409443337e836d682f84dafe5cd00",
+        "provenance": "Reviewed the specified source-supported corrections; prior audit reports remain evidence.",
+        "recipe_inputs_sha256": "88403473792c057a76fd90590f6bcc19de43297f6bd1a8b318485621556a25bd",
         "source_page_sha256": "c7aa375ab904176784a249d514d550ec785325e52eeb861ec838e6fee107a35a"
       },
       "findings": [
         {
           "id": "e3c3a959ffd56df4-1",
-          "status": "open",
+          "status": "fixed",
           "priority": "medium",
           "summary": "Correct 35-minute total time, which is shorter than the stated 45-minute thaw alone.",
           "evidence_report": "cookbook_data/recipe_audit_batch_007.md",
-          "resolution": ""
+          "resolution": "2026-12-20: Corrected elapsed time to include the 45-minute thaw. Manual cookbook rebuild required."
         }
       ]
     },
@@ -7114,18 +7114,18 @@
       ],
       "baseline": {
         "captured_at": "2026-12-20",
-        "provenance": "Manual comparison against cached source and existing rendered cookbook export.",
-        "recipe_inputs_sha256": "75d53b7ccc5354bf1fbb9a90068fd0cad292595679110d8adeb6559ec3fd1184",
+        "provenance": "Reviewed the specified source-supported corrections; prior audit reports remain evidence.",
+        "recipe_inputs_sha256": "f66ede2f9fa8f092d0e6b240bf0c28d21075c5139c35702809caa8bdc24ebd3f",
         "source_page_sha256": "fe09897d382e766c652b3da4a4844242adfc0ae0670efb1491f45ab368657b97"
       },
       "findings": [
         {
           "id": "19975faee4cb108f-1",
-          "status": "open",
+          "status": "fixed",
           "priority": "medium",
           "summary": "Correct directions to say ginger powder and garlic powder separately, and revise total time to include the 30-minute rest before cooking.",
           "evidence_report": "cookbook_data/recipe_audit_batch_007.md",
-          "resolution": ""
+          "resolution": "2026-12-20: Specified both ginger and garlic powders and included the resting time. Manual cookbook rebuild required."
         }
       ]
     },
@@ -7351,18 +7351,18 @@
       ],
       "baseline": {
         "captured_at": "2026-12-20",
-        "provenance": "Manual comparison against cached source and existing rendered cookbook export.",
-        "recipe_inputs_sha256": "328ffe5cf55b0671568a9583e8e36dbc2e5210fc53a6bd9eda57378fbada8d3b",
+        "provenance": "Reviewed ingredient against cached publisher notes; prior audit reports remain evidence.",
+        "recipe_inputs_sha256": "270654d2daa7e0dc55181fef44b4b0c4ab6ee538bc7e82be00fb514e1202c895",
         "source_page_sha256": "d9324aa85fe4c4aa900843fee7c4cad46bb7310c16f6369196488fc9b21e9506"
       },
       "findings": [
         {
           "id": "270d5a4c1c385462-1",
-          "status": "open",
+          "status": "fixed",
           "priority": "low",
           "summary": "Resolve tomato ingredient reference to omitted notes.",
           "evidence_report": "cookbook_data/recipe_audit_batch_007.md",
-          "resolution": ""
+          "resolution": "2026-12-20: Restored the source recommendation for ripe tomatoes. Manual cookbook rebuild required."
         }
       ]
     },
@@ -7429,18 +7429,18 @@
       ],
       "baseline": {
         "captured_at": "2026-12-20",
-        "provenance": "Manual comparison against cached source and existing rendered cookbook export.",
-        "recipe_inputs_sha256": "f6bfdfcfc94194dab1bd0fc27bda504957f67d7f8831de27005b8ce0e47cd636",
+        "provenance": "Reviewed source component boundaries and specified corrections; prior audit reports remain evidence.",
+        "recipe_inputs_sha256": "16fac93ba70c1a084ce4d09273eb1d96e292101aa557d187391d9e01e693c738",
         "source_page_sha256": "9f627f1b16bb4189bb4e1b91a3770e3110b96c24e61bfec3ebacd6b621e34540"
       },
       "findings": [
         {
           "id": "4e30e01538add480-1",
-          "status": "open",
+          "status": "fixed",
           "priority": "medium",
           "summary": "Add separate taco and ranch ingredient headings to distinguish repeated garlic powder, salt and cilantro; list 3/4 cup water used in cooking.",
           "evidence_report": "cookbook_data/recipe_audit_batch_007.md",
-          "resolution": ""
+          "resolution": "2026-12-20: Added checked ingredient component headings. Listed the water used in the filling. Manual cookbook rebuild required."
         },
         {
           "id": "4e30e01538add480-2",
@@ -7562,18 +7562,18 @@
       ],
       "baseline": {
         "captured_at": "2026-12-20",
-        "provenance": "Manual comparison against cached source and existing rendered cookbook export.",
-        "recipe_inputs_sha256": "da8f80ea2325ec9a7b2e45756300151f56a1067d2cb4a8bef85b53dfe873d825",
+        "provenance": "Reviewed ingredient against cached publisher notes; prior audit reports remain evidence.",
+        "recipe_inputs_sha256": "02f4264316580fc61a5bf005290f8809106943019f048727951aceddcba3d744",
         "source_page_sha256": "e0710c5f883a17f49f7c3b9329b0572dc94f33509f3b82820a8d6a7eabf93751"
       },
       "findings": [
         {
           "id": "56739d4f85651f00-1",
-          "status": "open",
+          "status": "fixed",
           "priority": "low",
           "summary": "Resolve maple syrup or sugar ingredient footnote marker.",
           "evidence_report": "cookbook_data/recipe_audit_batch_007.md",
-          "resolution": ""
+          "resolution": "2026-12-20: Restored the source sweetener range. Manual cookbook rebuild required."
         }
       ]
     },
@@ -7601,18 +7601,18 @@
       ],
       "baseline": {
         "captured_at": "2026-12-20",
-        "provenance": "Manual comparison against cached source and existing rendered cookbook export.",
-        "recipe_inputs_sha256": "0dd0d1858bf672927654447acb8eea9981b830722fb1fc61cc5d063ec83bed00",
+        "provenance": "Reviewed source component boundaries and specified corrections; prior audit reports remain evidence.",
+        "recipe_inputs_sha256": "3947845b273dde27ab9d26897c23d29bdcb16687d5e1d98f46560f99817ff32b",
         "source_page_sha256": "68ac1b91e219fdda4474620efda95356180fe231ac35439bfd8ebd34feb058da"
       },
       "findings": [
         {
           "id": "5c2fec5b1dcb69e4-1",
-          "status": "open",
+          "status": "fixed",
           "priority": "low",
           "summary": "Resolve Greek yogurt footnote marker and label the dressing ingredients.",
           "evidence_report": "cookbook_data/recipe_audit_batch_007.md",
-          "resolution": ""
+          "resolution": "2026-12-20: Added checked ingredient component headings. Restored the source yogurt note. Manual cookbook rebuild required."
         }
       ]
     },
@@ -7898,18 +7898,18 @@
       ],
       "baseline": {
         "captured_at": "2026-12-20",
-        "provenance": "Manual comparison against cached source and existing rendered cookbook export.",
-        "recipe_inputs_sha256": "b72287950d8896a48bdb9ec2825062bdbfcaa15dc4faf05b6f7e71fb04f38282",
+        "provenance": "Reviewed the specified source-supported corrections; prior audit reports remain evidence.",
+        "recipe_inputs_sha256": "24c7d5d14a9da0bd337fb9f59f4ae7f9c2c4be5a0cee629dd7509f321bb739c0",
         "source_page_sha256": "cea845b57784046757b9366eee3d8a5fa93dc96ef9cc5ee57f720790506f94d5"
       },
       "findings": [
         {
           "id": "88af8536b025aefc-1",
-          "status": "open",
+          "status": "fixed",
           "priority": "low",
           "summary": "Move makes 6 servings out of the ingredient list into the servings field.",
           "evidence_report": "cookbook_data/recipe_audit_batch_007.md",
-          "resolution": ""
+          "resolution": "2026-12-20: Moved yield from the ingredient list into the servings field. Manual cookbook rebuild required."
         }
       ]
     },

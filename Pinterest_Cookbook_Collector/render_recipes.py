@@ -40,6 +40,23 @@ def review_notes(draft):
     return notes
 
 
+def recipe_notes(draft):
+    """Return numbered, reader-facing notes, separate from editorial review flags."""
+    notes = draft.get('recipe_notes', [])
+    if not isinstance(notes, list):
+        raise ValueError('Recipe notes must be a list for recipe ' + draft['recipe_id'])
+    seen = set()
+    for note in notes:
+        if not isinstance(note, dict):
+            raise ValueError('Invalid recipe note for recipe ' + draft['recipe_id'])
+        marker, text = note.get('marker'), note.get('text')
+        if (not isinstance(marker, str) or not re.fullmatch(r'[1-9]\d*', marker)
+                or marker in seen or not isinstance(text, str) or not text.strip()):
+            raise ValueError('Invalid recipe note for recipe ' + draft['recipe_id'])
+        seen.add(marker)
+    return notes
+
+
 def qr_image(root, output, url):
     try:
         parsed = urlsplit(url)
@@ -138,6 +155,7 @@ def render(root, output, review_only=False, include_qr=True, output_format="mark
     flagged = 0
     for d in drafts:
         notes = review_notes(d)
+        reader_notes = recipe_notes(d)
         if review_only and not notes:
             continue
         r = dict(index[d["recipe_id"]])
@@ -199,6 +217,9 @@ def render(root, output, review_only=False, include_qr=True, output_format="mark
                 lines.append("- " + ingredient)
         lines.extend(["", ingredient_heading + "Directions", ""])
         lines.extend(f"{i}. {step}" for i, step in enumerate(d["directions"], 1))
+        if reader_notes:
+            lines.extend(["", ingredient_heading + "Notes", ""])
+            lines.extend(f"[{note['marker']}] {note['text']}" for note in reader_notes)
         credit = ", ".join(dict.fromkeys(x for x in (r.get("author"), r.get("publisher")) if x))
         url = r.get("final_url") or r.get("source_url")
         if credit and url:
@@ -215,15 +236,19 @@ def render(root, output, review_only=False, include_qr=True, output_format="mark
         if output_format == "json":
             grouped_json[assignments.get(d["recipe_id"], "Other")].append({
                 "recipe_id": d["recipe_id"],
-                "subcategory": subcategory,
+                "subcategory": ascii_text(subcategory) if subcategory else subcategory,
                 "title": ascii_text(d.get("title", r["title"])),
                 "introduction": ascii_text(d.get("introduction", "")),
-                "prep_time": r.get("prep_time"), "cook_time": r.get("cook_time"),
-                "total_time": r.get("total_time"), "servings": r.get("servings"),
+                "prep_time": ascii_text(r["prep_time"]) if r.get("prep_time") else r.get("prep_time"),
+                "cook_time": ascii_text(r["cook_time"]) if r.get("cook_time") else r.get("cook_time"),
+                "total_time": ascii_text(r["total_time"]) if r.get("total_time") else r.get("total_time"),
+                "servings": ascii_text(r["servings"]) if r.get("servings") else r.get("servings"),
                 "ingredients": json_ingredients,
                 "directions": [ascii_text(step) for step in d["directions"]],
-                "author": r.get("author"), "publisher": r.get("publisher"),
+                "author": ascii_text(r["author"]) if r.get("author") else r.get("author"),
+                "publisher": ascii_text(r["publisher"]) if r.get("publisher") else r.get("publisher"),
                 "source_url": url, "needs_review": bool(notes),
+                "recipe_notes": [{"marker": note["marker"], "text": ascii_text(note["text"])} for note in reader_notes],
                 "review_notes": [ascii_text(note) for note in notes],
             })
         if review_only:
@@ -292,7 +317,7 @@ def render(root, output, review_only=False, include_qr=True, output_format="mark
             section = ascii_text("\n\n---\n\n# " + name + "\n\n" + "\n\n---\n\n".join(parts))
             body += section if output_format == "markdown" else markdown_as_text(section)
         body += "\n"
-    tmp.write_text(body, encoding="utf-8")
+    tmp.write_text(ascii_text(body), encoding="utf-8")
     tmp.replace(output)
     count = len(sections) - 1 if review_only else sum(map(len, grouped.values()))
     print(f"Generated {count} recipes in {output}. {flagged} need review.")

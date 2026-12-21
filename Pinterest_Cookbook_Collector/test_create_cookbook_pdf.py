@@ -10,6 +10,28 @@ import create_cookbook_pdf
 
 
 class PdfTests(unittest.TestCase):
+    def test_ingredient_group_labels_have_distinct_color(self):
+        create_cookbook_pdf.setup_fonts()
+        styles = create_cookbook_pdf.make_styles()
+        recipe = {'recipe_id': 'one', 'title': 'Casserole',
+                  'ingredients': ['## Egg Mixture', '1 egg', '## Biscuits', 'flour'],
+                  'directions': ['Bake.']}
+        flow = create_cookbook_pdf.recipe_flowables(recipe, styles, False)
+        paragraphs = {item.getPlainText(): item for item in flow if hasattr(item, 'getPlainText')}
+        self.assertEqual(paragraphs['Ingredients'].style.textColor, paragraphs['Directions'].style.textColor)
+        self.assertEqual(paragraphs['Egg Mixture'].style.textColor, paragraphs['Biscuits'].style.textColor)
+        self.assertNotEqual(paragraphs['Egg Mixture'].style.textColor, paragraphs['Ingredients'].style.textColor)
+
+    def test_recipe_notes_follow_directions_in_pdf_flow(self):
+        create_cookbook_pdf.setup_fonts()
+        styles = create_cookbook_pdf.make_styles()
+        recipe = {'recipe_id': 'one', 'title': 'Casserole', 'ingredients': ['sausage [1]'], 'directions': ['Bake.'],
+                  'recipe_notes': [{'marker': '1', 'text': 'Use cooked sausage.'}]}
+        flow = create_cookbook_pdf.recipe_flowables(recipe, styles, False)
+        text = [item.getPlainText() for item in flow if hasattr(item, 'getPlainText')]
+        self.assertLess(text.index('1. Bake.'), text.index('Notes'))
+        self.assertIn('[1] Use cooked sausage.', text)
+
     def test_text_flag_writes_text_without_creating_pdfs(self):
         with tempfile.TemporaryDirectory() as temp:
             root = Path(temp)
@@ -123,6 +145,10 @@ class PdfTests(unittest.TestCase):
             create_cookbook_pdf.create_pdf(root, output, include_family=True)
             self.assertTrue(output.read_bytes().startswith(b'%PDF-'))
             self.assertEqual((root / 'family_recipes.txt').read_text(encoding='utf-8'), family)
+            if importlib.util.find_spec('pypdf'):
+                from pypdf import PdfReader
+                text = ' '.join(page.extract_text() for page in PdfReader(output).pages)
+                self.assertIn('Bake at 350 degrees F.', text)
             self.assertFalse((root / 'test.pdf.tmp').exists())
 
     def test_missing_family_file_fails_if_requested(self):

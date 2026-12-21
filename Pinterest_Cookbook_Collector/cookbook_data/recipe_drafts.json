@@ -96,7 +96,21 @@
       "Bake 22 to 25 minutes, until golden around the edges and lightly browned on top. Cool briefly and add caramel if desired. Store at room temperature up to 2 days or refrigerated up to 5 days."
     ],
     "review_notes": [],
-    "needs_review": false
+    "needs_review": false,
+    "ingredient_corrections": {
+      "1 heaping cup (125g) peeled and chopped apple*": "1 heaping cup (125 g) peeled and chopped apple [1]",
+      "½ cup (145g) store-bought or homemade caramel sauce*": "1/2 cup (145 g) store-bought or homemade caramel sauce [2]"
+    },
+    "recipe_notes": [
+      {
+        "marker": "1",
+        "text": "Use 1 to 1 1/4 cups apple; too much can prevent the scones from holding their shape."
+      },
+      {
+        "marker": "2",
+        "text": "The author uses salted caramel; for a sweeter homemade caramel, reduce its salt to 1/2 teaspoon."
+      }
+    ]
   },
   {
     "recipe_id": "2c490efd0b2ef27d",
@@ -157,7 +171,10 @@
     ],
     "review_notes": [],
     "needs_review": false,
-    "title": "Chocolate Chip Cookies"
+    "title": "Chocolate Chip Cookies",
+    "ingredient_corrections": {
+      "1 cup chopped walnuts": "1 cup chopped walnuts (optional)"
+    }
   },
   {
     "recipe_id": "f5736c1839c616c2",
@@ -262,7 +279,10 @@
         "expected": "¼ cup all-purpose flour",
         "heading": "Streusel"
       }
-    ]
+    ],
+    "ingredient_corrections": {
+      "1½ cups blueberries ((see note))": "1 1/2 cups blueberries (fresh or frozen; do not thaw frozen berries)"
+    }
   },
   {
     "recipe_id": "cfbed3a230235e5e",
@@ -288,7 +308,10 @@
         "expected": "8 oz (225g) cream cheese (softened to room temperature)",
         "heading": "Filling"
       }
-    ]
+    ],
+    "ingredient_corrections": {
+      "5 oz (150g) yogurt or sour cream1": "5 oz (150 g) yogurt (plain, lemon or vanilla) or sour cream"
+    }
   },
   {
     "recipe_id": "d82bf7fba5828143",
@@ -430,7 +453,10 @@
       "Bake about 35 minutes in a 9-inch pan or 40 to 45 minutes in an 8-inch pan, checking with a toothpick. The smaller pan may need up to 10 minutes longer. Cool at least 15 minutes before serving."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "ingredient_corrections": {
+      "½ cup buttermilk, see FAQs below": "1/2 cup buttermilk (or 2% or whole milk; alternatively add 2 tsp lemon juice or vinegar to a measuring cup, fill with milk to 1/2 cup and let stand 5 min)"
+    }
   },
   {
     "recipe_id": "4611a043cf87a2a0",
@@ -517,7 +543,8 @@
       "Bake 10 to 12 minutes until edges are golden and tops just set. Cool on sheets 4 to 5 minutes, then transfer to a rack."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "total_time_override": "At least 1 hr chilling, plus preparation and baking"
   },
   {
     "recipe_id": "a5443a9d9bac3a47",
@@ -576,7 +603,8 @@
       "Bake 10 to 12 minutes until tops begin to crack. Cool on the sheet 4 to 5 minutes, then on a rack. Store sealed up to 4 days or freeze up to 3 months."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "total_time_override": "At least 2 hr chilling, plus preparation and baking"
   },
   {
     "recipe_id": "258a7267cf477b3c",
@@ -589,7 +617,10 @@
       "Cool on the sheets 5 minutes, then on a rack. If desired, press extra chocolate chips onto the warm cookies."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "ingredient_corrections": {
+      "2 tsp store-bought or homemade pumpkin pie spice*": "2 tsp pumpkin pie spice (or 1/2 tsp each ginger, nutmeg and allspice, 1/4 tsp cloves and 1/4 tsp additional cinnamon)"
+    }
   },
   {
     "recipe_id": "ef5ad527a4332861",
@@ -617,7 +648,8 @@
     ],
     "needs_review": false,
     "review_notes": [],
-    "title": "Chocolate Chip, Coconut, and Macadamia Nut Cookies"
+    "title": "Chocolate Chip, Coconut, and Macadamia Nut Cookies",
+    "total_time_override": "30-60 min chilling, plus preparation and baking"
   },
   {
     "recipe_id": "df0be8a101667ea1",
@@ -659,7 +691,8 @@
         "expected": "1½ cups heavy whipping cream",
         "heading": "Whipped Cream"
       }
-    ]
+    ],
+    "total_time_override": "At least 2 hr chilling, plus preparation, baking and cooling"
   },
   {
     "recipe_id": "e663732839a1effa",
@@ -726,7 +759,8 @@
     "review_notes": [],
     "ingredient_corrections": {
       "2 blocks cream cheese, softened": "2 standard blocks cream cheese (16 oz total), softened"
-    }
+    },
+    "cook_time_override": "About 20 min"
   },
   {
     "recipe_id": "de05f557fbaf48a2",
@@ -817,7 +851,8 @@
     ],
     "needs_review": false,
     "review_notes": [],
-    "title": "No-Knead Cinnamon-Sugar Focaccia"
+    "title": "No-Knead Cinnamon-Sugar Focaccia",
+    "total_time_override": "At least 12 hr refrigeration, plus preparation, rises and baking"
   },
   {
     "recipe_id": "3793bdd77e8c087a",
@@ -865,7 +900,24 @@
       "Beat frosting cream cheese and butter until smooth. Beat in powdered sugar, then melted white chocolate. Frost cooled cookies, sprinkle with remaining chopped dried cranberries and drizzle with remaining melted white chocolate. Refrigerate the frosted cookies."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "ingredient_headings_by_index": [
+      {
+        "index": 0,
+        "expected": "¾ cup butter, room temperature",
+        "heading": "Cookies"
+      },
+      {
+        "index": 10,
+        "expected": "6 oz cream cheese, room temperature",
+        "heading": "Frosting"
+      },
+      {
+        "index": 14,
+        "expected": "½ cup coarsely chopped dried cranberries",
+        "heading": "Topping"
+      }
+    ]
   },
   {
     "recipe_id": "112fbd8f6fae1df8",
@@ -918,7 +970,8 @@
       "Before serving, evenly sprinkle each top with about 2 tsp sugar. Melt with a kitchen torch to form a shell, then refrigerate 30 to 40 minutes."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "total_time_override": "At least 2 hr cooling and about 4 hr chilling, plus preparation, baking and final chilling"
   },
   {
     "recipe_id": "425054a355866e0f",
@@ -1033,7 +1086,8 @@
         "expected": "1¼ lb granny smith apples",
         "heading": "Apple Filling"
       }
-    ]
+    ],
+    "total_time_override": "At least 4 hr dough chilling and 3 hr cooling, plus preparation and baking"
   },
   {
     "recipe_id": "b81e986f9baeecc3",
@@ -1089,6 +1143,15 @@
         "index": 11,
         "expected": "½ cup (60g) confectioners’ sugar, sifted",
         "heading": "Icing"
+      }
+    ],
+    "ingredient_corrections": {
+      "¾ cup (180 mL) buttermilk, at room temperature*": "3/4 cup (180 mL) buttermilk, at room temperature [1]"
+    },
+    "recipe_notes": [
+      {
+        "marker": "1",
+        "text": "For a substitute, add 1 1/2 teaspoons lemon juice or white vinegar to a measuring cup, add whole milk to the 3/4-cup line, stir and rest 5 minutes."
       }
     ]
   },
@@ -1276,7 +1339,10 @@
         "expected": "1 cup (120g) confectioners’ sugar (or more, as needed)",
         "heading": "Lemon Glaze"
       }
-    ]
+    ],
+    "ingredient_corrections": {
+      "½ cup (120 mL) milk, at room temperature*": "1/2 cup (120 mL) milk, at room temperature (whole, lower-fat or nondairy)"
+    }
   },
   {
     "recipe_id": "db8ae31434a834ab",
@@ -1346,7 +1412,8 @@
     ],
     "needs_review": false,
     "review_notes": [],
-    "title": "Oreo Truffles"
+    "title": "Oreo Truffles",
+    "total_time_override": "At least 2 hr chilling, plus preparation"
   },
   {
     "recipe_id": "610cd763050e2766",
@@ -1426,7 +1493,9 @@
     "needs_review": false,
     "review_notes": [],
     "ingredient_corrections": {
-      "¾ cup (180 mL) buttermilk, at room temperature": "¾ cup (180 mL) buttermilk or whole milk, at room temperature"
+      "¾ cup (180 mL) buttermilk, at room temperature": "¾ cup (180 mL) buttermilk or whole milk, at room temperature",
+      "8 oz (226g) full-fat brick cream cheese, softened to room temperature*": "8 oz (226 g) full-fat brick cream cheese, softened to room temperature [1]",
+      "1 tbsp (15 mL) heavy cream*": "1 tbsp (15 mL) heavy cream [2]"
     },
     "title": "Lemon-Blueberry Layer Cake",
     "ingredient_headings_by_index": [
@@ -1439,6 +1508,16 @@
         "index": 15,
         "expected": "8 oz (226g) full-fat brick cream cheese, softened to room temperature*",
         "heading": "Frosting"
+      }
+    ],
+    "recipe_notes": [
+      {
+        "marker": "1",
+        "text": "Use brick-style cream cheese rather than spread."
+      },
+      {
+        "marker": "2",
+        "text": "Heavy cream with at least 30% milk fat gives a creamier frosting; milk can also be used."
       }
     ]
   },
@@ -1543,7 +1622,12 @@
         "expected": "1 to 3 tbsp fresh lemon juice",
         "heading": "Glaze"
       }
-    ]
+    ],
+    "cook_time_override": "17-20 min",
+    "total_time_override": "37-40 min, plus cooling",
+    "ingredient_corrections": {
+      "¼ cup buttermilk (see note)": "1/4 cup buttermilk (or a mixture of equal parts sour cream and milk)"
+    }
   },
   {
     "recipe_id": "beb870f77a577c0a",
@@ -1778,7 +1862,10 @@
         "expected": "1 cup powdered sugar (sifted)",
         "heading": "Icing"
       }
-    ]
+    ],
+    "ingredient_corrections": {
+      "½ cup buttermilk (see below for substitution)": "1/2 cup buttermilk (or 1/2 cup milk mixed with 1 1/2 tsp lemon juice or white vinegar; let stand a few minutes)"
+    }
   },
   {
     "recipe_id": "0964fa75815ebcb2",
@@ -1907,14 +1994,15 @@
       "Cool on sheet 3 to 5 minutes, sprinkle with sea salt and transfer to a rack."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "total_time_override": "30-60 min chilling, plus preparation and baking; or freeze 20 min"
   },
   {
     "recipe_id": "519335c5714fb770",
     "introduction": "No-bake peanut butter oat bites with chocolate chips.",
     "directions": [
       "For a smoother texture, optionally pulse oats 10 to 15 times so some are finely broken and others remain intact.",
-      "Mix oats, unsweetened coconut flakes, ground flaxseed or protein powder, chia and a pinch of salt. Stir in peanut butter, coconut oil, maple syrup or honey and vanilla, then chocolate chips.",
+      "Mix oats, unsweetened coconut flakes, ground flaxseed, additional oats or protein powder, chia and a pinch of salt. Stir in peanut butter, coconut oil, maple syrup or honey and vanilla, then chocolate chips.",
       "Roll into 26 to 28 bites, adding water 1 tsp at a time only if needed to help the mixture stick. Store airtight in the refrigerator up to 1 week or freezer up to 3 months."
     ],
     "needs_review": false,
@@ -2023,7 +2111,9 @@
         "expected": "¼ cup granulated sugar",
         "heading": "Cinnamon-Sugar Coating"
       }
-    ]
+    ],
+    "cook_time_override": "12-15 min",
+    "total_time_override": "17-20 min, plus cooling"
   },
   {
     "recipe_id": "e47fd704cd74f81a",
@@ -2063,6 +2153,15 @@
         "index": 17,
         "expected": "½ cup (60g) powdered sugar",
         "heading": "Maple Glaze"
+      }
+    ],
+    "ingredient_corrections": {
+      "1 15 oz can pure pumpkin puree *SEE NOTES": "1 (15 oz) can pure pumpkin puree [1]"
+    },
+    "recipe_notes": [
+      {
+        "marker": "1",
+        "text": "Use pumpkin puree, not pumpkin pie filling; moisture may vary by brand."
       }
     ]
   },
@@ -2135,6 +2234,20 @@
         "index": 7,
         "expected": "½ cup (43g) old-fashioned whole rolled oats",
         "heading": "Streusel"
+      }
+    ],
+    "ingredient_corrections": {
+      "¾ cup (240g) raspberry preserves*": "3/4 cup (240 g) raspberry preserves [1]",
+      "12-16 fresh raspberries*": "12-16 fresh raspberries [2]"
+    },
+    "recipe_notes": [
+      {
+        "marker": "1",
+        "text": "Other fruit preserves can be substituted."
+      },
+      {
+        "marker": "2",
+        "text": "Frozen raspberries may be used; thaw and pat dry first."
       }
     ]
   },
@@ -2303,7 +2416,16 @@
       "Cool on sheets 5 minutes, then completely on racks. Decorate with royal icing, easy cookie icing or cookie buttercream and sprinkles. Store tightly covered at room temperature up to 5 days or refrigerated up to 10 days; buttercream-decorated cookies keep 1 day at room temperature or 5 days refrigerated."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "ingredient_corrections": {
+      "¼ tsp almond extract (optional, but makes the flavor outstanding)*": "1/4 tsp almond extract (optional) [1]"
+    },
+    "recipe_notes": [
+      {
+        "marker": "1",
+        "text": "For a stronger almond flavor use 1/2 teaspoon, or substitute 1 teaspoon maple, coconut, lemon or peppermint extract."
+      }
+    ]
   },
   {
     "recipe_id": "d9ddd4b812374b8c",
@@ -2328,7 +2450,8 @@
         "expected": "1 cup powdered sugar",
         "heading": "Glaze"
       }
-    ]
+    ],
+    "total_time_override": "At least 2 hr chilling, plus preparation, baking and cooling"
   },
   {
     "recipe_id": "a7376026d7d50dab",
@@ -2454,6 +2577,10 @@
         "expected": "4 large eggs (room temperature)",
         "heading": "Lemon Filling"
       }
+    ],
+    "total_time_override": "At least 2 hr chilling, plus preparation and 35-40 min baking",
+    "additional_ingredients": [
+      "Confectioners sugar, for dusting"
     ]
   },
   {
@@ -2694,7 +2821,10 @@
       "Brush glaze over salmon and return to oven 8 to 10 minutes until cooked through. Top with cilantro if desired."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "additional_ingredients": [
+      "Salt and black pepper, to taste"
+    ]
   },
   {
     "recipe_id": "45e717497886af53",
@@ -2752,7 +2882,7 @@
       "Season beef with salt, pepper and paprika, then coat with 2 tbsp flour. In a large pot, heat 2 to 3 tbsp olive oil over medium-high and brown beef in batches; set aside.",
       "Add olive oil if needed and saute onion, carrots, celery and parsnip a couple of minutes. Add garlic, Italian seasoning, bay leaves, dried thyme and white pepper; stir until fragrant.",
       "Stir in tomato paste, then red wine and reduce a couple of minutes. Stir in remaining 3 tbsp flour, then beef, beef stock and baby potatoes. Bring to a vigorous simmer, reduce heat and gently simmer uncovered about 2 1/2 hours until tender, stirring occasionally. Cover for the final 15 to 20 minutes if reducing too much.",
-      "Stir in peas, parsley and fresh thyme; cool to room temperature. Thaw pastry 30 to 45 minutes or according to package directions.",
+      "Remove bay leaves. Stir in peas, parsley and fresh thyme; cool to room temperature. Thaw pastry 30 to 45 minutes or according to package directions.",
       "Heat oven to 400 F. Transfer filling to a deep 2 1/2-quart baking dish. Roll pastry to fit, cover filling and tuck edges. Brush with egg yolk and cut four vents.",
       "Bake 30 to 35 minutes until puffed and golden. Garnish with thyme or parsley and serve hot."
     ],
@@ -2853,7 +2983,7 @@
     "recipe_id": "66ca76d4a37302ba",
     "introduction": "Egg and sausage casserole topped with homemade biscuits.",
     "directions": [
-      "Heat oven to 375 F (191 C) and generously grease a 9 x 13-inch pan. Layer cooked crumbled sausage, peppers and cheese in the pan. Whisk eggs, milk, parsley, salt and pepper; pour over the layers.",
+      "Heat oven to 375 F (191 C) and generously grease a 9 x 13-inch pan. If needed, cook and crumble the sausage first. Layer the cooked sausage (or cooked bacon or ham), peppers and cheese in the pan. Whisk eggs, milk, parsley, salt and pepper; pour over the layers.",
       "Whisk biscuit flour, baking powder and salt. Cut in 6 tbsp cold butter until crumbly, then stir in milk until a shaggy dough forms, adding 1 tbsp more milk if too dry.",
       "With floured hands form about 20 balls of 1 1/2 tbsp dough each and arrange over eggs. Brush with 2 tbsp melted butter and add pepper, parsley and cheese if desired.",
       "Bake 45 to 50 minutes until biscuits are golden. Cool 5 to 10 minutes before serving. Refrigerate leftovers tightly covered for 3 to 4 days."
@@ -2870,6 +3000,20 @@
         "index": 8,
         "expected": "2 cups (250g) all-purpose flour (spooned & leveled)",
         "heading": "Biscuits"
+      }
+    ],
+    "ingredient_corrections": {
+      "1 and ½ cups (12 oz) cooked crumbled sausage*": "1 1/2 cups (12 oz) cooked crumbled sausage [1]",
+      "½ cup (8 tbsp; 113g) unsalted butter, divided (6 tbsp (85g) cold, 2 tbsp (28g) melted)*": "1/2 cup (8 tbsp; 113 g) unsalted butter, divided [2]"
+    },
+    "recipe_notes": [
+      {
+        "marker": "1",
+        "text": "If needed, cook and crumble the sausage before using. The same amount of cooked crumbled bacon or diced cooked ham may be substituted."
+      },
+      {
+        "marker": "2",
+        "text": "Use 6 tablespoons cold, cubed butter in the biscuit dough and brush the biscuits with the remaining 2 tablespoons melted butter before baking."
       }
     ]
   },
@@ -2980,7 +3124,16 @@
     ],
     "needs_review": false,
     "review_notes": [],
-    "title": "Cabbage, Sausage, and Potato Soup"
+    "title": "Cabbage, Sausage, and Potato Soup",
+    "ingredient_corrections": {
+      "1 lb kielbasa sausage* (sliced into bite-sized pieces)": "1 lb kielbasa sausage, sliced into bite-sized pieces [1]"
+    },
+    "recipe_notes": [
+      {
+        "marker": "1",
+        "text": "Use kielbasa or another smoked pork, chicken, turkey or vegan sausage; bratwurst also works. Check the sausage label if a gluten-free dish is needed."
+      }
+    ]
   },
   {
     "recipe_id": "f82ab5b53548b241",
@@ -3239,12 +3392,21 @@
     "directions": [
       "Heat oil in a large soup pot over medium heat. Cook onion 5 minutes, then add carrots and celery for another 3 minutes.",
       "Stir in butter and flour; cook 1 minute. Add chicken, garlic, Italian seasoning, paprika, thyme, chili flakes, salt and pepper. Add 4 cups broth and simmer 20 minutes until chicken is cooked through.",
-      "Remove chicken, shred and return to pot. Stir in spinach, sun-dried tomatoes, cream or milk, Parmesan and gnocchi. Cook about 5 minutes until warmed through; add broth if too thick.",
+      "Remove chicken, shred and return to pot. Stir in spinach, sun-dried tomatoes, canned coconut milk, heavy cream or whole milk, Parmesan and gnocchi. Cook about 5 minutes until warmed through; add broth if too thick.",
       "Serve warm with additional Parmesan."
     ],
     "needs_review": false,
     "review_notes": [],
-    "title": "Creamy Chicken Gnocchi Soup"
+    "title": "Creamy Chicken Gnocchi Soup",
+    "ingredient_corrections": {
+      "1 tbsp Italian seasoning (see note)": "1 tbsp Italian seasoning [1]"
+    },
+    "recipe_notes": [
+      {
+        "marker": "1",
+        "text": "For a homemade blend, mix 2 tablespoons each dried basil and oregano, 2 teaspoons dried thyme, and 1 teaspoon each dried rosemary and sage. Store sealed; use 1 tablespoon of the mixture in this recipe."
+      }
+    ]
   },
   {
     "recipe_id": "89eee9468e7af64c",
@@ -3299,6 +3461,9 @@
         "expected": "1 cup beef broth",
         "heading": "Sauce and Pasta"
       }
+    ],
+    "additional_ingredients": [
+      "1 tbsp olive oil, for browning meatballs"
     ]
   },
   {
@@ -3408,7 +3573,16 @@
     ],
     "needs_review": false,
     "review_notes": [],
-    "title": "Crusty No-Knead Cranberry-Nut Bread"
+    "title": "Crusty No-Knead Cranberry-Nut Bread",
+    "ingredient_corrections": {
+      "¾ cup (105g) dried cranberries*": "3/4 cup (105 g) dried cranberries [1]"
+    },
+    "recipe_notes": [
+      {
+        "marker": "1",
+        "text": "Dried cranberries or raisins work best; the author does not recommend fresh or frozen cranberries for this wet dough."
+      }
+    ]
   },
   {
     "recipe_id": "b734f22697629931",
@@ -3423,7 +3597,8 @@
     "review_notes": [],
     "ingredient_corrections": {
       "1 (1-lb.) challah loaf, cut into 8 to 10 (1\" to ½\") slices": "1 (1-lb) challah loaf, cut into 8 to 10 slices, 1 to 1 1/2 inches thick"
-    }
+    },
+    "cook_time_override": "40-45 min, plus optional broiling"
   },
   {
     "recipe_id": "26f38b8edaa9e433",
@@ -3488,7 +3663,11 @@
     ],
     "needs_review": false,
     "review_notes": [],
-    "title": "No-Knead Focaccia"
+    "title": "No-Knead Focaccia",
+    "additional_ingredients": [
+      "2 1/2 cups lukewarm water"
+    ],
+    "cook_time_override": "20-30 min"
   },
   {
     "recipe_id": "da5f49a43a8d955d",
@@ -3560,7 +3739,19 @@
       "Combine salad ingredients, drizzle with dressing and toss. Serve immediately."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "ingredient_headings_by_index": [
+      {
+        "index": 0,
+        "expected": "5 oz mixed spring greens (or whatever greens you prefer)",
+        "heading": "Salad"
+      },
+      {
+        "index": 7,
+        "expected": "3 tbsp avocado oil or olive oil",
+        "heading": "Dressing"
+      }
+    ]
   },
   {
     "recipe_id": "27b5a64a8224569b",
@@ -3583,7 +3774,19 @@
     ],
     "needs_review": false,
     "review_notes": [],
-    "title": "French Toast Casserole"
+    "title": "French Toast Casserole",
+    "ingredient_headings_by_index": [
+      {
+        "index": 0,
+        "expected": "1 (24-oz) loaf sourdough bread ((or brioche, challah or French bread))",
+        "heading": "Bread and Custard"
+      },
+      {
+        "index": 6,
+        "expected": "½ cup all-purpose flour",
+        "heading": "Crumb Topping"
+      }
+    ]
   },
   {
     "recipe_id": "5f29df71c7a5234a",
@@ -3623,7 +3826,19 @@
     ],
     "needs_review": false,
     "review_notes": [],
-    "title": "Glazed Lemon Poppy Seed Doughnuts"
+    "title": "Glazed Lemon Poppy Seed Doughnuts",
+    "ingredient_headings_by_index": [
+      {
+        "index": 0,
+        "expected": "1 cup (125g) all-purpose flour (spooned & leveled)",
+        "heading": "Doughnuts"
+      },
+      {
+        "index": 13,
+        "expected": "2 tbsp (28g) unsalted butter, melted",
+        "heading": "Glaze"
+      }
+    ]
   },
   {
     "recipe_id": "837f3646c2cc1166",
@@ -3689,7 +3904,7 @@
     "introduction": "A beef and pasta casserole topped with cheese and crumbs.",
     "directions": [
       "Brown beef in a skillet over medium heat and drain. Add onion, bell pepper and garlic; cook about 5 minutes until softened. Stir in condensed tomato soup, tomato sauce, diced tomatoes, Italian seasoning and remaining seasonings; simmer 10 minutes.",
-      "Meanwhile cook pasta according to package directions and drain. Heat oven to 350 F (175 C).",
+      "Meanwhile cook pasta according to package directions, drain and measure 3 cups cooked pasta. Heat oven to 350 F (175 C).",
       "Mix pasta with beef mixture and spread in a 9 x 13-inch dish. Top with shredded cheddar and mozzarella. Mix breadcrumbs with melted butter and sprinkle on top.",
       "Bake 25 to 30 minutes until bubbly and golden."
     ],
@@ -3719,7 +3934,24 @@
       "Warm tortillas in a skillet and fill with chicken and slaw; garnish with cilantro."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "ingredient_headings_by_index": [
+      {
+        "index": 0,
+        "expected": "12 corn tortillas",
+        "heading": "Serving"
+      },
+      {
+        "index": 2,
+        "expected": "2 lb chicken breast",
+        "heading": "Chicken and Marinade"
+      },
+      {
+        "index": 7,
+        "expected": "2 cups cabbage (shredded)",
+        "heading": "Pineapple Slaw"
+      }
+    ]
   },
   {
     "recipe_id": "e759b6612445eff9",
@@ -3731,7 +3963,19 @@
       "Serve chicken and pineapple over rice; sprinkle with parsley."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "ingredient_headings_by_index": [
+      {
+        "index": 0,
+        "expected": "~1½ lb chicken tenderloins (7-8 pieces)",
+        "heading": "Chicken and Marinade"
+      },
+      {
+        "index": 9,
+        "expected": "1 cup basmati or jasmine rice",
+        "heading": "Coconut Rice"
+      }
+    ]
   },
   {
     "recipe_id": "58a808124236d9ef",
@@ -3867,7 +4111,19 @@
       "Add cooked meatballs to sauce, stir to coat and cook another 5 to 10 minutes."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "ingredient_headings_by_index": [
+      {
+        "index": 0,
+        "expected": "2 large eggs",
+        "heading": "Meatballs"
+      },
+      {
+        "index": 6,
+        "expected": "4 garlic cloves, minced",
+        "heading": "Honey-Garlic Sauce"
+      }
+    ]
   },
   {
     "recipe_id": "aae019ceab741ddb",
@@ -3905,7 +4161,19 @@
       "For bites, roll each portion into a 10-inch rope and cut into 6 to 10 pieces. Dip in solution and bake at 400 F for 12 to 15 minutes. Top with pearl sugar before baking, or roll baked bites in about 6 tbsp melted butter and shake with 6 tbsp cinnamon sugar; for savory bites, top with salt and roll in about 6 tbsp melted butter."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "ingredient_headings_by_index": [
+      {
+        "index": 0,
+        "expected": "2½ cups (300g) King Arthur Unbleached Bread Flour",
+        "heading": "Dough"
+      },
+      {
+        "index": 5,
+        "expected": "1 cup (227g) water, boiling",
+        "heading": "Baking Soda Bath and Topping"
+      }
+    ]
   },
   {
     "recipe_id": "21b5bde758d5959e",
@@ -3919,7 +4187,19 @@
     ],
     "needs_review": false,
     "review_notes": [],
-    "title": "Homemade Ciabatta"
+    "title": "Homemade Ciabatta",
+    "ingredient_headings_by_index": [
+      {
+        "index": 0,
+        "expected": "50 g (about ⅓ cup) all-purpose or bread flour",
+        "heading": "Poolish"
+      },
+      {
+        "index": 3,
+        "expected": "360 g (about 1.5 cups) water, lukewarm or room temperature",
+        "heading": "Dough"
+      }
+    ]
   },
   {
     "recipe_id": "444730762a2c96d0",
@@ -4124,7 +4404,8 @@
       "Beat with the paddle on low, potentially about 30 minutes, until opaque and finely textured. Transfer promptly to a jar and refrigerate. Stir if it separates."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "total_time_override": "Allow time for cooling, warming and about 30 min mixing after boiling"
   },
   {
     "recipe_id": "13be2d8aabe64436",
@@ -4136,7 +4417,8 @@
       "Bake 25 to 30 minutes until lightly golden, tenting with foil if browning too quickly. Transfer to a platter and drizzle with maple syrup."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "cook_time_override": "29-36 min, plus time to bring filling to a boil"
   },
   {
     "recipe_id": "def1e4943a7a3cf8",
@@ -4333,7 +4615,25 @@
     "review_notes": [],
     "ingredient_corrections": {
       "2 tbsp heavy cream": "2 tbsp heavy cream (optional; more to taste)"
-    }
+    },
+    "ingredient_headings_by_index": [
+      {
+        "index": 0,
+        "expected": "2 tbsp olive oil",
+        "heading": "Marinade"
+      },
+      {
+        "index": 6,
+        "expected": "1 tbsp olive oil",
+        "heading": "Lamb"
+      },
+      {
+        "index": 8,
+        "expected": "1 cup white wine (or red wine)",
+        "heading": "Mustard-Thyme Sauce"
+      }
+    ],
+    "total_time_override": "At least 30 min marinating, plus preparation and cooking"
   },
   {
     "recipe_id": "b259858dbeaa426e",
@@ -4410,7 +4710,23 @@
       "Bake for 48 to 55 minutes, until no longer jiggly. If browning too quickly, tent with foil around the 30- to 40-minute mark. Cool for a few minutes, then slice and serve with maple syrup, butter and powdered sugar if desired."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "ingredient_headings_by_index": [
+      {
+        "index": 0,
+        "expected": "1 lb. French bread (or brioche bread, or challah,day old + diced)",
+        "heading": "Casserole"
+      },
+      {
+        "index": 8,
+        "expected": "½ cup light brown sugar",
+        "heading": "Streusel"
+      }
+    ],
+    "ingredient_corrections": {
+      "2 cups milk (see note)": "2 cups milk (or one 15-oz can full-fat coconut milk)",
+      "½ cup heavy cream (see note)": "1/2 cup heavy cream (or 1/2 cup soy, almond or coconut milk if using the dairy-free alternative)"
+    }
   },
   {
     "recipe_id": "72dfb4da5f6f0b81",
@@ -4487,7 +4803,9 @@
       "Remove cover, stir and top with remaining cheese. Broil 2 to 3 minutes until melted and lightly browned. Serve with desired toppings such as salsa, fresh cilantro, lime wedges and diced avocado."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "cook_time_override": "About 55-60 min, plus time to reach a simmer",
+    "total_time_override": "Allow at least 1 hr, plus time to reach a simmer"
   },
   {
     "recipe_id": "a74ea71a477e0453",
@@ -4564,7 +4882,9 @@
       "Submerge spinach, cover and cook 5 to 10 minutes until wilted. Add milk in 1/3-cup increments as needed, about 1 cup in total if needed, season to taste and serve with warm bread."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "cook_time_override": "4 hr 50 min-4 hr 55 min on high, or 7 hr 50 min-7 hr 55 min with initial low setting",
+    "total_time_override": "About 5 hr 5 min-5 hr 10 min on high, or 8 hr 5 min-8 hr 10 min with initial low setting"
   },
   {
     "recipe_id": "642d17fdcbf6193f",
@@ -4688,7 +5008,8 @@
       "Place cream cheese on a serving plate and spoon the strawberry sauce over it. Top with thinly sliced basil and serve with crackers or pita chips. Refrigerate leftovers."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "total_time_override": "At least 45 min, plus assembly"
   },
   {
     "recipe_id": "7fdc6996960438b7",
@@ -4732,14 +5053,15 @@
     "recipe_id": "19975faee4cb108f",
     "introduction": "Chicken breasts filled with Gouda, sun-dried tomatoes and spinach.",
     "directions": [
-      "Cut a pocket in each chicken breast without cutting through. Mix salt, pepper, ginger garlic powder and olive oil; rub inside and out and rest at least 30 minutes.",
+      "Cut a pocket in each chicken breast without cutting through. Mix salt, pepper, ginger powder, garlic powder and olive oil; rub inside and out and rest at least 30 minutes.",
       "Fill with Gouda, sun-dried tomatoes and baby spinach; add optional dried basil and secure each with two toothpicks.",
       "Heat olive oil in a pan and cook chicken approximately 5 to 8 minutes per side, covering the pan in between, until the internal temperature reaches 165 F. Near the end, add garlic cloves to the oil and spoon the garlic oil over the chicken.",
       "Rest for a few minutes, remove toothpicks and serve with fresh spinach, sun-dried tomatoes and optional grilled vegetables."
     ],
     "needs_review": false,
     "review_notes": [],
-    "title": "Sun-Dried Tomato Stuffed Chicken"
+    "title": "Sun-Dried Tomato Stuffed Chicken",
+    "total_time_override": "At least 30 min resting, plus preparation and cooking"
   },
   {
     "recipe_id": "8ae1e024f280f52f",
@@ -4913,7 +5235,10 @@
       "Toss in remaining 1/2 tablespoon butter until melted. Adjust seasoning and serve with extra basil or Parmesan."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "ingredient_corrections": {
+      "1 lb / 500g Tomatoes ((see notes))": "1 lb / 500 g ripe tomatoes (plum tomatoes recommended)"
+    }
   },
   {
     "recipe_id": "c573ed785e269e81",
@@ -4975,7 +5300,23 @@
     ],
     "needs_review": false,
     "review_notes": [],
-    "title": "Cheesy Baked Chipotle Chicken Tacos with Cilantro-Lime Ranch"
+    "title": "Cheesy Baked Chipotle Chicken Tacos with Cilantro-Lime Ranch",
+    "ingredient_headings_by_index": [
+      {
+        "index": 0,
+        "expected": "2 tbsp extra virgin olive oil",
+        "heading": "Tacos"
+      },
+      {
+        "index": 13,
+        "expected": "1 cup sour cream or plain Greek yogurt",
+        "heading": "Cilantro-Lime Ranch"
+      }
+    ],
+    "additional_ingredients": [
+      "## Taco Filling (continued)",
+      "3/4 cup water"
+    ]
   },
   {
     "recipe_id": "267827bb53449d95",
@@ -5074,7 +5415,10 @@
     ],
     "needs_review": false,
     "review_notes": [],
-    "title": "Amish Baked Oatmeal"
+    "title": "Amish Baked Oatmeal",
+    "ingredient_corrections": {
+      "½ cup maple syrup or packed light-brown sugar*": "1/2 cup maple syrup or packed light-brown sugar (adjust to taste, from 1/4 to 3/4 cup)"
+    }
   },
   {
     "recipe_id": "6cbd744e20db7f3b",
@@ -5096,7 +5440,22 @@
       "Toss cabbage, carrots, apples, green onions, almonds, cranberries and optional cheese in a large bowl. Add dressing and toss to coat. Serve within a few hours."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "ingredient_headings_by_index": [
+      {
+        "index": 0,
+        "expected": "¾ cup plain Greek Yogurt* ((I recommend using Fage, other brands may will be too thin))",
+        "heading": "Dressing"
+      },
+      {
+        "index": 5,
+        "expected": "1 small cabbage (shredded (6 - 7 cups packed, 16 oz chopped))",
+        "heading": "Slaw"
+      }
+    ],
+    "ingredient_corrections": {
+      "¾ cup plain Greek Yogurt* ((I recommend using Fage, other brands may will be too thin))": "3/4 cup plain Greek yogurt (whole, low-fat or fat-free; use a thick variety)"
+    }
   },
   {
     "recipe_id": "a50f84517a4743be",
@@ -5326,7 +5685,7 @@
   },
   {
     "recipe_id": "88af8536b025aefc",
-    "introduction": "Chicken wrapped with prosciutto and sage, served in a white wine sauce. Makes 6 servings.",
+    "introduction": "Chicken wrapped with prosciutto and sage, served in a white wine sauce.",
     "directions": [
       "Slice 2 lb boneless, skinless chicken breasts in half lengthwise. Place each piece between plastic wrap or parchment and pound evenly to 1/4 inch thick. Season both sides with sea salt and freshly ground pepper.",
       "Place 2 fresh sage leaves on each piece and wrap each with a slice of the 5 to 6 thin prosciutto slices.",
@@ -5337,7 +5696,11 @@
     ],
     "needs_review": false,
     "review_notes": [],
-    "title": "Chicken Saltimbocca"
+    "title": "Chicken Saltimbocca",
+    "omitted_ingredients": [
+      "Makes 6 servings"
+    ],
+    "servings_override": "6 servings"
   },
   {
     "recipe_id": "8697c8bdc7638b55",

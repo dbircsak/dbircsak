@@ -7,6 +7,7 @@ import os
 import tempfile
 from functools import partial
 from pathlib import Path
+from urllib.parse import quote
 from xml.sax.saxutils import escape
 
 import segno
@@ -29,7 +30,7 @@ import inventory_images
 
 DEFAULT_COVER = Path(__file__).resolve().parent / 'assets' / 'cookbook_cover.png'
 COVER_VERSES = (
-    ('Ecclesiastes 3:13', 'Moreover, that every person who eats and drinks sees good in all his labor\u2014this is the gift of God.'),
+    ('Ecclesiastes 3:13', 'Moreover, that every person who eats and drinks sees good in all his labor - this is the gift of God.'),
     ('1 Corinthians 10:31', 'Therefore, whether you eat or drink, or whatever you do, do all things for the glory of God.'),
 )
 
@@ -50,6 +51,7 @@ def make_styles():
         'subsection': ParagraphStyle('BookSubsection', fontName='Cookbook-Bold', fontSize=15, leading=20, textColor=colors.HexColor('#607052'), spaceBefore=12, spaceAfter=10, keepWithNext=True),
         'recipe': ParagraphStyle('BookRecipe', fontName='Cookbook-Bold', fontSize=17, leading=22, textColor=colors.HexColor('#273126'), spaceAfter=8, keepWithNext=True),
         'label': ParagraphStyle('BookLabel', fontName='Cookbook-Bold', fontSize=10.5, leading=14, textColor=colors.HexColor('#536449'), spaceBefore=10, spaceAfter=4, keepWithNext=True),
+        'ingredient_group': ParagraphStyle('BookIngredientGroup', fontName='Cookbook-Bold', fontSize=10.5, leading=14, textColor=colors.HexColor('#934b32'), spaceBefore=10, spaceAfter=4, keepWithNext=True),
         'review': ParagraphStyle('BookReview', fontName='Cookbook-Bold', fontSize=10.5, leading=14, textColor=colors.HexColor('#9b482d'), spaceBefore=10, spaceAfter=4, keepWithNext=True),
         'body': ParagraphStyle('BookBody', fontName='Cookbook', fontSize=10, leading=14, spaceAfter=4, splitLongWords=True),
         'lookup_body': ParagraphStyle('LookupBody', fontName='Cookbook', fontSize=10, leading=15, spaceAfter=5, splitLongWords=True),
@@ -333,7 +335,8 @@ def source_paragraph(recipe, styles):
     text = ('Adapted from ' + escape(credit) + '<br/>' if credit else '')
     if url:
         safe = escape(url, {'"': '&quot;'})
-        text += '<link href="' + safe + '">' + escape(url) + '</link>'
+        display_url = quote(url, safe=":/?#[]@!$&'()*+,;=%")
+        text += '<link href="' + safe + '">' + escape(display_url) + '</link>'
     if not text:
         return None
     return Paragraph(text, styles['source'])
@@ -364,7 +367,7 @@ def recipe_flowables(recipe, styles, with_qr, photo_path=None):
     ingredients = []
     for ingredient in recipe.get('ingredients', []):
         if ingredient.startswith('## '):
-            ingredients.append(Paragraph(escape(ingredient[3:]), styles['label']))
+            ingredients.append(Paragraph(escape(ingredient[3:]), styles['ingredient_group']))
         else:
             ingredients.append(Paragraph('- ' + escape(ingredient), styles['ingredient']))
     if photo_path:
@@ -375,6 +378,10 @@ def recipe_flowables(recipe, styles, with_qr, photo_path=None):
     flow.append(Paragraph('Directions', styles['label']))
     for number, step in enumerate(recipe.get('directions', []), 1):
         flow.append(Paragraph('<font color="#ad4f27"><b>' + str(number) + '.</b></font> ' + escape(step), styles['direction']))
+    if recipe.get('recipe_notes'):
+        flow.append(Paragraph('Notes', styles['label']))
+        flow.extend(Paragraph('[' + escape(note['marker']) + '] ' + escape(note['text']), styles['ingredient'])
+                    for note in recipe['recipe_notes'])
     if recipe.get('review_notes'):
         flow.append(Paragraph('Needs review', styles['review']))
         flow.extend(Paragraph('- ' + escape(note), styles['ingredient']) for note in recipe['review_notes'])
@@ -480,7 +487,7 @@ def create_pdf(root, output, include_family=False, with_qr=True, image_root=None
         key = 's-' + hashlib.sha256(section_name.encode('utf-8')).hexdigest()[:16]
         story.append(TocHeading(section_name, styles['section'], 0, key))
         if section_name == 'Family Recipes':
-            for line in section['source_text'].splitlines():
+            for line in render_recipes.ascii_text(section['source_text']).splitlines():
                 story.append(Paragraph(escape(line), styles['body']) if line else Spacer(1, 4))
             continue
         previous = object()
