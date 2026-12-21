@@ -51,7 +51,7 @@ def make_styles():
         'subsection': ParagraphStyle('BookSubsection', fontName='Cookbook-Bold', fontSize=15, leading=20, textColor=colors.HexColor('#607052'), spaceBefore=12, spaceAfter=10, keepWithNext=True),
         'recipe': ParagraphStyle('BookRecipe', fontName='Cookbook-Bold', fontSize=17, leading=22, textColor=colors.HexColor('#273126'), spaceAfter=8, keepWithNext=True),
         'label': ParagraphStyle('BookLabel', fontName='Cookbook-Bold', fontSize=10.5, leading=14, textColor=colors.HexColor('#536449'), spaceBefore=10, spaceAfter=4, keepWithNext=True),
-        'ingredient_group': ParagraphStyle('BookIngredientGroup', fontName='Cookbook-Bold', fontSize=10.5, leading=14, textColor=colors.HexColor('#934b32'), spaceBefore=10, spaceAfter=4, keepWithNext=True),
+        'ingredient_group': ParagraphStyle('BookIngredientGroup', fontName='Cookbook-Bold', fontSize=10.5, leading=14, textColor=colors.HexColor('#3f6370'), spaceBefore=10, spaceAfter=4, keepWithNext=True),
         'review': ParagraphStyle('BookReview', fontName='Cookbook-Bold', fontSize=10.5, leading=14, textColor=colors.HexColor('#9b482d'), spaceBefore=10, spaceAfter=4, keepWithNext=True),
         'body': ParagraphStyle('BookBody', fontName='Cookbook', fontSize=10, leading=14, spaceAfter=4, splitLongWords=True),
         'lookup_body': ParagraphStyle('LookupBody', fontName='Cookbook', fontSize=10, leading=15, spaceAfter=5, splitLongWords=True),
@@ -382,6 +382,9 @@ def recipe_flowables(recipe, styles, with_qr, photo_path=None):
         flow.append(Paragraph('Notes', styles['label']))
         flow.extend(Paragraph('[' + escape(note['marker']) + '] ' + escape(note['text']), styles['ingredient'])
                     for note in recipe['recipe_notes'])
+    if recipe.get('source_notes'):
+        flow.append(Paragraph('Source note', styles['review']))
+        flow.extend(Paragraph(escape(note), styles['body']) for note in recipe['source_notes'])
     if recipe.get('review_notes'):
         flow.append(Paragraph('Needs review', styles['review']))
         flow.extend(Paragraph('- ' + escape(note), styles['ingredient']) for note in recipe['review_notes'])

@@ -156,6 +156,9 @@ def render(root, output, review_only=False, include_qr=True, output_format="mark
     for d in drafts:
         notes = review_notes(d)
         reader_notes = recipe_notes(d)
+        source_notes = d.get('source_notes', [])
+        if not isinstance(source_notes, list) or any(not isinstance(note, str) or not note.strip() for note in source_notes):
+            raise ValueError('Invalid source notes for recipe ' + d['recipe_id'])
         if review_only and not notes:
             continue
         r = dict(index[d["recipe_id"]])
@@ -220,6 +223,9 @@ def render(root, output, review_only=False, include_qr=True, output_format="mark
         if reader_notes:
             lines.extend(["", ingredient_heading + "Notes", ""])
             lines.extend(f"[{note['marker']}] {note['text']}" for note in reader_notes)
+        if source_notes:
+            lines.extend(["", ingredient_heading + "Source note", ""])
+            lines.extend(source_notes)
         credit = ", ".join(dict.fromkeys(x for x in (r.get("author"), r.get("publisher")) if x))
         url = r.get("final_url") or r.get("source_url")
         if credit and url:
@@ -249,6 +255,7 @@ def render(root, output, review_only=False, include_qr=True, output_format="mark
                 "publisher": ascii_text(r["publisher"]) if r.get("publisher") else r.get("publisher"),
                 "source_url": url, "needs_review": bool(notes),
                 "recipe_notes": [{"marker": note["marker"], "text": ascii_text(note["text"])} for note in reader_notes],
+                "source_notes": [ascii_text(note) for note in source_notes],
                 "review_notes": [ascii_text(note) for note in notes],
             })
         if review_only:

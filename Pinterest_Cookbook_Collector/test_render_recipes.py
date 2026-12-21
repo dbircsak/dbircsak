@@ -8,13 +8,32 @@ import render_recipes
 
 
 class RenderTests(unittest.TestCase):
+    def test_corrected_ingredient_fractions_are_ascii_in_all_formats(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            original = '\u00bc tsp freshly cracked black pepper ($0.02)'
+            recipe = {'recipe_id': 'one', 'title': 'Salad', 'ingredients': [original]}
+            draft = {'recipe_id': 'one', 'directions': ['Mix.'],
+                     'ingredient_corrections': {original: '\u00bc tsp freshly cracked black pepper'}}
+            for name, value in [('standardized_recipes.json', [recipe]), ('recipe_drafts.json', [draft])]:
+                (root / name).write_text(json.dumps(value), encoding='utf-8')
+            for fmt in ('markdown', 'text', 'json'):
+                with self.subTest(format=fmt):
+                    output = root / (fmt + '.out')
+                    render_recipes.render(root, output, output_format=fmt, include_qr=False)
+                    text = output.read_text(encoding='utf-8')
+                    self.assertIn('1/4 tsp freshly cracked black pepper', text)
+                    self.assertNotIn('\u00bc', text)
+                    self.assertNotIn('$0.02', text)
+
     def test_reader_notes_are_numbered_and_kept_separate_from_review_flags(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
             recipe = {'recipe_id': 'one', 'title': 'Casserole', 'ingredients': ['sausage']}
             draft = {'recipe_id': 'one', 'directions': ['Bake.'],
                      'ingredient_corrections': {'sausage': 'cooked sausage [1]'},
-                     'recipe_notes': [{'marker': '1', 'text': 'Cook sausage first, or use cooked ham.'}]}
+                     'recipe_notes': [{'marker': '1', 'text': 'Cook sausage first, or use cooked ham.'}],
+                     'source_notes': ['The source gives conflicting amounts.']}
             for name, value in [('standardized_recipes.json', [recipe]), ('recipe_drafts.json', [draft])]:
                 (root / name).write_text(json.dumps(value), encoding='utf-8')
             for fmt, suffix in [('markdown', 'md'), ('text', 'txt'), ('json', 'json')]:
@@ -23,12 +42,15 @@ class RenderTests(unittest.TestCase):
                 if fmt == 'json':
                     actual = json.loads(output.read_text(encoding='utf-8'))['sections'][0]['recipes'][0]
                     self.assertEqual(actual['recipe_notes'], draft['recipe_notes'])
+                    self.assertEqual(actual['source_notes'], draft['source_notes'])
                     self.assertFalse(actual['needs_review'])
                 else:
                     text = output.read_text(encoding='utf-8')
                     self.assertIn('cooked sausage [1]', text)
                     self.assertIn('[1] Cook sausage first, or use cooked ham.', text)
                     self.assertGreater(text.index('Notes'), text.index('Bake.'))
+                    self.assertGreater(text.index('Source note'), text.index('[1] Cook sausage'))
+                    self.assertIn('The source gives conflicting amounts.', text)
             draft['recipe_notes'].append({'marker': '1', 'text': 'Duplicate'})
             (root / 'recipe_drafts.json').write_text(json.dumps([draft]), encoding='utf-8')
             with self.assertRaisesRegex(ValueError, 'Invalid recipe note'):

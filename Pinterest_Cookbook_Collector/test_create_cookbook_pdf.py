@@ -26,11 +26,16 @@ class PdfTests(unittest.TestCase):
         create_cookbook_pdf.setup_fonts()
         styles = create_cookbook_pdf.make_styles()
         recipe = {'recipe_id': 'one', 'title': 'Casserole', 'ingredients': ['sausage [1]'], 'directions': ['Bake.'],
-                  'recipe_notes': [{'marker': '1', 'text': 'Use cooked sausage.'}]}
+                  'recipe_notes': [{'marker': '1', 'text': 'Use cooked sausage.'}],
+                  'source_notes': ['The source gives conflicting amounts.']}
         flow = create_cookbook_pdf.recipe_flowables(recipe, styles, False)
         text = [item.getPlainText() for item in flow if hasattr(item, 'getPlainText')]
         self.assertLess(text.index('1. Bake.'), text.index('Notes'))
         self.assertIn('[1] Use cooked sausage.', text)
+        self.assertLess(text.index('Notes'), text.index('Source note'))
+        self.assertIn('The source gives conflicting amounts.', text)
+        labels = {item.getPlainText(): item for item in flow if hasattr(item, 'getPlainText')}
+        self.assertNotEqual(labels['Source note'].style.textColor, labels['Notes'].style.textColor)
 
     def test_text_flag_writes_text_without_creating_pdfs(self):
         with tempfile.TemporaryDirectory() as temp:

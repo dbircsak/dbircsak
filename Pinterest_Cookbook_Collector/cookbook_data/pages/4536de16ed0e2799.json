@@ -45,5 +45,12 @@
       "url": "https://www.instagram.com/p/BiYPVx3Fa3v/"
     }
   ],
-  "source_note": "Lasts refrigerated for 2-3 days."
+  "source_note": "Lasts refrigerated for 2-3 days.",
+  "supplemental_sources": [
+    {
+      "url": "https://cleanfoodcrush.com/eat-clean-lemony-avocado-tuna-salad/",
+      "captured_at": "2026-12-20",
+      "description": "Same author and recipe as original Instagram import; publisher page verified via web viewer. Full page text and image were not downloaded."
+    }
+  ]
 }
