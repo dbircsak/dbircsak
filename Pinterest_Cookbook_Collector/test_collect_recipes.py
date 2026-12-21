@@ -111,11 +111,20 @@ class CollectorTests(unittest.TestCase):
             file.write_text(text)
             app.import_saved(args)
             saved = app.read_json(target)
-            self.assertEqual(saved["page_text"], "")
+            self.assertIn("Private page content", saved["page_text"])
             self.assertEqual(saved["source_url"], url)
             self.assertEqual(app.read_json(root/"recipes.json")[0]["status"], "extracted")
             app.import_saved(args)
             self.assertEqual(saved, app.read_json(target))
+            old = dict(saved, page_text="", text_truncated=False)
+            app.save_json(target, old)
+            args.backfill_text = True
+            app.import_saved(args)
+            self.assertEqual(saved, app.read_json(target))
+            app.save_json(target, old)
+            file.write_text(text.replace('"Flour"', '"Sugar"'))
+            app.import_saved(args)
+            self.assertEqual(old, app.read_json(target))
 
     def test_ignored_recipe_skips_retry_all_and_reports(self):
         with tempfile.TemporaryDirectory() as tmp:

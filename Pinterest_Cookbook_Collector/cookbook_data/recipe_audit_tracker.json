@@ -1,0 +1,4977 @@
+{
+  "schema_version": 1,
+  "created_at": "2026-12-20",
+  "baseline_renderer_sha256": "e1ba2870b1b4c81526947507e0bf74bcdf58178fa1829d2d79cf8b7d44bead60",
+  "recipes": [
+    {
+      "recipe_id": "8f9e602ab1b50005",
+      "title": "Skillet Almond Shortbread",
+      "review_status": "reviewed",
+      "reports": [
+        "cookbook_data/recipe_audit_pilot_manual.md",
+        "cookbook_data/recipe_audit_batch_003.md"
+      ],
+      "baseline": {
+        "captured_at": "2026-12-20",
+        "provenance": "Rechecked recovered page text against the cookbook; previous baseline retained.",
+        "recipe_inputs_sha256": "854f4aacb597c34e4fe1eccc74601f64c2dfcccbe7abda4dbfd5fbc1ed6c1a8b",
+        "source_page_sha256": "fae5315be230917f0e5e6e51fe7217550950ec0e8fc1f9d34c57373910525ccb"
+      },
+      "findings": [
+        {
+          "id": "8f9e602ab1b50005-1",
+          "status": "fixed",
+          "priority": "medium",
+          "summary": "Cached page text unavailable; check original page and notes.",
+          "evidence_report": "cookbook_data/recipe_audit_pilot_manual.md",
+          "resolution": "Recovered cached page text and checked the publisher recipe against the cookbook; see batch 003.",
+          "resolved_at": "2026-12-20"
+        }
+      ],
+      "baseline_history": [
+        {
+          "captured_at": "2026-12-20",
+          "provenance": "Captured during tracker setup after the review; not a historical review-time snapshot.",
+          "recipe_inputs_sha256": "854f4aacb597c34e4fe1eccc74601f64c2dfcccbe7abda4dbfd5fbc1ed6c1a8b",
+          "source_page_sha256": "1687ff72f7c92991f26780c139f899a4fbf589ffccc5a49a759dad901fd7ad05"
+        }
+      ]
+    },
+    {
+      "recipe_id": "0b63fbc73ae8dfa5",
+      "title": "Fettuccine Alfredo",
+      "review_status": "reviewed",
+      "reports": [
+        "cookbook_data/recipe_audit_batch_002.md"
+      ],
+      "baseline": {
+        "captured_at": "2026-12-20",
+        "provenance": "Captured after manual comparison with the existing rendered export; these recipes were not changed since that export.",
+        "recipe_inputs_sha256": "af0c9f5a43a50a0731d856ab258208deb5713ac45a2f6fd7ffe7ba8901e1e092",
+        "source_page_sha256": "561fa8d2e400547547a7fb49b2457fc8814071eab899268fa1cfa0003887f0c3"
+      },
+      "findings": [
+        {
+          "id": "0b63fbc73ae8dfa5-1",
+          "status": "needs_evidence",
+          "priority": "medium",
+          "summary": "Cached page text unavailable; review original page and notes.",
+          "evidence_report": "cookbook_data/recipe_audit_batch_002.md",
+          "resolution": ""
+        }
+      ]
+    },
+    {
+      "recipe_id": "4536de16ed0e2799",
+      "title": "Lemony Avocado, Tomato, and Tuna Salad",
+      "review_status": "reviewed",
+      "reports": [
+        "cookbook_data/recipe_audit_batch_002.md"
+      ],
+      "baseline": {
+        "captured_at": "2026-12-20",
+        "provenance": "Captured after manual comparison with the existing rendered export; these recipes were not changed since that export.",
+        "recipe_inputs_sha256": "88f962b7b2432592832cc4494d8ef9e19b5fc37c64a382a16390e9465a2e982a",
+        "source_page_sha256": "42f475bfc4679116bc1198c6c7319766bba174c3d86ddacace41fd0a5ed1c7d8"
+      },
+      "findings": [
+        {
+          "id": "4536de16ed0e2799-1",
+          "status": "needs_evidence",
+          "priority": "medium",
+          "summary": "Review original post and image; clarify picture-dependent tomato slicing if supported.",
+          "evidence_report": "cookbook_data/recipe_audit_batch_002.md",
+          "resolution": ""
+        }
+      ]
+    },
+    {
+      "recipe_id": "8386db98229c63ac",
+      "title": "Maple-Rosemary Grilled Chicken",
+      "review_status": "reviewed",
+      "reports": [
+        "cookbook_data/recipe_audit_pilot_manual.md",
+        "cookbook_data/recipe_audit_batch_003.md"
+      ],
+      "baseline": {
+        "captured_at": "2026-12-20",
+        "provenance": "Rechecked recovered page text against the cookbook; previous baseline retained.",
+        "recipe_inputs_sha256": "af3f4ff5deddb7b48820d8636034fa1c5576554b7820fd6fc4a7f5cf5250de56",
+        "source_page_sha256": "8f4afd87d5b7dc3749cb40427ce4ce20bd5cf807bdb530207394d98e7e897eb9"
+      },
+      "findings": [
+        {
+          "id": "8386db98229c63ac-1",
+          "status": "fixed",
+          "priority": "medium",
+          "summary": "Cached page text unavailable; check original page and notes.",
+          "evidence_report": "cookbook_data/recipe_audit_pilot_manual.md",
+          "resolution": "Recovered cached page text and checked the publisher recipe against the cookbook; see batch 003.",
+          "resolved_at": "2026-12-20"
+        }
+      ],
+      "baseline_history": [
+        {
+          "captured_at": "2026-12-20",
+          "provenance": "Captured during tracker setup after the review; not a historical review-time snapshot.",
+          "recipe_inputs_sha256": "af3f4ff5deddb7b48820d8636034fa1c5576554b7820fd6fc4a7f5cf5250de56",
+          "source_page_sha256": "a7d92a8e2125c496140094a021b4957212c4b3e3c5e50dc17a85c86132c2355d"
+        }
+      ]
+    },
+    {
+      "recipe_id": "8aa73967fd40ab21",
+      "title": "Homemade Lemonade",
+      "review_status": "reviewed",
+      "reports": [
+        "cookbook_data/recipe_audit_pilot_manual.md"
+      ],
+      "baseline": {
+        "captured_at": "2026-12-20",
+        "provenance": "Captured during tracker setup after the review; not a historical review-time snapshot.",
+        "recipe_inputs_sha256": "fea20665af66a0e1b5c5fb7a0e998829ff07040a8fa8f4f7329d5ca1658f63e6",
+        "source_page_sha256": "a2517f75cf9ffed7a879a24fcdada16c9f578cc3c8fd65796176ce108030f084"
+      },
+      "findings": [
+        {
+          "id": "8aa73967fd40ab21-1",
+          "status": "fixed",
+          "priority": "low",
+          "summary": "Remove orphaned lemon juice footnote marker.",
+          "evidence_report": "cookbook_data/recipe_audit_pilot_manual.md",
+          "resolution": "Removed the marker in the ingredient correction."
+        }
+      ]
+    },
+    {
+      "recipe_id": "d2ee9c307e672e36",
+      "title": "Apple Cinnamon Crumb Muffins",
+      "review_status": "reviewed",
+      "reports": [
+        "cookbook_data/recipe_audit_pilot_manual.md"
+      ],
+      "baseline": {
+        "captured_at": "2026-12-20",
+        "provenance": "Captured during tracker setup after the review; not a historical review-time snapshot.",
+        "recipe_inputs_sha256": "0ee4296efdb10c995161661d9829dbee7ba7199728cdc4becdfe716dd86ea882",
+        "source_page_sha256": "264d1d580d1520e3c076bdeb6e99fffe41ca804a1732e801452da3380f5bc1bd"
+      },
+      "findings": [
+        {
+          "id": "d2ee9c307e672e36-1",
+          "status": "fixed",
+          "priority": "high",
+          "summary": "Restore ingredient component headings and identify optional icing.",
+          "evidence_report": "cookbook_data/recipe_audit_pilot_manual.md",
+          "resolution": "Headings and optional directions added; rendered output and tests checked."
+        }
+      ]
+    },
+    {
+      "recipe_id": "92ce67b8c8a672f9",
+      "title": "Apple Cinnamon Scones with Caramel",
+      "review_status": "reviewed",
+      "reports": [
+        "cookbook_data/recipe_audit_batch_002.md"
+      ],
+      "baseline": {
+        "captured_at": "2026-12-20",
+        "provenance": "Captured after manual comparison with the existing rendered export; these recipes were not changed since that export.",
+        "recipe_inputs_sha256": "d690a34cc77637dc3df96118d58d6eeb68d1f2e644970fb2f8bd7a37c633746d",
+        "source_page_sha256": "77d1b4da0c44feb3a0ea83697e079d8d431bab87ec77e1c1b013d9ce75c2b3b4"
+      },
+      "findings": [
+        {
+          "id": "92ce67b8c8a672f9-1",
+          "status": "open",
+          "priority": "low",
+          "summary": "Remove orphaned apple and caramel footnote markers or include applicable notes.",
+          "evidence_report": "cookbook_data/recipe_audit_batch_002.md",
+          "resolution": ""
+        }
+      ]
+    },
+    {
+      "recipe_id": "2c490efd0b2ef27d",
+      "title": "Apple Pie",
+      "review_status": "reviewed",
+      "reports": [
+        "cookbook_data/recipe_audit_pilot_manual.md"
+      ],
+      "baseline": {
+        "captured_at": "2026-12-20",
+        "provenance": "Captured during tracker setup after the review; not a historical review-time snapshot.",
+        "recipe_inputs_sha256": "9a43b48d7964d1adc9ea073c89a836af87ffc60a320c72a7c4b156fc2674cfa9",
+        "source_page_sha256": "3639c76691d7c886d1b7a22ce7a9204a80dab9b5dec15e7e7a6858e975f9d7da"
+      },
+      "findings": []
+    },
+    {
+      "recipe_id": "368a370608766fd7",
+      "title": "Autumn Pumpkin Raspberry Bundt Cake",
+      "review_status": "reviewed",
+      "reports": [
+        "cookbook_data/recipe_audit_batch_001.md"
+      ],
+      "baseline": {
+        "captured_at": "2026-12-20",
+        "provenance": "Baseline updated after verifying the specific documented fixes; unresolved findings remain open.",
+        "recipe_inputs_sha256": "0a62c6b2b505c313cf063932568bb6775d9ced2649018836d65aea936b39b133",
+        "source_page_sha256": "94b0ba4a74efa4f1426b2790240e64f240ddcf470ff963c726eee0a34cf9fc1d"
+      },
+      "findings": [
+        {
+          "id": "368a370608766fd7-1",
+          "status": "needs_evidence",
+          "priority": "medium",
+          "summary": "Verify unusual source Bundt pan capacity.",
+          "evidence_report": "cookbook_data/recipe_audit_batch_001.md",
+          "resolution": ""
+        },
+        {
+          "id": "368a370608766fd7-2",
+          "status": "fixed",
+          "priority": "low",
+          "summary": "Check and correct doubled food-coloring bullet if present.",
+          "evidence_report": "cookbook_data/recipe_audit_batch_001.md",
+          "resolution": "Removed the literal leading hyphen from the food-coloring ingredient. Verified with isolated recipe rendering and tests.",
+          "resolved_at": "2026-12-20"
+        }
+      ],
+      "baseline_history": [
+        {
+          "captured_at": "2026-12-20",
+          "provenance": "Captured during tracker setup after the review; not a historical review-time snapshot.",
+          "recipe_inputs_sha256": "4820b7603ef124bc2d38c49d3284c823275e55915fb50358131c260706372756",
+          "source_page_sha256": "94b0ba4a74efa4f1426b2790240e64f240ddcf470ff963c726eee0a34cf9fc1d"
+        }
+      ]
+    },
+    {
+      "recipe_id": "0277a56b4b2d186a",
+      "title": "Bakery-Style Chocolate Chip Muffins",
+      "review_status": "reviewed",
+      "reports": [
+        "cookbook_data/recipe_audit_batch_002.md"
+      ],
+      "baseline": {
+        "captured_at": "2026-12-20",
+        "provenance": "Captured after manual comparison with the existing rendered export; these recipes were not changed since that export.",
+        "recipe_inputs_sha256": "5f54b47bf838c313c9cf1518ca3bcbcf6bc0edc7ade573d5a26f4579aa9671a7",
+        "source_page_sha256": "12bad70f8f8371aff193ac66b4257f070c7a94f0081d11ec7c6005f00ff98c60"
+      },
+      "findings": []
+    },
+    {
+      "recipe_id": "571db5851f8cfbec",
+      "title": "Chocolate Chip Cookies",
+      "review_status": "reviewed",
+      "reports": [
+        "cookbook_data/recipe_audit_batch_002.md"
+      ],
+      "baseline": {
+        "captured_at": "2026-12-20",
+        "provenance": "Captured after manual comparison with the existing rendered export; these recipes were not changed since that export.",
+        "recipe_inputs_sha256": "16915d1270f5c0471525c4fe944667b33cbbe32243b93b66451e86178796ea78",
+        "source_page_sha256": "6ff2a83f08dfc7be4c271dcae67e328ec67512e16450d4fa39f4dbaaf1736c6a"
+      },
+      "findings": [
+        {
+          "id": "571db5851f8cfbec-1",
+          "status": "open",
+          "priority": "low",
+          "summary": "Mark walnuts optional in the ingredient list.",
+          "evidence_report": "cookbook_data/recipe_audit_batch_002.md",
+          "resolution": ""
+        }
+      ]
+    },
+    {
+      "recipe_id": "f5736c1839c616c2",
+      "title": "Cinnabon-Style Cinnamon Rolls",
+      "review_status": "reviewed",
+      "reports": [
+        "cookbook_data/recipe_audit_batch_002.md"
+      ],
+      "baseline": {
+        "captured_at": "2026-12-20",
+        "provenance": "Captured after manual comparison with the existing rendered export; these recipes were not changed since that export.",
+        "recipe_inputs_sha256": "faf37a67f0697212c2ada970e7a53fdd49bf13269e22d4eacf4c1fca18fb02ca",
+        "source_page_sha256": "b5eeb7deafa1ccf6a7d6028914b55fb15f3b0e17178d9179481e670591652cf6"
+      },
+      "findings": [
+        {
+          "id": "f5736c1839c616c2-1",
+          "status": "open",
+          "priority": "high",
+          "summary": "Restore ingredient headings for dough, filling and frosting.",
+          "evidence_report": "cookbook_data/recipe_audit_batch_002.md",
+          "resolution": ""
+        }
+      ]
+    },
+    {
+      "recipe_id": "45fcb03ee0dcb494",
+      "title": "Chilled-Dough Snickerdoodles",
+      "review_status": "reviewed",
+      "reports": [
+        "cookbook_data/recipe_audit_batch_002.md"
+      ],
+      "baseline": {
+        "captured_at": "2026-12-20",
+        "provenance": "Captured after manual comparison with the existing rendered export; these recipes were not changed since that export.",
+        "recipe_inputs_sha256": "b2fd6cb6d85778043416f9dc05c82c8bbb0b1fec63948b09a39809f32b8df04c",
+        "source_page_sha256": "e6b785c13d1e3332317cf68c9d10e48bf88f434ab9633b99ce9fd503261fd531"
+      },
+      "findings": [
+        {
+          "id": "45fcb03ee0dcb494-1",
+          "status": "open",
+          "priority": "high",
+          "summary": "Restore cookie and topping ingredient headings.",
+          "evidence_report": "cookbook_data/recipe_audit_batch_002.md",
+          "resolution": ""
+        }
+      ]
+    },
+    {
+      "recipe_id": "7478081b23a6ed80",
+      "title": "One-Bowl Pound Cake",
+      "review_status": "reviewed",
+      "reports": [
+        "cookbook_data/recipe_audit_batch_002.md"
+      ],
+      "baseline": {
+        "captured_at": "2026-12-20",
+        "provenance": "Captured after manual comparison with the existing rendered export; these recipes were not changed since that export.",
+        "recipe_inputs_sha256": "65fc3f217912d3e02985cdd23ee8ec1d6528c8f0f9784c4322ca5561ff8fbcbd",
+        "source_page_sha256": "87efcbb028548e361ac704a52c21ca89244b826503d330a16d1c2083323e3a69"
+      },
+      "findings": []
+    },
+    {
+      "recipe_id": "9a3d9c621b8de578",
+      "title": "Blueberry Cream Cheese Muffins",
+      "review_status": "reviewed",
+      "reports": [
+        "cookbook_data/recipe_audit_batch_003.md"
+      ],
+      "baseline": {
+        "captured_at": "2026-12-20",
+        "provenance": "Manual comparison with cached source and rendered cookbook export; source page read directly when recovered.",
+        "recipe_inputs_sha256": "2903be7b7b4327ecd195e21a9a45b7468e3cc3eeb1363a5198f0b746612c3a66",
+        "source_page_sha256": "2a76088adee8389d665abd470557859121ecfadcb20c147dacc99b9e69fe4fed"
+      },
+      "findings": [
+        {
+          "id": "9a3d9c621b8de578-1",
+          "status": "open",
+          "priority": "high",
+          "summary": "Restore muffin, filling and streusel ingredient headings.",
+          "evidence_report": "cookbook_data/recipe_audit_batch_003.md",
+          "resolution": ""
+        },
+        {
+          "id": "9a3d9c621b8de578-2",
+          "status": "open",
+          "priority": "low",
+          "summary": "Resolve omitted blueberry note reference.",
+          "evidence_report": "cookbook_data/recipe_audit_batch_003.md",
+          "resolution": ""
+        },
+        {
+          "id": "9a3d9c621b8de578-3",
+          "status": "needs_evidence",
+          "priority": "medium",
+          "summary": "Clarify source batter allocation during muffin assembly.",
+          "evidence_report": "cookbook_data/recipe_audit_batch_003.md",
+          "resolution": ""
+        }
+      ]
+    },
+    {
+      "recipe_id": "cfbed3a230235e5e",
+      "title": "Blueberry-Lemon Pie Bars",
+      "review_status": "reviewed",
+      "reports": [
+        "cookbook_data/recipe_audit_batch_003.md"
+      ],
+      "baseline": {
+        "captured_at": "2026-12-20",
+        "provenance": "Manual comparison with cached source and rendered cookbook export; source page read directly when recovered.",
+        "recipe_inputs_sha256": "368374dc4d8606824c05afd89b1fd0a7a6141335d0844abf77e9c677f4f204a0",
+        "source_page_sha256": "d423f37f8cc62ec566013d74911af9ca6474fe95fdb3c8d3a2f10df3b039ecd2"
+      },
+      "findings": [
+        {
+          "id": "cfbed3a230235e5e-1",
+          "status": "open",
+          "priority": "high",
+          "summary": "Restore shortbread crust and filling ingredient headings.",
+          "evidence_report": "cookbook_data/recipe_audit_batch_003.md",
+          "resolution": ""
+        },
+        {
+          "id": "cfbed3a230235e5e-2",
+          "status": "open",
+          "priority": "low",
+          "summary": "Resolve orphaned sour cream footnote marker.",
+          "evidence_report": "cookbook_data/recipe_audit_batch_003.md",
+          "resolution": ""
+        },
+        {
+          "id": "cfbed3a230235e5e-3",
+          "status": "needs_evidence",
+          "priority": "low",
+          "summary": "Review source cook-time metadata against two stated baking stages.",
+          "evidence_report": "cookbook_data/recipe_audit_batch_003.md",
+          "resolution": ""
+        }
+      ]
+    },
+    {
+      "recipe_id": "d82bf7fba5828143",
+      "title": "Blueberry Muffin Cake",
+      "review_status": "reviewed",
+      "reports": [
+        "cookbook_data/recipe_audit_batch_003.md"
+      ],
+      "baseline": {
+        "captured_at": "2026-12-20",
+        "provenance": "Manual comparison with cached source and rendered cookbook export; source page read directly when recovered.",
+        "recipe_inputs_sha256": "7e3eec68c0c0dd18fed49aa7d37b6475663e1856aef7ca63edbb1e4cc6f93be5",
+        "source_page_sha256": "d2a3599e059d40bb0023961d1daad7867a2ec37e72417bc823407092bfde3005"
+      },
+      "findings": [
+        {
+          "id": "d82bf7fba5828143-1",
+          "status": "open",
+          "priority": "high",
+          "summary": "Restore crumb topping, cake and glaze ingredient headings.",
+          "evidence_report": "cookbook_data/recipe_audit_batch_003.md",
+          "resolution": ""
+        }
+      ]
+    },
+    {
+      "recipe_id": "d91e82be62080098",
+      "title": "Blueberry Muffins",
+      "review_status": "reviewed",
+      "reports": [
+        "cookbook_data/recipe_audit_batch_003.md"
+      ],
+      "baseline": {
+        "captured_at": "2026-12-20",
+        "provenance": "Manual comparison with cached source and rendered cookbook export; source page read directly when recovered.",
+        "recipe_inputs_sha256": "0f020419448d90e95f6f3dc5163abdf8e249fe10efeda4f3065030ba9151bd16",
+        "source_page_sha256": "6e45abca2319968f8efce8cfc61d675f856cf68f4c06c4f99a9d5c4ea957e8af"
+      },
+      "findings": [
+        {
+          "id": "d91e82be62080098-1",
+          "status": "open",
+          "priority": "high",
+          "summary": "Restore streusel and muffin ingredient group headings.",
+          "evidence_report": "cookbook_data/recipe_audit_batch_003.md",
+          "resolution": ""
+        }
+      ]
+    },
+    {
+      "recipe_id": "fce7149da7dd0be5",
+      "title": "Breakfast Cookies",
+      "review_status": "reviewed",
+      "reports": [
+        "cookbook_data/recipe_audit_batch_003.md"
+      ],
+      "baseline": {
+        "captured_at": "2026-12-20",
+        "provenance": "Manual comparison with cached source and rendered cookbook export; source page read directly when recovered.",
+        "recipe_inputs_sha256": "4566e368499549453fa5d0d172bcd9d5f63f92f4424f95cd4474a9928f0fa054",
+        "source_page_sha256": "88097dbed2c6dee569e47042bb6ca8da14d7cb6d544a3604718729b89afb98f4"
+      },
+      "findings": []
+    },
+    {
+      "recipe_id": "554a218936a06989",
+      "title": "Brown Butter Oatmeal Chocolate Chip Cookies",
+      "review_status": "reviewed",
+      "reports": [
+        "cookbook_data/recipe_audit_batch_003.md"
+      ],
+      "baseline": {
+        "captured_at": "2026-12-20",
+        "provenance": "Manual comparison with cached source and rendered cookbook export; source page read directly when recovered.",
+        "recipe_inputs_sha256": "bfce00473d55375c963cf64341cb8e88e7036e04449cb183a3f3c7a374417c6e",
+        "source_page_sha256": "fdce6f59b4b1a9d1d2bf06a42cab49078a7dfd799f0971230f9888e70631499a"
+      },
+      "findings": []
+    },
+    {
+      "recipe_id": "c2dfb98838170756",
+      "title": "Brown Butter Snickerdoodle Cookies",
+      "review_status": "reviewed",
+      "reports": [
+        "cookbook_data/recipe_audit_batch_004.md"
+      ],
+      "baseline": {
+        "captured_at": "2026-12-20",
+        "provenance": "Manual comparison with cached source and existing rendered cookbook export; recipe unchanged since export.",
+        "recipe_inputs_sha256": "e357328d7b6c9de8e4134fd47b60095eb9bfa3fcb26a14b893d9707556e58d0c",
+        "source_page_sha256": "a40fe1822446a948ad4c37d938217bb3e95a7cfc46496c809221de8ea013d941"
+      },
+      "findings": [
+        {
+          "id": "c2dfb98838170756-1",
+          "status": "open",
+          "priority": "medium",
+          "summary": "Render source component labels as headings, not ingredients.",
+          "evidence_report": "cookbook_data/recipe_audit_batch_004.md",
+          "resolution": ""
+        }
+      ]
+    },
+    {
+      "recipe_id": "b58b70d2949f0ecd",
+      "title": "Brown Butter Toffee Cookies",
+      "review_status": "reviewed",
+      "reports": [
+        "cookbook_data/recipe_audit_batch_004.md"
+      ],
+      "baseline": {
+        "captured_at": "2026-12-20",
+        "provenance": "Manual comparison with cached source and existing rendered cookbook export; recipe unchanged since export.",
+        "recipe_inputs_sha256": "3454ad52f1a8930b612fd8e5fa2bedd8becea6d6630c9ca168074eaee04d645a",
+        "source_page_sha256": "237ebe63f02a6743228fa815ac5dff925db706d6a8ae8a83c9c281f805c7d1fd"
+      },
+      "findings": []
+    },
+    {
+      "recipe_id": "a17ce6caaadd451e",
+      "title": "Brown Sugar Pinwheel Cookies",
+      "review_status": "reviewed",
+      "reports": [
+        "cookbook_data/recipe_audit_batch_004.md"
+      ],
+      "baseline": {
+        "captured_at": "2026-12-20",
+        "provenance": "Manual comparison with cached source and existing rendered cookbook export; recipe unchanged since export.",
+        "recipe_inputs_sha256": "ba16bf38337b0c44d475adafe51beb4e7ff28ca5f0a507c69c741fdb0eb80e6e",
+        "source_page_sha256": "77e60a03f1ca762084186807ae9ff3ce59d02ece2abdfc671955c7afd8b86419"
+      },
+      "findings": [
+        {
+          "id": "a17ce6caaadd451e-1",
+          "status": "open",
+          "priority": "medium",
+          "summary": "Restore dough and filling ingredient headings.",
+          "evidence_report": "cookbook_data/recipe_audit_batch_004.md",
+          "resolution": ""
+        },
+        {
+          "id": "a17ce6caaadd451e-2",
+          "status": "open",
+          "priority": "low",
+          "summary": "Resolve orphaned note markers.",
+          "evidence_report": "cookbook_data/recipe_audit_batch_004.md",
+          "resolution": ""
+        }
+      ]
+    },
+    {
+      "recipe_id": "272fd7ada892ee01",
+      "title": "Buttermilk Blueberry Breakfast Cake",
+      "review_status": "reviewed",
+      "reports": [
+        "cookbook_data/recipe_audit_batch_004.md"
+      ],
+      "baseline": {
+        "captured_at": "2026-12-20",
+        "provenance": "Manual comparison with cached source and existing rendered cookbook export; recipe unchanged since export.",
+        "recipe_inputs_sha256": "aab0a5f7de96882fafb3a8e8efa9373598ca877d39eaf97261e2f0a3b6f4a7cc",
+        "source_page_sha256": "4cbe77e7e0d78bbf752cb025a4228c03db32a3f4fcb47b3a23058bd8da4434c0"
+      },
+      "findings": [
+        {
+          "id": "272fd7ada892ee01-1",
+          "status": "open",
+          "priority": "low",
+          "summary": "Resolve buttermilk reference to omitted FAQs.",
+          "evidence_report": "cookbook_data/recipe_audit_batch_004.md",
+          "resolution": ""
+        }
+      ]
+    },
+    {
+      "recipe_id": "4611a043cf87a2a0",
+      "title": "Caramel Pecan Rolls",
+      "review_status": "reviewed",
+      "reports": [
+        "cookbook_data/recipe_audit_batch_004.md"
+      ],
+      "baseline": {
+        "captured_at": "2026-12-20",
+        "provenance": "Manual comparison with cached source and existing rendered cookbook export; recipe unchanged since export.",
+        "recipe_inputs_sha256": "f0569b62350c1dcde8c593d411acaea080b0b4fe483b4907888d4cf76a46a2bc",
+        "source_page_sha256": "c66d5313730a2a2ca47a34b3ec694a98c6839c361c3465d2178655555fa21737"
+      },
+      "findings": [
+        {
+          "id": "4611a043cf87a2a0-1",
+          "status": "open",
+          "priority": "high",
+          "summary": "Correct 25-hour cook time and clarify total time.",
+          "evidence_report": "cookbook_data/recipe_audit_batch_004.md",
+          "resolution": ""
+        },
+        {
+          "id": "4611a043cf87a2a0-2",
+          "status": "needs_evidence",
+          "priority": "high",
+          "summary": "Verify source yeast quantity conflict and cookbook correction.",
+          "evidence_report": "cookbook_data/recipe_audit_batch_004.md",
+          "resolution": ""
+        },
+        {
+          "id": "4611a043cf87a2a0-3",
+          "status": "open",
+          "priority": "high",
+          "summary": "Restore dough, filling and syrup ingredient headings.",
+          "evidence_report": "cookbook_data/recipe_audit_batch_004.md",
+          "resolution": ""
+        }
+      ]
+    },
+    {
+      "recipe_id": "29a745f977afa77d",
+      "title": "Cardamom Buns",
+      "review_status": "reviewed",
+      "reports": [
+        "cookbook_data/recipe_audit_batch_004.md"
+      ],
+      "baseline": {
+        "captured_at": "2026-12-20",
+        "provenance": "Manual comparison with cached source and existing rendered cookbook export; recipe unchanged since export.",
+        "recipe_inputs_sha256": "86c22e0270b419f04c79d750dc89b1ceb707847c069a88be6c59d987dc3f48c4",
+        "source_page_sha256": "f761430cda53d1beb7dbd749d57c9cc2c7d3e73154b3d34a127e86a38d71bc4d"
+      },
+      "findings": [
+        {
+          "id": "29a745f977afa77d-1",
+          "status": "open",
+          "priority": "high",
+          "summary": "Restore dough, filling and glaze ingredient headings.",
+          "evidence_report": "cookbook_data/recipe_audit_batch_004.md",
+          "resolution": ""
+        }
+      ]
+    },
+    {
+      "recipe_id": "45c7ed829d6dc783",
+      "title": "Cardamom Shortbread Cookies with Orange Glaze",
+      "review_status": "reviewed",
+      "reports": [
+        "cookbook_data/recipe_audit_batch_004.md"
+      ],
+      "baseline": {
+        "captured_at": "2026-12-20",
+        "provenance": "Manual comparison with cached source and existing rendered cookbook export; recipe unchanged since export.",
+        "recipe_inputs_sha256": "f82340214bd16e4847299dd80d883e99fe90aae14bbe80b221f313fb4ef7f076",
+        "source_page_sha256": "a14400b6682f04460f6604ce95cbee6a34c7282f31f2491d36fde916d99cd051"
+      },
+      "findings": [
+        {
+          "id": "45c7ed829d6dc783-1",
+          "status": "open",
+          "priority": "medium",
+          "summary": "Restore shortbread and glaze ingredient headings.",
+          "evidence_report": "cookbook_data/recipe_audit_batch_004.md",
+          "resolution": ""
+        }
+      ]
+    },
+    {
+      "recipe_id": "417e15a77b4bb801",
+      "title": "Carmelita Cookies",
+      "review_status": "reviewed",
+      "reports": [
+        "cookbook_data/recipe_audit_batch_004.md"
+      ],
+      "baseline": {
+        "captured_at": "2026-12-20",
+        "provenance": "Manual comparison with cached source and existing rendered cookbook export; recipe unchanged since export.",
+        "recipe_inputs_sha256": "a6e494ae70a831774266989a05aeaa9c7dd50514d51258caf22e8f6e627dbdf9",
+        "source_page_sha256": "265c6504db50fd5f27b2515f2ab77c930586e59ad2d10b898c3d6936e03c4467"
+      },
+      "findings": [
+        {
+          "id": "417e15a77b4bb801-1",
+          "status": "open",
+          "priority": "medium",
+          "summary": "Correct total time to account for required one-hour chill.",
+          "evidence_report": "cookbook_data/recipe_audit_batch_004.md",
+          "resolution": ""
+        }
+      ]
+    },
+    {
+      "recipe_id": "a5443a9d9bac3a47",
+      "title": "Chai-Spiced Brown Butter Snickerdoodles",
+      "review_status": "reviewed",
+      "reports": [
+        "cookbook_data/recipe_audit_batch_004.md"
+      ],
+      "baseline": {
+        "captured_at": "2026-12-20",
+        "provenance": "Manual comparison with cached source and existing rendered cookbook export; recipe unchanged since export.",
+        "recipe_inputs_sha256": "e4749e8f89234cba3b871e68b72ef7832198915473b3d903535bee9ddf39bb78",
+        "source_page_sha256": "d6751fa5c37e99ed5c0354f97c624af66bfea111fa218cd0c74a8313c56526a9"
+      },
+      "findings": [
+        {
+          "id": "a5443a9d9bac3a47-1",
+          "status": "needs_evidence",
+          "priority": "medium",
+          "summary": "Verify conflict between two servings and page yield of 24.",
+          "evidence_report": "cookbook_data/recipe_audit_batch_004.md",
+          "resolution": ""
+        },
+        {
+          "id": "a5443a9d9bac3a47-2",
+          "status": "open",
+          "priority": "medium",
+          "summary": "Restore dough and rolling-sugar headings.",
+          "evidence_report": "cookbook_data/recipe_audit_batch_004.md",
+          "resolution": ""
+        }
+      ]
+    },
+    {
+      "recipe_id": "ae17716004dd3b5d",
+      "title": "Carrot Bundt Cake with Cheesecake Swirl",
+      "review_status": "reviewed",
+      "reports": [
+        "cookbook_data/recipe_audit_batch_004.md"
+      ],
+      "baseline": {
+        "captured_at": "2026-12-20",
+        "provenance": "Manual comparison with cached source and existing rendered cookbook export; recipe unchanged since export.",
+        "recipe_inputs_sha256": "74bbffd032f7de9c8379dbf0bf32ea5720f7f7ec76d0a08a1b55607677b015ae",
+        "source_page_sha256": "9b9e24317a3028d41511d7747c208d563c16d6282303865aa78ce18dc44f13ff"
+      },
+      "findings": [
+        {
+          "id": "ae17716004dd3b5d-1",
+          "status": "open",
+          "priority": "high",
+          "summary": "Restore cake, cheesecake and glaze ingredient headings.",
+          "evidence_report": "cookbook_data/recipe_audit_batch_004.md",
+          "resolution": ""
+        },
+        {
+          "id": "ae17716004dd3b5d-2",
+          "status": "open",
+          "priority": "low",
+          "summary": "Resolve orphaned ingredient note markers.",
+          "evidence_report": "cookbook_data/recipe_audit_batch_004.md",
+          "resolution": ""
+        },
+        {
+          "id": "ae17716004dd3b5d-3",
+          "status": "needs_evidence",
+          "priority": "medium",
+          "summary": "Verify conflicting glaze tablespoon and milliliter quantities.",
+          "evidence_report": "cookbook_data/recipe_audit_batch_004.md",
+          "resolution": ""
+        }
+      ]
+    },
+    {
+      "recipe_id": "1fcba1dab906dd80",
+      "title": "Chewy Ginger Molasses Cookies",
+      "review_status": "reviewed",
+      "reports": [
+        "cookbook_data/recipe_audit_batch_005.md"
+      ],
+      "baseline": {
+        "captured_at": "2026-12-20",
+        "provenance": "Manual comparison against saved source and existing rendered cookbook export.",
+        "recipe_inputs_sha256": "4867b4652455b6b24feaf7dc3365d80b4a9fabc1f25aea937fc88517e428bd6e",
+        "source_page_sha256": "b0b92d6700b6ebc9d0d6f8c18963f669b3cab0cd5a3846e68b10259ed3a10e9e"
+      },
+      "findings": [
+        {
+          "id": "1fcba1dab906dd80-1",
+          "status": "open",
+          "priority": "medium",
+          "summary": "Correct total time to include two-hour chill.",
+          "evidence_report": "cookbook_data/recipe_audit_batch_005.md",
+          "resolution": ""
+        },
+        {
+          "id": "1fcba1dab906dd80-2",
+          "status": "open",
+          "priority": "low",
+          "summary": "Resolve flour note and add rolling sugar to ingredient list.",
+          "evidence_report": "cookbook_data/recipe_audit_batch_005.md",
+          "resolution": ""
+        }
+      ]
+    },
+    {
+      "recipe_id": "258a7267cf477b3c",
+      "title": "Chewy Pumpkin Oatmeal Chocolate Chip Cookies",
+      "review_status": "reviewed",
+      "reports": [
+        "cookbook_data/recipe_audit_batch_005.md"
+      ],
+      "baseline": {
+        "captured_at": "2026-12-20",
+        "provenance": "Manual comparison against saved source and existing rendered cookbook export.",
+        "recipe_inputs_sha256": "81bd250aedf5994c178635390d1ad424e91ea4147840976e7eec6172fc748ec6",
+        "source_page_sha256": "ffae80902ff441f41f6b8424336c43014869488ea985c770ea65c28a5cbea031"
+      },
+      "findings": [
+        {
+          "id": "258a7267cf477b3c-1",
+          "status": "open",
+          "priority": "low",
+          "summary": "Resolve omitted pumpkin pie spice note.",
+          "evidence_report": "cookbook_data/recipe_audit_batch_005.md",
+          "resolution": ""
+        }
+      ]
+    },
+    {
+      "recipe_id": "ef5ad527a4332861",
+      "title": "Pumpkin Peanut Butter Chocolate Chip Cookies",
+      "review_status": "reviewed",
+      "reports": [
+        "cookbook_data/recipe_audit_batch_005.md"
+      ],
+      "baseline": {
+        "captured_at": "2026-12-20",
+        "provenance": "Manual comparison against saved source and existing rendered cookbook export.",
+        "recipe_inputs_sha256": "f86866f79e2e1602e80c5d702671dda0571b28971e33c57fb39baf92657caf63",
+        "source_page_sha256": "6992a27311f38aacb3dab32c4313a2f46916d0ac07217ef969753dad7e063235"
+      },
+      "findings": []
+    },
+    {
+      "recipe_id": "fc25370e8aa6a66c",
+      "title": "Chocolate Chip, Coconut, and Macadamia Nut Cookies",
+      "review_status": "reviewed",
+      "reports": [
+        "cookbook_data/recipe_audit_batch_005.md"
+      ],
+      "baseline": {
+        "captured_at": "2026-12-20",
+        "provenance": "Manual comparison against saved source and existing rendered cookbook export.",
+        "recipe_inputs_sha256": "e4d77e9503c21358a7fe83f254042314065f5d9ea9026e525f8ebb4b2aaa6ce3",
+        "source_page_sha256": "b4418e7bee4ee55902286d05ded328bffe4c23c01a0be6cc1dcd41afe8a32505"
+      },
+      "findings": [
+        {
+          "id": "fc25370e8aa6a66c-1",
+          "status": "open",
+          "priority": "medium",
+          "summary": "Correct total time to include 30–60 minute chill.",
+          "evidence_report": "cookbook_data/recipe_audit_batch_005.md",
+          "resolution": ""
+        }
+      ]
+    },
+    {
+      "recipe_id": "df0be8a101667ea1",
+      "title": "Chocolate-Dipped Peanut Butter Balls",
+      "review_status": "reviewed",
+      "reports": [
+        "cookbook_data/recipe_audit_batch_005.md"
+      ],
+      "baseline": {
+        "captured_at": "2026-12-20",
+        "provenance": "Manual comparison against saved source and existing rendered cookbook export.",
+        "recipe_inputs_sha256": "75136f4f9feaf79b12af98811dec33b51b144622f0e10e339408999ab941c902",
+        "source_page_sha256": "4160e8b7b40f47bdab3e4476f64478de1ae1a27c51eed71bf837e809ba477920"
+      },
+      "findings": [
+        {
+          "id": "df0be8a101667ea1-1",
+          "status": "needs_evidence",
+          "priority": "medium",
+          "summary": "Verify the source equivalence between 1/4 oz and rounded 1/2 teaspoon.",
+          "evidence_report": "cookbook_data/recipe_audit_batch_005.md",
+          "resolution": ""
+        }
+      ]
+    },
+    {
+      "recipe_id": "e6149a96d181651c",
+      "title": "Chocolate Ganache Tart",
+      "review_status": "reviewed",
+      "reports": [
+        "cookbook_data/recipe_audit_batch_005.md"
+      ],
+      "baseline": {
+        "captured_at": "2026-12-20",
+        "provenance": "Manual comparison against saved source and existing rendered cookbook export.",
+        "recipe_inputs_sha256": "2a5c2b2a22fdf92f52ac41be15ed226eb34495f6be06a5fb334eea3f2144ffe2",
+        "source_page_sha256": "bfeeb850931b7f14680687a407609e72ea7edb29332ca0fc1b789d7fb089cf8f"
+      },
+      "findings": [
+        {
+          "id": "e6149a96d181651c-1",
+          "status": "open",
+          "priority": "high",
+          "summary": "Restore crust, ganache and whipped cream ingredient headings.",
+          "evidence_report": "cookbook_data/recipe_audit_batch_005.md",
+          "resolution": ""
+        },
+        {
+          "id": "e6149a96d181651c-2",
+          "status": "open",
+          "priority": "medium",
+          "summary": "Correct total time to include two-hour chill.",
+          "evidence_report": "cookbook_data/recipe_audit_batch_005.md",
+          "resolution": ""
+        },
+        {
+          "id": "e6149a96d181651c-3",
+          "status": "needs_evidence",
+          "priority": "medium",
+          "summary": "Verify unusual source quantity of flaky salt.",
+          "evidence_report": "cookbook_data/recipe_audit_batch_005.md",
+          "resolution": ""
+        }
+      ]
+    },
+    {
+      "recipe_id": "e663732839a1effa",
+      "title": "Chocolate-Orange Cheesecake Layer Cake",
+      "review_status": "reviewed",
+      "reports": [
+        "cookbook_data/recipe_audit_batch_005.md"
+      ],
+      "baseline": {
+        "captured_at": "2026-12-20",
+        "provenance": "Manual comparison against saved source and existing rendered cookbook export.",
+        "recipe_inputs_sha256": "b902dfa59b14341e4e792a83ee6fad11815ef24d4703f01b80c564801d1533d7",
+        "source_page_sha256": "bf350b34bd1b78886a2c304f9192eaaea8fcd5b0c22f64fd3d9862779170c69d"
+      },
+      "findings": [
+        {
+          "id": "e663732839a1effa-1",
+          "status": "open",
+          "priority": "high",
+          "summary": "Restore cake, cheesecake, frosting and ganache ingredient headings.",
+          "evidence_report": "cookbook_data/recipe_audit_batch_005.md",
+          "resolution": ""
+        },
+        {
+          "id": "e663732839a1effa-2",
+          "status": "open",
+          "priority": "medium",
+          "summary": "Clarify total time includes cooling and refrigeration.",
+          "evidence_report": "cookbook_data/recipe_audit_batch_005.md",
+          "resolution": ""
+        }
+      ]
+    },
+    {
+      "recipe_id": "c3488166b38909d9",
+      "title": "Chocolate Zucchini Bread",
+      "review_status": "reviewed",
+      "reports": [
+        "cookbook_data/recipe_audit_batch_005.md"
+      ],
+      "baseline": {
+        "captured_at": "2026-12-20",
+        "provenance": "Manual comparison against saved source and existing rendered cookbook export.",
+        "recipe_inputs_sha256": "6a470ec6a967ffa88f56352d22b33d6d3a813be2c078591afca52e5710fa4084",
+        "source_page_sha256": "5c70b67e5fd3b403ae350c2644e61ca361fae4e8c900c9ee3db460c099dd24b2"
+      },
+      "findings": []
+    },
+    {
+      "recipe_id": "e225a0ba44d1079a",
+      "title": "Chocolate-Covered Strawberry Cheesecakes",
+      "review_status": "reviewed",
+      "reports": [
+        "cookbook_data/recipe_audit_batch_005.md"
+      ],
+      "baseline": {
+        "captured_at": "2026-12-20",
+        "provenance": "Manual comparison against saved source and existing rendered cookbook export.",
+        "recipe_inputs_sha256": "e48b3777c4842f616842a3d8a705d52fe70951680a79b730c9da78b89c9cd83a",
+        "source_page_sha256": "60b9866855266af6d86e154877a2d8d4744987312635e1df4bfb1c51c86ee354"
+      },
+      "findings": [
+        {
+          "id": "e225a0ba44d1079a-1",
+          "status": "open",
+          "priority": "medium",
+          "summary": "Correct zero cook time; recipe bakes 20 minutes.",
+          "evidence_report": "cookbook_data/recipe_audit_batch_005.md",
+          "resolution": ""
+        },
+        {
+          "id": "e225a0ba44d1079a-2",
+          "status": "needs_evidence",
+          "priority": "medium",
+          "summary": "Verify inferred cream cheese block size.",
+          "evidence_report": "cookbook_data/recipe_audit_batch_005.md",
+          "resolution": ""
+        },
+        {
+          "id": "e225a0ba44d1079a-3",
+          "status": "open",
+          "priority": "low",
+          "summary": "Clarify ingredient component headings.",
+          "evidence_report": "cookbook_data/recipe_audit_batch_005.md",
+          "resolution": ""
+        }
+      ]
+    },
+    {
+      "recipe_id": "de05f557fbaf48a2",
+      "title": "Churro Rice Krispies Treats",
+      "review_status": "reviewed",
+      "reports": [
+        "cookbook_data/recipe_audit_batch_005.md"
+      ],
+      "baseline": {
+        "captured_at": "2026-12-20",
+        "provenance": "Manual comparison against saved source and existing rendered cookbook export.",
+        "recipe_inputs_sha256": "92c462709bff7f580b298dacdc2a769bcd464d5eb471860b47dc241c86ebc09e",
+        "source_page_sha256": "6b00d2b7f0e461adb30cad65196ae10fa47f90916e643cb9e47546a625f23efb"
+      },
+      "findings": [
+        {
+          "id": "de05f557fbaf48a2-1",
+          "status": "open",
+          "priority": "low",
+          "summary": "Label the treat and topping salt amounts.",
+          "evidence_report": "cookbook_data/recipe_audit_batch_005.md",
+          "resolution": ""
+        }
+      ]
+    },
+    {
+      "recipe_id": "7a84db52901e0a5d",
+      "title": "Disneyland-Style Churro Toffee",
+      "review_status": "reviewed",
+      "reports": [
+        "cookbook_data/recipe_audit_batch_005.md"
+      ],
+      "baseline": {
+        "captured_at": "2026-12-20",
+        "provenance": "Manual comparison against saved source and existing rendered cookbook export.",
+        "recipe_inputs_sha256": "42d60f135fa9dfbaa7a41ef9ff319079d74fcbb6fde925184b112d9a94c8fb23",
+        "source_page_sha256": "a333df4388e907a111c482dcc028d7e686d6e63ab642b227ca93b685ad423758"
+      },
+      "findings": [
+        {
+          "id": "7a84db52901e0a5d-1",
+          "status": "needs_evidence",
+          "priority": "low",
+          "summary": "Review source yield of eight servings versus 12 squares.",
+          "evidence_report": "cookbook_data/recipe_audit_batch_005.md",
+          "resolution": ""
+        }
+      ]
+    },
+    {
+      "recipe_id": "af1b1ba4fde7970f",
+      "title": "Copycat Cinnabon Cinnamon Rolls",
+      "review_status": "reviewed",
+      "reports": [
+        "cookbook_data/recipe_audit_batch_005.md"
+      ],
+      "baseline": {
+        "captured_at": "2026-12-20",
+        "provenance": "Manual comparison against saved source and existing rendered cookbook export.",
+        "recipe_inputs_sha256": "0a1286635279f00d8a1e1d883b17480d604b83b9f55cf232263ce85a670288b8",
+        "source_page_sha256": "13e2046e3956c0c6adb3dd65c2aafd04317f7c0ed8ad1ec4908e2c2bb42d1c85"
+      },
+      "findings": [
+        {
+          "id": "af1b1ba4fde7970f-1",
+          "status": "open",
+          "priority": "high",
+          "summary": "Restore dough, filling and icing ingredient headings.",
+          "evidence_report": "cookbook_data/recipe_audit_batch_005.md",
+          "resolution": ""
+        },
+        {
+          "id": "af1b1ba4fde7970f-2",
+          "status": "open",
+          "priority": "low",
+          "summary": "Resolve omitted icing-butter note.",
+          "evidence_report": "cookbook_data/recipe_audit_batch_005.md",
+          "resolution": ""
+        },
+        {
+          "id": "af1b1ba4fde7970f-3",
+          "status": "open",
+          "priority": "medium",
+          "summary": "Clarify total time with two rises.",
+          "evidence_report": "cookbook_data/recipe_audit_batch_005.md",
+          "resolution": ""
+        }
+      ]
+    },
+    {
+      "recipe_id": "3ee56692d39e3d5e",
+      "title": "No-Knead Cinnamon-Sugar Focaccia",
+      "review_status": "reviewed",
+      "reports": [
+        "cookbook_data/recipe_audit_batch_005.md"
+      ],
+      "baseline": {
+        "captured_at": "2026-12-20",
+        "provenance": "Manual comparison against saved source and existing rendered cookbook export.",
+        "recipe_inputs_sha256": "f611400fb2814bc2d950dbcb7bf589022d4b04450f1a82641b9f6280a353f749",
+        "source_page_sha256": "f44be1b02912b184171790aefbc78193309a588f73ed0ba901af1a46b71c07ab"
+      },
+      "findings": [
+        {
+          "id": "3ee56692d39e3d5e-1",
+          "status": "open",
+          "priority": "medium",
+          "summary": "Correct total time to include overnight refrigeration.",
+          "evidence_report": "cookbook_data/recipe_audit_batch_005.md",
+          "resolution": ""
+        },
+        {
+          "id": "3ee56692d39e3d5e-2",
+          "status": "open",
+          "priority": "low",
+          "summary": "Resolve missing source-note references.",
+          "evidence_report": "cookbook_data/recipe_audit_batch_005.md",
+          "resolution": ""
+        }
+      ]
+    },
+    {
+      "recipe_id": "3793bdd77e8c087a",
+      "title": "Classic Coffee Cake",
+      "review_status": "reviewed",
+      "reports": [
+        "cookbook_data/recipe_audit_batch_005.md"
+      ],
+      "baseline": {
+        "captured_at": "2026-12-20",
+        "provenance": "Manual comparison against saved source and existing rendered cookbook export.",
+        "recipe_inputs_sha256": "5745c5dc2e669d8a00bdc27b895281cfafc1c564c0d67eb9e440c54a6e2e78ad",
+        "source_page_sha256": "b897ddb81000def2caaab0166f8b67cac1382284d84c2cee7ae091b495d3d767"
+      },
+      "findings": [
+        {
+          "id": "3793bdd77e8c087a-1",
+          "status": "open",
+          "priority": "high",
+          "summary": "Restore cake and topping ingredient headings.",
+          "evidence_report": "cookbook_data/recipe_audit_batch_005.md",
+          "resolution": ""
+        },
+        {
+          "id": "3793bdd77e8c087a-2",
+          "status": "open",
+          "priority": "low",
+          "summary": "Resolve omitted nuts note.",
+          "evidence_report": "cookbook_data/recipe_audit_batch_005.md",
+          "resolution": ""
+        }
+      ]
+    },
+    {
+      "recipe_id": "009cda7b3d203041",
+      "title": "Classic Thumbprint Cookies",
+      "review_status": "reviewed",
+      "reports": [
+        "cookbook_data/recipe_audit_batch_005.md"
+      ],
+      "baseline": {
+        "captured_at": "2026-12-20",
+        "provenance": "Manual comparison against saved source and existing rendered cookbook export.",
+        "recipe_inputs_sha256": "9ae39ab0ed46bd1929854362582692584192ee1348d1005128e77742a2d59357",
+        "source_page_sha256": "71723951549218ce1f7fe94aec82f407bd2991f3a0eae9f9bec4f01983c3e748"
+      },
+      "findings": []
+    },
+    {
+      "recipe_id": "0ec5d058b9e17025",
+      "title": "Cranberry Bliss Cookies",
+      "review_status": "reviewed",
+      "reports": [
+        "cookbook_data/recipe_audit_batch_005.md"
+      ],
+      "baseline": {
+        "captured_at": "2026-12-20",
+        "provenance": "Manual comparison against saved source and existing rendered cookbook export.",
+        "recipe_inputs_sha256": "fdb2f52c89b1ad3bd9f9d15a4d17bf5367f1dac479b0ad6d3744259c89ddddf6",
+        "source_page_sha256": "b8c780a5ba1645f2d4bafa06e166958fd9db7cb509424ba9d0fc1d36d678d75c"
+      },
+      "findings": [
+        {
+          "id": "0ec5d058b9e17025-1",
+          "status": "open",
+          "priority": "high",
+          "summary": "Restore cookie, frosting and topping ingredient headings.",
+          "evidence_report": "cookbook_data/recipe_audit_batch_005.md",
+          "resolution": ""
+        }
+      ]
+    },
+    {
+      "recipe_id": "112fbd8f6fae1df8",
+      "title": "Cranberry-Orange Cookies",
+      "review_status": "reviewed",
+      "reports": [
+        "cookbook_data/recipe_audit_batch_005.md"
+      ],
+      "baseline": {
+        "captured_at": "2026-12-20",
+        "provenance": "Manual comparison against saved source and existing rendered cookbook export.",
+        "recipe_inputs_sha256": "6b80a8164aaad358819e5f7bc7d45c91e1ee150f0f89d001c9df58b4f52bb1e8",
+        "source_page_sha256": "73a1d91361961debb3521439bf832cf18eaf6071ce5efdc6326eafe02ea2033a"
+      },
+      "findings": []
+    },
+    {
+      "recipe_id": "4219e8c0968ad2a1",
+      "title": "Cranberry-Orange Buttermilk Breakfast Cake",
+      "review_status": "reviewed",
+      "reports": [
+        "cookbook_data/recipe_audit_batch_005.md"
+      ],
+      "baseline": {
+        "captured_at": "2026-12-20",
+        "provenance": "Manual comparison against saved source and existing rendered cookbook export.",
+        "recipe_inputs_sha256": "9c60617aefeb63329ff0e2eebc22da8548868619224e95ec21fd33c9b06dcfb0",
+        "source_page_sha256": "0c09e6af6bf69ae1a4b5bb0785909bfe3e38a9c90e3df631a89a093aae5251f9"
+      },
+      "findings": []
+    },
+    {
+      "recipe_id": "cea847988ebdede8",
+      "title": "Creamy Lemon Meringue Pie",
+      "review_status": "reviewed",
+      "reports": [
+        "cookbook_data/recipe_audit_batch_005.md"
+      ],
+      "baseline": {
+        "captured_at": "2026-12-20",
+        "provenance": "Manual comparison against saved source and existing rendered cookbook export.",
+        "recipe_inputs_sha256": "ae2ffa6bcee8a79048362200e2b22ab712302ae81d8b5f0f518f968e81e03e06",
+        "source_page_sha256": "2fced4e218f295cdee9caf3ed4fe8f4d21cb89b677e37f5a2442a8ad795f732e"
+      },
+      "findings": [
+        {
+          "id": "cea847988ebdede8-1",
+          "status": "open",
+          "priority": "medium",
+          "summary": "Render crust, filling and meringue labels as headings and clarify shared eggs.",
+          "evidence_report": "cookbook_data/recipe_audit_batch_005.md",
+          "resolution": ""
+        }
+      ]
+    },
+    {
+      "recipe_id": "fb521342618eb55d",
+      "title": "Creme Brulee",
+      "review_status": "reviewed",
+      "reports": [
+        "cookbook_data/recipe_audit_batch_005.md"
+      ],
+      "baseline": {
+        "captured_at": "2026-12-20",
+        "provenance": "Manual comparison against saved source and existing rendered cookbook export.",
+        "recipe_inputs_sha256": "0cc210326f9a2b8bfc3fdcd73fc3f05399b61dad66cf3b267028ccb63a8d5248",
+        "source_page_sha256": "1b7c40dedd68f5be5aad027cccbb78a693740c2561011e3d09655b0ab1ce0600"
+      },
+      "findings": [
+        {
+          "id": "fb521342618eb55d-1",
+          "status": "open",
+          "priority": "medium",
+          "summary": "Correct total time to include cooling and chilling.",
+          "evidence_report": "cookbook_data/recipe_audit_batch_005.md",
+          "resolution": ""
+        },
+        {
+          "id": "fb521342618eb55d-2",
+          "status": "needs_evidence",
+          "priority": "medium",
+          "summary": "Clarify source ramekin size and missing salt instruction.",
+          "evidence_report": "cookbook_data/recipe_audit_batch_005.md",
+          "resolution": ""
+        }
+      ]
+    },
+    {
+      "recipe_id": "425054a355866e0f",
+      "title": "Cuban Sugar Cookies",
+      "review_status": "reviewed",
+      "reports": [
+        "cookbook_data/recipe_audit_batch_005.md"
+      ],
+      "baseline": {
+        "captured_at": "2026-12-20",
+        "provenance": "Manual comparison against cached source and existing rendered cookbook export.",
+        "recipe_inputs_sha256": "202c8250c2337f8b3ffe760195bb9b7c81bc9c04c6ac29318bf2dbc9380c4fa6",
+        "source_page_sha256": "e0a694cc3231de85dc82c03c2162d0be4d2a0dd864c6c98ea971ed993b34a786"
+      },
+      "findings": [
+        {
+          "id": "425054a355866e0f-1",
+          "status": "open",
+          "priority": "low",
+          "summary": "Include additional sugar for topping; source also omits it from ingredients.",
+          "evidence_report": "cookbook_data/recipe_audit_batch_005.md",
+          "resolution": ""
+        }
+      ]
+    },
+    {
+      "recipe_id": "49e6ca8c0b2e7f2c",
+      "title": "Cut-Out Sugar Cookies",
+      "review_status": "reviewed",
+      "reports": [
+        "cookbook_data/recipe_audit_batch_005.md"
+      ],
+      "baseline": {
+        "captured_at": "2026-12-20",
+        "provenance": "Manual comparison against cached source and existing rendered cookbook export.",
+        "recipe_inputs_sha256": "679f9e548f84bad62ba16c348fb273f936e415dc55e7c2f92f315a58b0f931e8",
+        "source_page_sha256": "b9c485194e8ee8ede8f5b517bf258a94201a6af820050e884a423faddcfc79ab"
+      },
+      "findings": [
+        {
+          "id": "49e6ca8c0b2e7f2c-1",
+          "status": "needs_evidence",
+          "priority": "medium",
+          "summary": "Clarify when to add optional remaining flour in source.",
+          "evidence_report": "cookbook_data/recipe_audit_batch_005.md",
+          "resolution": ""
+        }
+      ]
+    },
+    {
+      "recipe_id": "22798d00eacd75dd",
+      "title": "Dark Chocolate-Orange Slice-and-Bake Cookies",
+      "review_status": "reviewed",
+      "reports": [
+        "cookbook_data/recipe_audit_batch_005.md"
+      ],
+      "baseline": {
+        "captured_at": "2026-12-20",
+        "provenance": "Manual comparison against cached source and existing rendered cookbook export.",
+        "recipe_inputs_sha256": "d5b15adc1d98fdf7ebc0cdbdacd2dd5cf8095ab4301505c1a2006dfdeceb151e",
+        "source_page_sha256": "c21969350c2ed545e1d777c19dfbb3816722c544ba33e44dd4985c2f8e1e1e5d"
+      },
+      "findings": []
+    },
+    {
+      "recipe_id": "f2ff8edc4b92d1db",
+      "title": "Death by Chocolate Cake",
+      "review_status": "reviewed",
+      "reports": [
+        "cookbook_data/recipe_audit_batch_005.md"
+      ],
+      "baseline": {
+        "captured_at": "2026-12-20",
+        "provenance": "Manual comparison against cached source and existing rendered cookbook export.",
+        "recipe_inputs_sha256": "df2575bb22ad7512bb364c75c87084b200e950164f75d5cf4f2b67ceb2e7b2df",
+        "source_page_sha256": "4c8138f70ae867dbb8e2a90172c4b92ea06915e4420cdc60e293dc61c82acc3b"
+      },
+      "findings": [
+        {
+          "id": "f2ff8edc4b92d1db-1",
+          "status": "needs_evidence",
+          "priority": "low",
+          "summary": "Consider availability and validated substitutions for source 18 oz cake mix.",
+          "evidence_report": "cookbook_data/recipe_audit_batch_005.md",
+          "resolution": ""
+        }
+      ]
+    },
+    {
+      "recipe_id": "a03cb1d3dd07afce",
+      "title": "Dutch Apple Crumble Pie",
+      "review_status": "reviewed",
+      "reports": [
+        "cookbook_data/recipe_audit_batch_005.md"
+      ],
+      "baseline": {
+        "captured_at": "2026-12-20",
+        "provenance": "Manual comparison against cached source and existing rendered cookbook export.",
+        "recipe_inputs_sha256": "1826c92534589191378541d01e24ae040e94e2bbdfbef4694a4a9b8728653c69",
+        "source_page_sha256": "6ead50232e52886be8cec53bf7ddff25295507318ec5232f5dca380c23449b40"
+      },
+      "findings": [
+        {
+          "id": "a03cb1d3dd07afce-1",
+          "status": "open",
+          "priority": "high",
+          "summary": "Restore filling and crumble ingredient headings.",
+          "evidence_report": "cookbook_data/recipe_audit_batch_005.md",
+          "resolution": ""
+        }
+      ]
+    },
+    {
+      "recipe_id": "8650e4c42c8c6fa7",
+      "title": "Dutch Apple Pie",
+      "review_status": "reviewed",
+      "reports": [
+        "cookbook_data/recipe_audit_batch_005.md"
+      ],
+      "baseline": {
+        "captured_at": "2026-12-20",
+        "provenance": "Manual comparison against cached source and existing rendered cookbook export.",
+        "recipe_inputs_sha256": "f9026039c41dd353e8efc7f6e3d72b8a2d67393e5b486da47a696c848d2ca945",
+        "source_page_sha256": "55fc291e5f3ecee535a1d2ea6582639180f1f6b55c3d2a6c1dcbc0773daa60a7"
+      },
+      "findings": [
+        {
+          "id": "8650e4c42c8c6fa7-1",
+          "status": "open",
+          "priority": "high",
+          "summary": "Restore crust, crumble and filling ingredient headings.",
+          "evidence_report": "cookbook_data/recipe_audit_batch_005.md",
+          "resolution": ""
+        },
+        {
+          "id": "8650e4c42c8c6fa7-2",
+          "status": "needs_evidence",
+          "priority": "medium",
+          "summary": "Verify inferred unit for source ice water amount.",
+          "evidence_report": "cookbook_data/recipe_audit_batch_005.md",
+          "resolution": ""
+        },
+        {
+          "id": "8650e4c42c8c6fa7-3",
+          "status": "open",
+          "priority": "medium",
+          "summary": "Clarify total time includes at least three-hour cooling.",
+          "evidence_report": "cookbook_data/recipe_audit_batch_005.md",
+          "resolution": ""
+        }
+      ]
+    },
+    {
+      "recipe_id": "b81e986f9baeecc3",
+      "title": "Easy Sticky Buns",
+      "review_status": "reviewed",
+      "reports": [
+        "cookbook_data/recipe_audit_batch_005.md"
+      ],
+      "baseline": {
+        "captured_at": "2026-12-20",
+        "provenance": "Manual comparison against cached source and existing rendered cookbook export.",
+        "recipe_inputs_sha256": "49bb48e8df77c3e84424f486f94395f2aa49ea8007d823734a5e7c335056305e",
+        "source_page_sha256": "54bcca59d9fe33ab8674093368bc9cb733f421a5703df30f561fba6d6bebd745"
+      },
+      "findings": [
+        {
+          "id": "b81e986f9baeecc3-1",
+          "status": "open",
+          "priority": "high",
+          "summary": "Restore dough, filling and topping ingredient headings.",
+          "evidence_report": "cookbook_data/recipe_audit_batch_005.md",
+          "resolution": ""
+        }
+      ]
+    },
+    {
+      "recipe_id": "1150385dd00d9f99",
+      "title": "Strawberry Bread",
+      "review_status": "reviewed",
+      "reports": [
+        "cookbook_data/recipe_audit_batch_005.md"
+      ],
+      "baseline": {
+        "captured_at": "2026-12-20",
+        "provenance": "Manual comparison against cached source and existing rendered cookbook export.",
+        "recipe_inputs_sha256": "59d86c103ac5e0f02a3bb387da72efd909503733eef22b263c9d4a3cf12b7563",
+        "source_page_sha256": "0e6dd71d6d71a691e92f912b2c121b09f0a72a1f0496974fccd9b2bce55a5cba"
+      },
+      "findings": [
+        {
+          "id": "1150385dd00d9f99-1",
+          "status": "open",
+          "priority": "medium",
+          "summary": "Restore bread and icing ingredient headings.",
+          "evidence_report": "cookbook_data/recipe_audit_batch_005.md",
+          "resolution": ""
+        },
+        {
+          "id": "1150385dd00d9f99-2",
+          "status": "open",
+          "priority": "low",
+          "summary": "Resolve omitted buttermilk note.",
+          "evidence_report": "cookbook_data/recipe_audit_batch_005.md",
+          "resolution": ""
+        }
+      ]
+    },
+    {
+      "recipe_id": "5202ded4ea43771b",
+      "title": "Soft Gingerbread Cutout Cookies",
+      "review_status": "reviewed",
+      "reports": [
+        "cookbook_data/recipe_audit_batch_005.md"
+      ],
+      "baseline": {
+        "captured_at": "2026-12-20",
+        "provenance": "Manual comparison against cached source and existing rendered cookbook export.",
+        "recipe_inputs_sha256": "8c9f6a5affac32fbabb705d79d74f077348eea48c3c9c1a1a899d9ee82f9013d",
+        "source_page_sha256": "abf97f7a1bc0f70c6ed1d7fcdeb00c5e6bde252ebaf67a7bd445104e958f5742"
+      },
+      "findings": [
+        {
+          "id": "5202ded4ea43771b-1",
+          "status": "open",
+          "priority": "medium",
+          "summary": "Restore cookie and glaze ingredient headings.",
+          "evidence_report": "cookbook_data/recipe_audit_batch_005.md",
+          "resolution": ""
+        },
+        {
+          "id": "5202ded4ea43771b-2",
+          "status": "needs_evidence",
+          "priority": "medium",
+          "summary": "Verify whether source 12 oz molasses means weight or fluid ounces.",
+          "evidence_report": "cookbook_data/recipe_audit_batch_005.md",
+          "resolution": ""
+        }
+      ]
+    },
+    {
+      "recipe_id": "efbca96062a60559",
+      "title": "French Croissants and Chocolate Croissants",
+      "review_status": "reviewed",
+      "reports": [
+        "cookbook_data/recipe_audit_batch_005.md"
+      ],
+      "baseline": {
+        "captured_at": "2026-12-20",
+        "provenance": "Manual comparison against cached source and existing rendered cookbook export.",
+        "recipe_inputs_sha256": "21c2b2d44aac246c07d2436aacf344fc7bd25c7a0f0186cb23941474095f955b",
+        "source_page_sha256": "4149f0e28edd94bdd3d9486b4cec8074078cb9ab67176d27087ad63165e99e1a"
+      },
+      "findings": [
+        {
+          "id": "efbca96062a60559-1",
+          "status": "open",
+          "priority": "medium",
+          "summary": "Label dough, laminating butter, egg wash and optional chocolate.",
+          "evidence_report": "cookbook_data/recipe_audit_batch_005.md",
+          "resolution": ""
+        },
+        {
+          "id": "efbca96062a60559-2",
+          "status": "needs_evidence",
+          "priority": "medium",
+          "summary": "Review complete source because cached page text is truncated.",
+          "evidence_report": "cookbook_data/recipe_audit_batch_005.md",
+          "resolution": ""
+        }
+      ]
+    },
+    {
+      "recipe_id": "832c75550b7c027c",
+      "title": "French Madeleines",
+      "review_status": "reviewed",
+      "reports": [
+        "cookbook_data/recipe_audit_batch_005.md"
+      ],
+      "baseline": {
+        "captured_at": "2026-12-20",
+        "provenance": "Manual comparison against cached source and existing rendered cookbook export.",
+        "recipe_inputs_sha256": "3cfad435638a60d8b55aaf21b5764cb76f53bc1a18d850dd04f21fd4e38b5085",
+        "source_page_sha256": "0db50e332b7a4fb52b44b715b3dddb710122870f6b835aa4524517e29055200f"
+      },
+      "findings": []
+    },
+    {
+      "recipe_id": "fe8e4bc768060d71",
+      "title": "Frosted Chai Spice Sugar Cookies",
+      "review_status": "reviewed",
+      "reports": [
+        "cookbook_data/recipe_audit_batch_005.md"
+      ],
+      "baseline": {
+        "captured_at": "2026-12-20",
+        "provenance": "Manual comparison against cached source and existing rendered cookbook export.",
+        "recipe_inputs_sha256": "3e275daccfd18681c09735ee8c48d9e279181a48e4a80b87fcaab66f8bc4e20c",
+        "source_page_sha256": "b86756c044e188d74ed9012fd49c497dd8d7a5dabf80aecc72aaf2b73acb2d58"
+      },
+      "findings": [
+        {
+          "id": "fe8e4bc768060d71-1",
+          "status": "open",
+          "priority": "high",
+          "summary": "Restore dough, spice coating and optional frosting ingredient headings.",
+          "evidence_report": "cookbook_data/recipe_audit_batch_005.md",
+          "resolution": ""
+        }
+      ]
+    },
+    {
+      "recipe_id": "90d679d3dd40a0c9",
+      "title": "Ginger Spice Cookies",
+      "review_status": "reviewed",
+      "reports": [
+        "cookbook_data/recipe_audit_batch_005.md"
+      ],
+      "baseline": {
+        "captured_at": "2026-12-20",
+        "provenance": "Manual comparison against cached source and existing rendered cookbook export.",
+        "recipe_inputs_sha256": "f6f46cb243022cd85434bcaa83839c7eb298efb5e4dbb32bef28c1d8c9900682",
+        "source_page_sha256": "97112ece75c3354eee63578c55e4596defdbda1c9b6eabf29d6a1af32ec8dc87"
+      },
+      "findings": []
+    },
+    {
+      "recipe_id": "3a8b0b9199d5c57b",
+      "title": "Butter Gingerbread Cutout Cookies",
+      "review_status": "reviewed",
+      "reports": [
+        "cookbook_data/recipe_audit_batch_005.md"
+      ],
+      "baseline": {
+        "captured_at": "2026-12-20",
+        "provenance": "Manual comparison against cached source and existing rendered cookbook export.",
+        "recipe_inputs_sha256": "c2ad6d3c6bd4f2cdbff2c02a92a5b082bd2fb935cde81e21cd6531416ce64b8b",
+        "source_page_sha256": "1f208a8f8e5644c4f375940bdc17bcebf5fe5062b42025f26d4a386347723d31"
+      },
+      "findings": [
+        {
+          "id": "3a8b0b9199d5c57b-1",
+          "status": "open",
+          "priority": "medium",
+          "summary": "Clarify total time includes one-hour chill.",
+          "evidence_report": "cookbook_data/recipe_audit_batch_005.md",
+          "resolution": ""
+        },
+        {
+          "id": "3a8b0b9199d5c57b-2",
+          "status": "open",
+          "priority": "medium",
+          "summary": "Label optional icing ingredients.",
+          "evidence_report": "cookbook_data/recipe_audit_batch_005.md",
+          "resolution": ""
+        },
+        {
+          "id": "3a8b0b9199d5c57b-3",
+          "status": "needs_evidence",
+          "priority": "low",
+          "summary": "Verify inferred placement of optional orange zest.",
+          "evidence_report": "cookbook_data/recipe_audit_batch_005.md",
+          "resolution": ""
+        }
+      ]
+    },
+    {
+      "recipe_id": "45fd39a18769d57a",
+      "title": "Gingerbread Men",
+      "review_status": "reviewed",
+      "reports": [
+        "cookbook_data/recipe_audit_batch_005.md"
+      ],
+      "baseline": {
+        "captured_at": "2026-12-20",
+        "provenance": "Manual comparison against cached source and existing rendered cookbook export.",
+        "recipe_inputs_sha256": "17ac4a1c38d22ed1a446f2a07fc40ee3c24edb82697b7461b07337d447a409f5",
+        "source_page_sha256": "54872da75cb80046b5442d12f01adf9f92b89eab057a3d7f9caad0aff1c15475"
+      },
+      "findings": [
+        {
+          "id": "45fd39a18769d57a-1",
+          "status": "open",
+          "priority": "medium",
+          "summary": "Restore dough and glaze ingredient headings.",
+          "evidence_report": "cookbook_data/recipe_audit_batch_005.md",
+          "resolution": ""
+        }
+      ]
+    },
+    {
+      "recipe_id": "cfc816fa72fdcf98",
+      "title": "Gingerbread Muffins",
+      "review_status": "reviewed",
+      "reports": [
+        "cookbook_data/recipe_audit_batch_005.md"
+      ],
+      "baseline": {
+        "captured_at": "2026-12-20",
+        "provenance": "Manual comparison against cached source and existing rendered cookbook export.",
+        "recipe_inputs_sha256": "daf43928124e6ed309983668ffcd3dcd9771a79356c6cc778f4c6dc6090a8d3e",
+        "source_page_sha256": "1b74f7d4ac299a6efe6982bd132c03cb3c12fdc11b5792a1c8ecbb2851996088"
+      },
+      "findings": [
+        {
+          "id": "cfc816fa72fdcf98-1",
+          "status": "open",
+          "priority": "medium",
+          "summary": "Restore muffin and lemon-glaze ingredient headings.",
+          "evidence_report": "cookbook_data/recipe_audit_batch_005.md",
+          "resolution": ""
+        },
+        {
+          "id": "cfc816fa72fdcf98-2",
+          "status": "open",
+          "priority": "low",
+          "summary": "Resolve omitted milk note.",
+          "evidence_report": "cookbook_data/recipe_audit_batch_005.md",
+          "resolution": ""
+        }
+      ]
+    },
+    {
+      "recipe_id": "db8ae31434a834ab",
+      "title": "Gourmet Caramel Apples",
+      "review_status": "reviewed",
+      "reports": [
+        "cookbook_data/recipe_audit_batch_001.md"
+      ],
+      "baseline": {
+        "captured_at": "2026-12-20",
+        "provenance": "Baseline updated after verifying the specific documented fixes; unresolved findings remain open.",
+        "recipe_inputs_sha256": "56fc4ae7a2b1a283cd52b16d64adf86dc85a049769e3218e22e45d5da80cc034",
+        "source_page_sha256": "12318dfbf215a8fd7dd0dd1ff4c3580125be5dc4b6b82fd76bc8c9c931a60b27"
+      },
+      "findings": [
+        {
+          "id": "db8ae31434a834ab-1",
+          "status": "needs_evidence",
+          "priority": "medium",
+          "summary": "Source microwave power is unspecified.",
+          "evidence_report": "cookbook_data/recipe_audit_batch_001.md",
+          "resolution": ""
+        },
+        {
+          "id": "db8ae31434a834ab-2",
+          "status": "fixed",
+          "priority": "low",
+          "summary": "Label optional topping ingredient group.",
+          "evidence_report": "cookbook_data/recipe_audit_batch_001.md",
+          "resolution": "Added an optional toppings heading. Verified with isolated recipe rendering and tests.",
+          "resolved_at": "2026-12-20"
+        }
+      ],
+      "baseline_history": [
+        {
+          "captured_at": "2026-12-20",
+          "provenance": "Captured during tracker setup after the review; not a historical review-time snapshot.",
+          "recipe_inputs_sha256": "7c245ea011314c762ab4d1d01162ea0beaca3fd5940c3f6075ee6f9195fae5a2",
+          "source_page_sha256": "12318dfbf215a8fd7dd0dd1ff4c3580125be5dc4b6b82fd76bc8c9c931a60b27"
+        }
+      ]
+    },
+    {
+      "recipe_id": "6b813fa92191a92a",
+      "title": "Pumpkin, Carrot, and Pecan Muffins",
+      "review_status": "reviewed",
+      "reports": [
+        "cookbook_data/recipe_audit_batch_005.md"
+      ],
+      "baseline": {
+        "captured_at": "2026-12-20",
+        "provenance": "Manual comparison against cached source and existing rendered cookbook export.",
+        "recipe_inputs_sha256": "1a26473dc7d658c2ca90b3f15c7aee960daa5faf2ac25bd2d20144ffd66ac067",
+        "source_page_sha256": "8ff8b85d4eb1861c60fe85ee88aa2616155a1c8033d2571373adc48957a32413"
+      },
+      "findings": []
+    },
+    {
+      "recipe_id": "63fd4443c20983f5",
+      "title": "Creamy Peach Ice Cream",
+      "review_status": "reviewed",
+      "reports": [
+        "cookbook_data/recipe_audit_batch_005.md"
+      ],
+      "baseline": {
+        "captured_at": "2026-12-20",
+        "provenance": "Manual comparison against cached source and existing rendered cookbook export.",
+        "recipe_inputs_sha256": "7701cdd600ae8574bca2e779e4ee27787798ee67173b8d36bd1d023422e13cd3",
+        "source_page_sha256": "53a164a41423f8bbcefcf6b24cec2a0572ba50716f94c3f95dc5ed617296242b"
+      },
+      "findings": []
+    },
+    {
+      "recipe_id": "6e714a2f9b9788f3",
+      "title": "Homemade Pumpkin Pie",
+      "review_status": "reviewed",
+      "reports": [
+        "cookbook_data/recipe_audit_batch_005.md"
+      ],
+      "baseline": {
+        "captured_at": "2026-12-20",
+        "provenance": "Manual comparison against cached source and existing rendered cookbook export.",
+        "recipe_inputs_sha256": "6765281d49c991e0d21d0a228cdaaec8bb6980fbefa0854e46239ab6ae7572c3",
+        "source_page_sha256": "56595814f58e7fad9d313b75edbfff6fe1e68967eef89e2b429ebc097d6b8a1c"
+      },
+      "findings": [
+        {
+          "id": "6e714a2f9b9788f3-1",
+          "status": "open",
+          "priority": "medium",
+          "summary": "Clarify bake and elapsed times and resolve omitted source references.",
+          "evidence_report": "cookbook_data/recipe_audit_batch_005.md",
+          "resolution": ""
+        }
+      ]
+    },
+    {
+      "recipe_id": "9f51d3bb81d579be",
+      "title": "Oreo Truffles",
+      "review_status": "reviewed",
+      "reports": [
+        "cookbook_data/recipe_audit_batch_005.md"
+      ],
+      "baseline": {
+        "captured_at": "2026-12-20",
+        "provenance": "Manual comparison against cached source and existing rendered cookbook export.",
+        "recipe_inputs_sha256": "9e1eb6052c3ef727996052bf80bc2c565a983a7b7d70d74fcdfc916847e8f429",
+        "source_page_sha256": "3911817bc302b6a7075561f8a7c21b1b65114b899ac024a43f99a5cf6b453468"
+      },
+      "findings": [
+        {
+          "id": "9f51d3bb81d579be-1",
+          "status": "open",
+          "priority": "medium",
+          "summary": "Correct total time to include both one-hour chills.",
+          "evidence_report": "cookbook_data/recipe_audit_batch_005.md",
+          "resolution": ""
+        }
+      ]
+    },
+    {
+      "recipe_id": "610cd763050e2766",
+      "title": "Iced Oatmeal Cookies",
+      "review_status": "reviewed",
+      "reports": [
+        "cookbook_data/recipe_audit_batch_005.md"
+      ],
+      "baseline": {
+        "captured_at": "2026-12-20",
+        "provenance": "Manual comparison against cached source and existing rendered cookbook export.",
+        "recipe_inputs_sha256": "bf3a32e71d8f3ec88a739214df0f391b2a2304c02ffc8ab937e3a42c023d0da1",
+        "source_page_sha256": "035a2bd1f7b26ad667ef10d9626f25581a3ba63e40a1c1107494c30bb741b8dc"
+      },
+      "findings": [
+        {
+          "id": "610cd763050e2766-1",
+          "status": "open",
+          "priority": "medium",
+          "summary": "Restore cookie and icing ingredient headings.",
+          "evidence_report": "cookbook_data/recipe_audit_batch_005.md",
+          "resolution": ""
+        }
+      ]
+    },
+    {
+      "recipe_id": "f88bbfc51aa8a083",
+      "title": "Lemon Bars with Vanilla Shortbread",
+      "review_status": "reviewed",
+      "reports": [
+        "cookbook_data/recipe_audit_batch_005.md"
+      ],
+      "baseline": {
+        "captured_at": "2026-12-20",
+        "provenance": "Manual comparison against cached source and existing rendered cookbook export.",
+        "recipe_inputs_sha256": "3f780b64d23e5c2b2aadf9438f820e82aea491f4098ed96eb076cdc572aea8bf",
+        "source_page_sha256": "61676d05c8dc3b0d5e4ada5546645f5779e5a8eb01fa4cf9ba81b252eba7c801"
+      },
+      "findings": [
+        {
+          "id": "f88bbfc51aa8a083-1",
+          "status": "open",
+          "priority": "high",
+          "summary": "Restore crust and filling ingredient headings.",
+          "evidence_report": "cookbook_data/recipe_audit_batch_005.md",
+          "resolution": ""
+        }
+      ]
+    },
+    {
+      "recipe_id": "d93602f6665b99b7",
+      "title": "Lemon Basil Shortbread Cookies",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "14b735873f55951b",
+      "title": "Lemon-Blueberry Layer Cake",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "417367c19a6d58b5",
+      "title": "Lemon Cheesecake Bars",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "849d21f5db1acdfe",
+      "title": "Lemon Cookies",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "33571ddd5d01e0ea",
+      "title": "Lemon Cream Cheese Coffee Cake",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "774164329d931ecd",
+      "title": "Lemon Cream Cheese Crumb Muffins",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "beb870f77a577c0a",
+      "title": "Lemon Texas Sheet Cake",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "11100860cc0dff4e",
+      "title": "Lemon White Chocolate Chip Cookies",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "8e21576cb6c0425f",
+      "title": "Lemon Zucchini Bread",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "d8bf9e9a98f27c7b",
+      "title": "Linzer Cookies",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "8d89e68ea9460373",
+      "title": "Macadamia Nut and Chocolate Chip Cookies with Coconut",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "69288be61d416b7f",
+      "title": "Maple Pecan Pie Bars",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "8b02df5d82c342a4",
+      "title": "Maple Pecan Sticky Buns",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "99d7c2c19a3e6bb5",
+      "title": "Master Chocolate Chip Cookies",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "5dfc54322043f5b2",
+      "title": "Mexican Wedding Cookies (Snowballs)",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "759f8e7dd2259e35",
+      "title": "Meyer Lemon Creme Brulee",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "7ba7598c1c1c13da",
+      "title": "Mocha Chocolate Icebox Cake",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "5c490a3acbecc931",
+      "title": "Carrot Cake with Cream Cheese Frosting",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "de04ecee62fa0cfe",
+      "title": "Moist Lemon Cake",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "0964fa75815ebcb2",
+      "title": "Nanny’s Chocolate Fudge Brownie Cake",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "b690dfd5569da242",
+      "title": "Nutella-Stuffed Brown Butter Chocolate Chip Cookies with Sea Salt",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "e66f850a75b18072",
+      "title": "Oatmeal Raisin Cookies",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "278034e1490ef711",
+      "title": "Oatmeal, Cranberry, and Chocolate Chunk Cookies",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "03e53b8fc967d7c3",
+      "title": "Orange Blossom Cookies",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "fe07633b0a63174b",
+      "title": "Orange Buttermilk Scones",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "5614d85c5b8669eb",
+      "title": "Orange, Lemon, and Lime Cookies",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "21832633eda56eac",
+      "title": "Overnight Lemon-Blueberry French Toast",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "c07af7f3c966af08",
+      "title": "Peanut Butter Chocolate Chip Cookies with Sea Salt",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "519335c5714fb770",
+      "title": "Peanut Butter Oatmeal Energy Balls with Chocolate Chips",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "f5a71117189e369a",
+      "title": "Peanut Butter Sandwich Cookies with Nutella-Marshmallow Cream",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "0d72fbee10d99333",
+      "title": "Pecan Praline Pumpkin Pie",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "8bf7417f67bcc80d",
+      "title": "Peppermint Ice Cream",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "9bf6a54df3159d4a",
+      "title": "Peach Crisp",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "da48934e0f8a08bb",
+      "title": "No-Chill Snickerdoodles",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "e47fd704cd74f81a",
+      "title": "No-Chill White Chocolate Macadamia Nut Cookies",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "68b65791e52650fc",
+      "title": "Pumpkin Bread with Maple Glaze",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "a777df7d7c33db26",
+      "title": "Pumpkin Cheesecake Bars",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "2d1b6e034dfbf634",
+      "title": "Raspberry Shortbread Crumble Cookies",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "31aeba08e0ec43a6",
+      "title": "Raspberry Streusel Bars",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "9a402ff239206c41",
+      "title": "Crunchy English Toffee",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "6beed76875a299e9",
+      "title": "Roasted Walnut Linzer Cookies",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "36544ab4ebb0dca5",
+      "title": "Salted Caramel Apple Pie Bars",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "9247f3a9c87f260c",
+      "title": "Salted Caramel Butter Bars",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "b55be7621982798c",
+      "title": "Snickerdoodle Bread",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "a0d7e4fae2d8941d",
+      "title": "Soft and Chewy Chocolate Chip Cookies",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "c4b54580de0609c3",
+      "title": "Soft and Chewy Ginger Molasses Cookies",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "f88fa4e1e0af37d4",
+      "title": "Soft-Baked Gingersnap Cookies",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "5baf35baec077a9f",
+      "title": "Soft and Chewy Molasses Cookies",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "01d68ca7c23c807c",
+      "title": "Soft Cut-Out Sugar Cookies",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "d9ddd4b812374b8c",
+      "title": "Soft Glazed Gingerbread Drop Cookies",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "a7376026d7d50dab",
+      "title": "Soft Cookie Butter Cookies",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "b5dddd4aa7ac3c03",
+      "title": "Sour Cream Coffee Cake with Orange and Chocolate",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "fb56895892e2cabf",
+      "title": "Sticky Buns",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "73718d45ff65e371",
+      "title": "Strawberry-Rhubarb Pie",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "0acac9711e500ae7",
+      "title": "Cinnamon Rolls",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "1af74b5a39fb2f43",
+      "title": "Molasses and Oil Gingerbread Cutout Cookies",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "d3bdf09bcc820f74",
+      "title": "Classic Lemon Bars",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "01d44f9500537450",
+      "title": "Starbucks-Style Lemon Loaf",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "8ef2455168f6940c",
+      "title": "Overnight Brioche Cinnamon Buns",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "7a3c7177442a1c82",
+      "title": "White Chocolate Chip Cookies",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "726dad988dfc9709",
+      "title": "Zucchini Bread",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "4450a16e9d46ea51",
+      "title": "French Apple Tart",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "3b8274a6b78d66b9",
+      "title": "Pear Bread",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "83e5214adf6449e3",
+      "title": "Thick and Chewy White Chocolate Macadamia Nut Cookies",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "995dd9b7a0285e58",
+      "title": "Thumbprint Cookies",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "bae9525dcf87d185",
+      "title": "Triple Berry Lattice Pie",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "14398c52fec49cc7",
+      "title": "Chilled-Dough White Chocolate Macadamia Nut Cookies",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "80f073f11e368a7f",
+      "title": "Asian Pasta Salad",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "ffe7a303f2d9a1de",
+      "title": "Bacon, Cheddar, and Chive Scones",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "0ef8e78c94a09ce1",
+      "title": "Bacon Fried Rice",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "7590b182b101650d",
+      "title": "Bacon Ranch Potato Salad",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "f1afbb2367f3b4bf",
+      "title": "Baked Honey Sriracha Salmon",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "45e717497886af53",
+      "title": "One-Pot Baked Mac and Cheese",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "22e9653b056d8f80",
+      "title": "Baked Pork Chops Stuffed with Spinach and Cheese",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "23780ea5082674af",
+      "title": "Baked Ziti",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "2fbc8b0e81cfc84a",
+      "title": "BBQ Chicken Quinoa Casserole",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "4c52235c5b27039c",
+      "title": "Beef Pot Pie",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "79d24824e8fd266b",
+      "title": "Brisket",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "74a27b7903cb4375",
+      "title": "Chicken Salad",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "c6d3165b65a79007",
+      "title": "Hamburger Patties (Grilled or Stovetop)",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "f09258240df26dbc",
+      "title": "From-Scratch Chicken Pot Pie",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "4f46421ceab585ce",
+      "title": "Sourdough Hot Cross Buns",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "66ca76d4a37302ba",
+      "title": "Biscuit Breakfast Casserole",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "00c98298b6a3abc6",
+      "title": "Biscuits and Gravy Casserole with Sausage and Eggs",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "6e950bddea0df66a",
+      "title": "Blueberry Chicken",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "a361a22f6d896edf",
+      "title": "Crispy Oven-Baked Breakfast Potatoes",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "5d9e84c12db2ea7d",
+      "title": "Brown Sugar Bacon-Wrapped Smokies",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "470871117d5bcb8d",
+      "title": "Bruschetta",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "ae23ff1f3a794f7d",
+      "title": "Burrito Bowl",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "82307eb719402536",
+      "title": "Butter Lettuce Salad",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "d2b436579f9aa560",
+      "title": "Buttermilk Biscuits with Maple and Sea Salt",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "264701b24e4c3c18",
+      "title": "Cabbage, Sausage, and Potato Soup",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "f82ab5b53548b241",
+      "title": "Cajun Chicken Pasta",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "bd3bc120746a1c6f",
+      "title": "Candied Bacon-Wrapped Brussels Sprouts with Maple-Dijon Glaze",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "11bdc1a670b73b74",
+      "title": "Caprese Lasagna Roll-Ups",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "e2b91941f8a205d0",
+      "title": "Cashew Chicken",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "0c7b85c810e05062",
+      "title": "Chicken and Wild Rice Casserole",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "b185b8fe14d4a200",
+      "title": "Chicken, Bacon, and Ranch Penne Bake",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "7ba2234ba5c64d7d",
+      "title": "Chicken-Cranberry Pinwheels",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "6c429d76f876884b",
+      "title": "Chicken Fajita Soup",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "3393eee4d308dc0d",
+      "title": "Chicken Kebabs with Vegetables",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "7ed28b80aae35f38",
+      "title": "Chicken Parmesan Baked Ziti",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "7dec5db2cb58d497",
+      "title": "Chicken Rollatini alla Parmigiana with Spinach",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "23b935ab8cb7f4c0",
+      "title": "Chicken and Spinach Tortellini Soup",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "3976946a936b8c35",
+      "title": "Chicken, Spinach, and Tomato Pasta Bake",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "a1260be46a5bf8e2",
+      "title": "Christmas Tree Pull-Apart Bread",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "550b67dede2d3259",
+      "title": "Classic Scones",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "dcd5fc4377397947",
+      "title": "Cranberry and Pecan Brie en Croute",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "5ee8dd241bc7489e",
+      "title": "Creamy Cheesy Cornbread",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "d0817111c99f426a",
+      "title": "Creamy Chicken and Tortellini with Asparagus and Bacon",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "624ce3a72e5d67ac",
+      "title": "Creamy Chicken Gnocchi Soup",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "89eee9468e7af64c",
+      "title": "Creamy Linguine al Limone",
+      "review_status": "reviewed",
+      "reports": [
+        "cookbook_data/recipe_audit_batch_001.md"
+      ],
+      "baseline": {
+        "captured_at": "2026-12-20",
+        "provenance": "Captured during tracker setup after the review; not a historical review-time snapshot.",
+        "recipe_inputs_sha256": "fdc231b3ea948d9c86350001a1ea1eca1d0aa524d2c30e3a7c146bd420c4e100",
+        "source_page_sha256": "0f3b55e53f0ca2f49e12fbb1d0f7f8da5cf428f42660ee358e29b64929ba1eda"
+      },
+      "findings": [
+        {
+          "id": "89eee9468e7af64c-1",
+          "status": "needs_evidence",
+          "priority": "medium",
+          "summary": "Verify conflicting metric and ounce quantities in source.",
+          "evidence_report": "cookbook_data/recipe_audit_batch_001.md",
+          "resolution": ""
+        }
+      ]
+    },
+    {
+      "recipe_id": "54592a0a9601edaf",
+      "title": "Creamy Spinach Roll-Ups",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "f5c16e4ed9d162f2",
+      "title": "Creamy Swedish Meatball Pasta Bake",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "ee2352059848c86d",
+      "title": "Slow Cooker Beef and Broccoli",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "60f70e1573154d68",
+      "title": "Slow Cooker Chicken Curry",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "3b6299e147e6d5de",
+      "title": "Slow Cooker Chicken and Wild Rice Soup",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "6f3298b19e49fecf",
+      "title": "Slow Cooker Mashed Potatoes",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "3bd3152ebe712c9d",
+      "title": "Slow Cooker Turkey Breast",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "3a3d8553a0a6207a",
+      "title": "Crustless Quiche",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "bffe7b79c3f3597e",
+      "title": "Crustless Spinach Quiche",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "917cff44a9fb6db5",
+      "title": "Crusty No-Knead Cranberry-Nut Bread",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "b734f22697629931",
+      "title": "Crème Brûlée French Toast",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "26f38b8edaa9e433",
+      "title": "Chicken Parmesan",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "0a70f8484296b6f4",
+      "title": "Crusty French Bread",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "376d69ead5488dc4",
+      "title": "Jalapeno Cheddar Bread",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "9b7637caf55faeae",
+      "title": "Sheet Pan Kielbasa, Pierogi, and Brussels Sprouts",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "644ef7f608298d52",
+      "title": "No-Knead Focaccia",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "da5f49a43a8d955d",
+      "title": "Pesto Tortellini Skewers",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "c6c890d704a35374",
+      "title": "Pot Roast with Onion Soup Mix (Oven or Slow Cooker)",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "dc7bf8e544097b13",
+      "title": "Spinach and Artichoke Stuffed Chicken",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "dc577b8842f2638e",
+      "title": "English Scones",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "259608fe45ef0ab5",
+      "title": "Everyday Mexican Salad",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "27b5a64a8224569b",
+      "title": "Vinaigrette",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "9fde33587b6f4e22",
+      "title": "French Toast Casserole",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "5f29df71c7a5234a",
+      "title": "Garden Harvest Minestrone",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "b71651ab93446357",
+      "title": "Garlic Parmesan Cheeseburger Bombs",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "f8a41f4e11ed6376",
+      "title": "Glazed Lemon Poppy Seed Doughnuts",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "837f3646c2cc1166",
+      "title": "Gluten-Free Cheesy Vegetable \"Pasta\" Bake",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "a2835dbfe9c504c2",
+      "title": "Gluten-Free Mongolian Beef Noodle Bowls",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "a674ca7e04990c4e",
+      "title": "Greek Lemon Potatoes",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "cb3bc21c64d241cb",
+      "title": "Green Chicken Enchilada Casserole",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "26350a9483b25208",
+      "title": "Grilled Nectarine and Cheese Crostini",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "821cfad0fc976dcf",
+      "title": "Hamburger Supreme Casserole",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "483e0335c7fc09bb",
+      "title": "Harvest Chicken Skillet with Sweet Potatoes and Brussels Sprouts",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "bb761ba63f190278",
+      "title": "Hawaiian Chicken Tacos",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "e759b6612445eff9",
+      "title": "Hawaiian Chicken with Coconut Rice",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "58a808124236d9ef",
+      "title": "Chicken Pasta Salad with Avocado, Tomato, and Basil",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "e47b2615ddfa3ed9",
+      "title": "Hearty Beef Soup",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "7a51e97095467767",
+      "title": "Herb-Roasted Potatoes",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "d7fc44fddbb1b256",
+      "title": "Homemade Chicken Yakisoba",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "d6c3c761fbe651e3",
+      "title": "Homemade Croutons",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "aa1cc2244de2516a",
+      "title": "Homemade Pasta",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "17ed47eaf86c158f",
+      "title": "Homemade Ranch Dressing",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "9608efd75a337451",
+      "title": "Homemade Sourdough English Muffins",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "c50793a5829908d6",
+      "title": "Brie with Caramelized Honey",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "59efcc7fa8f404b1",
+      "title": "Honey Garlic Meatballs",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "aae019ceab741ddb",
+      "title": "Honey Garlic Meatballs (Air Fryer, Slow Cooker, or Instant Pot)",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "83f2f612de373a82",
+      "title": "Honey Sriracha Salmon",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "6173a0812e9dfecc",
+      "title": "Hot Buttered Soft Pretzels",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "21b5bde758d5959e",
+      "title": "Homemade Ciabatta",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "444730762a2c96d0",
+      "title": "Slow Cooker Pulled Chicken Sandwiches",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "ba35a6cc7ac28dfb",
+      "title": "Italian Margherita Pizza",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "a1ddf4475d0175dd",
+      "title": "Ravioli with Spinach, Artichokes, Capers, and Sun-Dried Tomatoes",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "bff5bcefb0c7ee21",
+      "title": "Italian Sausage Soup",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "2dfc2ad0b4a837c1",
+      "title": "Italian Wedding Soup with Sausage Meatballs",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "364404997f9cc8fd",
+      "title": "Italian Wedding Soup with Beef and Pork Meatballs",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "b1ab06c8f50c02a4",
+      "title": "Roasted Pork Tenderloin",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "346355e7e2516df1",
+      "title": "Keto Egg Roll in a Bowl",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "e201db3c419b8d47",
+      "title": "Kung Pao Chicken Noodle Stir-Fry",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "fb739dab00cba24c",
+      "title": "Lasagna Soup",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "2c8ac9e157d3ba12",
+      "title": "Loaded Potato and Meatloaf Casserole",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "0e14ce3550a732c8",
+      "title": "Low-Calorie Fettuccine Alfredo",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "95edd2f99f138d19",
+      "title": "Maple BBQ Hasselback Kielbasa Bites",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "a439d9dcdfd0bae8",
+      "title": "Maple Butter",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "13be2d8aabe64436",
+      "title": "Maple-Cranberry Baked Brie",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "def1e4943a7a3cf8",
+      "title": "Marry Me Chicken Pasta",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "9b623de1570f194e",
+      "title": "Mini Cranberry-Pecan Goat Cheese Balls",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "18334f0316399179",
+      "title": "Mississippi Pot Roast",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "1ef1ee1db4104a50",
+      "title": "Neapolitan-Style Pizza Crust",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "0208daf3b25ad681",
+      "title": "No-Bake Energy Bites",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "defac14d73d1a922",
+      "title": "No-Knead Buttermilk Pull-Apart Rolls",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "1d265b0db6d33053",
+      "title": "No-Knead Dutch Oven Bread",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "f44dc9cbe89b0a7b",
+      "title": "Pumpkin Chocolate Chip Oatmeal Muffins",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "71fe076d9d7c22d1",
+      "title": "One-Pot Cajun Chicken Alfredo",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "a09b29314f22e2f8",
+      "title": "One-Pot Creamy Pesto Chicken Pasta",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "183b621518644a1d",
+      "title": "One-Pot Sausage and Rice Skillet",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "db14f5c43c0b343d",
+      "title": "Oven-Baked Chicken Breast",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "46cb8283f4dc8bf5",
+      "title": "Oven-Roasted Tri-Tip",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "7657fa963fcef0d7",
+      "title": "Pan-Seared Lamb Chops with Mustard-Thyme Sauce",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "b259858dbeaa426e",
+      "title": "Pan-Seared Pork Medallions",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "4b91b1c0524a5c70",
+      "title": "Paprika Chicken and Spinach with White Wine, Butter, and Thyme Sauce",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "bffc646319269c8a",
+      "title": "Pasta with Fennel, Kale, and Lemon",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "d8f0c35a39739d32",
+      "title": "Pomodoro Sauce",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "d4a302aa0ecccf38",
+      "title": "Pulled Pork, Cabbage, and Arugula Salad",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "507ace9ed28c8f6d",
+      "title": "Pumpkin French Toast Casserole",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "72dfb4da5f6f0b81",
+      "title": "Pumpkin Poppers",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "4a1fec75ebf6083e",
+      "title": "Sheet Pan Ranch Pork Chops and Potatoes",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "ab292ef4338f5e7a",
+      "title": "Raspberry-Peach Jam",
+      "review_status": "reviewed",
+      "reports": [
+        "cookbook_data/recipe_audit_batch_001.md"
+      ],
+      "baseline": {
+        "captured_at": "2026-12-20",
+        "provenance": "Captured during tracker setup after the review; not a historical review-time snapshot.",
+        "recipe_inputs_sha256": "2712c87dd42eca096cdb66042e57f2ac5aac0df60edfdd9e94c12b8a4733b746",
+        "source_page_sha256": "34c54d66f5461680c242a34720cb9926d94820e4ed461192eac5c40b08eb6043"
+      },
+      "findings": [
+        {
+          "id": "ab292ef4338f5e7a-1",
+          "status": "needs_evidence",
+          "priority": "high",
+          "summary": "Refrigerator storage duration requires reliable recipe-specific guidance.",
+          "evidence_report": "cookbook_data/recipe_audit_batch_001.md",
+          "resolution": ""
+        }
+      ]
+    },
+    {
+      "recipe_id": "b06beab61d81d33e",
+      "title": "Roast Turkey",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "1e61872fcc32b829",
+      "title": "Salami Rose Appetizer",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "94df4aa0413a1db4",
+      "title": "Salsa Verde Chicken",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "a74ea71a477e0453",
+      "title": "Salsa Verde Chicken and Rice Bake",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "edbe5a85e9228c1b",
+      "title": "Sausage Tortellini Soup with Spinach",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "cab47a9833864d58",
+      "title": "Turkey Chili",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "e91cf8eb7af15735",
+      "title": "Sourdough Focaccia",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "06a481428661d8d5",
+      "title": "Sourdough Pizza Crust",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "94c32d2f5baa3cc2",
+      "title": "Slow Cooker Creamy Tortellini Soup",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "642d17fdcbf6193f",
+      "title": "Slow Cooker Sausage, Spinach, and White Bean Soup",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "643e1fd5fceab106",
+      "title": "Slow Cooker Barbacoa",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "b6b8659d8e5eb859",
+      "title": "Sourdough Bagels",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "c5afc68f6602389d",
+      "title": "Sourdough Bread",
+      "review_status": "reviewed",
+      "reports": [
+        "cookbook_data/recipe_audit_batch_001.md"
+      ],
+      "baseline": {
+        "captured_at": "2026-12-20",
+        "provenance": "Baseline updated after verifying the specific documented fixes; unresolved findings remain open.",
+        "recipe_inputs_sha256": "587651336719aeee580907918a969f4e9a4eb6db75f81addbc0e19aa9fc312ae",
+        "source_page_sha256": "6478cb126949fa2019bb05a4106158546670ecb6e726ecd0aacb659c455f5262"
+      },
+      "findings": [
+        {
+          "id": "c5afc68f6602389d-1",
+          "status": "fixed",
+          "priority": "medium",
+          "summary": "Clarify additional starter feeding ingredients.",
+          "evidence_report": "cookbook_data/recipe_audit_batch_001.md",
+          "resolution": "Added separate starter-feeding ingredients and quantities. Verified with isolated recipe rendering and tests.",
+          "resolved_at": "2026-12-20"
+        },
+        {
+          "id": "c5afc68f6602389d-2",
+          "status": "fixed",
+          "priority": "medium",
+          "summary": "Clarify elapsed time includes overnight periods.",
+          "evidence_report": "cookbook_data/recipe_audit_batch_001.md",
+          "resolution": "Changed displayed total to three days including two overnight rests. Verified with isolated recipe rendering and tests.",
+          "resolved_at": "2026-12-20"
+        }
+      ],
+      "baseline_history": [
+        {
+          "captured_at": "2026-12-20",
+          "provenance": "Captured during tracker setup after the review; not a historical review-time snapshot.",
+          "recipe_inputs_sha256": "857ff85834b91e83f7445e9b239ba1eb341918887d06c256c34a2bad300188f3",
+          "source_page_sha256": "6478cb126949fa2019bb05a4106158546670ecb6e726ecd0aacb659c455f5262"
+        }
+      ]
+    },
+    {
+      "recipe_id": "74da4d4ff00c8590",
+      "title": "Southern-Style Baked Beans with Bacon",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "0093f986248fd448",
+      "title": "Spicy Chicken and Corn Chowder",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "6996384d26e82c46",
+      "title": "Sriracha Chicken",
+      "review_status": "reviewed",
+      "reports": [
+        "cookbook_data/recipe_audit_batch_001.md"
+      ],
+      "baseline": {
+        "captured_at": "2026-12-20",
+        "provenance": "Captured during tracker setup after the review; not a historical review-time snapshot.",
+        "recipe_inputs_sha256": "1f452958c50ad19923d23b2941539205290cf1ebc0c2373d839300935e5a1e28",
+        "source_page_sha256": "d9d7e5ab13b1beb0e162e3bebc22d3411ccb0153ae3e4593537dae045b8a7fd8"
+      },
+      "findings": [
+        {
+          "id": "6996384d26e82c46-1",
+          "status": "needs_evidence",
+          "priority": "medium",
+          "summary": "Test a workable split between marinade and reserved clean sauce.",
+          "evidence_report": "cookbook_data/recipe_audit_batch_001.md",
+          "resolution": ""
+        },
+        {
+          "id": "6996384d26e82c46-2",
+          "status": "open",
+          "priority": "medium",
+          "summary": "Review whether to specify a safe chicken internal temperature.",
+          "evidence_report": "cookbook_data/recipe_audit_batch_001.md",
+          "resolution": ""
+        }
+      ]
+    },
+    {
+      "recipe_id": "e3c3a959ffd56df4",
+      "title": "Strawberry Cream Cheese Dip",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "7fdc6996960438b7",
+      "title": "Stuffed Bell Peppers",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "1342a595138f46da",
+      "title": "Stuffed Shells with Italian Sausage",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "32b5e7bcae144675",
+      "title": "Stuffing",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "19975faee4cb108f",
+      "title": "Sun-Dried Tomato Stuffed Chicken",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "8ae1e024f280f52f",
+      "title": "Sweet Potato Bake",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "c1783fce0a87011b",
+      "title": "Teriyaki Chicken Casserole",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "b44794095a7ab4a6",
+      "title": "Thai Cashew Coconut Rice with Ginger-Peanut Sauce",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "4947069a2ca15685",
+      "title": "Thai Noodle Salad with Peanut Sauce",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "1197bae99f3136e9",
+      "title": "Fluffy Buttermilk Pancakes",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "430d15f411fa9323",
+      "title": "Homemade Ranch Salad Dressing",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "5d10a79951176444",
+      "title": "Overnight Soft and Chewy Sourdough Bagels",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "a0f5aab1948ca287",
+      "title": "Sweet Potato Casserole",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "83bd55a1099dad25",
+      "title": "Potato Soup",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "f7cf567914b11279",
+      "title": "Tomato-Basil Bruschetta (Julie & Julia Style)",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "270d5a4c1c385462",
+      "title": "Tomato Butter Pasta",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "c573ed785e269e81",
+      "title": "Tomato Zucchini Tart",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "761e8d9880e808fa",
+      "title": "Traditional Maple Cream",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "cd0eb8bde6fc25d1",
+      "title": "Verde Chicken Soup",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "4e30e01538add480",
+      "title": "Cheesy Baked Chipotle Chicken Tacos with Cilantro-Lime Ranch",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "267827bb53449d95",
+      "title": "Lasagna",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "e5b78f4596cc5694",
+      "title": "Asian Quinoa Salad",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "4ac902c87adabbef",
+      "title": "Honey Sriracha Glazed Meatballs",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "91d37c019711c641",
+      "title": "Salsa Verde Chicken and Rice",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "95d359d96b02f252",
+      "title": "Grain-Free Chocolate Chip Pumpkin Bread",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "56739d4f85651f00",
+      "title": "Amish Baked Oatmeal",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "6cbd744e20db7f3b",
+      "title": "Apple, Oat, and Date Bars",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "5c2fec5b1dcb69e4",
+      "title": "Apple Slaw",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "a50f84517a4743be",
+      "title": "Asian Edamame and Peanut Crunch Salad",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "58a597b94dd6bd49",
+      "title": "Asian-Glazed Turkey Meatballs",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "d517084e651be2a8",
+      "title": "Avocado Chicken Salad",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "3f4993f67fdce0b9",
+      "title": "Baked Teriyaki Chicken",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "426727d32ba9c3a3",
+      "title": "Beef and Sweet Potato Sliders",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "4387f3f36c43e3e8",
+      "title": "Beef and Zucchini Skillet",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "658628b7c169db2c",
+      "title": "Beef Stir-Fry with Vegetables",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "acbd4f0eb7615d8d",
+      "title": "Zucchini Brownies",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "f7f483b0f5a0a3b6",
+      "title": "Blackened Mahi-Mahi",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "c8db6427204a389e",
+      "title": "Burrata Salad",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "0d5d1840d06b99bb",
+      "title": "Candied Nuts",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "33a8d7dc6aa4a780",
+      "title": "Crunchy Kale Salad",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "feb50c61f5c5cfae",
+      "title": "Chewy Paleo Ginger Cookies",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "1577832c47242b44",
+      "title": "Sheet Pan Chicken, Broccoli, and Sweet Potatoes",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "88af8536b025aefc",
+      "title": "Chicken Saltimbocca",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "8697c8bdc7638b55",
+      "title": "Chicken Sausages with Zucchini, Tomatoes, and Pasta",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "fb56832da0fb94dd",
+      "title": "Chocolate Peanut Butter Oat Cups",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "5225ea04ed3db421",
+      "title": "Chocolate Pumpkin Spice Zucchini Bread",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "e4f732ee7bd23a41",
+      "title": "Chopped Enchilada Skillet",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "ecf2f598b9810cbd",
+      "title": "Cranberry Almond Oat Cookies",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "d94e27ba88004a48",
+      "title": "Creamy Turkey and Wild Rice Soup",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "d4ad1cc2d9782682",
+      "title": "Copycat P.F. Chang's Chicken Lettuce Wraps",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "d3c099dd1769c158",
+      "title": "Spinach Salad with Chicken, Cranberries, Avocado, and Orange Poppy Seed Dressing",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "b75809e8311fb43a",
+      "title": "Cranberry-Orange Scones",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "4bd9286a8c109d83",
+      "title": "Cranberry-Stuffed Pork Chops",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "c9c44196673f1e45",
+      "title": "Crispy Chicken and Herbed Rice Salad",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "0c090d2b72c6fcac",
+      "title": "Crispy Garlic-Herb Roasted Potatoes",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "3ce10827caafaeae",
+      "title": "Slow Cooker Creamy Green Chile Chicken Soup",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "f5aebcc0218356ed",
+      "title": "Slow Cooker Honey Pork and Apples",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "e18152db982a4558",
+      "title": "Tuscan Chicken (Slow Cooker or Instant Pot)",
+      "review_status": "reviewed",
+      "reports": [
+        "cookbook_data/recipe_audit_batch_001.md"
+      ],
+      "baseline": {
+        "captured_at": "2026-12-20",
+        "provenance": "Captured during tracker setup after the review; not a historical review-time snapshot.",
+        "recipe_inputs_sha256": "0b1d28649bb6c6de99ac68d43f89e7a39b606e0818a1a2382ac61729cb5955c1",
+        "source_page_sha256": "640b5ecd14523a7c611bf1d50009f7ddd97c8addddfb79840a3e9f4db2c2891d"
+      },
+      "findings": [
+        {
+          "id": "e18152db982a4558-1",
+          "status": "needs_evidence",
+          "priority": "high",
+          "summary": "Adapted pressure-cooker method needs testing and appliance guidance.",
+          "evidence_report": "cookbook_data/recipe_audit_batch_001.md",
+          "resolution": ""
+        }
+      ]
+    },
+    {
+      "recipe_id": "18b9c230a778c10c",
+      "title": "Slow Cooker Pork Chili Verde",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "30450d4b6cfb304d",
+      "title": "Slow Cooker Teriyaki Chicken",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "b94a729ef96e8550",
+      "title": "Crunchy Asian-Inspired Chopped Salad",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "80bc3f950b13a81e",
+      "title": "Cucumber Avocado Caprese Salad",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "4468c9b3378433aa",
+      "title": "Curry Chicken Salad",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "a23b69e161d1bea2",
+      "title": "Ground Chicken and Vegetable Stir-Fry",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "ec4313914d7292a1",
+      "title": "Thai Beef Salad",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "84c71644bae4a278",
+      "title": "Steak Stir-Fry with Extra Vegetables",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "c6e6cbb56f3cb431",
+      "title": "Firecracker Chicken",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "919083f3901c622d",
+      "title": "Flourless Double Chocolate Peanut Butter Muffins",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "38d0adbbcae82bd9",
+      "title": "Flourless Peanut Butter Oatmeal Chocolate Chip Cookies",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "9591d0c8373972b0",
+      "title": "Fresh Herbed Avocado Salad",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "0e2fd2d88bc16054",
+      "title": "Fried Cauliflower Steaks with Honey and Hot Sauce",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "f495615cf5a4aab7",
+      "title": "Frozen Whipped Pineapple",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "d90120959a3c2b28",
+      "title": "General Tso’s Meatballs",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "c9edf43c19b37028",
+      "title": "Ginger Chicken Soup with Turmeric",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "5c3ad8e9282c7c47",
+      "title": "Glazed Pork Chops",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "ed54eba0d94468af",
+      "title": "Gluten-Free Zucchini Muffins",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "dd5d7ea604d885fe",
+      "title": "Gluten-Free Cottage Cheese Pancakes",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "763dd740355141dc",
+      "title": "Chocolate Chip Oatmeal Bars",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "41759d80f252aef9",
+      "title": "Heirloom Tomato Salad with Cucumbers and Onion",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "c9116d6bcfc20250",
+      "title": "Herbed Mushroom Brown Rice",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "e0c3e3bd62aa90a0",
+      "title": "Honey Balsamic Roasted Brussels Sprouts",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "5534520ed73ca8e6",
+      "title": "Honey Chipotle Chicken Rice Bowls",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "ffe260f034602a86",
+      "title": "Honey-Lime Sriracha Chicken Lettuce Wraps",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "204af27c34f4da16",
+      "title": "Kale and Apple Salad",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "52d440bc78ea8adf",
+      "title": "Kale Salad",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "d59cc08240423e0e",
+      "title": "Lasagna-Stuffed Chicken Breasts",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "2ed65b3d68947415",
+      "title": "Lemon Herb Mediterranean Chicken Salad",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "0ba59f8bfabcc320",
+      "title": "Low-Carb Zucchini Lasagna",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "fad096462c3062df",
+      "title": "Low-Calorie Balsamic Dressing with Greek Yogurt",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "7789b45fadd69b1f",
+      "title": "Sesame Chicken Stir-Fry",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "6656ec4bfae68226",
+      "title": "Mexican Fiesta Chicken Soup",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "aaf937b90465e620",
+      "title": "Mushroom Zucchini Lasagna Rolls",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "cd5760ae4fc5432d",
+      "title": "No-Bake Mini Chocolate Chip Peanut Butter Oatmeal Energy Bites",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "530022c01d82fc65",
+      "title": "Mini Pumpkin Oatmeal Doughnut Holes",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "3503eb71e2406879",
+      "title": "One-Pan Italian Sausage and Vegetables",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "ca9b8d749bd49867",
+      "title": "Oven-Roasted BBQ Chicken",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "8dfe2ac86742f311",
+      "title": "Paleo Apple Cinnamon Muffins",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "23705036a325cd3a",
+      "title": "Paleo Coconut Flour Chocolate Chip Cookies",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "0aa1925758a016be",
+      "title": "Peanut Butter Baked Oatmeal",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "24288afb7e93c562",
+      "title": "Peanut Butter Oat Energy Bars",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "315c13ac8be60130",
+      "title": "Philly Cheesesteak Skillet",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "c7761c07ca1c2353",
+      "title": "Pulled Chicken and Sweet Potato Sliders",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "9db078ad1a1896a7",
+      "title": "Quick Chicken Tortilla Soup",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "4a81ff05c5e72eec",
+      "title": "Quinoa, Avocado, and Spinach Salad",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "d1d32e3e875b0348",
+      "title": "Comforting Beef Stew",
+      "review_status": "reviewed",
+      "reports": [
+        "cookbook_data/recipe_audit_batch_001.md"
+      ],
+      "baseline": {
+        "captured_at": "2026-12-20",
+        "provenance": "Baseline updated after verifying the specific documented fixes; unresolved findings remain open.",
+        "recipe_inputs_sha256": "00d958ada4108852068d0ee1e09d12dacb3e75d415c1dc209667296f7c0878c0",
+        "source_page_sha256": "67b351ad93ed90cc20e8b66e69f06bf549f8b5d52f08dc2ffa1ad4139a84c4b9"
+      },
+      "findings": [
+        {
+          "id": "d1d32e3e875b0348-1",
+          "status": "needs_evidence",
+          "priority": "high",
+          "summary": "Adapted pressure-cooker method needs testing.",
+          "evidence_report": "cookbook_data/recipe_audit_batch_001.md",
+          "resolution": ""
+        },
+        {
+          "id": "d1d32e3e875b0348-2",
+          "status": "needs_evidence",
+          "priority": "medium",
+          "summary": "Resolve conflicting beef piece sizes in source.",
+          "evidence_report": "cookbook_data/recipe_audit_batch_001.md",
+          "resolution": ""
+        },
+        {
+          "id": "d1d32e3e875b0348-3",
+          "status": "fixed",
+          "priority": "low",
+          "summary": "Correct comma splice in first direction.",
+          "evidence_report": "cookbook_data/recipe_audit_batch_001.md",
+          "resolution": "Corrected punctuation in the first direction. Verified with isolated recipe rendering and tests.",
+          "resolved_at": "2026-12-20"
+        }
+      ],
+      "baseline_history": [
+        {
+          "captured_at": "2026-12-20",
+          "provenance": "Captured during tracker setup after the review; not a historical review-time snapshot.",
+          "recipe_inputs_sha256": "862eecd97a3989566d01ac2841b78a93e67442c944185a3012de8f500c41f08a",
+          "source_page_sha256": "67b351ad93ed90cc20e8b66e69f06bf549f8b5d52f08dc2ffa1ad4139a84c4b9"
+        }
+      ]
+    },
+    {
+      "recipe_id": "676f53d44af79424",
+      "title": "Summer Steak Salad",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "03eea903084d8885",
+      "title": "Roasted Cauliflower with Pomegranate Arils, Mint, and Toasted Almonds",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "23f34c5288871075",
+      "title": "Roasted Vegetable Salad with Maple-Balsamic Vinaigrette",
+      "review_status": "reviewed",
+      "reports": [
+        "cookbook_data/recipe_audit_batch_001.md"
+      ],
+      "baseline": {
+        "captured_at": "2026-12-20",
+        "provenance": "Baseline updated after verifying the specific documented fixes; unresolved findings remain open.",
+        "recipe_inputs_sha256": "b20c2ebde675de7687b4bf6ea8715a44c932b3693fc896922107a461b56d8f1b",
+        "source_page_sha256": "258de12a7c21fdb735af120323d7632efdf1766a83af29bcb2ed2ac9aac72bc7"
+      },
+      "findings": [
+        {
+          "id": "23f34c5288871075-1",
+          "status": "fixed",
+          "priority": "medium",
+          "summary": "Add vegetable and dressing ingredient headings.",
+          "evidence_report": "cookbook_data/recipe_audit_batch_001.md",
+          "resolution": "Added vegetable and dressing headings, anchored to the matching ingredient positions. Verified with isolated recipe rendering and tests.",
+          "resolved_at": "2026-12-20"
+        },
+        {
+          "id": "23f34c5288871075-2",
+          "status": "needs_evidence",
+          "priority": "medium",
+          "summary": "Verify whether source intended balsamic vinaigrette or vinegar.",
+          "evidence_report": "cookbook_data/recipe_audit_batch_001.md",
+          "resolution": ""
+        }
+      ],
+      "baseline_history": [
+        {
+          "captured_at": "2026-12-20",
+          "provenance": "Captured during tracker setup after the review; not a historical review-time snapshot.",
+          "recipe_inputs_sha256": "470975fab5a5b08ad6f7817cf4e00bffbb5aaf9f60a15f034efa86c3dd4fe6ae",
+          "source_page_sha256": "258de12a7c21fdb735af120323d7632efdf1766a83af29bcb2ed2ac9aac72bc7"
+        }
+      ]
+    },
+    {
+      "recipe_id": "e86ea766b131822d",
+      "title": "Rosemary Chicken, Bacon, and Avocado Salad",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "10aab0510ea7893b",
+      "title": "Chopped Salmon Salad",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "b74e6f68c8b582da",
+      "title": "Sheet Pan Beef Kebabs",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "9b6101e04bd1806f",
+      "title": "Sheet Pan Lemon Herb Chicken and Vegetables",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "bb4881ccd95d6689",
+      "title": "Shredded Brussels Sprouts Salad",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "7bf1d628c3dda4e5",
+      "title": "Citrus Salad",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "b979917c88321db0",
+      "title": "Ground Beef and Sweet Potato Skillet",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "4bedd2eff9d99732",
+      "title": "Spaghetti Squash Skillet",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "ccf38e1c2a890a01",
+      "title": "Slow Cooker Stuffed Pepper Soup",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "0cc05a27856b3f1b",
+      "title": "Snickers-Style Stuffed Dates",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "031c9d9097067673",
+      "title": "Sourdough Discard Pancakes",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "143cbdd00dff48ad",
+      "title": "Southwestern Chopped Chicken Salad",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "4c357b1cd783a1d8",
+      "title": "Spring Mix Salad",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "3c88494401f00e49",
+      "title": "Steak and Avocado Salad Bowls",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "961ff28197383c18",
+      "title": "Strawberry-Rhubarb Crisp",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "d3068ebd7c806254",
+      "title": "Street Corn Chicken Rice Bowls",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "e79c33c542b91daa",
+      "title": "Summer Strawberry Salad",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "9026d3b12353fba2",
+      "title": "Beef Stir-Fry for Meal Prep",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "0f533b9d9c1e21fb",
+      "title": "Easy Sourdough Discard Pancakes",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "4351c8425bdff190",
+      "title": "Tabbouleh Salad",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "5a9c7a95460de246",
+      "title": "Taco-Stuffed Avocados",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "af6c3926f690eb51",
+      "title": "Teriyaki Beef Stir-Fry",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "5ea76a54f0c1e1c6",
+      "title": "Teriyaki Chicken Rice Bowls",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "b31f78d1e6fe2093",
+      "title": "Teriyaki Chicken Skewers",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "93f034d18bf52eab",
+      "title": "Thai Cashew Chopped Salad with Ginger-Peanut Sauce",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "cd366908d253dc9d",
+      "title": "Black Bean Burgers",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "d26078cb9a096416",
+      "title": "Buffalo Chicken Salad",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "aa83edf32360e776",
+      "title": "Gluten-Free Mini Chocolate Chip Muffins",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "f20e940bacd90870",
+      "title": "Turkey and Vegetable Skillet",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "a2a0c753eb61a7dc",
+      "title": "Turkey Quinoa Taco Bake",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "98bdf52dd0107b0e",
+      "title": "Turtle Energy Balls",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "fc616115963f530b",
+      "title": "Gluten-Free Fudge Brownies",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "778c024c9513e026",
+      "title": "Unstuffed Beef Egg Roll Stir-Fry",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "8d6e278ac1490213",
+      "title": "Vinegar Coleslaw (No Mayo)",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "0cb9dd4fb4ac0958",
+      "title": "Whole30 Steak Bites with Sweet Potatoes and Peppers",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "0bc0a1253b53e43e",
+      "title": "Wild Blueberry and Almond Baked Oatmeal",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "17d67c71f7509f53",
+      "title": "Wilted Spinach Salad",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "9c9f06c6bbe7a8ab",
+      "title": "Italian Chicken Bake",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    },
+    {
+      "recipe_id": "ea905701497b5c35",
+      "title": "Vegan Almond Cranberry Oatmeal Cookies",
+      "review_status": "not_reviewed",
+      "reports": [],
+      "baseline": null,
+      "findings": []
+    }
+  ]
+}

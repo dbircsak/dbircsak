@@ -140,7 +140,12 @@ def render(root, output, review_only=False, include_qr=True, output_format="mark
         notes = review_notes(d)
         if review_only and not notes:
             continue
-        r = index[d["recipe_id"]]
+        r = dict(index[d["recipe_id"]])
+        if "total_time_override" in d:
+            override = d["total_time_override"]
+            if not isinstance(override, str) or not override.strip():
+                raise ValueError("Invalid total time override for recipe " + d["recipe_id"])
+            r["total_time"] = override
         subcategory = subcategories.get(d["recipe_id"])
         nested = not review_only and assignments.get(d["recipe_id"], "Other") in sections_with_subcategories
         recipe_heading = "### " if nested else "## "
@@ -154,13 +159,30 @@ def render(root, output, review_only=False, include_qr=True, output_format="mark
         lines.extend([ingredient_heading + "Ingredients", ""])
         corrections = d.get("ingredient_corrections", {})
         omitted = d.get("omitted_ingredients", [])
-        for original in list(corrections) + omitted:
+        ingredient_headings = d.get("ingredient_headings", {})
+        indexed_headings = {}
+        for item in d.get("ingredient_headings_by_index", []):
+            position = item.get("index")
+            if (not isinstance(position, int) or isinstance(position, bool) or position < 0
+                    or position >= len(r["ingredients"]) or position in indexed_headings
+                    or r["ingredients"][position] != item.get("expected")):
+                raise ValueError("Ingredient heading no longer matches recipe " + d["recipe_id"])
+            indexed_headings[position] = item.get("heading")
+        for original in list(corrections) + omitted + list(ingredient_headings):
             if r["ingredients"].count(original) != 1:
                 raise ValueError("Ingredient correction no longer matches recipe " + d["recipe_id"] + ": " + original)
         json_ingredients = []
-        for original in r["ingredients"]:
+        for position, original in enumerate(r["ingredients"]):
             if original in omitted:
                 continue
+            if original in ingredient_headings or position in indexed_headings:
+                if original in ingredient_headings and position in indexed_headings:
+                    raise ValueError("Duplicate ingredient heading for recipe " + d["recipe_id"])
+                heading = ingredient_headings.get(original) if original in ingredient_headings else indexed_headings[position]
+                if not isinstance(heading, str) or not heading.strip():
+                    raise ValueError("Invalid ingredient heading for recipe " + d["recipe_id"])
+                json_ingredients.append(ascii_text("## " + heading))
+                lines.extend(["", "**" + heading + "**", ""])
             ingredient = corrections.get(original, original)
             json_ingredients.append(ascii_text(ingredient))
             if ingredient.startswith("## "):

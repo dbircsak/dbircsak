@@ -5,6 +5,10 @@
 !/cookbook_data/recipe_sections.json
 !/cookbook_data/recipe_subcategory_assignments.json
 !/cookbook_data/ignored_recipes.json
+!/cookbook_data/recipe_audit_tracker.json
+!/cookbook_data/recipe_audit_pilot_manual.md
+!/cookbook_data/recipe_audit_batch_*.md
+!/cookbook_data/recipe_audit_batch_*_manifest.json
 !/cookbook_data/pages/
 !/cookbook_data/summaries/
 

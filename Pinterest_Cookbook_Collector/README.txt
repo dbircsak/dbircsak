@@ -86,6 +86,16 @@ To include every drafted recipe instead, run
     python compare_recipes.py --all
 Both commands replace the same comparison report.
 
+TRACK RECIPE AUDITS
+    python recipe_audit_tracker.py status
+The master ledger is cookbook_data/recipe_audit_tracker.json. It tracks each
+recipe, findings, resolutions, links to the detailed reports, and fingerprints
+for reviewed recipes. Its initial fingerprints were captured after the pilot
+and first batch, so they are not historical proof of the exact reviewed input.
+The status command flags changed recipe inputs, source pages, renderer code,
+and added or removed IDs; investigate changes before relying on prior reviews.
+Keep the ledger and linked batch reports with the cookbook backup.
+
 To export source evidence and the final rendered cookbook recipes as JSON:
     python compare_recipes.py --all --format json
 This writes cookbook_data/recipe_comparisons.json. It includes all structured
@@ -195,6 +205,14 @@ inside manual_imports. Run this from the project directory in Git Bash
 This offline command matches the canonical URL to a single failed entry
 and requires one structured recipe with ingredients and instructions.
 Existing successful downloads and the original browser saves are preserved.
+Manual imports retain extracted page text and its truncation status just like
+downloaded pages. To recover text for earlier manual imports that omitted it:
+    python collect_recipes.py import-html --backfill-text
+Backfill only updates matching manual records with missing text when their
+structured recipes still match; other cached records remain unchanged. Saved
+page text can include information visible in a signed-in browser session, and
+cached pages are included in cookbook backups and may be committed to Git.
+Review browser saves before importing or sharing them.
 
 WINDOWS CERTIFICATE SUPPORT
 For missing issuer errors, install the optional Windows certificate helper

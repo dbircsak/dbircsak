@@ -873,6 +873,7 @@ def import_saved(args):
             continue
         index.setdefault(manual_key(record["source_url"]), []).append(file)
     count = 0
+    backfilled = 0
     for file in sorted(folder.iterdir()):
         if not file.is_file() or file.suffix.lower() not in (".htm", ".html"):
             continue
@@ -880,22 +881,32 @@ def import_saved(args):
             html_text = file.read_text(encoding="utf-8-sig")
             parsed = parse_page(html_text, "")
             canonical = clean_url(parsed["canonical_hint"])
+            parsed = parse_page(html_text, canonical)
             matches = index.get(manual_key(canonical), [])
             if len(matches) != 1:
                 raise ValueError("No unique cached URL matches the canonical URL")
             target = matches[0]
             old = read_json(target)
-            if old.get("status") != "fetch_error":
-                print("Already collected:", canonical)
+            if getattr(args, "backfill_text", False) and old.get("status") == "fetch_error":
                 continue
             if len(parsed["recipe_data"]) != 1:
                 raise ValueError("Expected one structured recipe")
             fields = publisher_fields(parsed["recipe_data"][0])
             if not fields["ingredients"] or not fields["directions"]:
                 raise ValueError("Missing ingredients or directions")
-            # Keep only recipe metadata from a signed-in browser save.
-            parsed.update(page_text="", text_truncated=False, page_title=fields["title"] or parsed["page_title"],
-                          publisher=parsed["publisher"] or urllib.parse.urlsplit(canonical).hostname)
+            if old.get("status") != "fetch_error":
+                if not (getattr(args, "backfill_text", False) and old.get("manual_import")
+                        and not old.get("page_text") and parsed.get("page_text")):
+                    print("Already collected:", canonical)
+                    continue
+                if old.get("recipe_data") != parsed["recipe_data"]:
+                    raise ValueError("Saved recipe differs from cached recipe; review before backfilling")
+                old.update(page_text=parsed["page_text"], text_truncated=parsed["text_truncated"])
+                save_json(target, old)
+                backfilled += 1
+                print("Backfilled page text:", canonical)
+                continue
+            parsed["publisher"] = parsed["publisher"] or urllib.parse.urlsplit(canonical).hostname
             parsed["photo_urls"] = [u for u in parsed["photo_urls"] if u.startswith(("http://", "https://"))]
             entry = {k: old[k] for k in ("recipe_id", "source_url", "boards", "pins")}
             save_json(target, dict(entry, **parsed, final_url=canonical, collected_at=now(),
@@ -906,7 +917,7 @@ def import_saved(args):
             print("Skipped", ascii(file.name), str(exc))
     if count:
         export(root)
-    print(f"Imported {count} saved recipe(s).")
+    print(f"Imported {count} saved recipe(s); backfilled text for {backfilled}.")
 
 
 # Match promotional calls to action, not cooking instructions or ingredient brands.
@@ -1056,6 +1067,7 @@ def main():
     p = sub.add_parser("import-html", help="Recover failed recipes from local browser saves.")
     p.add_argument("--folder", default="manual_imports")
     p.add_argument("--out", default="cookbook_data")
+    p.add_argument("--backfill-text", action="store_true", help="Recover missing text for unchanged previous manual imports.")
     p.set_defaults(func=import_saved)
     p = sub.add_parser("collect", help="Collect approved public publisher links from JSON or CSV.")
     p.add_argument("--links", default="links.json" if Path("links.json").exists() else "links.csv")

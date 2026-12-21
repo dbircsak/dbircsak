@@ -58,7 +58,10 @@
     ],
     "needs_review": false,
     "review_notes": [],
-    "title": "Homemade Lemonade"
+    "title": "Homemade Lemonade",
+    "ingredient_corrections": {
+      "1 cup fresh-squeezed lemon juice\u00b9 (seeds removed, pulp may remain)": "1 cup fresh-squeezed lemon juice (seeds removed, pulp may remain)"
+    }
   },
   {
     "recipe_id": "d2ee9c307e672e36",
@@ -71,8 +74,13 @@
       "On low speed, mix in the dry ingredients and milk until no flour pockets remain. Fold in apples.",
       "Fill muffin cups to the top. Press crumb topping gently onto each.",
       "Bake 5 minutes, then reduce oven to 350 F (177 C) without removing muffins. Bake another 15 to 18 minutes, until a toothpick comes out clean. Cool in the pan 5 minutes, then transfer to a rack.",
-      "Whisk icing ingredients and drizzle over warm or cooled muffins. Store covered at room temperature for a few days or refrigerated for up to 1 week."
+      "If desired, whisk the icing ingredients and drizzle over warm or cooled muffins. Store covered at room temperature for a few days or refrigerated for up to 1 week."
     ],
+    "ingredient_headings": {
+      "\u2153 cup (67g) packed light or dark brown sugar": "Crumb Topping",
+      "1 and \u00be cups (219g) all-purpose flour (spooned & leveled)": "Muffins",
+      "1 cup (120g) confectioners\u2019 sugar": "Vanilla Icing (Optional)"
+    },
     "review_notes": [],
     "needs_review": false
   },
@@ -108,6 +116,7 @@
   {
     "recipe_id": "368a370608766fd7",
     "introduction": "A pumpkin Bundt cake with raspberries, walnuts and cream cheese frosting.",
+    "ingredient_corrections": {"- red and yellow food coloring": "red and yellow food coloring"},
     "directions": [
       "Heat oven to 350 F. Grease and flour a 12 x 18-inch Bundt pan.",
       "Sift flour, baking soda, salt and cinnamon. In a large bowl, combine sugar and oil, then blend in vanilla, sour cream and pumpkin. Beat in eggs one at a time.",
@@ -907,6 +916,7 @@
   {
     "recipe_id": "db8ae31434a834ab",
     "introduction": "Microwave caramel apples with your choice of toppings; makes 5 to 6 apples per batch.",
+    "ingredient_headings": {"White chocolate (melted)": "Optional Toppings"},
     "directions": [
       "Wash and thoroughly dry apples; insert sticks. Line a sheet with parchment or wax paper.",
       "Melt butter in a large, tall microwave-safe bowl. Stir in both sugars, condensed milk, corn syrup and salt. Microwave without stirring; the author used 6 minutes 30 seconds, but the appropriate time depends on the microwave. Carefully remove the very hot bowl and stir in 1/4 tsp vanilla.",
@@ -3727,6 +3737,8 @@
   {
     "recipe_id": "c5afc68f6602389d",
     "introduction": "A three-day sourdough method with a Dutch oven bake.",
+    "total_time_override": "Three days, including two overnight rests",
+    "additional_ingredients": ["## Starter Feeding (additional to dough)", "1 tbsp active starter", "50 g purified water", "50 g all-purpose flour"],
     "directions": [
       "Day 1: Retain 1 tablespoon active starter and discard the rest. Feed it 50 g purified water and 50 g all-purpose flour; stir, cover loosely and leave at room temperature overnight until bubbly and roughly doubled.",
       "Day 2: Mix 200 g all-purpose flour, 200 g bread flour and 50 g whole wheat flour with 350 g room-temperature purified water until no dry flour remains. Cover and rest at room temperature for 1 hour.",
@@ -5070,7 +5082,7 @@
     "recipe_id": "d1d32e3e875b0348",
     "introduction": "A hearty beef stew with parsnips, carrots and potatoes.",
     "directions": [
-      "Peel and rinse parsnips, carrots, onions and potatoes; cut into 1 1/2-inch pieces. Cut beef into 1 1/2-inch cubes, season with smoked paprika, sea salt and pepper, For stovetop, oven or slow cooker, dredge the beef in flour or arrowroot powder; for the Instant Pot, reserve the flour or arrowroot for after pressure cooking.",
+      "Peel and rinse parsnips, carrots, onions and potatoes; cut into 1 1/2-inch pieces. Cut beef into 1 1/2-inch cubes and season with smoked paprika, sea salt and pepper. For stovetop, oven or slow cooker, dredge the beef in flour or arrowroot powder; for the Instant Pot, reserve the flour or arrowroot for after pressure cooking.",
       "For stovetop, oven or slow cooker: Heat 1 tablespoon oil in a Dutch oven over medium-high heat. Brown beef and excess flour for 5 to 7 minutes; set aside. Heat the remaining 1 tablespoon oil and saute onions, celery, carrots and garlic about 3 minutes. Stir in coconut aminos and wine and simmer until slightly reduced. Return beef and add broth, potatoes and parsnips.",
       "For stovetop, cover and simmer on low 90 minutes, stirring occasionally. For oven, cover with an oven-safe lid and cook at 350 F about 1 hour until meat and vegetables are fork-tender. For slow cooker, transfer the browned meat, vegetables, pan bits and all remaining ingredients to the slow cooker and cook on low 8 to 10 hours.",
       "For Instant Pot, use saute to brown the seasoned, undredged beef in 1 tablespoon oil and set aside. Add the remaining 1 tablespoon oil and saute onions, celery, carrots and garlic about 3 minutes. Add coconut aminos and wine and simmer until slightly reduced, scraping browned bits from the bottom. Return beef and add broth, potatoes and parsnips. Check the appliance manual for the minimum amount of thin liquid and add broth if needed; do not exceed its fill limit. Seal and cook on high pressure for 35 minutes. Let pressure release naturally until the float valve drops, then open. Whisk 4 tablespoons gluten-free flour or arrowroot powder with a little cold water until smooth, stir into the stew and use saute until thickened and the flour is cooked.",
@@ -5108,6 +5120,8 @@
   {
     "recipe_id": "23f34c5288871075",
     "introduction": "Roasted vegetables and feta over greens with maple balsamic dressing.",
+    "ingredient_headings": {"1 bell pepper, chopped": "Vegetables and Salad"},
+    "ingredient_headings_by_index": [{"index": 10, "expected": "3 tbsp olive oil", "heading": "Dressing"}],
     "directions": [
       "Heat oven to 400 F. Combine all vegetables except spinach in a large bowl and toss with salad salt, pepper, oregano and olive oil. Spread on a baking sheet and bake 40 minutes.",
       "Stir dressing olive oil, balsamic vinaigrette and maple syrup together in a small bowl.",

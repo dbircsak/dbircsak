@@ -8,6 +8,41 @@ import render_recipes
 
 
 class RenderTests(unittest.TestCase):
+    def test_indexed_heading_and_total_time_override(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            recipe = {'recipe_id': 'one', 'title': 'Salad', 'ingredients': ['oil', 'oil'], 'total_time': '1 hr'}
+            draft = {'recipe_id': 'one', 'directions': ['Mix.'], 'total_time_override': 'Two days',
+                     'ingredient_headings_by_index': [{'index': 1, 'expected': 'oil', 'heading': 'Dressing'}]}
+            for name, value in [('standardized_recipes.json', [recipe]), ('recipe_drafts.json', [draft])]:
+                (root / name).write_text(json.dumps(value), encoding='utf-8')
+            render_recipes.render(root, root / 'book.json', output_format='json')
+            actual = json.loads((root / 'book.json').read_text(encoding='utf-8'))['sections'][0]['recipes'][0]
+            self.assertEqual(actual['ingredients'], ['oil', '## Dressing', 'oil'])
+            self.assertEqual(actual['total_time'], 'Two days')
+            recipe['ingredients'][1] = 'vinegar'
+            (root / 'standardized_recipes.json').write_text(json.dumps([recipe]), encoding='utf-8')
+            with self.assertRaisesRegex(ValueError, 'no longer matches'):
+                render_recipes.render(root, root / 'book.json', output_format='json')
+
+    def test_ingredient_headings_render_in_json_and_markdown(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            recipe = {'recipe_id': 'one', 'title': 'Cake', 'ingredients': ['flour', 'sugar']}
+            draft = {'recipe_id': 'one', 'directions': ['Mix.'],
+                     'ingredient_headings': {'flour': 'Cake', 'sugar': 'Icing (Optional)'}}
+            for name, value in [('standardized_recipes.json', [recipe]), ('recipe_drafts.json', [draft])]:
+                (root / name).write_text(json.dumps(value), encoding='utf-8')
+            render_recipes.render(root, root / 'book.json', output_format='json')
+            actual = json.loads((root / 'book.json').read_text(encoding='utf-8'))['sections'][0]['recipes'][0]
+            self.assertEqual(actual['ingredients'], ['## Cake', 'flour', '## Icing (Optional)', 'sugar'])
+            render_recipes.render(root, root / 'book.md', include_qr=False)
+            self.assertIn('**Icing (Optional)**\n\n- sugar', (root / 'book.md').read_text(encoding='utf-8'))
+            draft['ingredient_headings'] = {'missing': 'Icing'}
+            (root / 'recipe_drafts.json').write_text(json.dumps([draft]), encoding='utf-8')
+            with self.assertRaisesRegex(ValueError, 'no longer matches'):
+                render_recipes.render(root, root / 'book.json', output_format='json')
+
     def test_subcategories_group_all_formats_and_validate_categories(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
