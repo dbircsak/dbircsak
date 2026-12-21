@@ -122,6 +122,7 @@ def render(root, output, review_only=False, include_qr=True, output_format="mark
         raise ValueError("Unknown recipe sections: " + ", ".join(invalid))
     subcategory_path = root / "recipe_subcategory_assignments.json"
     subcategories = {}
+    sort_groups = {}
     if subcategory_path.exists():
         rows = read(subcategory_path)
         if not isinstance(rows, list):
@@ -140,13 +141,18 @@ def render(root, output, review_only=False, include_qr=True, output_format="mark
             if subcategory is not None and (not isinstance(subcategory, str) or not subcategory.strip()):
                 raise ValueError("Invalid subcategory for recipe " + rid)
             subcategories[rid] = subcategory.strip() if subcategory else None
+            sort_group = row.get('sort_group')
+            if sort_group is not None and (not isinstance(sort_group, str) or not sort_group.strip()):
+                raise ValueError('Invalid sort group for recipe ' + rid)
+            if sort_group:
+                sort_groups[rid] = sort_group.strip()
+    def order_key(rid, title, subcategory):
+        return (subcategory is None, ascii_text(subcategory or '').casefold(),
+                ascii_text(sort_groups.get(rid, title)).casefold(), ascii_text(title).casefold(), rid)
     sections_with_subcategories = {assignments.get(rid, "Other") for rid, value in subcategories.items() if value}
     if per_category is not None:
         eligible = [d for d in drafts if not review_only or review_notes(d)]
-        eligible.sort(key=lambda d: (subcategories.get(d["recipe_id"]) is None,
-                                    ascii_text(subcategories.get(d["recipe_id"]) or "").casefold(),
-                                    ascii_text(d.get("title", index[d["recipe_id"]]["title"])).casefold(),
-                                    d["recipe_id"]))
+        eligible.sort(key=lambda d: order_key(d['recipe_id'], d.get('title', index[d['recipe_id']]['title']), subcategories.get(d['recipe_id'])))
         counts = {}
         selected = set()
         for d in eligible:
@@ -176,7 +182,7 @@ def render(root, output, review_only=False, include_qr=True, output_format="mark
         nested = not review_only and assignments.get(d["recipe_id"], "Other") in sections_with_subcategories
         recipe_heading = "### " if nested else "## "
         ingredient_heading = "#### " if nested else "### "
-        lines = ["---", "", recipe_heading + d.get("title", r["title"]), "", d.get("introduction", ""), ""]
+        lines = [recipe_heading + d.get("title", r["title"]), "", d.get("introduction", ""), ""]
         details = [f"{label} {r[field]}" for label, field in (("Prep", "prep_time"), ("Cook", "cook_time"), ("Total", "total_time")) if r.get(field)]
         if r.get("servings"):
             details.append(r["servings"])
@@ -265,14 +271,14 @@ def render(root, output, review_only=False, include_qr=True, output_format="mark
             sections.append("\n".join(lines))
         else:
             title = d.get("title", r["title"])
-            grouped[assignments.get(d["recipe_id"], "Other")].append((subcategory, title, "\n".join(lines)))
+            grouped[assignments.get(d["recipe_id"], "Other")].append((subcategory, title, "\n".join(lines), d['recipe_id']))
     output.parent.mkdir(parents=True, exist_ok=True)
     tmp = output.with_name(output.name + ".tmp")
     if output_format == "json":
         json_sections = []
         for name in SECTION_ORDER:
             if grouped_json[name]:
-                entries = sorted(grouped_json[name], key=lambda item: (item["subcategory"] is None, (item["subcategory"] or "").casefold(), item["title"].casefold()))
+                entries = sorted(grouped_json[name], key=lambda item: order_key(item['recipe_id'], item['title'], item['subcategory']))
                 json_sections.append({"name": name, "recipes": entries})
         tmp.write_text(json.dumps({"sections": json_sections}, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         tmp.replace(output)
@@ -290,10 +296,10 @@ def render(root, output, review_only=False, include_qr=True, output_format="mark
         ) + "\n\n"
         body += contents if output_format == "markdown" else markdown_as_text(contents)
         for name in present:
-            entries = sorted(grouped[name], key=lambda item: (item[0] is None, ascii_text(item[0] or "").casefold(), ascii_text(item[1]).casefold()))
+            entries = sorted(grouped[name], key=lambda item: order_key(item[3], item[1], item[0]))
             parts = []
             previous = object()
-            for subcategory, _, text in entries:
+            for subcategory, _, text, _ in entries:
                 if subcategory != previous:
                     if subcategory:
                         parts.append("## " + subcategory)

@@ -26,8 +26,9 @@ credits, QR codes and recipe review notes:
 The command displays progress while preparing images and recipes, laying out
 PDF pages, and building the separate picture lookup. Multiple cookbook layout
 passes are normal because the table of contents needs final page numbers.
-The main cookbook uses 0.55-inch side margins, 0.5-inch top/bottom margins,
-and 10-point recipe text with tighter spacing to keep the book compact.
+The main cookbook uses a colored side strip for category and subcategory on
+the left of even pages and right of odd pages, 0.8-inch side margins, 0.5-inch top/bottom margins,
+and 10-point recipe text. Each subcategory starts on a new page.
 The output is cookbook_data/cookbook.pdf. It is rebuilt from the current
 drafts, not from an older JSON snapshot. To choose an output path, use
 --file path/to/cookbook.pdf. Use --no-qr to omit QR codes.

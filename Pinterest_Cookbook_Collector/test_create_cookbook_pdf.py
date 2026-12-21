@@ -3,13 +3,61 @@ import importlib.util
 import tempfile
 import unittest
 from pathlib import Path
-from unittest.mock import patch
+from unittest.mock import MagicMock, patch
 from PIL import Image
 
 import create_cookbook_pdf
 
 
 class PdfTests(unittest.TestCase):
+    def test_sidebar_palette_covers_categories_with_readable_colors(self):
+        self.assertEqual(set(create_cookbook_pdf.SIDEBAR_COLORS), set(create_cookbook_pdf.render_recipes.SECTION_ORDER))
+        self.assertEqual(len({pair[0] for pair in create_cookbook_pdf.SIDEBAR_COLORS.values()}), len(create_cookbook_pdf.SIDEBAR_COLORS))
+        for pair in create_cookbook_pdf.SIDEBAR_COLORS.values():
+            self.assertNotEqual(*pair)
+            for color in pair:
+                rgb = [int(color[i:i + 2], 16) / 255 for i in (1, 3, 5)]
+                linear = [c / 12.92 if c <= .04045 else ((c + .055) / 1.055) ** 2.4 for c in rgb]
+                luminance = sum(a * b for a, b in zip(linear, (.2126, .7152, .0722)))
+                self.assertGreaterEqual(1.05 / (luminance + .05), 4.5)
+
+    def test_sidebar_uses_outer_edge_of_printed_page(self):
+        create_cookbook_pdf.setup_fonts()
+        for page_number, expected_x in ((2, 8), (3, 612 - 8 - 30)):
+            canvas = MagicMock()
+            create_cookbook_pdf.draw_sidebar(canvas, 'Breakfast', 'Muffins', page_number)
+            self.assertEqual(canvas.rect.call_args_list[0].args[0], expected_x)
+            self.assertEqual(canvas.rect.call_args_list[1].args[0], expected_x)
+            self.assertEqual(canvas.rect.call_args_list[2].args[0], expected_x)
+
+    @unittest.skipUnless(importlib.util.find_spec('pypdf'), 'pypdf needed to inspect the PDF')
+    def test_sidebars_follow_subcategories_and_continuation_pages(self):
+        from pypdf import PdfReader
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            recipes = [{'recipe_id': rid, 'title': title, 'ingredients': ['Salt']}
+                       for rid, title in [('a', 'Long Soup'), ('b', 'Short Soup')]]
+            drafts = [{'recipe_id': 'a', 'directions': ['Simmer gently until ready. ' * 18] * 20},
+                      {'recipe_id': 'b', 'directions': ['Mix.']}]
+            rows = [{'recipe_id': 'a', 'category': 'Soups and Stews', 'subcategory': 'Chicken'},
+                    {'recipe_id': 'b', 'category': 'Soups and Stews', 'subcategory': 'Vegetables'}]
+            for name, value in [('standardized_recipes.json', recipes), ('recipe_drafts.json', drafts),
+                                ('recipe_sections.json', {'a': 'Soups and Stews', 'b': 'Soups and Stews'}),
+                                ('recipe_subcategory_assignments.json', rows)]:
+                (root / name).write_text(json.dumps(value), encoding='utf-8')
+            output = root / 'sample.pdf'
+            create_cookbook_pdf.create_pdf(root, output, with_qr=False, with_photos=False)
+            pages = [page.extract_text() for page in PdfReader(output).pages]
+            first = next(i for i, page in enumerate(pages) if 'Long Soup' in page)
+            second = next(i for i, page in enumerate(pages) if 'Short Soup' in page)
+            self.assertGreater(second - first, 1)
+            for page in pages[first:second]:
+                self.assertIn('SOUPS AND STEWS', page)
+                self.assertIn('CHICKEN', page)
+                self.assertNotIn('VEGETABLES', page)
+            self.assertIn('VEGETABLES', pages[second])
+            self.assertNotIn('CHICKEN', pages[second])
+
     def test_qr_for_recipe_without_photo_sits_next_to_ingredients(self):
         create_cookbook_pdf.setup_fonts()
         styles = create_cookbook_pdf.make_styles()
@@ -57,7 +105,7 @@ class PdfTests(unittest.TestCase):
                   'ingredients': ['## Egg Mixture', '1 egg', '## Biscuits', 'flour'],
                   'directions': ['Bake.']}
         flow = create_cookbook_pdf.recipe_flowables(recipe, styles, False)
-        self.assertIsInstance(flow[0], create_cookbook_pdf.HRFlowable)
+        self.assertIsInstance(flow[0], create_cookbook_pdf.RecipeHeading)
         paragraphs = {item.getPlainText(): item for item in flow if hasattr(item, 'getPlainText')}
         self.assertEqual(paragraphs['Ingredients'].style.textColor, paragraphs['Directions'].style.textColor)
         self.assertEqual(paragraphs['Egg Mixture'].style.textColor, paragraphs['Biscuits'].style.textColor)

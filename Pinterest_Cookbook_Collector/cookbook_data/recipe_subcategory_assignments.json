@@ -11,70 +11,80 @@
     "recipe_number": 14,
     "title": "Apple Cinnamon Crumb Muffins",
     "category": "Breakfast and Brunch",
-    "subcategory": "Muffins and Breakfast Loaves"
+    "subcategory": "Muffins and Breakfast Loaves",
+    "sort_group": "Apple Muffins"
   },
   {
     "recipe_id": "92ce67b8c8a672f9",
     "recipe_number": 15,
     "title": "Apple Cinnamon Scones with Caramel",
     "category": "Breakfast and Brunch",
-    "subcategory": "Scones and Doughnuts"
+    "subcategory": "Scones and Doughnuts",
+    "sort_group": "Scones"
   },
   {
     "recipe_id": "0277a56b4b2d186a",
     "recipe_number": 16,
     "title": "Bakery-Style Chocolate Chip Muffins",
     "category": "Breakfast and Brunch",
-    "subcategory": "Muffins and Breakfast Loaves"
+    "subcategory": "Muffins and Breakfast Loaves",
+    "sort_group": "Chocolate Chip Muffins"
   },
   {
     "recipe_id": "66ca76d4a37302ba",
     "recipe_number": 17,
     "title": "Biscuit Breakfast Casserole",
     "category": "Breakfast and Brunch",
-    "subcategory": "Eggs and Savory Breakfasts"
+    "subcategory": "Eggs and Savory Breakfasts",
+    "sort_group": "Breakfast Casseroles"
   },
   {
     "recipe_id": "00c98298b6a3abc6",
     "recipe_number": 18,
     "title": "Biscuits and Gravy Casserole with Sausage and Eggs",
     "category": "Breakfast and Brunch",
-    "subcategory": "Eggs and Savory Breakfasts"
+    "subcategory": "Eggs and Savory Breakfasts",
+    "sort_group": "Breakfast Casseroles"
   },
   {
     "recipe_id": "9a3d9c621b8de578",
     "recipe_number": 19,
     "title": "Blueberry Cream Cheese Muffins",
     "category": "Breakfast and Brunch",
-    "subcategory": "Muffins and Breakfast Loaves"
+    "subcategory": "Muffins and Breakfast Loaves",
+    "sort_group": "Blueberry Muffins"
   },
   {
     "recipe_id": "d91e82be62080098",
     "recipe_number": 20,
     "title": "Blueberry Muffins",
     "category": "Breakfast and Brunch",
-    "subcategory": "Muffins and Breakfast Loaves"
+    "subcategory": "Muffins and Breakfast Loaves",
+    "sort_group": "Blueberry Muffins"
   },
   {
     "recipe_id": "550b67dede2d3259",
     "recipe_number": 21,
     "title": "Classic Scones",
     "category": "Breakfast and Brunch",
-    "subcategory": "Scones and Doughnuts"
+    "subcategory": "Scones and Doughnuts",
+    "sort_group": "Scones"
   },
   {
     "recipe_id": "b75809e8311fb43a",
     "recipe_number": 22,
     "title": "Cranberry-Orange Scones",
     "category": "Breakfast and Brunch",
-    "subcategory": "Scones and Doughnuts"
+    "subcategory": "Scones and Doughnuts",
+    "sort_group": "Scones"
   },
   {
     "recipe_id": "b734f22697629931",
     "recipe_number": 23,
     "title": "Creme Brulee French Toast",
     "category": "Breakfast and Brunch",
-    "subcategory": "Pancakes and French Toast"
+    "subcategory": "Pancakes and French Toast",
+    "sort_group": "French Toast"
   },
   {
     "recipe_id": "a361a22f6d896edf",
@@ -88,28 +98,32 @@
     "recipe_number": 25,
     "title": "Crustless Quiche",
     "category": "Breakfast and Brunch",
-    "subcategory": "Eggs and Savory Breakfasts"
+    "subcategory": "Eggs and Savory Breakfasts",
+    "sort_group": "Quiche"
   },
   {
     "recipe_id": "bffe7b79c3f3597e",
     "recipe_number": 26,
     "title": "Crustless Spinach Quiche",
     "category": "Breakfast and Brunch",
-    "subcategory": "Eggs and Savory Breakfasts"
+    "subcategory": "Eggs and Savory Breakfasts",
+    "sort_group": "Quiche"
   },
   {
     "recipe_id": "0f533b9d9c1e21fb",
     "recipe_number": 27,
     "title": "Easy Sourdough Discard Pancakes",
     "category": "Breakfast and Brunch",
-    "subcategory": "Pancakes and French Toast"
+    "subcategory": "Pancakes and French Toast",
+    "sort_group": "Pancakes"
   },
   {
     "recipe_id": "dc577b8842f2638e",
     "recipe_number": 28,
     "title": "English Scones",
     "category": "Breakfast and Brunch",
-    "subcategory": "Scones and Doughnuts"
+    "subcategory": "Scones and Doughnuts",
+    "sort_group": "Scones"
   },
   {
     "recipe_id": "919083f3901c622d",
@@ -123,14 +137,16 @@
     "recipe_number": 30,
     "title": "Fluffy Buttermilk Pancakes",
     "category": "Breakfast and Brunch",
-    "subcategory": "Pancakes and French Toast"
+    "subcategory": "Pancakes and French Toast",
+    "sort_group": "Pancakes"
   },
   {
     "recipe_id": "9fde33587b6f4e22",
     "recipe_number": 31,
     "title": "French Toast Casserole",
     "category": "Breakfast and Brunch",
-    "subcategory": "Pancakes and French Toast"
+    "subcategory": "Pancakes and French Toast",
+    "sort_group": "French Toast"
   },
   {
     "recipe_id": "cfc816fa72fdcf98",
@@ -144,21 +160,24 @@
     "recipe_number": 33,
     "title": "Glazed Lemon Poppy Seed Doughnuts",
     "category": "Breakfast and Brunch",
-    "subcategory": "Scones and Doughnuts"
+    "subcategory": "Scones and Doughnuts",
+    "sort_group": "Doughnuts"
   },
   {
     "recipe_id": "dd5d7ea604d885fe",
     "recipe_number": 34,
     "title": "Gluten-Free Cottage Cheese Pancakes",
     "category": "Breakfast and Brunch",
-    "subcategory": "Pancakes and French Toast"
+    "subcategory": "Pancakes and French Toast",
+    "sort_group": "Pancakes"
   },
   {
     "recipe_id": "aa83edf32360e776",
     "recipe_number": 35,
     "title": "Gluten-Free Mini Chocolate Chip Muffins",
     "category": "Breakfast and Brunch",
-    "subcategory": "Muffins and Breakfast Loaves"
+    "subcategory": "Muffins and Breakfast Loaves",
+    "sort_group": "Chocolate Chip Muffins"
   },
   {
     "recipe_id": "ed54eba0d94468af",
@@ -179,28 +198,32 @@
     "recipe_number": 38,
     "title": "Mini Pumpkin Oatmeal Doughnut Holes",
     "category": "Breakfast and Brunch",
-    "subcategory": "Scones and Doughnuts"
+    "subcategory": "Scones and Doughnuts",
+    "sort_group": "Doughnuts"
   },
   {
     "recipe_id": "fe07633b0a63174b",
     "recipe_number": 39,
     "title": "Orange Buttermilk Scones",
     "category": "Breakfast and Brunch",
-    "subcategory": "Scones and Doughnuts"
+    "subcategory": "Scones and Doughnuts",
+    "sort_group": "Scones"
   },
   {
     "recipe_id": "21832633eda56eac",
     "recipe_number": 40,
     "title": "Overnight Lemon-Blueberry French Toast",
     "category": "Breakfast and Brunch",
-    "subcategory": "Pancakes and French Toast"
+    "subcategory": "Pancakes and French Toast",
+    "sort_group": "French Toast"
   },
   {
     "recipe_id": "8dfe2ac86742f311",
     "recipe_number": 41,
     "title": "Paleo Apple Cinnamon Muffins",
     "category": "Breakfast and Brunch",
-    "subcategory": "Muffins and Breakfast Loaves"
+    "subcategory": "Muffins and Breakfast Loaves",
+    "sort_group": "Apple Muffins"
   },
   {
     "recipe_id": "0aa1925758a016be",
@@ -214,28 +237,32 @@
     "recipe_number": 43,
     "title": "Pumpkin Chocolate Chip Oatmeal Muffins",
     "category": "Breakfast and Brunch",
-    "subcategory": "Muffins and Breakfast Loaves"
+    "subcategory": "Muffins and Breakfast Loaves",
+    "sort_group": "Pumpkin Muffins"
   },
   {
     "recipe_id": "507ace9ed28c8f6d",
     "recipe_number": 44,
     "title": "Pumpkin French Toast Casserole",
     "category": "Breakfast and Brunch",
-    "subcategory": "Pancakes and French Toast"
+    "subcategory": "Pancakes and French Toast",
+    "sort_group": "French Toast"
   },
   {
     "recipe_id": "6b813fa92191a92a",
     "recipe_number": 45,
     "title": "Pumpkin, Carrot, and Pecan Muffins",
     "category": "Breakfast and Brunch",
-    "subcategory": "Muffins and Breakfast Loaves"
+    "subcategory": "Muffins and Breakfast Loaves",
+    "sort_group": "Pumpkin Muffins"
   },
   {
     "recipe_id": "031c9d9097067673",
     "recipe_number": 46,
     "title": "Sourdough Discard Pancakes",
     "category": "Breakfast and Brunch",
-    "subcategory": "Pancakes and French Toast"
+    "subcategory": "Pancakes and French Toast",
+    "sort_group": "Pancakes"
   },
   {
     "recipe_id": "01d44f9500537450",
@@ -256,21 +283,24 @@
     "recipe_number": 49,
     "title": "Apple, Oat, and Date Bars",
     "category": "Appetizers and Snacks",
-    "subcategory": "Energy Bites and Snack Bars"
+    "subcategory": "Energy Bites and Snack Bars",
+    "sort_group": "Bars"
   },
   {
     "recipe_id": "58a597b94dd6bd49",
     "recipe_number": 50,
     "title": "Asian-Glazed Turkey Meatballs",
     "category": "Appetizers and Snacks",
-    "subcategory": "Meat Appetizers"
+    "subcategory": "Meat Appetizers",
+    "sort_group": "Meatballs"
   },
   {
     "recipe_id": "c50793a5829908d6",
     "recipe_number": 51,
     "title": "Brie with Caramelized Honey",
     "category": "Appetizers and Snacks",
-    "subcategory": "Cheese and Dips"
+    "subcategory": "Cheese and Dips",
+    "sort_group": "Brie"
   },
   {
     "recipe_id": "5d9e84c12db2ea7d",
@@ -284,7 +314,8 @@
     "recipe_number": 53,
     "title": "Bruschetta",
     "category": "Appetizers and Snacks",
-    "subcategory": "Toasts, Pinwheels and Skewers"
+    "subcategory": "Toasts, Pinwheels and Skewers",
+    "sort_group": "Toasts and Bruschetta"
   },
   {
     "recipe_id": "bd3bc120746a1c6f",
@@ -305,14 +336,16 @@
     "recipe_number": 56,
     "title": "Chicken-Cranberry Pinwheels",
     "category": "Appetizers and Snacks",
-    "subcategory": "Toasts, Pinwheels and Skewers"
+    "subcategory": "Toasts, Pinwheels and Skewers",
+    "sort_group": "Pinwheels and Roll-Ups"
   },
   {
     "recipe_id": "763dd740355141dc",
     "recipe_number": 57,
     "title": "Chocolate Chip Oatmeal Bars",
     "category": "Appetizers and Snacks",
-    "subcategory": "Energy Bites and Snack Bars"
+    "subcategory": "Energy Bites and Snack Bars",
+    "sort_group": "Bars"
   },
   {
     "recipe_id": "fb56832da0fb94dd",
@@ -326,14 +359,16 @@
     "recipe_number": 59,
     "title": "Cranberry and Pecan Brie en Croute",
     "category": "Appetizers and Snacks",
-    "subcategory": "Cheese and Dips"
+    "subcategory": "Cheese and Dips",
+    "sort_group": "Brie"
   },
   {
     "recipe_id": "54592a0a9601edaf",
     "recipe_number": 60,
     "title": "Creamy Spinach Roll-Ups",
     "category": "Appetizers and Snacks",
-    "subcategory": "Toasts, Pinwheels and Skewers"
+    "subcategory": "Toasts, Pinwheels and Skewers",
+    "sort_group": "Pinwheels and Roll-Ups"
   },
   {
     "recipe_id": "b71651ab93446357",
@@ -347,21 +382,24 @@
     "recipe_number": 62,
     "title": "Grilled Nectarine and Cheese Crostini",
     "category": "Appetizers and Snacks",
-    "subcategory": "Toasts, Pinwheels and Skewers"
+    "subcategory": "Toasts, Pinwheels and Skewers",
+    "sort_group": "Toasts and Bruschetta"
   },
   {
     "recipe_id": "59efcc7fa8f404b1",
     "recipe_number": 63,
     "title": "Honey Garlic Meatballs",
     "category": "Appetizers and Snacks",
-    "subcategory": "Meat Appetizers"
+    "subcategory": "Meat Appetizers",
+    "sort_group": "Meatballs"
   },
   {
     "recipe_id": "aae019ceab741ddb",
     "recipe_number": 64,
     "title": "Honey Garlic Meatballs (Air Fryer, Slow Cooker, or Instant Pot)",
     "category": "Appetizers and Snacks",
-    "subcategory": "Meat Appetizers"
+    "subcategory": "Meat Appetizers",
+    "sort_group": "Meatballs"
   },
   {
     "recipe_id": "95edd2f99f138d19",
@@ -375,7 +413,8 @@
     "recipe_number": 66,
     "title": "Maple-Cranberry Baked Brie",
     "category": "Appetizers and Snacks",
-    "subcategory": "Cheese and Dips"
+    "subcategory": "Cheese and Dips",
+    "sort_group": "Brie"
   },
   {
     "recipe_id": "9b623de1570f194e",
@@ -389,28 +428,32 @@
     "recipe_number": 68,
     "title": "No-Bake Energy Bites",
     "category": "Appetizers and Snacks",
-    "subcategory": "Energy Bites and Snack Bars"
+    "subcategory": "Energy Bites and Snack Bars",
+    "sort_group": "Energy Bites and Balls"
   },
   {
     "recipe_id": "cd5760ae4fc5432d",
     "recipe_number": 69,
     "title": "No-Bake Mini Chocolate Chip Peanut Butter Oatmeal Energy Bites",
     "category": "Appetizers and Snacks",
-    "subcategory": "Energy Bites and Snack Bars"
+    "subcategory": "Energy Bites and Snack Bars",
+    "sort_group": "Energy Bites and Balls"
   },
   {
     "recipe_id": "24288afb7e93c562",
     "recipe_number": 70,
     "title": "Peanut Butter Oat Energy Bars",
     "category": "Appetizers and Snacks",
-    "subcategory": "Energy Bites and Snack Bars"
+    "subcategory": "Energy Bites and Snack Bars",
+    "sort_group": "Bars"
   },
   {
     "recipe_id": "519335c5714fb770",
     "recipe_number": 71,
     "title": "Peanut Butter Oatmeal Energy Balls with Chocolate Chips",
     "category": "Appetizers and Snacks",
-    "subcategory": "Energy Bites and Snack Bars"
+    "subcategory": "Energy Bites and Snack Bars",
+    "sort_group": "Energy Bites and Balls"
   },
   {
     "recipe_id": "da5f49a43a8d955d",
@@ -445,21 +488,24 @@
     "recipe_number": 76,
     "title": "Tomato-Basil Bruschetta (Julie & Julia Style)",
     "category": "Appetizers and Snacks",
-    "subcategory": "Toasts, Pinwheels and Skewers"
+    "subcategory": "Toasts, Pinwheels and Skewers",
+    "sort_group": "Toasts and Bruschetta"
   },
   {
     "recipe_id": "98bdf52dd0107b0e",
     "recipe_number": 77,
     "title": "Turtle Energy Balls",
     "category": "Appetizers and Snacks",
-    "subcategory": "Energy Bites and Snack Bars"
+    "subcategory": "Energy Bites and Snack Bars",
+    "sort_group": "Energy Bites and Balls"
   },
   {
     "recipe_id": "264701b24e4c3c18",
     "recipe_number": 78,
     "title": "Cabbage, Sausage, and Potato Soup",
     "category": "Soups and Stews",
-    "subcategory": "Beef, Sausage and Meatballs"
+    "subcategory": "Beef, Sausage and Meatballs",
+    "sort_group": "Sausage Soups"
   },
   {
     "recipe_id": "23b935ab8cb7f4c0",
@@ -473,7 +519,8 @@
     "recipe_number": 80,
     "title": "Chicken Fajita Soup",
     "category": "Soups and Stews",
-    "subcategory": "Chicken and Turkey"
+    "subcategory": "Chicken and Turkey",
+    "sort_group": "Chicken Tortilla and Fajita Soups"
   },
   {
     "recipe_id": "d1d32e3e875b0348",
@@ -522,21 +569,24 @@
     "recipe_number": 87,
     "title": "Italian Sausage Soup",
     "category": "Soups and Stews",
-    "subcategory": "Beef, Sausage and Meatballs"
+    "subcategory": "Beef, Sausage and Meatballs",
+    "sort_group": "Sausage Soups"
   },
   {
     "recipe_id": "364404997f9cc8fd",
     "recipe_number": 88,
     "title": "Italian Wedding Soup with Beef and Pork Meatballs",
     "category": "Soups and Stews",
-    "subcategory": "Beef, Sausage and Meatballs"
+    "subcategory": "Beef, Sausage and Meatballs",
+    "sort_group": "Italian Wedding Soup"
   },
   {
     "recipe_id": "2dfc2ad0b4a837c1",
     "recipe_number": 89,
     "title": "Italian Wedding Soup with Sausage Meatballs",
     "category": "Soups and Stews",
-    "subcategory": "Beef, Sausage and Meatballs"
+    "subcategory": "Beef, Sausage and Meatballs",
+    "sort_group": "Italian Wedding Soup"
   },
   {
     "recipe_id": "fb739dab00cba24c",
@@ -564,14 +614,16 @@
     "recipe_number": 93,
     "title": "Quick Chicken Tortilla Soup",
     "category": "Soups and Stews",
-    "subcategory": "Chicken and Turkey"
+    "subcategory": "Chicken and Turkey",
+    "sort_group": "Chicken Tortilla and Fajita Soups"
   },
   {
     "recipe_id": "edbe5a85e9228c1b",
     "recipe_number": 94,
     "title": "Sausage Tortellini Soup with Spinach",
     "category": "Soups and Stews",
-    "subcategory": "Beef, Sausage and Meatballs"
+    "subcategory": "Beef, Sausage and Meatballs",
+    "sort_group": "Sausage Soups"
   },
   {
     "recipe_id": "3b6299e147e6d5de",
@@ -606,7 +658,8 @@
     "recipe_number": 99,
     "title": "Slow Cooker Sausage, Spinach, and White Bean Soup",
     "category": "Soups and Stews",
-    "subcategory": "Beef, Sausage and Meatballs"
+    "subcategory": "Beef, Sausage and Meatballs",
+    "sort_group": "Sausage Soups"
   },
   {
     "recipe_id": "ccf38e1c2a890a01",
@@ -641,7 +694,8 @@
     "recipe_number": 104,
     "title": "Apple Slaw",
     "category": "Salads",
-    "subcategory": "Slaws and Crunchy Salads"
+    "subcategory": "Slaws and Crunchy Salads",
+    "sort_group": "Slaws"
   },
   {
     "recipe_id": "a50f84517a4743be",
@@ -662,14 +716,16 @@
     "recipe_number": 107,
     "title": "Asian Quinoa Salad",
     "category": "Salads",
-    "subcategory": "Pasta and Grain Salads"
+    "subcategory": "Pasta and Grain Salads",
+    "sort_group": "Quinoa Salads"
   },
   {
     "recipe_id": "d517084e651be2a8",
     "recipe_number": 108,
     "title": "Avocado Chicken Salad",
     "category": "Salads",
-    "subcategory": "Meat and Seafood Salads"
+    "subcategory": "Meat and Seafood Salads",
+    "sort_group": "Chicken Salads"
   },
   {
     "recipe_id": "7590b182b101650d",
@@ -683,7 +739,8 @@
     "recipe_number": 110,
     "title": "Buffalo Chicken Salad",
     "category": "Salads",
-    "subcategory": "Meat and Seafood Salads"
+    "subcategory": "Meat and Seafood Salads",
+    "sort_group": "Chicken Salads"
   },
   {
     "recipe_id": "c8db6427204a389e",
@@ -704,14 +761,16 @@
     "recipe_number": 113,
     "title": "Chicken Pasta Salad with Avocado, Tomato, and Basil",
     "category": "Salads",
-    "subcategory": "Meat and Seafood Salads"
+    "subcategory": "Meat and Seafood Salads",
+    "sort_group": "Chicken Salads"
   },
   {
     "recipe_id": "74a27b7903cb4375",
     "recipe_number": 114,
     "title": "Chicken Salad",
     "category": "Salads",
-    "subcategory": "Meat and Seafood Salads"
+    "subcategory": "Meat and Seafood Salads",
+    "sort_group": "Chicken Salads"
   },
   {
     "recipe_id": "10aab0510ea7893b",
@@ -732,7 +791,8 @@
     "recipe_number": 117,
     "title": "Crispy Chicken and Herbed Rice Salad",
     "category": "Salads",
-    "subcategory": "Meat and Seafood Salads"
+    "subcategory": "Meat and Seafood Salads",
+    "sort_group": "Chicken Salads"
   },
   {
     "recipe_id": "b94a729ef96e8550",
@@ -746,7 +806,8 @@
     "recipe_number": 119,
     "title": "Crunchy Kale Salad",
     "category": "Salads",
-    "subcategory": "Green Salads"
+    "subcategory": "Green Salads",
+    "sort_group": "Kale Salad"
   },
   {
     "recipe_id": "80bc3f950b13a81e",
@@ -760,7 +821,8 @@
     "recipe_number": 121,
     "title": "Curry Chicken Salad",
     "category": "Salads",
-    "subcategory": "Meat and Seafood Salads"
+    "subcategory": "Meat and Seafood Salads",
+    "sort_group": "Chicken Salads"
   },
   {
     "recipe_id": "259608fe45ef0ab5",
@@ -788,21 +850,24 @@
     "recipe_number": 125,
     "title": "Kale and Apple Salad",
     "category": "Salads",
-    "subcategory": "Green Salads"
+    "subcategory": "Green Salads",
+    "sort_group": "Kale Salad"
   },
   {
     "recipe_id": "52d440bc78ea8adf",
     "recipe_number": 126,
     "title": "Kale Salad",
     "category": "Salads",
-    "subcategory": "Green Salads"
+    "subcategory": "Green Salads",
+    "sort_group": "Kale Salad"
   },
   {
     "recipe_id": "2ed65b3d68947415",
     "recipe_number": 127,
     "title": "Lemon Herb Mediterranean Chicken Salad",
     "category": "Salads",
-    "subcategory": "Meat and Seafood Salads"
+    "subcategory": "Meat and Seafood Salads",
+    "sort_group": "Chicken Salads"
   },
   {
     "recipe_id": "4536de16ed0e2799",
@@ -823,7 +888,8 @@
     "recipe_number": 130,
     "title": "Quinoa, Avocado, and Spinach Salad",
     "category": "Salads",
-    "subcategory": "Pasta and Grain Salads"
+    "subcategory": "Pasta and Grain Salads",
+    "sort_group": "Quinoa Salads"
   },
   {
     "recipe_id": "23f34c5288871075",
@@ -837,7 +903,8 @@
     "recipe_number": 132,
     "title": "Rosemary Chicken, Bacon, and Avocado Salad",
     "category": "Salads",
-    "subcategory": "Meat and Seafood Salads"
+    "subcategory": "Meat and Seafood Salads",
+    "sort_group": "Chicken Salads"
   },
   {
     "recipe_id": "bb4881ccd95d6689",
@@ -851,7 +918,8 @@
     "recipe_number": 134,
     "title": "Southwestern Chopped Chicken Salad",
     "category": "Salads",
-    "subcategory": "Meat and Seafood Salads"
+    "subcategory": "Meat and Seafood Salads",
+    "sort_group": "Chicken Salads"
   },
   {
     "recipe_id": "d3c099dd1769c158",
@@ -872,14 +940,16 @@
     "recipe_number": 137,
     "title": "Steak and Avocado Salad Bowls",
     "category": "Salads",
-    "subcategory": "Meat and Seafood Salads"
+    "subcategory": "Meat and Seafood Salads",
+    "sort_group": "Steak and Beef Salads"
   },
   {
     "recipe_id": "676f53d44af79424",
     "recipe_number": 138,
     "title": "Summer Steak Salad",
     "category": "Salads",
-    "subcategory": "Meat and Seafood Salads"
+    "subcategory": "Meat and Seafood Salads",
+    "sort_group": "Steak and Beef Salads"
   },
   {
     "recipe_id": "e79c33c542b91daa",
@@ -900,7 +970,8 @@
     "recipe_number": 141,
     "title": "Thai Beef Salad",
     "category": "Salads",
-    "subcategory": "Meat and Seafood Salads"
+    "subcategory": "Meat and Seafood Salads",
+    "sort_group": "Steak and Beef Salads"
   },
   {
     "recipe_id": "93f034d18bf52eab",
@@ -921,7 +992,8 @@
     "recipe_number": 144,
     "title": "Vinegar Coleslaw (No Mayo)",
     "category": "Salads",
-    "subcategory": "Slaws and Crunchy Salads"
+    "subcategory": "Slaws and Crunchy Salads",
+    "sort_group": "Slaws"
   },
   {
     "recipe_id": "17d67c71f7509f53",
@@ -942,77 +1014,88 @@
     "recipe_number": 147,
     "title": "Baked Honey Sriracha Salmon",
     "category": "Main Dishes",
-    "subcategory": "Beef, Pork, Lamb and Seafood"
+    "subcategory": "Beef, Pork, Lamb and Seafood",
+    "sort_group": "Salmon"
   },
   {
     "recipe_id": "22e9653b056d8f80",
     "recipe_number": 148,
     "title": "Baked Pork Chops Stuffed with Spinach and Cheese",
     "category": "Main Dishes",
-    "subcategory": "Beef, Pork, Lamb and Seafood"
+    "subcategory": "Beef, Pork, Lamb and Seafood",
+    "sort_group": "Pork Chops"
   },
   {
     "recipe_id": "3f4993f67fdce0b9",
     "recipe_number": 149,
     "title": "Baked Teriyaki Chicken",
     "category": "Main Dishes",
-    "subcategory": "Chicken and Turkey"
+    "subcategory": "Chicken and Turkey",
+    "sort_group": "Teriyaki Chicken"
   },
   {
     "recipe_id": "23780ea5082674af",
     "recipe_number": 150,
     "title": "Baked Ziti",
     "category": "Main Dishes",
-    "subcategory": "Pasta and Noodles"
+    "subcategory": "Pasta and Noodles",
+    "sort_group": "Ziti"
   },
   {
     "recipe_id": "2fbc8b0e81cfc84a",
     "recipe_number": 151,
     "title": "BBQ Chicken Quinoa Casserole",
     "category": "Main Dishes",
-    "subcategory": "Casseroles, Sandwiches and Other Mains"
+    "subcategory": "Casseroles, Sandwiches and Other Mains",
+    "sort_group": "Casseroles and Bakes"
   },
   {
     "recipe_id": "426727d32ba9c3a3",
     "recipe_number": 152,
     "title": "Beef and Sweet Potato Sliders",
     "category": "Main Dishes",
-    "subcategory": "Casseroles, Sandwiches and Other Mains"
+    "subcategory": "Casseroles, Sandwiches and Other Mains",
+    "sort_group": "Burgers and Sliders"
   },
   {
     "recipe_id": "4387f3f36c43e3e8",
     "recipe_number": 153,
     "title": "Beef and Zucchini Skillet",
     "category": "Main Dishes",
-    "subcategory": "Beef, Pork, Lamb and Seafood"
+    "subcategory": "Beef, Pork, Lamb and Seafood",
+    "sort_group": "Beef Skillets"
   },
   {
     "recipe_id": "4c52235c5b27039c",
     "recipe_number": 154,
     "title": "Beef Pot Pie",
     "category": "Main Dishes",
-    "subcategory": "Casseroles, Sandwiches and Other Mains"
+    "subcategory": "Casseroles, Sandwiches and Other Mains",
+    "sort_group": "Pot Pies"
   },
   {
     "recipe_id": "9026d3b12353fba2",
     "recipe_number": 155,
     "title": "Beef Stir-Fry for Meal Prep",
     "category": "Main Dishes",
-    "subcategory": "International Dishes and Grain Bowls"
+    "subcategory": "International Dishes and Grain Bowls",
+    "sort_group": "Stir-Fries"
   },
   {
     "recipe_id": "658628b7c169db2c",
     "recipe_number": 156,
     "title": "Beef Stir-Fry with Vegetables",
     "category": "Main Dishes",
-    "subcategory": "International Dishes and Grain Bowls"
+    "subcategory": "International Dishes and Grain Bowls",
+    "sort_group": "Stir-Fries"
   },
   {
     "recipe_id": "cd366908d253dc9d",
     "recipe_number": 157,
     "title": "Black Bean Burgers",
     "category": "Main Dishes",
-    "subcategory": "Casseroles, Sandwiches and Other Mains"
+    "subcategory": "Casseroles, Sandwiches and Other Mains",
+    "sort_group": "Burgers and Sliders"
   },
   {
     "recipe_id": "f7f483b0f5a0a3b6",
@@ -1054,7 +1137,8 @@
     "recipe_number": 163,
     "title": "Caprese Lasagna Roll-Ups",
     "category": "Main Dishes",
-    "subcategory": "Pasta and Noodles"
+    "subcategory": "Pasta and Noodles",
+    "sort_group": "Lasagna"
   },
   {
     "recipe_id": "e2b91941f8a205d0",
@@ -1068,14 +1152,16 @@
     "recipe_number": 165,
     "title": "Cheesy Baked Chipotle Chicken Tacos with Cilantro-Lime Ranch",
     "category": "Main Dishes",
-    "subcategory": "International Dishes and Grain Bowls"
+    "subcategory": "International Dishes and Grain Bowls",
+    "sort_group": "Chicken Tacos"
   },
   {
     "recipe_id": "0c7b85c810e05062",
     "recipe_number": 166,
     "title": "Chicken and Wild Rice Casserole",
     "category": "Main Dishes",
-    "subcategory": "Casseroles, Sandwiches and Other Mains"
+    "subcategory": "Casseroles, Sandwiches and Other Mains",
+    "sort_group": "Casseroles and Bakes"
   },
   {
     "recipe_id": "3393eee4d308dc0d",
@@ -1096,14 +1182,16 @@
     "recipe_number": 169,
     "title": "Chicken Parmesan Baked Ziti",
     "category": "Main Dishes",
-    "subcategory": "Pasta and Noodles"
+    "subcategory": "Pasta and Noodles",
+    "sort_group": "Ziti"
   },
   {
     "recipe_id": "7dec5db2cb58d497",
     "recipe_number": 170,
     "title": "Chicken Rollatini alla Parmigiana with Spinach",
     "category": "Main Dishes",
-    "subcategory": "Chicken and Turkey"
+    "subcategory": "Chicken and Turkey",
+    "sort_group": "Stuffed Chicken"
   },
   {
     "recipe_id": "88af8536b025aefc",
@@ -1138,21 +1226,24 @@
     "recipe_number": 175,
     "title": "Chopped Enchilada Skillet",
     "category": "Main Dishes",
-    "subcategory": "International Dishes and Grain Bowls"
+    "subcategory": "International Dishes and Grain Bowls",
+    "sort_group": "Enchiladas"
   },
   {
     "recipe_id": "d4ad1cc2d9782682",
     "recipe_number": 176,
     "title": "Copycat P.F. Chang's Chicken Lettuce Wraps",
     "category": "Main Dishes",
-    "subcategory": "Chicken and Turkey"
+    "subcategory": "Chicken and Turkey",
+    "sort_group": "Chicken Lettuce Wraps"
   },
   {
     "recipe_id": "4bd9286a8c109d83",
     "recipe_number": 177,
     "title": "Cranberry-Stuffed Pork Chops",
     "category": "Main Dishes",
-    "subcategory": "Beef, Pork, Lamb and Seafood"
+    "subcategory": "Beef, Pork, Lamb and Seafood",
+    "sort_group": "Pork Chops"
   },
   {
     "recipe_id": "d0817111c99f426a",
@@ -1180,7 +1271,8 @@
     "recipe_number": 181,
     "title": "Fettuccine Alfredo",
     "category": "Main Dishes",
-    "subcategory": "Pasta and Noodles"
+    "subcategory": "Pasta and Noodles",
+    "sort_group": "Fettuccine Alfredo"
   },
   {
     "recipe_id": "c6e6cbb56f3cb431",
@@ -1201,7 +1293,8 @@
     "recipe_number": 184,
     "title": "From-Scratch Chicken Pot Pie",
     "category": "Main Dishes",
-    "subcategory": "Casseroles, Sandwiches and Other Mains"
+    "subcategory": "Casseroles, Sandwiches and Other Mains",
+    "sort_group": "Pot Pies"
   },
   {
     "recipe_id": "d90120959a3c2b28",
@@ -1215,7 +1308,8 @@
     "recipe_number": 186,
     "title": "Glazed Pork Chops",
     "category": "Main Dishes",
-    "subcategory": "Beef, Pork, Lamb and Seafood"
+    "subcategory": "Beef, Pork, Lamb and Seafood",
+    "sort_group": "Pork Chops"
   },
   {
     "recipe_id": "837f3646c2cc1166",
@@ -1229,42 +1323,48 @@
     "recipe_number": 188,
     "title": "Gluten-Free Mongolian Beef Noodle Bowls",
     "category": "Main Dishes",
-    "subcategory": "Pasta and Noodles"
+    "subcategory": "Pasta and Noodles",
+    "sort_group": "Noodle Bowls and Stir-Fries"
   },
   {
     "recipe_id": "cb3bc21c64d241cb",
     "recipe_number": 189,
     "title": "Green Chicken Enchilada Casserole",
     "category": "Main Dishes",
-    "subcategory": "International Dishes and Grain Bowls"
+    "subcategory": "International Dishes and Grain Bowls",
+    "sort_group": "Enchiladas"
   },
   {
     "recipe_id": "b979917c88321db0",
     "recipe_number": 190,
     "title": "Ground Beef and Sweet Potato Skillet",
     "category": "Main Dishes",
-    "subcategory": "Beef, Pork, Lamb and Seafood"
+    "subcategory": "Beef, Pork, Lamb and Seafood",
+    "sort_group": "Beef Skillets"
   },
   {
     "recipe_id": "a23b69e161d1bea2",
     "recipe_number": 191,
     "title": "Ground Chicken and Vegetable Stir-Fry",
     "category": "Main Dishes",
-    "subcategory": "International Dishes and Grain Bowls"
+    "subcategory": "International Dishes and Grain Bowls",
+    "sort_group": "Stir-Fries"
   },
   {
     "recipe_id": "c6d3165b65a79007",
     "recipe_number": 192,
     "title": "Hamburger Patties (Grilled or Stovetop)",
     "category": "Main Dishes",
-    "subcategory": "Casseroles, Sandwiches and Other Mains"
+    "subcategory": "Casseroles, Sandwiches and Other Mains",
+    "sort_group": "Burgers and Sliders"
   },
   {
     "recipe_id": "821cfad0fc976dcf",
     "recipe_number": 193,
     "title": "Hamburger Supreme Casserole",
     "category": "Main Dishes",
-    "subcategory": "Casseroles, Sandwiches and Other Mains"
+    "subcategory": "Casseroles, Sandwiches and Other Mains",
+    "sort_group": "Casseroles and Bakes"
   },
   {
     "recipe_id": "483e0335c7fc09bb",
@@ -1278,7 +1378,8 @@
     "recipe_number": 195,
     "title": "Hawaiian Chicken Tacos",
     "category": "Main Dishes",
-    "subcategory": "International Dishes and Grain Bowls"
+    "subcategory": "International Dishes and Grain Bowls",
+    "sort_group": "Chicken Tacos"
   },
   {
     "recipe_id": "e759b6612445eff9",
@@ -1292,7 +1393,8 @@
     "recipe_number": 197,
     "title": "Homemade Chicken Yakisoba",
     "category": "Main Dishes",
-    "subcategory": "Pasta and Noodles"
+    "subcategory": "Pasta and Noodles",
+    "sort_group": "Noodle Bowls and Stir-Fries"
   },
   {
     "recipe_id": "aa1cc2244de2516a",
@@ -1306,7 +1408,8 @@
     "recipe_number": 199,
     "title": "Honey Chipotle Chicken Rice Bowls",
     "category": "Main Dishes",
-    "subcategory": "International Dishes and Grain Bowls"
+    "subcategory": "International Dishes and Grain Bowls",
+    "sort_group": "Chicken Rice Bowls"
   },
   {
     "recipe_id": "4ac902c87adabbef",
@@ -1320,14 +1423,16 @@
     "recipe_number": 201,
     "title": "Honey Sriracha Salmon",
     "category": "Main Dishes",
-    "subcategory": "Beef, Pork, Lamb and Seafood"
+    "subcategory": "Beef, Pork, Lamb and Seafood",
+    "sort_group": "Salmon"
   },
   {
     "recipe_id": "ffe260f034602a86",
     "recipe_number": 202,
     "title": "Honey-Lime Sriracha Chicken Lettuce Wraps",
     "category": "Main Dishes",
-    "subcategory": "Chicken and Turkey"
+    "subcategory": "Chicken and Turkey",
+    "sort_group": "Chicken Lettuce Wraps"
   },
   {
     "recipe_id": "9c9f06c6bbe7a8ab",
@@ -1355,42 +1460,48 @@
     "recipe_number": 206,
     "title": "Kung Pao Chicken Noodle Stir-Fry",
     "category": "Main Dishes",
-    "subcategory": "Pasta and Noodles"
+    "subcategory": "Pasta and Noodles",
+    "sort_group": "Noodle Bowls and Stir-Fries"
   },
   {
     "recipe_id": "267827bb53449d95",
     "recipe_number": 207,
     "title": "Lasagna",
     "category": "Main Dishes",
-    "subcategory": "Pasta and Noodles"
+    "subcategory": "Pasta and Noodles",
+    "sort_group": "Lasagna"
   },
   {
     "recipe_id": "d59cc08240423e0e",
     "recipe_number": 208,
     "title": "Lasagna-Stuffed Chicken Breasts",
     "category": "Main Dishes",
-    "subcategory": "Chicken and Turkey"
+    "subcategory": "Chicken and Turkey",
+    "sort_group": "Stuffed Chicken"
   },
   {
     "recipe_id": "2c8ac9e157d3ba12",
     "recipe_number": 209,
     "title": "Loaded Potato and Meatloaf Casserole",
     "category": "Main Dishes",
-    "subcategory": "Casseroles, Sandwiches and Other Mains"
+    "subcategory": "Casseroles, Sandwiches and Other Mains",
+    "sort_group": "Casseroles and Bakes"
   },
   {
     "recipe_id": "0e14ce3550a732c8",
     "recipe_number": 210,
     "title": "Low-Calorie Fettuccine Alfredo",
     "category": "Main Dishes",
-    "subcategory": "Pasta and Noodles"
+    "subcategory": "Pasta and Noodles",
+    "sort_group": "Fettuccine Alfredo"
   },
   {
     "recipe_id": "0ba59f8bfabcc320",
     "recipe_number": 211,
     "title": "Low-Carb Zucchini Lasagna",
     "category": "Main Dishes",
-    "subcategory": "Pasta and Noodles"
+    "subcategory": "Pasta and Noodles",
+    "sort_group": "Lasagna"
   },
   {
     "recipe_id": "8386db98229c63ac",
@@ -1411,14 +1522,16 @@
     "recipe_number": 214,
     "title": "Mississippi Pot Roast",
     "category": "Main Dishes",
-    "subcategory": "Beef, Pork, Lamb and Seafood"
+    "subcategory": "Beef, Pork, Lamb and Seafood",
+    "sort_group": "Pot Roast"
   },
   {
     "recipe_id": "aaf937b90465e620",
     "recipe_number": 215,
     "title": "Mushroom Zucchini Lasagna Rolls",
     "category": "Main Dishes",
-    "subcategory": "Pasta and Noodles"
+    "subcategory": "Pasta and Noodles",
+    "sort_group": "Lasagna"
   },
   {
     "recipe_id": "3503eb71e2406879",
@@ -1509,21 +1622,24 @@
     "recipe_number": 228,
     "title": "Philly Cheesesteak Skillet",
     "category": "Main Dishes",
-    "subcategory": "Beef, Pork, Lamb and Seafood"
+    "subcategory": "Beef, Pork, Lamb and Seafood",
+    "sort_group": "Beef Skillets"
   },
   {
     "recipe_id": "c6c890d704a35374",
     "recipe_number": 229,
     "title": "Pot Roast with Onion Soup Mix (Oven or Slow Cooker)",
     "category": "Main Dishes",
-    "subcategory": "Beef, Pork, Lamb and Seafood"
+    "subcategory": "Beef, Pork, Lamb and Seafood",
+    "sort_group": "Pot Roast"
   },
   {
     "recipe_id": "c7761c07ca1c2353",
     "recipe_number": 230,
     "title": "Pulled Chicken and Sweet Potato Sliders",
     "category": "Main Dishes",
-    "subcategory": "Casseroles, Sandwiches and Other Mains"
+    "subcategory": "Casseroles, Sandwiches and Other Mains",
+    "sort_group": "Burgers and Sliders"
   },
   {
     "recipe_id": "a1ddf4475d0175dd",
@@ -1537,7 +1653,8 @@
     "recipe_number": 232,
     "title": "Roast Turkey",
     "category": "Main Dishes",
-    "subcategory": "Chicken and Turkey"
+    "subcategory": "Chicken and Turkey",
+    "sort_group": "Turkey"
   },
   {
     "recipe_id": "b1ab06c8f50c02a4",
@@ -1565,14 +1682,16 @@
     "recipe_number": 236,
     "title": "Salsa Verde Chicken and Rice Bake",
     "category": "Main Dishes",
-    "subcategory": "Casseroles, Sandwiches and Other Mains"
+    "subcategory": "Casseroles, Sandwiches and Other Mains",
+    "sort_group": "Casseroles and Bakes"
   },
   {
     "recipe_id": "7789b45fadd69b1f",
     "recipe_number": 237,
     "title": "Sesame Chicken Stir-Fry",
     "category": "Main Dishes",
-    "subcategory": "International Dishes and Grain Bowls"
+    "subcategory": "International Dishes and Grain Bowls",
+    "sort_group": "Stir-Fries"
   },
   {
     "recipe_id": "b74e6f68c8b582da",
@@ -1586,7 +1705,8 @@
     "recipe_number": 239,
     "title": "Sheet Pan Chicken, Broccoli, and Sweet Potatoes",
     "category": "Main Dishes",
-    "subcategory": "Chicken and Turkey"
+    "subcategory": "Chicken and Turkey",
+    "sort_group": "Sheet Pan Chicken"
   },
   {
     "recipe_id": "9b7637caf55faeae",
@@ -1600,14 +1720,16 @@
     "recipe_number": 241,
     "title": "Sheet Pan Lemon Herb Chicken and Vegetables",
     "category": "Main Dishes",
-    "subcategory": "Chicken and Turkey"
+    "subcategory": "Chicken and Turkey",
+    "sort_group": "Sheet Pan Chicken"
   },
   {
     "recipe_id": "4a1fec75ebf6083e",
     "recipe_number": 242,
     "title": "Sheet Pan Ranch Pork Chops and Potatoes",
     "category": "Main Dishes",
-    "subcategory": "Beef, Pork, Lamb and Seafood"
+    "subcategory": "Beef, Pork, Lamb and Seafood",
+    "sort_group": "Pork Chops"
   },
   {
     "recipe_id": "643e1fd5fceab106",
@@ -1649,14 +1771,16 @@
     "recipe_number": 248,
     "title": "Slow Cooker Teriyaki Chicken",
     "category": "Main Dishes",
-    "subcategory": "Chicken and Turkey"
+    "subcategory": "Chicken and Turkey",
+    "sort_group": "Teriyaki Chicken"
   },
   {
     "recipe_id": "3bd3152ebe712c9d",
     "recipe_number": 249,
     "title": "Slow Cooker Turkey Breast",
     "category": "Main Dishes",
-    "subcategory": "Chicken and Turkey"
+    "subcategory": "Chicken and Turkey",
+    "sort_group": "Turkey"
   },
   {
     "recipe_id": "4bedd2eff9d99732",
@@ -1670,7 +1794,8 @@
     "recipe_number": 251,
     "title": "Spinach and Artichoke Stuffed Chicken",
     "category": "Main Dishes",
-    "subcategory": "Chicken and Turkey"
+    "subcategory": "Chicken and Turkey",
+    "sort_group": "Stuffed Chicken"
   },
   {
     "recipe_id": "6996384d26e82c46",
@@ -1684,14 +1809,16 @@
     "recipe_number": 253,
     "title": "Steak Stir-Fry with Extra Vegetables",
     "category": "Main Dishes",
-    "subcategory": "International Dishes and Grain Bowls"
+    "subcategory": "International Dishes and Grain Bowls",
+    "sort_group": "Stir-Fries"
   },
   {
     "recipe_id": "d3068ebd7c806254",
     "recipe_number": 254,
     "title": "Street Corn Chicken Rice Bowls",
     "category": "Main Dishes",
-    "subcategory": "International Dishes and Grain Bowls"
+    "subcategory": "International Dishes and Grain Bowls",
+    "sort_group": "Chicken Rice Bowls"
   },
   {
     "recipe_id": "7fdc6996960438b7",
@@ -1712,7 +1839,8 @@
     "recipe_number": 257,
     "title": "Sun-Dried Tomato Stuffed Chicken",
     "category": "Main Dishes",
-    "subcategory": "Chicken and Turkey"
+    "subcategory": "Chicken and Turkey",
+    "sort_group": "Stuffed Chicken"
   },
   {
     "recipe_id": "5a9c7a95460de246",
@@ -1726,28 +1854,32 @@
     "recipe_number": 259,
     "title": "Teriyaki Beef Stir-Fry",
     "category": "Main Dishes",
-    "subcategory": "International Dishes and Grain Bowls"
+    "subcategory": "International Dishes and Grain Bowls",
+    "sort_group": "Stir-Fries"
   },
   {
     "recipe_id": "c1783fce0a87011b",
     "recipe_number": 260,
     "title": "Teriyaki Chicken Casserole",
     "category": "Main Dishes",
-    "subcategory": "Casseroles, Sandwiches and Other Mains"
+    "subcategory": "Casseroles, Sandwiches and Other Mains",
+    "sort_group": "Casseroles and Bakes"
   },
   {
     "recipe_id": "5ea76a54f0c1e1c6",
     "recipe_number": 261,
     "title": "Teriyaki Chicken Rice Bowls",
     "category": "Main Dishes",
-    "subcategory": "International Dishes and Grain Bowls"
+    "subcategory": "International Dishes and Grain Bowls",
+    "sort_group": "Chicken Rice Bowls"
   },
   {
     "recipe_id": "b31f78d1e6fe2093",
     "recipe_number": 262,
     "title": "Teriyaki Chicken Skewers",
     "category": "Main Dishes",
-    "subcategory": "Chicken and Turkey"
+    "subcategory": "Chicken and Turkey",
+    "sort_group": "Teriyaki Chicken"
   },
   {
     "recipe_id": "b44794095a7ab4a6",
@@ -1775,7 +1907,8 @@
     "recipe_number": 266,
     "title": "Turkey and Vegetable Skillet",
     "category": "Main Dishes",
-    "subcategory": "Chicken and Turkey"
+    "subcategory": "Chicken and Turkey",
+    "sort_group": "Turkey"
   },
   {
     "recipe_id": "a2a0c753eb61a7dc",
@@ -1796,7 +1929,8 @@
     "recipe_number": 269,
     "title": "Unstuffed Beef Egg Roll Stir-Fry",
     "category": "Main Dishes",
-    "subcategory": "International Dishes and Grain Bowls"
+    "subcategory": "International Dishes and Grain Bowls",
+    "sort_group": "Stir-Fries"
   },
   {
     "recipe_id": "0cb9dd4fb4ac0958",
@@ -1817,7 +1951,8 @@
     "recipe_number": 272,
     "title": "Crispy Garlic-Herb Roasted Potatoes",
     "category": "Sides",
-    "subcategory": "Potatoes"
+    "subcategory": "Potatoes",
+    "sort_group": "Roasted Potatoes"
   },
   {
     "recipe_id": "a674ca7e04990c4e",
@@ -1831,7 +1966,8 @@
     "recipe_number": 274,
     "title": "Herb-Roasted Potatoes",
     "category": "Sides",
-    "subcategory": "Potatoes"
+    "subcategory": "Potatoes",
+    "sort_group": "Roasted Potatoes"
   },
   {
     "recipe_id": "c9116d6bcfc20250",
@@ -1880,14 +2016,16 @@
     "recipe_number": 281,
     "title": "Sweet Potato Bake",
     "category": "Sides",
-    "subcategory": "Potatoes"
+    "subcategory": "Potatoes",
+    "sort_group": "Sweet Potatoes"
   },
   {
     "recipe_id": "a0f5aab1948ca287",
     "recipe_number": 282,
     "title": "Sweet Potato Casserole",
     "category": "Sides",
-    "subcategory": "Potatoes"
+    "subcategory": "Potatoes",
+    "sort_group": "Sweet Potatoes"
   },
   {
     "recipe_id": "ffe7a303f2d9a1de",
@@ -1908,7 +2046,8 @@
     "recipe_number": 285,
     "title": "Caramel Pecan Rolls",
     "category": "Breads",
-    "subcategory": "Sweet Rolls and Pastries"
+    "subcategory": "Sweet Rolls and Pastries",
+    "sort_group": "Sticky Buns and Pecan Rolls"
   },
   {
     "recipe_id": "29a745f977afa77d",
@@ -1922,14 +2061,16 @@
     "recipe_number": 287,
     "title": "Chocolate Pumpkin Spice Zucchini Bread",
     "category": "Breads",
-    "subcategory": "Quick Breads, Biscuits and Scones"
+    "subcategory": "Quick Breads, Biscuits and Scones",
+    "sort_group": "Zucchini Bread"
   },
   {
     "recipe_id": "c3488166b38909d9",
     "recipe_number": 288,
     "title": "Chocolate Zucchini Bread",
     "category": "Breads",
-    "subcategory": "Quick Breads, Biscuits and Scones"
+    "subcategory": "Quick Breads, Biscuits and Scones",
+    "sort_group": "Zucchini Bread"
   },
   {
     "recipe_id": "a1260be46a5bf8e2",
@@ -1943,21 +2084,24 @@
     "recipe_number": 290,
     "title": "Cinnabon-Style Cinnamon Rolls",
     "category": "Breads",
-    "subcategory": "Sweet Rolls and Pastries"
+    "subcategory": "Sweet Rolls and Pastries",
+    "sort_group": "Cinnamon Rolls"
   },
   {
     "recipe_id": "0acac9711e500ae7",
     "recipe_number": 291,
     "title": "Cinnamon Rolls",
     "category": "Breads",
-    "subcategory": "Sweet Rolls and Pastries"
+    "subcategory": "Sweet Rolls and Pastries",
+    "sort_group": "Cinnamon Rolls"
   },
   {
     "recipe_id": "af1b1ba4fde7970f",
     "recipe_number": 292,
     "title": "Copycat Cinnabon Cinnamon Rolls",
     "category": "Breads",
-    "subcategory": "Sweet Rolls and Pastries"
+    "subcategory": "Sweet Rolls and Pastries",
+    "sort_group": "Cinnamon Rolls"
   },
   {
     "recipe_id": "0a70f8484296b6f4",
@@ -1978,7 +2122,8 @@
     "recipe_number": 295,
     "title": "Easy Sticky Buns",
     "category": "Breads",
-    "subcategory": "Sweet Rolls and Pastries"
+    "subcategory": "Sweet Rolls and Pastries",
+    "sort_group": "Sticky Buns and Pecan Rolls"
   },
   {
     "recipe_id": "efbca96062a60559",
@@ -1992,7 +2137,8 @@
     "recipe_number": 297,
     "title": "Grain-Free Chocolate Chip Pumpkin Bread",
     "category": "Breads",
-    "subcategory": "Quick Breads, Biscuits and Scones"
+    "subcategory": "Quick Breads, Biscuits and Scones",
+    "sort_group": "Pumpkin Bread"
   },
   {
     "recipe_id": "21b5bde758d5959e",
@@ -2034,21 +2180,24 @@
     "recipe_number": 303,
     "title": "Lemon Zucchini Bread",
     "category": "Breads",
-    "subcategory": "Quick Breads, Biscuits and Scones"
+    "subcategory": "Quick Breads, Biscuits and Scones",
+    "sort_group": "Zucchini Bread"
   },
   {
     "recipe_id": "8b02df5d82c342a4",
     "recipe_number": 304,
     "title": "Maple Pecan Sticky Buns",
     "category": "Breads",
-    "subcategory": "Sweet Rolls and Pastries"
+    "subcategory": "Sweet Rolls and Pastries",
+    "sort_group": "Sticky Buns and Pecan Rolls"
   },
   {
     "recipe_id": "1ef1ee1db4104a50",
     "recipe_number": 305,
     "title": "Neapolitan-Style Pizza Crust",
     "category": "Breads",
-    "subcategory": "Specialty and Savory Breads"
+    "subcategory": "Specialty and Savory Breads",
+    "sort_group": "Pizza Crust"
   },
   {
     "recipe_id": "defac14d73d1a922",
@@ -2062,7 +2211,8 @@
     "recipe_number": 307,
     "title": "No-Knead Cinnamon-Sugar Focaccia",
     "category": "Breads",
-    "subcategory": "Specialty and Savory Breads"
+    "subcategory": "Specialty and Savory Breads",
+    "sort_group": "Focaccia"
   },
   {
     "recipe_id": "1d265b0db6d33053",
@@ -2076,21 +2226,24 @@
     "recipe_number": 309,
     "title": "No-Knead Focaccia",
     "category": "Breads",
-    "subcategory": "Specialty and Savory Breads"
+    "subcategory": "Specialty and Savory Breads",
+    "sort_group": "Focaccia"
   },
   {
     "recipe_id": "8ef2455168f6940c",
     "recipe_number": 310,
     "title": "Overnight Brioche Cinnamon Buns",
     "category": "Breads",
-    "subcategory": "Sweet Rolls and Pastries"
+    "subcategory": "Sweet Rolls and Pastries",
+    "sort_group": "Cinnamon Rolls"
   },
   {
     "recipe_id": "5d10a79951176444",
     "recipe_number": 311,
     "title": "Overnight Soft and Chewy Sourdough Bagels",
     "category": "Breads",
-    "subcategory": "Specialty and Savory Breads"
+    "subcategory": "Specialty and Savory Breads",
+    "sort_group": "Bagels"
   },
   {
     "recipe_id": "3b8274a6b78d66b9",
@@ -2104,14 +2257,16 @@
     "recipe_number": 313,
     "title": "Pumpkin Bread with Maple Glaze",
     "category": "Breads",
-    "subcategory": "Quick Breads, Biscuits and Scones"
+    "subcategory": "Quick Breads, Biscuits and Scones",
+    "sort_group": "Pumpkin Bread"
   },
   {
     "recipe_id": "b6b8659d8e5eb859",
     "recipe_number": 314,
     "title": "Sourdough Bagels",
     "category": "Breads",
-    "subcategory": "Specialty and Savory Breads"
+    "subcategory": "Specialty and Savory Breads",
+    "sort_group": "Bagels"
   },
   {
     "recipe_id": "c5afc68f6602389d",
@@ -2139,14 +2294,16 @@
     "recipe_number": 318,
     "title": "Sourdough Pizza Crust",
     "category": "Breads",
-    "subcategory": "Specialty and Savory Breads"
+    "subcategory": "Specialty and Savory Breads",
+    "sort_group": "Pizza Crust"
   },
   {
     "recipe_id": "fb56895892e2cabf",
     "recipe_number": 319,
     "title": "Sticky Buns",
     "category": "Breads",
-    "subcategory": "Sweet Rolls and Pastries"
+    "subcategory": "Sweet Rolls and Pastries",
+    "sort_group": "Sticky Buns and Pecan Rolls"
   },
   {
     "recipe_id": "1150385dd00d9f99",
@@ -2160,14 +2317,16 @@
     "recipe_number": 321,
     "title": "Zucchini Bread",
     "category": "Breads",
-    "subcategory": "Quick Breads, Biscuits and Scones"
+    "subcategory": "Quick Breads, Biscuits and Scones",
+    "sort_group": "Zucchini Bread"
   },
   {
     "recipe_id": "2c490efd0b2ef27d",
     "recipe_number": 322,
     "title": "Apple Pie",
     "category": "Desserts and Sweets",
-    "subcategory": "Pies, Tarts and Crisps"
+    "subcategory": "Pies, Tarts and Crisps",
+    "sort_group": "Apple Pies and Tarts"
   },
   {
     "recipe_id": "368a370608766fd7",
@@ -2181,14 +2340,16 @@
     "recipe_number": 324,
     "title": "Blueberry Muffin Cake",
     "category": "Desserts and Sweets",
-    "subcategory": "Cakes, Cheesecakes and Sweet Loaves"
+    "subcategory": "Cakes, Cheesecakes and Sweet Loaves",
+    "sort_group": "Blueberry Cakes"
   },
   {
     "recipe_id": "cfbed3a230235e5e",
     "recipe_number": 325,
     "title": "Blueberry-Lemon Pie Bars",
     "category": "Desserts and Sweets",
-    "subcategory": "Bars, Brownies and Confections"
+    "subcategory": "Bars, Brownies and Confections",
+    "sort_group": "Pie Bars"
   },
   {
     "recipe_id": "fce7149da7dd0be5",
@@ -2202,14 +2363,16 @@
     "recipe_number": 327,
     "title": "Brown Butter Oatmeal Chocolate Chip Cookies",
     "category": "Desserts and Sweets",
-    "subcategory": "Cookies"
+    "subcategory": "Cookies",
+    "sort_group": "Oatmeal Cookies"
   },
   {
     "recipe_id": "c2dfb98838170756",
     "recipe_number": 328,
     "title": "Brown Butter Snickerdoodle Cookies",
     "category": "Desserts and Sweets",
-    "subcategory": "Cookies"
+    "subcategory": "Cookies",
+    "sort_group": "Snickerdoodles"
   },
   {
     "recipe_id": "b58b70d2949f0ecd",
@@ -2230,21 +2393,24 @@
     "recipe_number": 331,
     "title": "Butter Gingerbread Cutout Cookies",
     "category": "Desserts and Sweets",
-    "subcategory": "Cookies"
+    "subcategory": "Cookies",
+    "sort_group": "Ginger and Molasses Cookies"
   },
   {
     "recipe_id": "272fd7ada892ee01",
     "recipe_number": 332,
     "title": "Buttermilk Blueberry Breakfast Cake",
     "category": "Desserts and Sweets",
-    "subcategory": "Cakes, Cheesecakes and Sweet Loaves"
+    "subcategory": "Cakes, Cheesecakes and Sweet Loaves",
+    "sort_group": "Blueberry Cakes"
   },
   {
     "recipe_id": "45c7ed829d6dc783",
     "recipe_number": 333,
     "title": "Cardamom Shortbread Cookies with Orange Glaze",
     "category": "Desserts and Sweets",
-    "subcategory": "Cookies"
+    "subcategory": "Cookies",
+    "sort_group": "Shortbread Cookies"
   },
   {
     "recipe_id": "417e15a77b4bb801",
@@ -2258,70 +2424,80 @@
     "recipe_number": 335,
     "title": "Carrot Bundt Cake with Cheesecake Swirl",
     "category": "Desserts and Sweets",
-    "subcategory": "Cakes, Cheesecakes and Sweet Loaves"
+    "subcategory": "Cakes, Cheesecakes and Sweet Loaves",
+    "sort_group": "Carrot Cakes"
   },
   {
     "recipe_id": "5c490a3acbecc931",
     "recipe_number": 336,
     "title": "Carrot Cake with Cream Cheese Frosting",
     "category": "Desserts and Sweets",
-    "subcategory": "Cakes, Cheesecakes and Sweet Loaves"
+    "subcategory": "Cakes, Cheesecakes and Sweet Loaves",
+    "sort_group": "Carrot Cakes"
   },
   {
     "recipe_id": "a5443a9d9bac3a47",
     "recipe_number": 337,
     "title": "Chai-Spiced Brown Butter Snickerdoodles",
     "category": "Desserts and Sweets",
-    "subcategory": "Cookies"
+    "subcategory": "Cookies",
+    "sort_group": "Snickerdoodles"
   },
   {
     "recipe_id": "1fcba1dab906dd80",
     "recipe_number": 338,
     "title": "Chewy Ginger Molasses Cookies",
     "category": "Desserts and Sweets",
-    "subcategory": "Cookies"
+    "subcategory": "Cookies",
+    "sort_group": "Ginger and Molasses Cookies"
   },
   {
     "recipe_id": "feb50c61f5c5cfae",
     "recipe_number": 339,
     "title": "Chewy Paleo Ginger Cookies",
     "category": "Desserts and Sweets",
-    "subcategory": "Cookies"
+    "subcategory": "Cookies",
+    "sort_group": "Ginger and Molasses Cookies"
   },
   {
     "recipe_id": "258a7267cf477b3c",
     "recipe_number": 340,
     "title": "Chewy Pumpkin Oatmeal Chocolate Chip Cookies",
     "category": "Desserts and Sweets",
-    "subcategory": "Cookies"
+    "subcategory": "Cookies",
+    "sort_group": "Oatmeal Cookies"
   },
   {
     "recipe_id": "45fcb03ee0dcb494",
     "recipe_number": 341,
     "title": "Chilled-Dough Snickerdoodles",
     "category": "Desserts and Sweets",
-    "subcategory": "Cookies"
+    "subcategory": "Cookies",
+    "sort_group": "Snickerdoodles"
   },
   {
     "recipe_id": "14398c52fec49cc7",
     "recipe_number": 342,
     "title": "Chilled-Dough White Chocolate Macadamia Nut Cookies",
     "category": "Desserts and Sweets",
-    "subcategory": "Cookies"
+    "subcategory": "Cookies",
+    "sort_group": "White Chocolate Macadamia Cookies"
   },
   {
     "recipe_id": "571db5851f8cfbec",
     "recipe_number": 343,
     "title": "Chocolate Chip Cookies",
     "category": "Desserts and Sweets",
-    "subcategory": "Cookies"
+    "subcategory": "Cookies",
+    "sort_group": "Chocolate Chip Cookies"
   },
   {
     "recipe_id": "fc25370e8aa6a66c",
     "recipe_number": 344,
     "title": "Chocolate Chip, Coconut, and Macadamia Nut Cookies",
     "category": "Desserts and Sweets",
-    "subcategory": "Cookies"
+    "subcategory": "Cookies",
+    "sort_group": "Chocolate Chip Cookies"
   },
   {
     "recipe_id": "e6149a96d181651c",
@@ -2335,7 +2511,8 @@
     "recipe_number": 346,
     "title": "Chocolate-Covered Strawberry Cheesecakes",
     "category": "Desserts and Sweets",
-    "subcategory": "Cakes, Cheesecakes and Sweet Loaves"
+    "subcategory": "Cakes, Cheesecakes and Sweet Loaves",
+    "sort_group": "Chocolate Cakes"
   },
   {
     "recipe_id": "df0be8a101667ea1",
@@ -2349,7 +2526,8 @@
     "recipe_number": 348,
     "title": "Chocolate-Orange Cheesecake Layer Cake",
     "category": "Desserts and Sweets",
-    "subcategory": "Cakes, Cheesecakes and Sweet Loaves"
+    "subcategory": "Cakes, Cheesecakes and Sweet Loaves",
+    "sort_group": "Chocolate Cakes"
   },
   {
     "recipe_id": "de05f557fbaf48a2",
@@ -2363,7 +2541,8 @@
     "recipe_number": 350,
     "title": "Classic Coffee Cake",
     "category": "Desserts and Sweets",
-    "subcategory": "Cakes, Cheesecakes and Sweet Loaves"
+    "subcategory": "Cakes, Cheesecakes and Sweet Loaves",
+    "sort_group": "Coffee Cakes"
   },
   {
     "recipe_id": "d3bdf09bcc820f74",
@@ -2377,14 +2556,16 @@
     "recipe_number": 352,
     "title": "Classic Thumbprint Cookies",
     "category": "Desserts and Sweets",
-    "subcategory": "Cookies"
+    "subcategory": "Cookies",
+    "sort_group": "Linzer and Thumbprint Cookies"
   },
   {
     "recipe_id": "ecf2f598b9810cbd",
     "recipe_number": 353,
     "title": "Cranberry Almond Oat Cookies",
     "category": "Desserts and Sweets",
-    "subcategory": "Cookies"
+    "subcategory": "Cookies",
+    "sort_group": "Oatmeal Cookies"
   },
   {
     "recipe_id": "0ec5d058b9e17025",
@@ -2405,7 +2586,8 @@
     "recipe_number": 356,
     "title": "Cranberry-Orange Cookies",
     "category": "Desserts and Sweets",
-    "subcategory": "Cookies"
+    "subcategory": "Cookies",
+    "sort_group": "Citrus Cookies"
   },
   {
     "recipe_id": "cea847988ebdede8",
@@ -2419,84 +2601,96 @@
     "recipe_number": 358,
     "title": "Creamy Peach Ice Cream",
     "category": "Desserts and Sweets",
-    "subcategory": "Frozen and Creamy Desserts"
+    "subcategory": "Frozen and Creamy Desserts",
+    "sort_group": "Ice Cream"
   },
   {
     "recipe_id": "fb521342618eb55d",
     "recipe_number": 359,
     "title": "Creme Brulee",
     "category": "Desserts and Sweets",
-    "subcategory": "Frozen and Creamy Desserts"
+    "subcategory": "Frozen and Creamy Desserts",
+    "sort_group": "Creme Brulee"
   },
   {
     "recipe_id": "9a402ff239206c41",
     "recipe_number": 360,
     "title": "Crunchy English Toffee",
     "category": "Desserts and Sweets",
-    "subcategory": "Bars, Brownies and Confections"
+    "subcategory": "Bars, Brownies and Confections",
+    "sort_group": "Toffee"
   },
   {
     "recipe_id": "425054a355866e0f",
     "recipe_number": 361,
     "title": "Cuban Sugar Cookies",
     "category": "Desserts and Sweets",
-    "subcategory": "Cookies"
+    "subcategory": "Cookies",
+    "sort_group": "Sugar Cookies"
   },
   {
     "recipe_id": "49e6ca8c0b2e7f2c",
     "recipe_number": 362,
     "title": "Cut-Out Sugar Cookies",
     "category": "Desserts and Sweets",
-    "subcategory": "Cookies"
+    "subcategory": "Cookies",
+    "sort_group": "Sugar Cookies"
   },
   {
     "recipe_id": "22798d00eacd75dd",
     "recipe_number": 363,
     "title": "Dark Chocolate-Orange Slice-and-Bake Cookies",
     "category": "Desserts and Sweets",
-    "subcategory": "Cookies"
+    "subcategory": "Cookies",
+    "sort_group": "Citrus Cookies"
   },
   {
     "recipe_id": "f2ff8edc4b92d1db",
     "recipe_number": 364,
     "title": "Death by Chocolate Cake",
     "category": "Desserts and Sweets",
-    "subcategory": "Cakes, Cheesecakes and Sweet Loaves"
+    "subcategory": "Cakes, Cheesecakes and Sweet Loaves",
+    "sort_group": "Chocolate Cakes"
   },
   {
     "recipe_id": "7a84db52901e0a5d",
     "recipe_number": 365,
     "title": "Disneyland-Style Churro Toffee",
     "category": "Desserts and Sweets",
-    "subcategory": "Bars, Brownies and Confections"
+    "subcategory": "Bars, Brownies and Confections",
+    "sort_group": "Toffee"
   },
   {
     "recipe_id": "a03cb1d3dd07afce",
     "recipe_number": 366,
     "title": "Dutch Apple Crumble Pie",
     "category": "Desserts and Sweets",
-    "subcategory": "Pies, Tarts and Crisps"
+    "subcategory": "Pies, Tarts and Crisps",
+    "sort_group": "Apple Pies and Tarts"
   },
   {
     "recipe_id": "8650e4c42c8c6fa7",
     "recipe_number": 367,
     "title": "Dutch Apple Pie",
     "category": "Desserts and Sweets",
-    "subcategory": "Pies, Tarts and Crisps"
+    "subcategory": "Pies, Tarts and Crisps",
+    "sort_group": "Apple Pies and Tarts"
   },
   {
     "recipe_id": "38d0adbbcae82bd9",
     "recipe_number": 368,
     "title": "Flourless Peanut Butter Oatmeal Chocolate Chip Cookies",
     "category": "Desserts and Sweets",
-    "subcategory": "Cookies"
+    "subcategory": "Cookies",
+    "sort_group": "Oatmeal Cookies"
   },
   {
     "recipe_id": "4450a16e9d46ea51",
     "recipe_number": 369,
     "title": "French Apple Tart",
     "category": "Desserts and Sweets",
-    "subcategory": "Pies, Tarts and Crisps"
+    "subcategory": "Pies, Tarts and Crisps",
+    "sort_group": "Apple Pies and Tarts"
   },
   {
     "recipe_id": "832c75550b7c027c",
@@ -2510,7 +2704,8 @@
     "recipe_number": 371,
     "title": "Frosted Chai Spice Sugar Cookies",
     "category": "Desserts and Sweets",
-    "subcategory": "Cookies"
+    "subcategory": "Cookies",
+    "sort_group": "Sugar Cookies"
   },
   {
     "recipe_id": "f495615cf5a4aab7",
@@ -2524,21 +2719,24 @@
     "recipe_number": 373,
     "title": "Ginger Spice Cookies",
     "category": "Desserts and Sweets",
-    "subcategory": "Cookies"
+    "subcategory": "Cookies",
+    "sort_group": "Ginger and Molasses Cookies"
   },
   {
     "recipe_id": "45fd39a18769d57a",
     "recipe_number": 374,
     "title": "Gingerbread Men",
     "category": "Desserts and Sweets",
-    "subcategory": "Cookies"
+    "subcategory": "Cookies",
+    "sort_group": "Ginger and Molasses Cookies"
   },
   {
     "recipe_id": "fc616115963f530b",
     "recipe_number": 375,
     "title": "Gluten-Free Fudge Brownies",
     "category": "Desserts and Sweets",
-    "subcategory": "Bars, Brownies and Confections"
+    "subcategory": "Bars, Brownies and Confections",
+    "sort_group": "Brownies"
   },
   {
     "recipe_id": "db8ae31434a834ab",
@@ -2552,98 +2750,112 @@
     "recipe_number": 377,
     "title": "Homemade Pumpkin Pie",
     "category": "Desserts and Sweets",
-    "subcategory": "Pies, Tarts and Crisps"
+    "subcategory": "Pies, Tarts and Crisps",
+    "sort_group": "Pumpkin Pies"
   },
   {
     "recipe_id": "610cd763050e2766",
     "recipe_number": 378,
     "title": "Iced Oatmeal Cookies",
     "category": "Desserts and Sweets",
-    "subcategory": "Cookies"
+    "subcategory": "Cookies",
+    "sort_group": "Oatmeal Cookies"
   },
   {
     "recipe_id": "f88bbfc51aa8a083",
     "recipe_number": 379,
     "title": "Lemon Bars with Vanilla Shortbread",
     "category": "Desserts and Sweets",
-    "subcategory": "Cookies"
+    "subcategory": "Cookies",
+    "sort_group": "Shortbread Cookies"
   },
   {
     "recipe_id": "d93602f6665b99b7",
     "recipe_number": 380,
     "title": "Lemon Basil Shortbread Cookies",
     "category": "Desserts and Sweets",
-    "subcategory": "Cookies"
+    "subcategory": "Cookies",
+    "sort_group": "Shortbread Cookies"
   },
   {
     "recipe_id": "417367c19a6d58b5",
     "recipe_number": 381,
     "title": "Lemon Cheesecake Bars",
     "category": "Desserts and Sweets",
-    "subcategory": "Bars, Brownies and Confections"
+    "subcategory": "Bars, Brownies and Confections",
+    "sort_group": "Cheesecake Bars"
   },
   {
     "recipe_id": "849d21f5db1acdfe",
     "recipe_number": 382,
     "title": "Lemon Cookies",
     "category": "Desserts and Sweets",
-    "subcategory": "Cookies"
+    "subcategory": "Cookies",
+    "sort_group": "Citrus Cookies"
   },
   {
     "recipe_id": "33571ddd5d01e0ea",
     "recipe_number": 383,
     "title": "Lemon Cream Cheese Coffee Cake",
     "category": "Desserts and Sweets",
-    "subcategory": "Cakes, Cheesecakes and Sweet Loaves"
+    "subcategory": "Cakes, Cheesecakes and Sweet Loaves",
+    "sort_group": "Coffee Cakes"
   },
   {
     "recipe_id": "beb870f77a577c0a",
     "recipe_number": 384,
     "title": "Lemon Texas Sheet Cake",
     "category": "Desserts and Sweets",
-    "subcategory": "Cakes, Cheesecakes and Sweet Loaves"
+    "subcategory": "Cakes, Cheesecakes and Sweet Loaves",
+    "sort_group": "Lemon Cakes"
   },
   {
     "recipe_id": "11100860cc0dff4e",
     "recipe_number": 385,
     "title": "Lemon White Chocolate Chip Cookies",
     "category": "Desserts and Sweets",
-    "subcategory": "Cookies"
+    "subcategory": "Cookies",
+    "sort_group": "Chocolate Chip Cookies"
   },
   {
     "recipe_id": "14b735873f55951b",
     "recipe_number": 386,
     "title": "Lemon-Blueberry Layer Cake",
     "category": "Desserts and Sweets",
-    "subcategory": "Cakes, Cheesecakes and Sweet Loaves"
+    "subcategory": "Cakes, Cheesecakes and Sweet Loaves",
+    "sort_group": "Blueberry Cakes"
   },
   {
     "recipe_id": "d8bf9e9a98f27c7b",
     "recipe_number": 387,
     "title": "Linzer Cookies",
     "category": "Desserts and Sweets",
-    "subcategory": "Cookies"
+    "subcategory": "Cookies",
+    "sort_group": "Linzer and Thumbprint Cookies"
   },
   {
     "recipe_id": "8d89e68ea9460373",
     "recipe_number": 388,
     "title": "Macadamia Nut and Chocolate Chip Cookies with Coconut",
     "category": "Desserts and Sweets",
-    "subcategory": "Cookies"
+    "subcategory": "Cookies",
+    "sort_group": "Chocolate Chip Cookies"
   },
   {
     "recipe_id": "69288be61d416b7f",
     "recipe_number": 389,
     "title": "Maple Pecan Pie Bars",
     "category": "Desserts and Sweets",
-    "subcategory": "Bars, Brownies and Confections"
+    "subcategory": "Bars, Brownies and Confections",
+    "sort_group": "Pie Bars"
   },
   {
     "recipe_id": "99d7c2c19a3e6bb5",
     "recipe_number": 390,
     "title": "Master Chocolate Chip Cookies",
     "category": "Desserts and Sweets",
-    "subcategory": "Cookies"
+    "subcategory": "Cookies",
+    "sort_group": "Chocolate Chip Cookies"
   },
   {
     "recipe_id": "5dfc54322043f5b2",
@@ -2657,70 +2869,80 @@
     "recipe_number": 392,
     "title": "Meyer Lemon Creme Brulee",
     "category": "Desserts and Sweets",
-    "subcategory": "Frozen and Creamy Desserts"
+    "subcategory": "Frozen and Creamy Desserts",
+    "sort_group": "Creme Brulee"
   },
   {
     "recipe_id": "7ba7598c1c1c13da",
     "recipe_number": 393,
     "title": "Mocha Chocolate Icebox Cake",
     "category": "Desserts and Sweets",
-    "subcategory": "Cakes, Cheesecakes and Sweet Loaves"
+    "subcategory": "Cakes, Cheesecakes and Sweet Loaves",
+    "sort_group": "Chocolate Cakes"
   },
   {
     "recipe_id": "de04ecee62fa0cfe",
     "recipe_number": 394,
     "title": "Moist Lemon Cake",
     "category": "Desserts and Sweets",
-    "subcategory": "Cakes, Cheesecakes and Sweet Loaves"
+    "subcategory": "Cakes, Cheesecakes and Sweet Loaves",
+    "sort_group": "Lemon Cakes"
   },
   {
     "recipe_id": "1af74b5a39fb2f43",
     "recipe_number": 395,
     "title": "Molasses and Oil Gingerbread Cutout Cookies",
     "category": "Desserts and Sweets",
-    "subcategory": "Cookies"
+    "subcategory": "Cookies",
+    "sort_group": "Ginger and Molasses Cookies"
   },
   {
     "recipe_id": "0964fa75815ebcb2",
     "recipe_number": 396,
     "title": "Nanny's Chocolate Fudge Brownie Cake",
     "category": "Desserts and Sweets",
-    "subcategory": "Cakes, Cheesecakes and Sweet Loaves"
+    "subcategory": "Cakes, Cheesecakes and Sweet Loaves",
+    "sort_group": "Chocolate Cakes"
   },
   {
     "recipe_id": "da48934e0f8a08bb",
     "recipe_number": 397,
     "title": "No-Chill Snickerdoodles",
     "category": "Desserts and Sweets",
-    "subcategory": "Cookies"
+    "subcategory": "Cookies",
+    "sort_group": "Snickerdoodles"
   },
   {
     "recipe_id": "e47fd704cd74f81a",
     "recipe_number": 398,
     "title": "No-Chill White Chocolate Macadamia Nut Cookies",
     "category": "Desserts and Sweets",
-    "subcategory": "Cookies"
+    "subcategory": "Cookies",
+    "sort_group": "White Chocolate Macadamia Cookies"
   },
   {
     "recipe_id": "b690dfd5569da242",
     "recipe_number": 399,
     "title": "Nutella-Stuffed Brown Butter Chocolate Chip Cookies with Sea Salt",
     "category": "Desserts and Sweets",
-    "subcategory": "Cookies"
+    "subcategory": "Cookies",
+    "sort_group": "Chocolate Chip Cookies"
   },
   {
     "recipe_id": "e66f850a75b18072",
     "recipe_number": 400,
     "title": "Oatmeal Raisin Cookies",
     "category": "Desserts and Sweets",
-    "subcategory": "Cookies"
+    "subcategory": "Cookies",
+    "sort_group": "Oatmeal Cookies"
   },
   {
     "recipe_id": "278034e1490ef711",
     "recipe_number": 401,
     "title": "Oatmeal, Cranberry, and Chocolate Chunk Cookies",
     "category": "Desserts and Sweets",
-    "subcategory": "Cookies"
+    "subcategory": "Cookies",
+    "sort_group": "Oatmeal Cookies"
   },
   {
     "recipe_id": "7478081b23a6ed80",
@@ -2734,14 +2956,16 @@
     "recipe_number": 403,
     "title": "Orange Blossom Cookies",
     "category": "Desserts and Sweets",
-    "subcategory": "Cookies"
+    "subcategory": "Cookies",
+    "sort_group": "Citrus Cookies"
   },
   {
     "recipe_id": "5614d85c5b8669eb",
     "recipe_number": 404,
     "title": "Orange, Lemon, and Lime Cookies",
     "category": "Desserts and Sweets",
-    "subcategory": "Cookies"
+    "subcategory": "Cookies",
+    "sort_group": "Citrus Cookies"
   },
   {
     "recipe_id": "9f51d3bb81d579be",
@@ -2755,7 +2979,8 @@
     "recipe_number": 406,
     "title": "Paleo Coconut Flour Chocolate Chip Cookies",
     "category": "Desserts and Sweets",
-    "subcategory": "Cookies"
+    "subcategory": "Cookies",
+    "sort_group": "Chocolate Chip Cookies"
   },
   {
     "recipe_id": "9bf6a54df3159d4a",
@@ -2769,49 +2994,56 @@
     "recipe_number": 408,
     "title": "Peanut Butter Chocolate Chip Cookies with Sea Salt",
     "category": "Desserts and Sweets",
-    "subcategory": "Cookies"
+    "subcategory": "Cookies",
+    "sort_group": "Peanut Butter Cookies"
   },
   {
     "recipe_id": "f5a71117189e369a",
     "recipe_number": 409,
     "title": "Peanut Butter Sandwich Cookies with Nutella-Marshmallow Cream",
     "category": "Desserts and Sweets",
-    "subcategory": "Cookies"
+    "subcategory": "Cookies",
+    "sort_group": "Peanut Butter Cookies"
   },
   {
     "recipe_id": "0d72fbee10d99333",
     "recipe_number": 410,
     "title": "Pecan Praline Pumpkin Pie",
     "category": "Desserts and Sweets",
-    "subcategory": "Pies, Tarts and Crisps"
+    "subcategory": "Pies, Tarts and Crisps",
+    "sort_group": "Pumpkin Pies"
   },
   {
     "recipe_id": "8bf7417f67bcc80d",
     "recipe_number": 411,
     "title": "Peppermint Ice Cream",
     "category": "Desserts and Sweets",
-    "subcategory": "Frozen and Creamy Desserts"
+    "subcategory": "Frozen and Creamy Desserts",
+    "sort_group": "Ice Cream"
   },
   {
     "recipe_id": "a777df7d7c33db26",
     "recipe_number": 412,
     "title": "Pumpkin Cheesecake Bars",
     "category": "Desserts and Sweets",
-    "subcategory": "Bars, Brownies and Confections"
+    "subcategory": "Bars, Brownies and Confections",
+    "sort_group": "Cheesecake Bars"
   },
   {
     "recipe_id": "ef5ad527a4332861",
     "recipe_number": 413,
     "title": "Pumpkin Peanut Butter Chocolate Chip Cookies",
     "category": "Desserts and Sweets",
-    "subcategory": "Cookies"
+    "subcategory": "Cookies",
+    "sort_group": "Peanut Butter Cookies"
   },
   {
     "recipe_id": "2d1b6e034dfbf634",
     "recipe_number": 414,
     "title": "Raspberry Shortbread Crumble Cookies",
     "category": "Desserts and Sweets",
-    "subcategory": "Cookies"
+    "subcategory": "Cookies",
+    "sort_group": "Shortbread Cookies"
   },
   {
     "recipe_id": "31aeba08e0ec43a6",
@@ -2825,14 +3057,16 @@
     "recipe_number": 416,
     "title": "Roasted Walnut Linzer Cookies",
     "category": "Desserts and Sweets",
-    "subcategory": "Cookies"
+    "subcategory": "Cookies",
+    "sort_group": "Linzer and Thumbprint Cookies"
   },
   {
     "recipe_id": "36544ab4ebb0dca5",
     "recipe_number": 417,
     "title": "Salted Caramel Apple Pie Bars",
     "category": "Desserts and Sweets",
-    "subcategory": "Bars, Brownies and Confections"
+    "subcategory": "Bars, Brownies and Confections",
+    "sort_group": "Pie Bars"
   },
   {
     "recipe_id": "9247f3a9c87f260c",
@@ -2846,7 +3080,8 @@
     "recipe_number": 419,
     "title": "Skillet Almond Shortbread",
     "category": "Desserts and Sweets",
-    "subcategory": "Cookies"
+    "subcategory": "Cookies",
+    "sort_group": "Shortbread Cookies"
   },
   {
     "recipe_id": "b55be7621982798c",
@@ -2867,21 +3102,24 @@
     "recipe_number": 422,
     "title": "Soft and Chewy Chocolate Chip Cookies",
     "category": "Desserts and Sweets",
-    "subcategory": "Cookies"
+    "subcategory": "Cookies",
+    "sort_group": "Chocolate Chip Cookies"
   },
   {
     "recipe_id": "c4b54580de0609c3",
     "recipe_number": 423,
     "title": "Soft and Chewy Ginger Molasses Cookies",
     "category": "Desserts and Sweets",
-    "subcategory": "Cookies"
+    "subcategory": "Cookies",
+    "sort_group": "Ginger and Molasses Cookies"
   },
   {
     "recipe_id": "5baf35baec077a9f",
     "recipe_number": 424,
     "title": "Soft and Chewy Molasses Cookies",
     "category": "Desserts and Sweets",
-    "subcategory": "Cookies"
+    "subcategory": "Cookies",
+    "sort_group": "Ginger and Molasses Cookies"
   },
   {
     "recipe_id": "a7376026d7d50dab",
@@ -2895,63 +3133,72 @@
     "recipe_number": 426,
     "title": "Soft Cut-Out Sugar Cookies",
     "category": "Desserts and Sweets",
-    "subcategory": "Cookies"
+    "subcategory": "Cookies",
+    "sort_group": "Sugar Cookies"
   },
   {
     "recipe_id": "5202ded4ea43771b",
     "recipe_number": 427,
     "title": "Soft Gingerbread Cutout Cookies",
     "category": "Desserts and Sweets",
-    "subcategory": "Cookies"
+    "subcategory": "Cookies",
+    "sort_group": "Ginger and Molasses Cookies"
   },
   {
     "recipe_id": "d9ddd4b812374b8c",
     "recipe_number": 428,
     "title": "Soft Glazed Gingerbread Drop Cookies",
     "category": "Desserts and Sweets",
-    "subcategory": "Cookies"
+    "subcategory": "Cookies",
+    "sort_group": "Ginger and Molasses Cookies"
   },
   {
     "recipe_id": "f88fa4e1e0af37d4",
     "recipe_number": 429,
     "title": "Soft-Baked Gingersnap Cookies",
     "category": "Desserts and Sweets",
-    "subcategory": "Cookies"
+    "subcategory": "Cookies",
+    "sort_group": "Ginger and Molasses Cookies"
   },
   {
     "recipe_id": "b5dddd4aa7ac3c03",
     "recipe_number": 430,
     "title": "Sour Cream Coffee Cake with Orange and Chocolate",
     "category": "Desserts and Sweets",
-    "subcategory": "Cakes, Cheesecakes and Sweet Loaves"
+    "subcategory": "Cakes, Cheesecakes and Sweet Loaves",
+    "sort_group": "Coffee Cakes"
   },
   {
     "recipe_id": "961ff28197383c18",
     "recipe_number": 431,
     "title": "Strawberry-Rhubarb Crisp",
     "category": "Desserts and Sweets",
-    "subcategory": "Pies, Tarts and Crisps"
+    "subcategory": "Pies, Tarts and Crisps",
+    "sort_group": "Strawberry-Rhubarb Desserts"
   },
   {
     "recipe_id": "73718d45ff65e371",
     "recipe_number": 432,
     "title": "Strawberry-Rhubarb Pie",
     "category": "Desserts and Sweets",
-    "subcategory": "Pies, Tarts and Crisps"
+    "subcategory": "Pies, Tarts and Crisps",
+    "sort_group": "Strawberry-Rhubarb Desserts"
   },
   {
     "recipe_id": "83e5214adf6449e3",
     "recipe_number": 433,
     "title": "Thick and Chewy White Chocolate Macadamia Nut Cookies",
     "category": "Desserts and Sweets",
-    "subcategory": "Cookies"
+    "subcategory": "Cookies",
+    "sort_group": "White Chocolate Macadamia Cookies"
   },
   {
     "recipe_id": "995dd9b7a0285e58",
     "recipe_number": 434,
     "title": "Thumbprint Cookies",
     "category": "Desserts and Sweets",
-    "subcategory": "Cookies"
+    "subcategory": "Cookies",
+    "sort_group": "Linzer and Thumbprint Cookies"
   },
   {
     "recipe_id": "bae9525dcf87d185",
@@ -2965,21 +3212,24 @@
     "recipe_number": 436,
     "title": "Vegan Almond Cranberry Oatmeal Cookies",
     "category": "Desserts and Sweets",
-    "subcategory": "Cookies"
+    "subcategory": "Cookies",
+    "sort_group": "Oatmeal Cookies"
   },
   {
     "recipe_id": "7a3c7177442a1c82",
     "recipe_number": 437,
     "title": "White Chocolate Chip Cookies",
     "category": "Desserts and Sweets",
-    "subcategory": "Cookies"
+    "subcategory": "Cookies",
+    "sort_group": "Chocolate Chip Cookies"
   },
   {
     "recipe_id": "acbd4f0eb7615d8d",
     "recipe_number": 438,
     "title": "Zucchini Brownies",
     "category": "Desserts and Sweets",
-    "subcategory": "Bars, Brownies and Confections"
+    "subcategory": "Bars, Brownies and Confections",
+    "sort_group": "Brownies"
   },
   {
     "recipe_id": "8aa73967fd40ab21",
@@ -2993,14 +3243,16 @@
     "recipe_number": 440,
     "title": "Homemade Ranch Dressing",
     "category": "Sauces and Drinks",
-    "subcategory": null
+    "subcategory": null,
+    "sort_group": "Ranch Dressing"
   },
   {
     "recipe_id": "430d15f411fa9323",
     "recipe_number": 441,
     "title": "Homemade Ranch Salad Dressing",
     "category": "Sauces and Drinks",
-    "subcategory": null
+    "subcategory": null,
+    "sort_group": "Ranch Dressing"
   },
   {
     "recipe_id": "fad096462c3062df",

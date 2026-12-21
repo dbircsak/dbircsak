@@ -8,6 +8,31 @@ import render_recipes
 
 
 class RenderTests(unittest.TestCase):
+    def test_sort_groups_order_recipes_without_printing_group_labels(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            titles = [('a', 'Apple Pancakes', 'Pancakes'), ('b', 'Berry French Toast', 'French Toast'),
+                      ('c', 'Zesty Pancakes', 'Pancakes'), ('d', 'Cinnamon French Toast', 'French Toast')]
+            recipes = [{'recipe_id': rid, 'title': title, 'ingredients': []} for rid, title, _ in titles]
+            drafts = [{'recipe_id': rid, 'directions': ['Mix.']} for rid, _, _ in titles]
+            assignments = {rid: 'Breakfast and Brunch' for rid, _, _ in titles}
+            groups = [{'recipe_id': rid, 'category': 'Breakfast and Brunch',
+                       'subcategory': 'Breakfast Favorites', 'sort_group': group} for rid, _, group in titles]
+            for name, value in [('standardized_recipes.json', recipes), ('recipe_drafts.json', drafts),
+                                ('recipe_sections.json', assignments), ('recipe_subcategory_assignments.json', groups)]:
+                (root / name).write_text(json.dumps(value), encoding='utf-8')
+            for fmt in ('text', 'markdown', 'json'):
+                output = root / (fmt + '.out')
+                render_recipes.render(root, output, output_format=fmt, include_qr=False)
+                text = output.read_text(encoding='utf-8')
+                self.assertLess(text.index('Berry French Toast'), text.index('Cinnamon French Toast'))
+                self.assertLess(text.index('Cinnamon French Toast'), text.index('Apple Pancakes'))
+                self.assertLess(text.index('Apple Pancakes'), text.index('Zesty Pancakes'))
+                self.assertNotIn('sort_group', text)
+            render_recipes.render(root, root / 'sample.json', output_format='json', per_category=2)
+            selected = json.loads((root / 'sample.json').read_text(encoding='utf-8'))['sections'][0]['recipes']
+            self.assertEqual([recipe['title'] for recipe in selected], ['Berry French Toast', 'Cinnamon French Toast'])
+
     def test_per_category_limits_all_formats(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
@@ -31,7 +56,7 @@ class RenderTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 render_recipes.render(root, root / 'invalid', per_category=0)
 
-    def test_recipe_separator_appears_before_heading(self):
+    def test_recipe_heading_has_no_separator(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
             (root / 'standardized_recipes.json').write_text(json.dumps([{'recipe_id': 'one', 'title': 'Soup', 'ingredients': []}]), encoding='utf-8')
@@ -40,7 +65,8 @@ class RenderTests(unittest.TestCase):
                 output = root / (fmt + '.out')
                 render_recipes.render(root, output, output_format=fmt, include_qr=False)
                 text = output.read_text(encoding='utf-8')
-                self.assertRegex(text, r'---\n\n(?:## )?Soup\n')
+                self.assertNotIn('---\n\nSoup', text)
+                self.assertNotIn('---\n\n## Soup', text)
 
     def test_corrected_ingredient_fractions_are_ascii_in_all_formats(self):
         with tempfile.TemporaryDirectory() as tmp:
@@ -230,7 +256,7 @@ class RenderTests(unittest.TestCase):
             self.assertIn('[Main Dishes](#main-dishes)', output)
             self.assertLess(output.index('## Alfredo'), output.index('## Ziti'))
             self.assertLess(output.index('# Main Dishes'), output.index('# Desserts and Sweets'))
-            self.assertIn('# Other\n\n---\n\n## New Recipe', output)
+            self.assertIn('# Other\n\n## New Recipe', output)
             for recipe in recipes:
                 self.assertEqual(output.count('## ' + recipe['title'] + '\n'), 1)
 

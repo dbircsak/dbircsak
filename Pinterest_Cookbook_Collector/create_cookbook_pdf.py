@@ -21,7 +21,7 @@ from reportlab.lib.units import inch
 from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.ttfonts import TTFont
 from reportlab.lib.utils import ImageReader
-from reportlab.platypus import Flowable, HRFlowable, KeepTogether, PageBreak, Paragraph, SimpleDocTemplate, Spacer, Table, TableStyle
+from reportlab.platypus import Flowable, KeepTogether, PageBreak, Paragraph, SimpleDocTemplate, Spacer, Table, TableStyle
 from reportlab.platypus.flowables import ImageAndFlowables
 from reportlab.platypus.tableofcontents import TableOfContents
 
@@ -29,6 +29,18 @@ import render_recipes
 import inventory_images
 
 DEFAULT_COVER = Path(__file__).resolve().parent / 'assets' / 'cookbook_cover.png'
+SIDEBAR_COLORS = {
+    'Breakfast and Brunch': ('#65733d', '#4c5c2d'),
+    'Appetizers and Snacks': ('#8a4e35', '#6d3b2b'),
+    'Soups and Stews': ('#8a6138', '#684a2a'),
+    'Salads': ('#3d705a', '#2d5745'),
+    'Main Dishes': ('#3e6276', '#2e4c5d'),
+    'Sides': ('#766744', '#594d32'),
+    'Breads': ('#805b47', '#634434'),
+    'Desserts and Sweets': ('#815369', '#633e50'),
+    'Sauces and Drinks': ('#546b78', '#3d515d'),
+    'Other': ('#62676a', '#484e50'),
+}
 COVER_VERSES = (
     ('Ecclesiastes 3:13', 'Moreover, that every person who eats and drinks sees good in all his labor - this is the gift of God.'),
     ('1 Corinthians 10:31', 'Therefore, whether you eat or drink, or whatever you do, do all things for the glory of God.'),
@@ -49,8 +61,8 @@ def make_styles():
         'subtitle': ParagraphStyle('BookSubtitle', fontName='Cookbook', fontSize=11, leading=16, alignment=TA_CENTER, textColor=colors.HexColor('#5e6858')),
         'section': ParagraphStyle('BookSection', fontName='Cookbook-Bold', fontSize=21, leading=27, textColor=colors.HexColor('#3c4437'), spaceAfter=16, keepWithNext=True),
         'subsection': ParagraphStyle('BookSubsection', fontName='Cookbook-Bold', fontSize=15, leading=20, textColor=colors.HexColor('#607052'), spaceBefore=12, spaceAfter=10, keepWithNext=True),
-        'recipe': ParagraphStyle('BookRecipe', fontName='Cookbook-Bold', fontSize=17, leading=22, textColor=colors.HexColor('#273126'), spaceAfter=8, keepWithNext=True),
-        'label': ParagraphStyle('BookLabel', fontName='Cookbook-Bold', fontSize=10.5, leading=14, textColor=colors.HexColor('#536449'), spaceBefore=10, spaceAfter=4, keepWithNext=True),
+        'recipe': ParagraphStyle('BookRecipe', fontName='Times-Bold', fontSize=20, leading=24, textColor=colors.HexColor('#273126'), spaceAfter=8, keepWithNext=True),
+        'label': ParagraphStyle('BookLabel', fontName='Cookbook-Bold', fontSize=10.5, leading=15, textColor=colors.HexColor('#244e61'), backColor=colors.HexColor('#e0ebed'), borderPadding=3, spaceBefore=10, spaceAfter=5, keepWithNext=True),
         'ingredient_group': ParagraphStyle('BookIngredientGroup', fontName='Cookbook-Bold', fontSize=10.5, leading=14, textColor=colors.HexColor('#3f6370'), spaceBefore=10, spaceAfter=4, keepWithNext=True),
         'review': ParagraphStyle('BookReview', fontName='Cookbook-Bold', fontSize=10.5, leading=14, textColor=colors.HexColor('#9b482d'), spaceBefore=10, spaceAfter=4, keepWithNext=True),
         'body': ParagraphStyle('BookBody', fontName='Cookbook', fontSize=10, leading=14, spaceAfter=4, splitLongWords=True),
@@ -64,12 +76,17 @@ def make_styles():
     }
 
 
-class TocHeading(Paragraph):
+class TocHeading(Flowable):
     def __init__(self, text, style, level, key):
-        super().__init__(escape(text), style)
+        super().__init__()
+        self.width = self.height = 0
+        self.keepWithNext = True
         self.toc_text = text
         self.toc_level = level
         self.bookmark = key
+
+    def draw(self):
+        pass
 
 
 def progress(message):
@@ -95,9 +112,27 @@ class CookbookDocument(ProgressDocument):
     def __init__(self, *args, **kwargs):
         super().__init__(*args, **kwargs)
         self.recipe_pages = {}
+        self.sidebar_category = None
+        self.sidebar_subcategory = None
+
+    def beforeDocument(self):
+        super().beforeDocument()
+        self.sidebar_category = None
+        self.sidebar_subcategory = None
+        self.recipe_pages = {}
+
+    def afterPage(self):
+        if self.sidebar_category:
+            draw_sidebar(self.canv, self.sidebar_category, self.sidebar_subcategory, self.page)
+        super().afterPage()
 
     def afterFlowable(self, flowable):
         if isinstance(flowable, TocHeading):
+            if flowable.toc_level == 0:
+                self.sidebar_category = flowable.toc_text
+                self.sidebar_subcategory = None
+            else:
+                self.sidebar_subcategory = flowable.toc_text
             self.canv.bookmarkPage(flowable.bookmark)
             self.notify('TOCEntry', (flowable.toc_level, flowable.toc_text, self.page, flowable.bookmark))
         elif isinstance(flowable, RecipeHeading):
@@ -362,8 +397,7 @@ def source_block(recipe, styles, with_qr):
 
 
 def recipe_flowables(recipe, styles, with_qr, photo_path=None):
-    flow = [HRFlowable(width='100%', thickness=0.6, color=colors.HexColor('#a5ada0'), spaceBefore=5, spaceAfter=8),
-            RecipeHeading(recipe, styles['recipe'])]
+    flow = [RecipeHeading(recipe, styles['recipe'])]
     if recipe.get('introduction'):
         flow.append(Paragraph(escape(recipe['introduction']), styles['body']))
     details = [label + ' ' + str(recipe[key]) for key, label in [('prep_time', 'Prep'), ('cook_time', 'Cook'), ('total_time', 'Total')] if recipe.get(key)]
@@ -407,6 +441,35 @@ def draw_footer(canvas, document):
     canvas.setFont('Cookbook', 8)
     canvas.setFillColor(colors.HexColor('#6b7569'))
     canvas.drawRightString(letter[0] - document.rightMargin, 0.42 * inch, str(document.page))
+    canvas.restoreState()
+
+
+def draw_sidebar(canvas, category, subcategory, page_number):
+    canvas.saveState()
+    width = 30
+    x = 8 if page_number % 2 == 0 else letter[0] - 8 - width
+    category_color, subcategory_color = SIDEBAR_COLORS.get(category, SIDEBAR_COLORS['Other'])
+    canvas.setFillColor(colors.HexColor(category_color))
+    canvas.rect(x, 0, width, letter[1], stroke=0, fill=1)
+
+    def vertical_label(text, bottom, height, background):
+        canvas.setFillColor(colors.HexColor(background))
+        canvas.rect(x, bottom, width, height, stroke=0, fill=1)
+        text = render_recipes.ascii_text(text).upper()
+        font_size = min(9, 9 * (height - 20) / max(pdfmetrics.stringWidth(text, 'Cookbook-Bold', 9), 1))
+        canvas.saveState()
+        canvas.translate(x + width / 2 + font_size * .35, bottom + height / 2)
+        canvas.rotate(90)
+        canvas.setFillColor(colors.white)
+        canvas.setFont('Cookbook-Bold', font_size)
+        canvas.drawCentredString(0, 0, text)
+        canvas.restoreState()
+
+    if subcategory:
+        vertical_label(category, letter[1] / 2, letter[1] / 2, category_color)
+        vertical_label(subcategory, 0, letter[1] / 2, subcategory_color)
+    else:
+        vertical_label(category, 0, letter[1], category_color)
     canvas.restoreState()
 
 
@@ -483,7 +546,7 @@ def create_pdf(root, output, with_qr=True, image_root=None, lookup_output=None, 
         raise ValueError('Cookbook and picture lookup must have different output paths')
     output.parent.mkdir(parents=True, exist_ok=True)
     temp_pdf = output.with_name(output.name + '.tmp')
-    document = CookbookDocument(str(temp_pdf), pagesize=letter, leftMargin=.55 * inch, rightMargin=.55 * inch, topMargin=.5 * inch, bottomMargin=.5 * inch, title='Cookbook', progress_label='Cookbook PDF')
+    document = CookbookDocument(str(temp_pdf), pagesize=letter, leftMargin=.8 * inch, rightMargin=.8 * inch, topMargin=.5 * inch, bottomMargin=.5 * inch, title='Cookbook', progress_label='Cookbook PDF')
     toc = TableOfContents()
     toc.levelStyles = [styles['toc0'], styles['toc1']]
     story = [Spacer(1, 1), PageBreak(), Paragraph('Contents', styles['section']), toc]
@@ -491,17 +554,22 @@ def create_pdf(root, output, with_qr=True, image_root=None, lookup_output=None, 
     prepared = 0
     progress(f'Preparing {recipe_total} recipes and their pictures...')
     for section_number, section in enumerate(data['sections']):
-        # The first section starts after the contents; later sections can share a page.
-        story.append(PageBreak() if section_number == 0 else Spacer(1, 14))
+        story.append(PageBreak())
         section_name = section['name']
         key = 's-' + hashlib.sha256(section_name.encode('utf-8')).hexdigest()[:16]
         story.append(TocHeading(section_name, styles['section'], 0, key))
+        has_subcategories = any(recipe.get('subcategory') for recipe in section['recipes'])
         previous = object()
         for recipe in section['recipes']:
             subcategory = recipe.get('subcategory')
-            if subcategory and subcategory != previous:
-                key = 'sub-' + hashlib.sha256((section_name + '\0' + subcategory).encode('utf-8')).hexdigest()[:16]
-                story.append(TocHeading(subcategory, styles['subsection'], 1, key))
+            if subcategory != previous:
+                if isinstance(previous, (str, type(None))):
+                    story.append(PageBreak())
+                if subcategory:
+                    key = 'sub-' + hashlib.sha256((section_name + '\0' + subcategory).encode('utf-8')).hexdigest()[:16]
+                    story.append(TocHeading(subcategory, styles['subsection'], 1, key))
+                elif has_subcategories:
+                    story.append(TocHeading('Other', styles['subsection'], 1, 'sub-' + hashlib.sha256((section_name + '\0').encode('utf-8')).hexdigest()[:16]))
             previous = subcategory
             path = photo_paths.get(recipe['recipe_id']) if with_photos else None
             flow = recipe_flowables(recipe, styles, with_qr, path)
