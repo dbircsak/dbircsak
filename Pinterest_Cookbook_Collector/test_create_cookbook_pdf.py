@@ -10,6 +10,46 @@ import create_cookbook_pdf
 
 
 class PdfTests(unittest.TestCase):
+    def test_qr_for_recipe_without_photo_sits_next_to_ingredients(self):
+        create_cookbook_pdf.setup_fonts()
+        styles = create_cookbook_pdf.make_styles()
+        recipe = {'recipe_id': 'one', 'title': 'Soup', 'ingredients': ['1 cup water'],
+                  'directions': ['Mix.'], 'author': 'Cook', 'source_url': 'https://example.com/soup/'}
+        flow = create_cookbook_pdf.recipe_flowables(recipe, styles, True)
+        image = next(item for item in flow if isinstance(item, create_cookbook_pdf.RecipeImageAndFlowables))
+        source = image._I.source._cellvalues[0]
+        self.assertIsInstance(source[0], create_cookbook_pdf.QRCode)
+        self.assertEqual(source[0].url, recipe['source_url'])
+        self.assertIn('Adapted from Cook', source[1].getPlainText())
+        self.assertIn(recipe['source_url'], source[1].getPlainText())
+        self.assertNotIn(recipe['source_url'], [item.getPlainText() for item in flow if hasattr(item, 'getPlainText')])
+        without_qr = create_cookbook_pdf.recipe_flowables(recipe, styles, False)
+        image_without_qr = next(item for item in without_qr if isinstance(item, create_cookbook_pdf.RecipeImageAndFlowables))
+        self.assertIn(recipe['source_url'], image_without_qr._I.source._cellvalues[0][0].getPlainText())
+
+    def test_sample_pdf_flag_uses_separate_filename_and_passes_limit(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            with patch('sys.argv', ['create_cookbook_pdf.py', '--out', str(root), '--per-category', '2']), \
+                    patch.object(create_cookbook_pdf, 'create_pdf') as create_pdf:
+                create_cookbook_pdf.main()
+            self.assertEqual(create_pdf.call_args.args[1], root / 'cookbook_sample_2.pdf')
+            self.assertEqual(create_pdf.call_args.args[-1], 2)
+
+    def test_sample_text_flag_uses_separate_filename(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            recipes = [{'recipe_id': rid, 'title': title, 'ingredients': []} for rid, title in [('1', 'Ziti'), ('2', 'Alfredo')]]
+            drafts = [{'recipe_id': r['recipe_id'], 'directions': ['Mix.']} for r in recipes]
+            for name, data in [('standardized_recipes.json', recipes), ('recipe_drafts.json', drafts)]:
+                (root / name).write_text(json.dumps(data), encoding='utf-8')
+            with patch('sys.argv', ['create_cookbook_pdf.py', '--out', str(root), '--text', '--per-category', '1']):
+                create_cookbook_pdf.main()
+            text = (root / 'cookbook_sample_1.txt').read_text(encoding='utf-8')
+            self.assertIn('Alfredo', text)
+            self.assertNotIn('Ziti', text)
+            self.assertFalse((root / 'cookbook.txt').exists())
+
     def test_ingredient_group_labels_have_distinct_color(self):
         create_cookbook_pdf.setup_fonts()
         styles = create_cookbook_pdf.make_styles()
@@ -17,6 +57,7 @@ class PdfTests(unittest.TestCase):
                   'ingredients': ['## Egg Mixture', '1 egg', '## Biscuits', 'flour'],
                   'directions': ['Bake.']}
         flow = create_cookbook_pdf.recipe_flowables(recipe, styles, False)
+        self.assertIsInstance(flow[0], create_cookbook_pdf.HRFlowable)
         paragraphs = {item.getPlainText(): item for item in flow if hasattr(item, 'getPlainText')}
         self.assertEqual(paragraphs['Ingredients'].style.textColor, paragraphs['Directions'].style.textColor)
         self.assertEqual(paragraphs['Egg Mixture'].style.textColor, paragraphs['Biscuits'].style.textColor)
@@ -44,12 +85,10 @@ class PdfTests(unittest.TestCase):
             draft = {'recipe_id': 'one', 'directions': ['Mix.']}
             for name, value in [('standardized_recipes.json', [recipe]), ('recipe_drafts.json', [draft])]:
                 (root / name).write_text(json.dumps(value), encoding='utf-8')
-            (root / 'family_recipes.txt').write_text('Family favorite\n', encoding='utf-8')
-            with patch('sys.argv', ['create_cookbook_pdf.py', '--out', str(root), '--text', '--include-family']), \
+            with patch('sys.argv', ['create_cookbook_pdf.py', '--out', str(root), '--text']), \
                     patch.object(create_cookbook_pdf, 'create_pdf') as create_pdf:
                 create_cookbook_pdf.main()
             book = (root / 'cookbook.txt').read_text(encoding='utf-8')
-            self.assertIn('Family favorite', book)
             self.assertIn('Example Soup', book)
             self.assertIn('1 tsp salt', book)
             self.assertFalse(list(root.glob('*.pdf')))
@@ -140,27 +179,18 @@ class PdfTests(unittest.TestCase):
             root = Path(temp)
             recipe = {'recipe_id': 'one', 'title': 'Soup', 'ingredients': ['Salt'],
                       'author': 'A & B', 'final_url': 'https://example.com/?a=1&b=2'}
-            draft = {'recipe_id': 'one', 'directions': ['Mix.'], 'title': 'Family-Style Soup'}
-            family = 'FAMILY RECIPE COLLECTION\n\n1. FAMILY CAKE\nBake at 350\u00b0F.\n'
+            draft = {'recipe_id': 'one', 'directions': ['Mix.'], 'title': 'Homestyle Soup'}
             for name, value in [('standardized_recipes.json', [recipe]), ('recipe_drafts.json', [draft]),
                                 ('recipe_sections.json', {'one': 'Soups and Stews'})]:
                 (root / name).write_text(json.dumps(value), encoding='utf-8')
-            (root / 'family_recipes.txt').write_text(family, encoding='utf-8')
             output = root / 'test.pdf'
-            create_cookbook_pdf.create_pdf(root, output, include_family=True)
+            create_cookbook_pdf.create_pdf(root, output)
             self.assertTrue(output.read_bytes().startswith(b'%PDF-'))
-            self.assertEqual((root / 'family_recipes.txt').read_text(encoding='utf-8'), family)
             if importlib.util.find_spec('pypdf'):
                 from pypdf import PdfReader
                 text = ' '.join(page.extract_text() for page in PdfReader(output).pages)
-                self.assertIn('Bake at 350 degrees F.', text)
+                self.assertIn('Homestyle Soup', text)
             self.assertFalse((root / 'test.pdf.tmp').exists())
-
-    def test_missing_family_file_fails_if_requested(self):
-        with tempfile.TemporaryDirectory() as temp:
-            root = Path(temp)
-            with self.assertRaisesRegex(FileNotFoundError, 'Family recipes'):
-                create_cookbook_pdf.create_pdf(root, root / 'book.pdf', include_family=True)
 
 
 if __name__ == '__main__':

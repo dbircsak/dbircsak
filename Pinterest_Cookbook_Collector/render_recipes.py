@@ -85,30 +85,21 @@ def markdown_as_text(text):
     return text
 
 
-def format_family_markdown(family):
-    """Add Markdown structure without changing the supplied recipe wording."""
-    headings = {'Ingredients:', 'Directions:', 'Dressing:', 'Raisin filling:',
-                'Crumb mixture:', 'Glaze:'}
-    formatted = []
-    for line in family.splitlines(keepends=True):
-        content = line.rstrip('\r\n')
-        if content == 'FAMILY RECIPE COLLECTION':
-            line = '# ' + line
-        elif re.fullmatch(r'=+', content):
-            continue
-        elif content == 'CONTENTS':
-            line = '## ' + line
-        elif re.fullmatch(r'\d+\. [A-Z][A-Z -]*', content):
-            line = '## ' + line
-        elif content in headings:
-            line = '### ' + line
-        formatted.append(line)
-    return ''.join(formatted)
+def positive_integer(value):
+    try:
+        number = int(value)
+        if number > 0:
+            return number
+    except ValueError:
+        pass
+    raise argparse.ArgumentTypeError("must be a positive integer")
 
 
-def render(root, output, review_only=False, include_qr=True, output_format="markdown", include_family=False):
+def render(root, output, review_only=False, include_qr=True, output_format="markdown", per_category=None):
     if output_format not in ("markdown", "text", "json"):
         raise ValueError("Unknown output format: " + output_format)
+    if per_category is not None and (not isinstance(per_category, int) or isinstance(per_category, bool) or per_category < 1):
+        raise ValueError("per_category must be a positive integer")
     # Plain text can show source URLs but cannot embed QR images.
     include_qr = include_qr and output_format == "markdown"
     recipes = read(root / "standardized_recipes.json")
@@ -139,8 +130,6 @@ def render(root, output, review_only=False, include_qr=True, output_format="mark
             if not isinstance(row, dict):
                 raise ValueError("Each subcategory assignment must be an object")
             rid = row.get("recipe_id")
-            if rid is None and row.get("category") == "Family Recipes":
-                continue
             if not isinstance(rid, str) or rid not in index:
                 raise ValueError("Unknown recipe ID in subcategory assignments: " + str(rid))
             if rid in subcategories:
@@ -152,6 +141,20 @@ def render(root, output, review_only=False, include_qr=True, output_format="mark
                 raise ValueError("Invalid subcategory for recipe " + rid)
             subcategories[rid] = subcategory.strip() if subcategory else None
     sections_with_subcategories = {assignments.get(rid, "Other") for rid, value in subcategories.items() if value}
+    if per_category is not None:
+        eligible = [d for d in drafts if not review_only or review_notes(d)]
+        eligible.sort(key=lambda d: (subcategories.get(d["recipe_id"]) is None,
+                                    ascii_text(subcategories.get(d["recipe_id"]) or "").casefold(),
+                                    ascii_text(d.get("title", index[d["recipe_id"]]["title"])).casefold(),
+                                    d["recipe_id"]))
+        counts = {}
+        selected = set()
+        for d in eligible:
+            category = assignments.get(d["recipe_id"], "Other")
+            if counts.get(category, 0) < per_category:
+                selected.add(d["recipe_id"])
+                counts[category] = counts.get(category, 0) + 1
+        drafts = [d for d in drafts if d["recipe_id"] in selected]
     flagged = 0
     for d in drafts:
         notes = review_notes(d)
@@ -173,7 +176,7 @@ def render(root, output, review_only=False, include_qr=True, output_format="mark
         nested = not review_only and assignments.get(d["recipe_id"], "Other") in sections_with_subcategories
         recipe_heading = "### " if nested else "## "
         ingredient_heading = "#### " if nested else "### "
-        lines = [recipe_heading + d.get("title", r["title"]), "", d.get("introduction", ""), ""]
+        lines = ["---", "", recipe_heading + d.get("title", r["title"]), "", d.get("introduction", ""), ""]
         details = [f"{label} {r[field]}" for label, field in (("Prep", "prep_time"), ("Cook", "cook_time"), ("Total", "total_time")) if r.get(field)]
         if r.get("servings"):
             details.append(r["servings"])
@@ -267,19 +270,6 @@ def render(root, output, review_only=False, include_qr=True, output_format="mark
     tmp = output.with_name(output.name + ".tmp")
     if output_format == "json":
         json_sections = []
-        family_path = root / "family_recipes.txt"
-        if include_family and not review_only and family_path.exists():
-            family = family_path.read_text(encoding="utf-8-sig")
-            matches = list(re.finditer(r"(?m)^\d+\. [A-Z][A-Z -]*$", family))
-            if not matches:
-                raise ValueError("No family recipe headings found; family text was not exported")
-            family_recipes = []
-            for i, match in enumerate(matches):
-                end = matches[i + 1].start() if i + 1 < len(matches) else len(family)
-                family_recipes.append({"title": match.group().partition(". ")[2],
-                                       "text": family[match.start():end]})
-            json_sections.append({"name": "Family Recipes", "source_text": family,
-                                  "recipes": family_recipes})
         for name in SECTION_ORDER:
             if grouped_json[name]:
                 entries = sorted(grouped_json[name], key=lambda item: (item["subcategory"] is None, (item["subcategory"] or "").casefold(), item["title"].casefold()))
@@ -289,21 +279,11 @@ def render(root, output, review_only=False, include_qr=True, output_format="mark
         count = sum(len(section["recipes"]) for section in json_sections)
         print(f"Generated {count} recipes in {output}. {flagged} need review.")
         return
-    body = ascii_text("\n\n---\n\n".join(sections) + "\n")
+    body = ascii_text("\n\n".join(sections) + "\n")
     if review_only and output_format == "text":
         body = markdown_as_text(body)
-    family_path = root / "family_recipes.txt"
     if not review_only:
         body = "# Cookbook recipes\n\n" if output_format == "markdown" else "Cookbook recipes\n\n"
-        if include_family and family_path.exists():
-            family = family_path.read_text(encoding="utf-8-sig")
-            if output_format == "markdown":
-                body += format_family_markdown(family)
-            else:
-                body += family
-            if not family.endswith("\n"):
-                body += "\n"
-            body += "\n---\n\n"
         present = [name for name in SECTION_ORDER if grouped[name]]
         contents = "## Contents\n\n" + "\n".join(
             "- [" + name + "](#" + name.lower().replace(" ", "-") + ")" for name in present
@@ -321,7 +301,7 @@ def render(root, output, review_only=False, include_qr=True, output_format="mark
                         parts.append("## Other")
                     previous = subcategory
                 parts.append(text)
-            section = ascii_text("\n\n---\n\n# " + name + "\n\n" + "\n\n---\n\n".join(parts))
+            section = ascii_text("\n\n# " + name + "\n\n" + "\n\n".join(parts))
             body += section if output_format == "markdown" else markdown_as_text(section)
         body += "\n"
     tmp.write_text(ascii_text(body), encoding="utf-8")
@@ -336,12 +316,14 @@ def main():
     parser.add_argument("--file", type=Path, default=None)
     parser.add_argument("--needs-review", action="store_true", help="Only recipes with review flags or detected damaged text.")
     parser.add_argument("--no-qr", action="store_true", help="Omit QR codes and do not require Segno.")
-    parser.add_argument("--include-family", action="store_true", help="Include the saved family recipes at the front.")
     parser.add_argument("--format", choices=("markdown", "text", "json"), default="markdown", help="Output format (default: markdown).")
+    parser.add_argument("--per-category", type=positive_integer, help="Include at most this many recipes per category, in cookbook order.")
     args = parser.parse_args()
     name = "cookbook_needs_review" if args.needs_review else "cookbook_recipes"
+    if args.per_category is not None:
+        name += "_sample_" + str(args.per_category)
     name += {"text": ".txt", "markdown": ".md", "json": ".json"}[args.format]
-    render(args.out, args.file or args.out / name, args.needs_review, not args.no_qr, args.format, args.include_family)
+    render(args.out, args.file or args.out / name, args.needs_review, not args.no_qr, args.format, args.per_category)
 
 
 if __name__ == "__main__":

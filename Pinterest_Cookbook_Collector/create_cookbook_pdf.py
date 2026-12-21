@@ -21,7 +21,7 @@ from reportlab.lib.units import inch
 from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.ttfonts import TTFont
 from reportlab.lib.utils import ImageReader
-from reportlab.platypus import Flowable, KeepTogether, PageBreak, Paragraph, SimpleDocTemplate, Spacer, Table, TableStyle
+from reportlab.platypus import Flowable, HRFlowable, KeepTogether, PageBreak, Paragraph, SimpleDocTemplate, Spacer, Table, TableStyle
 from reportlab.platypus.flowables import ImageAndFlowables
 from reportlab.platypus.tableofcontents import TableOfContents
 
@@ -119,6 +119,12 @@ class QRCode(Flowable):
         self.width = self.height = size
         self.matrix = tuple(tuple(row) for row in segno.make_qr(url, error='m').matrix_iter(border=4))
 
+    def _restrictSize(self, avail_width, avail_height):
+        return self.width, self.height
+
+    def _unRestrictSize(self):
+        pass
+
     def draw(self):
         cell = self.width / len(self.matrix)
         self.canv.setFillColor(colors.white)
@@ -187,11 +193,11 @@ class RecipePhoto(Flowable):
 
 
 class PhotoAndSource(Flowable):
-    """Photo with its source QR and credit, placed beside recipe ingredients."""
+    """Optional photo with its source QR and credit, beside ingredients."""
     def __init__(self, path, recipe, styles, with_qr):
         super().__init__()
-        self.photo = RecipePhoto(path)
-        self.width = self.photo.width
+        self.photo = RecipePhoto(path) if path else None
+        self.width = 3 * inch
         self._oldDrawSize = None
         url = recipe.get('source_url') or ''
         paragraph = source_paragraph(recipe, styles)
@@ -208,7 +214,7 @@ class PhotoAndSource(Flowable):
 
     def wrap(self, avail_width, avail_height):
         self.source_height = self.source.wrapOn(self.canv, self.width, avail_height)[1] if self.source else 0
-        self.height = self.photo.height + (self.source_height + 6 if self.source else 0)
+        self.height = (self.photo.height if self.photo else 0) + self.source_height + (6 if self.photo and self.source else 0)
         return self.width, self.height
 
     def _restrictSize(self, avail_width, avail_height):
@@ -218,7 +224,8 @@ class PhotoAndSource(Flowable):
         pass
 
     def draw(self):
-        self.photo.drawOn(self.canv, 0, self.height - self.photo.height)
+        if self.photo:
+            self.photo.drawOn(self.canv, 0, self.height - self.photo.height)
         if self.source:
             self.source.drawOn(self.canv, 0, 0)
 
@@ -355,7 +362,8 @@ def source_block(recipe, styles, with_qr):
 
 
 def recipe_flowables(recipe, styles, with_qr, photo_path=None):
-    flow = [RecipeHeading(recipe, styles['recipe'])]
+    flow = [HRFlowable(width='100%', thickness=0.6, color=colors.HexColor('#a5ada0'), spaceBefore=5, spaceAfter=8),
+            RecipeHeading(recipe, styles['recipe'])]
     if recipe.get('introduction'):
         flow.append(Paragraph(escape(recipe['introduction']), styles['body']))
     details = [label + ' ' + str(recipe[key]) for key, label in [('prep_time', 'Prep'), ('cook_time', 'Cook'), ('total_time', 'Total')] if recipe.get(key)]
@@ -370,7 +378,8 @@ def recipe_flowables(recipe, styles, with_qr, photo_path=None):
             ingredients.append(Paragraph(escape(ingredient[3:]), styles['ingredient_group']))
         else:
             ingredients.append(Paragraph('- ' + escape(ingredient), styles['ingredient']))
-    if photo_path:
+    beside_ingredients = bool(photo_path or (ingredients and source_paragraph(recipe, styles)))
+    if beside_ingredients:
         image = PhotoAndSource(photo_path, recipe, styles, with_qr)
         flow.append(RecipeImageAndFlowables(image, ingredients, imageSide='right', imageLeftPadding=12, imageRightPadding=0))
     else:
@@ -388,7 +397,7 @@ def recipe_flowables(recipe, styles, with_qr, photo_path=None):
     if recipe.get('review_notes'):
         flow.append(Paragraph('Needs review', styles['review']))
         flow.extend(Paragraph('- ' + escape(note), styles['ingredient']) for note in recipe['review_notes'])
-    if not photo_path:
+    if not beside_ingredients:
         flow.extend(source_block(recipe, styles, with_qr))
     return flow
 
@@ -455,9 +464,7 @@ def draw_cover(canvas, document, cover_path=DEFAULT_COVER):
     canvas.restoreState()
 
 
-def create_pdf(root, output, include_family=False, with_qr=True, image_root=None, lookup_output=None, with_photos=True, cover_path=DEFAULT_COVER):
-    if include_family and not (root / 'family_recipes.txt').is_file():
-        raise FileNotFoundError('Family recipes were requested but family_recipes.txt is missing')
+def create_pdf(root, output, with_qr=True, image_root=None, lookup_output=None, with_photos=True, cover_path=DEFAULT_COVER, per_category=None):
     if not cover_path.is_file():
         raise FileNotFoundError('Cookbook cover image is missing: ' + str(cover_path))
     progress('Preparing current cookbook data...')
@@ -465,7 +472,7 @@ def create_pdf(root, output, include_family=False, with_qr=True, image_root=None
     styles = make_styles()
     with tempfile.TemporaryDirectory() as directory:
         source = Path(directory) / 'cookbook.json'
-        render_recipes.render(root, source, output_format='json', include_family=include_family)
+        render_recipes.render(root, source, output_format='json', per_category=per_category)
         data = json.loads(source.read_text(encoding='utf-8'))
     progress('Scanning candidate images...')
     pictures = recipes_with_pictures(data, image_root or root / 'candidate_images')
@@ -480,7 +487,7 @@ def create_pdf(root, output, include_family=False, with_qr=True, image_root=None
     toc = TableOfContents()
     toc.levelStyles = [styles['toc0'], styles['toc1']]
     story = [Spacer(1, 1), PageBreak(), Paragraph('Contents', styles['section']), toc]
-    recipe_total = sum(len(section['recipes']) for section in data['sections'] if section['name'] != 'Family Recipes')
+    recipe_total = sum(len(section['recipes']) for section in data['sections'])
     prepared = 0
     progress(f'Preparing {recipe_total} recipes and their pictures...')
     for section_number, section in enumerate(data['sections']):
@@ -489,10 +496,6 @@ def create_pdf(root, output, include_family=False, with_qr=True, image_root=None
         section_name = section['name']
         key = 's-' + hashlib.sha256(section_name.encode('utf-8')).hexdigest()[:16]
         story.append(TocHeading(section_name, styles['section'], 0, key))
-        if section_name == 'Family Recipes':
-            for line in render_recipes.ascii_text(section['source_text']).splitlines():
-                story.append(Paragraph(escape(line), styles['body']) if line else Spacer(1, 4))
-            continue
         previous = object()
         for recipe in section['recipes']:
             subcategory = recipe.get('subcategory')
@@ -542,18 +545,20 @@ def main():
     parser.add_argument('--out', type=Path, default=Path('cookbook_data'), help='Cookbook data directory')
     parser.add_argument('--file', type=Path, help='Output path (PDF by default, or text with --text)')
     parser.add_argument('--text', action='store_true', help='Write a plain-text cookbook instead of creating PDFs')
-    parser.add_argument('--include-family', action='store_true', help='Include saved family recipes first')
     parser.add_argument('--no-qr', action='store_true', help='Omit source QR codes')
     parser.add_argument('--no-photos', action='store_true', help='Omit photos from recipe pages')
     parser.add_argument('--images', type=Path, help='Candidate image directory (default: <data directory>/candidate_images)')
     parser.add_argument('--lookup-file', type=Path, help='Output path for the separate picture lookup PDF')
     parser.add_argument('--cover', type=Path, default=DEFAULT_COVER, help='Cover background image')
+    parser.add_argument('--per-category', type=render_recipes.positive_integer, help='Include at most this many recipes per category, in cookbook order')
     args = parser.parse_args()
     if args.text:
-        render_recipes.render(args.out, args.file or args.out / 'cookbook.txt', include_qr=False,
-                              output_format='text', include_family=args.include_family)
+        name = 'cookbook.txt' if args.per_category is None else f'cookbook_sample_{args.per_category}.txt'
+        render_recipes.render(args.out, args.file or args.out / name, include_qr=False,
+                              output_format='text', per_category=args.per_category)
     else:
-        create_pdf(args.out, args.file or args.out / 'cookbook.pdf', args.include_family, not args.no_qr, args.images, args.lookup_file, not args.no_photos, args.cover)
+        name = 'cookbook.pdf' if args.per_category is None else f'cookbook_sample_{args.per_category}.pdf'
+        create_pdf(args.out, args.file or args.out / name, not args.no_qr, args.images, args.lookup_file, not args.no_photos, args.cover, args.per_category)
 
 
 if __name__ == '__main__':

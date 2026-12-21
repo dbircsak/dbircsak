@@ -18,7 +18,7 @@ class BackupTests(unittest.TestCase):
                 'cookbook_data/candidate_images/recipe-a/photo.jpg': b'original photo bytes',
                 'cookbook_data/image_candidates.json': b'selection history',
                 'cookbook_data/my_review.json': b'personal notes',
-                'cookbook_data/family_recipes.txt': b'family recipe',
+                'cookbook_data/personal_notes.txt': b'personal recipe notes',
                 'cookbook_data/cookbook.pdf': b'%PDF-1.4 example',
                 'manual_imports/saved.html': b'saved page',
                 'render_recipes.py': b'print(1)',

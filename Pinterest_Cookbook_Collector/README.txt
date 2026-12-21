@@ -30,8 +30,7 @@ The main cookbook uses 0.55-inch side margins, 0.5-inch top/bottom margins,
 and 10-point recipe text with tighter spacing to keep the book compact.
 The output is cookbook_data/cookbook.pdf. It is rebuilt from the current
 drafts, not from an older JSON snapshot. To choose an output path, use
---file path/to/cookbook.pdf. Use --no-qr to omit QR codes. Family recipes are
-excluded by default; add --include-family to place their unedited text first.
+--file path/to/cookbook.pdf. Use --no-qr to omit QR codes.
 The cover artwork is assets/cookbook_cover.png. To generate just a one-page
 cover preview without rebuilding the cookbook, run:
     python create_cover_preview.py
@@ -57,7 +56,6 @@ Lookup thumbnails fit inside the same 1.05-inch square as the QR codes.
 COOKBOOK DATA IN GIT
 Add cookbook_data/recipe_drafts.json, ignored_recipes.json, pages/ and, if
 present, summaries/ to Git to preserve drafts and cached source records.
-Also include cookbook_data/family_recipes.txt to preserve the family section.
 These source records may include publisher text, URLs and board metadata;
 review them before sharing the repository. Downloaded images, image selection
 history, personal review notes and generated reports remain local, so back
@@ -71,11 +69,10 @@ After a fresh clone, rebuild the generated data offline:
 For a plain text version instead, run
     python render_recipes.py --format text
 This writes cookbook_data/cookbook_recipes.txt. Text includes source URLs but
-cannot embed QR images; the family text remains unchanged.
+cannot embed QR images.
 For structured JSON grouped by section, run
     python render_recipes.py --format json
-This writes cookbook_data/cookbook_recipes.json. Family recipe text is kept
-unchanged; source URLs are included for the other recipes.
+This writes cookbook_data/cookbook_recipes.json, including source URLs.
     python render_recipes.py --needs-review
     python compare_recipes.py --all
 
@@ -162,12 +159,7 @@ Each recipe with a valid web address includes a QR code linking to its source.
 SVG images are saved in cookbook_data/recipe_qr_codes; keep that directory
 alongside the Markdown file when moving or sharing the generated cookbook.
 Use python render_recipes.py --no-qr to omit QR codes and skip Segno.
-Family recipes are excluded by default. To include them at the front, add
---include-family to the render command. The saved family_recipes.txt is not
-processed by AI or normalized to ASCII. Markdown adds headings; text includes
-the source verbatim. The family section is excluded from review-only output.
-Edit the source file directly only when you intend to change the family text.
-Other recipes are grouped by meal type and sorted alphabetically within each
+Recipes are grouped by meal type and sorted alphabetically within each
 section. cookbook_data/recipe_sections.json maps recipe IDs to section names;
 edit it to move a recipe. New unassigned recipes appear under Other until
 assigned. The full cookbook contains a section table of contents.
@@ -286,7 +278,7 @@ Each scan rebuilds the list from board feeds. Missing feed data can cause underc
 To collect from that file later use
     python collect_recipes.py collect --links confirmed_board_links.json
 The following original instructions cover the alternative API and CSV modes.
-FAMILY COOKBOOK COLLECTOR
+COOKBOOK COLLECTOR
 =========================
 
 A two-stage Python workflow for the 634 pins across Food, Health Food

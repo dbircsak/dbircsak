@@ -8,6 +8,40 @@ import render_recipes
 
 
 class RenderTests(unittest.TestCase):
+    def test_per_category_limits_all_formats(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            recipes = [{'recipe_id': rid, 'title': title, 'ingredients': []}
+                       for rid, title in [('1', 'Ziti'), ('2', 'Alfredo'), ('3', 'Soup'), ('4', 'Bisque')]]
+            drafts = [{'recipe_id': r['recipe_id'], 'directions': ['Mix.']} for r in recipes]
+            for name, data in [('standardized_recipes.json', recipes), ('recipe_drafts.json', drafts),
+                               ('recipe_sections.json', {'1': 'Main Dishes', '2': 'Main Dishes', '3': 'Soups and Stews', '4': 'Soups and Stews'})]:
+                (root / name).write_text(json.dumps(data), encoding='utf-8')
+            for fmt in ('text', 'markdown', 'json'):
+                output = root / (fmt + '.out')
+                render_recipes.render(root, output, include_qr=False, output_format=fmt, per_category=1)
+                text = output.read_text(encoding='utf-8')
+                self.assertIn('Alfredo', text)
+                self.assertIn('Bisque', text)
+                self.assertNotIn('Ziti', text)
+                self.assertNotIn('Soup"', text)
+                if fmt == 'json':
+                    sections = json.loads(text)['sections']
+                    self.assertEqual([len(section['recipes']) for section in sections], [1, 1])
+            with self.assertRaises(ValueError):
+                render_recipes.render(root, root / 'invalid', per_category=0)
+
+    def test_recipe_separator_appears_before_heading(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / 'standardized_recipes.json').write_text(json.dumps([{'recipe_id': 'one', 'title': 'Soup', 'ingredients': []}]), encoding='utf-8')
+            (root / 'recipe_drafts.json').write_text(json.dumps([{'recipe_id': 'one', 'directions': ['Mix.']}]), encoding='utf-8')
+            for fmt in ('text', 'markdown'):
+                output = root / (fmt + '.out')
+                render_recipes.render(root, output, output_format=fmt, include_qr=False)
+                text = output.read_text(encoding='utf-8')
+                self.assertRegex(text, r'---\n\n(?:## )?Soup\n')
+
     def test_corrected_ingredient_fractions_are_ascii_in_all_formats(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
@@ -122,11 +156,9 @@ class RenderTests(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, 'does not match section'):
                 render_recipes.render(root, root / 'book.md')
 
-    def test_json_includes_original_family_text_and_corrected_recipes(self):
+    def test_json_includes_corrected_recipes(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
-            family = 'FAMILY RECIPE COLLECTION\n\n1. FAMILY CAKE\nBake at 350\u00b0F.\n'
-            (root / 'family_recipes.txt').write_text(family, encoding='utf-8')
             recipe = {'recipe_id': 'one', 'title': 'Soup', 'ingredients': ['Salt'],
                       'author': 'Cook', 'final_url': 'https://example.com/soup'}
             draft = {'recipe_id': 'one', 'title': 'New Soup', 'directions': ['Mix.'],
@@ -135,43 +167,26 @@ class RenderTests(unittest.TestCase):
                                     ('recipe_drafts.json', [draft]),
                                     ('recipe_sections.json', {'one': 'Soups and Stews'})]:
                 (root / filename).write_text(json.dumps(value), encoding='utf-8')
-            render_recipes.render(root, root / 'book.json', output_format='json', include_family=True)
+            render_recipes.render(root, root / 'book.json', output_format='json')
             sections = json.loads((root / 'book.json').read_text(encoding='utf-8'))['sections']
-            self.assertEqual(sections[0]['source_text'], family)
-            self.assertEqual(sections[0]['recipes'][0]['text'], '1. FAMILY CAKE\nBake at 350\u00b0F.\n')
-            self.assertEqual(sections[1]['name'], 'Soups and Stews')
-            actual = sections[1]['recipes'][0]
+            self.assertEqual(sections[0]['name'], 'Soups and Stews')
+            actual = sections[0]['recipes'][0]
             self.assertEqual(actual['title'], 'New Soup')
             self.assertEqual(actual['ingredients'], ['1 tsp salt'])
             self.assertEqual(actual['source_url'], 'https://example.com/soup')
             self.assertEqual(actual['review_notes'], ['Check timing.'])
             self.assertTrue(actual['needs_review'])
 
-    def test_family_markdown_adds_structure_without_rewriting_content(self):
-        family = ('FAMILY RECIPE COLLECTION\n========================\n\n'
-                  '1. CRANBERRY SALAD\nRecipe from Helen.\n\nIngredients:\n'
-                  '- 1 cup sugar\n\nDirections:\n1. Mix at 350\u00b0F.\n')
-        formatted = render_recipes.format_family_markdown(family)
-        self.assertIn('## 1. CRANBERRY SALAD\n', formatted)
-        self.assertIn('### Ingredients:\n- 1 cup sugar', formatted)
-        self.assertIn('### Directions:\n1. Mix at 350\u00b0F.', formatted)
-        original = '\n'.join(line for line in family.splitlines() if not line.startswith('==='))
-        restored = '\n'.join(line.lstrip('# ') for line in formatted.splitlines())
-        self.assertEqual(original, restored)
-
-    def test_plain_text_converts_family_to_ascii_and_shows_source_url(self):
+    def test_plain_text_is_ascii_and_shows_source_url(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
-            family = 'Family recipe\nBake at 350\u00b0F.\n'
-            (root / 'family_recipes.txt').write_text(family, encoding='utf-8')
             recipe = {'recipe_id': 'one', 'title': 'Soup', 'ingredients': ['Water'],
                       'author': 'Cook', 'final_url': 'https://example.com/soup'}
             draft = {'recipe_id': 'one', 'directions': ['Mix.']}
             (root / 'standardized_recipes.json').write_text(json.dumps([recipe]), encoding='utf-8')
             (root / 'recipe_drafts.json').write_text(json.dumps([draft]), encoding='utf-8')
-            render_recipes.render(root, root / 'book.txt', output_format='text', include_family=True)
+            render_recipes.render(root, root / 'book.txt', output_format='text')
             output = (root / 'book.txt').read_text(encoding='utf-8')
-            self.assertIn('Family recipe\nBake at 350 degrees F.\n', output)
             self.assertTrue(output.isascii())
             self.assertIn('Adapted from Cook: https://example.com/soup', output)
             self.assertNotIn('```', output)
@@ -215,30 +230,9 @@ class RenderTests(unittest.TestCase):
             self.assertIn('[Main Dishes](#main-dishes)', output)
             self.assertLess(output.index('## Alfredo'), output.index('## Ziti'))
             self.assertLess(output.index('# Main Dishes'), output.index('# Desserts and Sweets'))
-            self.assertIn('# Other\n\n## New Recipe', output)
+            self.assertIn('# Other\n\n---\n\n## New Recipe', output)
             for recipe in recipes:
                 self.assertEqual(output.count('## ' + recipe['title'] + '\n'), 1)
-
-    def test_family_text_is_ascii_and_first_only_in_full_cookbook(self):
-        with tempfile.TemporaryDirectory() as tmp:
-            root = Path(tmp)
-            family = 'Family recipe\nBake at 350\u00b0F for 1\u20132 hours.\n'
-            (root / 'family_recipes.txt').write_text(family, encoding='utf-8')
-            (root / 'standardized_recipes.json').write_text(json.dumps([
-                {'recipe_id': 'one', 'title': 'Other Recipe', 'ingredients': []}
-            ]), encoding='utf-8')
-            (root / 'recipe_drafts.json').write_text(json.dumps([
-                {'recipe_id': 'one', 'directions': ['Mix.'], 'needs_review': True}
-            ]), encoding='utf-8')
-            render_recipes.render(root, root / 'all.md', include_family=True)
-            output = (root / 'all.md').read_text(encoding='utf-8')
-            converted = render_recipes.ascii_text(family)
-            self.assertIn(converted, output)
-            self.assertLess(output.index(converted), output.index('## Other Recipe'))
-            render_recipes.render(root, root / 'default.md')
-            self.assertNotIn(converted, (root / 'default.md').read_text(encoding='utf-8'))
-            render_recipes.render(root, root / 'review.md', review_only=True)
-            self.assertNotIn(converted, (root / 'review.md').read_text(encoding='utf-8'))
 
     def test_source_url_is_encoded_and_linked_relative_to_output(self):
         with tempfile.TemporaryDirectory() as tmp:
