@@ -140,18 +140,18 @@
       "- red and yellow food coloring": "red and yellow food coloring"
     },
     "directions": [
-      "Heat oven to 350 F. Grease and flour a 12 x 18-inch Bundt pan.",
+      "Heat oven to 350 F. Grease and flour a large Bundt pan.",
       "Sift flour, baking soda, salt and cinnamon. In a large bowl, combine sugar and oil, then blend in vanilla, sour cream and pumpkin. Beat in eggs one at a time.",
-      "Gradually beat in the flour mixture. Stir in walnuts, fold in halved raspberries and spread in the pan.",
-      "Bake 60 to 75 minutes, until a toothpick in the center comes out clean. Remove from the pan and cool completely.",
+      "Gradually beat in the flour mixture. Stir in walnuts, fold in halved raspberries and fill the prepared pan no more than two-thirds full. Put any extra batter into lined muffin cups.",
+      "Bake the Bundt cake 60 to 75 minutes, until a toothpick in the center comes out clean. Bake any extra batter separately; begin checking cupcakes after 15 minutes and bake until a toothpick comes out clean. Cool briefly, remove from the pan and cool completely.",
       "Beat cream cheese and confectioners sugar until smooth, adding red and yellow coloring to the desired orange. Fold in whipped topping. Frost the cooled cake and decorate with whole raspberries and fall foliage if desired."
     ],
     "review_notes": [
-      "The source also states a 12 x 18-inch Bundt pan; this is an unusual size, so check pan capacity before baking."
+      "The Bundt pan capacity and baking times for this batter have not been tested."
     ],
     "needs_review": true,
     "source_notes": [
-      "The original calls for a 12 x 18-inch Bundt pan, an unusual size. The intended pan capacity has not been verified; check the batter fits your pan."
+      "The batter quantity and baking time have not been verified for a particular Bundt pan. Do not fill the pan more than two-thirds full."
     ]
   },
   {
@@ -267,7 +267,7 @@
       "Stir oil and melted butter in a large bowl. Whisk in sugar, egg and egg white, then buttermilk and vanilla.",
       "Whisk flour, cornstarch, baking powder and salt separately. Fold into the wet mixture until mostly combined, then fold in blueberries just until combined.",
       "For the filling, mix softened cream cheese, sugar and vanilla until smooth. For the streusel, whisk flour, brown sugar and salt; toss with melted butter using a fork until clumpy and evenly moistened. Do not overmix.",
-      "Reserve enough batter to top all 15 muffins. Fill 15 muffin liners about 2/3 full with the rest, make a crater in each and add about 2 tsp filling. Top each with a heaping spoonful of the reserved batter; it need not completely cover the filling. Swirl gently with a knife and sprinkle with streusel.",
+      "Before assembling, set aside 10 tbsp filling for the muffins using a clean utensil; promptly refrigerate the remaining clean filling for use as a spread. Reserve enough batter to top all 15 muffins. Fill 15 muffin liners about 2/3 full with the rest, make a crater in each and add about 2 tsp filling. Top each with a heaping spoonful of the reserved batter; it need not completely cover the filling. Swirl gently with a knife and sprinkle with streusel.",
       "Bake about 25 minutes, until cooked through. Cool about 10 minutes before serving; the filling will be very hot. The muffins may deflate as they cool."
     ],
     "review_notes": [],
@@ -299,7 +299,7 @@
     "directions": [
       "Heat oven to 350 F (177 C), rack centered. Line an 8- or 9-inch square pan with foil, leaving an overhang.",
       "Mix melted butter, granulated sugar, vanilla, salt and lemon zest; stir in flour. Reserve 3/4 cup in the refrigerator or freezer. Press the remainder into the pan and bake 18 minutes.",
-      "Beat cream cheese, sugar and lemon zest until smooth. Beat in eggs, then yogurt, lemon juice and salt. Beat in flour just until combined; scrape the bowl and fold in blueberries.",
+      "Beat cream cheese, sugar and lemon zest until smooth. Beat in eggs, then yogurt or sour cream, lemon juice and salt. Beat in flour just until combined; scrape the bowl and fold in blueberries.",
       "Pour filling onto crust. Top with a few blueberries, crumble the reserved dough over it, and add sugar if desired.",
       "Bake 55 to 60 minutes until a toothpick comes out clean. Cool completely on a rack, then refrigerate 1 hour. Lift out, cut and add lemon zest if desired. Store covered in the refrigerator up to 5 days or freeze up to 3 months; thaw overnight in the refrigerator."
     ],
@@ -358,7 +358,7 @@
     "introduction": "Blueberry muffins with a cinnamon streusel topping.",
     "directions": [
       "Combine streusel flour, sugar and cinnamon; cut in cold butter until crumbly and refrigerate.",
-      "Line a 12-cup muffin pan. Heat oven to 425 F (220 C). Mix muffin dry ingredients in a large bowl; whisk wet ingredients separately until smooth.",
+      "Line a 12-cup muffin pan. Heat oven to 425 F (220 C). Set aside 1 tbsp of the measured muffin flour and toss it with the blueberries. Mix the remaining muffin dry ingredients in a large bowl; whisk wet ingredients separately until smooth.",
       "Fold wet into dry just until combined, then fold in flour-coated blueberries. Divide among cups and top with chilled streusel.",
       "Reduce oven to 400 F (200 C), set muffin pan on a lined baking sheet and bake 10 minutes. Without opening the oven, reduce to 360 F (180 C) and bake about 15 minutes more, until a toothpick comes out clean.",
       "Cool in pan 5 minutes, then transfer to a rack."
@@ -376,7 +376,10 @@
         "expected": "⅓ cup oil (OR melted butter)",
         "heading": "Muffins"
       }
-    ]
+    ],
+    "ingredient_corrections": {
+      "1½ cups fresh blueberries (tossed in one tablespoon flour)": "1 1/2 cups fresh blueberries (tossed with 1 tbsp of the measured muffin flour)"
+    }
   },
   {
     "recipe_id": "fce7149da7dd0be5",
@@ -475,17 +478,12 @@
       }
     ],
     "ingredient_corrections": {
-      "¼ tsp salt*": "1/4 tsp salt [1]",
-      "¼ cup butter softened*": "1/4 cup butter, softened [1]"
+      "¼ tsp salt*": "1/4 tsp salt",
+      "¼ cup butter softened*": "1/4 cup butter, softened (salted or unsalted)"
     },
-    "recipe_notes": [
-      {
-        "marker": "1",
-        "text": "If using unsalted butter, the source says to add 1/2 tsp salt."
-      }
-    ],
+    "recipe_notes": [],
     "source_notes": [
-      "The source says to add 1/2 tsp salt when using unsalted butter, but does not make clear whether that replaces or is added to the listed 1/4 tsp."
+      "The 1/4 tsp salt is an editorial choice for either salted or unsalted butter; the cookies have not been baking-tested."
     ]
   },
   {
@@ -511,7 +509,7 @@
       "Mix 1 cup butter, sugar and salt; add eggs. Separately combine yeast and 4 cups flour, then mix into the butter mixture with the warm water.",
       "Add another 3 1/2 to 4 cups flour, 1 cup at a time, until soft dough forms. Knead on a lightly floured surface until smooth. Cover and rest 10 minutes, then divide into three portions.",
       "Roll each portion to a 14 x 8-inch rectangle and brush each with 3 tbsp melted butter. Mix 1 cup sugar with cinnamon; sprinkle 1/3 cup cinnamon sugar and 2/3 cup chopped pecans over each rectangle. Roll from the long side and cut each into 8 slices.",
-      "Melt the syrup butter and stir in brown sugar, corn syrup and vanilla. Place 1 cup syrup and 1 cup whole pecans in each of three 13 x 9-inch pans, or use 1/2 cup of each per 8-inch square pan.",
+      "Melt the syrup butter and stir in brown sugar, corn syrup and vanilla. Place 1 cup syrup and 1 cup whole pecans in each of three 13 x 9-inch pans, or use 1/2 cup of each per 8-inch square pan. Refrigerate any remaining syrup for another use.",
       "Arrange 8 rolls per large pan or 4 per square pan, cut side down. Cover and let rise until doubled, about 45 to 50 minutes.",
       "Bake at 325 F for 20 to 25 minutes in large pans or 15 to 20 minutes in square pans. Cool slightly, then turn out.",
       "To freeze, wrap shaped rolls and pans tightly before rising and use within one week for best flavor. Thaw covered overnight in the refrigerator, then allow at least 2 hours at room temperature to thaw and rise until doubled before baking. If needed, warm with steam from a covered pot of boiled water beneath a wire rack, keeping the rolls covered."
@@ -750,7 +748,7 @@
     "introduction": "Pumpkin and peanut butter oat cookies with dark chocolate chips.",
     "directions": [
       "Heat oven to 325 F and line two baking sheets with parchment.",
-      "Whisk honey, peanut butter, pumpkin puree and coconut oil. Add egg and vanilla and whisk until thick and creamy.",
+      "Whisk honey or maple syrup, peanut butter, pumpkin puree and coconut oil. Add egg and vanilla and whisk until thick and creamy.",
       "Whisk oat flour, rolled oats, baking soda, baking powder, salt and cinnamon. Stir into the wet mixture and fold in chocolate chips.",
       "Place 2-tbsp portions 2 inches apart and press into thick cookie shapes; they will not spread during baking. Bake about 12 minutes, switching sheet positions halfway through, until golden.",
       "Cool on sheets 5 minutes, then on racks. Store airtight at room temperature up to 1 week or freeze."
@@ -907,6 +905,9 @@
     ],
     "source_notes": [
       "The source calls for two blocks of cream cheese without a size. This recipe assumes 8 oz per block; that size has not been verified."
+    ],
+    "additional_ingredients": [
+      "Cooking spray, for the liners"
     ]
   },
   {
@@ -1074,7 +1075,10 @@
       "Bake about 15 minutes until golden, switching racks halfway through. Cool on sheets 10 minutes, then on a rack. Dust with powdered sugar. Bake remaining dough on cool sheets; store airtight at room temperature up to 3 days."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "ingredient_corrections": {
+      "½ cup jam, such as raspberry, strawberry, or apricot, divided": "Up to 1/2 cup jam, such as raspberry, strawberry or apricot, as needed"
+    }
   },
   {
     "recipe_id": "0ec5d058b9e17025",
@@ -1235,6 +1239,9 @@
     "review_notes": [],
     "source_notes": [
       "The source specifies an 18 oz cake mix. A substitution for a different package size has not been tested."
+    ],
+    "additional_ingredients": [
+      "Powdered sugar, for garnish (optional)"
     ]
   },
   {
@@ -1342,7 +1349,7 @@
     "introduction": "Strawberry loaf with vanilla icing.",
     "directions": [
       "Heat oven to 350 F (177 C). Grease an 8.5 x 4.5-inch loaf pan.",
-      "Whisk flour, baking powder, baking soda and salt. Separately whisk egg, both sugars and buttermilk until smooth; whisk in oil and vanilla.",
+      "Set aside 1 tbsp of the measured flour and toss it with the strawberries. Whisk the remaining flour, baking powder, baking soda and salt. Separately whisk egg, both sugars and buttermilk until smooth; whisk in oil and vanilla.",
       "Gently whisk wet ingredients into dry without overmixing. Fold in flour-coated strawberries and transfer to pan.",
       "Bake 55 to 70 minutes, tenting loosely with foil halfway through. Begin checking at 55 minutes; a toothpick should come out clean or with a few moist crumbs.",
       "Cool in pan on a rack 1 hour, then remove and cool completely. Whisk icing ingredients and drizzle over loaf. Store covered at room temperature 2 days or refrigerated up to 1 week."
@@ -1363,7 +1370,8 @@
       }
     ],
     "ingredient_corrections": {
-      "¾ cup (180 mL) buttermilk, at room temperature*": "3/4 cup (180 mL) buttermilk, at room temperature [1]"
+      "¾ cup (180 mL) buttermilk, at room temperature*": "3/4 cup (180 mL) buttermilk, at room temperature [1]",
+      "1 and ½ cups (230g) chopped fresh strawberries, tossed in 1 tbsp of flour": "1 1/2 cups (230 g) chopped fresh strawberries, tossed in 1 tbsp of the measured flour"
     },
     "recipe_notes": [
       {
@@ -1566,7 +1574,7 @@
     "recipe_id": "cfc816fa72fdcf98",
     "introduction": "Gingerbread muffins with a lemon glaze.",
     "directions": [
-      "Heat oven to 425 F (218 C); grease or line a 12-cup muffin pan. Microwave butter and molasses on high for about 1 minute, whisk and cool slightly.",
+      "Heat oven to 425 F (218 C); grease or line a 12-cup muffin pan; use a second pan or bake the extra batter in a later batch. Microwave butter and molasses on high for about 1 minute, whisk and cool slightly.",
       "Whisk flour, baking soda, salt and spices. Whisk brown sugar, egg, yogurt and milk into molasses mixture, then whisk into dry ingredients just until combined.",
       "Fill cups to the top; add coarse sugar if desired. Bake 5 minutes, then lower oven to 350 F (177 C) without removing muffins and bake 15 to 16 minutes until centers test done. Cool in pan 5 to 10 minutes.",
       "Mix lemon glaze ingredients, adjusting sugar or milk as needed; drizzle over warm muffins. Store covered at room temperature 2 days, refrigerated 1 week or frozen up to 3 months."
@@ -1642,7 +1650,7 @@
     "introduction": "Spiced pumpkin pie with a flaky crust.",
     "directions": [
       "For homemade crust, line a 9-inch deep-dish pan and freeze at least 30 minutes. If using premade frozen shells, use two and unwrap just before filling.",
-      "Heat oven to 425 F with rack in the lower third. Beat eggs, then mix in sugars, salt, spices and lemon zest. Mix in plain pumpkin puree, not prepared pumpkin pie filling, and cream.",
+      "Heat oven to 425 F with rack in the lower third. Beat eggs, then mix in sugars, salt, spices and lemon zest. Mix in plain pumpkin puree, not prepared pumpkin pie filling, and heavy cream or evaporated milk.",
       "Pour into one chilled deep-dish crust or divide between two frozen shells. Bake 15 minutes, then lower to 350 F. Bake 50 to 60 minutes more for deep-dish or 35 to 45 minutes for shallow pies, until a knife comes out wet but relatively clean and center barely jiggles. Shield edges if browning quickly.",
       "Cool on a rack up to 2 hours. Serve cooled with whipped cream, or cover and refrigerate."
     ],
@@ -2010,7 +2018,7 @@
     "introduction": "Maple pecan sticky buns with cinnamon filling.",
     "directions": [
       "Whisk warm milk, 2 tbsp sugar and yeast; cover and stand about 5 minutes until foamy.",
-      "Beat in the remaining 1/2 cup dough sugar and softened dough butter, then eggs and salt. On low, add 4 1/2 cups flour 1 cup at a time, ending with 1/2 cup; beat about 3 minutes until dough pulls from the bowl. Add flour by the tablespoon if needed.",
+      "Beat in the remaining dough sugar and softened dough butter, then eggs and salt. On low, add 4 1/2 cups flour 1 cup at a time, ending with 1/2 cup; beat about 3 minutes until dough pulls from the bowl. Add flour by the tablespoon if needed.",
       "Knead in the mixer or by hand for 5 minutes until soft, smooth and elastic. Place in a lightly oiled bowl, turn to coat, cover and rise about 2 hours until doubled.",
       "Grease a 9 x 13-inch pan and spread chopped pecans inside. Melt remaining topping ingredients over medium heat and simmer 2 minutes, stirring occasionally. Whisk and pour over pecans.",
       "Deflate dough and roll to 12 x 18 inches. Spread softened filling butter over dough and sprinkle with mixed brown sugar and cinnamon. Roll into an 18-inch log, cut 12 rolls and arrange over topping. Cover and rise 30 to 45 minutes until puffy.",
@@ -2154,7 +2162,7 @@
     "directions": [
       "Heat oven to 350 F. Grease and lightly flour a 10-inch Bundt pan. Use only the ingredients listed here, not the additions on the mix boxes.",
       "Mix cake mix, brownie mix, oil, eggs and water. Fill pan two-thirds full; use leftover batter in cupcake liners.",
-      "Bake cake 50 to 55 minutes until a toothpick comes out clean. Rest 10 minutes, transfer to a rack and cool completely.",
+      "Bake cake 50 to 55 minutes until a toothpick comes out clean. Bake any cupcakes separately, beginning to check after 12 minutes, until a toothpick inserted in the center comes out clean. Rest 10 minutes, transfer to a rack and cool completely.",
       "Microwave half the icing tub for 30 to 45 seconds until pourable; drizzle over cake."
     ],
     "needs_review": false,
@@ -2182,7 +2190,7 @@
     "recipe_id": "e66f850a75b18072",
     "introduction": "Soft oatmeal raisin cookies with cinnamon and nutmeg.",
     "directions": [
-      "Whisk flour, cinnamon, nutmeg, baking soda and salt. Beat butter and sugars about 2 minutes until fluffy; beat in honey, vanilla and egg.",
+      "Whisk flour, cinnamon, nutmeg, baking soda and salt. Beat butter and sugars about 2 minutes until fluffy; beat in honey or molasses, vanilla and egg.",
       "Mix in dry ingredients on low, then stir in oats and raisins. Cover and refrigerate 30 minutes or overnight.",
       "Heat oven to 350 F (177 C) and line two baking sheets with parchment paper. Place 1 to 1.5-tbsp balls 2 inches apart.",
       "Bake one sheet at a time on the middle rack 9 to 11 minutes until tops just set. Cool completely on the sheet."
@@ -2196,7 +2204,7 @@
     "directions": [
       "Heat oven to 350 F with rack centered; line two sheets with parchment.",
       "Whisk flour, cinnamon, baking powder, baking soda and salt. Beat butter and sugars until fluffy, about 1 minute. Beat in egg and vanilla, then gradually add flour mixture. Mix in oats, cranberries and chocolate chunks just until incorporated.",
-      "Using a 4-fluid-oz (1/2-cup) scoop, form 12 slightly rounded 2-inch balls. Arrange six per sheet and flatten tops slightly.",
+      "Using a 4-fluid-oz (1/2-cup) scoop, portion the dough into about 12 mounds. Arrange six per sheet and flatten tops slightly.",
       "Bake 13 to 15 minutes until edges are slightly golden. Cool on sheets 20 minutes before serving."
     ],
     "needs_review": false,
@@ -2292,7 +2300,7 @@
     "recipe_id": "c07af7f3c966af08",
     "introduction": "Peanut butter chocolate chip cookies finished with sea salt.",
     "directions": [
-      "Mix flour, baking soda, baking powder and salt. Beat softened butter and peanut butter, then beat in sugars until smooth. Add the egg and additional egg yolk, honey, vanilla and yogurt; beat until combined.",
+      "Mix flour, baking soda, baking powder and salt. Beat softened butter and peanut butter, then beat in sugars until smooth. Add the egg and additional egg yolk, honey, vanilla and yogurt or sour cream; beat until combined.",
       "Mix dry ingredients in on low just until combined; stir in chocolate chips. Chill 30 to 60 minutes or freeze 20 minutes.",
       "Heat oven to 350 F. Roll into 1-inch balls and place on an ungreased sheet. Bake 9 to 12 minutes until lightly golden and crisp at edges.",
       "Cool on sheet 3 to 5 minutes, sprinkle with sea salt and transfer to a rack."
@@ -2511,13 +2519,18 @@
       }
     ],
     "ingredient_corrections": {
-      "1 15 oz can pure pumpkin puree *SEE NOTES": "1 (15 oz) can pure pumpkin puree [1]"
+      "1 15 oz can pure pumpkin puree *SEE NOTES": "1 (15 oz) can pure pumpkin puree [1]",
+      "½ cup (100 mL) vegetable oil": "1/2 cup vegetable oil",
+      "½ cup (110 mL) milk": "1/2 cup milk"
     },
     "recipe_notes": [
       {
         "marker": "1",
         "text": "Use pumpkin puree, not pumpkin pie filling; moisture may vary by brand."
       }
+    ],
+    "source_notes": [
+      "The 1/2 cup each of oil and milk are editorial choices; the loaf has not been baking-tested with these amounts."
     ]
   },
   {
@@ -2912,7 +2925,7 @@
     "recipe_id": "0acac9711e500ae7",
     "introduction": "Soft cinnamon rolls with cream cheese frosting.",
     "directions": [
-      "Warm milk to 115 F. Add yeast to milk in a mixer bowl; for active dry yeast, add sugar and stand about 5 minutes until foamy. Add remaining sugar, melted butter, egg and yolk; mix 30 seconds. Stir in flour and salt.",
+      "Warm milk to 115 F. Add yeast and a pinch of the measured sugar to milk in a mixer bowl; for active dry yeast, stand about 5 minutes until foamy. Add the remaining sugar, melted butter, egg and yolk; mix 30 seconds. Stir in flour and salt.",
       "Knead with a dough hook on medium 8-10 minutes until soft and slightly sticky, adding 1-3 tbsp bread flour if needed. Transfer to an oiled bowl, cover and rise 1-1 1/2 hours until doubled.",
       "Roll on a floured surface to 10 x 14 inches. Spread softened filling butter, leaving a 1/4-inch margin at the far short side. Mix brown sugar and cinnamon and rub over butter.",
       "Roll tightly from the other short side and seal. Trim 1/2 inch from each end, gently compact and cut nine 1-inch slices. Place in a parchment-lined 9 x 9-inch or 11 x 7-inch pan. Cover and rise 45-60 minutes until doubled and touching.",
@@ -3236,7 +3249,7 @@
     "introduction": "Savory scones with bacon, cheddar and chives.",
     "directions": [
       "Heat oven to 400 F with rack centered; grease or line a baking sheet.",
-      "Whisk flour, salt, baking powder and sugar. Work cold butter into flour until unevenly crumbly, with some larger pieces. Mix in cheddar cheese, chives and cooked, cooled, crumbled bacon.",
+      "Whisk flour, salt, baking powder and sugar. Work cold butter into flour until unevenly crumbly, with some larger pieces. Mix in cheddar cheese, chives or scallion tops, and cooked, cooled, crumbled bacon.",
       "Stir in cream, adding a few teaspoons more if needed until dough holds together. Pat into a 7-inch disk about 1 inch thick, transfer to sheet and cut into eight wedges; separate slightly.",
       "Brush with cream and bake 20 to 22 minutes until golden. Cool on the pan. Refrigerate leftovers wrapped and reheat, or freeze for longer storage.",
       "For mini scones, make two 5-inch disks and cut eight wedges from each. Bake at 400 F about 15 minutes, or 18 minutes if frozen. Unbaked full-size scones can be frozen before brushing; brush with cream and bake from frozen 22 to 24 minutes at 400 F."
@@ -3250,9 +3263,9 @@
     "introduction": "Bacon and egg fried rice with bean sprouts.",
     "directions": [
       "If not using leftover rice, bring water to a boil, add uncooked long-grain white rice and 1 tsp salt. Boil uncovered over medium heat about 5 to 7 minutes until most water is absorbed. Stir, cover and cook on low 20 to 25 minutes. Fluff, cool and refrigerate until cold.",
-      "Cook bacon in a deep skillet over medium heat 15 to 18 minutes until crisp. Transfer to paper towels and reserve at least 3 tbsp drippings. Wash and dry the skillet or use another.",
+      "Cook bacon in a deep skillet over medium heat 15 to 18 minutes until crisp. Transfer to paper towels and reserve 3 tbsp drippings. Wash and dry the skillet or use another.",
       "Beat eggs with 1/2 tsp salt. Scramble in 1 tsp bacon drippings over medium heat for 3 to 5 minutes until cooked; set aside.",
-      "Heat 2 to 3 tbsp drippings in a wok over medium-low. Stir garlic and ginger powder constantly for 15 to 30 seconds. Raise heat to medium; add cooked white rice, eggs and bean sprouts. Stir frequently 5 to 7 minutes until hot.",
+      "Heat the remaining drippings (about 2 to 3 tbsp) in a wok over medium-low. Stir garlic and ginger powder constantly for 15 to 30 seconds. Raise heat to medium; add cooked white rice, eggs and bean sprouts. Stir frequently 5 to 7 minutes until hot.",
       "Stir in 1/4 cup soy sauce and cook 1 1/2 to 2 minutes. Lower heat and add more soy sauce a teaspoon at a time if needed. Stir in bacon and green onions. Cover and cook on low 10 minutes."
     ],
     "needs_review": false,
@@ -3475,7 +3488,7 @@
     "directions": [
       "Pulse crust flour, salt, sugar, chilled butter and ice water in a food processor until coarse crumbs form. Shape into two disks, wrap and chill at least 1 hour. Heat oven to 425 F.",
       "For sauce, whisk flour, onion powder, garlic powder, salt and pepper with milk. Bring 2 cups water to a boil in a 4-quart pan, dissolve bouillon and whisk in milk mixture. Cook over medium heat, stirring, about 3 minutes until thick; cover and set aside.",
-      "Cover and cook potatoes, 2 tbsp butter, garlic and 1/2 cup water in a large nonstick saucepan 10 minutes until soft, stirring occasionally. Add carrots, onion, celery and remaining 2 tbsp butter; cover and cook another 10 minutes until soft. Stir in peas, corn, cooked chicken and sauce.",
+      "Cover and cook potatoes, 2 tbsp butter, garlic and 1/2 cup water in a large nonstick saucepan 10 minutes until soft, stirring occasionally. Add carrots, onion, celery and remaining 2 tbsp butter; cover and cook another 10 minutes until soft. Stir in peas, corn, cooked chicken and sauce; season the filling with salt and pepper to taste.",
       "Roll both crust disks. Fit one into a pie plate, add filling and cover with the second. Seal edges and cut an X in the top. Whisk yolk with cream and brush over crust; shield edges.",
       "Bake on lower rack 30 to 35 minutes until golden and bubbling, removing shield for the last 5 minutes if needed. Cool on a rack at least 10 minutes."
     ],
@@ -3565,7 +3578,7 @@
       }
     ],
     "ingredient_corrections": {
-      "1 and ½ cups (12 oz) cooked crumbled sausage*": "1 1/2 cups (12 oz) cooked crumbled sausage [1]",
+      "1 and ½ cups (12 oz) cooked crumbled sausage*": "1 1/2 cups cooked crumbled sausage [1]",
       "½ cup (8 tbsp; 113g) unsalted butter, divided (6 tbsp (85g) cold, 2 tbsp (28g) melted)*": "1/2 cup (8 tbsp; 113 g) unsalted butter, divided [2]"
     },
     "recipe_notes": [
@@ -3585,11 +3598,14 @@
     "directions": [
       "Heat oven to 350 F and grease a 13 x 9-inch pan. Brown sausage and drain thoroughly.",
       "Cut biscuit dough into 1-inch pieces and arrange in the pan. Layer sausage and cheese over them.",
-      "Whisk eggs and milk with salt and pepper; pour over layers. Prepare gravy according to package directions and pour over all.",
+      "Whisk eggs and milk with salt and pepper; pour over layers. Prepare gravy with the liquid specified on its package, then pour over all.",
       "Bake 35 to 45 minutes until eggs and biscuits are cooked through. Serve warm."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "ingredient_corrections": {
+      "1 (2¾ oz) package peppered gravy mix (makes 2 cups)": "1 (2 3/4 oz) package peppered gravy mix (makes 2 cups), plus any liquid required by the package"
+    }
   },
   {
     "recipe_id": "6e950bddea0df66a",
@@ -3688,13 +3704,17 @@
     "needs_review": false,
     "review_notes": [],
     "ingredient_corrections": {
-      "1.5 tsp sea salt or 2 tsp kosher salt (10 g), see notes above": "1 1/2 tsp sea salt or 2 tsp kosher salt (10 g) [1]"
+      "1.5 tsp sea salt or 2 tsp kosher salt (10 g), see notes above": "1 1/2 tsp sea salt or 2 tsp kosher salt (10 g) [1]",
+      "1¼ cups (330 g) cold buttermilk": "1 1/4 cups cold buttermilk"
     },
     "recipe_notes": [
       {
         "marker": "1",
         "text": "The source previously used 1 tsp (6 g) salt; use that amount if you prefer the less-salty original."
       }
+    ],
+    "source_notes": [
+      "The 1 1/4 cups buttermilk is an editorial choice; the biscuits have not been baking-tested with this amount."
     ]
   },
   {
@@ -3778,7 +3798,7 @@
     "recipe_id": "e2b91941f8a205d0",
     "introduction": "Chicken, peppers and broccoli tossed with cashews and ginger sauce.",
     "directions": [
-      "Toss chicken with cornstarch, salt and pepper.",
+      "Toss chicken with cornstarch or arrowroot powder, salt and pepper.",
       "Heat oil in a large skillet over medium-high. Saute chicken 4 minutes until lightly browned. Add bell peppers, broccoli and green onions; cook about 5 minutes until chicken is cooked through and vegetables are crisp-tender. Stir in cashews for 30 seconds.",
       "Meanwhile mix soy sauce, rice vinegar, 2 tbsp honey, ginger, garlic and 1/4 tsp red pepper flakes. Add honey or flakes to taste. Pour over chicken and vegetables, toss and serve immediately with cooked brown rice or quinoa."
     ],
@@ -3937,13 +3957,17 @@
     "directions": [
       "Heat oven to 425 F and line a baking sheet with parchment paper. Cut pizza dough and mozzarella into 33 pieces each.",
       "Flatten each dough piece around a cheese piece and seal. Arrange rows of 7, 6, 5, 4, 3, 2 and 1 balls; add three around the top for a star and two at the base for a stem.",
-      "Whisk melted butter, Parmesan, garlic powder and Italian seasoning; brush generously over dough. Bake 15 to 18 minutes until golden and serve with marinara."
+      "Whisk melted butter, Parmesan, garlic powder and Italian seasoning; brush generously over dough. Bake 15 to 18 minutes or longer as needed, until golden and the dough in the center is cooked through and serve with marinara."
     ],
     "needs_review": false,
     "review_notes": [],
     "source_notes": [
-      "The source does not give a weight or package size for the pizza dough or mozzarella; it calls for 33 pieces of each."
-    ]
+      "The dough and cheese quantities are a starting point adapted from a similar 32-piece bread; this 33-piece version has not been baking-tested."
+    ],
+    "ingredient_corrections": {
+      "Pizza dough (cut into 33 pieces)": "1 1/2 lb pizza dough (cut into 33 pieces)",
+      "Mozzarella cheese (cut into 33 pieces)": "8 oz mozzarella cheese (cut into 33 pieces)"
+    }
   },
   {
     "recipe_id": "550b67dede2d3259",
@@ -3987,7 +4011,7 @@
     "directions": [
       "Cook tortellini according to package directions and drain. Steam or boil asparagus to desired tenderness and drain.",
       "Heat oil in a large skillet. Season chopped chicken with salt and Italian seasoning and cook, stirring occasionally, until the chicken reaches 165 F on a food thermometer.",
-      "Add tortellini, asparagus and two-thirds of cooked bacon. Add cream and boil 1 to 2 minutes, stirring occasionally, until sauce thickens. Stir in Parmesan if desired.",
+      "Add tortellini, asparagus and two-thirds of cooked bacon. Add cream and boil 1 to 2 minutes, stirring occasionally, until sauce thickens. Stir in Parmesan.",
       "Remove from heat, top with remaining bacon and serve."
     ],
     "needs_review": false,
@@ -4096,13 +4120,19 @@
     "directions": [
       "Peel and slice carrots into 1-inch rounds; peel and cube potato. Dice chicken and season with salt and pepper.",
       "Grease the slow cooker. Shake curry sauce and pour it in; add chicken, carrots and potato and stir to coat. Cover and cook on low about 5 to 6 hours.",
-      "About 30 minutes before serving, shake coconut cream and stir in half the can. Cover and finish cooking 30 minutes. Stir and serve over rice."
+      "About 30 minutes before serving, stir in 6 3/4 fl oz coconut cream or coconut milk. Cover and finish cooking 30 minutes. Check that the chicken reaches 165 F on a food thermometer. Stir and serve over cooked rice if desired."
     ],
     "needs_review": false,
     "review_notes": [],
     "title": "Slow Cooker Chicken Curry",
     "source_notes": [
-      "The source calls for half a can of coconut cream or milk without specifying the can size. The intended amount is unknown."
+      "The 6 3/4 fl oz coconut milk or cream is an editorial starting amount; the curry has not been cooking-tested with it."
+    ],
+    "ingredient_corrections": {
+      "1 can Coconut Cream (or Coconut Milk)": "6 3/4 fl oz (about 200 mL) coconut cream or coconut milk"
+    },
+    "additional_ingredients": [
+      "Cooked rice, for serving (optional)"
     ]
   },
   {
@@ -4211,8 +4241,8 @@
     "needs_review": false,
     "review_notes": [],
     "ingredient_corrections": {
-      "12-16 oz Cooked Bacon (– chopped (about 1½ cups) (SEE NOTES))": "12-16 oz cooked bacon, chopped (about 1 1/2 cups) [1]",
-      "10 oz Chopped Frozen Spinach (– thawed, drained & squeezed dry (can substitute 1½ cups Fresh Spinach))": "10 oz frozen chopped spinach, thawed, drained and squeezed dry (or 1 1/2 cups fresh spinach, stemmed, sauteed and squeezed dry)"
+      "12-16 oz Cooked Bacon (– chopped (about 1½ cups) (SEE NOTES))": "1 1/2 cups cooked bacon, chopped [1]",
+      "10 oz Chopped Frozen Spinach (– thawed, drained & squeezed dry (can substitute 1½ cups Fresh Spinach))": "10 oz frozen chopped spinach, thawed, drained and squeezed dry"
     },
     "recipe_notes": [
       {
@@ -4220,9 +4250,7 @@
         "text": "To cook the bacon in the oven, arrange it on a rack over a baking sheet and bake at 425 F (400 F convection) for 12 to 18 minutes, until crisp."
       }
     ],
-    "source_notes": [
-      "The source offers 1 1/2 cups fresh spinach in place of 10 oz frozen spinach. These amounts may not be equivalent; the substitution has not been verified."
-    ]
+    "source_notes": []
   },
   {
     "recipe_id": "917cff44a9fb6db5",
@@ -4313,8 +4341,12 @@
     "cook_time_override": "55-60 min",
     "total_time_override": "3-4 hr rising, 30 min resting, plus preparation and baking",
     "ingredient_corrections": {
-      "1 yeast (7g, 2¼ tsp)": "1 packet (7 g or 2 1/4 tsp) active dry yeast"
-    }
+      "1 yeast (7g, 2¼ tsp)": "1 packet (7 g or 2 1/4 tsp) active dry yeast",
+      "600 g AP flour (about 4 cups, lightly packed and leveled off)": "600 g all-purpose flour (weigh for accuracy)"
+    },
+    "source_notes": [
+      "The 600 g flour amount is an editorial choice; the loaf has not been baking-tested with this amount."
+    ]
   },
   {
     "recipe_id": "9b7637caf55faeae",
@@ -4474,7 +4506,7 @@
     "introduction": "A vegetable and sausage minestrone with beans.",
     "directions": [
       "Brown sausage, breaking it into small pieces. Whisk bouillon pastes into water, add to sausage and bring to a simmer.",
-      "Add tomatoes with juice, garlic, seasonings, drained beans and vegetables. Simmer 20 minutes. Add kale or spinach and simmer about 5 minutes until wilted.",
+      "Add tomatoes with juice, garlic, seasonings, drained beans, vegetables except kale and spinach, and 1 tsp salt. Simmer 20 minutes. Add kale and spinach and simmer about 5 minutes until wilted. Taste and add more salt if needed.",
       "Optionally cook 1 cup small pasta shells separately, drain, and stir into the soup before serving. Serve with grated Parmesan. Refrigerate leftovers covered."
     ],
     "needs_review": false,
@@ -4483,7 +4515,8 @@
       "1 cup small pasta shells": "1 cup small pasta shells (optional)",
       "1 tbsp Beef bouillon paste (See notes for another option*)": "1 tbsp beef bouillon paste [1]",
       "1 tbsp Chicken bouillon paste (See notes for another option*)": "1 tbsp chicken bouillon paste [1]",
-      "1 tbsp Italian seasoning spice (See notes for subs*)": "1 tbsp Italian seasoning [2]"
+      "1 tbsp Italian seasoning spice (See notes for subs*)": "1 tbsp Italian seasoning [2]",
+      "1 tbsp Kosher salt ((extra to taste!))": "Up to 1 tbsp kosher salt, to taste (start with 1 tsp)"
     },
     "recipe_notes": [
       {
@@ -4496,7 +4529,7 @@
       }
     ],
     "source_notes": [
-      "The source does not clearly explain how to prepare the pasta, and its salt amount has not been verified. Cooking the pasta separately is an interpretation."
+      "The separate pasta preparation and adjustable salt amount have not been cooking-tested."
     ]
   },
   {
@@ -4607,8 +4640,12 @@
     "needs_review": false,
     "review_notes": [],
     "source_notes": [
-      "The source calls for one can each of enchilada sauce and cream of chicken soup without specifying can sizes. The intended quantities are unknown."
-    ]
+      "The listed can sizes are a starting point and have not been cooking-tested in this casserole."
+    ],
+    "ingredient_corrections": {
+      "1 can green enchilada sauce": "1 (10 oz) can green enchilada sauce",
+      "1 can cream of chicken soup": "1 (10.5 oz) can condensed cream of chicken soup"
+    }
   },
   {
     "recipe_id": "26350a9483b25208",
@@ -4865,7 +4902,7 @@
     "directions": [
       "Heat oven to 350 F. Place Brie cut-side up on a baking sheet and spread with honey. Press the honeyed side into an even layer of turbinado sugar.",
       "Bake 5 to 6 minutes. Broil 1 to 2 minutes until sugar melts and caramelizes, or use a handheld torch.",
-      "Cool 1 to 2 minutes until sugar hardens; serve with crostini, crackers or vegetables."
+      "Cool 1 to 2 minutes until sugar hardens; drizzle with extra honey if desired and serve with crostini, crackers or vegetables."
     ],
     "needs_review": false,
     "review_notes": [],
@@ -4902,15 +4939,17 @@
     "introduction": "Fully cooked meatballs in a honey-garlic sauce.",
     "directions": [
       "For the slow cooker, whisk brown sugar, honey, ketchup, soy sauce and garlic. Pour over frozen meatballs in a 4-quart slow cooker, stir and cook on low 4 hours, stirring occasionally.",
-      "For the pressure cooker, simmer brown sugar, honey, ketchup, soy sauce, water and garlic on saute until slightly thickened. Turn off saute, stir in frozen meatballs and pressure cook on high for 2 minutes; quick-release pressure.",
       "For the air fryer, whisk brown sugar, honey, ketchup, soy sauce and garlic in a saucepan. Warm over medium-low heat until slightly thickened. Air-fry frozen meatballs at 350 F for 8 to 10 minutes, shaking halfway. Toss with the warm sauce, return to the air fryer and cook 2 to 4 minutes more.",
       "For the oven, bake frozen meatballs in one layer in a 9 x 13-inch pan at 375 F (191 C) for 14 to 16 minutes or according to package directions. Simmer the sauce ingredients in a saucepan over medium heat about 5 minutes until slightly thickened, then toss with meatballs. Serve as an appetizer or over rice or noodles."
     ],
     "needs_review": false,
     "review_notes": [],
-    "title": "Honey Garlic Meatballs (Air Fryer, Slow Cooker, or Instant Pot)",
-    "cook_time_override": "4 hr slow cooker; 2 min pressure cooking; 10-14 min air fryer; or 14-16 min oven",
-    "total_time_override": "Allow preparation and the selected cooking time; pressure cooking also requires time to come to pressure and release"
+    "title": "Honey Garlic Meatballs (Air Fryer, Slow Cooker, or Oven)",
+    "cook_time_override": "4 hr slow cooker; 10-14 min air fryer; or 14-16 min oven",
+    "total_time_override": "Allow preparation and the selected cooking time",
+    "omitted_ingredients": [
+      "2 tbsp of water (for instant pot recipe)"
+    ]
   },
   {
     "recipe_id": "83f2f612de373a82",
@@ -4998,7 +5037,7 @@
     "recipe_id": "444730762a2c96d0",
     "introduction": "Slow-cooked pulled chicken sandwiches with a crisp slaw.",
     "directions": [
-      "Stir ketchup, barbecue sauce, water, Worcestershire, apple cider vinegar, yellow mustard, cumin and cayenne in a slow cooker. Add chicken thighs and turn to coat.",
+      "Stir ketchup, barbecue sauce, water or chicken broth, Worcestershire, apple cider vinegar, yellow mustard, cumin and cayenne in a slow cooker. Add chicken thighs and turn to coat.",
       "Cook on low 6 to 7 hours or high 3 hours. Shred chicken, return to sauce and keep warm or serve immediately.",
       "While chicken cooks, mix carrots, cabbage, cilantro, apple cider vinegar, maple syrup, sesame oil, salt and pepper. Refrigerate until serving.",
       "Use a slotted spoon to fill buns with chicken and top with slaw."
@@ -5033,10 +5072,10 @@
     "recipe_id": "ba35a6cc7ac28dfb",
     "introduction": "Homemade pizza with tomato sauce, mozzarella and basil.",
     "directions": [
-      "Mix 1/2 tsp yeast with 3 tbsp warm water. In a large bowl gradually mix 7 3/4 cups flour with 3 to 4 cups warm water until combined; cover and rest 20 to 30 minutes.",
+      "From the 700 g water, mix 3 tbsp with 1/2 tsp yeast. In a large bowl gradually mix 7 3/4 cups flour with the remaining water until combined; cover and rest 20 to 30 minutes.",
       "Sprinkle salt over dough and add yeast mixture. With wet hands, stretch and fold dough repeatedly for 5 minutes. Rest 30 minutes, then fold about four more times. Lightly oil dough and bowl; cover and rise at room temperature 5 to 6 hours until doubled.",
       "Divide gently into six pieces on a floured surface. Shape into balls without deflating, wrap separately in lightly oiled plastic and refrigerate at least 30 minutes.",
-      "Heat a pizza stone on the bake setting to 550 F, or 500 F if that is the oven maximum. Pulse sauce ingredients in a blender.",
+      "Heat a pizza stone on the bake setting to 550 F, or 500 F if that is the oven maximum. Pulse sauce ingredients, including 1 1/2 tablespoons olive oil, in a blender.",
       "Gently stretch each dough ball to a 10- to 14-inch round with a thicker outer rim. Place on a well-floured pizza peel and top sparingly with sauce, torn mozzarella and desired toppings.",
       "Slide onto the hot stone and bake 5 to 6 minutes at 550 F, or 7 to 8 minutes at 500 F, until crust and cheese brown. Rest 5 minutes before cutting."
     ],
@@ -5062,6 +5101,14 @@
     "omitted_ingredients": [
       "Pizza stone",
       "Pizza peel"
+    ],
+    "ingredient_corrections": {
+      "3-4 c. water, divided ((700 g.))": "700 g warm water, divided (about 3 US cups total)",
+      "7¾ cups white flour (unbleached) ((1000 g.))": "7 3/4 cups (1000 g) unbleached white flour, plus more for shaping",
+      "1½ tbsp olive oil": "1 1/2 tbsp olive oil for the sauce, plus more for the dough and wrapping"
+    },
+    "source_notes": [
+      "The 700 g total water is an editorial choice; the dough and resulting crust have not been baking-tested."
     ]
   },
   {
@@ -5135,7 +5182,7 @@
     "directions": [
       "Heat oven to 375 F (190 C) and line a baking dish. Pat pork dry and rub with paprika, garlic powder, onion powder, thyme, rosemary, salt and pepper.",
       "Heat 1 tbsp oil in a skillet over medium and brown pork on all sides, about 3 to 5 minutes per side. Transfer to baking dish.",
-      "Whisk garlic, honey, soy sauce, Dijon, sriracha and remaining oil. Reserve some sauce for serving before brushing the pork.",
+      "Whisk garlic, honey, soy sauce, Dijon, sriracha and remaining oil. Reserve some clean sauce for serving, then brush the remaining sauce over the pork.",
       "Roast 15 minutes, tent with foil and roast another 15 minutes or until pork reaches 145 F (62 C). Rest loosely covered 10 minutes before slicing. Serve with reserved sauce and optional rosemary and orange."
     ],
     "needs_review": false,
@@ -5147,7 +5194,7 @@
     "introduction": "Ground pork and cabbage skillet with sesame and ginger.",
     "directions": [
       "Heat sesame oil in a large skillet over medium-high. Cook garlic, onion and white parts of green onions until fragrant and translucent.",
-      "Add ground pork, ginger, salt, pepper and sriracha; cook until pork is cooked through. Add coleslaw mix, soy sauce and rice vinegar; saute until tender.",
+      "Add ground pork, ginger, salt, pepper and sriracha or garlic chili sauce; cook until pork is cooked through. Add coleslaw mix, soy sauce and rice vinegar; saute until tender.",
       "Top with green onions, sesame seeds and optional prepared Yum Yum Sauce."
     ],
     "needs_review": false,
@@ -5182,7 +5229,10 @@
         "expected": "½ cup low-sodium soy sauce",
         "heading": "Kung Pao Sauce"
       }
-    ]
+    ],
+    "ingredient_corrections": {
+      "1 lb boneless skinless chicken breasts (cut into bite-sized pieces)": "1 lb boneless skinless chicken breasts (cut into bite-sized pieces), plus salt and pepper to taste for seasoning"
+    }
   },
   {
     "recipe_id": "fb739dab00cba24c",
@@ -5217,7 +5267,7 @@
     "directions": [
       "Heat oven to 375 F and grease a 9 x 13-inch pan. Mix ground beef or turkey, onion, garlic, breadcrumbs, Worcestershire, egg, cottage cheese and barbecue sauce. Spread in pan and bake 30 minutes.",
       "Meanwhile boil potatoes until tender and drain. Beat with butter, then sour cream, warm milk, salt and pepper.",
-      "Drain excess grease from meatloaf. Spread potatoes over it and top with cheddar and bacon. Bake another 15 minutes until hot and cheese melts."
+      "Drain excess grease from meatloaf. Spread potatoes over it and top with cheddar and bacon. Bake another 15 minutes until hot, cheese melts and the meatloaf reaches 160 F for beef or 165 F for turkey."
     ],
     "needs_review": false,
     "review_notes": [],
@@ -5442,8 +5492,8 @@
       "¼ cup grated Parmesan ($0.44)": "¼ cup grated Parmesan",
       "Freshly cracked pepper ($0.03)": "Freshly cracked pepper",
       "1 pinch crushed red pepper ($0.02)": "1 pinch crushed red pepper",
-      "3 cup fresh spinach ($0.90)": "3 cup fresh spinach",
-      "¼ cup sliced sun dried tomatoes ($1.10)": "¼ cup sliced sun dried tomatoes"
+      "3 cup fresh spinach ($0.90)": "3 cups fresh spinach (optional)",
+      "¼ cup sliced sun dried tomatoes ($1.10)": "1/4 cup sliced sun-dried tomatoes (optional)"
     },
     "recipe_notes": [
       {
@@ -5517,7 +5567,7 @@
     "recipe_id": "7657fa963fcef0d7",
     "introduction": "Pan-seared lamb chops served with a mustard, wine and thyme sauce.",
     "directions": [
-      "Mix 2 tablespoons olive oil, lemon juice, 2 tablespoons thyme, pepper, salt and 3 cloves garlic. Coat the lamb chops in the marinade and marinate in the refrigerator for 30 minutes.",
+      "Mix 2 tablespoons olive oil, lemon juice, 2 tablespoons thyme, pepper, salt and 3 cloves garlic or 1 teaspoon garlic powder. Coat the lamb chops in the marinade and marinate in the refrigerator for 30 minutes.",
       "Heat the remaining 1 tablespoon olive oil in a large skillet over medium heat. Cook the chops for about 4 minutes per side, then remove from the skillet.",
       "Add the wine to the skillet and bring to a boil. Add the mustard, 1 teaspoon thyme and remaining garlic; boil for a couple of minutes until reduced and thickened.",
       "If desired, stir in 2 tablespoons heavy cream, adding another tablespoon or two if desired. Return the chops to the pan and simmer over low-medium heat until heated through. Season the sauce with salt and cracked pepper.",
@@ -5551,10 +5601,10 @@
     "recipe_id": "b259858dbeaa426e",
     "introduction": "Pork tenderloin medallions with mushroom and onion gravy.",
     "directions": [
-      "Cut the tenderloins into equal pieces about 2 inches wide. Pat dry and season with salt and pepper.",
+      "Cut the tenderloins into equal pieces about 2 inches wide. Pat dry and season with some of the measured salt and pepper.",
       "Heat the oil in a large skillet over medium-high heat. Brown the pork for 2 to 3 minutes per side, then set aside.",
       "Melt the butter in the skillet. Cook the onions and mushrooms for 5 to 7 minutes, until tender; add the garlic and cook for 30 to 60 seconds.",
-      "Stir in the flour to coat the vegetables. Gradually stir in the broth until smooth, then add the Worcestershire sauce and seasonings. Simmer for 5 minutes.",
+      "Stir in the flour to coat the vegetables. Gradually stir in the broth until smooth, then add the Worcestershire sauce, rosemary and remaining salt and pepper. Simmer for 5 minutes.",
       "If the gravy needs thickening, mix the cornstarch and cold water, add to the pan over high heat and stir until the desired consistency. Return pork to the pan and cook until the internal temperature reaches 145 F. Rest for 3 minutes before serving."
     ],
     "needs_review": false,
@@ -5668,7 +5718,7 @@
     "directions": [
       "Heat oven to 400 F and coat a sheet pan with cooking spray.",
       "Arrange potatoes and pork chops on the pan and toss with olive oil. Mix ranch seasoning, smoked paprika, oregano and pepper; rub over both. Add salt if desired.",
-      "Roast about 30 minutes, until potatoes are tender and pork reaches 145 F. Garnish with parsley."
+      "Roast about 30 minutes, until potatoes are tender and pork reaches 145 F. Rest pork for at least 3 minutes, then garnish with parsley."
     ],
     "needs_review": false,
     "review_notes": [],
@@ -5723,7 +5773,10 @@
     ],
     "needs_review": false,
     "review_notes": [],
-    "title": "Salami Rose Appetizer"
+    "title": "Salami Rose Appetizer",
+    "ingredient_corrections": {
+      "8 oz. Mozzarella Balls (drained of water)": "24 small mozzarella balls, drained (about 8 oz; package counts vary)"
+    }
   },
   {
     "recipe_id": "94df4aa0413a1db4",
@@ -6005,15 +6058,13 @@
     "directions": [
       "Heat oven to 350 F. Cut off the tops of the peppers and remove seeds and membranes. Boil peppers 5 to 7 minutes, then drain.",
       "While peppers boil, brown beef or turkey until a food thermometer reads 160 F for beef or 165 F for turkey, then add onion and cook until softened. Drain and return to the skillet.",
-      "Stir in 1/4 to 1/3 cup cheese, rice, salt, garlic salt and 1 cup tomato sauce; heat through.",
+      "Stir in 1/4 to 1/3 cup cheese, rice, salt, garlic salt, Worcestershire sauce and 1 cup tomato sauce; heat through.",
       "Fill peppers and stand in a small baking dish, preferably 8 by 8 inches. Pour remaining sauce over them, cover with foil and bake 45 minutes. Uncover, add cheese and bake until melted."
     ],
     "needs_review": false,
     "review_notes": [],
     "title": "Stuffed Bell Peppers",
-    "source_notes": [
-      "The source lists 1 tbsp Worcestershire sauce but does not say when to add it. Its intended use is unknown."
-    ]
+    "source_notes": []
   },
   {
     "recipe_id": "1342a595138f46da",
@@ -6022,7 +6073,7 @@
       "Heat oven to 350 F. Brown sausage in a skillet over medium heat; drain. Boil jumbo pasta shells until bendable but still firm enough to fill.",
       "Mix 32 oz ricotta, 8 oz mozzarella, 1/2 cup Parmesan, 2 eggs, 1 tsp dried oregano, 4 tsp garlic powder and pepper; stir in 4 cups fresh spinach.",
       "Spread half the 45-oz jar of sauce in a 9-by-13-inch dish. Fill shells with cheese mixture and arrange open-side up. Use a second small dish or freeze extra shells if needed.",
-      "Top with remaining sauce, sausage, 4 oz mozzarella and 1/4 cup Parmesan. Cover with tented foil and bake 25 to 40 minutes until bubbly. Optionally broil uncovered 3 to 5 minutes, watching closely. Rest 10 minutes."
+      "Top with remaining sauce, sausage, 4 oz mozzarella and 1/4 cup Parmesan. Cover with tented foil and bake 25 to 40 minutes until bubbly. Optionally broil uncovered 3 to 5 minutes, watching closely. Rest 10 minutes, then garnish with parsley."
     ],
     "needs_review": false,
     "review_notes": [],
@@ -6071,7 +6122,10 @@
     "needs_review": false,
     "review_notes": [],
     "title": "Sun-Dried Tomato Stuffed Chicken",
-    "total_time_override": "At least 30 min resting, plus preparation and cooking"
+    "total_time_override": "At least 30 min resting, plus preparation and cooking",
+    "ingredient_corrections": {
+      "1 tbsp olive oil": "1 tbsp olive oil, plus more for the pan"
+    }
   },
   {
     "recipe_id": "8ae1e024f280f52f",
@@ -6156,7 +6210,7 @@
     "recipe_id": "1197bae99f3136e9",
     "introduction": "Fluffy buttermilk pancakes for the griddle.",
     "directions": [
-      "Whisk dry ingredients in a large bowl. Whisk in buttermilk, eggs and vanilla just until combined; small lumps are fine. Rest batter 10 minutes.",
+      "Whisk dry ingredients in a large bowl. Whisk in buttermilk, eggs and optional vanilla just until combined; small lumps are fine. Rest batter 10 minutes.",
       "Heat a skillet or griddle over medium and grease with cooking spray, butter or oil. Add 1/3 to 1/2 cup batter per pancake.",
       "Flip when bubbles appear and cook the other side until golden. Serve with butter and syrup."
     ],
@@ -6258,15 +6312,13 @@
     "introduction": "Toasted baguette topped with tomatoes, basil and Parmesan.",
     "directions": [
       "Mix tomatoes, basil, Parmesan, balsamic vinegar, 1 teaspoon olive oil, salt and pepper. Let stand about 10 minutes.",
-      "Brush both sides of baguette slices with remaining oil and rub with garlic. Heat 1 tablespoon oil in a skillet over medium heat; toast bread about 3 to 4 minutes per side, pressing gently.",
+      "Reserve 1 tablespoon of the remaining oil for the skillet. Brush both sides of baguette slices with the rest and rub with garlic. Heat the reserved 1 tablespoon oil in a skillet over medium heat; toast bread about 3 to 4 minutes per side, pressing gently.",
       "Season toast with a little salt, spoon tomato mixture on top and finish with black pepper. Serve immediately."
     ],
     "needs_review": false,
     "review_notes": [],
     "title": "Tomato-Basil Bruschetta (Julie & Julia Style)",
-    "source_notes": [
-      "The source does not clearly allocate the listed 1/4 cup olive oil: it uses some for the tomatoes, the rest for bread, and then calls for more to fry it."
-    ]
+    "source_notes": []
   },
   {
     "recipe_id": "270d5a4c1c385462",
@@ -6336,9 +6388,9 @@
     "recipe_id": "4e30e01538add480",
     "introduction": "Crisp chicken tacos with a creamy cilantro lime ranch.",
     "directions": [
-      "Heat oven to 425 F. Heat olive oil in a large skillet over high heat. Add ground chicken and onion and cook about 5 minutes, breaking up the meat, until browned.",
+      "Heat oven to 425 F. Heat olive oil in a large skillet over high heat. Add ground chicken, beef or turkey and onion and cook about 5 minutes, breaking up the meat, until browned.",
       "Add chipotle chili powder, paprika, cumin, garlic powder, red pepper flakes, oregano, salt and 3/4 cup water. Reduce heat to medium and simmer about 10 minutes until slightly thickened. Remove from heat and stir in cilantro.",
-      "Arrange taco shells on a sheet or in a 9-by-13-inch dish and bake 5 minutes. Divide chicken among shells, top with cheese and bake 10 minutes until melted.",
+      "Arrange taco shells on a sheet or in a 9-by-13-inch dish and bake 5 minutes. Divide the cooked filling among shells, top with cheese and bake 10 minutes until melted.",
       "Mix the ranch ingredients in a jar until creamy. Serve tacos with ranch, avocado, red onion and desired toppings."
     ],
     "needs_review": false,
@@ -6515,7 +6567,7 @@
     "directions": [
       "Rinse 1/2 cup uncooked quinoa. Combine with 1 cup water and bring to a boil, then reduce heat to low and simmer uncovered about 15 minutes until the water is absorbed. Remove from heat, cover and steam for 10 minutes. Fluff with a fork and let cool. Microwave edamame covered with 1/2 cup water for 5 to 7 minutes, or steam it.",
       "Shred cabbage, chop kale, grate carrot and chop scallions and cilantro. Let quinoa and edamame cool about 10 minutes.",
-      "Whisk or shake dressing ingredients until smooth and adjust seasoning. Toss quinoa, edamame and vegetables with dressing. Top with roasted cashews and red pepper flakes. Add crispy wonton strips if desired."
+      "Whisk or shake dressing ingredients until smooth and adjust seasoning. Toss quinoa, edamame and vegetables with dressing. Top with roasted cashews. Add crispy wonton strips if desired."
     ],
     "needs_review": false,
     "review_notes": [],
@@ -6587,8 +6639,8 @@
     "introduction": "Beef sliders served between roasted sweet potato slices with fresh toppings.",
     "directions": [
       "Heat the oven to 375 F and line 2 large baking sheets with parchment paper.",
-      "Cut 3 very large sweet potatoes into 1/3-inch-thick discs. Arrange on one sheet, lightly spray with avocado oil, and sprinkle with sea salt and pepper. Bake 20 to 25 minutes, flipping once.",
-      "Mix the 1 lb ground beef or bison with Italian seasoning, sea salt, onion powder, garlic powder and pepper. Form large spoonfuls into mini patties and arrange on the other sheet.",
+      "Cut 3 very large sweet potatoes into 1/3-inch-thick discs. Arrange on one sheet, lightly spray with avocado oil, and sprinkle with some of the measured sea salt and pepper. Bake 20 to 25 minutes, flipping once.",
+      "Mix the 1 lb ground beef or bison with Italian seasoning, remaining sea salt and pepper, onion powder and garlic powder. Form large spoonfuls into mini patties and arrange on the other sheet.",
       "Bake at 375 F for about 15 minutes, until the ground meat reaches an internal temperature of 160 F. Remove and immediately sprinkle with the 1/3 cup shredded cheddar.",
       "For each slider, top a sweet potato slice with 1 tablespoon mashed avocado or, if desired, homemade ketchup and mayonnaise. Add a patty, lettuce, sliced tomato and red onion; finish with another sweet potato slice. Serve immediately."
     ],
@@ -7012,7 +7064,7 @@
     "introduction": "Creamy Tuscan chicken for the slow cooker or pressure cooker.",
     "directions": [
       "For the slow cooker: Heat coconut oil in a skillet over medium-high heat. Season chicken with sea salt and pepper, sear until golden on both sides, break into large chunks and put in the slow cooker.",
-      "Whisk broth and flour, pour into the skillet and simmer over medium heat while stirring to deglaze. Transfer thickened sauce to the slow cooker. Mix all remaining ingredients except spinach in a bowl and pour over chicken. Cover and cook on low 3 to 4 hours or high 1 1/2 to 2 hours. Stir in fresh spinach until wilted and serve with optional Parmesan.",
+      "Whisk broth and flour, pour into the skillet and simmer over medium heat while stirring to deglaze. Transfer thickened sauce to the slow cooker. Mix all remaining ingredients except spinach in a bowl and pour over chicken. Cover and cook on low 3 to 4 hours or high 1 1/2 to 2 hours, until the chicken reaches 165 F on a food thermometer. Stir in fresh spinach until wilted and serve with optional Parmesan.",
       "For the Instant Pot: Use saute to heat oil, season and brown chicken, break into chunks and set aside. Add the chicken bone broth and scrape up any browned bits. Check your appliance manual for its minimum amount of thin, water-based liquid and add more broth if needed. Add the sun-dried tomatoes and seasonings, then return the chicken to the pot.",
       "Seal and cook on high pressure for 6 minutes. Let the pressure release naturally until the float valve drops, then open. Check that the chicken reaches 165 F. Whisk 1 tablespoon gluten-free flour or arrowroot powder with a little cold water until smooth, then stir into the sauce with the coconut milk and Parmesan. Use saute, stirring, until the sauce thickens and the flour is cooked. Stir in spinach until wilted and serve with optional Parmesan."
     ],
@@ -7122,9 +7174,9 @@
     "introduction": "Ground chicken stir-fried with vegetables and cashews.",
     "directions": [
       "Whisk cornstarch and water into a slurry, then whisk in the remaining sauce ingredients; set aside.",
-      "Heat a large skillet or wok over medium-high heat with 1 tablespoon olive oil. Add ground chicken, salt and pepper, breaking up the meat. Cook 5 to 7 minutes until cooked through; remove.",
+      "Heat a large skillet or wok over medium-high heat with 1 tablespoon olive oil. Add ground chicken or turkey, salt and pepper, breaking up the meat. Cook 5 to 7 minutes until cooked through; remove.",
       "Reduce heat to medium and add remaining oil. Cook onions about 2 minutes until softened, then add the other chopped vegetables and stir constantly for 3 to 5 minutes for crisp vegetables or 5 to 7 minutes for softer vegetables.",
-      "Add garlic and ginger and cook about 30 seconds. Return chicken, add sauce and bring to a boil. Cook, stirring frequently, 1 to 2 minutes until thickened. Remove from heat, stir in cashews and serve over rice or noodles."
+      "Add garlic and ginger and cook about 30 seconds. Return the cooked meat, add sauce and bring to a boil. Cook, stirring frequently, 1 to 2 minutes until thickened. Remove from heat, stir in cashews and serve over rice or noodles."
     ],
     "needs_review": false,
     "review_notes": [],
@@ -7164,14 +7216,17 @@
         "expected": "¼ cup creamy cashew butter",
         "heading": "Cashew Dressing"
       }
-    ]
+    ],
+    "ingredient_corrections": {
+      "1.5 lb skirt steak ((or flank steak))": "1 1/2 lb skirt or flank steak, plus black pepper to taste and avocado oil if using a skillet"
+    }
   },
   {
     "recipe_id": "84c71644bae4a278",
     "introduction": "Steak and crisp vegetables in a sweet-savory stir-fry sauce.",
     "directions": [
       "Optionally pat steak dry and freeze on a plate for 20 to 30 minutes until firm, then slice against the grain 1/8 to 1/4 inch thick. Prepare vegetables and sauce while it chills.",
-      "Whisk soy sauce, coconut aminos or tamari, rice vinegar, orange juice, honey, cornstarch and sesame oil. Heat a 12-inch cast-iron skillet or large wok over high heat with 1 tablespoon oil. Add steak, season with salt and pepper and stir-fry 3 to 4 minutes until charred and medium-rare; remove with tongs.",
+      "Whisk soy sauce, coconut aminos or tamari, rice vinegar, orange juice, honey, cornstarch or arrowroot powder, and sesame oil. Heat a 12-inch cast-iron skillet or large wok over high heat with 1 tablespoon oil. Add steak, season with salt and pepper and stir-fry 3 to 4 minutes until charred and medium-rare; remove with tongs.",
       "Heat the second tablespoon olive oil in the pan. Cook carrots and asparagus 3 minutes, stirring frequently. Add bell pepper and snow peas and stir-fry another 3 minutes. Add garlic and cook 1 minute, tossing frequently.",
       "Return steak and add sauce, whisking it again first if the starch has settled. Stir-fry about 3 minutes until sauce thickens and vegetables are bite-tender. Stir in sesame seeds and serve over rice, cauliflower rice or noodles. Refrigerate sealed leftovers up to 4 days."
     ],
@@ -7251,7 +7306,7 @@
     "introduction": "Avocado salad with fresh herbs, toasted pepitas and lime dressing.",
     "directions": [
       "Toast pepitas in a large skillet over medium heat for 3 to 5 minutes, stirring often, until the edges begin to turn golden and they pop. Remove from heat, stir in chili powder, olive oil and a pinch of salt, and cool.",
-      "Combine chopped radish, green onion, herbs and jalapeno in a bowl. In another bowl whisk lime juice, olive oil, honey and salt for the dressing.",
+      "Combine chopped radish, green onion, herbs and jalapeno in a bowl. In another bowl whisk lime juice, olive oil, honey or maple syrup, and salt for the dressing.",
       "Halve and pit avocados, quarter them, peel and slice into long strips, or dice as desired. Arrange in a serving bowl and drizzle with dressing.",
       "Stir pepitas into the herb mixture and spoon over avocados. Finish with optional flaky salt or lime zest."
     ],
@@ -7305,7 +7360,7 @@
       "Combine the meatball ingredients thoroughly and use your hands or a cookie scoop to form about 16 small meatballs.",
       "Heat oil in a large skillet over medium heat. Cook meatballs, turning slowly, until golden on all sides. Meanwhile whisk sauce ingredients in a medium bowl.",
       "Pour sauce over browned meatballs and reduce heat to low. Simmer 4 to 5 minutes, stirring occasionally, until the sauce thickens and a food thermometer reads at least 165 F in the center of the ground turkey or chicken meatballs. If using ground beef or pork instead, cook to at least 160 F.",
-      "Garnish with chopped green onions and serve over cooked brown rice, quinoa or cauliflower rice."
+      "Garnish with chopped green onions and sesame seeds and serve over cooked brown rice, quinoa or cauliflower rice."
     ],
     "needs_review": false,
     "review_notes": [],
@@ -7545,7 +7600,7 @@
     "introduction": "Kale salad with vegetables, fruit, nuts and seeds.",
     "directions": [
       "Mix dressing ingredients in a small bowl and adjust salt and pepper. Massage chopped kale in a bowl with 1/2 tablespoon olive oil.",
-      "Add carrot, cucumber, red pepper, avocado, dried cranberries, cubed cheddar, nuts and seeds, reserving about 1 to 2 tablespoons of each for the top. Stir, then mix in dressing.",
+      "Add carrot, cucumber, red pepper, avocado, dried cranberries, cubed cheddar and nuts, reserving about 1 to 2 tablespoons of each for the top. Stir, then mix in dressing.",
       "Top with the reserved ingredients. Serve immediately or cover with plastic wrap and chill for 1 hour."
     ],
     "needs_review": false,
@@ -7563,9 +7618,7 @@
         "heading": "Dressing"
       }
     ],
-    "source_notes": [
-      "The source directions mention seeds, but the ingredient list does not specify their type or amount."
-    ]
+    "source_notes": []
   },
   {
     "recipe_id": "d59cc08240423e0e",
@@ -7618,7 +7671,7 @@
       "Heat oven to 375 F. Lightly spray an 11-by-8-inch rectangular baking dish with avocado oil and line a large baking sheet with parchment; use a 13-by-9-inch dish for a doubled recipe.",
       "Arrange zucchini slices on the sheet without overlap, season with sea salt and pepper, and bake 8 to 10 minutes until slightly tender and moisture is released. Pat dry.",
       "Spray a large skillet lightly with oil and heat over medium. Cook ground meat, breaking it up, for about 6 to 8 minutes. Add marinara, garlic and seasonings and simmer over medium-low heat about 15 minutes until thickened.",
-      "Mix ricotta, 2/3 cup shredded mozzarella, egg and chopped fresh basil; season with a pinch of salt and pepper.",
+      "Mix ricotta or cottage cheese, 2/3 cup shredded mozzarella, egg and chopped fresh basil; season with a pinch of salt and pepper.",
       "Spread a large spoonful of meat sauce in the dish. Alternate layers of zucchini, cheese mixture and meat sauce until used. Top with remaining mozzarella and bake 20 to 25 minutes until bubbly and melted. Garnish with additional fresh basil if desired."
     ],
     "needs_review": false,
@@ -7642,7 +7695,7 @@
     "directions": [
       "Heat oil in a large wok or skillet over medium-high heat. Add chicken pieces in one layer and cook undisturbed 2 minutes until browned on one side.",
       "Stir in fresh ginger, garlic and chili flakes; cook 2 minutes more or until chicken is cooked through. Add green beans and bell pepper and stir-fry another 3 minutes until crisp-tender.",
-      "Add soy sauce or coconut aminos and orange juice; simmer 1 minute. Adjust seasoning, sprinkle with sesame seeds and remove from heat. Serve with brown rice or quinoa."
+      "Add soy sauce, coconut aminos or liquid aminos, and orange juice; simmer 1 minute. Adjust seasoning, sprinkle with sesame seeds and remove from heat. Serve with brown rice or quinoa."
     ],
     "needs_review": false,
     "review_notes": [],
@@ -7797,7 +7850,10 @@
       "Store in an airtight container in the refrigerator for up to 1 week."
     ],
     "needs_review": false,
-    "review_notes": []
+    "review_notes": [],
+    "ingredient_corrections": {
+      "1 cup peanut (almond, or other nut butter (Pick your favorite!))": "1 cup peanut butter, almond butter or another nut butter"
+    }
   },
   {
     "recipe_id": "315c13ac8be60130",
@@ -7893,15 +7949,18 @@
     ],
     "title": "Comforting Beef Stew",
     "source_notes": [
-      "The pressure-cooker directions are an untested cookbook adaptation. The source also gives conflicting beef sizes: 2-inch pieces in the ingredients and 1 1/2-inch cubes in the method."
-    ]
+      "The pressure-cooker directions are an untested cookbook adaptation."
+    ],
+    "ingredient_corrections": {
+      "2 lb beef chuck (preferably grass-fed, cut into 2-inch pieces)": "2 lb beef chuck, cut into 1 1/2-inch pieces"
+    }
   },
   {
     "recipe_id": "676f53d44af79424",
     "introduction": "A summer steak salad with corn, avocado and a fresh dressing.",
     "directions": [
       "Remove steak from the refrigerator and let stand at room temperature for at least 20 minutes. Season both sides generously with sea salt and pepper.",
-      "Melt ghee in a heavy skillet over medium-high heat. Cook the steak until a food thermometer reads at least 145 F, then rest it for at least 3 minutes while preparing the dressing. Alternatively, grill the steak to the same temperature and rest it for at least 3 minutes; grill the corn as well.",
+      "Melt ghee or butter in a heavy skillet over medium-high heat. Cook the steak until a food thermometer reads at least 145 F, then rest it for at least 3 minutes while preparing the dressing. Alternatively, grill the steak to the same temperature and rest it for at least 3 minutes; grill the corn as well.",
       "Shake dressing ingredients in a small jar or bowl until emulsified. Put chopped cucumber and avocado on a platter, slice corn from the cob and add it, then toss with dressing. Slice steak and toss with vegetables; serve immediately."
     ],
     "needs_review": false,
@@ -7950,7 +8009,7 @@
       }
     ],
     "directions": [
-      "Heat oven to 400 F. Combine all vegetables except spinach in a large bowl and toss with salad salt, pepper, oregano and olive oil. Spread on a baking sheet and bake 40 minutes.",
+      "Heat oven to 400 F. Combine bell pepper, sweet potato, Brussels sprouts and red onion in a large bowl and toss with salad salt, pepper, oregano and olive oil. Spread on a baking sheet and bake 40 minutes.",
       "Stir dressing olive oil, prepared balsamic vinaigrette and maple syrup together in a small bowl.",
       "Place spinach and any other desired greens in bowls. Add roasted vegetables and feta, then drizzle with dressing."
     ],
@@ -7960,7 +8019,8 @@
     ],
     "title": "Roasted Vegetable Salad with Maple-Balsamic Vinaigrette",
     "ingredient_corrections": {
-      "2 tbsp balsamic vinaigrette": "2 tbsp prepared balsamic vinaigrette"
+      "2 tbsp balsamic vinaigrette": "2 tbsp prepared balsamic vinaigrette",
+      "1 cup spinach, for salad base": "1 cup spinach, plus other salad greens if desired"
     },
     "source_notes": [
       "The source calls for balsamic vinaigrette; it is unclear whether balsamic vinegar was intended. This version uses prepared vinaigrette."
@@ -7971,7 +8031,7 @@
     "introduction": "Rosemary chicken, bacon and avocado over greens with a rosemary vinaigrette.",
     "directions": [
       "Cook bacon in a large skillet over medium-low heat until crisp and the fat renders. Drain bacon on paper towels.",
-      "Season chicken with salt and pepper and cover with rosemary. In the same skillet over medium-high heat, cook chicken 5 to 6 minutes per side until golden and crisp and the thickest part reaches 165 F. Rest briefly, then slice.",
+      "Season chicken with salt and pepper and cover with rosemary. Add the 1 tablespoon chicken-and-salad olive oil to the same skillet over medium-high heat, then cook chicken 5 to 6 minutes per side until golden and crisp and the thickest part reaches 165 F. Rest briefly, then slice.",
       "For the vinaigrette, whisk mustard, oil and vinegar, then whisk in rosemary and a pinch of salt and pepper. Toss greens with watercress and tomatoes; top with chicken, bacon and avocado and drizzle with dressing."
     ],
     "needs_review": false,
@@ -7989,9 +8049,7 @@
         "heading": "Rosemary Vinaigrette"
       }
     ],
-    "source_notes": [
-      "The source lists 1 tbsp olive oil separately from the vinaigrette oil, but does not say how to use the tablespoon."
-    ]
+    "source_notes": []
   },
   {
     "recipe_id": "10aab0510ea7893b",
@@ -8049,17 +8107,15 @@
     "recipe_id": "9b6101e04bd1806f",
     "introduction": "Lemon herb chicken and vegetables roasted on one sheet pan.",
     "directions": [
-      "Pat chicken breasts dry and cut into 1 1/2-inch chunks. Mix parsley, Italian seasoning, onion powder, paprika, seasoned salt and black pepper. Toss chicken with half the seasoning, 2 tablespoons olive oil, minced garlic, lemon zest and lemon juice. Cover and refrigerate 30 minutes.",
+      "Pat chicken breasts dry and cut into 1 1/2-inch chunks. Mix parsley, Italian seasoning, onion powder, paprika, seasoned salt and black pepper. Toss chicken with half the seasoning, 2 tablespoons olive oil, minced garlic, and the zest and juice of 1 lemon. Cover and refrigerate 30 minutes.",
       "Heat oven to 425 F and line a large sheet with parchment. Halve baby carrots lengthwise and halve baby Yukon gold potatoes, or quarter large ones. Toss on the sheet with 2 more tablespoons olive oil and most of the remaining seasoning, reserving about 1 teaspoon. Roast 20 minutes. Chop broccoli into bite-sized florets.",
       "Stir carrots and potatoes and move to one side. Add broccoli and a little more minced garlic. Drizzle with the last tablespoon olive oil, sprinkle with reserved seasoning and toss. Remove chicken from marinade, discard excess marinade and arrange chicken without overlapping.",
-      "Roast another 15 to 20 minutes until chicken reaches 165 F and vegetables are tender. For extra color, optionally broil on high for the final 1 to 2 minutes, watching closely. Serve hot."
+      "Roast another 15 to 20 minutes until chicken reaches 165 F and vegetables are tender. Cut the remaining lemon into wedges for serving. For extra color, optionally broil on high for the final 1 to 2 minutes, watching closely. Serve hot."
     ],
     "needs_review": false,
     "review_notes": [],
     "total_time_override": "30 min marinating, then 35-40 min roasting, plus preparation",
-    "source_notes": [
-      "The source lists two lemons but does not specify how much zest or juice to use in the marinade."
-    ]
+    "source_notes": []
   },
   {
     "recipe_id": "bb4881ccd95d6689",
@@ -8132,8 +8188,8 @@
     "directions": [
       "Halve a medium spaghetti squash, remove seeds and lightly coat the inside with olive oil. Bake skin-side up on a sheet pan at 375 F for about 45 minutes. Cool slightly, scrape strands with a fork and blot some moisture with paper towels.",
       "Heat a large skillet over medium-high heat. Crumble in meat and cook until browned and a food thermometer reads 160 F for beef or 165 F for turkey; drain fat and set aside.",
-      "Heat olive oil in the skillet. Saute onion and green peppers about 3 minutes until tender, adding garlic and mushrooms during the last 30 seconds. Add diced tomatoes, tomato sauce, fresh parsley, basil, oregano, salt and pepper.",
-      "Bring to a gentle boil, add squash strands and cooked meat and submerge in the sauce. Simmer 2 minutes until heated through. Garnish with fresh chopped basil and a little Parmesan; serve warm."
+      "Heat olive oil in the skillet. Saute onion and green peppers about 3 minutes until tender, adding garlic and mushrooms during the last 30 seconds. Add diced tomatoes, tomato sauce, fresh parsley, dried basil, oregano, salt and pepper.",
+      "Bring to a gentle boil, add squash strands and cooked meat and submerge in the sauce. Simmer 2 minutes until heated through. Garnish with fresh chopped basil and Parmesan if desired; serve warm."
     ],
     "needs_review": false,
     "review_notes": [],
@@ -8143,6 +8199,9 @@
     },
     "source_notes": [
       "The source lists 1 tsp oil but does not divide it between the squash and skillet. This version allows more oil for the skillet if needed."
+    ],
+    "additional_ingredients": [
+      "Fresh basil, chopped, for garnish (optional)"
     ]
   },
   {
@@ -8358,7 +8417,7 @@
     "introduction": "Beef and vegetable stir-fry with a quick sauce.",
     "directions": [
       "Whisk sauce ingredients in a small bowl.",
-      "Heat oil in a large skillet or wok over medium-high heat. Cook meat, stirring occasionally, about 5 to 6 minutes until cooked through. Add vegetables and cook another 3 to 4 minutes.",
+      "Heat oil in a large skillet or wok over medium-high heat. Season meat with salt and pepper to taste. Cook, stirring occasionally, about 5 to 6 minutes until cooked through. Add vegetables and cook another 3 to 4 minutes.",
       "Pour sauce over and stir to coat. Serve immediately over brown rice, cauliflower rice or quinoa, or store airtight in the refrigerator for 3 to 4 days or freezer for up to 2 months."
     ],
     "needs_review": false,
@@ -8385,7 +8444,7 @@
     "introduction": "Simple sourdough discard pancakes.",
     "directions": [
       "Whisk all ingredients except melted butter in a large bowl. Slowly whisk in melted butter until smooth and rest batter for 15 minutes.",
-      "Heat a griddle over medium heat until hot and just beginning to smoke. Add batter, reducing heat if needed, and cook until golden brown on both sides. Serve with butter and honey or maple syrup."
+      "Heat a griddle over medium heat until hot and just beginning to smoke. Add batter, reducing heat if needed, and cook until golden brown on both sides. Serve with additional butter and honey or maple syrup if desired."
     ],
     "needs_review": false,
     "review_notes": [],
@@ -8396,6 +8455,10 @@
     },
     "source_notes": [
       "The source lists the milk as 100 g (about 1/3 cup), but 100 g is about 100 mL, not 1/3 US cup. This recipe uses 100 g; the intended amount is unclear."
+    ],
+    "additional_ingredients": [
+      "Additional butter, for serving (optional)",
+      "Honey or maple syrup, for serving (optional)"
     ]
   },
   {
@@ -8553,7 +8616,7 @@
     "introduction": "Black bean burgers with peppers and spices, baked or grilled.",
     "directions": [
       "Heat oven to 325 F. Spread beans on a lined baking sheet and bake 15 minutes until slightly dried.",
-      "Meanwhile saute olive oil, chopped pepper, onion and garlic over medium heat for 5 to 6 minutes until soft. Blot some moisture and place in a large bowl or food processor with cumin, chili powder, garlic powder, smoked paprika, breadcrumbs, cheese, eggs, Worcestershire, ketchup, salt and pepper. Mix or pulse, add beans and mash or pulse, leaving some larger pieces.",
+      "Meanwhile saute olive oil, chopped pepper, onion and garlic over medium heat for 5 to 6 minutes until soft. Blot some moisture and place in a large bowl or food processor with cumin, chili powder, garlic powder, smoked paprika, breadcrumbs, cheese, eggs, Worcestershire, ketchup, mayonnaise or barbecue sauce, salt and pepper. Mix or pulse, add beans and mash or pulse, leaving some larger pieces.",
       "Form patties from about 1/2 cup (130 g) mixture each, about 3/4 inch thick.",
       "To bake, increase the oven temperature to 375 F. Place the patties on a parchment-lined sheet and bake at 375 F for 10 minutes per side. To grill, place on greased foil and grill 8 minutes per side, generally over medium-high heat around 350 to 400 F.",
       "Serve with desired toppings. Refrigerate leftovers for 3 to 4 days."
@@ -8665,7 +8728,7 @@
       "Microwave chocolate and coconut oil in a large glass bowl in 30-second intervals, stirring between each, until melted and smooth. Whisk in coconut sugar; the mixture should be at room temperature.",
       "Whisk in 2 eggs and stir in vanilla without overbeating. Fold the flour mixture into the chocolate with a rubber spatula, then fold in chocolate chips. Transfer batter to the prepared pan.",
       "Bake 28 to 32 minutes until a toothpick has moist crumbs attached. Cool completely before frosting.",
-      "For frosting, melt dark chocolate, almond butter and coconut oil in a small saucepan over low heat, stirring frequently. Whisk in almond milk and vanilla, spread over cooled brownies and refrigerate until set. Cut into 16 squares.",
+      "For frosting, melt dark chocolate, almond butter and coconut oil in a small saucepan over low heat, stirring frequently. Whisk in almond milk or another nondairy milk and vanilla, spread over cooled brownies and refrigerate until set. Cut into 16 squares.",
       "Store airtight at room temperature or refrigerated up to 1 week, or freeze up to 3 months."
     ],
     "needs_review": false,
