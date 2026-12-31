@@ -2,7 +2,7 @@
     "schema_version":  1,
     "project":  {
                     "name":  "Simi Valley HOA area guide",
-                    "scope":  "Indian Hills and the Simi Hills Golf Course area, northeast Simi Valley, California",
+                    "scope":  "East Simi Valley, including Indian Hills, White Oak and Silverthorne",
                     "research_checked":  "2026-12-31",
                     "privacy":  "Do not record the project owner\u0027s home address.",
                     "limitations":  "Working guide; not a complete inventory or an official HOA boundary map. Map links identify general locations. Verify parcel membership and current fees.",
@@ -124,14 +124,14 @@
                       "id":  "montaire",
                       "map_number":  3,
                       "name":  "Montaire",
-                      "location":  "Around Indian Terrace Drive and Kachina Way near Flanagan Drive",
+                      "location":  "Indian Pointe Drive, Indian Terrace Drive and Kachina Way off Flanagan Drive",
                       "map_url":  "https://www.google.com/maps/search/?api=1\u0026query=Indian+Terrace+Drive+and+Flanagan+Drive+Simi+Valley+CA",
                       "association_status":  "HOA reported",
                       "association_name":  "Montaire Community Homeowners\u0027 Association",
                       "association_website":  "https://montairehoa.com/",
                       "unit_count":  138,
                       "tracts":  [
-
+                                     "4808"
                                  ],
                       "fees":  [
                                    {
@@ -172,12 +172,23 @@
                                           "title":  "City gate project report",
                                           "url":  "https://www.simivalley.org/home/showpublisheddocument/29478/638727093909700000",
                                           "supports":  "Community location at Flanagan intersections"
+                                      },
+                                      {
+                                          "title":  "Ventura County recorded maps",
+                                          "url":  "https://maps.ventura.org/arcgis/rest/services/SDs/RecordMapsPolygonsLGIM/MapServer/0/query?f=geojson\u0026outFields=RECORDMAP\u0026outSR=4326\u0026geometryPrecision=6\u0026where=RECORDMAP%20IN%20(%27TR%204808%27,%27TR%205207%27)",
+                                          "supports":  "Tracts 4808 and 5207"
+                                      },
+                                      {
+                                          "title":  "Indian Pointe Drive listing",
+                                          "url":  "https://www.redfin.com/CA/Simi-Valley/5853-Indian-Pointe-Dr-93063/home/4620571",
+                                          "supports":  "Montaire subdivision"
                                       }
                                   ],
                       "open_questions":  [
                                              "Confirm current dues, included services, special assessments and management company.",
                                              "Verify association boundaries."
-                                         ]
+                                         ],
+                      "map_description":  "County tract used as an approximate HOA area. Parcel membership unverified."
                   },
                   {
                       "id":  "westmont-townhomes",
@@ -444,6 +455,219 @@
                                              "Confirm current manager and whether GM Management is still involved.",
                                              "Confirm current assessment, services and special assessments.",
                                              "Confirm exact association boundary using governing documents."
+                                         ]
+                  },
+                  {
+                      "id":  "silverthorne-i",
+                      "map_number":  8,
+                      "name":  "Silverthorne I",
+                      "location":  "Western Evening Sky Drive, Bluebird Circle, Moonshadow Street, Running Trails Avenue and Rising Star Avenue",
+                      "map_url":  "https://conejolife.com/simi-valley/silverthorne/",
+                      "map_description":  "Approximate HOA area from Ventura County recorded tracts 4998-1, 4998-2, 4998-3",
+                      "association_status":  "HOA reported",
+                      "association_name":  "Silverthorne Owners Association",
+                      "unit_count":  121,
+                      "tracts":  [
+                                     "4998-1",
+                                     "4998-2",
+                                     "4998-3"
+                                 ],
+                      "fees":  [
+                                   {
+                                       "amount_usd":  150,
+                                       "frequency":  "monthly",
+                                       "source_date":  "2025-08-25",
+                                       "source_date_description":  "Sale date",
+                                       "status":  "Listing example, current assessment unconfirmed",
+                                       "source_url":  "https://www.movoto.com/simi-valley-ca/3262-bluebird-cir-simi-valley-ca-93063/pid_ib9g2tt48g/",
+                                       "coverage":  [
+
+                                                    ]
+                                   }
+                               ],
+                      "management":  {
+                                         "name":  "GM Management",
+                                         "website":  "https://gmmanagement.com/",
+                                         "status":  "GM Management is reported as manager. Confirm current dues and management directly.",
+                                         "sources":  [
+                                                         "https://conejolife.com/simi-valley/silverthorne/",
+                                                         "https://www.movoto.com/simi-valley-ca/3262-bluebird-cir-simi-valley-ca-93063/pid_ib9g2tt48g/"
+                                                     ]
+                                     },
+                      "amenities":  [
+
+                                    ],
+                      "sources":  [
+                                      {
+                                          "title":  "Silverthorne neighborhood guide",
+                                          "url":  "https://conejolife.com/simi-valley/silverthorne/",
+                                          "supports":  "Phase assignments, counts and management"
+                                      },
+                                      {
+                                          "title":  "Ventura County GIS",
+                                          "url":  "https://maps.ventura.org/arcgis/rest/services/SDs/RecordMapsPolygonsLGIM/MapServer/0/query?f=geojson\u0026outFields=RECORDMAP\u0026outSR=4326\u0026geometryPrecision=6\u0026where=RECORDMAP%20LIKE%20%27TR%204998%25%27",
+                                          "supports":  "Recorded tract polygons"
+                                      },
+                                      {
+                                          "title":  "Silverthorne I guide",
+                                          "url":  "https://conejolife.com/simi-valley/silverthorne/silverthorne-i/",
+                                          "supports":  "Western streets"
+                                      },
+                                      {
+                                          "title":  "Running Trails listing",
+                                          "url":  "https://www.redfin.com/CA/Simi-Valley/3284-Running-Trails-Ave-93063/home/4613895",
+                                          "supports":  "Silverthorne subdivision near Moonshadow"
+                                      }
+                                  ],
+                      "open_questions":  [
+                                             "Verify current dues and parcel membership along Evening Sky Drive."
+                                         ]
+                  },
+                  {
+                      "id":  "silverthorne-ii",
+                      "map_number":  9,
+                      "name":  "Silverthorne II",
+                      "location":  "Eastern Evening Sky Drive, Mustang Drive, Cherokee Circle and Painted Pony Circle",
+                      "map_url":  "https://conejolife.com/simi-valley/silverthorne/",
+                      "map_description":  "Approximate HOA area from Ventura County recorded tracts 4998-4",
+                      "association_status":  "HOA reported",
+                      "association_name":  "Silverthorne II Owners Association",
+                      "unit_count":  129,
+                      "tracts":  [
+                                     "4998-4"
+                                 ],
+                      "fees":  [
+                                   {
+                                       "amount_usd":  190,
+                                       "frequency":  "monthly",
+                                       "source_date":  "2026-02-27",
+                                       "source_date_description":  "Listing date",
+                                       "status":  "Listing example, current assessment unconfirmed",
+                                       "source_url":  "https://www.zillow.com/homedetails/5817-Evening-Sky-Dr-Simi-Valley-CA-93063/16445692_zpid/",
+                                       "coverage":  [
+
+                                                    ]
+                                   }
+                               ],
+                      "management":  {
+                                         "name":  "GM Management",
+                                         "website":  "https://gmmanagement.com/",
+                                         "status":  "GM Management is reported as manager. Confirm current dues and management directly.",
+                                         "sources":  [
+                                                         "https://conejolife.com/simi-valley/silverthorne/",
+                                                         "https://www.movoto.com/simi-valley-ca/5817-evening-sky-dr-simi-valley-ca-93063/pid_wume2tt48g/"
+                                                     ]
+                                     },
+                      "amenities":  [
+
+                                    ],
+                      "sources":  [
+                                      {
+                                          "title":  "Silverthorne neighborhood guide",
+                                          "url":  "https://conejolife.com/simi-valley/silverthorne/",
+                                          "supports":  "Phase assignments, counts and management"
+                                      },
+                                      {
+                                          "title":  "Ventura County GIS",
+                                          "url":  "https://maps.ventura.org/arcgis/rest/services/SDs/RecordMapsPolygonsLGIM/MapServer/0/query?f=geojson\u0026outFields=RECORDMAP\u0026outSR=4326\u0026geometryPrecision=6\u0026where=RECORDMAP%20LIKE%20%27TR%204998%25%27",
+                                          "supports":  "Recorded tract polygons"
+                                      }
+                                  ],
+                      "open_questions":  [
+                                             "Verify current dues and parcel membership along Evening Sky Drive."
+                                         ]
+                  },
+                  {
+                      "id":  "wild-horse-canyon",
+                      "map_number":  10,
+                      "name":  "Wild Horse Canyon",
+                      "location":  "Westwood Street, Shady Trail Street, Corral Street and Sable Ridge Court",
+                      "map_url":  "https://conejolife.com/simi-valley/wild-horse-canyon/",
+                      "map_description":  "County tract used as an approximate HOA area. Parcel membership unverified. Includes open space and utility parcels.",
+                      "association_status":  "HOA reported",
+                      "association_name":  "Wild Horse Canyon Homeowners Association",
+                      "unit_count":  222,
+                      "tracts":  [
+                                     "5207"
+                                 ],
+                      "fees":  [
+                                   {
+                                       "amount_usd":  249,
+                                       "source_url":  "https://www.coldwellbankerhomes.com/ca/simi-valley/4732-westwood-st/pid_74292550/",
+                                       "frequency":  "monthly",
+                                       "source_date":  "2026-10-16",
+                                       "source_date_description":  "Westwood listing updated",
+                                       "status":  "Listing example, current assessment unconfirmed",
+                                       "coverage":  [
+
+                                                    ]
+                                   },
+                                   {
+                                       "amount_usd":  274,
+                                       "source_url":  "https://www.redfin.com/CA/Simi-Valley/4920-Westwood-St-93063/home/4741561",
+                                       "frequency":  "monthly",
+                                       "source_date":  null,
+                                       "source_date_description":  "Westwood listing (fee date unknown)",
+                                       "status":  "Listing example, current assessment unconfirmed",
+                                       "coverage":  [
+
+                                                    ]
+                                   },
+                                   {
+                                       "amount_usd":  249,
+                                       "source_url":  "https://www.movoto.com/simi-valley-ca/5019-corral-st-simi-valley-ca-93063/pid_xuah2tt48g/",
+                                       "frequency":  "monthly",
+                                       "source_date":  null,
+                                       "source_date_description":  "Corral listing (fee date unknown)",
+                                       "status":  "Listing example, current assessment unconfirmed",
+                                       "coverage":  [
+
+                                                    ]
+                                   },
+                                   {
+                                       "amount_usd":  279,
+                                       "source_url":  "https://www.redfin.com/CA/Simi-Valley/3782-Sable-Ridge-Ct-93063/home/4739655",
+                                       "frequency":  "monthly",
+                                       "source_date":  null,
+                                       "source_date_description":  "Sable Ridge listing (fee date unknown)",
+                                       "status":  "Listing example, current assessment unconfirmed",
+                                       "coverage":  [
+
+                                                    ]
+                                   }
+                               ],
+                      "management":  {
+                                         "name":  "Ross Morgan \u0026 Company",
+                                         "website":  "https://rossmorganco.com/",
+                                         "status":  "Reported manager. Listing amounts vary by property or date. Confirm current dues directly.",
+                                         "sources":  [
+                                                         "https://conejolife.com/simi-valley/wild-horse-canyon/",
+                                                         "https://www.movoto.com/simi-valley-ca/5019-corral-st-simi-valley-ca-93063/pid_xuah2tt48g/"
+                                                     ]
+                                     },
+                      "amenities":  [
+
+                                    ],
+                      "sources":  [
+                                      {
+                                          "title":  "Ventura County recorded maps",
+                                          "url":  "https://maps.ventura.org/arcgis/rest/services/SDs/RecordMapsPolygonsLGIM/MapServer/0/query?f=geojson\u0026outFields=RECORDMAP\u0026outSR=4326\u0026geometryPrecision=6\u0026where=RECORDMAP%20IN%20(%27TR%204808%27,%27TR%205207%27)",
+                                          "supports":  "Tracts 4808 and 5207"
+                                      },
+                                      {
+                                          "title":  "Wild Horse Canyon guide",
+                                          "url":  "https://conejolife.com/simi-valley/wild-horse-canyon/",
+                                          "supports":  "222 homes, association, streets and management"
+                                      },
+                                      {
+                                          "title":  "Sable Ridge Court listing",
+                                          "url":  "https://www.redfin.com/CA/Simi-Valley/3743-Sable-Ridge-Ct-93063/home/4356093",
+                                          "supports":  "The Crest at Wildhorse Canyon"
+                                      }
+                                  ],
+                      "open_questions":  [
+                                             "Confirm current dues and whether individual sections have different assessments.",
+                                             "Verify HOA boundary against governing documents."
                                          ]
                   }
               ],

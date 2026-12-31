@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>East Simi Valley HOA map</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<style>
+body {margin:0;color:#173047;font:16px system-ui;background:#f7fafc;display:flex;flex-direction:column;height:100vh;height:100dvh}
+header {padding:14px 4%;background:white}
+h1 {font-size:21px;margin:0}
+p {margin:6px 0;font-size:14px}
+nav {display:flex;gap:6px;flex-wrap:wrap}
+button {cursor:pointer;background:white;border:1px solid #ccd6df;border-left:6px solid var(--color,#173047);padding:8px;border-radius:6px;color:inherit;font-weight:600}
+button:hover {background:#eef4fa}
+#map {flex:1}
+a {color:#145599}
+</style>
+<header>
+<h1>East Simi Valley HOA map</h1>
+<p>County tract outlines approximate HOA areas. Monthly dues are listing examples. Select an area for sources.</p>
+<nav aria-label="Communities"></nav>
+</header>
+<main id="map" aria-label="Interactive tract map">Loading map…</main>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>
+async function start() {
+  const [geo, data] = await Promise.all(['hoa-areas.geojson','hoa-data.json'].map(async file => {
+    const response = await fetch(file);
+    if (!response.ok) throw Error(file);
+    return response.json();
+  }));
+  const container = document.querySelector('#map');
+  container.textContent = '';
+  const map = L.map(container);
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+    maxZoom:19, attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+  }).addTo(map);
+  function button(label, color, action) {
+    const b = document.createElement('button');
+    b.textContent = label;
+    b.style.setProperty('--color', color);
+    b.onclick = action;
+    document.querySelector('nav').append(b);
+  }
+  function fit(layer) {
+    map.invalidateSize();
+    map.fitBounds(layer.getBounds(), {padding:[20,20],animate:false});
+  }
+  button('All areas','#173047', () => { map.closePopup(); fit(areas); });
+  const areas = L.geoJSON(geo, {
+    style:({properties:p}) => ({color:p.stroke,fillColor:p.fill,weight:3,fillOpacity:0.46}),
+    onEachFeature({properties:p}, layer) {
+      const area = data.areas.find(a => a.id === p.area_id);
+      const name = p.title.split(' / ')[0];
+      const popup = document.createElement('div');
+      function add(tag, label, url) {
+        const el = document.createElement(tag);
+        el.textContent = label;
+        if (url) { el.href = url; el.target = '_blank'; el.rel = 'noopener'; }
+        popup.append(el);
+      }
+      add('strong', area.association_name);
+      add('p', area.location);
+      add('p', area.unit_count + ' homes · Tract ' + area.tracts.join(', '));
+      for (const fee of area.fees) {
+        add('a', '$' + fee.amount_usd + '/mo · ' + (fee.source_date || fee.source_date_description), fee.source_url);
+        add('br','');
+      }
+      add('p', area.management.status);
+      if (area.management.website) {
+        add('a', area.management.name, area.management.website);
+        add('br','');
+      }
+      add('a', 'Tract guide', area.map_url);
+      layer.bindTooltip(name).bindPopup(popup,{maxHeight:210});
+      button(name + ' · ' + (area.id === 'wild-horse-canyon' ? 'See dues' : '$' + area.fees[0].amount_usd), p.fill, () => {
+        fit(layer);
+        layer.openPopup(layer.getBounds().getCenter());
+      });
+    }
+  }).addTo(map);
+  fit(areas);
+}
+start().catch(error => {
+  console.error(error);
+  document.querySelector('#map').textContent = 'Map unavailable. Open this folder through a web server and check your internet connection.';
+});
+</script>
+</html>
