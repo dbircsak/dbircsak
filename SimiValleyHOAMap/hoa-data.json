@@ -1,0 +1,466 @@
+﻿{
+    "schema_version":  1,
+    "project":  {
+                    "name":  "Simi Valley HOA area guide",
+                    "scope":  "Indian Hills and the Simi Hills Golf Course area, northeast Simi Valley, California",
+                    "research_checked":  "2026-12-31",
+                    "privacy":  "Do not record the project owner\u0027s home address.",
+                    "limitations":  "Working guide; not a complete inventory or an official HOA boundary map. Map links identify general locations. Verify parcel membership and current fees.",
+                    "overview_sources":  [
+                                             {
+                                                 "title":  "Indian Hills neighborhood guide and tract maps",
+                                                 "url":  "https://conejolife.com/simi-valley/indian-hills/"
+                                             },
+                                             {
+                                                 "title":  "Indian Hills Estates tract guide",
+                                                 "url":  "https://conejolife.com/simi-valley/indian-hills/indian-hills-estates/"
+                                             },
+                                             {
+                                                 "title":  "Historic Simi Valley HOA directory",
+                                                 "url":  "https://csmaor.com/wp-content/uploads/2018/06/SimiValleyHOA.pdf",
+                                                 "note":  "Historical management information may be outdated."
+                                             }
+                                         ]
+                },
+    "areas":  [
+                  {
+                      "id":  "indian-hills-estates",
+                      "map_number":  1,
+                      "name":  "Indian Hills Estates and nearby Indian Hills",
+                      "location":  "Tract 2622-4 and surrounding Indian Hills",
+                      "map_url":  "https://www.google.com/maps/search/?api=1\u0026query=Indian+Hills+Estates+Simi+Valley+CA",
+                      "association_status":  "No known Indian Hills master association; individual parcels and restrictions require verification.",
+                      "association_name":  null,
+                      "unit_count":  null,
+                      "tracts":  [
+                                     "2622-4"
+                                 ],
+                      "fees":  [
+
+                               ],
+                      "management":  {
+                                         "name":  null,
+                                         "status":  "No tract-wide manager identified",
+                                         "website":  null,
+                                         "sources":  [
+
+                                                     ]
+                                     },
+                      "amenities":  [
+
+                                    ],
+                      "sources":  [
+                                      {
+                                          "title":  "Indian Hills Estates tract guide",
+                                          "url":  "https://conejolife.com/simi-valley/indian-hills/indian-hills-estates/",
+                                          "supports":  "Tract identity and no known master association"
+                                      },
+                                      {
+                                          "title":  "Nearby property listing",
+                                          "url":  "https://www.homes.com/property/5266-seneca-place-simi-valley-ca/7m5209mddwj0r/",
+                                          "supports":  "One listed property described as having no HOA"
+                                      }
+                                  ],
+                      "open_questions":  [
+                                             "Verify association membership and recorded restrictions for individual parcels."
+                                         ]
+                  },
+                  {
+                      "id":  "white-cloud-estates",
+                      "map_number":  2,
+                      "name":  "White Cloud Estates",
+                      "location":  "East of Yosemite Avenue, around Tonopah Court",
+                      "map_url":  "https://www.google.com/maps/search/?api=1\u0026query=Tonopah+Court+and+Yosemite+Avenue+Simi+Valley+CA",
+                      "association_status":  "HOA reported",
+                      "association_name":  "White Cloud Estates at Indian Hills Maintenance Association",
+                      "unit_count":  97,
+                      "tracts":  [
+                                     "4807"
+                                 ],
+                      "fees":  [
+                                   {
+                                       "amount_usd":  240,
+                                       "frequency":  "monthly",
+                                       "source_date":  "2026-07-04",
+                                       "source_date_description":  "Listing last updated",
+                                       "status":  "Listing example; current assessment unconfirmed",
+                                       "source_url":  "https://www.realtor.com/realestateandhomes-detail/3032-Obsidian-Ct_Simi-Valley_CA_93063_M25783-05912",
+                                       "coverage":  [
+
+                                                    ]
+                                   }
+                               ],
+                      "management":  {
+                                         "name":  "PMP Management",
+                                         "status":  "Reported; current contract unconfirmed",
+                                         "website":  "https://pmpmanage.com/",
+                                         "sources":  [
+                                                         "https://www.movoto.com/simi-valley-ca/5789-tonopah-ct-simi-valley-ca-93063/pid_i4ze2tt48g/",
+                                                         "https://conejolife.com/simi-valley/indian-hills/"
+                                                     ]
+                                     },
+                      "amenities":  [
+                                        "Gated entrance",
+                                        "Community pool"
+                                    ],
+                      "sources":  [
+                                      {
+                                          "title":  "Historical HOA directory",
+                                          "url":  "https://csmaor.com/wp-content/uploads/2018/06/SimiValleyHOA.pdf",
+                                          "supports":  "Location, unit count and tract"
+                                      },
+                                      {
+                                          "title":  "Indian Hills neighborhood guide",
+                                          "url":  "https://conejolife.com/simi-valley/indian-hills/",
+                                          "supports":  "Association name and reported manager"
+                                      }
+                                  ],
+                      "open_questions":  [
+                                             "Confirm current dues, included services, special assessments and management company.",
+                                             "Verify association boundaries and whether reported amenities are covered by dues."
+                                         ]
+                  },
+                  {
+                      "id":  "montaire",
+                      "map_number":  3,
+                      "name":  "Montaire",
+                      "location":  "Around Indian Terrace Drive and Kachina Way near Flanagan Drive",
+                      "map_url":  "https://www.google.com/maps/search/?api=1\u0026query=Indian+Terrace+Drive+and+Flanagan+Drive+Simi+Valley+CA",
+                      "association_status":  "HOA reported",
+                      "association_name":  "Montaire Community Homeowners\u0027 Association",
+                      "association_website":  "https://montairehoa.com/",
+                      "unit_count":  138,
+                      "tracts":  [
+
+                                 ],
+                      "fees":  [
+                                   {
+                                       "amount_usd":  180,
+                                       "frequency":  "monthly",
+                                       "source_date":  "2026-02-11",
+                                       "source_date_description":  "Listing first posted",
+                                       "status":  "Listing example; current assessment unconfirmed",
+                                       "source_url":  "https://www.compass.com/homedetails/5937-Indian-Terrace-Dr-Simi-Valley-CA-93063/1L70IR_pid/",
+                                       "coverage":  [
+
+                                                    ]
+                                   }
+                               ],
+                      "management":  {
+                                         "name":  "Ross Morgan \u0026 Company",
+                                         "status":  "Reported; current contract unconfirmed",
+                                         "website":  "https://rossmorganco.com/",
+                                         "sources":  [
+                                                         "https://conejolife.com/simi-valley/montaire/"
+                                                     ]
+                                     },
+                      "amenities":  [
+
+                                    ],
+                      "sources":  [
+                                      {
+                                          "title":  "Association website",
+                                          "url":  "https://montairehoa.com/",
+                                          "supports":  "Association name and contact portal"
+                                      },
+                                      {
+                                          "title":  "Montaire neighborhood guide",
+                                          "url":  "https://conejolife.com/simi-valley/montaire/",
+                                          "supports":  "Unit count and reported management"
+                                      },
+                                      {
+                                          "title":  "City gate project report",
+                                          "url":  "https://www.simivalley.org/home/showpublisheddocument/29478/638727093909700000",
+                                          "supports":  "Community location at Flanagan intersections"
+                                      }
+                                  ],
+                      "open_questions":  [
+                                             "Confirm current dues, included services, special assessments and management company.",
+                                             "Verify association boundaries."
+                                         ]
+                  },
+                  {
+                      "id":  "westmont-townhomes",
+                      "map_number":  4,
+                      "name":  "Westmont Townhomes",
+                      "location":  "Southwest corner of Stearns Street and Alamo Street",
+                      "map_url":  "https://www.google.com/maps/search/?api=1\u0026query=Stearns+Street+and+Alamo+Street+Simi+Valley+CA",
+                      "association_status":  "HOA reported",
+                      "association_name":  "Westmont Townhomes HOA",
+                      "unit_count":  27,
+                      "tracts":  [
+                                     "3704"
+                                 ],
+                      "fees":  [
+                                   {
+                                       "amount_usd":  390,
+                                       "frequency":  "monthly",
+                                       "source_date":  null,
+                                       "source_date_description":  "Listing date for fee unclear",
+                                       "status":  "Historical listing example; current assessment unconfirmed",
+                                       "source_url":  "https://www.homes.com/property/2779-stearns-st-simi-valley-ca-unit-20/kwpn2sve74s2f/",
+                                       "coverage":  [
+                                                        "Building and grounds",
+                                                        "Insurance",
+                                                        "Trash"
+                                                    ]
+                                   }
+                               ],
+                      "management":  {
+                                         "name":  null,
+                                         "status":  "Current manager not verified; historical directory lists GM Management",
+                                         "website":  null,
+                                         "sources":  [
+                                                         "https://csmaor.com/wp-content/uploads/2018/06/SimiValleyHOA.pdf"
+                                                     ]
+                                     },
+                      "amenities":  [
+
+                                    ],
+                      "sources":  [
+                                      {
+                                          "title":  "Historical HOA directory",
+                                          "url":  "https://csmaor.com/wp-content/uploads/2018/06/SimiValleyHOA.pdf",
+                                          "supports":  "Location, unit count, tract and historical manager"
+                                      }
+                                  ],
+                      "open_questions":  [
+                                             "Confirm current dues, included services, special assessments and management company.",
+                                             "Verify association boundaries and date of fee example."
+                                         ]
+                  },
+                  {
+                      "id":  "savannah-oaks",
+                      "map_number":  5,
+                      "name":  "Savannah Oaks (Savannah Townes)",
+                      "location":  "Summit Village Lane and nearby streets off Mount Sinai Drive",
+                      "map_url":  "https://conejolife.com/simi-valley/white-oak/savannah-oaks/",
+                      "map_description":  "External map highlights recorded tract 5411; HOA boundary not independently verified.",
+                      "association_status":  "HOA reported",
+                      "association_name":  "Savannah Townes, Inc.",
+                      "unit_count":  66,
+                      "tracts":  [
+                                     "5411"
+                                 ],
+                      "fees":  [
+                                   {
+                                       "amount_usd":  530,
+                                       "frequency":  "monthly",
+                                       "source_date":  "2026-10-11",
+                                       "source_date_description":  "Listing date",
+                                       "status":  "Listing example; current assessment unconfirmed",
+                                       "source_url":  "https://www.zillow.com/homedetails/2487-Ascending-Oaks-Ln-1-Simi-Valley-CA-93063/131677673_zpid/",
+                                       "coverage":  [
+                                                        "Pool listed as amenity; coverage unconfirmed"
+                                                    ]
+                                   },
+                                   {
+                                       "amount_usd":  515,
+                                       "frequency":  "monthly",
+                                       "source_date":  "2026-07-04",
+                                       "source_date_description":  "Listing content refreshed",
+                                       "status":  "Listing example; current assessment unconfirmed",
+                                       "source_url":  "https://www.rereader.com/homes-for-sale/6441-Summit-Village-Lane-Unit-3-Simi-Valley-CA-93063-427155585",
+                                       "coverage":  [
+
+                                                    ]
+                                   }
+                               ],
+                      "management":  {
+                                         "name":  "Community Property Management (CPM)",
+                                         "status":  "Reported in November 2026 listing; verify current contract",
+                                         "website":  "https://www.socalcpm.com/",
+                                         "phone":  "805-987-8945",
+                                         "sources":  [
+                                                         "https://edgarlimonrealtor.com/idx/2469-Blossom-Ridge-Court-3-Simi-Valley-CA-93063-mls_SR-26237061?m=20200630203518576361000000",
+                                                         "https://conejolife.com/simi-valley/white-oak/savannah-oaks/"
+                                                     ]
+                                     },
+                      "amenities":  [
+                                        "Community pool",
+                                        "Spa"
+                                    ],
+                      "sources":  [
+                                      {
+                                          "title":  "Savannah Oaks tract guide with highlighted map",
+                                          "url":  "https://conejolife.com/simi-valley/white-oak/savannah-oaks/",
+                                          "supports":  "Tract map, association, 66 homes and reported management"
+                                      },
+                                      {
+                                          "title":  "Ventura County recorded tract 5411 map",
+                                          "url":  "https://maps.ventura.org/RecordMaps/mr/162/162mr011.pdf",
+                                          "supports":  "Subdivision map; HOA boundary unconfirmed"
+                                      }
+                                  ],
+                      "open_questions":  [
+                                             "Confirm current dues, coverage, special assessments and management.",
+                                             "Confirm exact association boundary and obtain geographic data before adding a polygon."
+                                         ]
+                  },
+                  {
+                      "id":  "pacific-royal-oaks",
+                      "map_number":  6,
+                      "name":  "Pacific Royal Oaks",
+                      "location":  "Canyon Oaks Drive near Kuehner Drive and Mount Sinai Drive",
+                      "map_url":  "https://conejolife.com/simi-valley/white-oak/pacific-royal-oaks/",
+                      "map_description":  "Highlighted recorded tract 2908; tract includes approximately 87 acres and is not established as the exact HOA boundary.",
+                      "association_status":  "HOA reported",
+                      "association_name":  "Pacific Royal Oaks HOA",
+                      "unit_count":  24,
+                      "tracts":  [
+                                     "2908"
+                                 ],
+                      "builder":  {
+                                      "name":  "Pacific Communities",
+                                      "website":  "https://pacificcommunities.com/communities/ventura/pacific-royal-oaks/"
+                                  },
+                      "fees":  [
+                                   {
+                                       "amount_usd":  345,
+                                       "frequency":  "monthly",
+                                       "source_date":  null,
+                                       "source_date_description":  "Listing date not established",
+                                       "status":  "Listing example; current assessment unconfirmed",
+                                       "source_url":  "https://www.homes.com/property/6505-canyon-oaks-dr-simi-valley-ca/sy7lrmhvnrclk/",
+                                       "coverage":  [
+                                                        "Controlled access listed as amenity; coverage unconfirmed"
+                                                    ]
+                                   },
+                                   {
+                                       "amount_usd":  295,
+                                       "frequency":  "monthly",
+                                       "source_date":  null,
+                                       "source_date_description":  "Older listing; date of fee not established",
+                                       "status":  "Historical listing example",
+                                       "source_url":  "https://www.movoto.com/simi-valley-ca/6516-canyon-oaks-dr-simi-valley-ca-93063-202_sw22242176/",
+                                       "coverage":  [
+
+                                                    ]
+                                   }
+                               ],
+                      "management":  {
+                                         "name":  null,
+                                         "status":  "Current manager unconfirmed; neighborhood guide says self-managed, while an older listing names Vintage Group.",
+                                         "website":  null,
+                                         "sources":  [
+                                                         "https://conejolife.com/simi-valley/white-oak/pacific-royal-oaks/",
+                                                         "https://www.redfin.com/CA/Simi-Valley/6516-Canyon-Oaks-Dr-93063/home/182859919"
+                                                     ]
+                                     },
+                      "amenities":  [
+                                        "Gated entry"
+                                    ],
+                      "sources":  [
+                                      {
+                                          "title":  "Tract guide and highlighted map",
+                                          "url":  "https://conejolife.com/simi-valley/white-oak/pacific-royal-oaks/",
+                                          "supports":  "Association, 24 homes, tract and self-management report"
+                                      },
+                                      {
+                                          "title":  "Recorded tract 2908 map",
+                                          "url":  "https://maps.ventura.org/RecordMaps/mr/124/124mr020.pdf",
+                                          "supports":  "Recorded subdivision, not verified HOA boundary"
+                                      },
+                                      {
+                                          "title":  "Builder community page",
+                                          "url":  "https://pacificcommunities.com/communities/ventura/pacific-royal-oaks/",
+                                          "supports":  "Builder, gated development and 24 homes"
+                                      }
+                                  ],
+                      "open_questions":  [
+                                             "Confirm current manager, assessment and services with the association.",
+                                             "Verify exact HOA boundary; tract 2908 is larger than the identified enclave."
+                                         ]
+                  },
+                  {
+                      "id":  "white-oak-creek",
+                      "map_number":  7,
+                      "name":  "White Oak Creek",
+                      "location":  "Sunflower Street, Blossom Street, Bloom Street and nearby streets between Mount Sinai Drive and Cochran Street",
+                      "map_url":  "https://conejolife.com/simi-valley/white-oak/",
+                      "map_description":  "White Oak overview map identifies recorded tract outlines; select White Oak Creek. HOA boundaries not independently verified.",
+                      "association_status":  "HOA reported",
+                      "association_name":  "WhiteOak Creek",
+                      "unit_count":  169,
+                      "tracts":  [
+                                     "5140"
+                                 ],
+                      "fees":  [
+                                   {
+                                       "amount_usd":  87,
+                                       "frequency":  "monthly",
+                                       "source_date":  "2026-12-07",
+                                       "source_date_description":  "Listing date",
+                                       "status":  "Listing example; current assessment unconfirmed",
+                                       "source_url":  "https://www.zillow.com/homedetails/2624-Blossom-St-Simi-Valley-CA-93063/52466931_zpid/",
+                                       "coverage":  [
+
+                                                    ]
+                                   },
+                                   {
+                                       "amount_usd":  77,
+                                       "frequency":  "monthly",
+                                       "source_date":  "2024-12-23",
+                                       "source_date_description":  "Listing off-market date",
+                                       "status":  "Historical listing example",
+                                       "source_url":  "https://www.trulia.com/home/5884-sunflower-st-simi-valley-ca-93063-52466805",
+                                       "coverage":  [
+
+                                                    ]
+                                   }
+                               ],
+                      "management":  {
+                                         "name":  null,
+                                         "status":  "Current manager unconfirmed; older listings name GM Management and a neighborhood guide reports self-management.",
+                                         "website":  null,
+                                         "phone_reported":  "805-526-0303",
+                                         "sources":  [
+                                                         "https://www.homes.com/property/2624-blossom-st-simi-valley-ca/cnqregnyrhh8t/",
+                                                         "https://www.trulia.com/home/2684-sunshine-valley-ct-simi-valley-ca-93063-52466876",
+                                                         "https://conejolife.com/simi-valley/white-oak/white-oak-creek/"
+                                                     ]
+                                     },
+                      "amenities":  [
+
+                                    ],
+                      "sources":  [
+                                      {
+                                          "title":  "White Oak Creek tract guide",
+                                          "url":  "https://conejolife.com/simi-valley/white-oak/white-oak-creek/",
+                                          "supports":  "Streets, association, 169 homes, tract and self-management report"
+                                      },
+                                      {
+                                          "title":  "White Oak area map",
+                                          "url":  "https://conejolife.com/simi-valley/white-oak/",
+                                          "supports":  "Map of recorded tracts and separate associations"
+                                      },
+                                      {
+                                          "title":  "Historic Simi Valley HOA directory",
+                                          "url":  "https://csmaor.com/wp-content/uploads/2018/06/SimiValleyHOA.pdf",
+                                          "supports":  "169 units, location and historical manager Summus"
+                                      }
+                                  ],
+                      "open_questions":  [
+                                             "Confirm current manager and whether GM Management is still involved.",
+                                             "Confirm current assessment, services and special assessments.",
+                                             "Confirm exact association boundary using governing documents."
+                                         ]
+                  }
+              ],
+    "research_tasks":  [
+                           "Confirm regular assessments, special assessments, services, budgets and reserves with each association or current manager.",
+                           "Use recorded CC\u0026Rs, deeds and title or escrow documents to verify membership for individual parcels.",
+                           "Check tract plans and recorded documents; obtain association records directly when not public.",
+                           "Add dated sources for fee and management changes, and source any additional areas."
+                       ],
+    "research_resources":  [
+                               {
+                                   "title":  "Ventura County Recorder",
+                                   "url":  "https://recorder.countyofventura.org/"
+                               },
+                               {
+                                   "title":  "City of Simi Valley Planning Division",
+                                   "url":  "https://www.simivalley.org/departments/environmental-services/planning-division"
+                               }
+                           ]
+}
