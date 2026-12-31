@@ -235,7 +235,7 @@
                       "name":  "Savannah Oaks (Savannah Townes)",
                       "location":  "Summit Village Lane and nearby streets off Mount Sinai Drive",
                       "map_url":  "https://conejolife.com/simi-valley/white-oak/savannah-oaks/",
-                      "map_description":  "External map highlights recorded tract 5411; HOA boundary not independently verified.",
+                      "map_description":  "County tract 5411 shown as an approximate HOA area. Exact membership boundary unverified.",
                       "association_status":  "HOA reported",
                       "association_name":  "Savannah Townes, Inc.",
                       "unit_count":  66,
@@ -294,7 +294,7 @@
                                   ],
                       "open_questions":  [
                                              "Confirm current dues, coverage, special assessments and management.",
-                                             "Confirm exact association boundary and obtain geographic data before adding a polygon."
+                                             "Confirm exact association boundary."
                                          ]
                   },
                   {
@@ -303,7 +303,7 @@
                       "name":  "Pacific Royal Oaks",
                       "location":  "Canyon Oaks Drive near Kuehner Drive and Mount Sinai Drive",
                       "map_url":  "https://conejolife.com/simi-valley/white-oak/pacific-royal-oaks/",
-                      "map_description":  "Highlighted recorded tract 2908; tract includes approximately 87 acres and is not established as the exact HOA boundary.",
+                      "map_description":  "County tract 2908 shown as an approximate HOA area. Exact membership boundary unverified.",
                       "association_status":  "HOA reported",
                       "association_name":  "Pacific Royal Oaks HOA",
                       "unit_count":  24,
@@ -378,7 +378,7 @@
                       "name":  "White Oak Creek",
                       "location":  "Sunflower Street, Blossom Street, Bloom Street and nearby streets between Mount Sinai Drive and Cochran Street",
                       "map_url":  "https://conejolife.com/simi-valley/white-oak/",
-                      "map_description":  "White Oak overview map identifies recorded tract outlines; select White Oak Creek. HOA boundaries not independently verified.",
+                      "map_description":  "County tract 5140 shown as an approximate HOA area. Exact membership boundary unverified.",
                       "association_status":  "HOA reported",
                       "association_name":  "WhiteOak Creek",
                       "unit_count":  169,
@@ -462,5 +462,6 @@
                                    "title":  "City of Simi Valley Planning Division",
                                    "url":  "https://www.simivalley.org/departments/environmental-services/planning-division"
                                }
-                           ]
+                           ],
+    "map_source":  "https://maps.ventura.org/arcgis/rest/services/SDs/RecordMapsPolygonsLGIM/MapServer/0/query?f=geojson\u0026outFields=RECORDMAP\u0026outSR=4326\u0026geometryPrecision=6\u0026where=RECORDMAP%20IN%20(%27TR%202908%27,%27TR%205140%27,%27TR%205411%27)"
 }
