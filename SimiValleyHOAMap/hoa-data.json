@@ -1,4 +1,4 @@
-﻿{
+{
     "schema_version":  1,
     "project":  {
                     "name":  "Simi Valley HOA area guide",
@@ -69,8 +69,8 @@
                       "id":  "white-cloud-estates",
                       "map_number":  2,
                       "name":  "White Cloud Estates",
-                      "location":  "East of Yosemite Avenue, around Tonopah Court",
-                      "map_url":  "https://www.google.com/maps/search/?api=1\u0026query=Tonopah+Court+and+Yosemite+Avenue+Simi+Valley+CA",
+                      "location":  "Tecopa Springs Lane, Obsidian Court, Anasazi Way and Tonopah Court, east of Yosemite Avenue",
+                      "map_url":  "https://conejolife.com/simi-valley/indian-hills/white-cloud-estates/",
                       "association_status":  "HOA reported",
                       "association_name":  "White Cloud Estates at Indian Hills Maintenance Association",
                       "unit_count":  97,
@@ -96,7 +96,8 @@
                                          "website":  "https://pmpmanage.com/",
                                          "sources":  [
                                                          "https://www.movoto.com/simi-valley-ca/5789-tonopah-ct-simi-valley-ca-93063/pid_i4ze2tt48g/",
-                                                         "https://conejolife.com/simi-valley/indian-hills/"
+                                                         "https://conejolife.com/simi-valley/indian-hills/",
+                                                         "https://conejolife.com/simi-valley/indian-hills/white-cloud-estates/"
                                                      ]
                                      },
                       "amenities":  [
@@ -113,6 +114,16 @@
                                           "title":  "Indian Hills neighborhood guide",
                                           "url":  "https://conejolife.com/simi-valley/indian-hills/",
                                           "supports":  "Association name and reported manager"
+                                      },
+                                      {
+                                          "supports":  "Four streets, association and manager",
+                                          "title":  "White Cloud Estates guide",
+                                          "url":  "https://conejolife.com/simi-valley/indian-hills/white-cloud-estates/"
+                                      },
+                                      {
+                                          "supports":  "Tract 4807 outline approximates HOA area",
+                                          "title":  "Ventura County GIS",
+                                          "url":  "https://maps.ventura.org/arcgis/rest/services/SDs/RecordMapsPolygonsLGIM/MapServer/0/query?f=geojson\u0026outFields=RECORDMAP\u0026outSR=4326\u0026geometryPrecision=6\u0026where=RECORDMAP%20IN%20(%27TR%204807%27)"
                                       }
                                   ],
                       "open_questions":  [
@@ -670,7 +681,283 @@
                                              "Verify HOA boundary against governing documents."
                                          ]
                   }
-              ],
+              ,
+    {
+      "id": "indian-hills-ridge",
+      "map_number": 11,
+      "name": "Indian Hills Ridge",
+      "location": "Sitting Bull Place, Geronimo Avenue and Crazy Horse Drive below Chumash Park",
+      "map_url": "https://conejolife.com/simi-valley/indian-hills/indian-hills-ridge/",
+      "association_status": "No HOA reported in sampled listings on all three streets. Individual parcel membership unverified.",
+      "association_name": null,
+      "unit_count": 218,
+      "tracts": [
+        "2622-6",
+        "2622-7"
+      ],
+      "fees": [],
+      "management": {
+        "name": null,
+        "status": "None identified",
+        "website": null,
+        "sources": []
+      },
+      "amenities": [],
+      "sources": [
+        {
+          "title": "Crazy Horse Drive listing",
+          "url": "https://conejolife.com/simi-valley/indian-hills/indian-hills-ridge/",
+          "supports": "No HOA dues reported for this property"
+        },
+        {
+          "title": "Indian Hills Ridge tract guide",
+          "url": "https://www.homes.com/property/5852-sitting-bull-place-simi-valley-ca/nzs1hqhrw3pxv/",
+          "supports": "Street grouping and no known Indian Hills master HOA"
+        },
+        {
+          "title": "Sitting Bull Place listing",
+          "url": "https://lewickiteam.com/homes-for-sale-sold-details/3188-N-GERONIMO-AVENUE-SIMI-VALLEY-CA-93063/226003181/306/",
+          "supports": "No HOA dues reported for this property"
+        },
+        {
+          "title": "Sitting Bull Place listing",
+          "url": "https://www.movoto.com/simi-valley-ca/3239-geronimo-ave-simi-valley-ca-93063-207_1936048/",
+          "supports": "No HOA dues reported for this property"
+        },
+        {
+          "title": "Geronimo Avenue listing",
+          "url": "https://cimarealtors.com/property/3329-crazy-horse-simi-valley-residential/",
+          "supports": "No HOA dues reported for this property"
+        },
+        {
+          "title": "Geronimo Avenue listing",
+          "url": "https://www.movoto.com/simi-valley-ca/3242-crazy-horse-dr-simi-valley-ca-93063-207_1986877/",
+          "supports": "No HOA dues reported for this property"
+        }
+      ],
+      "open_questions": [
+        "Check recorded restrictions for parcel-specific exceptions."
+      ]
+    }
+  ,
+  {
+    "id": "fairway-park",
+    "name": "Fairway Park",
+    "map_number": 12,
+    "location": "Fairway Park Lane and Simi Hills Lane",
+    "map_url": "https://conejolife.com/simi-valley/fairway-park/",
+    "association_status": "HOA reported, verify parcel",
+    "association_name": "Simi Fairway Park Condominium Association, Inc.",
+    "unit_count": 64,
+    "tracts": [
+      "4030"
+    ],
+    "fees": [
+      {
+        "amount_usd": 260,
+        "frequency": "monthly",
+        "source_url": "https://www.zillow.com/homedetails/2704-Simi-Hills-Ln-Simi-Valley-CA-93063/16446197_zpid/",
+        "source_date": "2026-05-15",
+        "source_date_description": "Listed",
+        "status": "Listing example only",
+        "coverage": []
+      }
+    ],
+    "management": {
+      "name": "GM Management",
+      "website": "https://gmmanagement.com/",
+      "status": "Historical manager, current contract unconfirmed",
+      "sources": [
+        "https://www.movoto.com/simi-valley-ca/2738-simi-hills-ln-simi-valley-ca-93063/pid_mtte2tt48g/",
+        "https://csmaor.com/wp-content/uploads/2018/06/SimiValleyHOA.pdf#page=7"
+      ]
+    },
+    "sources": [
+      {
+        "title": "Fairway Park",
+        "url": "https://conejolife.com/simi-valley/fairway-park/",
+        "supports": "Community identification"
+      },
+      {
+        "title": "County GIS",
+        "url": "https://maps.ventura.org/arcgis/rest/services/SDs/RecordMapsPolygonsLGIM/MapServer/0/query?f=geojson&outFields=RECORDMAP&outSR=4326&geometryPrecision=6&where=RECORDMAP%20IN%20(%27TR%204030%27,%27TR%204476%27)",
+        "supports": "Recorded tract outline"
+      }
+    ],
+    "amenities": [],
+    "open_questions": [
+      "Verify parcel membership and any current dues."
+    ]
+  },
+  {
+    "id": "stearns-gardens",
+    "name": "Stearns Gardens",
+    "map_number": 13,
+    "location": "Titania Place",
+    "map_url": "https://www.redfin.com/CA/Simi-Valley/2744-Titania-Pl-93063/home/4613768",
+    "association_status": "HOA reported, verify parcel",
+    "association_name": "Stearns Gardens",
+    "unit_count": null,
+    "tracts": [
+      "4476"
+    ],
+    "fees": [
+      {
+        "amount_usd": 46,
+        "frequency": "monthly",
+        "source_url": "https://www.realtor.com/realestateandhomes-detail/2710-Titania-Pl_Simi-Valley_CA_93063_M24094-91193",
+        "source_date": "2026-10-07",
+        "source_date_description": "Listing updated",
+        "status": "Listing example only",
+        "coverage": []
+      }
+    ],
+    "management": {
+      "name": null,
+      "status": "Current manager unknown. One Titania listing reports no HOA. Verify membership by parcel.",
+      "website": null,
+      "sources": []
+    },
+    "sources": [
+      {
+        "title": "Stearns Gardens",
+        "url": "https://www.redfin.com/CA/Simi-Valley/2744-Titania-Pl-93063/home/4613768",
+        "supports": "Community identification"
+      },
+      {
+        "title": "County GIS",
+        "url": "https://maps.ventura.org/arcgis/rest/services/SDs/RecordMapsPolygonsLGIM/MapServer/0/query?f=geojson&outFields=RECORDMAP&outSR=4326&geometryPrecision=6&where=RECORDMAP%20IN%20(%27TR%204030%27,%27TR%204476%27)",
+        "supports": "Recorded tract outline"
+      },
+      {
+        "title": "Titania Place",
+        "url": "https://www.homes.com/property/2759-titania-place-simi-valley-ca/pfnxgqv7dd9y3/",
+        "supports": "Tract 4476, conflicting no HOA report"
+      },
+      {
+        "title": "Titania Place",
+        "url": "https://www.homes.com/property/2787-titania-place-simi-valley-ca/pxd6d6gwcq7c2/",
+        "supports": "Tract 4476, historical dues"
+      }
+    ],
+    "amenities": [],
+    "open_questions": [
+      "Verify parcel membership and any current dues."
+    ]
+  },
+  {
+    "id": "indian-meadows",
+    "name": "Indian Meadows",
+    "map_number": 14,
+    "location": "Placerita Drive",
+    "map_url": "https://conejolife.com/simi-valley/indian-hills/tract-2992/",
+    "association_status": "No HOA reported for sample property",
+    "association_name": null,
+    "unit_count": null,
+    "tracts": [
+      "2992"
+    ],
+    "fees": [],
+    "management": {
+      "name": null,
+      "status": "No manager identified",
+      "website": null,
+      "sources": []
+    },
+    "sources": [
+      {
+        "title": "Indian Meadows",
+        "url": "https://conejolife.com/simi-valley/indian-hills/tract-2992/",
+        "supports": "Community identification"
+      },
+      {
+        "title": "Placerita Drive listing",
+        "url": "https://www.trulia.com/home/5319-placerita-dr-simi-valley-ca-93063-16445409",
+        "supports": "No HOA reported for sample property"
+      }
+    ],
+    "amenities": [],
+    "open_questions": [
+      "Verify parcel membership and any current dues."
+    ]
+  },
+  {
+    "id": "shoshone-street",
+    "name": "Shoshone Street",
+    "map_number": 15,
+    "location": "Shoshone Street",
+    "map_url": "https://conejolife.com/simi-valley/indian-hills/",
+    "association_status": "No HOA reported for sample property",
+    "association_name": null,
+    "unit_count": null,
+    "tracts": [],
+    "fees": [],
+    "management": {
+      "name": null,
+      "status": "No manager identified",
+      "website": null,
+      "sources": []
+    },
+    "sources": [
+      {
+        "title": "Shoshone Street",
+        "url": "https://conejolife.com/simi-valley/indian-hills/",
+        "supports": "Community identification"
+      },
+      {
+        "title": "Shoshone Street listing",
+        "url": "https://www.homes.com/property/5609-shoshone-st-simi-valley-ca/3g42p66r3vsvt/",
+        "supports": "No HOA reported for sample property"
+      }
+    ],
+    "amenities": [],
+    "open_questions": [
+      "Verify parcel membership and any current dues."
+    ]
+  },
+  {
+    "id": "mohave-drive",
+    "name": "Mohave Drive",
+    "map_number": 16,
+    "location": "Mohave Drive",
+    "map_url": "https://conejolife.com/simi-valley/indian-hills/",
+    "association_status": "No HOA reported for sample property",
+    "association_name": null,
+    "unit_count": null,
+    "tracts": [],
+    "fees": [],
+    "management": {
+      "name": null,
+      "status": "No manager identified",
+      "website": null,
+      "sources": []
+    },
+    "sources": [
+      {
+        "title": "Mohave Drive",
+        "url": "https://conejolife.com/simi-valley/indian-hills/",
+        "supports": "Community identification"
+      },
+      {
+        "title": "Mohave Drive listing",
+        "url": "https://www.movoto.com/simi-valley-ca/5346-simi-valley-ca-93063-207_109218/",
+        "supports": "No HOA reported for sample property"
+      }
+    ],
+    "amenities": [],
+    "open_questions": [
+      "Verify parcel membership and any current dues."
+    ]
+  }
+,
+    {"id":"crossroads","name":"Crossroads","map_number":17,"location":"Canterbury, Aurora and Flagstone lanes, including Milestone","map_url":"https://conejolife.com/simi-valley/kadota-fig/tract-5092/","association_status":"HOA reported","association_name":"Crossroads at Simi Valley Homeowners Association","unit_count":200,"tracts":["5092"],"fees":[{"amount_usd":185,"frequency":"monthly","source_url":"https://www.neighborhoods.com/ca/simi-valley/2535-canterbury-ln/property/29582579","source_date":null,"source_date_description":"Fee date unverified","status":"Listing example only","coverage":[]}],"management":{"name":"Valencia Management Group","website":"https://valencia.management/","status":"Reported manager. Confirm the current contract. The 200 homes refer to the mapped tract. The association may extend beyond it.","sources":["https://conejolife.com/simi-valley/kadota-fig/tract-5092/"]},"sources":[{"title":"Community and tract reference","url":"https://conejolife.com/simi-valley/kadota-fig/tract-5092/","supports":"Location and association"},{"title":"Ventura County GIS","url":"https://maps.ventura.org/arcgis/rest/services/SDs/RecordMapsPolygonsLGIM/MapServer/0/query?f=geojson\u0026outFields=RECORDMAP\u0026outSR=4326\u0026geometryPrecision=6\u0026where=RECORDMAP%20IN%20(%27TR%204173%27,%27TR%205396%27,%27TR%205092%27,%27TR%203785%27,%27TR%203608%27,%27TR%203704%27)","supports":"Tract geometry"}],"amenities":[],"open_questions":["Verify current dues, management and exact boundaries."]},
+    {"id":"paseo-del-sol","name":"Paseo del Sol","map_number":18,"location":"North of Alamo Street near Tapo Canyon Road","map_url":"https://conejolife.com/simi-valley/paseo-del-sol/","association_status":"HOA reported","association_name":"Paseo del Sol Community Association","unit_count":186,"tracts":["5396"],"fees":[{"amount_usd":363,"frequency":"monthly","source_url":"https://www.zillow.com/homedetails/4117-Orontes-Way-UNIT-B-Simi-Valley-CA-93063/69045053_zpid/","source_date":null,"source_date_description":"Fee date unverified","status":"Listing example only","coverage":[]}],"management":{"name":"The Management Trust","website":"https://managementtrust.com/simi-valley-ca/","status":"Reported manager. Confirm the current contract.","sources":["https://conejolife.com/simi-valley/paseo-del-sol/"]},"sources":[{"title":"Community and tract reference","url":"https://conejolife.com/simi-valley/paseo-del-sol/","supports":"Location and association"},{"title":"Ventura County GIS","url":"https://maps.ventura.org/arcgis/rest/services/SDs/RecordMapsPolygonsLGIM/MapServer/0/query?f=geojson\u0026outFields=RECORDMAP\u0026outSR=4326\u0026geometryPrecision=6\u0026where=RECORDMAP%20IN%20(%27TR%204173%27,%27TR%205396%27,%27TR%205092%27,%27TR%203785%27,%27TR%203608%27,%27TR%203704%27)","supports":"Tract geometry"}],"amenities":[],"open_questions":["Verify current dues, management and exact boundaries."]},
+    {"id":"white-oak-townhomes","name":"White Oak Townhomes","map_number":19,"location":"Manet, Nevelson and Rothko lanes south of CA 118","map_url":"https://conejolife.com/simi-valley/white-oak/white-oak-townhomes/","association_status":"HOA reported","association_name":"White Oak Townhomes Owners Association","unit_count":57,"tracts":["4173"],"fees":[{"amount_usd":379,"frequency":"monthly","source_url":"https://www.movoto.com/simi-valley-ca/2472-manet-ln-simi-valley-ca-93063/pid_4frg2tt48g/","source_date":null,"source_date_description":"Fee date unverified","status":"Listing example only","coverage":[]}],"management":{"name":"Community Property Management","website":"https://www.socalcpm.com/","status":"Reported manager. Confirm the current contract.","sources":["https://conejolife.com/simi-valley/white-oak/white-oak-townhomes/"]},"sources":[{"title":"Community and tract reference","url":"https://conejolife.com/simi-valley/white-oak/white-oak-townhomes/","supports":"Location and association"},{"title":"Ventura County GIS","url":"https://maps.ventura.org/arcgis/rest/services/SDs/RecordMapsPolygonsLGIM/MapServer/0/query?f=geojson\u0026outFields=RECORDMAP\u0026outSR=4326\u0026geometryPrecision=6\u0026where=RECORDMAP%20IN%20(%27TR%204173%27,%27TR%205396%27,%27TR%205092%27,%27TR%203785%27,%27TR%203608%27,%27TR%203704%27)","supports":"Tract geometry"}],"amenities":[],"open_questions":["Verify current dues, management and exact boundaries."]},
+    {"id":"coventry-court","name":"Coventry Court","map_number":20,"location":"Southwest of Cochran Street and Tapo Canyon Road","map_url":"https://conejolife.com/simi-valley/santa-susana/coventry-court/","association_status":"HOA reported","association_name":"Coventry Court Owners Association","unit_count":85,"tracts":["3608"],"fees":[{"amount_usd":430,"frequency":"monthly","source_url":"https://www.redfin.com/CA/Simi-Valley/3926-Cochran-St-93063/unit-28/home/4611899","source_date":null,"source_date_description":"Fee date unverified","status":"Listing example only","coverage":[]}],"management":{"name":null,"website":null,"status":"Current manager unconfirmed.","sources":[]},"sources":[{"title":"Community and tract reference","url":"https://conejolife.com/simi-valley/santa-susana/coventry-court/","supports":"Location and association"},{"title":"Ventura County GIS","url":"https://maps.ventura.org/arcgis/rest/services/SDs/RecordMapsPolygonsLGIM/MapServer/0/query?f=geojson\u0026outFields=RECORDMAP\u0026outSR=4326\u0026geometryPrecision=6\u0026where=RECORDMAP%20LIKE%20%27TR%203785%25%27%20OR%20RECORDMAP%20LIKE%20%27TR%203608%25%27","supports":"Tract geometry"}],"amenities":[],"open_questions":["Verify current dues, management and exact boundaries."]},
+    {"id":"auburn-lane","name":"Auburn Lane","map_number":21,"location":"Juliana Street and Chestnut Street west of Stearns Street","map_url":"https://conejolife.com/simi-valley/auburn-lane/","association_status":"HOA reported","association_name":"Auburn Lane in Simi Valley Homeowners Association","unit_count":35,"tracts":["5113"],"fees":[{"amount_usd":75,"frequency":"monthly","source_url":"https://www.zillow.com/homedetails/5058-Juliana-St-Simi-Valley-CA-93063/52467826_zpid/","source_date":"2026-03-12","source_date_description":"Listed","status":"Listing example only","coverage":[]}],"management":{"name":"GM Management","website":"https://gmmanagement.com/","status":"Reported manager. Confirm the current contract.","sources":["https://conejolife.com/simi-valley/auburn-lane/"]},"sources":[{"title":"Community and tract reference","url":"https://conejolife.com/simi-valley/auburn-lane/","supports":"Location and association"},{"title":"Ventura County GIS","url":"https://maps.ventura.org/arcgis/rest/services/SDs/RecordMapsPolygonsLGIM/MapServer/0/query?f=geojson\u0026outFields=RECORDMAP\u0026outSR=4326\u0026geometryPrecision=6\u0026geometry=-118.720,34.277,-118.65333,34.283\u0026geometryType=esriGeometryEnvelope\u0026inSR=4326\u0026spatialRel=esriSpatialRelIntersects\u0026where=RECORDMAP%20LIKE%20%27TR%20%25%27","supports":"Tract geometry"}],"amenities":[],"open_questions":["Verify current dues, management and exact boundaries."]},
+    {"id":"east-tapo","name":"East Tapo","map_number":22,"location":"Workman Avenue south of Cochran Street","map_url":"https://conejolife.com/simi-valley/santa-susana/east-tapo/","association_status":"HOA reported","association_name":"East Tapo Homeowners Association","unit_count":36,"tracts":["2341"],"fees":[{"amount_usd":360,"frequency":"monthly","source_url":"https://www.zillow.com/homedetails/2265-Workman-Ave-Simi-Valley-CA-93063/16463234_zpid/","source_date":null,"source_date_description":"Fee date unverified","status":"Listing example only","coverage":[]}],"management":{"name":"J\u0026N Realty Property Management","website":null,"status":"Reported manager. Confirm the current contract.","sources":["https://conejolife.com/simi-valley/santa-susana/east-tapo/"]},"sources":[{"title":"Community and tract reference","url":"https://conejolife.com/simi-valley/santa-susana/east-tapo/","supports":"Location and association"},{"title":"Ventura County GIS","url":"https://maps.ventura.org/arcgis/rest/services/SDs/RecordMapsPolygonsLGIM/MapServer/0/query?f=geojson\u0026outFields=RECORDMAP\u0026outSR=4326\u0026geometryPrecision=6\u0026geometry=-118.720,34.277,-118.65333,34.283\u0026geometryType=esriGeometryEnvelope\u0026inSR=4326\u0026spatialRel=esriSpatialRelIntersects\u0026where=RECORDMAP%20LIKE%20%27TR%20%25%27","supports":"Tract geometry"}],"amenities":[],"open_questions":["Verify current dues, management and exact boundaries."]},
+    {"id":"springtime","name":"Springtime","map_number":23,"location":"Archwood Lane. Partial map covering units 5 and 6 only.","map_url":"https://csmaor.com/wp-content/uploads/2018/06/SimiValleyHOA.pdf#page=19","association_status":"HOA reported","association_name":"Springtime at Hunter’s Field","unit_count":203,"tracts":["3785-5","3785-6"],"fees":[{"amount_usd":440,"frequency":"monthly","source_url":"https://www.redfin.com/CA/Simi-Valley/2367-Archwood-Ln-93063/unit-171/home/4649769","source_date":null,"source_date_description":"Fee date unverified","status":"Listing example only","coverage":[]}],"management":{"name":"PMP Management","website":"https://pmpmanage.com/","status":"Reported manager. Confirm the current contract.","sources":["https://www.redfin.com/CA/Simi-Valley/2360-Archwood-Ln-93063/unit-37/home/4649681"]},"sources":[{"title":"Community and tract reference","url":"https://csmaor.com/wp-content/uploads/2018/06/SimiValleyHOA.pdf#page=19","supports":"Location and association"},{"title":"Ventura County GIS","url":"https://maps.ventura.org/arcgis/rest/services/SDs/RecordMapsPolygonsLGIM/MapServer/0/query?f=geojson\u0026outFields=RECORDMAP\u0026outSR=4326\u0026geometryPrecision=6\u0026where=RECORDMAP%20LIKE%20%27TR%203785%25%27%20OR%20RECORDMAP%20LIKE%20%27TR%203608%25%27","supports":"Tract geometry"},{"title":"Archwood listing","url":"https://www.redfin.com/CA/Simi-Valley/2376-Archwood-Ln-93063/unit-21/home/4649662","supports":"Springtime phase identification"},{"title":"Archwood listing","url":"https://www.redfin.com/CA/Simi-Valley/2327-Archwood-Ln-93063/unit-126/home/4649900","supports":"Springtime phase identification"}],"amenities":[],"open_questions":["Verify current dues, management and exact boundaries."]}
+  ],
     "research_tasks":  [
                            "Confirm regular assessments, special assessments, services, budgets and reserves with each association or current manager.",
                            "Use recorded CC\u0026Rs, deeds and title or escrow documents to verify membership for individual parcels.",
@@ -687,5 +974,6 @@
                                    "url":  "https://www.simivalley.org/departments/environmental-services/planning-division"
                                }
                            ],
-    "map_source":  "https://maps.ventura.org/arcgis/rest/services/SDs/RecordMapsPolygonsLGIM/MapServer/0/query?f=geojson\u0026outFields=RECORDMAP\u0026outSR=4326\u0026geometryPrecision=6\u0026where=RECORDMAP%20IN%20(%27TR%202908%27,%27TR%205140%27,%27TR%205411%27)"
+    "map_source":  "https://maps.ventura.org/arcgis/rest/services/SDs/RecordMapsPolygonsLGIM/MapServer/0/query?f=geojson\u0026outFields=RECORDMAP\u0026outSR=4326\u0026geometryPrecision=6\u0026where=RECORDMAP%20IN%20(%27TR%202908%27,%27TR%205140%27,%27TR%205411%27)",
+  "public_land": {"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[-118.697451,34.286431],[-118.69711,34.286431],[-118.697102,34.28636],[-118.694882,34.28636],[-118.694881,34.286643],[-118.694985,34.28679],[-118.695907,34.287271],[-118.697005,34.288071],[-118.696961,34.287552],[-118.697325,34.286877],[-118.697451,34.286431]]]},"properties":{"UNIT_NAME":"Simi Hills Neighborhood Park","AGNCY_NAME":"Rancho Simi Recreation and Park District","AGNCY_LEV":"Special District","ACCESS_TYP":"Open Access"}},{"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[-118.720014,34.305594],[-118.719451,34.302822],[-118.715207,34.304849],[-118.710245,34.307817],[-118.709605,34.307625],[-118.710914,34.304341],[-118.711589,34.302044],[-118.712968,34.301777],[-118.717354,34.300199],[-118.71614,34.300277],[-118.716009,34.300572],[-118.714752,34.300979],[-118.712852,34.30121],[-118.712237,34.301235],[-118.7115,34.300699],[-118.711294,34.300759],[-118.711154,34.300732],[-118.711144,34.301023],[-118.710858,34.30206],[-118.71087,34.302954],[-118.711012,34.30375],[-118.710877,34.304196],[-118.709902,34.304313],[-118.709736,34.303403],[-118.70888,34.303656],[-118.708097,34.303537],[-118.70848,34.303111],[-118.708485,34.30268],[-118.709076,34.302677],[-118.709452,34.303114],[-118.710703,34.30296],[-118.710692,34.302048],[-118.710979,34.301005],[-118.710988,34.300729],[-118.709802,34.300822],[-118.709785,34.301295],[-118.70939,34.301322],[-118.709132,34.301219],[-118.709044,34.302469],[-118.708132,34.302475],[-118.707244,34.302001],[-118.706672,34.302112],[-118.70613,34.302433],[-118.706086,34.302804],[-118.706427,34.30389],[-118.706163,34.303995],[-118.706359,34.304101],[-118.706273,34.304386],[-118.706066,34.304526],[-118.705702,34.304169],[-118.705387,34.304488],[-118.704478,34.303893],[-118.703915,34.303288],[-118.702651,34.303006],[-118.701742,34.302922],[-118.701304,34.303379],[-118.701284,34.303809],[-118.70042,34.30362],[-118.700367,34.303563],[-118.700101,34.303845],[-118.700188,34.304128],[-118.699318,34.304682],[-118.698653,34.304332],[-118.69793,34.30466],[-118.697361,34.304442],[-118.697048,34.304585],[-118.696716,34.304511],[-118.696187,34.305261],[-118.696612,34.306031],[-118.696895,34.306037],[-118.69687,34.306399],[-118.696368,34.306525],[-118.695762,34.306424],[-118.695655,34.30649],[-118.695277,34.306043],[-118.695487,34.305688],[-118.69482,34.305538],[-118.693986,34.305013],[-118.692842,34.304076],[-118.692842,34.303247],[-118.691154,34.302144],[-118.691089,34.30233],[-118.691163,34.302247],[-118.691372,34.302449],[-118.691114,34.30268],[-118.691195,34.302979],[-118.691137,34.303009],[-118.69115,34.303203],[-118.690924,34.304232],[-118.689724,34.304692],[-118.689094,34.304641],[-118.688649,34.303204],[-118.687944,34.303754],[-118.688121,34.303929],[-118.688063,34.304001],[-118.687793,34.303902],[-118.687909,34.303781],[-118.687638,34.303992],[-118.687701,34.304028],[-118.687653,34.304121],[-118.687538,34.304071],[-118.687112,34.304403],[-118.68674,34.304345],[-118.687081,34.303852],[-118.687082,34.303559],[-118.686972,34.303526],[-118.687009,34.303419],[-118.687082,34.303429],[-118.687084,34.302495],[-118.686842,34.30259],[-118.686461,34.302235],[-118.685737,34.300842],[-118.683895,34.300297],[-118.683805,34.300625],[-118.683719,34.300612],[-118.683653,34.300578],[-118.683803,34.300286],[-118.683867,34.300289],[-118.682806,34.299975],[-118.681798,34.301009],[-118.682067,34.301096],[-118.681908,34.301227],[-118.681708,34.301131],[-118.681746,34.301063],[-118.681431,34.301383],[-118.680361,34.30137],[-118.679656,34.302295],[-118.679393,34.302138],[-118.679393,34.30234],[-118.679008,34.302347],[-118.67901,34.301901],[-118.678553,34.301584],[-118.678426,34.301864],[-118.678339,34.30187],[-118.678321,34.301466],[-118.678722,34.301389],[-118.678969,34.301241],[-118.678763,34.301275],[-118.678588,34.300997],[-118.678653,34.300961],[-118.679102,34.300911],[-118.679207,34.301017],[-118.679381,34.300856],[-118.679951,34.300906],[-118.680228,34.300538],[-118.680125,34.300465],[-118.680199,34.300384],[-118.680245,34.300409],[-118.680233,34.299565],[-118.679738,34.299276],[-118.680485,34.298898],[-118.678894,34.298896],[-118.678885,34.300709],[-118.67452,34.300705],[-118.674518,34.302518],[-118.675388,34.302519],[-118.675398,34.302241],[-118.676076,34.302245],[-118.67608,34.30252],[-118.676157,34.30252],[-118.676238,34.302283],[-118.676442,34.302412],[-118.676419,34.302655],[-118.676156,34.302658],[-118.676147,34.307962],[-118.673962,34.307963],[-118.673932,34.325966],[-118.680526,34.325976],[-118.680542,34.322433],[-118.701913,34.322523],[-118.701911,34.319119],[-118.706482,34.315493],[-118.707581,34.316109],[-118.710282,34.315192],[-118.713368,34.315516],[-118.715352,34.312888],[-118.718754,34.307047],[-118.718311,34.306867],[-118.718568,34.306372],[-118.718902,34.306114],[-118.720014,34.305594]],[[-118.689676,34.314561],[-118.689363,34.314503],[-118.689388,34.314387],[-118.68968,34.314436],[-118.689676,34.314561]],[[-118.689792,34.314115],[-118.689894,34.313998],[-118.690144,34.31417],[-118.690101,34.314212],[-118.689792,34.314115]],[[-118.689946,34.31305],[-118.690139,34.312978],[-118.690219,34.313119],[-118.690073,34.313206],[-118.689907,34.313065],[-118.68978,34.313111],[-118.689708,34.312914],[-118.689877,34.312872],[-118.689946,34.31305]],[[-118.690806,34.312645],[-118.690865,34.312711],[-118.690771,34.312916],[-118.690607,34.312754],[-118.690806,34.312645]],[[-118.689245,34.312647],[-118.689153,34.3124],[-118.689272,34.312363],[-118.689371,34.312617],[-118.689245,34.312647]],[[-118.691581,34.312247],[-118.69182,34.312405],[-118.691724,34.31248],[-118.691497,34.312302],[-118.691581,34.312247]],[[-118.691159,34.312027],[-118.691246,34.311963],[-118.691508,34.312187],[-118.691396,34.312235],[-118.691159,34.312027]],[[-118.690068,34.311869],[-118.689978,34.311799],[-118.690183,34.311594],[-118.690275,34.311664],[-118.690068,34.311869]],[[-118.677081,34.311336],[-118.677284,34.311586],[-118.676897,34.311588],[-118.676815,34.311496],[-118.677081,34.311336]],[[-118.674337,34.311368],[-118.674681,34.311237],[-118.674739,34.311328],[-118.674387,34.31147],[-118.674337,34.311368]],[[-118.677083,34.311273],[-118.677341,34.311122],[-118.677491,34.311296],[-118.677228,34.311455],[-118.677083,34.311273]],[[-118.676362,34.31107],[-118.676393,34.310974],[-118.676708,34.311031],[-118.676678,34.311132],[-118.676362,34.31107]],[[-118.675029,34.310659],[-118.675111,34.310687],[-118.675033,34.311021],[-118.674953,34.310998],[-118.674936,34.31066],[-118.675029,34.310659]],[[-118.692557,34.310939],[-118.692469,34.31101],[-118.692242,34.310752],[-118.692344,34.310694],[-118.692557,34.310939]],[[-118.69345,34.310924],[-118.693078,34.310879],[-118.693033,34.310765],[-118.69347,34.310815],[-118.69345,34.310924]],[[-118.677315,34.31064],[-118.676799,34.310642],[-118.676505,34.310466],[-118.676345,34.310185],[-118.67649,34.310144],[-118.67661,34.310416],[-118.6767,34.310379],[-118.676912,34.310622],[-118.677182,34.310465],[-118.677315,34.31064]],[[-118.674574,34.310567],[-118.674457,34.310589],[-118.674335,34.310281],[-118.674477,34.310252],[-118.674574,34.310567]],[[-118.674,34.309916],[-118.674122,34.309906],[-118.674119,34.310297],[-118.674001,34.31033],[-118.674,34.309916]],[[-118.675091,34.310029],[-118.675064,34.310083],[-118.674744,34.30972],[-118.674848,34.309675],[-118.675123,34.309938],[-118.675091,34.310029]],[[-118.678092,34.310003],[-118.677846,34.310181],[-118.677771,34.310103],[-118.677757,34.309933],[-118.678024,34.30956],[-118.678303,34.309699],[-118.678092,34.310003]],[[-118.692088,34.310456],[-118.691886,34.310231],[-118.692125,34.310138],[-118.692299,34.310327],[-118.692088,34.310456]],[[-118.677123,34.309972],[-118.677338,34.31012],[-118.677074,34.310282],[-118.676903,34.310081],[-118.677123,34.309972]],[[-118.67549,34.310212],[-118.675119,34.310269],[-118.675103,34.310128],[-118.675485,34.310167],[-118.67549,34.310212]],[[-118.692434,34.311148],[-118.692643,34.311427],[-118.692497,34.311447],[-118.692329,34.311192],[-118.692434,34.311148]],[[-118.693045,34.311325],[-118.693373,34.311375],[-118.693359,34.311493],[-118.693273,34.31156],[-118.69301,34.311395],[-118.693045,34.311325]],[[-118.692883,34.311468],[-118.693096,34.311713],[-118.692746,34.311775],[-118.69268,34.311512],[-118.692883,34.311468]],[[-118.690647,34.311853],[-118.690557,34.311783],[-118.690763,34.311578],[-118.690855,34.311648],[-118.690647,34.311853]],[[-118.678084,34.311443],[-118.678323,34.311308],[-118.678325,34.311586],[-118.678195,34.311589],[-118.678084,34.311443]],[[-118.678108,34.311563],[-118.677728,34.311552],[-118.677984,34.311397],[-118.678108,34.311563]],[[-118.676366,34.309137],[-118.676431,34.309054],[-118.676764,34.309223],[-118.676697,34.309309],[-118.676366,34.309137]],[[-118.69387,34.309187],[-118.694179,34.309093],[-118.694213,34.30919],[-118.693892,34.309261],[-118.69387,34.309187]],[[-118.693406,34.309101],[-118.693387,34.309002],[-118.693703,34.308948],[-118.693723,34.309049],[-118.693406,34.309101]],[[-118.676572,34.308845],[-118.676723,34.308659],[-118.677043,34.308847],[-118.6769,34.309025],[-118.676572,34.308845]],[[-118.6743,34.308565],[-118.674454,34.308554],[-118.674502,34.308831],[-118.674343,34.30884],[-118.6743,34.308565]],[[-118.677456,34.308458],[-118.677355,34.308526],[-118.677139,34.308306],[-118.677509,34.308185],[-118.677529,34.308326],[-118.677456,34.308458]],[[-118.693082,34.308292],[-118.692877,34.308511],[-118.692776,34.308435],[-118.692993,34.308219],[-118.693082,34.308292]],[[-118.677105,34.307698],[-118.677058,34.307788],[-118.676699,34.307659],[-118.676758,34.307572],[-118.677105,34.307698]],[[-118.697744,34.307779],[-118.697754,34.307729],[-118.698174,34.307689],[-118.698269,34.30782],[-118.697745,34.307825],[-118.697744,34.307779]],[[-118.696732,34.307616],[-118.697049,34.307499],[-118.697162,34.307697],[-118.697086,34.307736],[-118.696732,34.307616]],[[-118.679023,34.307561],[-118.679085,34.307449],[-118.679341,34.307482],[-118.679296,34.307598],[-118.679023,34.307561]],[[-118.680001,34.307191],[-118.680184,34.307457],[-118.679555,34.307457],[-118.679606,34.30723],[-118.679783,34.307295],[-118.679858,34.30726],[-118.679731,34.307064],[-118.68015,34.306866],[-118.680279,34.307055],[-118.680001,34.307191]],[[-118.676632,34.307],[-118.676633,34.306917],[-118.676955,34.306905],[-118.676812,34.307406],[-118.676457,34.307279],[-118.676632,34.307]],[[-118.676995,34.306986],[-118.676984,34.306797],[-118.677298,34.306784],[-118.677213,34.307125],[-118.676975,34.307066],[-118.676995,34.306986]],[[-118.679746,34.306686],[-118.679848,34.306629],[-118.680005,34.306899],[-118.679898,34.306946],[-118.679746,34.306686]],[[-118.680207,34.306803],[-118.680114,34.306497],[-118.680238,34.306496],[-118.680307,34.306808],[-118.680207,34.306803]],[[-118.676954,34.306349],[-118.677334,34.306328],[-118.677349,34.306429],[-118.676961,34.306459],[-118.676954,34.306349]],[[-118.67996,34.306469],[-118.679969,34.306174],[-118.680094,34.306171],[-118.680092,34.306465],[-118.67996,34.306469]],[[-118.676937,34.30613],[-118.677316,34.306109],[-118.677332,34.30621],[-118.676943,34.306239],[-118.676937,34.30613]],[[-118.693217,34.306084],[-118.693264,34.306116],[-118.69308,34.306342],[-118.69295,34.306253],[-118.693163,34.306058],[-118.693217,34.306084]],[[-118.676547,34.30582],[-118.676861,34.305803],[-118.676874,34.305906],[-118.676551,34.305929],[-118.676547,34.30582]],[[-118.694171,34.306074],[-118.694058,34.305997],[-118.694268,34.305805],[-118.694356,34.305848],[-118.694171,34.306074]],[[-118.677624,34.305645],[-118.677683,34.305755],[-118.677296,34.30577],[-118.677295,34.305668],[-118.677624,34.305645]],[[-118.679449,34.305669],[-118.679459,34.30557],[-118.679809,34.305584],[-118.679799,34.305685],[-118.679449,34.305669]],[[-118.677154,34.305241],[-118.677248,34.305558],[-118.676885,34.305578],[-118.67685,34.305172],[-118.676975,34.304765],[-118.677326,34.304368],[-118.677612,34.304549],[-118.677409,34.304865],[-118.677393,34.305227],[-118.677154,34.305241]],[[-118.676509,34.304048],[-118.676323,34.304394],[-118.67619,34.304353],[-118.67619,34.304037],[-118.676509,34.304048]],[[-118.678249,34.303988],[-118.677895,34.304261],[-118.677586,34.304066],[-118.677895,34.303707],[-118.678081,34.303825],[-118.678379,34.30365],[-118.67839,34.303913],[-118.678249,34.303988]],[[-118.676188,34.303875],[-118.676197,34.303749],[-118.676592,34.30389],[-118.676551,34.303957],[-118.676188,34.303875]],[[-118.676669,34.303749],[-118.676637,34.303792],[-118.676318,34.30363],[-118.676563,34.303461],[-118.676778,34.30366],[-118.676669,34.303749]],[[-118.683887,34.303504],[-118.683958,34.303397],[-118.684224,34.303521],[-118.684074,34.30373],[-118.683816,34.303623],[-118.683746,34.303725],[-118.68347,34.303601],[-118.683633,34.303409],[-118.683887,34.303504]],[[-118.684791,34.30351],[-118.684656,34.303578],[-118.684389,34.303461],[-118.684429,34.303391],[-118.684726,34.30343],[-118.684791,34.30351]],[[-118.68001,34.304403],[-118.679901,34.304454],[-118.679722,34.304177],[-118.679804,34.304122],[-118.68001,34.304403]],[[-118.6789,34.304627],[-118.679024,34.304581],[-118.679233,34.304805],[-118.679005,34.30492],[-118.678593,34.304396],[-118.678729,34.304335],[-118.6789,34.304627]],[[-118.690427,34.304631],[-118.690602,34.304878],[-118.690489,34.304942],[-118.690361,34.304691],[-118.690427,34.304631]],[[-118.67966,34.304925],[-118.679948,34.304776],[-118.680113,34.304995],[-118.679807,34.305075],[-118.67966,34.304925]],[[-118.692287,34.305368],[-118.692232,34.305268],[-118.692524,34.3052],[-118.692538,34.30539],[-118.692275,34.305428],[-118.692287,34.305368]],[[-118.67735,34.304333],[-118.677427,34.304255],[-118.677717,34.304444],[-118.677635,34.304521],[-118.67735,34.304333]],[[-118.679849,34.305551],[-118.680158,34.305475],[-118.680208,34.305568],[-118.679849,34.305644],[-118.679849,34.305551]],[[-118.692975,34.305752],[-118.692623,34.305818],[-118.692605,34.305718],[-118.692966,34.305687],[-118.692975,34.305752]],[[-118.693664,34.306275],[-118.693794,34.306343],[-118.693462,34.306629],[-118.693386,34.306562],[-118.693664,34.306275]],[[-118.694898,34.306662],[-118.694926,34.30671],[-118.694686,34.306859],[-118.69456,34.306787],[-118.694865,34.30663],[-118.694898,34.306662]],[[-118.699334,34.307181],[-118.699302,34.30724],[-118.699087,34.307151],[-118.69926,34.306896],[-118.69934,34.307037],[-118.699334,34.307181]],[[-118.696759,34.307299],[-118.696888,34.307057],[-118.697004,34.307095],[-118.696877,34.307349],[-118.696759,34.307299]],[[-118.692374,34.307158],[-118.692434,34.307069],[-118.69283,34.307141],[-118.692769,34.307236],[-118.692374,34.307158]],[[-118.694991,34.307026],[-118.695144,34.30693],[-118.695276,34.307075],[-118.695167,34.307145],[-118.694991,34.307026]],[[-118.692243,34.306489],[-118.692503,34.306342],[-118.692575,34.306426],[-118.692311,34.306583],[-118.692243,34.306489]],[[-118.701214,34.305891],[-118.701314,34.305855],[-118.701494,34.306116],[-118.701379,34.306184],[-118.701214,34.305891]],[[-118.697777,34.305741],[-118.697969,34.305516],[-118.698073,34.305573],[-118.697883,34.305805],[-118.697777,34.305741]],[[-118.699047,34.30575],[-118.698995,34.305749],[-118.698924,34.305509],[-118.699147,34.305416],[-118.699096,34.305745],[-118.699047,34.30575]],[[-118.700392,34.305317],[-118.700433,34.305475],[-118.700273,34.305511],[-118.700165,34.305221],[-118.700419,34.305114],[-118.700545,34.305147],[-118.700566,34.305306],[-118.700392,34.305317]],[[-118.697429,34.305074],[-118.697348,34.305099],[-118.697189,34.304941],[-118.697275,34.304831],[-118.697522,34.30503],[-118.697429,34.305074]],[[-118.696755,34.305366],[-118.696552,34.305009],[-118.696693,34.304953],[-118.696866,34.305287],[-118.696755,34.305366]],[[-118.701449,34.305482],[-118.701364,34.305318],[-118.701676,34.305213],[-118.701775,34.305422],[-118.701449,34.305482]],[[-118.690793,34.304338],[-118.69087,34.304255],[-118.691324,34.304402],[-118.690971,34.30455],[-118.690767,34.304372],[-118.690793,34.304338]],[[-118.692476,34.30418],[-118.692846,34.304157],[-118.692863,34.304257],[-118.692484,34.304289],[-118.692476,34.30418]],[[-118.691272,34.303486],[-118.691419,34.303412],[-118.69149,34.30348],[-118.691196,34.303681],[-118.69134,34.303827],[-118.691333,34.303904],[-118.691069,34.303817],[-118.691272,34.303486]],[[-118.69165,34.303535],[-118.69204,34.303454],[-118.692106,34.303565],[-118.691701,34.303641],[-118.69165,34.303535]],[[-118.69277,34.303508],[-118.692786,34.303601],[-118.692415,34.303624],[-118.692415,34.303549],[-118.69277,34.303508]],[[-118.692058,34.303829],[-118.691774,34.303846],[-118.69175,34.30376],[-118.692052,34.30372],[-118.692058,34.303829]],[[-118.691765,34.302628],[-118.691824,34.302668],[-118.691296,34.302959],[-118.691252,34.302865],[-118.691669,34.302598],[-118.691765,34.302628]],[[-118.688434,34.304073],[-118.688418,34.304246],[-118.688276,34.304238],[-118.688302,34.303973],[-118.688434,34.304073]],[[-118.679145,34.303238],[-118.679352,34.302975],[-118.679459,34.303029],[-118.679251,34.303304],[-118.679145,34.303238]],[[-118.678047,34.302714],[-118.678363,34.302713],[-118.67837,34.303037],[-118.678046,34.303041],[-118.678047,34.302714]],[[-118.684189,34.302767],[-118.684439,34.302647],[-118.684507,34.302751],[-118.684234,34.302862],[-118.684189,34.302767]],[[-118.682959,34.302283],[-118.683231,34.302381],[-118.683221,34.302531],[-118.682908,34.302421],[-118.682817,34.302675],[-118.682504,34.30268],[-118.682497,34.302486],[-118.682653,34.30199],[-118.682353,34.301629],[-118.682213,34.301305],[-118.682239,34.301247],[-118.68249,34.301222],[-118.682957,34.30213],[-118.682959,34.302283]],[[-118.678042,34.302494],[-118.678414,34.30249],[-118.678445,34.302591],[-118.678043,34.302604],[-118.678042,34.302494]],[[-118.677387,34.302263],[-118.677377,34.301984],[-118.677652,34.301903],[-118.677661,34.302297],[-118.67757,34.302351],[-118.677387,34.302263]],[[-118.677123,34.302019],[-118.677245,34.302014],[-118.677247,34.302264],[-118.67712,34.302254],[-118.677123,34.302019]],[[-118.677082,34.301581],[-118.677173,34.301578],[-118.677258,34.301976],[-118.677098,34.301987],[-118.677082,34.301581]],[[-118.675547,34.301307],[-118.675671,34.301366],[-118.67572,34.301692],[-118.675558,34.301675],[-118.675547,34.301307]],[[-118.678108,34.301448],[-118.678204,34.301465],[-118.678167,34.301862],[-118.677876,34.301831],[-118.677958,34.301431],[-118.678108,34.301448]],[[-118.678434,34.3022],[-118.678433,34.301972],[-118.678825,34.301993],[-118.678826,34.302201],[-118.678434,34.3022]],[[-118.682441,34.302274],[-118.682264,34.30229],[-118.682193,34.302153],[-118.682521,34.302152],[-118.682441,34.302274]],[[-118.681102,34.302165],[-118.68115,34.301926],[-118.681261,34.301936],[-118.681272,34.302232],[-118.681102,34.302165]],[[-118.680445,34.302162],[-118.680138,34.301902],[-118.680269,34.301838],[-118.680495,34.302092],[-118.680445,34.302162]],[[-118.682502,34.301903],[-118.682542,34.301996],[-118.682156,34.302081],[-118.682061,34.301914],[-118.682359,34.301787],[-118.682502,34.301903]],[[-118.680954,34.301886],[-118.681004,34.301908],[-118.680855,34.302149],[-118.6807,34.302087],[-118.680902,34.30187],[-118.680954,34.301886]],[[-118.680329,34.301454],[-118.680432,34.301401],[-118.680591,34.301578],[-118.680461,34.301667],[-118.680329,34.301454]],[[-118.684709,34.301524],[-118.684886,34.301262],[-118.684997,34.30131],[-118.684821,34.301583],[-118.684709,34.301524]],[[-118.68525,34.301796],[-118.685058,34.30208],[-118.684952,34.302025],[-118.685139,34.301735],[-118.685056,34.301686],[-118.685239,34.30142],[-118.685461,34.30153],[-118.68525,34.301796]],[[-118.685498,34.301995],[-118.685419,34.302231],[-118.685278,34.302221],[-118.68543,34.301932],[-118.685661,34.301719],[-118.685701,34.301834],[-118.685498,34.301995]],[[-118.684673,34.302367],[-118.684785,34.30222],[-118.68492,34.302333],[-118.684808,34.302487],[-118.684673,34.302367]],[[-118.683487,34.302548],[-118.683669,34.302365],[-118.683774,34.302431],[-118.683573,34.302642],[-118.683487,34.302548]],[[-118.685248,34.302303],[-118.685314,34.302334],[-118.685183,34.302551],[-118.685062,34.302442],[-118.685183,34.302276],[-118.685248,34.302303]],[[-118.68601,34.30269],[-118.68639,34.302634],[-118.68637,34.302743],[-118.686101,34.30279],[-118.68601,34.30269]],[[-118.686481,34.302813],[-118.68658,34.302737],[-118.686844,34.302963],[-118.686728,34.303031],[-118.686481,34.302813]],[[-118.683438,34.302981],[-118.683116,34.302985],[-118.683093,34.302891],[-118.683355,34.302799],[-118.683438,34.302981]],[[-118.682963,34.301391],[-118.683019,34.301282],[-118.683119,34.301262],[-118.683809,34.30158],[-118.68346,34.30211],[-118.683211,34.301901],[-118.68298,34.301541],[-118.682963,34.301391]],[[-118.684037,34.301985],[-118.68419,34.301758],[-118.684301,34.301807],[-118.684148,34.302044],[-118.684037,34.301985]],[[-118.683366,34.303144],[-118.683486,34.303045],[-118.68362,34.303311],[-118.683558,34.303346],[-118.68335,34.303168],[-118.683262,34.303294],[-118.683041,34.303195],[-118.683094,34.303086],[-118.683366,34.303144]]]},"properties":{"UNIT_NAME":"Marr Ranch Open Space","AGNCY_NAME":"Rancho Simi Recreation and Park District","AGNCY_LEV":"Special District","ACCESS_TYP":"Open Access"}},{"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[-118.659276,34.284681],[-118.659143,34.28455],[-118.658941,34.284613],[-118.658912,34.284723],[-118.659026,34.284858],[-118.65901,34.284982],[-118.658675,34.284967],[-118.658285,34.284811],[-118.658256,34.284861],[-118.658669,34.285023],[-118.659039,34.285034],[-118.659174,34.284956],[-118.659276,34.284681]]]},"properties":{"UNIT_NAME":"Unnamed site - Ventura, County of","AGNCY_NAME":"Ventura, County of","AGNCY_LEV":"County","ACCESS_TYP":"Open Access"}},{"type":"Feature","geometry":{"type":"MultiPolygon","coordinates":[[[[-118.658547,34.276521],[-118.658814,34.276802],[-118.659149,34.276863],[-118.659449,34.27707],[-118.660046,34.277296],[-118.660451,34.277119],[-118.660544,34.276459],[-118.660765,34.275696],[-118.659935,34.275762],[-118.659924,34.275247],[-118.65965,34.275298],[-118.659363,34.275078],[-118.658758,34.275735],[-118.658571,34.275692],[-118.658528,34.275788],[-118.6586,34.276312],[-118.658547,34.276521]]],[[[-118.659808,34.28133],[-118.659595,34.280865],[-118.659395,34.280704],[-118.659588,34.280232],[-118.659928,34.279768],[-118.660364,34.279604],[-118.660552,34.27924],[-118.659808,34.279022],[-118.659415,34.278781],[-118.658816,34.277996],[-118.658623,34.277904],[-118.657015,34.278596],[-118.656984,34.285207],[-118.657668,34.28521],[-118.657884,34.285059],[-118.659357,34.282573],[-118.659716,34.282295],[-118.660408,34.282053],[-118.660297,34.28172],[-118.659808,34.28133]]],[[[-118.658256,34.284861],[-118.657986,34.285211],[-118.65972,34.285224],[-118.659661,34.293467],[-118.666669,34.293476],[-118.66667,34.292765],[-118.66569,34.292762],[-118.665695,34.291791],[-118.664258,34.291782],[-118.663841,34.29151],[-118.663179,34.291513],[-118.662051,34.290957],[-118.661898,34.290588],[-118.661887,34.289277],[-118.662774,34.288493],[-118.662817,34.287392],[-118.66517,34.28499],[-118.665187,34.282884],[-118.665586,34.28267],[-118.665359,34.282201],[-118.664577,34.28106],[-118.664378,34.280923],[-118.663837,34.280785],[-118.662179,34.280877],[-118.662017,34.281409],[-118.661675,34.281766],[-118.659857,34.282419],[-118.659496,34.282698],[-118.658285,34.284811],[-118.658675,34.284967],[-118.659027,34.284978],[-118.659027,34.284858],[-118.658914,34.284665],[-118.658997,34.284567],[-118.659133,34.284548],[-118.659277,34.284687],[-118.659167,34.284965],[-118.659028,34.285036],[-118.658719,34.285031],[-118.658256,34.284861]]],[[[-118.679575,34.296876],[-118.679948,34.296752],[-118.68135,34.29605],[-118.682149,34.295869],[-118.682149,34.293486],[-118.679995,34.293486],[-118.679994,34.29412],[-118.679859,34.294741],[-118.679294,34.294743],[-118.679135,34.294681],[-118.678732,34.294965],[-118.678245,34.295104],[-118.678247,34.295497],[-118.677776,34.295503],[-118.677044,34.296382],[-118.677703,34.296761],[-118.678207,34.296911],[-118.678782,34.296971],[-118.679575,34.296876]]],[[[-118.680854,34.296768],[-118.680191,34.297121],[-118.680532,34.297579],[-118.680537,34.297084],[-118.681071,34.297082],[-118.680854,34.296768]]],[[[-118.69709,34.307737],[-118.697166,34.3077],[-118.697052,34.307497],[-118.69672,34.307585],[-118.696729,34.307648],[-118.69709,34.307737]]],[[[-118.673993,34.297977],[-118.673962,34.307963],[-118.676147,34.307967],[-118.676156,34.30252],[-118.67452,34.302515],[-118.674522,34.300709],[-118.678891,34.30071],[-118.678894,34.299035],[-118.677621,34.298967],[-118.676494,34.298622],[-118.676109,34.298997],[-118.673993,34.297977]]]]},"properties":{"UNIT_NAME":"Rancho Simi Recreation and Park District Open Space","AGNCY_NAME":"Rancho Simi Recreation and Park District","AGNCY_LEV":"Special District","ACCESS_TYP":"Open Access"}},{"type":"Feature","geometry":{"type":"MultiPolygon","coordinates":[[[[-118.697291,34.292775],[-118.696909,34.292648],[-118.696945,34.292491],[-118.696597,34.290959],[-118.697005,34.288071],[-118.695907,34.287271],[-118.694984,34.28679],[-118.694881,34.286643],[-118.694881,34.28636],[-118.691587,34.286364],[-118.691536,34.286417],[-118.691479,34.287085],[-118.69115,34.287442],[-118.690702,34.287582],[-118.689286,34.287612],[-118.689387,34.287875],[-118.688111,34.288476],[-118.688467,34.288926],[-118.689214,34.289341],[-118.689547,34.289697],[-118.689552,34.28962],[-118.689743,34.289537],[-118.690452,34.289349],[-118.691313,34.289317],[-118.691827,34.28949],[-118.69209,34.289887],[-118.691719,34.290345],[-118.690478,34.290965],[-118.689557,34.290933],[-118.689303,34.291113],[-118.688864,34.291591],[-118.688787,34.291589],[-118.688826,34.291634],[-118.687979,34.292329],[-118.688194,34.292628],[-118.688209,34.292857],[-118.688068,34.293337],[-118.687801,34.293487],[-118.688469,34.294018],[-118.688225,34.294223],[-118.68902,34.294899],[-118.689026,34.295082],[-118.688819,34.295266],[-118.688818,34.29534],[-118.689465,34.295758],[-118.689931,34.296226],[-118.690606,34.296766],[-118.690881,34.297079],[-118.69109,34.297478],[-118.691261,34.297996],[-118.691295,34.298422],[-118.691238,34.298846],[-118.690934,34.299908],[-118.690938,34.300408],[-118.691047,34.300768],[-118.691231,34.301088],[-118.691459,34.301347],[-118.691799,34.301591],[-118.692284,34.301821],[-118.692806,34.301939],[-118.693346,34.301947],[-118.693425,34.301938],[-118.693421,34.301853],[-118.693679,34.301808],[-118.693709,34.301889],[-118.69397,34.301834],[-118.693732,34.300727],[-118.695866,34.300727],[-118.695902,34.300398],[-118.695786,34.30038],[-118.695841,34.299699],[-118.69594,34.299424],[-118.695862,34.299152],[-118.695943,34.299047],[-118.696495,34.299353],[-118.696546,34.299312],[-118.696232,34.298827],[-118.69606,34.298694],[-118.696121,34.298654],[-118.694994,34.296915],[-118.694858,34.295907],[-118.695111,34.295521],[-118.695393,34.294744],[-118.69536,34.294686],[-118.696325,34.293291],[-118.696886,34.292678],[-118.697291,34.292775]]],[[[-118.689349,34.28972],[-118.689037,34.289418],[-118.688373,34.289065],[-118.688128,34.289225],[-118.688026,34.289098],[-118.687078,34.289717],[-118.686352,34.289735],[-118.685565,34.289602],[-118.68518,34.290014],[-118.684624,34.290398],[-118.684452,34.290877],[-118.684463,34.291779],[-118.684624,34.291948],[-118.685735,34.292442],[-118.686235,34.292436],[-118.686446,34.292363],[-118.686646,34.292234],[-118.687056,34.291687],[-118.68766,34.291188],[-118.687951,34.290808],[-118.688607,34.290198],[-118.689093,34.289829],[-118.689349,34.28972]]]]},"properties":{"UNIT_NAME":"Simi Hills Golf Course","AGNCY_NAME":"Rancho Simi Recreation and Park District","AGNCY_LEV":"Special District","ACCESS_TYP":"Restricted Access"}},{"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[-118.713317,34.293568],[-118.710517,34.293566],[-118.710513,34.294113],[-118.710037,34.294116],[-118.710036,34.29472],[-118.713317,34.294722],[-118.713317,34.293568]]]},"properties":{"UNIT_NAME":"Houghton-Schreiber Park","AGNCY_NAME":"Rancho Simi Recreation and Park District","AGNCY_LEV":"Special District","ACCESS_TYP":"Open Access"}},{"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[-118.680575,34.284224],[-118.679319,34.283196],[-118.678803,34.283394],[-118.677866,34.283514],[-118.677296,34.283927],[-118.676916,34.284088],[-118.674632,34.284474],[-118.674083,34.284478],[-118.67288,34.284244],[-118.671476,34.284439],[-118.670691,34.284426],[-118.670658,34.284864],[-118.670198,34.285238],[-118.670195,34.285837],[-118.669656,34.286227],[-118.66964,34.293479],[-118.671019,34.293481],[-118.671017,34.293094],[-118.671219,34.29243],[-118.672779,34.290158],[-118.672899,34.289685],[-118.672883,34.289274],[-118.672717,34.288438],[-118.672864,34.28812],[-118.673061,34.287912],[-118.673026,34.287632],[-118.673073,34.287405],[-118.673837,34.286864],[-118.673845,34.286666],[-118.674021,34.286228],[-118.674021,34.285881],[-118.674254,34.285589],[-118.674694,34.285437],[-118.675169,34.285369],[-118.675595,34.285469],[-118.676146,34.285397],[-118.67685,34.285733],[-118.677495,34.285485],[-118.677852,34.285631],[-118.678087,34.285391],[-118.678416,34.285334],[-118.678582,34.284765],[-118.679161,34.2845],[-118.679622,34.28462],[-118.679984,34.284896],[-118.680159,34.285148],[-118.680162,34.285404],[-118.67995,34.285836],[-118.679255,34.286645],[-118.679258,34.287062],[-118.679176,34.287121],[-118.680053,34.287434],[-118.68033,34.287443],[-118.680966,34.285838],[-118.681046,34.285438],[-118.680943,34.284789],[-118.680575,34.284224]]]},"properties":{"UNIT_NAME":"Chumash Park","AGNCY_NAME":"Rancho Simi Recreation and Park District","AGNCY_LEV":"Special District","ACCESS_TYP":"Open Access"}},{"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[-118.67401,34.293484],[-118.659669,34.293466],[-118.659687,34.289931],[-118.656571,34.289921],[-118.656569,34.288915],[-118.65282,34.2889],[-118.652852,34.281628],[-118.655545,34.281632],[-118.655533,34.285203],[-118.656984,34.285207],[-118.657015,34.278601],[-118.658624,34.277904],[-118.658364,34.277779],[-118.657973,34.277425],[-118.657705,34.276782],[-118.657441,34.276435],[-118.656931,34.276005],[-118.656848,34.275855],[-118.65687,34.275604],[-118.655715,34.274172],[-118.655333,34.274013],[-118.655269,34.273888],[-118.655709,34.27352],[-118.65565,34.273226],[-118.655557,34.273122],[-118.653614,34.273192],[-118.652879,34.272833],[-118.652707,34.272538],[-118.652421,34.272604],[-118.65207,34.272917],[-118.651008,34.272885],[-118.650692,34.272646],[-118.650511,34.27233],[-118.651035,34.27141],[-118.651365,34.271178],[-118.651677,34.2708],[-118.649757,34.270548],[-118.648578,34.270501],[-118.647377,34.270321],[-118.64618,34.270436],[-118.646058,34.269923],[-118.645886,34.269723],[-118.64592,34.269455],[-118.645556,34.269193],[-118.644872,34.268857],[-118.64477,34.268618],[-118.643855,34.267963],[-118.643221,34.268156],[-118.642931,34.267944],[-118.642058,34.268],[-118.641627,34.267572],[-118.64125,34.267075],[-118.640561,34.267188],[-118.640034,34.266944],[-118.638829,34.267053],[-118.638628,34.267352],[-118.637758,34.267901],[-118.637001,34.267956],[-118.636875,34.268213],[-118.63637,34.268209],[-118.636525,34.268747],[-118.635949,34.268871],[-118.634087,34.269843],[-118.633577,34.270214],[-118.636812,34.291827],[-118.653563,34.325935],[-118.673932,34.325966],[-118.67401,34.293484]],[[-118.651744,34.286956],[-118.651492,34.286954],[-118.65149,34.28674],[-118.651749,34.286739],[-118.651744,34.286956]]]},"properties":{"UNIT_NAME":"Rocky Peak Park","AGNCY_NAME":"Mountains Recreation and Conservation Authority","AGNCY_LEV":"Special District","ACCESS_TYP":"Open Access"}},{"type":"Feature","geometry":{"type":"MultiPolygon","coordinates":[[[[-118.677618,34.304545],[-118.677323,34.304365],[-118.676977,34.304763],[-118.67685,34.305172],[-118.676883,34.305581],[-118.677254,34.305561],[-118.677158,34.305247],[-118.677397,34.305231],[-118.67741,34.304865],[-118.677618,34.304545]]],[[[-118.677723,34.304439],[-118.677422,34.304251],[-118.677343,34.304343],[-118.67764,34.304524],[-118.677723,34.304439]]]]},"properties":{"UNIT_NAME":"Mountains Recreation and Conservation Authority Open Space","AGNCY_NAME":"Mountains Recreation and Conservation Authority","AGNCY_LEV":"Special District","ACCESS_TYP":"Open Access"}}],"source":"https://maps.ventura.org/arcgis/rest/services/SDs/PlanningGIS_Biological/MapServer/16","edition":"California Protected Areas Database 2021b","scope":"Government-owned protected lands intersecting the map. Partial coverage. Check current access with the agency."}
 }

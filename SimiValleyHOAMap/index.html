@@ -6,19 +6,22 @@
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 <style>
 body {margin:0;color:#173047;font:16px system-ui;background:#f7fafc;display:flex;flex-direction:column;height:100vh;height:100dvh}
-header {padding:14px 4%;background:white}
+header {padding:14px 4%;background:white;max-height:35vh;overflow:auto}
 h1 {font-size:21px;margin:0}
 p {margin:6px 0;font-size:14px}
 nav {display:flex;gap:6px;flex-wrap:wrap}
 button {cursor:pointer;background:white;border:1px solid #ccd6df;border-left:6px solid var(--color,#173047);padding:8px;border-radius:6px;color:inherit;font-weight:600}
 button:hover {background:#eef4fa}
 #map {flex:1}
+#land-key {font-size:14px;display:block;margin-top:8px}
+#land-key span {display:inline-block;width:20px;height:12px;background:#becd84;border:2px dashed #506123;vertical-align:middle}
 a {color:#145599}
 </style>
 <header>
 <h1>East Simi Valley HOA map</h1>
-<p>County tract outlines approximate HOA areas. Monthly dues are listing examples. Select an area for sources.</p>
+<p>Road lines and gaps in park shading do not indicate ownership. HOA estimates exclude mapped public parks and open space. Dues are listing examples.</p>
 <nav aria-label="Communities"></nav>
+<label id="land-key"><input type="checkbox" checked id="show-land"> <span></span> Government-owned parks and open space · CPAD 2021b · Partial coverage · Access varies</label>
 </header>
 <main id="map" aria-label="Interactive tract map">Loading map…</main>
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
@@ -47,7 +50,37 @@ async function start() {
     map.fitBounds(layer.getBounds(), {padding:[20,20],animate:false});
   }
   button('All areas','#173047', () => { map.closePopup(); fit(areas); });
+  map.createPane('land').style.zIndex = 390;
+  const land = L.geoJSON(data.public_land, {
+    pane:'land',
+    smoothFactor:0,
+    style:{color:'#506123', weight:2, dashArray:'6 4', fillColor:'#a6b753', fillOpacity:0.38},
+    onEachFeature({properties:p}, layer) {
+      const popup = document.createElement('div');
+      const title = document.createElement('strong');
+      title.textContent = p.UNIT_NAME;
+      const owner = document.createElement('p');
+      owner.textContent = 'Owner · ' + p.AGNCY_NAME;
+      const access = document.createElement('p');
+      access.textContent = p.ACCESS_TYP + ' (2021). Check current access with the owner.';
+      const source = document.createElement('a');
+      source.href = data.public_land.source;
+      source.textContent = data.public_land.edition;
+      source.target = '_blank';
+      source.rel = 'noopener';
+      popup.append(title, owner, access, source);
+      layer.bindPopup(popup);
+    }
+  });
+  const toggle = document.querySelector('#show-land');
+  function updateLand() {
+    if (toggle.checked) land.addTo(map);
+    else land.remove();
+  }
+  toggle.addEventListener('change', updateLand);
+  updateLand();
   const areas = L.geoJSON(geo, {
+    smoothFactor:0,
     style:({properties:p}) => ({color:p.stroke,fillColor:p.fill,weight:3,fillOpacity:0.46}),
     onEachFeature({properties:p}, layer) {
       const area = data.areas.find(a => a.id === p.area_id);
@@ -61,7 +94,7 @@ async function start() {
       }
       add('strong', area.association_name);
       add('p', area.location);
-      add('p', area.unit_count + ' homes · Tract ' + area.tracts.join(', '));
+      add('p', (area.unit_count ? area.unit_count + ' homes · ' : '') + 'Tract ' + area.tracts.join(', '));
       for (const fee of area.fees) {
         add('a', '$' + fee.amount_usd + '/mo · ' + (fee.source_date || fee.source_date_description), fee.source_url);
         add('br','');
@@ -70,8 +103,10 @@ async function start() {
       if (area.management.website) {
         add('a', area.management.name, area.management.website);
         add('br','');
+      } else if (area.management.name) {
+        add('p', area.management.name);
       }
-      add('a', 'Tract guide', area.map_url);
+      add('a', 'Area reference', area.map_url);
       layer.bindTooltip(name).bindPopup(popup,{maxHeight:210});
       button(name + ' · ' + (area.id === 'wild-horse-canyon' ? 'See dues' : '$' + area.fees[0].amount_usd), p.fill, () => {
         fit(layer);
